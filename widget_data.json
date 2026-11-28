@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 05:26",
+  "updated_at": "2026-11-29 05:57",
   "taiwan": [
     {
       "rank": 1,
@@ -143,27 +143,6 @@
     },
     {
       "rank": 6,
-      "title": "「廢除非核家園」公投即將透過！雙門檻皆達成",
-      "summary": [
-        "自由時報：「廢除非核家園」公投即將透過！雙門檻皆達成",
-        "今周刊：「廢除非核家園」公投案同意票破700萬已跨過門檻！黃士修：接下來是以核養綠的時代了"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "「廢除非核家園」公投即將透過！雙門檻皆達成",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656616"
-        },
-        {
-          "source": "今周刊",
-          "title": "「廢除非核家園」公投案同意票破700萬已跨過門檻！黃士修：接下來是以核養綠的時代了",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaDgxTENBX0R0QmM2a0U3ZTNuNGVZZ3c1dFNSMkxsR3dUTEQ2Z0FXd3VxR0t0dWNvV3ZzeEFtZ2U0Y0FGSTdwbk52YlRfMUNvdFJiSllKNmlraXA3MTgyeDNPanAxdm50YjRIYVcxLW1WaU92eGVmQTRLbzBPUTNpZg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "核電公投透過 行政院：3原則審慎進行",
       "summary": [
         "自由時報：核電公投透過 行政院：3原則審慎進行",
@@ -180,6 +159,27 @@
           "source": "工商時報",
           "title": "核能公投過門檻「非核家園」恐遭否決- 生活",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMk9zaGVQWmwwMzVmeUFzVDdxTWo1MGNkY1k0aXRlUG8xS1YxRlFyQnI0V3pMVW5SeXJ1Qk9HdDRYQk9KVHZ6Qm02VkNuUGhMTG1OdGNJbjNSc2Q3RGNz?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "「廢除非核家園」公投即將透過！雙門檻皆達成",
+      "summary": [
+        "自由時報：「廢除非核家園」公投即將透過！雙門檻皆達成",
+        "今周刊：「廢除非核家園」公投案同意票破700萬已跨過門檻！黃士修：接下來是以核養綠的時代了"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "「廢除非核家園」公投即將透過！雙門檻皆達成",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656616"
+        },
+        {
+          "source": "今周刊",
+          "title": "「廢除非核家園」公投案同意票破700萬已跨過門檻！黃士修：接下來是以核養綠的時代了",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaDgxTENBX0R0QmM2a0U3ZTNuNGVZZ3c1dFNSMkxsR3dUTEQ2Z0FXd3VxR0t0dWNvV3ZzeEFtZ2U0Y0FGSTdwbk52YlRfMUNvdFJiSllKNmlraXA3MTgyeDNPanAxdm50YjRIYVcxLW1WaU92eGVmQTRLbzBPUTNpZg?oc=5"
         }
       ]
     },
@@ -298,27 +298,6 @@
     },
     {
       "rank": 3,
-      "title": "馬斯克表示，Google有興趣向 SpaceX 租用更多運算能力",
-      "summary": [
-        "Investing.com：馬斯克表示，Google有興趣向 SpaceX 租用更多運算能力",
-        "Bloomberg Tech：馬斯克表示Google有興趣向 SpaceX 租用更多計算裝置"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "馬斯克表示，Google有興趣向 SpaceX 租用更多運算能力",
-          "url": "https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "馬斯克表示Google有興趣向 SpaceX 租用更多計算裝置",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "阿富汗官員稱爆炸造成7名學生死亡、近100人受傷",
       "summary": [
         "BBC World：阿富汗官員稱爆炸造成7名學生死亡、近100人受傷",
@@ -339,7 +318,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "九合一選前反轉：沈伯洋破天荒取消臺北「選前之夜」，如何影響選情？",
       "summary": [
         "BBC中文：九合一選前反轉：沈伯洋破天荒取消臺北「選前之夜」，如何影響選情？",
@@ -360,7 +339,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "阿根廷停止福克蘭群島石油鑽探的提議被拒絕",
       "summary": [
         "BBC World：阿根廷停止福克蘭群島石油鑽探的提議被拒絕",
@@ -381,7 +360,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "OpenAI 稱蘋果向供應商施壓，要求他們放棄其裝置",
       "summary": [
         "Yahoo Finance：OpenAI 稱蘋果向供應商施壓，要求他們放棄其裝置",
@@ -402,7 +381,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "西班牙選民即將就高生活成本發表意見",
       "summary": [
         "Washington Post：西班牙選民即將就高生活成本發表意見",
@@ -423,32 +402,47 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "精神健康患者因分享治療筆記而拒絕 NHS 治療",
+      "rank": 8,
+      "title": "歐盟議會要求釋放澳門民主派人士，中國表示強烈反對",
       "summary": [
-        "The Guardian：精神健康患者因分享治療筆記而拒絕 NHS 治療"
+        "法廣RFI：歐盟議會要求釋放澳門民主派人士，中國表示強烈反對"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "歐盟議會要求釋放澳門民主派人士，中國表示強烈反對",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261128-%E6%AD%90%E7%9B%9F%E8%AD%B0%E6%9C%83%E8%A6%81%E6%B1%82%E9%87%8B%E6%94%BE%E6%BE%B3%E9%96%80%E6%B0%91%E4%B8%BB%E6%B4%BE%E4%BA%BA%E5%A3%AB%EF%BC%8C%E4%B8%AD%E5%9C%8B%E8%A1%A8%E7%A4%BA%E5%BC%B7%E7%83%88%E5%8F%8D%E5%B0%8D"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "根據倫理學家、媒人的說法，為什麼年輕人的性行為越來越少......而你",
+      "summary": [
+        "The Guardian：根據倫理學家、媒人的說法，為什麼年輕人的性行為越來越少......而你"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "精神健康患者因分享治療筆記而拒絕 NHS 治療",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT3JTRnM0bWtVSnpNQVZpemFLVHFFVDEyN1JrSVpUWEJyTnFWRE01THY1WE9Rd2NLWUlIb0I5Rm9MMS0tYkU0VGdTZXo0cEFwR0V2Sy1laUxRTHZCdDliUFhBNC1PdFZtVWR2MkNWS1d1ck9QRG02U1NMRURsZG1UX283RWU5QWRaaHdCbmhPekdpblVDc0pZNjVpUVktYkM5M3BOeU9lNU1ackZscUFVektSZVpuY2c?oc=5"
+          "title": "根據倫理學家、媒人的說法，為什麼年輕人的性行為越來越少......而你",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcEN4VXpEN1pXUHdlT1EyNlJ1amFDVXltaHpuMXRvSHU1TVROdVQxaER3Wk94WWF5WEtRMm1Wc1lLZ0FuY3ZQQkJrZVRHaTF4VDJncjBlVkJtTmljaWpVcU5HaEtoMGJNd0pRRkQtcVdPcmlJTnpQb0NneGoyVktrUDg2REt4MW43?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "泰國將禁止向緬甸稀土礦出口化學品",
+      "title": "伊朗猛烈攻擊後，美國巴林海軍基地未來前景不明",
       "summary": [
-        "Bloomberg Tech：泰國將禁止向緬甸稀土礦出口化學品"
+        "Washington Post：伊朗猛烈攻擊後，美國巴林海軍基地未來前景不明"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "泰國將禁止向緬甸稀土礦出口化學品",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines"
+          "source": "Washington Post",
+          "title": "伊朗猛烈攻擊後，美國巴林海軍基地未來前景不明",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY3h4bkptZ0Q1bjBlRXBfSDlIZVRKUWI1c2toUFFJWE53QngyeUVVVGJoY05LSkpvR21IMW8ySlRfUEhBYWlhM2ZTbzlwMGd2dXdPZHJ3bzU1VXJENTl5OTY4ZVozbTZab2VOZTJmMW5tUjQwc19SNXpLRTV0Z0k5QXRsT3ZqUmFlem5vdU1udzhjaC1fdS1XbXlibTNiaU5iQlMxTUhkWE1aNExIZl80dll5LW5RQU5NRFRERDdfNzVjRHh0ZGc?oc=5"
         }
       ]
     }
