@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 18:26",
+  "updated_at": "2026-11-29 18:56",
   "taiwan": [
     {
       "rank": 1,
@@ -221,24 +221,13 @@
   "global": [
     {
       "rank": 1,
-      "title": "伊朗利用伊隆馬斯克的星鏈來幫助對美國發動攻擊。",
+      "title": "根據《華盛頓郵報》報道，伊朗利用星鏈攻擊美軍",
       "summary": [
-        "Washington Post：伊朗利用伊隆馬斯克的星鏈來幫助對美國發動攻擊。",
-        "TechCrunch：據報道，伊朗在針對美國的軍事行動中使用了星鏈",
-        "Investing.com：根據《華盛頓郵報》報道，伊朗利用星鏈攻擊美軍"
+        "Investing.com：根據《華盛頓郵報》報道，伊朗利用星鏈攻擊美軍",
+        "NHK新聞：美國主要報紙“伊朗利用星鏈攻擊美國軍事基地”"
       ],
-      "media_count": 4,
+      "media_count": 2,
       "links": [
-        {
-          "source": "Washington Post",
-          "title": "伊朗利用伊隆馬斯克的星鏈來幫助對美國發動攻擊。",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "據報道，伊朗在針對美國的軍事行動中使用了星鏈",
-          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
-        },
         {
           "source": "Investing.com",
           "title": "根據《華盛頓郵報》報道，伊朗利用星鏈攻擊美軍",
@@ -382,31 +371,31 @@
     },
     {
       "rank": 9,
-      "title": "國民黨守住雙北 民進黨奪走臺中",
+      "title": "西班牙人在大選中投票，首相桑切斯競爭激烈",
       "summary": [
-        "法廣RFI：國民黨守住雙北 民進黨奪走臺中"
+        "BBC World：西班牙人在大選中投票，首相桑切斯競爭激烈"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "國民黨守住雙北 民進黨奪走臺中",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261128-%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%AE%88%E4%BD%8F%E9%9B%99%E5%8C%97-%E6%B0%91%E9%80%B2%E9%BB%A8%E5%A5%AA%E8%B5%B0%E5%8F%B0%E4%B8%AD"
+          "source": "BBC World",
+          "title": "西班牙人在大選中投票，首相桑切斯競爭激烈",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Grand Theft Anthropic：GTA 如何激發人工智慧的反應 | 亞歷山大·赫斯特",
+      "title": "澤倫斯基在 BBC 採訪中批評川普與普丁的友誼“奇怪”",
       "summary": [
-        "The Guardian：Grand Theft Anthropic：GTA 如何激發人工智慧的反應 | 亞歷山大·赫斯特"
+        "BBC World：澤倫斯基在 BBC 採訪中批評川普與普丁的友誼“奇怪”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "Grand Theft Anthropic：GTA 如何激發人工智慧的反應 | 亞歷山大·赫斯特",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRXpqUk5GVF9OdDBLMHdCMjNEeGpCRmItZEtDUzV2c21SeEluQURfUTFtaF9SUm1sNFlGM1NOeTU3ODJIcFBjdUVwXy1RY3YtRFdoOWdvYnVIMmNGdUlFaFc4dkxad3YxRWhOenhFVVdZMzMwemJrU2daQzhXeW5wcWI2UFRxa0tzT2dtMjcyT09LWklmNllvZEpRb2xEZzA0SlE?oc=5"
+          "source": "BBC World",
+          "title": "澤倫斯基在 BBC 採訪中批評川普與普丁的友誼“奇怪”",
+          "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
