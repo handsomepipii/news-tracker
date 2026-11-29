@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-11-29 09:25",
+  "updated_at": "2026-11-29 09:56",
   "taiwan": [
     {
       "rank": 1,
+      "title": "核能公投過關！反核團體再批提案匆促、缺乏社會對話",
+      "summary": [
+        "中時新聞：核能公投過關！反核團體再批提案匆促、缺乏社會對話",
+        "工商時報：核能公投過門檻「非核家園」恐遭否決- 生活",
+        "自由時報：《臺北時報》2026年選舉：核能公投700萬票透過"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "中時新聞",
+          "title": "核能公投過關！反核團體再批提案匆促、缺乏社會對話",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNS0kyRFIxVHJRNnB6ejFzdlhvc0N1MnBPWTlTa2NqbXFVa2FPSHloNm1IcjQzcU9qamw4TTdTRnJrdXEzNmY0cUhsV3JwM2U2YWx3UDBZQ05CZ25ocmRKeGZQNjhzZ3M4bDlzbll3?oc=5"
+        },
+        {
+          "source": "工商時報",
+          "title": "核能公投過門檻「非核家園」恐遭否決- 生活",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMk9zaGVQWmwwMzVmeUFzVDdxTWo1MGNkY1k0aXRlUG8xS1YxRlFyQnI0V3pMVW5SeXJ1Qk9HdDRYQk9KVHZ6Qm02VkNuUGhMTG1OdGNJbjNSc2Q3RGNz?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "《臺北時報》2026年選舉：核能公投700萬票透過",
+          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5656982"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "2026九合一大選》全臺22縣市長當選名單一次看！最新藍綠版圖「藍10綠9」，開票進度及當選名單持續更新",
       "summary": [
         "今周刊：2026九合一大選》全臺22縣市長當選名單一次看！最新藍綠版圖「藍10綠9」，開票進度及當選名單持續更新",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "臺中市長／何欣純開票一路贏：未來4年實現承諾「打造國際大城市」！藍天變綠地…江啟臣直說「對不起」",
       "summary": [
         "今周刊：臺中市長／何欣純開票一路贏：未來4年實現承諾「打造國際大城市」！藍天變綠地…江啟臣直說「對不起」",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "173票輸掉雲林縣長  張嘉郡：儘速聲請驗票",
       "summary": [
         "自由時報：173票輸掉雲林縣長  張嘉郡：儘速聲請驗票",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "洛杉磯地區規模5.0地震　2014年來首見規模逾5",
       "summary": [
         "自由時報：洛杉磯地區規模5.0地震　2014年來首見規模逾5",
@@ -106,27 +133,6 @@
           "source": "ETtoday",
           "title": "洛杉磯規模5.0地震！　2014年來首見規模逾5",
           "url": "https://www.ettoday.net/news/20261129/3280313.htm"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "核電公投透過 行政院：3原則審慎進行",
-      "summary": [
-        "自由時報：核電公投透過 行政院：3原則審慎進行",
-        "工商時報：核能公投過門檻「非核家園」恐遭否決- 生活"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "核電公投透過 行政院：3原則審慎進行",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656790"
-        },
-        {
-          "source": "工商時報",
-          "title": "核能公投過門檻「非核家園」恐遭否決- 生活",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMk9zaGVQWmwwMzVmeUFzVDdxTWo1MGNkY1k0aXRlUG8xS1YxRlFyQnI0V3pMVW5SeXJ1Qk9HdDRYQk9KVHZ6Qm02VkNuUGhMTG1OdGNJbjNSc2Q3RGNz?oc=5"
         }
       ]
     },
@@ -195,43 +201,43 @@
     },
     {
       "rank": 9,
-      "title": "九合一大選落幕！國民黨丟掉臺中  六都版圖藍綠各半",
+      "title": "民進黨苗栗隊 縣議員全壘打8席全上 前立委杜文卿落選頭",
       "summary": [
-        "自由時報：九合一大選落幕！國民黨丟掉臺中  六都版圖藍綠各半",
-        "ETtoday：藍綠新版圖！國民黨丟6縣市、民進黨拿下10縣市　2地恐翻盤將驗票"
+        "自由時報：民進黨苗栗隊 縣議員全壘打8席全上 前立委杜文卿落選頭",
+        "ETtoday：8立委勝選首長將補選！　國民黨1席、民進黨7席"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "九合一大選落幕！國民黨丟掉臺中  六都版圖藍綠各半",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656768"
+          "title": "民進黨苗栗隊 縣議員全壘打8席全上 前立委杜文卿落選頭",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656887"
         },
         {
           "source": "ETtoday",
-          "title": "藍綠新版圖！國民黨丟6縣市、民進黨拿下10縣市　2地恐翻盤將驗票",
-          "url": "https://www.ettoday.net/news/20261129/3278549.htm"
+          "title": "8立委勝選首長將補選！　國民黨1席、民進黨7席",
+          "url": "https://www.ettoday.net/news/20261129/3280315.htm"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "曾玟學宣佈當選頭份市長！賴品妤現身甜蜜擁抱 網喊：女僕裝要最華麗的",
+      "title": "核電公投破7百萬票闖關成功 經濟部回應了",
       "summary": [
-        "自由時報：曾玟學宣佈當選頭份市長！賴品妤現身甜蜜擁抱 網喊：女僕裝要最華麗的",
-        "ETtoday：曾玟學當選頭份市長！賴品妤現身送抱　網敲碗「一日女僕店長」"
+        "自由時報：核電公投破7百萬票闖關成功 經濟部回應了",
+        "工商時報：快評》核電公投逾700萬同意票賴政府再無藉口拖延重啟核能- 產業"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "曾玟學宣佈當選頭份市長！賴品妤現身甜蜜擁抱 網喊：女僕裝要最華麗的",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656778"
+          "title": "核電公投破7百萬票闖關成功 經濟部回應了",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5656857"
         },
         {
-          "source": "ETtoday",
-          "title": "曾玟學當選頭份市長！賴品妤現身送抱　網敲碗「一日女僕店長」",
-          "url": "https://www.ettoday.net/news/20261129/3280286.htm"
+          "source": "工商時報",
+          "title": "快評》核電公投逾700萬同意票賴政府再無藉口拖延重啟核能- 產業",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83RUdvUzZBekx3clZHODFRYnBTMzRRREU3WktsN09yMmVvRnFLWXFIZzc3M2k2SVhjRHc0N1R1XzA5clNhbE9PSmZONV9VVFZvcmZ6THl5TXRIX0JCUHpN?oc=5"
         }
       ]
     }
@@ -329,81 +335,6 @@
     },
     {
       "rank": 5,
-      "title": "馬斯克表示Google有興趣向 SpaceX 租用更多計算裝置",
-      "summary": [
-        "Bloomberg Tech：馬斯克表示Google有興趣向 SpaceX 租用更多計算裝置"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "馬斯克表示Google有興趣向 SpaceX 租用更多計算裝置",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "11 月 27 日午盤：科技股復甦，亞馬遜黑色星期五上漲",
-      "summary": [
-        "Yahoo Finance：11 月 27 日午盤：科技股復甦，亞馬遜黑色星期五上漲"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "11 月 27 日午盤：科技股復甦，亞馬遜黑色星期五上漲",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3JTY0diX3V1djFVdWpWVkM0ekRibzNMZ3RmeXlqanRNaGVMYUpFSi1YUGtDOGhUUGpQTnNTMlV4RTRqT3pQa014dVBHelp5MTNkZloyek5fT1psQkFpbDJPd3dnTWZqTVpUdjFINm9VUXdHY0NRNWpma25zVklIWG03NG1XR29HUU9Nd21VRHdobWlRVWc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "印度SEBI考慮建立IPO前股票交易平臺",
-      "summary": [
-        "Investing.com：印度SEBI考慮建立IPO前股票交易平臺"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "印度SEBI考慮建立IPO前股票交易平臺",
-          "url": "https://www.investing.com/news/stock-market-news/indias-sebi-weighs-exchange-platform-for-preipo-shares-5054322"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "上週的拋售在歷史上處於什麼位置，是什麼推動了更大的拋售？",
-      "summary": [
-        "Investing.com：上週的拋售在歷史上處於什麼位置，是什麼推動了更大的拋售？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "上週的拋售在歷史上處於什麼位置，是什麼推動了更大的拋售？",
-          "url": "https://www.investing.com/news/stock-market-news/where-does-last-weeks-selloff-stand-in-history-and-whats-driven-bigger-ones-5054320"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "購買這款 RTX 5070 Ti 遊戲筆記型電腦可節省 400 美元",
-      "summary": [
-        "Tom's Hardware：購買這款 RTX 5070 Ti 遊戲筆記型電腦可節省 400 美元"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Tom's Hardware",
-          "title": "購買這款 RTX 5070 Ti 遊戲筆記型電腦可節省 400 美元",
-          "url": "https://www.tomshardware.com/pc-components/save-usd400-on-this-rtx-5070-ti-gaming-laptop-msi-vector-16-hx-ai-with-intel-core-ultra-7-and-16gb-ddr5-ram-drops-to-usd1-599"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "臺灣統一地方選舉現任國民國宣佈在激烈的臺北市長選舉中獲勝",
       "summary": [
         "NHK新聞：臺灣統一地方選舉現任國民國宣佈在激烈的臺北市長選舉中獲勝"
@@ -414,6 +345,81 @@
           "source": "NHK新聞",
           "title": "臺灣統一地方選舉現任國民國宣佈在激烈的臺北市長選舉中獲勝",
           "url": "https://news.web.nhk/newsweb/na/nd-20261128de83073"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "阿富汗東部礦業公司爆炸造成7名兒童死亡、90多人受傷",
+      "summary": [
+        "NHK新聞：阿富汗東部礦業公司爆炸造成7名兒童死亡、90多人受傷"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "阿富汗東部礦業公司爆炸造成7名兒童死亡、90多人受傷",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261128de83075"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "警方稱，一名丹佛男子正在誘騙並慫恿 Waymo 的自動駕駛汽車",
+      "summary": [
+        "Washington Post：警方稱，一名丹佛男子正在誘騙並慫恿 Waymo 的自動駕駛汽車"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "警方稱，一名丹佛男子正在誘騙並慫恿 Waymo 的自動駕駛汽車",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGtyN2RyS2d6S3JSMDgzSFdxMFhaWEFpajNDMVRGZHV3Qkk3YTY2dldYS3pRakEtUGdCU3VWZlJVMi1ra2pqVlFCaUJuR202SHNRZmlETWhzYk50b0g2U1h1VGgxajR3WHNQYjF4eHVFaEEzUjU3d0U1dlBoajVoOHJaNlhlRGpSYU1jZnNnQ3ROWVNYQ1ZhZUxvcWxGUTd5QVQ1VzF6ZkdQZXZTYlpHcjQ3N2lkcVlFaWU4?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "儘管價格上漲，旅遊需求仍保持不變",
+      "summary": [
+        "Bloomberg Markets：儘管價格上漲，旅遊需求仍保持不變"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "儘管價格上漲，旅遊需求仍保持不變",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "伊朗戰爭可能會打破未來幾個月石油供應過剩的預期",
+      "summary": [
+        "CNBC：伊朗戰爭可能會打破未來幾個月石油供應過剩的預期"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "伊朗戰爭可能會打破未來幾個月石油供應過剩的預期",
+          "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "人工智慧資料中心的繁榮給美國各地的建築勞動力帶來壓力",
+      "summary": [
+        "CNBC：人工智慧資料中心的繁榮給美國各地的建築勞動力帶來壓力"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "人工智慧資料中心的繁榮給美國各地的建築勞動力帶來壓力",
+          "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
         }
       ]
     }
