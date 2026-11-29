@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 14:25",
+  "updated_at": "2026-11-29 14:56",
   "taiwan": [
     {
       "rank": 1,
@@ -137,48 +137,6 @@
     },
     {
       "rank": 6,
-      "title": "國民黨痛失6縣市　鄭麗文臉書遭網洗版：你請辭吧",
-      "summary": [
-        "ETtoday：國民黨痛失6縣市　鄭麗文臉書遭網洗版：你請辭吧",
-        "自由時報：國民黨慘丟6縣市 鄭麗文臉書被罵翻：下臺很難嗎？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "國民黨痛失6縣市　鄭麗文臉書遭網洗版：你請辭吧",
-          "url": "https://www.ettoday.net/news/20261129/3280282.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "國民黨慘丟6縣市 鄭麗文臉書被罵翻：下臺很難嗎？",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657315"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "斗六市長選舉結果「深夜逆轉」！黃尤美27票優勢勝選",
-      "summary": [
-        "ETtoday：斗六市長選舉結果「深夜逆轉」！黃尤美27票優勢勝選",
-        "自由時報：雲林開票開到深夜！縣長173票險勝、斗六市長27票逆轉 關鍵原因曝光"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "斗六市長選舉結果「深夜逆轉」！黃尤美27票優勢勝選",
-          "url": "https://www.ettoday.net/news/20261129/3280288.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "雲林開票開到深夜！縣長173票險勝、斗六市長27票逆轉 關鍵原因曝光",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657122"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "阿爾巴尼亞反政府示威釀衝突　35人受傷",
       "summary": [
         "自由時報：阿爾巴尼亞反政府示威釀衝突　35人受傷",
@@ -199,7 +157,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "英國福利服務遭網攻　歐美資安事件接連傳出",
       "summary": [
         "自由時報：英國福利服務遭網攻　歐美資安事件接連傳出",
@@ -220,7 +178,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "2026九合一選舉》同意票逾6成 核電公投過關",
       "summary": [
         "自由時報：2026九合一選舉》同意票逾6成 核電公投過關",
@@ -237,6 +195,48 @@
           "source": "工商時報",
           "title": "快評》核電公投逾700萬同意票賴政府再無藉口拖延重啟核能- 產業",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83RUdvUzZBekx3clZHODFRYnBTMzRRREU3WktsN09yMmVvRnFLWXFIZzc3M2k2SVhjRHc0N1R1XzA5clNhbE9PSmZONV9VVFZvcmZ6THl5TXRIX0JCUHpN?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美空軍遭駭 機敏戰略危急",
+      "summary": [
+        "自由時報：美空軍遭駭 機敏戰略危急",
+        "ETtoday：美空軍遭駭！　全球逾200處基地飛彈資料、機敏人事資料恐洩"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美空軍遭駭 機敏戰略危急",
+          "url": "https://news.ltn.com.tw/news/world/paper/1780284"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美空軍遭駭！　全球逾200處基地飛彈資料、機敏人事資料恐洩",
+          "url": "https://www.ettoday.net/news/20261129/3280317.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "臺維斯盃》艾卡拉茲狂飆15連勝！率西班牙再與義大利爭冠",
+      "summary": [
+        "自由時報：臺維斯盃》艾卡拉茲狂飆15連勝！率西班牙再與義大利爭冠",
+        "ETtoday：艾卡拉茲狂飆15連勝！　臺維斯盃西班牙決賽再戰義大利拚復仇"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺維斯盃》艾卡拉茲狂飆15連勝！率西班牙再與義大利爭冠",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5657072"
+        },
+        {
+          "source": "ETtoday",
+          "title": "艾卡拉茲狂飆15連勝！　臺維斯盃西班牙決賽再戰義大利拚復仇",
+          "url": "https://sports.ettoday.net/news/3280340"
         }
       ]
     }
@@ -333,91 +333,91 @@
     },
     {
       "rank": 5,
-      "title": "第三季GDP資料大幅修正後，川普要求調查“創紀錄錯誤”",
+      "title": "洛斯·阿爾卡拉斯（Carlos Alcaraz）擊敗亞瑟·費裡（Arthur Fery）後，英國隊退出戴維斯盃",
       "summary": [
-        "CNBC：第三季GDP資料大幅修正後，川普要求調查“創紀錄錯誤”"
+        "The Guardian：洛斯·阿爾卡拉斯（Carlos Alcaraz）擊敗亞瑟·費裡（Arthur Fery）後，英國隊退出戴維斯盃"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNBC",
-          "title": "第三季GDP資料大幅修正後，川普要求調查“創紀錄錯誤”",
-          "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html"
+          "source": "The Guardian",
+          "title": "洛斯·阿爾卡拉斯（Carlos Alcaraz）擊敗亞瑟·費裡（Arthur Fery）後，英國隊退出戴維斯盃",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQamt1cGlZSTBLd3ZSVGpJRURIdmRZbHlvOU9sLTZCTmc0eVJGb0Q4MkpMZFdteE5qU2hfQnBRRmpLWUVJVkVBSU8ySE9JNnBOSzZOY0hIbEhJV3dTNndtOWlxOUVINFc4Uk5DZUxfcDVkTzctMkJtcEdoR09FRzdSUTFQbjJVZzBlZGI1aEVFR3lFOUN2UHRuYTJxdHpSc2s?oc=5"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "法庭檔案詳細說明華盛頓增持 10% 股份，英特爾股價上漲 2.86%",
+      "title": "美國最不知名的參議員之一如何幫助透過許可法案",
       "summary": [
-        "Yahoo Finance：法庭檔案詳細說明華盛頓增持 10% 股份，英特爾股價上漲 2.86%"
+        "Washington Post：美國最不知名的參議員之一如何幫助透過許可法案"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "法庭檔案詳細說明華盛頓增持 10% 股份，英特爾股價上漲 2.86%",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2pXUWtHdGhaN2lzTkxTRmE2Z3htWHdmbkhiZ2FNRDc5MzNod0hQOWM3ekhsZzlaTk5RVldZTnpWSmRkMGx3cEVOUnRveEdQZG83QmhrVzB4UUhoalJ6Z2xVbmZ2aW1kRE1UTHBrc0tSb0ZGQnZSUnNSdDdjb3B1eEQ4S1hZbEY2REduVFhCM2pXUQ?oc=5"
+          "source": "Washington Post",
+          "title": "美國最不知名的參議員之一如何幫助透過許可法案",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdExJS0I1SmYxSGtLVVNWV2ljN2w4M0Z5MktwUElIRmRTaEFnRU1wamtLTFQweTFmcGhLTFFPSFYwU0FTdm1zNkJ4RHlIMklDUDAtdHMtY1JXMmZXVjJZYmF2Tm8yZUxBbjJidXNlcFEtajdlS1lHNVBRVVdYcVZ0Q3p4U3JYNjkxWlN0eXNGNGdvTVB2czlEbFo5VzgtYmpwV2p3VnpFOXFUcnhqUFhvaXB6ZEozYUJjVUJwWTVPMA?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "黃仁勳的醜聞令英偉達感到不安，這與比爾蓋茲和傑夫貝佐斯的醜聞相呼應",
+      "title": "花旗集團低估了英國子公司 350 億美元的資產",
       "summary": [
-        "Yahoo Finance：黃仁勳的醜聞令英偉達感到不安，這與比爾蓋茲和傑夫貝佐斯的醜聞相呼應"
+        "WSJ Markets：花旗集團低估了英國子公司 350 億美元的資產"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "黃仁勳的醜聞令英偉達感到不安，這與比爾蓋茲和傑夫貝佐斯的醜聞相呼應",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZTRlbXBpcVQ4ODFDRmlGZTZOUE9yS1JtNGNBSFoyZDdBRXRxcTZuMlExUVMzMjQyQnlhUFNWc3ZhOUI4NnlaU1dKSF8tY19GVXVpMHVFenlLdjZQV3EyQURjXzI2MW1jS2dmX2h2ZmlwNWR2M1phc0xJWThPUjd0c3ltdVFUTFplR0dGZ3R2RjZXclpjdThTa2s1eG01Q3VYeWJv?oc=5"
+          "source": "WSJ Markets",
+          "title": "花旗集團低估了英國子公司 350 億美元的資產",
+          "url": "https://www.wsj.com/finance/banking/citi-undercounted-35-billion-in-assets-at-u-k-subsidiary-f8328559?mod=rss_markets_main"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "印尼考慮五年來首次上調補貼燃料價格",
+      "title": "薩博贏得烏克蘭價值 4.5 億歐元的雷達訂單",
       "summary": [
-        "Investing.com：印尼考慮五年來首次上調補貼燃料價格"
+        "Investing.com：薩博贏得烏克蘭價值 4.5 億歐元的雷達訂單"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Investing.com",
-          "title": "印尼考慮五年來首次上調補貼燃料價格",
-          "url": "https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371"
+          "title": "薩博贏得烏克蘭價值 4.5 億歐元的雷達訂單",
+          "url": "https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "三星正在測試一項可以改變已拍攝照片角度的功能",
+      "title": "Birdbuddy 最新的智慧餵食器仍保持黑色星期五低價",
       "summary": [
-        "The Verge：三星正在測試一項可以改變已拍攝照片角度的功能"
+        "The Verge：Birdbuddy 最新的智慧餵食器仍保持黑色星期五低價"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Verge",
-          "title": "三星正在測試一項可以改變已拍攝照片角度的功能",
-          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+          "title": "Birdbuddy 最新的智慧餵食器仍保持黑色星期五低價",
+          "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "現在購買 Nimble 的可拆分 10,000mAh 行動電源可節省 20 美元",
+      "title": "JBL 黑色星期五最佳優惠（2026 年）：JBL Flip 7 及更多產品優惠",
       "summary": [
-        "The Verge：現在購買 Nimble 的可拆分 10,000mAh 行動電源可節省 20 美元"
+        "Wired：JBL 黑色星期五最佳優惠（2026 年）：JBL Flip 7 及更多產品優惠"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Verge",
-          "title": "現在購買 Nimble 的可拆分 10,000mAh 行動電源可節省 20 美元",
-          "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale"
+          "source": "Wired",
+          "title": "JBL 黑色星期五最佳優惠（2026 年）：JBL Flip 7 及更多產品優惠",
+          "url": "https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/"
         }
       ]
     }
