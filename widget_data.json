@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 22:26",
+  "updated_at": "2026-11-29 22:55",
   "taiwan": [
     {
       "rank": 1,
@@ -237,27 +237,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "美國黑色星期五線上支出成長 11%，達到 131 億美元的新高",
-      "summary": [
-        "Yahoo Finance：美國黑色星期五線上支出成長 11%，達到 131 億美元的新高",
-        "Investing.com：美國黑色星期五線上支出躍升 11%，達到創紀錄的 131 億美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "美國黑色星期五線上支出成長 11%，達到 131 億美元的新高",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdVBvZlFObTd2aU9YakNzdGlyUW95Y3IwRF9QZUIyajhDTG9jR0VKdS12UmRnMXBidVZQTXByVVprb0pJaVc5VkVRZ290VHRWTm9xdmNPNHRTM20xRHBrQl9WOG40UU9OZWI2RmFadE16R0pTVnEwNHJBREstVjlqaVVBM1NyZElkbEZ6ck1HMWN1SVNwcVA4?oc=5"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美國黑色星期五線上支出躍升 11%，達到創紀錄的 131 億美元",
-          "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "谷歌停止「非法建設」比利時人工智慧資料中心",
       "summary": [
         "BBC World：谷歌停止「非法建設」比利時人工智慧資料中心",
@@ -278,7 +257,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "隨著談判開始，韓國股票救援基金可能會增加一倍",
       "summary": [
         "Bloomberg Markets：隨著談判開始，韓國股票救援基金可能會增加一倍",
@@ -299,7 +278,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "瑞士投票放鬆武器出口以測試中立性",
       "summary": [
         "Investing.com：瑞士投票放鬆武器出口以測試中立性",
@@ -320,7 +299,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "工作和退休金部確認其係統遭到網路攻擊",
       "summary": [
         "The Guardian：工作和退休金部確認其係統遭到網路攻擊",
@@ -341,7 +320,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "Beach Boys 聯合創始人兼歌手 Mike Love 去世，享年 85 歲",
       "summary": [
         "The Guardian：Beach Boys 聯合創始人兼歌手 Mike Love 去世，享年 85 歲",
@@ -362,22 +341,28 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "東京三軒茶屋車站通道男子被毆打致死 疑因肩部碰撞",
+      "rank": 6,
+      "title": "洛杉磯發生5.0級地震並伴隨多次餘震",
       "summary": [
-        "NHK新聞：東京三軒茶屋車站通道男子被毆打致死 疑因肩部碰撞"
+        "BBC World：洛杉磯發生5.0級地震並伴隨多次餘震",
+        "Washington Post：南加州發生5.0級地震"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "東京三軒茶屋車站通道男子被毆打致死 疑因肩部碰撞",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261129de83177"
+          "source": "BBC World",
+          "title": "洛杉磯發生5.0級地震並伴隨多次餘震",
+          "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Washington Post",
+          "title": "南加州發生5.0級地震",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDhzVXhocFF5UVFmczRCSm1EMHlIZHNBQndkMzN2TDhJenhQVzdsejRna3I1enBhTWxRUXhXa3lyWkZTY01mUm05bnBvbVZ5dXZHODFCa25ENHM2ajBXcDZFTmIwMUJsYnRqanNkYXlQSVllTU1hODlLTnJoaDg0V3NyZTdOSkVsWHg3bkJWaUU5bXRuTkVxWVpMZjRJMXI5R3c?oc=5"
         }
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "[地震新聞]沖繩座間味村地震強度3級，不用擔心海嘯",
       "summary": [
         "NHK新聞：[地震新聞]沖繩座間味村地震強度3級，不用擔心海嘯"
@@ -392,7 +377,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "時間在流逝：網路星期一是您獲得 InvestingPro 60% 折扣的最後機會",
       "summary": [
         "Investing.com：時間在流逝：網路星期一是您獲得 InvestingPro 60% 折扣的最後機會"
@@ -407,7 +392,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "網路星期一最佳遊戲筆記型電腦直播優惠",
       "summary": [
         "Tom's Hardware：網路星期一最佳遊戲筆記型電腦直播優惠"
@@ -418,6 +403,21 @@
           "source": "Tom's Hardware",
           "title": "網路星期一最佳遊戲筆記型電腦直播優惠",
           "url": "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-laptop-deals"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "西班牙人在大選中投票，首相桑切斯競爭激烈",
+      "summary": [
+        "BBC World：西班牙人在大選中投票，首相桑切斯競爭激烈"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "西班牙人在大選中投票，首相桑切斯競爭激烈",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
