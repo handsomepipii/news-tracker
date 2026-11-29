@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 17:26",
+  "updated_at": "2026-11-29 17:56",
   "taiwan": [
     {
       "rank": 1,
@@ -30,27 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "2026九合一選舉》核電公投透過 政院：3原則審慎作業",
-      "summary": [
-        "自由時報：2026九合一選舉》核電公投透過 政院：3原則審慎作業",
-        "公視新聞：廢除非核家園公投案透過政院強調遵循三原則審慎作業｜20261129 公視午間新聞｜ 公視新聞PNN"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "2026九合一選舉》核電公投透過 政院：3原則審慎作業",
-          "url": "https://news.ltn.com.tw/news/politics/paper/1780296"
-        },
-        {
-          "source": "公視新聞",
-          "title": "廢除非核家園公投案透過政院強調遵循三原則審慎作業｜20261129 公視午間新聞｜ 公視新聞PNN",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92WFVOM282QTZmM0NOcmhISFdKVG52NVRXQ0dWTXBXaUFKb0MtR3E5M0xJTHJpaUJ4YTNfRjY4NkxWSWZNZXhyMmVkVQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "臺灣文學化身互動藝術 數位詮釋楊牧詩作、陳澄波故事",
       "summary": [
         "自由時報：臺灣文學化身互動藝術 數位詮釋楊牧詩作、陳澄波故事",
@@ -71,49 +50,28 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "廢除非核家園公投案透過政院強調遵循三原則審慎作業｜20261129 公視午間新聞｜ 公視新聞PNN",
+      "summary": [
+        "公視新聞：廢除非核家園公投案透過政院強調遵循三原則審慎作業｜20261129 公視午間新聞｜ 公視新聞PNN",
+        "自由時報：廢除非核家園公投多數決透過 工商協進會：盼政府順應民意"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公視新聞",
+          "title": "廢除非核家園公投案透過政院強調遵循三原則審慎作業｜20261129 公視午間新聞｜ 公視新聞PNN",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92WFVOM282QTZmM0NOcmhISFdKVG52NVRXQ0dWTXBXaUFKb0MtR3E5M0xJTHJpaUJ4YTNfRjY4NkxWSWZNZXhyMmVkVQ?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "廢除非核家園公投多數決透過 工商協進會：盼政府順應民意",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5657514"
+        }
+      ]
+    },
+    {
       "rank": 4,
-      "title": "英國福利服務遭網攻　歐美資安事件接連傳出",
-      "summary": [
-        "自由時報：英國福利服務遭網攻　歐美資安事件接連傳出",
-        "經濟日報：英國福利服務遭網攻　歐美資安事件接連傳出"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "英國福利服務遭網攻　歐美資安事件接連傳出",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5657082"
-        },
-        {
-          "source": "經濟日報",
-          "title": "英國福利服務遭網攻　歐美資安事件接連傳出",
-          "url": "https://money.udn.com/money/story/5599/9908606"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "美空軍遭駭 機敏戰略危急",
-      "summary": [
-        "自由時報：美空軍遭駭 機敏戰略危急",
-        "ETtoday：美空軍遭駭！　全球逾200處基地飛彈資料、機敏人事資料恐洩"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美空軍遭駭 機敏戰略危急",
-          "url": "https://news.ltn.com.tw/news/world/paper/1780284"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美空軍遭駭！　全球逾200處基地飛彈資料、機敏人事資料恐洩",
-          "url": "https://www.ettoday.net/news/20261129/3280317.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "「王妃天崩開局」宣佈當選！桃園第一選區最高票 笑謝選民：責任的開始",
       "summary": [
         "TVBS新聞：「王妃天崩開局」宣佈當選！桃園第一選區最高票 笑謝選民：責任的開始",
@@ -134,7 +92,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "2026縣市長選舉最新開票結果！ 藍11、綠10、無黨1",
       "summary": [
         "鉅亨網：2026縣市長選舉最新開票結果！ 藍11、綠10、無黨1",
@@ -155,7 +113,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "臺維斯盃》艾卡拉茲狂飆15連勝！率西班牙再與義大利爭冠",
       "summary": [
         "自由時報：臺維斯盃》艾卡拉茲狂飆15連勝！率西班牙再與義大利爭冠",
@@ -176,7 +134,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "8立委勝選首長將補選！　國民黨1席、民進黨7席",
       "summary": [
         "ETtoday：8立委勝選首長將補選！　國民黨1席、民進黨7席",
@@ -197,7 +155,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "洛杉磯規模5.0地震！　2014年來首見規模逾5",
       "summary": [
         "ETtoday：洛杉磯規模5.0地震！　2014年來首見規模逾5",
@@ -214,6 +172,48 @@
           "source": "MoneyDJ理財網",
           "title": "洛杉磯地區規模5.0地震 2014年來首見規模逾5",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNajl5VlNkeVROTXppVzhqdFFoakxjLW9wSFZPVk83NzlPYk5lUmhQdmN4dFBkbzVNX1JCeUxMX1lkbm9fcWFLbVIyMHBtRUJTYTl3RnRNLXFvWEg5eUVsVFpaZWI2WktyMnZaS2Z6bUVFa0xXMFVXOEs3dFFEX3ZIRXNPeTdrbi1mS0xqdjBSRHlXdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "民進黨拿下10縣市創10年最佳！　衛報：結果恐激怒北京",
+      "summary": [
+        "ETtoday：民進黨拿下10縣市創10年最佳！　衛報：結果恐激怒北京",
+        "財訊：2026九合一大選》民進黨奪10縣市創近10年最佳戰績 外媒評沈伯洋敗選仍可能令中國頭疼"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "民進黨拿下10縣市創10年最佳！　衛報：結果恐激怒北京",
+          "url": "https://www.ettoday.net/news/20261129/3280308.htm"
+        },
+        {
+          "source": "財訊",
+          "title": "2026九合一大選》民進黨奪10縣市創近10年最佳戰績 外媒評沈伯洋敗選仍可能令中國頭疼",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oVjBBVFR4ZHE3YmI0Q3FRTWJWa0dVM3c0OW9lSUVUM1czOGlhTDJ4VFhxUmJKVmpoTlFOeGdObHlaZmx4bUV0azlGNGlrcHVqT3FrSDg0SVd0UjNhR21jbTRGVUFINDNGSlBZOHNwQ0hIZTh0TnExMVF5Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "洛杉磯地區規模5.0地震　震碎機場玻璃、客機被迫中止降落",
+      "summary": [
+        "經濟日報：洛杉磯地區規模5.0地震　震碎機場玻璃、客機被迫中止降落",
+        "自由時報：洛杉磯地區規模5.0地震 震碎機場玻璃、客機被迫中止降落"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "洛杉磯地區規模5.0地震　震碎機場玻璃、客機被迫中止降落",
+          "url": "https://money.udn.com/money/story/5599/9908648"
+        },
+        {
+          "source": "自由時報",
+          "title": "洛杉磯地區規模5.0地震 震碎機場玻璃、客機被迫中止降落",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5657131"
         }
       ]
     }
@@ -316,6 +316,27 @@
     },
     {
       "rank": 5,
+      "title": "工作和退休金部確認其係統遭到網路攻擊",
+      "summary": [
+        "The Guardian：工作和退休金部確認其係統遭到網路攻擊",
+        "Financial Times：英國工作和退休金部遭受網路攻擊"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "工作和退休金部確認其係統遭到網路攻擊",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlFOMDgxd2lDNkc1aE1JTFEwbGNBOEVZdlVMV2NJSUl2Y0MxZHg0S3JlMmVEN3h2S1BaeTMyME0zSUpmM0JmcFg3SEx2dU9BUVhCNE90SU5GRUNpVDdkQXpqUkZOeVhVMnVIWU56MF82T1FQdnBIMUF1ZjJiWTAzSl8zcHBOT1kyYXlGWjBpQXZhMk1oX2VwNzVxRlJkMTZybVpDbHhSd2h2QUZvVm9oQjdZMldIblp5dEJZcms0bw?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "英國工作和退休金部遭受網路攻擊",
+          "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "時間在流逝：網路星期一是您獲得 InvestingPro 60% 折扣的最後機會",
       "summary": [
         "Investing.com：時間在流逝：網路星期一是您獲得 InvestingPro 60% 折扣的最後機會"
@@ -330,7 +351,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "網路星期一最佳遊戲筆記型電腦直播優惠",
       "summary": [
         "Tom's Hardware：網路星期一最佳遊戲筆記型電腦直播優惠"
@@ -345,62 +366,47 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "臺灣地方選舉：民進黨贏得10縣市 國民黨守住臺北",
-      "summary": [
-        "法廣RFI：臺灣地方選舉：民進黨贏得10縣市 國民黨守住臺北"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "臺灣地方選舉：民進黨贏得10縣市 國民黨守住臺北",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261128-%E5%8F%B0%E7%81%A3%E5%9C%B0%E6%96%B9%E9%81%B8%E8%88%89-%E6%B0%91%E9%80%B2%E9%BB%A8%E8%B4%8F%E5%BE%9710%E7%B8%A3%E5%B8%82-%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%AE%88%E4%BD%8F%E5%8F%B0%E5%8C%97"
-        }
-      ]
-    },
-    {
       "rank": 8,
-      "title": "內塔尼亞胡將與反對派領導人艾森科特就組閣展開談判",
+      "title": "頑皮的女同性戀者毀了小唐納德·特朗普的感恩節阿爾瓦·馬哈達維",
       "summary": [
-        "法廣RFI：內塔尼亞胡將與反對派領導人艾森科特就組閣展開談判"
+        "The Guardian：頑皮的女同性戀者毀了小唐納德·特朗普的感恩節阿爾瓦·馬哈達維"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "內塔尼亞胡將與反對派領導人艾森科特就組閣展開談判",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261128-%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1%E5%B0%87%E8%88%87%E5%8F%8D%E5%B0%8D%E6%B4%BE%E9%A0%98%E5%B0%8E%E4%BA%BA%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E5%B0%B1%E7%B5%84%E9%96%A3%E5%B1%95%E9%96%8B%E8%AB%87%E5%88%A4"
+          "source": "The Guardian",
+          "title": "頑皮的女同性戀者毀了小唐納德·特朗普的感恩節阿爾瓦·馬哈達維",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWlwVjBBdnZZaUdaRXpodnp2QTNQeDFVa1lLdVJISnF5amNST3RZeEd4LTlkblpZSEt0ckpmSERoWDdpT1J6R09rcVFHVFVrNE1rUzB3YmJHSE16N0NTa010RUd0SUtBT3RzWFRHQm41REV5bE80YTZOa2NmZzFiWXJZQ1drNTI0dHZiZ01ncS1IcWwxMklpUUlmU1JQY3Y5UVlRZkx5ZGJYc3p0RnZ6NC1GTFY?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "法英等八國敦促巴勒斯坦明年第一季度舉行總統和立法選舉",
+      "title": "蒙大拿州家庭擁有兩間離網小屋，沒有自來水或電力——他們的財產稅單增加了一倍，達到 2,200 美元",
       "summary": [
-        "法廣RFI：法英等八國敦促巴勒斯坦明年第一季度舉行總統和立法選舉"
+        "Yahoo Finance：蒙大拿州家庭擁有兩間離網小屋，沒有自來水或電力——他們的財產稅單增加了一倍，達到 2,200 美元"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "法英等八國敦促巴勒斯坦明年第一季度舉行總統和立法選舉",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261128-%E6%B3%95%E8%8B%B1%E7%AD%89%E5%85%AB%E5%9C%8B%E6%95%A6%E4%BF%83%E5%B7%B4%E5%8B%92%E6%96%AF%E5%9D%A6%E6%98%8E%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E8%88%89%E8%A1%8C%E7%B8%BD%E7%B5%B1%E5%92%8C%E7%AB%8B%E6%B3%95%E9%81%B8%E8%88%89"
+          "source": "Yahoo Finance",
+          "title": "蒙大拿州家庭擁有兩間離網小屋，沒有自來水或電力——他們的財產稅單增加了一倍，達到 2,200 美元",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHRMUkRPdUQxR0s0bnJMUl9GVDR2TEpkLTYtS1k1cjUxaVctYXJaZFVENVhQaE4zWHV1R3J0NUFGT05yZjZjUDBpMUR0NmxjM3pfV1ZWdUpVVWU2UkRJcTVsYUtpbXBFd0RJdzJpRE1Dd2JQa0gxYzNJWTgzY2dpR291YWJEbGRvVWJGVlNHQWVhSXM?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "法國多地數萬人上街 呼籲制止針對女性的暴力",
+      "title": "預測：這將是一年後 Anthropic 股票的價格",
       "summary": [
-        "法廣RFI：法國多地數萬人上街 呼籲制止針對女性的暴力"
+        "Yahoo Finance：預測：這將是一年後 Anthropic 股票的價格"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "法國多地數萬人上街 呼籲制止針對女性的暴力",
-          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261128-%E6%B3%95%E5%9C%8B%E5%A4%9A%E5%9C%B0%E6%95%B8%E8%90%AC%E4%BA%BA%E4%B8%8A%E8%A1%97-%E5%91%BC%E7%B1%B2%E5%88%B6%E6%AD%A2%E9%87%9D%E5%B0%8D%E5%A5%B3%E6%80%A7%E7%9A%84%E6%9A%B4%E5%8A%9B"
+          "source": "Yahoo Finance",
+          "title": "預測：這將是一年後 Anthropic 股票的價格",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTm5iaGEzcFZVb2hNZnJjOXJ3OVJ4SDAyRXFsZnJjejJWTU5saWNEczNXM2syUUdidkNCZ0dnTkI3VUJjTDVreDUwbk9yT21nVDRfTFNjSTZ6NXdTYjF0VVlwczVRRjNsRUVSTU5XQjd6YUpVWkVVNFp6MWhQTG5mWUNzMXNtYXllbW92MUtQcko2cC0yUEZDc2R2dFk3OGduN3c?oc=5"
         }
       ]
     }
