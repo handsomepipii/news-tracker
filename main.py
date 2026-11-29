@@ -127,7 +127,7 @@ INTL_FEEDS = {
     "The Verge": "https://www.theverge.com/rss/index.xml",
     "Ars Technica": "https://feeds.arstechnica.com/arstechnica/index",
     "Wired": "https://www.wired.com/feed/rss",
-    "VentureBeat": "https://news.google.com/rss/search?q=site:venturebeat.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+    # "VentureBeat": "https://news.google.com/rss/search?q=site:venturebeat.com+when:1d&hl=en-US&gl=US&ceid=US:en",
     "Tom's Hardware": "https://www.tomshardware.com/feeds/all",
     "Wccftech": "https://wccftech.com/feed/"
 }
