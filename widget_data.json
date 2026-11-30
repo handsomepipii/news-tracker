@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 21:26",
+  "updated_at": "2026-11-30 21:56",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "馬斯克：Google 有興趣向 SpaceX 租用更多算力",
-      "summary": [
-        "科技新報：馬斯克：Google 有興趣向 SpaceX 租用更多算力",
-        "MoneyDJ理財網：AI模型需求旺？馬斯克曝：谷歌想加租SpaceX算力- 新聞",
-        "工商時報：馬斯克曝谷歌有意加租算力！SpaceX AI佈局擴大臺積電、緯創等臺廠有望受惠- 日報"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "馬斯克：Google 有興趣向 SpaceX 租用更多算力",
-          "url": "https://technews.tw/2026/11/30/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "AI模型需求旺？馬斯克曝：谷歌想加租SpaceX算力- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRkRicnl5cTJsUjFXZ1NnV25KeDltMEZoVGJVY01TSzlSR19UbWtpWEU3bTJJbHdnbmxTQWM1VjIyY1FaakZsU00wNjBSdktzemN3Y25iOHlIS251SGNKQ281Y3BrM21nc3JYSnhHZjdHUFdRSkEzd2tOWFNOd3BLYnNjSzZEdWRtYzZyMkxfcjRnQQ?oc=5"
-        },
-        {
-          "source": "工商時報",
-          "title": "馬斯克曝谷歌有意加租算力！SpaceX AI佈局擴大臺積電、緯創等臺廠有望受惠- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QaExVd2RPZnJ4SlppMTJ1TmpyR1JCd1dSN3l6RUJGNmFCZDg3WWNsQVc2LVZ1XzFpejZMQktSYUdEZXdGc0ZzZjhfTFd1LUg2LWI0ZmtDZkdZbl9TMGpJ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "黃仁勳赴國會聽證前夕　川普力挺並稱超強晶片將登場",
       "summary": [
         "經濟日報：黃仁勳赴國會聽證前夕　川普力挺並稱超強晶片將登場",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "三星人形機器人原型機主攻雙手操作，傳明年 1 月 CES 首度公開",
       "summary": [
         "INSIDE硬塞：三星人形機器人原型機主攻雙手操作，傳明年 1 月 CES 首度公開",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "快訊／中華電信突發重訊「認4.6萬個資遭駭」：遭AI自動化攻擊",
       "summary": [
         "ETtoday：快訊／中華電信突發重訊「認4.6萬個資遭駭」：遭AI自動化攻擊",
@@ -137,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "新莊新建案磚牆突倒塌  傳3名工人受困",
       "summary": [
         "自由時報：新莊新建案磚牆突倒塌  傳3名工人受困",
@@ -158,7 +131,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "王品委外訂位系統遭異常存取　11顧客個資受影響",
       "summary": [
         "公開資訊觀測站重訊：王品委外訂位系統遭異常存取　11顧客個資受影響",
@@ -179,7 +152,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "張榮發基金會追討10億元死因贈與遺產 北院一審判敗訴",
       "summary": [
         "自由時報：張榮發基金會追討10億元死因贈與遺產 北院一審判敗訴",
@@ -200,7 +173,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "西班牙大選變天　人民黨黨魁費霍拚組閣制衡極右派成考驗",
       "summary": [
         "經濟日報：西班牙大選變天　人民黨黨魁費霍拚組閣制衡極右派成考驗",
@@ -221,7 +194,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "SpaceX 近期有望併 Tesla？恐須溢價 20%、監管添憂",
       "summary": [
         "科技新報：SpaceX 近期有望併 Tesla？恐須溢價 20%、監管添憂",
@@ -240,24 +213,40 @@
           "url": "https://money.udn.com/money/story/123398/9911231"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "選後「登陸」第一人！　陳玉珍現身北京、宋濤喊她「陳縣長」",
+      "summary": [
+        "ETtoday：選後「登陸」第一人！　陳玉珍現身北京、宋濤喊她「陳縣長」",
+        "自由時報：剛當選縣長就赴中！陳玉珍現身北京會晤國臺辦宋濤 閉門密談"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "選後「登陸」第一人！　陳玉珍現身北京、宋濤喊她「陳縣長」",
+          "url": "https://www.ettoday.net/news/20261130/3281109.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "剛當選縣長就赴中！陳玉珍現身北京會晤國臺辦宋濤 閉門密談",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5658678"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "北韓總書記金正恩將訪華 中國官方媒體",
+      "title": "官方媒體稱金正恩將訪問中國",
       "summary": [
-        "NHK新聞：北韓總書記金正恩將訪華 中國官方媒體",
         "BBC World：官方媒體稱金正恩將訪問中國",
-        "BBC中文：金正恩將訪華，中方首次定性為「國事訪問」"
+        "BBC中文：金正恩將訪華，中方首次定性為「國事訪問」",
+        "韓聯社：詳訊：金正恩即將對中國進行國事訪問"
       ],
-      "media_count": 5,
+      "media_count": 4,
       "links": [
-        {
-          "source": "NHK新聞",
-          "title": "北韓總書記金正恩將訪華 中國官方媒體",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261130de83446"
-        },
         {
           "source": "BBC World",
           "title": "官方媒體稱金正恩將訪問中國",
@@ -282,6 +271,38 @@
     },
     {
       "rank": 2,
+      "title": "亞馬遜透過檔案、電子表格應用程式挑戰微軟",
+      "summary": [
+        "Bloomberg Tech：亞馬遜透過檔案、電子表格應用程式挑戰微軟",
+        "CNBC：亞馬遜推出人工智慧文書處理器和電子表格應用程式以挑戰微軟",
+        "The Verge：亞馬遜推出AI辦公室應用挑戰微軟與谷歌"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "亞馬遜透過檔案、電子表格應用程式挑戰微軟",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/amazon-challenges-microsoft-with-document-spreadsheet-apps"
+        },
+        {
+          "source": "CNBC",
+          "title": "亞馬遜推出人工智慧文書處理器和電子表格應用程式以挑戰微軟",
+          "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+        },
+        {
+          "source": "The Verge",
+          "title": "亞馬遜推出AI辦公室應用挑戰微軟與谷歌",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "亞馬遜推出人工智慧原生檔案、表格和幻燈片挑戰微軟和谷歌",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "簡訊：朝鮮稱金正恩即將應習近平邀請訪華",
       "summary": [
         "韓聯社：簡訊：朝鮮稱金正恩即將應習近平邀請訪華",
@@ -304,33 +325,6 @@
           "source": "Nikkei Asia",
           "title": "北韓金正恩應習近平邀請「很快」訪華",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbTF6V1JpdzVmbmJpQzdVV082NUx6b3NmdU9WTUVlYmtrd2tnRVdOS3pLS0hsYmctbkpoWjdKWXJOalJCN1lpS21NZkFwV3FRY2dDZ3cwQ05ucDdTMmZyeUhmdHNYVmw1U3J2QTczSHY3XzBSN0oxdkxva1RoYzlJTFdQZUFfbWk3SDBmZWlqaWdNMDk1NzRIdG9YRVJzMXBLS3pGN3kyWmNwSUNqQzRnTFgtcEt6aTFUT3dCTEMyMA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "亞馬遜透過檔案、電子表格應用程式挑戰微軟",
-      "summary": [
-        "Bloomberg Tech：亞馬遜透過檔案、電子表格應用程式挑戰微軟",
-        "CNBC：亞馬遜推出人工智慧文書處理器和電子表格應用程式以挑戰微軟",
-        "The Verge：亞馬遜推出AI辦公室應用挑戰微軟與谷歌"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "亞馬遜透過檔案、電子表格應用程式挑戰微軟",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/amazon-challenges-microsoft-with-document-spreadsheet-apps"
-        },
-        {
-          "source": "CNBC",
-          "title": "亞馬遜推出人工智慧文書處理器和電子表格應用程式以挑戰微軟",
-          "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
-        },
-        {
-          "source": "The Verge",
-          "title": "亞馬遜推出AI辦公室應用挑戰微軟與谷歌",
-          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
         }
       ]
     },
