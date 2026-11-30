@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 07:56",
+  "updated_at": "2026-11-30 08:26",
   "taiwan": [
     {
       "rank": 1,
@@ -84,6 +84,33 @@
     },
     {
       "rank": 4,
+      "title": "西班牙大選投票結束　極右派有望約50年來首度入閣",
+      "summary": [
+        "自由時報：西班牙大選投票結束　極右派有望約50年來首度入閣",
+        "經濟日報：西班牙大選投票結束　極右派有望約50年來首度入閣",
+        "ETtoday：西班牙大選投票結束　極右派有望約50年來首度入閣"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "西班牙大選投票結束　極右派有望約50年來首度入閣",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5657854"
+        },
+        {
+          "source": "經濟日報",
+          "title": "西班牙大選投票結束　極右派有望約50年來首度入閣",
+          "url": "https://money.udn.com/money/story/5599/9909829"
+        },
+        {
+          "source": "ETtoday",
+          "title": "西班牙大選投票結束　極右派有望約50年來首度入閣",
+          "url": "https://www.ettoday.net/news/20261130/3280679.htm"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "國際穩定部隊先遣隊進駐加薩　以色列內閣批准",
       "summary": [
         "自由時報：國際穩定部隊先遣隊進駐加薩　以色列內閣批准",
@@ -110,7 +137,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "雲林驗票驚魂！2袋縣長票一度「消失」 部分選舉名冊、空白票沒找到",
       "summary": [
         "自由時報：雲林驗票驚魂！2袋縣長票一度「消失」 部分選舉名冊、空白票沒找到",
@@ -131,28 +158,28 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "明天天氣／週一晴朗衝27度 日夜溫差達10度",
+      "rank": 7,
+      "title": "前三星工程師遭中國拘押 南韓國情院否認提議以臺灣情報換取獲釋",
       "summary": [
-        "自由時報：明天天氣／週一晴朗衝27度 日夜溫差達10度",
-        "TVBS新聞：天氣/今急凍8.1度明晨探11度下週連4天暖陽熱飆30度｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
+        "自由時報：前三星工程師遭中國拘押 南韓國情院否認提議以臺灣情報換取獲釋",
+        "科技新報：通報技術外流反遭中國逮捕！韓國半導體工程師遭羈押近三年"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "明天天氣／週一晴朗衝27度 日夜溫差達10度",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5657655"
+          "title": "前三星工程師遭中國拘押 南韓國情院否認提議以臺灣情報換取獲釋",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5657850"
         },
         {
-          "source": "TVBS新聞",
-          "title": "天氣/今急凍8.1度明晨探11度下週連4天暖陽熱飆30度｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4T2E0MmhEc3Y0d0NXT3VoWWk5NkNOQ3ZJXzFLSWQwbTU1czRsLXhXYUdLNUZXcElFaVVBeWFPZXp1QkxlaTRoNXNwV0k2SnZNNUFHMTVR?oc=5"
+          "source": "科技新報",
+          "title": "通報技術外流反遭中國逮捕！韓國半導體工程師遭羈押近三年",
+          "url": "https://finance.technews.tw/2026/11/30/south-korean-semiconductor-engineer-detained-in-china-for-nearly-three-years/"
         }
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "金融三業前10月大賺1.34兆 11月股災將衝擊獲利",
       "summary": [
         "自由時報：金融三業前10月大賺1.34兆 11月股災將衝擊獲利",
@@ -173,7 +200,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "只差357票不認輸！張峻聲請驗票重計　花蓮地院明日查封票匭",
       "summary": [
         "ETtoday：只差357票不認輸！張峻聲請驗票重計　花蓮地院明日查封票匭",
@@ -194,7 +221,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "國民黨敗選爆逼宮！媒體人轟：現在喊鄭麗文下臺是要黨死透",
       "summary": [
         "ETtoday：國民黨敗選爆逼宮！媒體人轟：現在喊鄭麗文下臺是要黨死透",
@@ -211,27 +238,6 @@
           "source": "自由時報",
           "title": "2026敗選掀逼宮潮 羅友志：現在要鄭麗文下臺是想讓國民黨死透！",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657747"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "蘿莉塔道歉了  公開質疑沈伯洋性取向 「舉4方法自證」遭罵爆急刪文",
-      "summary": [
-        "自由時報：蘿莉塔道歉了  公開質疑沈伯洋性取向 「舉4方法自證」遭罵爆急刪文",
-        "ETtoday：蘿莉塔談候選人性向挨轟「刪文道歉了」　深夜發聲：被誤解真抱歉"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "蘿莉塔道歉了  公開質疑沈伯洋性取向 「舉4方法自證」遭罵爆急刪文",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5657813"
-        },
-        {
-          "source": "ETtoday",
-          "title": "蘿莉塔談候選人性向挨轟「刪文道歉了」　深夜發聲：被誤解真抱歉",
-          "url": "https://star.ettoday.net/news/3280648"
         }
       ]
     }
@@ -266,27 +272,6 @@
     },
     {
       "rank": 2,
-      "title": "菲律賓政府稱：正在尋找被俄羅斯軍方“誘騙”至烏克蘭參戰的公民",
-      "summary": [
-        "法廣RFI：菲律賓政府稱：正在尋找被俄羅斯軍方“誘騙”至烏克蘭參戰的公民",
-        "德國之聲：菲律賓稱正在尋找受誘騙加入俄羅斯軍隊的國民下落"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "菲律賓政府稱：正在尋找被俄羅斯軍方“誘騙”至烏克蘭參戰的公民",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261129-%E8%8F%B2%E5%BE%8B%E8%B3%93%E6%94%BF%E5%BA%9C%E7%A8%B1-%E6%AD%A3%E5%9C%A8%E5%B0%8B%E6%89%BE%E8%A2%AB%E4%BF%84%E7%BE%85%E6%96%AF%E8%BB%8D%E6%96%B9-%E8%AA%98%E9%A8%99-%E8%87%B3%E7%83%8F%E5%85%8B%E8%98%AD%E5%8F%83%E6%88%B0%E7%9A%84%E5%85%AC%E6%B0%91"
-        },
-        {
-          "source": "德國之聲",
-          "title": "菲律賓稱正在尋找受誘騙加入俄羅斯軍隊的國民下落",
-          "url": "https://www.dw.com/zh/菲律宾称正在寻找受诱骗加入俄罗斯军队的国民下落/a-80090866?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "出口民調顯示瑞士投票放寬嚴格的武器出口規定",
       "summary": [
         "BBC World：出口民調顯示瑞士投票放寬嚴格的武器出口規定",
@@ -307,7 +292,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "洛杉磯發生5.0級地震並伴隨多次餘震",
       "summary": [
         "BBC World：洛杉磯發生5.0級地震並伴隨多次餘震",
@@ -328,7 +313,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "RTX 5090 電纜融化引發使用者空氣品質監測器因「有害空氣顆粒」發出警報",
       "summary": [
         "Tom's Hardware：RTX 5090 電纜融化引發使用者空氣品質監測器因「有害空氣顆粒」發出警報",
@@ -349,7 +334,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "川普支援的加密代幣再次下跌",
       "summary": [
         "TechCrunch：川普支援的加密代幣再次下跌",
@@ -366,6 +351,27 @@
           "source": "Yahoo Finance",
           "title": "川普支援的加密代幣再次下跌",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWW9IajNsSzlEeFNydmswYi1vNzROV3BNVnpyVE1YWUJZLXAtZW9rcURSV3Y3TW1EYW5OeFQxUU5RdFl1VmxudlhsQktScV9ldDktM0hfNFp6Y25CLTlKVWdYT1ZwOXpmNTlWSXRyZzIxejZhdHZCMXJkMEN4TllwQVY5MkswV3U3TjV3Tjc5dkhSSzg5R2pIeXRQTEQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "西班牙大選右翼政黨民調領先",
+      "summary": [
+        "Financial Times：西班牙大選右翼政黨民調領先",
+        "Nikkei Asia：西班牙保守黨贏得選舉 預計將與極右派一起執政"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "西班牙大選右翼政黨民調領先",
+          "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "西班牙保守黨贏得選舉 預計將與極右派一起執政",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRmNBRFQxUUJ4d0swaTB0ZUNaczNmWDg5d25KV2hsMXRzcEN6X0R5Tm1VbjJ6X2s3QktHQU1sSTJQSmZSbzFaUDhHNnN5WnpsTkR0a0pDUGNTQ0c4RTVrbmd1LU42eWNqWVNmbm9ZOEZCR1VyeDV2OERDY1o3VzEtRE1MVGxkOTZJRWFhZ3dSelo3eGRHTmxVMFB3NWw2TndC?oc=5"
         }
       ]
     },
@@ -392,21 +398,6 @@
     },
     {
       "rank": 8,
-      "title": "經過專家測試的筆記型電腦黑色星期五 7 款最佳優惠 (2026)：最高折扣 470 美元",
-      "summary": [
-        "Wired：經過專家測試的筆記型電腦黑色星期五 7 款最佳優惠 (2026)：最高折扣 470 美元"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Wired",
-          "title": "經過專家測試的筆記型電腦黑色星期五 7 款最佳優惠 (2026)：最高折扣 470 美元",
-          "url": "https://www.wired.com/story/black-friday-laptop-deals-11-27-2026/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "2026 年網路星期一最佳遊戲顯示器優惠",
       "summary": [
         "Tom's Hardware：2026 年網路星期一最佳遊戲顯示器優惠"
@@ -421,17 +412,32 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "臺灣地方選舉 北京警告統一大勢不可阻擋",
+      "rank": 9,
+      "title": "馬斯克承諾贈送全美兒童兩股SpaceX股票 總價值約180億美元",
       "summary": [
-        "德國之聲：臺灣地方選舉 北京警告統一大勢不可阻擋"
+        "德國之聲：馬斯克承諾贈送全美兒童兩股SpaceX股票 總價值約180億美元"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "德國之聲",
-          "title": "臺灣地方選舉 北京警告統一大勢不可阻擋",
-          "url": "https://www.dw.com/zh/台湾地方选举-北京警告统一大势不可阻挡/a-80089992?maca=chi-rss-chi-all-1127-rdf"
+          "title": "馬斯克承諾贈送全美兒童兩股SpaceX股票 總價值約180億美元",
+          "url": "https://www.dw.com/zh/马斯克承诺赠送全美儿童两股spacex股票-总价值约180亿美元/a-80074766?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "廣西原主席藍天立受賄5.87億 一審判死緩終身監禁",
+      "summary": [
+        "德國之聲：廣西原主席藍天立受賄5.87億 一審判死緩終身監禁"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "德國之聲",
+          "title": "廣西原主席藍天立受賄5.87億 一審判死緩終身監禁",
+          "url": "https://www.dw.com/zh/广西原主席蓝天立受贿5-87亿-一审判死缓终身监禁/a-80074342?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     }
