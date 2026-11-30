@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 21:56",
+  "updated_at": "2026-11-30 22:28",
   "taiwan": [
     {
       "rank": 1,
@@ -132,27 +132,6 @@
     },
     {
       "rank": 6,
-      "title": "王品委外訂位系統遭異常存取　11顧客個資受影響",
-      "summary": [
-        "公開資訊觀測站重訊：王品委外訂位系統遭異常存取　11顧客個資受影響",
-        "iThome：王品委外訂位系統遭異常存取，11名顧客歷史訂位記錄受影響"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "王品委外訂位系統遭異常存取　11顧客個資受影響",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxZW15d1hLWTZnWDVJVFZIcVBZVEY5aWpWb0pxa284R3hCVnFyLTJHZjFwSEtqMUVKOEJPUUpkMWxnRGl2dFVTQWJQNmdZaWVlWFd1SWotWHpNQdIBT0FVX3lxTE1lcTdNbHR4dGtjOEtOV1JFQnQxV21yYXRHM21ERXFFVXhITGJnY05id0VSQnhXRWQyTVV5U1E1MWhucEpzZ3RrTDNBejh0WXM?oc=5"
-        },
-        {
-          "source": "iThome",
-          "title": "王品委外訂位系統遭異常存取，11名顧客歷史訂位記錄受影響",
-          "url": "https://www.ithome.com.tw/news/180899"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "張榮發基金會追討10億元死因贈與遺產 北院一審判敗訴",
       "summary": [
         "自由時報：張榮發基金會追討10億元死因贈與遺產 北院一審判敗訴",
@@ -173,7 +152,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "西班牙大選變天　人民黨黨魁費霍拚組閣制衡極右派成考驗",
       "summary": [
         "經濟日報：西班牙大選變天　人民黨黨魁費霍拚組閣制衡極右派成考驗",
@@ -194,7 +173,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "SpaceX 近期有望併 Tesla？恐須溢價 20%、監管添憂",
       "summary": [
         "科技新報：SpaceX 近期有望併 Tesla？恐須溢價 20%、監管添憂",
@@ -215,7 +194,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "選後「登陸」第一人！　陳玉珍現身北京、宋濤喊她「陳縣長」",
       "summary": [
         "ETtoday：選後「登陸」第一人！　陳玉珍現身北京、宋濤喊她「陳縣長」",
@@ -234,6 +213,27 @@
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5658678"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "晶片裝置減產  日本工業生產遜；日經漲逾千點",
+      "summary": [
+        "科技新報：晶片裝置減產  日本工業生產遜；日經漲逾千點",
+        "MoneyDJ理財網：晶片裝置減產日本工業生產遜；日經漲逾千點- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "晶片裝置減產  日本工業生產遜；日經漲逾千點",
+          "url": "https://finance.technews.tw/2026/11/30/japan-industrial-output-falls-short-as-nikkei-gains-over-1000-points/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "晶片裝置減產日本工業生產遜；日經漲逾千點- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXZqRnJlS0g2bWNXaWhXUmRCc052Uko3MU9qamx6Rkw3Y0pGVTBNU19VdUVnVEJ5N1JMLWd2N2htajNvNndvaXZOLXFnVElIRTIwYXhrZTZYb1ZKS21ONndHTWlUQ2FhVFZtdUQxT0hRUUwtMk0ydmw0cWJXeHJJS25vb3NfandMN2tNTjhqZFg4Zw?oc=5"
+        }
+      ]
     }
   ],
   "global": [
@@ -242,15 +242,20 @@
       "title": "官方媒體稱金正恩將訪問中國",
       "summary": [
         "BBC World：官方媒體稱金正恩將訪問中國",
-        "BBC中文：金正恩將訪華，中方首次定性為「國事訪問」",
-        "韓聯社：詳訊：金正恩即將對中國進行國事訪問"
+        "CNBC：根據官方媒體報道，北韓金正恩將應習近平邀請訪問中國",
+        "BBC中文：金正恩將訪華，中方首次定性為「國事訪問」"
       ],
-      "media_count": 4,
+      "media_count": 5,
       "links": [
         {
           "source": "BBC World",
           "title": "官方媒體稱金正恩將訪問中國",
           "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "CNBC",
+          "title": "根據官方媒體報道，北韓金正恩將應習近平邀請訪問中國",
+          "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
         },
         {
           "source": "BBC中文",
@@ -303,33 +308,6 @@
     },
     {
       "rank": 3,
-      "title": "簡訊：朝鮮稱金正恩即將應習近平邀請訪華",
-      "summary": [
-        "韓聯社：簡訊：朝鮮稱金正恩即將應習近平邀請訪華",
-        "CNBC：根據官方媒體報道，北韓金正恩將應習近平邀請訪問中國",
-        "Nikkei Asia：北韓金正恩應習近平邀請「很快」訪華"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "韓聯社",
-          "title": "簡訊：朝鮮稱金正恩即將應習近平邀請訪華",
-          "url": "https://cn.yna.co.kr/view/ACK20261130001400881"
-        },
-        {
-          "source": "CNBC",
-          "title": "根據官方媒體報道，北韓金正恩將應習近平邀請訪問中國",
-          "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "北韓金正恩應習近平邀請「很快」訪華",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbTF6V1JpdzVmbmJpQzdVV082NUx6b3NmdU9WTUVlYmtrd2tnRVdOS3pLS0hsYmctbkpoWjdKWXJOalJCN1lpS21NZkFwV3FRY2dDZ3cwQ05ucDdTMmZyeUhmdHNYVmw1U3J2QTczSHY3XzBSN0oxdkxva1RoYzlJTFdQZUFfbWk3SDBmZWlqaWdNMDk1NzRIdG9YRVJzMXBLS3pGN3kyWmNwSUNqQzRnTFgtcEt6aTFUT3dCTEMyMA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "路易文森特談美中關係新情勢",
       "summary": [
         "Bloomberg Markets：路易文森特談美中關係新情勢",
@@ -350,28 +328,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "韓總統府：與中方就金正恩訪華事宜保持溝通",
-      "summary": [
-        "韓聯社：韓總統府：與中方就金正恩訪華事宜保持溝通",
-        "德國之聲：金正恩將訪中 分析指北韓欲透過習近平傳話川普"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "韓聯社",
-          "title": "韓總統府：與中方就金正恩訪華事宜保持溝通",
-          "url": "https://cn.yna.co.kr/view/ACK20261130001500881"
-        },
-        {
-          "source": "德國之聲",
-          "title": "金正恩將訪中 分析指北韓欲透過習近平傳話川普",
-          "url": "https://www.dw.com/zh/金正恩將訪中-分析指北韓欲透過習近平傳話川普/a-80094188?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "title": "澳洲央行稱澳洲金融體系的操作風險上升",
       "summary": [
         "Bloomberg Tech：澳洲央行稱澳洲金融體系的操作風險上升",
@@ -392,28 +349,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "北韓金正恩「很快」將訪華",
-      "summary": [
-        "Nikkei Asia：北韓金正恩「很快」將訪華",
-        "德國之聲：金正恩又要訪華？韓國情報機構稱密切關注"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "北韓金正恩「很快」將訪華",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORDFvZXRud3lxSUQ4U2lUeWh4N2lmWUFKNnpRQVVyVFJ5OGVoNUhJdjFLTEFZMlE4ZGFqdnJvOVExQjQ0MlpXb0RCS05scm5ZSm9YLUdBN21seE1sUzZxVHp6bVdZUF9VMm1nbmZaVmhrWEpxMHlPNWtmTjY1UExTSWY5VVVPcF9paTV6MWtYcTc5SWZnd1hQZkVNbjJiek5QX3FKNA?oc=5"
-        },
-        {
-          "source": "德國之聲",
-          "title": "金正恩又要訪華？韓國情報機構稱密切關注",
-          "url": "https://www.dw.com/zh/金正恩又要访华？韩国情报机构称密切关注/a-80083800?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "title": "根據《華爾街日報》報道，SpaceX 和特斯拉即將達成全股票合併協議",
       "summary": [
         "Investing.com：根據《華爾街日報》報道，SpaceX 和特斯拉即將達成全股票合併協議",
@@ -434,7 +370,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "日本央行總裁暗示12月升息的可能性很大",
       "summary": [
         "Nikkei Asia：日本央行總裁暗示12月升息的可能性很大",
@@ -455,7 +391,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "菲前總統杜特爾特在國際刑事法院受審，對反人類罪指控表示不認罪",
       "summary": [
         "法廣RFI：菲前總統杜特爾特在國際刑事法院受審，對反人類罪指控表示不認罪",
@@ -472,6 +408,69 @@
           "source": "Nikkei Asia",
           "title": "審判開始時羅德里戈·杜特爾特在國際刑事法院不認罪",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWY1M1dOeHNjNjNDYWwxLVZaTWJwZ3I1WUlJR2FwejZKc2lvcUNFODFJN1JZczdxdlpNVDNQUlJEeG1iOGhJYlJvNVcyWDc0UlI4Q1lUcjNtLV9TaU0wRGgxU3VJaTY3Q25HOTk3MVhTVTk4MjEzOWc3MnZ3T3RHb0phcHBabGxZdkVpald1MEZaWTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "印度第二季經濟成長7.9%，超出預期",
+      "summary": [
+        "CNBC：印度第二季經濟成長7.9%，超出預期",
+        "Nikkei Asia：印度GDP成長7.9%再次超出預期"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "印度第二季經濟成長7.9%，超出預期",
+          "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "印度GDP成長7.9%再次超出預期",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb3E5emRaVE1YMy1Hemk2aUVZdkxzRTRKZ1BseG9JNllhWkVzODZ4OE1uTDR5ZXlROVNJMWtpVmtBbTdCLTVfWlF5VVIzY2s2TEdYQ3FuaFYtOGw2d0VlNHU2Vjk1UXd5aU5KRV82U0tDamtaUG5PaVI2MGU3UTdLV0ZQMG01Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Microchip Technology將資料中心部門拆分為新公司；股價上漲",
+      "summary": [
+        "Investing.com：Microchip Technology將資料中心部門拆分為新公司；股價上漲",
+        "Yahoo Finance：Microchip Technology將分拆上市並集中於資料中心的部門"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "Microchip Technology將資料中心部門拆分為新公司；股價上漲",
+          "url": "https://www.investing.com/news/stock-market-news/microchip-technology-to-spin-off-data-center-unit-into-new-company-shares-rise-93CH-5055284"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Microchip Technology將分拆上市並集中於資料中心的部門",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTHJuNFlQdWZ1WURvQTFGVVVKTzIybHhqbEEwRHkxV3VDWjJGNi0xeEpzbEFnSVo1M3FkVmhCd1NtSUtFSXBUS1pjUTc3Y2tCY0RqSVdiWkxCcEM2YnhyU0J2Y1VJUFVCYWRta0RpS2hwWXpGMGNjYW05a3UwQ3NnVGhIdVFSYThxZG5NYmN2OWo3Yy1Jd0g4LTZUYw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Apple 最新的紅色產品系列包括 HomePod Mini 2、AirPods 和 AirTag",
+      "summary": [
+        "The Verge：Apple 最新的紅色產品系列包括 HomePod Mini 2、AirPods 和 AirTag",
+        "Bloomberg Tech：蘋果首發產品（紅色）HomePod Mini、AirPods Max 和 AirTag"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Verge",
+          "title": "Apple 最新的紅色產品系列包括 HomePod Mini 2、AirPods 和 AirTag",
+          "url": "https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "蘋果首發產品（紅色）HomePod Mini、AirPods Max 和 AirTag",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-debuts-product-red-homepod-mini-airpods-max-and-airtag"
         }
       ]
     }
