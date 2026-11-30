@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 14:56",
+  "updated_at": "2026-11-30 15:26",
   "taiwan": [
     {
       "rank": 1,
@@ -207,27 +207,6 @@
     },
     {
       "rank": 8,
-      "title": "前三星工程師遭中國拘押 南韓國情院否認提議以臺灣情報換取獲釋",
-      "summary": [
-        "自由時報：前三星工程師遭中國拘押 南韓國情院否認提議以臺灣情報換取獲釋",
-        "科技新報：通報技術外流反遭中國逮捕！韓國半導體工程師遭羈押近三年"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "前三星工程師遭中國拘押 南韓國情院否認提議以臺灣情報換取獲釋",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5657850"
-        },
-        {
-          "source": "科技新報",
-          "title": "通報技術外流反遭中國逮捕！韓國半導體工程師遭羈押近三年",
-          "url": "https://finance.technews.tw/2026/11/30/south-korean-semiconductor-engineer-detained-in-china-for-nearly-three-years/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "黃仁勳迎國會拷問、川普力挺 分析師祝議員好運-新聞內容-基金",
       "summary": [
         "MoneyDJ理財網：黃仁勳迎國會拷問、川普力挺 分析師祝議員好運-新聞內容-基金",
@@ -248,23 +227,44 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "伊斯坦堡數千人示威　抗議貧窮、貪腐和當局打壓異己",
+      "rank": 9,
+      "title": "黑豹旗青棒賽連霸 平鎮高中奪第9冠",
       "summary": [
-        "自由時報：伊斯坦堡數千人示威　抗議貧窮、貪腐和當局打壓異己",
-        "經濟日報：伊斯坦堡數千人示威　抗議貧窮、貪腐和當局打壓異己"
+        "自由時報：黑豹旗青棒賽連霸 平鎮高中奪第9冠",
+        "商業周刊：第十四屆中信盃黑豹旗冠軍揭曉！平鎮高中擊敗北科附工奪第九冠，女子組南崁高中二度封后"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "伊斯坦堡數千人示威　抗議貧窮、貪腐和當局打壓異己",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5657851"
+          "title": "黑豹旗青棒賽連霸 平鎮高中奪第9冠",
+          "url": "https://sports.ltn.com.tw/news/paper/1780439"
         },
         {
-          "source": "經濟日報",
-          "title": "伊斯坦堡數千人示威　抗議貧窮、貪腐和當局打壓異己",
-          "url": "https://money.udn.com/money/story/5599/9909813"
+          "source": "商業周刊",
+          "title": "第十四屆中信盃黑豹旗冠軍揭曉！平鎮高中擊敗北科附工奪第九冠，女子組南崁高中二度封后",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ubk9ET1pyalBELUZJb3p3VzMxank1bDJEX2dKM3pVSGNKNkhybHFjN1VpbHVEaHlqdkRzN25iUUlpNEVyR3d0V0NQcnFEbUNXRXdOYnY0N2lGbWpDdU5vd201aUZtUzg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國兩年多來最大宗銀行倒閉案聯合富達銀行遭接管- 國際",
+      "summary": [
+        "工商時報：美國兩年多來最大宗銀行倒閉案聯合富達銀行遭接管- 國際",
+        "科技新報：美國 2 年多來最大宗銀行倒閉案，聯合富達銀行遭接管"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "美國兩年多來最大宗銀行倒閉案聯合富達銀行遭接管- 國際",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUYWNnLVdFVTY5TmtFRDNTcUNYTnIxbWF6dGNVM3RiTWRxMWFJTlJ5R3N2OXhwRzdoelJxMFpZSWthTXhoa0RtUmdqUmF1N01FZUQ5VkdjNExEbVNOclVR?oc=5"
+        },
+        {
+          "source": "科技新報",
+          "title": "美國 2 年多來最大宗銀行倒閉案，聯合富達銀行遭接管",
+          "url": "https://finance.technews.tw/2026/11/30/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024/"
         }
       ]
     }
@@ -461,6 +461,21 @@
     },
     {
       "rank": 9,
+      "title": "2026 年網路星期一最佳科技與 PC 硬體交易直播",
+      "summary": [
+        "Tom's Hardware：2026 年網路星期一最佳科技與 PC 硬體交易直播"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Tom's Hardware",
+          "title": "2026 年網路星期一最佳科技與 PC 硬體交易直播",
+          "url": "https://www.tomshardware.com/live/news/cyber-monday-tech-deals-2026"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "英國國防部簽署 5 億英鎊 Bridgepoint 協議以擴大國防公司規模",
       "summary": [
         "Investing.com：英國國防部簽署 5 億英鎊 Bridgepoint 協議以擴大國防公司規模"
@@ -471,21 +486,6 @@
           "source": "Investing.com",
           "title": "英國國防部簽署 5 億英鎊 Bridgepoint 協議以擴大國防公司規模",
           "url": "https://www.investing.com/news/stock-market-news/uk-mod-signs-500-mln-bridgepoint-deal-to-scale-defence-firms--report-93CH-5054944"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "哈塞特：若證實中國取得美國先進晶片　特朗普政府將收緊出口管制",
-      "summary": [
-        "法廣RFI：哈塞特：若證實中國取得美國先進晶片　特朗普政府將收緊出口管制"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "哈塞特：若證實中國取得美國先進晶片　特朗普政府將收緊出口管制",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261129-%E5%93%88%E5%A1%9E%E7%89%B9-%E8%8B%A5%E8%AD%89%E5%AF%A6%E4%B8%AD%E5%9C%8B%E5%8F%96%E5%BE%97%E7%BE%8E%E5%9C%8B%E5%85%88%E9%80%B2%E8%8A%AF%E7%89%87-%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E5%B0%87%E6%94%B6%E7%B7%8A%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6"
         }
       ]
     }
