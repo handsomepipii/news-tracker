@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 09:25",
+  "updated_at": "2026-11-30 09:55",
   "taiwan": [
     {
       "rank": 1,
@@ -40,6 +40,38 @@
     },
     {
       "rank": 2,
+      "title": "川普經濟顧問：若先進AI晶片真流入中國 將加強出口管制",
+      "summary": [
+        "經濟日報：川普經濟顧問：若先進AI晶片真流入中國 將加強出口管制",
+        "ETtoday：先進AI晶片疑流入中國！　白宮：若屬實將收緊出口管制",
+        "自由時報：哈塞特：若先進晶片落入中國手中 華府將收緊出口管制"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普經濟顧問：若先進AI晶片真流入中國 將加強出口管制",
+          "url": "https://money.udn.com/money/story/5599/9909779"
+        },
+        {
+          "source": "ETtoday",
+          "title": "先進AI晶片疑流入中國！　白宮：若屬實將收緊出口管制",
+          "url": "https://www.ettoday.net/news/20261130/3280664.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "哈塞特：若先進晶片落入中國手中 華府將收緊出口管制",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5657891"
+        },
+        {
+          "source": "科技新報",
+          "title": "白宮國家經濟會議主席：若證實最先進晶片流入中國，美將收緊管制",
+          "url": "https://technews.tw/2026/11/30/us-to-tighten-controls-if-chips-reached-china/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "高雄二監2受刑人「爬牆脫逃」！警方緊急圍捕",
       "summary": [
         "ETtoday：高雄二監2受刑人「爬牆脫逃」！警方緊急圍捕",
@@ -71,7 +103,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "華郵：黃仁勳聘菁英律師團隊　備戰國會聽證",
       "summary": [
         "自由時報：華郵：黃仁勳聘菁英律師團隊　備戰國會聽證",
@@ -103,34 +135,34 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "川普經濟顧問：若先進AI晶片真流入中國 將加強出口管制",
+      "rank": 5,
+      "title": "馬斯克：Google有興趣向SpaceX租用更多算力",
       "summary": [
-        "經濟日報：川普經濟顧問：若先進AI晶片真流入中國 將加強出口管制",
-        "ETtoday：先進AI晶片疑流入中國！　白宮：若屬實將收緊出口管制",
-        "自由時報：哈塞特：若先進晶片落入中國手中 華府將收緊出口管制"
+        "經濟日報：馬斯克：Google有興趣向SpaceX租用更多算力",
+        "工商時報：馬斯克證實谷歌加碼租用SpaceX算力- 國際",
+        "科技新報：馬斯克：Google 有興趣向 SpaceX 租用更多算力"
       ],
       "media_count": 3,
       "links": [
         {
           "source": "經濟日報",
-          "title": "川普經濟顧問：若先進AI晶片真流入中國 將加強出口管制",
-          "url": "https://money.udn.com/money/story/5599/9909779"
+          "title": "馬斯克：Google有興趣向SpaceX租用更多算力",
+          "url": "https://money.udn.com/money/story/123398/9909732"
         },
         {
-          "source": "ETtoday",
-          "title": "先進AI晶片疑流入中國！　白宮：若屬實將收緊出口管制",
-          "url": "https://www.ettoday.net/news/20261130/3280664.htm"
+          "source": "工商時報",
+          "title": "馬斯克證實谷歌加碼租用SpaceX算力- 國際",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RbURhVVpITkFqemRQU2xGZFVRR2lRbUhvTFh1Y0FPSnhncW5sRHowMW4weUU4WkQyck5RZUluanVlUnlISTd5S1psWVhPeU1KN181WDJQX01oNk4xZzRn?oc=5"
         },
         {
-          "source": "自由時報",
-          "title": "哈塞特：若先進晶片落入中國手中 華府將收緊出口管制",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5657891"
+          "source": "科技新報",
+          "title": "馬斯克：Google 有興趣向 SpaceX 租用更多算力",
+          "url": "https://technews.tw/2026/11/30/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex/"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "西班牙大選投票結束　極右派有望約50年來首度入閣",
       "summary": [
         "自由時報：西班牙大選投票結束　極右派有望約50年來首度入閣",
@@ -157,7 +189,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "國際穩定部隊先遣隊進駐加薩　以色列內閣批准",
       "summary": [
         "自由時報：國際穩定部隊先遣隊進駐加薩　以色列內閣批准",
@@ -184,7 +216,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "前三星工程師遭中國拘押 南韓國情院否認提議以臺灣情報換取獲釋",
       "summary": [
         "自由時報：前三星工程師遭中國拘押 南韓國情院否認提議以臺灣情報換取獲釋",
@@ -205,7 +237,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "黃仁勳迎國會拷問、川普力挺 分析師祝議員好運-新聞內容-基金",
       "summary": [
         "MoneyDJ理財網：黃仁勳迎國會拷問、川普力挺 分析師祝議員好運-新聞內容-基金",
@@ -222,27 +254,6 @@
           "source": "科技新報",
           "title": "黃仁勳迎國會拷問、川普力挺  分析師祝議員好運",
           "url": "https://technews.tw/2026/11/30/jensen-huang-congressional-grilling-trump-support-analysts-wish-lawmakers-luck/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "降低對中國依賴！歐盟擬收緊電池廢料出口管制",
-      "summary": [
-        "自由時報：降低對中國依賴！歐盟擬收緊電池廢料出口管制",
-        "科技新報：防關鍵原料流向中國，傳歐盟擬收緊電池廢料出口"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "降低對中國依賴！歐盟擬收緊電池廢料出口管制",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5657779"
-        },
-        {
-          "source": "科技新報",
-          "title": "防關鍵原料流向中國，傳歐盟擬收緊電池廢料出口",
-          "url": "https://technews.tw/2026/11/30/eu-tightens-battery-waste-exports-prevent-critical-raw-materials-china/"
         }
       ]
     },
@@ -371,6 +382,27 @@
     },
     {
       "rank": 5,
+      "title": "黃仁勳的 Nvidia 復出之旅將他帶到了充滿敵意的國會",
+      "summary": [
+        "Bloomberg Tech：黃仁勳的 Nvidia 復出之旅將他帶到了充滿敵意的國會",
+        "Yahoo Finance：黃仁勳的 Nvidia 復出之旅將他帶到了充滿敵意的國會"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "黃仁勳的 Nvidia 復出之旅將他帶到了充滿敵意的國會",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "黃仁勳的 Nvidia 復出之旅將他帶到了充滿敵意的國會",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeEhoak9pa09ucWVQUUQ1c2h2WDItM1VfVFNVaG1DeXEyVEJJcm9wQkVveVRUVzJlTXM1RE4tbHZJSEVkSDE3R0ZaMl90M2hVYmVReERRSnU4SUpEVF9NNUpzUDRNSGxrYTF0UzlOTEFxay03NjE2WXVsak1ZV1VkanlQX0F1NHRXaldNLURUYUZnWDUzSmU1c1BsR0g?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "川普支援的加密代幣再次下跌",
       "summary": [
         "TechCrunch：川普支援的加密代幣再次下跌",
@@ -391,7 +423,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "西班牙大選右翼政黨民調領先",
       "summary": [
         "Financial Times：西班牙大選右翼政黨民調領先",
@@ -412,7 +444,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Microchip Technology將分拆上市並集中於資料中心的部門",
       "summary": [
         "Bloomberg Markets：Microchip Technology將分拆上市並集中於資料中心的部門",
@@ -433,7 +465,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "2026 年網路星期一最佳遊戲顯示器優惠",
       "summary": [
         "Tom's Hardware：2026 年網路星期一最佳遊戲顯示器優惠"
@@ -448,7 +480,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "蘋果黑色星期五特惠(2026)：AirPods、iPad、MacBook等",
       "summary": [
         "Wired：蘋果黑色星期五特惠(2026)：AirPods、iPad、MacBook等"
@@ -459,21 +491,6 @@
           "source": "Wired",
           "title": "蘋果黑色星期五特惠(2026)：AirPods、iPad、MacBook等",
           "url": "https://www.wired.com/story/black-friday-apple-deals-11-27-2026/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "感謝這個 15 歲的自閉症男孩，政府的 Send 計劃現在將受到應有的審查 |約翰哈里斯",
-      "summary": [
-        "The Guardian：感謝這個 15 歲的自閉症男孩，政府的 Send 計劃現在將受到應有的審查 |約翰哈里斯"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "感謝這個 15 歲的自閉症男孩，政府的 Send 計劃現在將受到應有的審查 |約翰哈里斯",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTU9NR0hzNG9VdFRuTWZxSm9nbWs5eW9PWm5IMkEycGNPaFd0aUFIcVV5OFN2Zl9nSURBbWE3RnlYNi1vNDRXRTdfalVkNkJaSGk2MWZ2WkN4NTVvckZHdUI5OGdIZzNEOWVoWFZBaW5COXNzaW05MlFFMXpZRVFOemZidXNXRnIxLXNDT3pIMzMyTF91RkpCN0JiSzN4QjhKX1k1amRPSGVfOWh5bjRVTk1nVXJVUVBRbHBicWhPRDA0bjlp?oc=5"
         }
       ]
     }
