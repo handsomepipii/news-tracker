@@ -118,7 +118,7 @@ INTL_FEEDS = {
     "Bloomberg Tech": "https://feeds.bloomberg.com/technology/news.rss",
     "WSJ Markets": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
     "CNBC": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
-    "MarketWatch": "https://feeds.marketwatch.com/marketwatch/topstories",
+    "MarketWatch": "https://news.google.com/rss/search?q=site:marketwatch.com+when:1d&hl=en-US&gl=US&ceid=US:en",
     "Yahoo Finance": "https://news.google.com/rss/search?q=site:finance.yahoo.com+when:1d&hl=en-US&gl=US&ceid=US:en",
     "Investing.com": "https://www.investing.com/rss/news_25.rss",
     "Nikkei Asia": "https://news.google.com/rss/search?q=site:asia.nikkei.com+when:1d&hl=en-US&gl=US&ceid=US:en",
