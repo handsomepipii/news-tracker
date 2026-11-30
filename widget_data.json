@@ -1,40 +1,8 @@
 {
-  "updated_at": "2026-11-30 12:26",
+  "updated_at": "2026-11-30 12:55",
   "taiwan": [
     {
       "rank": 1,
-      "title": "川普經濟顧問：若先進AI晶片真流入中國 將加強出口管制",
-      "summary": [
-        "經濟日報：川普經濟顧問：若先進AI晶片真流入中國 將加強出口管制",
-        "ETtoday：先進AI晶片疑流入中國！　白宮：若屬實將收緊出口管制",
-        "自由時報：哈塞特：若先進晶片落入中國手中 華府將收緊出口管制"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "川普經濟顧問：若先進AI晶片真流入中國 將加強出口管制",
-          "url": "https://money.udn.com/money/story/5599/9909779"
-        },
-        {
-          "source": "ETtoday",
-          "title": "先進AI晶片疑流入中國！　白宮：若屬實將收緊出口管制",
-          "url": "https://www.ettoday.net/news/20261130/3280664.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "哈塞特：若先進晶片落入中國手中 華府將收緊出口管制",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5657891"
-        },
-        {
-          "source": "科技新報",
-          "title": "白宮國家經濟會議主席：若證實最先進晶片流入中國，美將收緊管制",
-          "url": "https://technews.tw/2026/11/30/us-to-tighten-controls-if-chips-reached-china/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "華郵：黃仁勳聘菁英律師團隊　備戰國會聽證",
       "summary": [
         "自由時報：華郵：黃仁勳聘菁英律師團隊　備戰國會聽證",
@@ -66,34 +34,39 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "高雄燕巢二監驚傳受刑人脫逃 2人攀牆落跑 警方連夜圍捕",
+      "rank": 2,
+      "title": "先進AI晶片疑流入中國！　白宮：若屬實將收緊出口管制",
       "summary": [
-        "自由時報：高雄燕巢二監驚傳受刑人脫逃 2人攀牆落跑 警方連夜圍捕",
-        "中時新聞：快訊》高雄二監驚傳越獄！2名受刑人疑「爬牆脫逃」 警力全面追緝- 社會",
-        "TVBS新聞：高雄燕巢監獄2受刑人脫逃！毒販爬牆越獄 躲2小時遭逮"
+        "ETtoday：先進AI晶片疑流入中國！　白宮：若屬實將收緊出口管制",
+        "自由時報：哈塞特：若先進晶片落入中國手中 華府將收緊出口管制",
+        "科技新報：白宮國家經濟會議主席：若證實最先進晶片流入中國，美將收緊管制"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
+          "source": "ETtoday",
+          "title": "先進AI晶片疑流入中國！　白宮：若屬實將收緊出口管制",
+          "url": "https://www.ettoday.net/news/20261130/3280664.htm"
+        },
+        {
           "source": "自由時報",
-          "title": "高雄燕巢二監驚傳受刑人脫逃 2人攀牆落跑 警方連夜圍捕",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5657835"
+          "title": "哈塞特：若先進晶片落入中國手中 華府將收緊出口管制",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5657891"
         },
         {
-          "source": "中時新聞",
-          "title": "快訊》高雄二監驚傳越獄！2名受刑人疑「爬牆脫逃」 警力全面追緝- 社會",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IaThrWWI5WHFYaC1aaWlrNzdZdVJXQS1YY1hWYTM0ZzBtV2E4ekg4bk5GV2ZiYmRabVVhcXRNWEpmbGM3TTJHYzlmOUExQTBaYjY4bjhSaXQxWDBOZnpLa3FRc2NEV2JZVUc3b3dB?oc=5"
+          "source": "科技新報",
+          "title": "白宮國家經濟會議主席：若證實最先進晶片流入中國，美將收緊管制",
+          "url": "https://technews.tw/2026/11/30/us-to-tighten-controls-if-chips-reached-china/"
         },
         {
-          "source": "TVBS新聞",
-          "title": "高雄燕巢監獄2受刑人脫逃！毒販爬牆越獄 躲2小時遭逮",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FbEVDMUNwcjA5ZXVPdGlrWEpCZFZrTUgyTGlwc2xaZzd0SHdybzgzT3p5SS1iZC03Uk92UDRvd1VDNl91blRMM3hneVhXZ3c?oc=5"
+          "source": "經濟日報",
+          "title": "哈塞特稱若部分最先進晶片確實流入中國 美國將收緊出口管制",
+          "url": "https://money.udn.com/money/story/5599/9909927"
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "西班牙大選投票結束　極右派有望約50年來首度入閣",
       "summary": [
         "自由時報：西班牙大選投票結束　極右派有望約50年來首度入閣",
@@ -120,7 +93,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "國際穩定部隊先遣隊進駐加薩　以色列內閣批准",
       "summary": [
         "自由時報：國際穩定部隊先遣隊進駐加薩　以色列內閣批准",
@@ -147,7 +120,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "輝達GTC華府大會12/1登場黃仁勳將赴國會行程撞期- 日報",
       "summary": [
         "工商時報：輝達GTC華府大會12/1登場黃仁勳將赴國會行程撞期- 日報",
@@ -174,7 +147,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "前三星工程師遭中國拘押 南韓國情院否認提議以臺灣情報換取獲釋",
       "summary": [
         "自由時報：前三星工程師遭中國拘押 南韓國情院否認提議以臺灣情報換取獲釋",
@@ -195,7 +168,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "黃仁勳迎國會拷問、川普力挺 分析師祝議員好運-新聞內容-基金",
       "summary": [
         "MoneyDJ理財網：黃仁勳迎國會拷問、川普力挺 分析師祝議員好運-新聞內容-基金",
@@ -216,7 +189,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "金融三業獲利十月踩剎車前十月賺1.34兆元仍重新整理高- 金融",
       "summary": [
         "工商時報：金融三業獲利十月踩剎車前十月賺1.34兆元仍重新整理高- 金融",
@@ -237,7 +210,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "龐皮歐促川普正式承認臺灣 嗆中國「感情受創就去看心理治療師」！",
       "summary": [
         "自由時報：龐皮歐促川普正式承認臺灣 嗆中國「感情受創就去看心理治療師」！",
@@ -254,6 +227,27 @@
           "source": "ETtoday",
           "title": "蓬佩奧促川普正式承認臺灣　嗆北京「玻璃心碎」就去看心理醫師",
           "url": "https://www.ettoday.net/news/20261130/3280681.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "伊斯坦堡數千人示威　抗議貧窮、貪腐和當局打壓異己",
+      "summary": [
+        "自由時報：伊斯坦堡數千人示威　抗議貧窮、貪腐和當局打壓異己",
+        "經濟日報：伊斯坦堡數千人示威　抗議貧窮、貪腐和當局打壓異己"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "伊斯坦堡數千人示威　抗議貧窮、貪腐和當局打壓異己",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5657851"
+        },
+        {
+          "source": "經濟日報",
+          "title": "伊斯坦堡數千人示威　抗議貧窮、貪腐和當局打壓異己",
+          "url": "https://money.udn.com/money/story/5599/9909813"
         }
       ]
     }
@@ -450,31 +444,31 @@
     },
     {
       "rank": 9,
-      "title": "Shokz OpenRun Pro 2 在網路週一之前折扣近 60 美元",
+      "title": "多家媒體報道，今永翔太同意與流浪者隊簽訂三年合約",
       "summary": [
-        "The Verge：Shokz OpenRun Pro 2 在網路週一之前折扣近 60 美元"
+        "NHK新聞：多家媒體報道，今永翔太同意與流浪者隊簽訂三年合約"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Verge",
-          "title": "Shokz OpenRun Pro 2 在網路週一之前折扣近 60 美元",
-          "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale"
+          "source": "NHK新聞",
+          "title": "多家媒體報道，今永翔太同意與流浪者隊簽訂三年合約",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261130de83395"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "據報道伊朗在與美國的戰爭中使用了星鏈",
+      "title": "馬背抗議、西班牙民意調查和瑜伽：週末照片",
       "summary": [
-        "The Verge：據報道伊朗在與美國的戰爭中使用了星鏈"
+        "The Guardian：馬背抗議、西班牙民意調查和瑜伽：週末照片"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Verge",
-          "title": "據報道伊朗在與美國的戰爭中使用了星鏈",
-          "url": "https://www.theverge.com/science/1045688/iran-starlink-war"
+          "source": "The Guardian",
+          "title": "馬背抗議、西班牙民意調查和瑜伽：週末照片",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjI3NEZhMGhtM2JSakJKV3JidTAyU1pWX3NQc3Qyd2NyaGdSZWx1c0FUcF9TOXYtRlAxc0JNTF9ua3Vlc3VScFJVU3JSQzg0UW5zT2tGaTFnVzVzbXA3OWhDT0pTSDJBQ2xiSXpfVGFtTGo5c1Z6eWp4aDZhX2FRUk5LLUR1djVQMXJuZnM2cXlvalc5eTZWODJNOERER3NNWWdNMmFEcFB5UXN0XzRjdi1CdURvTm8?oc=5"
         }
       ]
     }
