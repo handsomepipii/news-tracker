@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-02 07:29",
+  "updated_at": "2026-12-02 07:58",
   "taiwan": [
     {
       "rank": 1,
+      "title": "擊敗黨內左派挑戰　舒默連任美參院民主黨領袖",
+      "summary": [
+        "自由時報：擊敗黨內左派挑戰　舒默連任美參院民主黨領袖",
+        "經濟日報：擊敗黨內左派挑戰　舒默連任美參院民主黨領袖",
+        "ETtoday：舒默擊退黨內左派挑戰成功連任　將率參院民主黨抗衡川普"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "擊敗黨內左派挑戰　舒默連任美參院民主黨領袖",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5660074"
+        },
+        {
+          "source": "經濟日報",
+          "title": "擊敗黨內左派挑戰　舒默連任美參院民主黨領袖",
+          "url": "https://money.udn.com/money/story/5599/9914365"
+        },
+        {
+          "source": "ETtoday",
+          "title": "舒默擊退黨內左派挑戰成功連任　將率參院民主黨抗衡川普",
+          "url": "https://www.ettoday.net/news/20261202/3281830.htm"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "黃仁勳宣告稱不認為黃樂是中國間諜　川普：聽起來很真實",
       "summary": [
         "自由時報：黃仁勳宣告稱不認為黃樂是中國間諜　川普：聽起來很真實",
@@ -29,7 +56,34 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "股神巴菲特辭世 享耆壽96歲",
+      "summary": [
+        "經濟日報：股神巴菲特辭世 享耆壽96歲",
+        "自由時報：「股神」巴菲特辭世 享耆壽96歲",
+        "ETtoday：快訊／股神巴菲特逝世　享耆壽96歲"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "股神巴菲特辭世 享耆壽96歲",
+          "url": "https://money.udn.com/money/story/5599/9914477"
+        },
+        {
+          "source": "自由時報",
+          "title": "「股神」巴菲特辭世 享耆壽96歲",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5660109"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／股神巴菲特逝世　享耆壽96歲",
+          "url": "https://www.ettoday.net/news/20261202/3281842.htm"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "臺普威董事會決議投資澳洲商BILLION AU HOLDING，上限600萬澳幣",
       "summary": [
         "公開資訊觀測站重訊：臺普威董事會決議投資澳洲商BILLION AU HOLDING，上限600萬澳幣",
@@ -46,48 +100,6 @@
           "source": "MoneyDJ理財網",
           "title": "臺普威董事會決議投資澳洲商BILLION AU HOLDING，上限600萬澳幣- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR0tpLUU4X1JwNEhhWTB2UjJKT3NCU3l0eFlheko4YmwtS0otMlk3UGFWTWswazB1NHhJOFc0UllEN2loTnJXM0xEZzQyQTRNcjhOT2NucUdYc0JMYmh0ZWswcE9LX212NjFJdE1VU1pJYTJZWGN1bmpMODVsX0lERlZWX2R1V2NnSkJmSWVzZ2dEUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "擊敗黨內左派挑戰　舒默連任美參院民主黨領袖",
-      "summary": [
-        "自由時報：擊敗黨內左派挑戰　舒默連任美參院民主黨領袖",
-        "經濟日報：擊敗黨內左派挑戰　舒默連任美參院民主黨領袖"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "擊敗黨內左派挑戰　舒默連任美參院民主黨領袖",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5660074"
-        },
-        {
-          "source": "經濟日報",
-          "title": "擊敗黨內左派挑戰　舒默連任美參院民主黨領袖",
-          "url": "https://money.udn.com/money/story/5599/9914365"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "新北警爆派出所長涉性侵 檢方諭知30萬交保",
-      "summary": [
-        "自由時報：新北警爆派出所長涉性侵 檢方諭知30萬交保",
-        "ETtoday：快訊／新北派出所所長涉性侵女記者！檢方複訊後諭知30萬交保"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "新北警爆派出所長涉性侵 檢方諭知30萬交保",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5659902"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／新北派出所所長涉性侵女記者！檢方複訊後諭知30萬交保",
-          "url": "https://www.ettoday.net/news/20261201/3281716.htm"
         }
       ]
     },
@@ -221,6 +233,43 @@
   "global": [
     {
       "rank": 1,
+      "title": "一代又一代投資者的「先知」沃倫·巴菲特去世，享年 96 歲",
+      "summary": [
+        "Bloomberg Markets：一代又一代投資者的「先知」沃倫·巴菲特去世，享年 96 歲",
+        "WSJ Markets：「奧馬哈先知」華倫‧巴菲特去世，享年 96 歲",
+        "CNBC：億萬富翁投資聖人巴菲特去世，享年 96 歲"
+      ],
+      "media_count": 5,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "一代又一代投資者的「先知」沃倫·巴菲特去世，享年 96 歲",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
+        },
+        {
+          "source": "WSJ Markets",
+          "title": "「奧馬哈先知」華倫‧巴菲特去世，享年 96 歲",
+          "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main"
+        },
+        {
+          "source": "CNBC",
+          "title": "億萬富翁投資聖人巴菲特去世，享年 96 歲",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "「投資之神」華倫‧巴菲特去世，享年96歲",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84773"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "傳奇投資家巴菲特去世，享年 96 歲",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZGl6dlJZSnMxaWdsMmlWY0pCRGpGY3N1R245NFVMdml0UUJGUFBWSXplS3hGVnZmMklVMV8xeTNvU1p0b1NUMk9qZzhrRVJ5TDcybE50OTlKeXdweHVNc3U2M3Bmay1KRmpEMHhwd19hdjVpV3lOVk5rMkJUaDZKdS1fRTl2R3ZqcVlUbDBzaFIwQlhHNGVLYl9pbE84NEd5V2RubnktS1Y?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "黃說他沒有向中國間諜嫌疑人提供敏感訊息",
       "summary": [
         "Financial Times：黃說他沒有向中國間諜嫌疑人提供敏感訊息",
@@ -257,7 +306,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "北韓金正恩在中國與習近平舉行會談",
       "summary": [
         "Financial Times：北韓金正恩在中國與習近平舉行會談",
@@ -289,7 +338,34 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "強烈風暴威脅南加州“嚴重洪水”",
+      "summary": [
+        "The Guardian：強烈風暴威脅南加州“嚴重洪水”",
+        "Bloomberg Markets：厄爾尼諾現象引發的大規模洛杉磯風暴威脅致命的洪水",
+        "Washington Post：降雨襲擊南加州，洪水風險仍高"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "強烈風暴威脅南加州“嚴重洪水”",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1dUQXR6T25XbFhoMnNsNW1ITGRvT1VoaHFLWnVxeEQ2MW9COXhGalllcVcwYlpLbjJ1V1lOTUxyY3FIX0FYRDc0UHVrNEc2QTBaSEF3R1l5T01mMjVFMDZ2Q3BFOS1abjhMbko0Nk5jQzlqbFlta1lmU3ZJMTV4VTVVWmVOZ1E4Y0xxamwtOF8?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "厄爾尼諾現象引發的大規模洛杉磯風暴威脅致命的洪水",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/massive-la-storm-fueled-by-el-nino-risks-deadly-floods-video"
+        },
+        {
+          "source": "Washington Post",
+          "title": "降雨襲擊南加州，洪水風險仍高",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FxWE5sUGp5Z2w4Z2w2ajNkN2s4YW43aEhQX1BWcHZsZFBGd09pNlpuXzlHbXVKRUNwbVNIQWlQd2xyckxUNk5IUExseWVTY0Z1dVJXd1lvRU5HY0g0WUhXbFJlZDQ0TnhoTzRXSDdZTXJ4aC05UU9oeDZERjZEelhmbHRVVnNNZkxiTHFaYjAzeDN1TEFsOG9ybUFMRDBvLVEwZmdXYUxPZFUtdmlCcVhVcw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "福特將終止在德國的汽車生產 收取高達 22 億美元的費用",
       "summary": [
         "CNBC：福特將終止在德國的汽車生產 收取高達 22 億美元的費用",
@@ -316,7 +392,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
       "summary": [
         "Financial Times：聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
@@ -343,7 +419,34 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
+      "title": "Nvidia 的 Jensen Huang 表示他不相信 Alice Huang 是中國間諜",
+      "summary": [
+        "CNBC：Nvidia 的 Jensen Huang 表示他不相信 Alice Huang 是中國間諜",
+        "Bloomberg Tech：Nvidia 黃告訴立法者他沒有與 Alice Huang 分享敏感訊息",
+        "Nikkei Asia：Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "Nvidia 的 Jensen Huang 表示他不相信 Alice Huang 是中國間諜",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "Nvidia 黃告訴立法者他沒有與 Alice Huang 分享敏感訊息",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMXV5YjJkcEN4bmMxNms5WGVsOVBGM0xYQTk3eGoxeTY3TXl3MUdLMlJsTVZ4eFdWdE9taE5sN1VuV0h5QkwwbUdtc1liQk1FOTcxUFAxSDdvcWUzeWUxTFNWOW9nVU5NODFadGNHZjQyc054aG9RYnhQMEphbFYwZmFZRzdhNG5aT2VHZjJtaUxFQzg4V01UOFJVMDA2TWoxdm5ZTXJfUS1QNFpTbWo0dnpVcmRSR191enBpT0oyM1pPdzZU?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "加州起訴伯克希爾涉嫌天然氣操縱計劃",
       "summary": [
         "Bloomberg Markets：加州起訴伯克希爾涉嫌天然氣操縱計劃",
@@ -364,7 +467,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "資訊顯示，2026 年 OpenAI 的現金消耗將達到 450 億美元",
       "summary": [
         "Bloomberg Tech：資訊顯示，2026 年 OpenAI 的現金消耗將達到 450 億美元",
@@ -385,7 +488,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "中國延長對49國單方面免籤政策至2028年底",
       "summary": [
         "德國之聲：中國延長對49國單方面免籤政策至2028年底",
@@ -402,69 +505,6 @@
           "source": "Nikkei Asia",
           "title": "中國將49個國家免簽入境政策延長至2028年",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcWk2Nm5sUVFtT0hidHJYRmpWOVZHeXRoZVcwMktvR1UtVEdzOHB0ZXpKNzNKZGFTSDJxXzJhU002QmtwbXczYVJMQlBIanNTWTdEMXV6RGxuQTlIQVFZNEtmazZMRzF4X2luT2dtdVhORnJ0ams4N2U4Qm1XN1F0V0xYY1d1MGY2LUVWMkdzaTM0MEtqbFNWbFpBdTVON3R1Q1NJMFJJOVNhVGhsYVdfMkJHR1dEd2hZY0tCbl9B?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "強烈風暴威脅南加州“嚴重洪水”",
-      "summary": [
-        "The Guardian：強烈風暴威脅南加州“嚴重洪水”",
-        "Bloomberg Markets：厄爾尼諾現象引發的大規模洛杉磯風暴威脅致命的洪水"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "強烈風暴威脅南加州“嚴重洪水”",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1dUQXR6T25XbFhoMnNsNW1ITGRvT1VoaHFLWnVxeEQ2MW9COXhGalllcVcwYlpLbjJ1V1lOTUxyY3FIX0FYRDc0UHVrNEc2QTBaSEF3R1l5T01mMjVFMDZ2Q3BFOS1abjhMbko0Nk5jQzlqbFlta1lmU3ZJMTV4VTVVWmVOZ1E4Y0xxamwtOF8?oc=5"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "厄爾尼諾現象引發的大規模洛杉磯風暴威脅致命的洪水",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-01/massive-la-storm-fueled-by-el-nino-risks-deadly-floods-video"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "印尼主權財富基金投資老闆突然辭職",
-      "summary": [
-        "Financial Times：印尼主權財富基金投資老闆突然辭職",
-        "Nikkei Asia：印尼主權基金資訊長因利潤前景疲弱而辭職"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "印尼主權財富基金投資老闆突然辭職",
-          "url": "https://www.ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "印尼主權基金資訊長因利潤前景疲弱而辭職",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUk9hLVVpNTV4U1dxQmxnYUhFRmFWY2p4bFpFS3VLV1VhM0M5MmVGTkJ6d2pGTnBtOGdVQThhZk82ZG56VnBseHcycWt3VE5rZzRvcC1PaXFiLVpkdFRlUEZjNHU4b3FpOFFEZm1adlJRVUprdk9hNUd4ZnBVRElFUVB5SEMtYmJKM2dDYWFsRjBlQ0VmbU1wcThHZDBJekc5dzRQT0pHRnA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "德國據稱將推遲 120 億歐元的 Uniper IPO 以允許股權競標",
-      "summary": [
-        "Bloomberg Markets：德國據稱將推遲 120 億歐元的 Uniper IPO 以允許股權競標",
-        "Investing.com：德國將 12B 歐元的 Uniper IPO 推遲至 4 月，以允許最終股權投標"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "德國據稱將推遲 120 億歐元的 Uniper IPO 以允許股權競標",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/germany-said-to-delay-12-billion-uniper-ipo-to-allow-stake-bids"
-        },
-        {
-          "source": "Investing.com",
-          "title": "德國將 12B 歐元的 Uniper IPO 推遲至 4 月，以允許最終股權投標",
-          "url": "https://www.investing.com/news/stock-market-news/germany-delays-12b-uniper-ipo-to-april-to-allow-final-stake-bids--bloomberg-5058807"
         }
       ]
     }
