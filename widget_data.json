@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 09:56",
+  "updated_at": "2026-12-01 10:26",
   "taiwan": [
     {
       "rank": 1,
@@ -83,27 +83,6 @@
     },
     {
       "rank": 4,
-      "title": "美股AI類IPO巨浪超越庫藏股吸收量　恐預告跌勢",
-      "summary": [
-        "經濟日報：美股AI類IPO巨浪超越庫藏股吸收量　恐預告跌勢",
-        "科技新報：美股 AI 類 IPO 巨浪超越庫藏股吸收量，恐預告跌勢"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美股AI類IPO巨浪超越庫藏股吸收量　恐預告跌勢",
-          "url": "https://money.udn.com/money/story/123398/9911711"
-        },
-        {
-          "source": "科技新報",
-          "title": "美股 AI 類 IPO 巨浪超越庫藏股吸收量，恐預告跌勢",
-          "url": "https://finance.technews.tw/2026/12/01/giant-ai-stock-listings-undercut-key-source-of-support-for-us-stocks/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "王顯瑜遭爆私密影像後發聲！揭選前隱忍原因 駁毒品、政商傳聞",
       "summary": [
         "自由時報：王顯瑜遭爆私密影像後發聲！揭選前隱忍原因 駁毒品、政商傳聞",
@@ -120,6 +99,27 @@
           "source": "ETtoday",
           "title": "王顯瑜捲私密影片風波！沉默多日首發聲　否認政商關係、用藥傳聞",
           "url": "https://star.ettoday.net/news/3281177"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "11/30 今彩539頭獎800萬落新北！威力頭彩摃龜",
+      "summary": [
+        "自由時報：11/30 今彩539頭獎800萬落新北！威力頭彩摃龜",
+        "ETtoday：閃兵9藝人認罪一審獲緩刑！新北檢確定不上訴　免囚定讞日曝"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "11/30 今彩539頭獎800萬落新北！威力頭彩摃龜",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5658841"
+        },
+        {
+          "source": "ETtoday",
+          "title": "閃兵9藝人認罪一審獲緩刑！新北檢確定不上訴　免囚定讞日曝",
+          "url": "https://www.ettoday.net/news/20261201/3281302.htm"
         }
       ]
     },
@@ -264,22 +264,28 @@
     },
     {
       "rank": 2,
-      "title": "2026 年網路星期一最佳遊戲 PC 優惠",
+      "title": "美國警告：中國加強監管 美企在華經營風險上升",
       "summary": [
-        "Tom's Hardware：2026 年網路星期一最佳遊戲 PC 優惠",
-        "Wired：我發現的最佳網路星期一遊戲優惠（2026）"
+        "法廣RFI：美國警告：中國加強監管 美企在華經營風險上升",
+        "CNBC：美國警告中國新規定給企業帶來“更大風險”",
+        "NHK新聞：美國川普政府警告中國商業風險增加"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "Tom's Hardware",
-          "title": "2026 年網路星期一最佳遊戲 PC 優惠",
-          "url": "https://www.tomshardware.com/desktops/gaming-pcs/best-cyber-monday-gaming-pc-deals-2026-prebuilts"
+          "source": "法廣RFI",
+          "title": "美國警告：中國加強監管 美企在華經營風險上升",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261130-%E7%BE%8E%E5%9C%8B%E8%AD%A6%E5%91%8A-%E4%B8%AD%E5%9C%8B%E5%8A%A0%E5%BC%B7%E7%9B%A3%E7%AE%A1-%E7%BE%8E%E4%BC%81%E5%9C%A8%E8%8F%AF%E7%B6%93%E7%87%9F%E9%A2%A8%E9%9A%AA%E4%B8%8A%E5%8D%87"
         },
         {
-          "source": "Wired",
-          "title": "我發現的最佳網路星期一遊戲優惠（2026）",
-          "url": "https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026/"
+          "source": "CNBC",
+          "title": "美國警告中國新規定給企業帶來“更大風險”",
+          "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "美國川普政府警告中國商業風險增加",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84104"
         }
       ]
     },
@@ -327,6 +333,27 @@
     },
     {
       "rank": 5,
+      "title": "2026 年網路星期一最佳遊戲筆記型電腦優惠",
+      "summary": [
+        "Tom's Hardware：2026 年網路星期一最佳遊戲筆記型電腦優惠",
+        "Wired：我發現的最佳網路星期一遊戲優惠（2026）"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Tom's Hardware",
+          "title": "2026 年網路星期一最佳遊戲筆記型電腦優惠",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060"
+        },
+        {
+          "source": "Wired",
+          "title": "我發現的最佳網路星期一遊戲優惠（2026）",
+          "url": "https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "特斯拉與 SpaceX 合併：投資者的關鍵綜效、機會與風險",
       "summary": [
         "Investing.com：特斯拉與 SpaceX 合併：投資者的關鍵綜效、機會與風險",
@@ -347,7 +374,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "川普支援的加密貨幣企業週末暴跌，代幣暴跌三分之二",
       "summary": [
         "Yahoo Finance：川普支援的加密貨幣企業週末暴跌，代幣暴跌三分之二",
@@ -368,7 +395,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "中國宣佈對部分機器人及相關技術實施出口管制",
       "summary": [
         "法廣RFI：中國宣佈對部分機器人及相關技術實施出口管制",
@@ -389,7 +416,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "伯納姆表示，針對英國退休金部門的網路攻擊是“人工智慧驅動的”",
       "summary": [
         "Financial Times：伯納姆表示，針對英國退休金部門的網路攻擊是“人工智慧驅動的”",
@@ -410,7 +437,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "Apple Music 的 Replay 2026 與新的「Replay All Time」儀錶板一起推出",
       "summary": [
         "TechCrunch：Apple Music 的 Replay 2026 與新的「Replay All Time」儀錶板一起推出",
@@ -427,27 +454,6 @@
           "source": "The Verge",
           "title": "Apple Music Replay 2026 現已推出，可檢視您的整個片段歷史記錄",
           "url": "https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "特斯拉股價因 SpaceX 收購臨近而上漲",
-      "summary": [
-        "Bloomberg Tech：特斯拉股價因 SpaceX 收購臨近而上漲",
-        "Yahoo Finance：隨著合併談判的進展，特斯拉股價上漲，SpaceX 股價下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "特斯拉股價因 SpaceX 收購臨近而上漲",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/tesla-shares-rise-on-report-spacex-takeover-is-drawing-near"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "隨著合併談判的進展，特斯拉股價上漲，SpaceX 股價下跌",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWhSZHprT2ZybTU4cTN6MGRkTmsydFRtTTF1X0djMTlPbDNQMEMxQ2drRlZSYWFFQklkR2gtR1dCeTFJSENUNjFydVp2WkVJanMxdGhDVHNEUmw0YllBRUxvYnhzVENpd01kTjRNaDZhMjh1ZDNqaEI3MGdKNG1yR3N3dTdYMVh6TGpCYlhkeFd0VTdnb1Y0R1hiQ0dsUER3X1B2Nk81UzVTZ3o5TGk4cmcxZ19UNnNXQ0l4SzYtWUk3UQ?oc=5"
         }
       ]
     }
