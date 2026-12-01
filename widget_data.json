@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 15:26",
+  "updated_at": "2026-12-01 15:56",
   "taiwan": [
     {
       "rank": 1,
@@ -152,6 +152,27 @@
     },
     {
       "rank": 7,
+      "title": "商周Smart x 國泰投信【2027全球投資展望論壇-臺北場】",
+      "summary": [
+        "商業周刊：商周Smart x 國泰投信【2027全球投資展望論壇-臺北場】",
+        "自由時報：臺大國際政經學院忠興館啟用 蔡英文：民主法治孕育創新重鎮"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "商業周刊",
+          "title": "商周Smart x 國泰投信【2027全球投資展望論壇-臺北場】",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4cTJicVFwSjZaSHhpNkE2ZVU1cmlyREplNnhJLXkzQ19jR3dJWFRqcnM5X0FrbEJZU1RURTJLbHdJbzZxdzZsVC1QeEE1cFhFS2tMdlowRUFsUnhPM1I2YTRYaVJUdGMwZ3lYZmlwdzZPZw?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "臺大國際政經學院忠興館啟用 蔡英文：民主法治孕育創新重鎮",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659594"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "中國留學生東京車站推陌生女撞電車慘死！被捕稱「鬧大事就能見媽媽」",
       "summary": [
         "經濟日報：中國留學生東京車站推陌生女撞電車慘死！被捕稱「鬧大事就能見媽媽」",
@@ -172,7 +193,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "美國政府向企業示警　中國經商環境顯著惡化",
       "summary": [
         "經濟日報：美國政府向企業示警　中國經商環境顯著惡化",
@@ -193,7 +214,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "黃仁勳赴國會作證爆內鬥！民主黨控遭排除情報委員會 怒轟共和黨「阻擋真相」",
       "summary": [
         "自由時報：黃仁勳赴國會作證爆內鬥！民主黨控遭排除情報委員會 怒轟共和黨「阻擋真相」",
@@ -212,27 +233,6 @@
           "url": "https://money.udn.com/money/story/5599/9912288"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "輝達華府GTC大會　皮衣造型黃仁勳將缺席",
-      "summary": [
-        "經濟日報：輝達華府GTC大會　皮衣造型黃仁勳將缺席",
-        "科技新報：輝達華府 GTC 大會，皮衣造型黃仁勳將缺席"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "輝達華府GTC大會　皮衣造型黃仁勳將缺席",
-          "url": "https://money.udn.com/money/story/5599/9912083"
-        },
-        {
-          "source": "科技新報",
-          "title": "輝達華府 GTC 大會，皮衣造型黃仁勳將缺席",
-          "url": "https://technews.tw/2026/12/01/jensen-huang-absent-nvidia-gtc-washington-dc-leather-jacket/"
-        }
-      ]
     }
   ],
   "global": [
@@ -244,7 +244,7 @@
         "CNBC：美國警告中國新規定給企業帶來“更大風險”",
         "NHK新聞：美國川普政府警告中國商業風險增加"
       ],
-      "media_count": 4,
+      "media_count": 5,
       "links": [
         {
           "source": "法廣RFI",
@@ -265,6 +265,11 @@
           "source": "Bloomberg Markets",
           "title": "華盛頓警告中國商業風險不斷增加",
           "url": "https://www.bloomberg.com/news/videos/2026-12-01/the-china-show-12-1-2026-video"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "川普政府就中國風險向美國企業發出新警告",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPazR4eE5zeVl6dEdRdHg2R014NmFxNmdXUS1IZFNwMnc1UFJGSHV1aE9LQ3dlUkFaUk54SHF1MTFQUEtfVnpiQzAydWFweE14SW5qNEE4eFFlSkhwRWp0NlZybGxvUHM3QzdyclkwZzZBNXFtNHdfb001enlEQm1XMXhyZVYtY2NWT1FkY19Eekp5cENfcFFQRWRlZVRCYVA5STIySWJSOG5CdnlUTDNYa0JzRmNmSUs2eUhaTGVDR2ZjY3FkVUtKUFpEdlhiWjVKUjVPSll1S05CRWVNY3c?oc=5"
         }
       ]
     },
