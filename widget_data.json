@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 12:56",
+  "updated_at": "2026-12-01 13:27",
   "taiwan": [
     {
       "rank": 1,
@@ -35,33 +35,6 @@
     },
     {
       "rank": 2,
-      "title": "南科紅利催生寳實頂級生活聚落- 日報",
-      "summary": [
-        "工商時報：南科紅利催生寳實頂級生活聚落- 日報",
-        "ETtoday：閃兵9藝人認罪一審獲緩刑！新北檢確定不上訴　免囚定讞日曝",
-        "自由時報：阿達等藝人閃兵一審獲緩刑 新北檢不上訴"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "南科紅利催生寳實頂級生活聚落- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2OWRuTEFEX3B6TzRuRXk3R2pUOUVvckx3aTJQbEZNaXJRX1NwMUNPRnZGTVNlUTdUQTJwR2p0ME1DdThVWkRENG1FR1VGamhSZlVjVXlUX0R6RzBJV2lz?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "閃兵9藝人認罪一審獲緩刑！新北檢確定不上訴　免囚定讞日曝",
-          "url": "https://www.ettoday.net/news/20261201/3281302.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "阿達等藝人閃兵一審獲緩刑 新北檢不上訴",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5659312"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "中華電信突發重訊！遭駭客利用AI自動化工具攻擊 4.6萬筆個資疑遭未授權存取",
       "summary": [
         "財訊：中華電信突發重訊！遭駭客利用AI自動化工具攻擊 4.6萬筆個資疑遭未授權存取",
@@ -88,7 +61,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
       "summary": [
         "自由時報：華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
@@ -111,6 +84,33 @@
           "source": "ETtoday",
           "title": "伊朗預告突破美海上封鎖　美若重啟戰端將引爆自身經濟危機",
           "url": "https://www.ettoday.net/news/20261201/3281210.htm"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "南科紅利催生寳實頂級生活聚落- 日報",
+      "summary": [
+        "工商時報：南科紅利催生寳實頂級生活聚落- 日報",
+        "ETtoday：閃兵9藝人認罪一審獲緩刑！新北檢確定不上訴　免囚定讞日曝",
+        "自由時報：阿達等藝人閃兵一審獲緩刑 新北檢不上訴"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "南科紅利催生寳實頂級生活聚落- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2OWRuTEFEX3B6TzRuRXk3R2pUOUVvckx3aTJQbEZNaXJRX1NwMUNPRnZGTVNlUTdUQTJwR2p0ME1DdThVWkRENG1FR1VGamhSZlVjVXlUX0R6RzBJV2lz?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "閃兵9藝人認罪一審獲緩刑！新北檢確定不上訴　免囚定讞日曝",
+          "url": "https://www.ettoday.net/news/20261201/3281302.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "阿達等藝人閃兵一審獲緩刑 新北檢不上訴",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5659312"
         }
       ]
     },
