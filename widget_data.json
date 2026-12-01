@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 14:56",
+  "updated_at": "2026-12-01 15:26",
   "taiwan": [
     {
       "rank": 1,
@@ -62,60 +62,6 @@
     },
     {
       "rank": 3,
-      "title": "華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
-      "summary": [
-        "自由時報：華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
-        "經濟日報：華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
-        "ETtoday：伊朗預告突破美海上封鎖　美若重啟戰端將引爆自身經濟危機"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5658901"
-        },
-        {
-          "source": "經濟日報",
-          "title": "華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
-          "url": "https://money.udn.com/money/story/5599/9911982"
-        },
-        {
-          "source": "ETtoday",
-          "title": "伊朗預告突破美海上封鎖　美若重啟戰端將引爆自身經濟危機",
-          "url": "https://www.ettoday.net/news/20261201/3281210.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "南科紅利催生寳實頂級生活聚落- 日報",
-      "summary": [
-        "工商時報：南科紅利催生寳實頂級生活聚落- 日報",
-        "ETtoday：閃兵9藝人認罪一審獲緩刑！新北檢確定不上訴　免囚定讞日曝",
-        "自由時報：阿達等藝人閃兵一審獲緩刑 新北檢不上訴"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "南科紅利催生寳實頂級生活聚落- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2OWRuTEFEX3B6TzRuRXk3R2pUOUVvckx3aTJQbEZNaXJRX1NwMUNPRnZGTVNlUTdUQTJwR2p0ME1DdThVWkRENG1FR1VGamhSZlVjVXlUX0R6RzBJV2lz?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "閃兵9藝人認罪一審獲緩刑！新北檢確定不上訴　免囚定讞日曝",
-          "url": "https://www.ettoday.net/news/20261201/3281302.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "阿達等藝人閃兵一審獲緩刑 新北檢不上訴",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5659312"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "中國管制人形、帶腿機器人出口　強化科技戰略佈局",
       "summary": [
         "經濟日報：中國管制人形、帶腿機器人出口　強化科技戰略佈局",
@@ -142,7 +88,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "新莊建案鄰棟磚牆倒塌 3工人活埋不治",
       "summary": [
         "自由時報：新莊建案鄰棟磚牆倒塌 3工人活埋不治",
@@ -163,7 +109,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "黃仁勳將赴國會聯席約談　眾院情報委員會臨時退出",
       "summary": [
         "自由時報：黃仁勳將赴國會聯席約談　眾院情報委員會臨時退出",
@@ -184,7 +130,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "鄭麗文結盟侯友宜進軍2028？侯幕僚斥：無中生有的放話毫無意義",
       "summary": [
         "自由時報：鄭麗文結盟侯友宜進軍2028？侯幕僚斥：無中生有的放話毫無意義",
@@ -205,7 +151,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "中國留學生東京車站推陌生女撞電車慘死！被捕稱「鬧大事就能見媽媽」",
       "summary": [
         "經濟日報：中國留學生東京車站推陌生女撞電車慘死！被捕稱「鬧大事就能見媽媽」",
@@ -226,7 +172,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "美國政府向企業示警　中國經商環境顯著惡化",
       "summary": [
         "經濟日報：美國政府向企業示警　中國經商環境顯著惡化",
@@ -245,6 +191,48 @@
           "url": "https://technews.tw/2026/12/01/us-government-issues-warning-businesses-china-business-environment-deteriorates/"
         }
       ]
+    },
+    {
+      "rank": 9,
+      "title": "黃仁勳赴國會作證爆內鬥！民主黨控遭排除情報委員會 怒轟共和黨「阻擋真相」",
+      "summary": [
+        "自由時報：黃仁勳赴國會作證爆內鬥！民主黨控遭排除情報委員會 怒轟共和黨「阻擋真相」",
+        "經濟日報：黃仁勳赴國會 情報委員會卻被排除 民主黨怒批掩蓋醜聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "黃仁勳赴國會作證爆內鬥！民主黨控遭排除情報委員會 怒轟共和黨「阻擋真相」",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5658942"
+        },
+        {
+          "source": "經濟日報",
+          "title": "黃仁勳赴國會 情報委員會卻被排除 民主黨怒批掩蓋醜聞",
+          "url": "https://money.udn.com/money/story/5599/9912288"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "輝達華府GTC大會　皮衣造型黃仁勳將缺席",
+      "summary": [
+        "經濟日報：輝達華府GTC大會　皮衣造型黃仁勳將缺席",
+        "科技新報：輝達華府 GTC 大會，皮衣造型黃仁勳將缺席"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "輝達華府GTC大會　皮衣造型黃仁勳將缺席",
+          "url": "https://money.udn.com/money/story/5599/9912083"
+        },
+        {
+          "source": "科技新報",
+          "title": "輝達華府 GTC 大會，皮衣造型黃仁勳將缺席",
+          "url": "https://technews.tw/2026/12/01/jensen-huang-absent-nvidia-gtc-washington-dc-leather-jacket/"
+        }
+      ]
     }
   ],
   "global": [
@@ -256,7 +244,7 @@
         "CNBC：美國警告中國新規定給企業帶來“更大風險”",
         "NHK新聞：美國川普政府警告中國商業風險增加"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "法廣RFI",
@@ -272,32 +260,16 @@
           "source": "NHK新聞",
           "title": "美國川普政府警告中國商業風險增加",
           "url": "https://news.web.nhk/newsweb/na/nd-20261201de84104"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "華盛頓警告中國商業風險不斷增加",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/the-china-show-12-1-2026-video"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "特斯拉與 SpaceX 合併：投資者的關鍵綜效、機會與風險",
-      "summary": [
-        "Investing.com：特斯拉與 SpaceX 合併：投資者的關鍵綜效、機會與風險",
-        "Yahoo Finance：這是馬斯克在 SpaceX 與特斯拉合併中可以獲得的金額"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "特斯拉與 SpaceX 合併：投資者的關鍵綜效、機會與風險",
-          "url": "https://www.investing.com/news/stock-market-news/teslaspacex-merger-key-synergies-opportunities-and-risks-for-investors-5056575"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "這是馬斯克在 SpaceX 與特斯拉合併中可以獲得的金額",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbm1nWHFkS3cwbWdOX0FxYk15eFNwbHc1dmgtRHplbTZma1kwXzN4djY3Ml9wMFQ1NFJrbDhtVUR4MzJNME5icENROEhpbGNtMTNkZWIwUWpJbGRCSWxWZWQ0ZzliZ3dvdV90czlacHREYkluMXg0eWZmdkxXZURMM25lMUJXY0d4SDNBU3B4YUxlcTdURDNwTQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "北韓總書記金正恩將於今天下午抵達北京",
       "summary": [
         "NHK新聞：北韓總書記金正恩將於今天下午抵達北京",
@@ -318,28 +290,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "Blackstone 支援的 Crux AI 旨在將晶片貸款增加至 290 億美元",
-      "summary": [
-        "Bloomberg Tech：Blackstone 支援的 Crux AI 旨在將晶片貸款增加至 290 億美元",
-        "Investing.com：Crux AI 尋求將晶片貸款提高至 $29B，由 Blackstone 支援"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Blackstone 支援的 Crux AI 旨在將晶片貸款增加至 290 億美元",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion"
-        },
-        {
-          "source": "Investing.com",
-          "title": "Crux AI 尋求將晶片貸款提高至 $29B，由 Blackstone 支援",
-          "url": "https://www.investing.com/news/stock-market-news/crux-ai-seeks-to-raise-chip-loan-to-29b-backed-by-blackstone-93CH-5056713"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "洛杉磯地區準備迎接「危及生命」的降雨和洪水",
       "summary": [
         "Washington Post：洛杉磯地區準備迎接「危及生命」的降雨和洪水",
@@ -360,7 +311,28 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "title": "這是馬斯克在 SpaceX 與特斯拉合併中可以獲得的金額",
+      "summary": [
+        "Yahoo Finance：這是馬斯克在 SpaceX 與特斯拉合併中可以獲得的金額",
+        "Investing.com：特斯拉與 SpaceX 合併溢價情境：特斯拉持有者可以獲得什麼"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "這是馬斯克在 SpaceX 與特斯拉合併中可以獲得的金額",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbm1nWHFkS3cwbWdOX0FxYk15eFNwbHc1dmgtRHplbTZma1kwXzN4djY3Ml9wMFQ1NFJrbDhtVUR4MzJNME5icENROEhpbGNtMTNkZWIwUWpJbGRCSWxWZWQ0ZzliZ3dvdV90czlacHREYkluMXg0eWZmdkxXZURMM25lMUJXY0d4SDNBU3B4YUxlcTdURDNwTQ?oc=5"
+        },
+        {
+          "source": "Investing.com",
+          "title": "特斯拉與 SpaceX 合併溢價情境：特斯拉持有者可以獲得什麼",
+          "url": "https://www.investing.com/news/stock-market-news/teslaspacex-merger-premium-scenarios-what-tesla-holders-could-gain-93CH-5056661"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "多倫多證券交易所收高，人工智慧樂觀情緒抵消了強勁 GDP 資料帶來的利率擔憂",
       "summary": [
         "Investing.com：多倫多證券交易所收高，人工智慧樂觀情緒抵消了強勁 GDP 資料帶來的利率擔憂",
@@ -381,7 +353,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "中國的新出口規則可能會阻止美國獲得機器人硬體",
       "summary": [
         "Ars Technica：中國的新出口規則可能會阻止美國獲得機器人硬體",
@@ -402,7 +374,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "法官在行刑前三天暫停對胡德堡槍手的處決",
       "summary": [
         "Washington Post：法官在行刑前三天暫停對胡德堡槍手的處決",
@@ -423,7 +395,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "日本人山內義光當選國際刑事法院法官",
       "summary": [
         "NHK新聞：日本人山內義光當選國際刑事法院法官",
@@ -444,7 +416,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "八人涉嫌協助槍殺警察的逃犯被捕",
       "summary": [
         "BBC World：八人涉嫌協助槍殺警察的逃犯被捕",
@@ -461,6 +433,27 @@
           "source": "The Guardian",
           "title": "德齊·弗里曼：警方稱，有八人因涉嫌幫助殺害逃犯而在三州被捕",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR25LeVBSU1dTdFlGQTFkLURaNEdyRHJ1c1hrcGpNUkF0X0cxRG9hUXB0UUJCMGR5alNZRDNNdlNKeDdkTlIyeW5ZLXk5bW1QZG5TWGNPclZhWXd6UVdKZGtfR2VjdjVIZ3NUU1lkQlltUURoUnhIOVZSdFJtVmdxOFZNcWxEUk50Q0xrb2hINVRSOTNGV1RNd0pNbVc4V2xDeFNWeHpzcWxCYl9KTGN3YWs5MlJwTUR2bkVJbGZDbXZxamc0?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "西班牙右轉是對歐洲的警告嗎？",
+      "summary": [
+        "The Guardian：西班牙右轉是對歐洲的警告嗎？",
+        "BBC中文：西班牙右翼上臺對歐洲意味著什麼？"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "西班牙右轉是對歐洲的警告嗎？",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWS12bDYzdnBlOW9sLXNsVVk0U3Zha3JyRnBrem1vTGtuRkJOVGt5R1VfRFk4OE9ZX1JfRWNBaWhhdy13VlA2MjNaaHNWOUQ3YlVPT3FVWS1nXzlEUWg0dThrQ1FPeG5fTFJvVHlBX05HQU1UVGRCNDdEZVhFVXU1T2hWTnRmX3BoOWNPb1RIb3Btdm9IbEZoc2lxeG1hMVQ4bE5yelpjRWNQRWk5aWluTg?oc=5"
+        },
+        {
+          "source": "BBC中文",
+          "title": "西班牙右翼上臺對歐洲意味著什麼？",
+          "url": "https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
