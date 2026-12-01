@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-01 08:57",
+  "updated_at": "2026-12-01 09:27",
   "taiwan": [
     {
       "rank": 1,
+      "title": "輝達大規模佈局以色列AI設施　計劃配置逾20萬顆GPU",
+      "summary": [
+        "自由時報：輝達大規模佈局以色列AI設施　計劃配置逾20萬顆GPU",
+        "經濟日報：輝達大規模佈局以色列 AI 設施 計劃配置逾20萬顆 GPU",
+        "ETtoday：輝達擴大以色列AI佈局　逾20萬顆GPU估2030年前陸續啟用"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "輝達大規模佈局以色列AI設施　計劃配置逾20萬顆GPU",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5658908"
+        },
+        {
+          "source": "經濟日報",
+          "title": "輝達大規模佈局以色列 AI 設施 計劃配置逾20萬顆 GPU",
+          "url": "https://money.udn.com/money/story/123398/9912005"
+        },
+        {
+          "source": "ETtoday",
+          "title": "輝達擴大以色列AI佈局　逾20萬顆GPU估2030年前陸續啟用",
+          "url": "https://www.ettoday.net/news/20261201/3281225.htm"
+        },
+        {
+          "source": "科技新報",
+          "title": "輝達大規模佈局以色列 AI 設施，計劃配置逾 20 萬顆 GPU",
+          "url": "https://technews.tw/2026/12/01/nvidia-says-more-than-200000-gpus-to-be-deployed-at-ai-sites-in-israel-by-2030/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
       "summary": [
         "自由時報：華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
@@ -29,33 +61,6 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "輝達大規模佈局以色列AI設施　計劃配置逾20萬顆GPU",
-      "summary": [
-        "自由時報：輝達大規模佈局以色列AI設施　計劃配置逾20萬顆GPU",
-        "經濟日報：輝達大規模佈局以色列 AI 設施 計劃配置逾20萬顆 GPU",
-        "ETtoday：輝達擴大以色列AI佈局　逾20萬顆GPU估2030年前陸續啟用"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "輝達大規模佈局以色列AI設施　計劃配置逾20萬顆GPU",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5658908"
-        },
-        {
-          "source": "經濟日報",
-          "title": "輝達大規模佈局以色列 AI 設施 計劃配置逾20萬顆 GPU",
-          "url": "https://money.udn.com/money/story/123398/9912005"
-        },
-        {
-          "source": "ETtoday",
-          "title": "輝達擴大以色列AI佈局　逾20萬顆GPU估2030年前陸續啟用",
-          "url": "https://www.ettoday.net/news/20261201/3281225.htm"
-        }
-      ]
-    },
-    {
       "rank": 3,
       "title": "黃仁勳將赴國會聯席約談　眾院情報委員會臨時退出",
       "summary": [
@@ -78,48 +83,6 @@
     },
     {
       "rank": 4,
-      "title": "屏東萬丹興全村長、三地門鄉代同票 陳文聰、林淑英抽籤當選",
-      "summary": [
-        "自由時報：屏東萬丹興全村長、三地門鄉代同票 陳文聰、林淑英抽籤當選",
-        "TVBS新聞：新世代議員突圍!23歲蘇智弦全臺最年輕屏東無黨黑馬奪全縣最高票｜TVBS新聞 @TVBSNEWS02 │ TVBS新聞網"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "屏東萬丹興全村長、三地門鄉代同票 陳文聰、林淑英抽籤當選",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5658713"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "新世代議員突圍!23歲蘇智弦全臺最年輕屏東無黨黑馬奪全縣最高票｜TVBS新聞 @TVBSNEWS02 │ TVBS新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDVWFZUHRYZzBLUzZlTnQ1M3NhUlF6Q3pnbXBCUy15WUlKVUNfZkF4bzVYenJFd1dqMkJ2ZEYwZURQQjFHVXIxdkJiZC1NUXBoZjcwZktR?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "波蘭主流媒體刊周紹洲投書 籲挺臺參與國際刑警組織",
-      "summary": [
-        "經濟日報：波蘭主流媒體刊周紹洲投書 籲挺臺參與國際刑警組織",
-        "自由時報：波蘭主流媒體刊邱紹洲投書  籲挺臺參與國際刑警組織"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "波蘭主流媒體刊周紹洲投書 籲挺臺參與國際刑警組織",
-          "url": "https://money.udn.com/money/story/5599/9911636"
-        },
-        {
-          "source": "自由時報",
-          "title": "波蘭主流媒體刊邱紹洲投書  籲挺臺參與國際刑警組織",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5658801"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "「八田與一」撞死大學生肇逃4年多 日警公開整形模擬影片",
       "summary": [
         "經濟日報：「八田與一」撞死大學生肇逃4年多 日警公開整形模擬影片",
@@ -140,7 +103,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "歐洲化工產能危機擴大　德智庫憂波及晶片與國防產業",
       "summary": [
         "經濟日報：歐洲化工產能危機擴大　德智庫憂波及晶片與國防產業",
@@ -161,7 +124,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "美股AI類IPO巨浪超越庫藏股吸收量　恐預告跌勢",
       "summary": [
         "經濟日報：美股AI類IPO巨浪超越庫藏股吸收量　恐預告跌勢",
@@ -182,7 +145,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "王顯瑜遭爆私密影像後發聲！揭選前隱忍原因 駁毒品、政商傳聞",
       "summary": [
         "自由時報：王顯瑜遭爆私密影像後發聲！揭選前隱忍原因 駁毒品、政商傳聞",
@@ -203,7 +166,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "墨西哥南部發生規模6.8地震　首都響起地震警報",
       "summary": [
         "經濟日報：墨西哥南部發生規模6.8地震　首都響起地震警報",
@@ -220,6 +183,48 @@
           "source": "自由時報",
           "title": "墨西哥南部發生規模6.8地震 首都響起地震警報",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5658856"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "東京女大生遭推落鐵軌身亡 中國籍留學生涉隨機殺人",
+      "summary": [
+        "經濟日報：東京女大生遭推落鐵軌身亡 中國籍留學生涉隨機殺人",
+        "自由時報：悚！東京JR站中國籍留學生隨機推人落軌 20歲女遭撞慘死"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "東京女大生遭推落鐵軌身亡 中國籍留學生涉隨機殺人",
+          "url": "https://money.udn.com/money/story/5599/9911771"
+        },
+        {
+          "source": "自由時報",
+          "title": "悚！東京JR站中國籍留學生隨機推人落軌 20歲女遭撞慘死",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5658880"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美股續強！費半早盤漲2％ 臺積ADR勁揚近4％",
+      "summary": [
+        "自由時報：美股續強！費半早盤漲2％ 臺積ADR勁揚近4％",
+        "ETtoday：美股四大指數收紅！費半領漲2.74％　臺積電漲逾3％"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美股續強！費半早盤漲2％ 臺積ADR勁揚近4％",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5658884"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美股四大指數收紅！費半領漲2.74％　臺積電漲逾3％",
+          "url": "https://www.ettoday.net/news/20261201/3281218.htm"
         }
       ]
     }
@@ -259,33 +264,6 @@
     },
     {
       "rank": 2,
-      "title": "CoreWeave 開始出售與 Meta 相關的 43 億美元貸款",
-      "summary": [
-        "Bloomberg Markets：CoreWeave 開始出售與 Meta 相關的 43 億美元貸款",
-        "Bloomberg Tech：CoreWeave 為 Meta 推出 43 億美元錢包貸款",
-        "Yahoo Finance：CoreWeave 尋求與 Meta 合約相關的 43 億美元貸款"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "CoreWeave 開始出售與 Meta 相關的 43 億美元貸款",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "CoreWeave 為 Meta 推出 43 億美元錢包貸款",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-30/coreweave-launches-4-3-billion-chip-loan-for-meta-video"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "CoreWeave 尋求與 Meta 合約相關的 43 億美元貸款",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOFhmOFZvVmNiWmJnQzZBaW1wV1BhUUNhZTdyd2R0d2xwajlNNXFlMXRFRnA4ZHhNNC04U1d6SEJiSW1sWnZySG5LMUdyS2JLb3FGWGZDRS1vb1ZxdHBTTllxLUtyNHk5MFllOHdYUmlDSjQ2TS05cndGdV9zSVYtQURUTUI1aS00WlUxTG55dkJmZVVueTItLTBUb2dCQVlURy1tQklRSEgwcV9SQkFN?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "2026 年網路星期一最佳遊戲 PC 優惠",
       "summary": [
         "Tom's Hardware：2026 年網路星期一最佳遊戲 PC 優惠",
@@ -302,6 +280,27 @@
           "source": "Wired",
           "title": "我發現的最佳網路星期一遊戲優惠（2026）",
           "url": "https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "CoreWeave 為 Meta 推出 43 億美元錢包貸款",
+      "summary": [
+        "Bloomberg Tech：CoreWeave 為 Meta 推出 43 億美元錢包貸款",
+        "Yahoo Finance：CoreWeave 尋求與 Meta 合約相關的 43 億美元貸款"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "CoreWeave 為 Meta 推出 43 億美元錢包貸款",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-30/coreweave-launches-4-3-billion-chip-loan-for-meta-video"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "CoreWeave 尋求與 Meta 合約相關的 43 億美元貸款",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOFhmOFZvVmNiWmJnQzZBaW1wV1BhUUNhZTdyd2R0d2xwajlNNXFlMXRFRnA4ZHhNNC04U1d6SEJiSW1sWnZySG5LMUdyS2JLb3FGWGZDRS1vb1ZxdHBTTllxLUtyNHk5MFllOHdYUmlDSjQ2TS05cndGdV9zSVYtQURUTUI1aS00WlUxTG55dkJmZVVueTItLTBUb2dCQVlURy1tQklRSEgwcV9SQkFN?oc=5"
         }
       ]
     },
@@ -349,27 +348,6 @@
     },
     {
       "rank": 6,
-      "title": "亞馬遜推出AI辦公室應用挑戰微軟與谷歌",
-      "summary": [
-        "The Verge：亞馬遜推出AI辦公室應用挑戰微軟與谷歌",
-        "TechCrunch：亞馬遜推出人工智慧原生檔案、表格和幻燈片挑戰微軟和谷歌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Verge",
-          "title": "亞馬遜推出AI辦公室應用挑戰微軟與谷歌",
-          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "亞馬遜推出人工智慧原生檔案、表格和幻燈片挑戰微軟和谷歌",
-          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "出於安全考慮，中國限制部分人形機器人出口",
       "summary": [
         "Bloomberg Tech：出於安全考慮，中國限制部分人形機器人出口",
@@ -390,7 +368,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Apple 最新的紅色產品系列包括 HomePod Mini 2、AirPods 和 AirTag",
       "summary": [
         "The Verge：Apple 最新的紅色產品系列包括 HomePod Mini 2、AirPods 和 AirTag",
@@ -411,7 +389,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "川普支援的加密貨幣企業週末暴跌，代幣暴跌三分之二",
       "summary": [
         "Yahoo Finance：川普支援的加密貨幣企業週末暴跌，代幣暴跌三分之二",
@@ -432,7 +410,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "中國宣佈對部分機器人及相關技術實施出口管制",
       "summary": [
         "法廣RFI：中國宣佈對部分機器人及相關技術實施出口管制",
@@ -449,6 +427,27 @@
           "source": "Nikkei Asia",
           "title": "中國將對某些機器人實施出口管制",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlBwek95RVVMamxUbHZUWGZGY1FBQ3paX1dxLXRUNV9WQmIyVjJGU0dvVEFBTlFVX3k0OUhDVTVZVU5abFBRUl9DVnl3Sk1uY19ORXliY2U3U01jZzE3OWRwVm9wcV9JTUxCd19LcGJCc1R1Mm9lWVlWZDFKNUV6UEtFZTZUUWk2a29VX2VCMWRHZVJHejZKV0ZZWWo?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "伯納姆表示，針對英國退休金部門的網路攻擊是“人工智慧驅動的”",
+      "summary": [
+        "Financial Times：伯納姆表示，針對英國退休金部門的網路攻擊是“人工智慧驅動的”",
+        "TechCrunch：英國稱對福利部門的網路攻擊是“人工智慧驅動的”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "伯納姆表示，針對英國退休金部門的網路攻擊是“人工智慧驅動的”",
+          "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "英國稱對福利部門的網路攻擊是“人工智慧驅動的”",
+          "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
         }
       ]
     }
