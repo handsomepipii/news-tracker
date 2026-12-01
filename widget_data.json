@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 01:58",
+  "updated_at": "2026-12-02 02:28",
   "taiwan": [
     {
       "rank": 1,
@@ -45,27 +45,6 @@
     },
     {
       "rank": 3,
-      "title": "無畏11月臺股大怒神 吸金王0050淨申購近3000億元",
-      "summary": [
-        "自由時報：無畏11月臺股大怒神 吸金王0050淨申購近3000億元",
-        "ETtoday：快訊／新北派出所所長涉性侵女記者！檢方複訊後諭知30萬交保"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "無畏11月臺股大怒神 吸金王0050淨申購近3000億元",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5659443"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／新北派出所所長涉性侵女記者！檢方複訊後諭知30萬交保",
-          "url": "https://www.ettoday.net/news/20261201/3281716.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "夏莉絲幼兒園涉虐8幼童 2教保員遭起訴｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
       "summary": [
         "TVBS新聞：夏莉絲幼兒園涉虐8幼童 2教保員遭起訴｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
@@ -86,7 +65,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "委內瑞拉民眾轉用數位美元，每月加密貨幣交易逾 10 億美元",
       "summary": [
         "科技新報：委內瑞拉民眾轉用數位美元，每月加密貨幣交易逾 10 億美元",
@@ -107,7 +86,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "輝達：推理模型加速自駕與機器人演進　工廠將見大量人形機器人",
       "summary": [
         "經濟日報：輝達：推理模型加速自駕與機器人演進　工廠將見大量人形機器人",
@@ -128,7 +107,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "大摩將博通列為半導體首選標的  看好落後補漲",
       "summary": [
         "科技新報：大摩將博通列為半導體首選標的  看好落後補漲",
@@ -149,7 +128,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "全球人類發展放緩至歷史低點　最貧窮國家處境更艱難",
       "summary": [
         "經濟日報：全球人類發展放緩至歷史低點　最貧窮國家處境更艱難",
@@ -170,7 +149,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Anthropic研究引發疑慮 後量子加密長期安全性受關注",
       "summary": [
         "自由時報：Anthropic研究引發疑慮 後量子加密長期安全性受關注",
@@ -191,7 +170,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "美股 12/6 起增夜盤，23/5 全天候交易時代重點一次看",
       "summary": [
         "科技新報：美股 12/6 起增夜盤，23/5 全天候交易時代重點一次看",
@@ -208,6 +187,27 @@
           "source": "經濟日報",
           "title": "美股12/6起增夜盤　23/5全天候交易時代重點一次看",
           "url": "https://money.udn.com/money/story/123398/9913375"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "牛津年度代表字出爐　Slopaganda反映AI垃圾宣傳現象",
+      "summary": [
+        "經濟日報：牛津年度代表字出爐　Slopaganda反映AI垃圾宣傳現象",
+        "科技新報：牛津年度代表字出爐，Slopaganda 反映 AI 垃圾宣傳現象"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "牛津年度代表字出爐　Slopaganda反映AI垃圾宣傳現象",
+          "url": "https://money.udn.com/money/story/5599/9913422"
+        },
+        {
+          "source": "科技新報",
+          "title": "牛津年度代表字出爐，Slopaganda 反映 AI 垃圾宣傳現象",
+          "url": "https://ccc.technews.tw/2026/12/01/oxford-word-year-slopaganda-ai-junk-propaganda-phenomenon/"
         }
       ]
     }
@@ -387,22 +387,28 @@
     },
     {
       "rank": 7,
-      "title": "北韓總書記金正恩抵達中國北京 新華社",
+      "title": "聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
       "summary": [
-        "NHK新聞：北韓總書記金正恩抵達中國北京 新華社",
-        "韓聯社：快訊：疑似金正恩所乘列車抵達北京"
+        "Financial Times：聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
+        "The Guardian：聯合國組織指責以色列在黎巴嫩犯下反人類罪",
+        "BBC World：聯合國稱以色列和真主黨可能在黎巴嫩衝突中犯下戰爭罪"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "北韓總書記金正恩抵達中國北京 新華社",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84303"
+          "source": "Financial Times",
+          "title": "聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
+          "url": "https://www.ft.com/content/06e46ca3-3c4e-401a-9cf4-45ff7f5fa4ee?syn-25a6b1a6=1"
         },
         {
-          "source": "韓聯社",
-          "title": "快訊：疑似金正恩所乘列車抵達北京",
-          "url": "https://cn.yna.co.kr/view/ACK20261201002200881"
+          "source": "The Guardian",
+          "title": "聯合國組織指責以色列在黎巴嫩犯下反人類罪",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLURGTjJnT3FJRjJIZWNYYjBLREh5Z1h0Tlo3MVNWdGhORmYtMkxBZkNMcjMtTmRha25JcHFTZ3pFN2cyd0hqSmNjcEU2SVd3MnBUdVQtVkZoY08zS0FEMlNfeEdxNV9ERWJ0bWliakRGbmt2TU1NSnJ6SE5rZDYxcVhfX3daaHhjV2JCRWZEbVJrcnlPM2VUYXp2R20tS21PTDF3c2FhQzFVRmlrVkluRGJsb0tqR25Q?oc=5"
+        },
+        {
+          "source": "BBC World",
+          "title": "聯合國稱以色列和真主黨可能在黎巴嫩衝突中犯下戰爭罪",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
