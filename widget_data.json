@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 06:59",
+  "updated_at": "2026-12-02 07:29",
   "taiwan": [
     {
       "rank": 1,
@@ -72,48 +72,6 @@
     },
     {
       "rank": 4,
-      "title": "傳上海臺辦高層來不了雙城論壇　北市府：不樂見阻礙交流",
-      "summary": [
-        "ETtoday：傳上海臺辦高層來不了雙城論壇　北市府：不樂見阻礙交流",
-        "自由時報：雙城論壇不準上海臺辦正副主任來臺 北市府：循規定辦理"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "傳上海臺辦高層來不了雙城論壇　北市府：不樂見阻礙交流",
-          "url": "https://www.ettoday.net/news/20261201/3281709.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "雙城論壇不準上海臺辦正副主任來臺 北市府：循規定辦理",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659941"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "諾蘭拍《奧德賽》細節控！麥特戴蒙海上真綁桅杆　60公尺外踢碗嚇呆派汀森",
-      "summary": [
-        "ETtoday：諾蘭拍《奧德賽》細節控！麥特戴蒙海上真綁桅杆　60公尺外踢碗嚇呆派汀森",
-        "自由時報：諾蘭拍《奧德賽》實拍瘋了！麥特戴蒙真被綁桅杆 羅勃派汀森曝60公尺外「踢碗」細節"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "諾蘭拍《奧德賽》細節控！麥特戴蒙海上真綁桅杆　60公尺外踢碗嚇呆派汀森",
-          "url": "https://star.ettoday.net/news/3281554"
-        },
-        {
-          "source": "自由時報",
-          "title": "諾蘭拍《奧德賽》實拍瘋了！麥特戴蒙真被綁桅杆 羅勃派汀森曝60公尺外「踢碗」細節",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5659951"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "新北警爆派出所長涉性侵 檢方諭知30萬交保",
       "summary": [
         "自由時報：新北警爆派出所長涉性侵 檢方諭知30萬交保",
@@ -134,7 +92,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "臺積電世界排名第二僅小輸「它」 美國以外最有價值公司揭曉",
       "summary": [
         "自由時報：臺積電世界排名第二僅小輸「它」 美國以外最有價值公司揭曉",
@@ -155,7 +113,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "日本「書道」申遺成功　成為第24項非物質文化遺產",
       "summary": [
         "經濟日報：日本「書道」申遺成功　成為第24項非物質文化遺產",
@@ -176,7 +134,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "提桶仔雞赴AIT感恩節聚會 賴蕭同框谷立言秀「臺美共好」",
       "summary": [
         "自由時報：提桶仔雞赴AIT感恩節聚會 賴蕭同框谷立言秀「臺美共好」",
@@ -197,7 +155,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "title": "《校園瘋神榜》男星驚傳離世！　登臺前失聯「獨自倒臥住處」",
+      "summary": [
+        "ETtoday：《校園瘋神榜》男星驚傳離世！　登臺前失聯「獨自倒臥住處」",
+        "自由時報：《校園瘋神榜》男星證實離世！登臺前驚傳失聯「獨自倒臥住處」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "《校園瘋神榜》男星驚傳離世！　登臺前失聯「獨自倒臥住處」",
+          "url": "https://star.ettoday.net/news/3281725"
+        },
+        {
+          "source": "自由時報",
+          "title": "《校園瘋神榜》男星證實離世！登臺前驚傳失聯「獨自倒臥住處」",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5660077"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "黃仁勳抵美國會接受約談　國安、AI風險及接班等議題受矚",
       "summary": [
         "經濟日報：黃仁勳抵美國會接受約談　國安、AI風險及接班等議題受矚",
@@ -214,6 +193,27 @@
           "source": "自由時報",
           "title": "黃仁勳抵美國會接受約談 國安、AI風險及接班等議題受矚",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5659990"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "黃仁勳現身美國國會 就晶片與婚外情風波接受閉門約談",
+      "summary": [
+        "自由時報：黃仁勳現身美國國會 就晶片與婚外情風波接受閉門約談",
+        "經濟日報：黃仁勳現身美國國會　就晶片與婚外情風波接受閉門約談"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "黃仁勳現身美國國會 就晶片與婚外情風波接受閉門約談",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5660001"
+        },
+        {
+          "source": "經濟日報",
+          "title": "黃仁勳現身美國國會　就晶片與婚外情風波接受閉門約談",
+          "url": "https://money.udn.com/money/story/5599/9914059"
         }
       ]
     }
@@ -290,50 +290,23 @@
     },
     {
       "rank": 3,
-      "title": "川普移民鎮壓後美國人口將下降",
+      "title": "福特將終止在德國的汽車生產 收取高達 22 億美元的費用",
       "summary": [
-        "Financial Times：川普移民鎮壓後美國人口將下降",
-        "Bloomberg Markets：川普的移民鎮壓將首次導緻美國人口減少",
-        "CNBC：報導稱，川普的移民鎮壓正在放緩經濟並減少人口"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "川普移民鎮壓後美國人口將下降",
-          "url": "https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "川普的移民鎮壓將首次導緻美國人口減少",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-s-immigration-crackdown-poised-to-shrink-us-population-for-the-first-time"
-        },
-        {
-          "source": "CNBC",
-          "title": "報導稱，川普的移民鎮壓正在放緩經濟並減少人口",
-          "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "由於高成本和中國競爭，福特將停止在德國生產汽車",
-      "summary": [
-        "Investing.com：由於高成本和中國競爭，福特將停止在德國生產汽車",
         "CNBC：福特將終止在德國的汽車生產 收取高達 22 億美元的費用",
+        "BBC World：100多年後福特將結束在德國的汽車生產",
         "德國之聲：福特明年將停止在德國境內的汽車生產"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "由於高成本和中國競爭，福特將停止在德國生產汽車",
-          "url": "https://www.investing.com/news/stock-market-news/ford-to-stop-producing-cars-in-germany-due-to-high-costs-chinese-rivalry-5057934"
-        },
-        {
           "source": "CNBC",
           "title": "福特將終止在德國的汽車生產 收取高達 22 億美元的費用",
           "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
+        },
+        {
+          "source": "BBC World",
+          "title": "100多年後福特將結束在德國的汽車生產",
+          "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "德國之聲",
@@ -343,7 +316,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
       "summary": [
         "Financial Times：聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
@@ -370,7 +343,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "加州起訴伯克希爾涉嫌天然氣操縱計劃",
       "summary": [
         "Bloomberg Markets：加州起訴伯克希爾涉嫌天然氣操縱計劃",
@@ -391,7 +364,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "資訊顯示，2026 年 OpenAI 的現金消耗將達到 450 億美元",
       "summary": [
         "Bloomberg Tech：資訊顯示，2026 年 OpenAI 的現金消耗將達到 450 億美元",
@@ -412,65 +385,86 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "川普政府就中國風險向美國企業發出警告",
+      "rank": 7,
+      "title": "中國延長對49國單方面免籤政策至2028年底",
       "summary": [
-        "Bloomberg Markets：川普政府就中國風險向美國企業發出警告",
-        "Washington Post：川普政府就在中國做生意的危險發出警告"
+        "德國之聲：中國延長對49國單方面免籤政策至2028年底",
+        "Nikkei Asia：中國將49個國家免簽入境政策延長至2028年"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "川普政府就中國風險向美國企業發出警告",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-01/the-pulse-12-1-2026-video"
+          "source": "德國之聲",
+          "title": "中國延長對49國單方面免籤政策至2028年底",
+          "url": "https://www.dw.com/zh/中国延长对49国单方面免签政策至2028年底/a-80107127?maca=chi-rss-chi-all-1127-rdf"
         },
         {
-          "source": "Washington Post",
-          "title": "川普政府就在中國做生意的危險發出警告",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2FxTWp6bEU1ZXE0MzczSUJkdWJjVjVacHBoOTlzZnRTV0NtTl9SLXd2dndDeTY3ZDB2Zkh2LWxuNks2ODlwWVl2blBhRVI5Y0plbHlYZjBLTWNKaE5vbk9mbE8za0dheDNxUnlJNXhNRkRzbm83VjNaRzlVdHYzTmlvUzNWOXJRcWYta3NOcjB5dzJveDlGYTBpUnREcUkzeDRNNHRsc2hzY09wZHJPUXZSTEVYMnUtXy0xRU12X2lFMGNVVDNSSDRWTQ?oc=5"
+          "source": "Nikkei Asia",
+          "title": "中國將49個國家免簽入境政策延長至2028年",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcWk2Nm5sUVFtT0hidHJYRmpWOVZHeXRoZVcwMktvR1UtVEdzOHB0ZXpKNzNKZGFTSDJxXzJhU002QmtwbXczYVJMQlBIanNTWTdEMXV6RGxuQTlIQVFZNEtmazZMRzF4X2luT2dtdVhORnJ0ams4N2U4Qm1XN1F0V0xYY1d1MGY2LUVWMkdzaTM0MEtqbFNWbFpBdTVON3R1Q1NJMFJJOVNhVGhsYVdfMkJHR1dEd2hZY0tCbl9B?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "強烈風暴威脅南加州“嚴重洪水”",
+      "summary": [
+        "The Guardian：強烈風暴威脅南加州“嚴重洪水”",
+        "Bloomberg Markets：厄爾尼諾現象引發的大規模洛杉磯風暴威脅致命的洪水"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "強烈風暴威脅南加州“嚴重洪水”",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1dUQXR6T25XbFhoMnNsNW1ITGRvT1VoaHFLWnVxeEQ2MW9COXhGalllcVcwYlpLbjJ1V1lOTUxyY3FIX0FYRDc0UHVrNEc2QTBaSEF3R1l5T01mMjVFMDZ2Q3BFOS1abjhMbko0Nk5jQzlqbFlta1lmU3ZJMTV4VTVVWmVOZ1E4Y0xxamwtOF8?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "厄爾尼諾現象引發的大規模洛杉磯風暴威脅致命的洪水",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/massive-la-storm-fueled-by-el-nino-risks-deadly-floods-video"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "黃仁勳因間諜醜聞面臨國會走鋼絲",
+      "title": "印尼主權財富基金投資老闆突然辭職",
       "summary": [
-        "CNBC：黃仁勳因間諜醜聞面臨國會走鋼絲",
-        "Financial Times：黃因與疑似間諜有染而受到國會盤問"
+        "Financial Times：印尼主權財富基金投資老闆突然辭職",
+        "Nikkei Asia：印尼主權基金資訊長因利潤前景疲弱而辭職"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "CNBC",
-          "title": "黃仁勳因間諜醜聞面臨國會走鋼絲",
-          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html"
+          "source": "Financial Times",
+          "title": "印尼主權財富基金投資老闆突然辭職",
+          "url": "https://www.ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1"
         },
         {
-          "source": "Financial Times",
-          "title": "黃因與疑似間諜有染而受到國會盤問",
-          "url": "https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343?syn-25a6b1a6=1"
+          "source": "Nikkei Asia",
+          "title": "印尼主權基金資訊長因利潤前景疲弱而辭職",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUk9hLVVpNTV4U1dxQmxnYUhFRmFWY2p4bFpFS3VLV1VhM0M5MmVGTkJ6d2pGTnBtOGdVQThhZk82ZG56VnBseHcycWt3VE5rZzRvcC1PaXFiLVpkdFRlUEZjNHU4b3FpOFFEZm1adlJRVUprdk9hNUd4ZnBVRElFUVB5SEMtYmJKM2dDYWFsRjBlQ0VmbU1wcThHZDBJekc5dzRQT0pHRnA?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "北約成員國愛沙尼亞關閉與俄羅斯的公路邊界，表示其他國家可能會效仿",
+      "title": "德國據稱將推遲 120 億歐元的 Uniper IPO 以允許股權競標",
       "summary": [
-        "CNBC：北約成員國愛沙尼亞關閉與俄羅斯的公路邊界，表示其他國家可能會效仿",
-        "Bloomberg Markets：隨著歐洲收緊邊境，愛沙尼亞關閉了通往俄羅斯的橋樑"
+        "Bloomberg Markets：德國據稱將推遲 120 億歐元的 Uniper IPO 以允許股權競標",
+        "Investing.com：德國將 12B 歐元的 Uniper IPO 推遲至 4 月，以允許最終股權投標"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "CNBC",
-          "title": "北約成員國愛沙尼亞關閉與俄羅斯的公路邊界，表示其他國家可能會效仿",
-          "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
+          "source": "Bloomberg Markets",
+          "title": "德國據稱將推遲 120 億歐元的 Uniper IPO 以允許股權競標",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/germany-said-to-delay-12-billion-uniper-ipo-to-allow-stake-bids"
         },
         {
-          "source": "Bloomberg Markets",
-          "title": "隨著歐洲收緊邊境，愛沙尼亞關閉了通往俄羅斯的橋樑",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-01/estonia-shuts-bridge-to-russia-as-europe-tightens-border-video"
+          "source": "Investing.com",
+          "title": "德國將 12B 歐元的 Uniper IPO 推遲至 4 月，以允許最終股權投標",
+          "url": "https://www.investing.com/news/stock-market-news/germany-delays-12b-uniper-ipo-to-april-to-allow-final-stake-bids--bloomberg-5058807"
         }
       ]
     }
