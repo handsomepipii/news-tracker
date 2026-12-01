@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 07:57",
+  "updated_at": "2026-12-01 08:27",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "輝達大規模佈局以色列AI設施　計劃配置逾20萬顆GPU",
+      "summary": [
+        "自由時報：輝達大規模佈局以色列AI設施　計劃配置逾20萬顆GPU",
+        "經濟日報：輝達大規模佈局以色列 AI 設施 計劃配置逾20萬顆 GPU",
+        "ETtoday：輝達擴大以色列AI佈局　逾20萬顆GPU估2030年前陸續啟用"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "輝達大規模佈局以色列AI設施　計劃配置逾20萬顆GPU",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5658908"
+        },
+        {
+          "source": "經濟日報",
+          "title": "輝達大規模佈局以色列 AI 設施 計劃配置逾20萬顆 GPU",
+          "url": "https://money.udn.com/money/story/123398/9912005"
+        },
+        {
+          "source": "ETtoday",
+          "title": "輝達擴大以色列AI佈局　逾20萬顆GPU估2030年前陸續啟用",
+          "url": "https://www.ettoday.net/news/20261201/3281225.htm"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "臺股像賭場！愛山林董座看2027年房市： 雙北市、新竹仍有戲",
       "summary": [
         "中時新聞：臺股像賭場！愛山林董座看2027年房市： 雙北市、新竹仍有戲",
@@ -50,7 +77,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "菲前總統杜特蒂國際刑事法院受審　對違反人道罪指控不認罪",
       "summary": [
         "經濟日報：菲前總統杜特蒂國際刑事法院受審　對違反人道罪指控不認罪",
@@ -71,7 +98,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "屏東萬丹興全村長、三地門鄉代同票 陳文聰、林淑英抽籤當選",
       "summary": [
         "自由時報：屏東萬丹興全村長、三地門鄉代同票 陳文聰、林淑英抽籤當選",
@@ -92,7 +119,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "波蘭主流媒體刊周紹洲投書 籲挺臺參與國際刑警組織",
       "summary": [
         "經濟日報：波蘭主流媒體刊周紹洲投書 籲挺臺參與國際刑警組織",
@@ -113,7 +140,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "「八田與一」撞死大學生肇逃4年多 日警公開整形模擬影片",
       "summary": [
         "經濟日報：「八田與一」撞死大學生肇逃4年多 日警公開整形模擬影片",
@@ -134,7 +161,28 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "title": "美股AI類IPO巨浪超越庫藏股吸收量　恐預告跌勢",
+      "summary": [
+        "經濟日報：美股AI類IPO巨浪超越庫藏股吸收量　恐預告跌勢",
+        "科技新報：美股 AI 類 IPO 巨浪超越庫藏股吸收量，恐預告跌勢"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美股AI類IPO巨浪超越庫藏股吸收量　恐預告跌勢",
+          "url": "https://money.udn.com/money/story/123398/9911711"
+        },
+        {
+          "source": "科技新報",
+          "title": "美股 AI 類 IPO 巨浪超越庫藏股吸收量，恐預告跌勢",
+          "url": "https://finance.technews.tw/2026/12/01/giant-ai-stock-listings-undercut-key-source-of-support-for-us-stocks/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "王顯瑜遭爆私密影像後發聲！揭選前隱忍原因 駁毒品、政商傳聞",
       "summary": [
         "自由時報：王顯瑜遭爆私密影像後發聲！揭選前隱忍原因 駁毒品、政商傳聞",
@@ -155,7 +203,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "墨西哥南部發生規模6.8地震　首都響起地震警報",
       "summary": [
         "經濟日報：墨西哥南部發生規模6.8地震　首都響起地震警報",
@@ -172,48 +220,6 @@
           "source": "自由時報",
           "title": "墨西哥南部發生規模6.8地震 首都響起地震警報",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5658856"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "東京女大生遭推落鐵軌身亡 中國籍留學生涉隨機殺人",
-      "summary": [
-        "經濟日報：東京女大生遭推落鐵軌身亡 中國籍留學生涉隨機殺人",
-        "自由時報：悚！東京JR站中國籍留學生隨機推人落軌 20歲女遭撞慘死"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "東京女大生遭推落鐵軌身亡 中國籍留學生涉隨機殺人",
-          "url": "https://money.udn.com/money/story/5599/9911771"
-        },
-        {
-          "source": "自由時報",
-          "title": "悚！東京JR站中國籍留學生隨機推人落軌 20歲女遭撞慘死",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5658880"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "美股續強！費半早盤漲2％ 臺積ADR勁揚近4％",
-      "summary": [
-        "自由時報：美股續強！費半早盤漲2％ 臺積ADR勁揚近4％",
-        "ETtoday：美股四大指數收紅！費半領漲2.74％　臺積電漲逾3％"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美股續強！費半早盤漲2％ 臺積ADR勁揚近4％",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5658884"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美股四大指數收紅！費半領漲2.74％　臺積電漲逾3％",
-          "url": "https://www.ettoday.net/news/20261201/3281218.htm"
         }
       ]
     }
