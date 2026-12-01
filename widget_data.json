@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 12:26",
+  "updated_at": "2026-12-01 12:56",
   "taiwan": [
     {
       "rank": 1,
@@ -35,6 +35,33 @@
     },
     {
       "rank": 2,
+      "title": "南科紅利催生寳實頂級生活聚落- 日報",
+      "summary": [
+        "工商時報：南科紅利催生寳實頂級生活聚落- 日報",
+        "ETtoday：閃兵9藝人認罪一審獲緩刑！新北檢確定不上訴　免囚定讞日曝",
+        "自由時報：阿達等藝人閃兵一審獲緩刑 新北檢不上訴"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "南科紅利催生寳實頂級生活聚落- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2OWRuTEFEX3B6TzRuRXk3R2pUOUVvckx3aTJQbEZNaXJRX1NwMUNPRnZGTVNlUTdUQTJwR2p0ME1DdThVWkRENG1FR1VGamhSZlVjVXlUX0R6RzBJV2lz?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "閃兵9藝人認罪一審獲緩刑！新北檢確定不上訴　免囚定讞日曝",
+          "url": "https://www.ettoday.net/news/20261201/3281302.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "阿達等藝人閃兵一審獲緩刑 新北檢不上訴",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5659312"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "中華電信突發重訊！遭駭客利用AI自動化工具攻擊 4.6萬筆個資疑遭未授權存取",
       "summary": [
         "財訊：中華電信突發重訊！遭駭客利用AI自動化工具攻擊 4.6萬筆個資疑遭未授權存取",
@@ -61,7 +88,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
       "summary": [
         "自由時報：華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
@@ -88,7 +115,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "黃仁勳將赴國會聯席約談　眾院情報委員會臨時退出",
       "summary": [
         "自由時報：黃仁勳將赴國會聯席約談　眾院情報委員會臨時退出",
@@ -109,49 +136,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "20261130 8點新世界 完整版（無網路版權內容除外）｜西班牙大選變天，桑切斯8年執政告終，極右翼有望50年來首入閣",
-      "summary": [
-        "公視新聞：20261130 8點新世界 完整版（無網路版權內容除外）｜西班牙大選變天，桑切斯8年執政告終，極右翼有望50年來首入閣",
-        "經濟日報：1分鐘看世界／西班牙人民黨贏得國會大選 極右政黨將入閣 50年首見"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公視新聞",
-          "title": "20261130 8點新世界 完整版（無網路版權內容除外）｜西班牙大選變天，桑切斯8年執政告終，極右翼有望50年來首入閣",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8ySmpkb1FFWkludUxRczRzdVFPVHNoV3JsLU0zRmg0T1lJUjJKeGJZVHQ4VGJBbnBhY1lLdjVBX1NtS3NzMklVc25jZw?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "1分鐘看世界／西班牙人民黨贏得國會大選 極右政黨將入閣 50年首見",
-          "url": "https://money.udn.com/money/story/5599/9911859"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "title": "拉下佀廣洋不夠！於北辰宣佈重整旗鼓  參選2028立委對決萬美玲",
-      "summary": [
-        "自由時報：拉下佀廣洋不夠！於北辰宣佈重整旗鼓  參選2028立委對決萬美玲",
-        "ETtoday：拉下佀廣洋只「治標」！　於北辰宣佈投入2028立委對決萬美玲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "拉下佀廣洋不夠！於北辰宣佈重整旗鼓  參選2028立委對決萬美玲",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5658882"
-        },
-        {
-          "source": "ETtoday",
-          "title": "拉下佀廣洋只「治標」！　於北辰宣佈投入2028立委對決萬美玲",
-          "url": "https://www.ettoday.net/news/20261201/3281214.htm"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "AI交易情緒轉弱　歐洲股市收盤小跌",
       "summary": [
         "自由時報：AI交易情緒轉弱　歐洲股市收盤小跌",
@@ -172,28 +157,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "南科紅利催生寳實頂級生活聚落- 日報",
-      "summary": [
-        "工商時報：南科紅利催生寳實頂級生活聚落- 日報",
-        "ETtoday：閃兵9藝人認罪一審獲緩刑！新北檢確定不上訴　免囚定讞日曝"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "南科紅利催生寳實頂級生活聚落- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2OWRuTEFEX3B6TzRuRXk3R2pUOUVvckx3aTJQbEZNaXJRX1NwMUNPRnZGTVNlUTdUQTJwR2p0ME1DdThVWkRENG1FR1VGamhSZlVjVXlUX0R6RzBJV2lz?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "閃兵9藝人認罪一審獲緩刑！新北檢確定不上訴　免囚定讞日曝",
-          "url": "https://www.ettoday.net/news/20261201/3281302.htm"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "title": "美國政府向企業示警　中國經商環境顯著惡化",
       "summary": [
         "經濟日報：美國政府向企業示警　中國經商環境顯著惡化",
@@ -214,7 +178,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "黃仁勳赴國會作證爆內鬥！民主黨控遭排除情報委員會 怒轟共和黨「阻擋真相」",
       "summary": [
         "自由時報：黃仁勳赴國會作證爆內鬥！民主黨控遭排除情報委員會 怒轟共和黨「阻擋真相」",
@@ -231,6 +195,48 @@
           "source": "經濟日報",
           "title": "黃仁勳赴國會 情報委員會卻被排除 民主黨怒批掩蓋醜聞",
           "url": "https://money.udn.com/money/story/5599/9912288"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "輝達華府GTC大會　皮衣造型黃仁勳將缺席",
+      "summary": [
+        "經濟日報：輝達華府GTC大會　皮衣造型黃仁勳將缺席",
+        "科技新報：輝達華府 GTC 大會，皮衣造型黃仁勳將缺席"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "輝達華府GTC大會　皮衣造型黃仁勳將缺席",
+          "url": "https://money.udn.com/money/story/5599/9912083"
+        },
+        {
+          "source": "科技新報",
+          "title": "輝達華府 GTC 大會，皮衣造型黃仁勳將缺席",
+          "url": "https://technews.tw/2026/12/01/jensen-huang-absent-nvidia-gtc-washington-dc-leather-jacket/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "日本女子遭推撞電車慘死！　20歲中國男嫌：鬧大事就能見媽媽",
+      "summary": [
+        "ETtoday：日本女子遭推撞電車慘死！　20歲中國男嫌：鬧大事就能見媽媽",
+        "經濟日報：日本女子遭推撞列車慘死！20歲中國兇嫌長相曝光 稱「是女的就可以」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "日本女子遭推撞電車慘死！　20歲中國男嫌：鬧大事就能見媽媽",
+          "url": "https://www.ettoday.net/news/20261201/3281234.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "日本女子遭推撞列車慘死！20歲中國兇嫌長相曝光 稱「是女的就可以」",
+          "url": "https://money.udn.com/money/story/5599/9912620"
         }
       ]
     }
@@ -286,48 +292,6 @@
     },
     {
       "rank": 3,
-      "title": "特斯拉股價因 SpaceX 收購臨近而上漲",
-      "summary": [
-        "Bloomberg Tech：特斯拉股價因 SpaceX 收購臨近而上漲",
-        "Yahoo Finance：隨著合併談判的進展，特斯拉股價上漲，SpaceX 股價下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "特斯拉股價因 SpaceX 收購臨近而上漲",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/tesla-shares-rise-on-report-spacex-takeover-is-drawing-near"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "隨著合併談判的進展，特斯拉股價上漲，SpaceX 股價下跌",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWhSZHprT2ZybTU4cTN6MGRkTmsydFRtTTF1X0djMTlPbDNQMEMxQ2drRlZSYWFFQklkR2gtR1dCeTFJSENUNjFydVp2WkVJanMxdGhDVHNEUmw0YllBRUxvYnhzVENpd01kTjRNaDZhMjh1ZDNqaEI3MGdKNG1yR3N3dTdYMVh6TGpCYlhkeFd0VTdnb1Y0R1hiQ0dsUER3X1B2Nk81UzVTZ3o5TGk4cmcxZ19UNnNXQ0l4SzYtWUk3UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "中國將對某些機器人實施出口管制",
-      "summary": [
-        "Nikkei Asia：中國將對某些機器人實施出口管制",
-        "Financial Times：中國控制可能用於軍事用途的「有腿」機器人的出口"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "中國將對某些機器人實施出口管制",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlBwek95RVVMamxUbHZUWGZGY1FBQ3paX1dxLXRUNV9WQmIyVjJGU0dvVEFBTlFVX3k0OUhDVTVZVU5abFBRUl9DVnl3Sk1uY19ORXliY2U3U01jZzE3OWRwVm9wcV9JTUxCd19LcGJCc1R1Mm9lWVlWZDFKNUV6UEtFZTZUUWk2a29VX2VCMWRHZVJHejZKV0ZZWWo?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "中國控制可能用於軍事用途的「有腿」機器人的出口",
-          "url": "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "CoreWeave 開始出售與 Meta 相關的 43 億美元貸款",
       "summary": [
         "Bloomberg Tech：CoreWeave 開始出售與 Meta 相關的 43 億美元貸款",
@@ -348,7 +312,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "加州對私募股權投資青少年運動數十億美元展開調查",
       "summary": [
         "The Guardian：加州對私募股權投資青少年運動數十億美元展開調查",
@@ -369,7 +333,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "Blackstone 支援的 Crux AI 旨在將晶片貸款增加至 290 億美元",
       "summary": [
         "Bloomberg Tech：Blackstone 支援的 Crux AI 旨在將晶片貸款增加至 290 億美元",
@@ -390,7 +354,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "洛杉磯地區準備迎接「危及生命」的降雨和洪水",
       "summary": [
         "Washington Post：洛杉磯地區準備迎接「危及生命」的降雨和洪水",
@@ -411,7 +375,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "多倫多證券交易所收高，人工智慧樂觀情緒抵消了強勁 GDP 資料帶來的利率擔憂",
       "summary": [
         "Investing.com：多倫多證券交易所收高，人工智慧樂觀情緒抵消了強勁 GDP 資料帶來的利率擔憂",
@@ -432,7 +396,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "中國的新出口規則可能會阻止美國獲得機器人硬體",
       "summary": [
         "Ars Technica：中國的新出口規則可能會阻止美國獲得機器人硬體",
@@ -449,6 +413,48 @@
           "source": "CNBC",
           "title": "中國限制人形機器人及其基礎技術的出口",
           "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "法官在行刑前三天暫停對胡德堡槍手的處決",
+      "summary": [
+        "Washington Post：法官在行刑前三天暫停對胡德堡槍手的處決",
+        "BBC World：美國法官暫停行刑隊對胡德堡攻擊者的處決"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "法官在行刑前三天暫停對胡德堡槍手的處決",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5"
+        },
+        {
+          "source": "BBC World",
+          "title": "美國法官暫停行刑隊對胡德堡攻擊者的處決",
+          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "日本人山內義光當選國際刑事法院法官",
+      "summary": [
+        "NHK新聞：日本人山內義光當選國際刑事法院法官",
+        "Nikkei Asia：日本歡迎山內溥當選國際刑事法院法官"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "日本人山內義光當選國際刑事法院法官",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84092"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "日本歡迎山內溥當選國際刑事法院法官",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVUMwWHZGcS1udWVkS1otelRQbDVjUFQ4NnFONllCeGlDM0NydEVsRGx3RDlkYVpzelpqRjJXMDhNSkpMbm9ZNndRR1hCS3d3ZEExVV90T25kMjczeC1SUGdvSnZsbC1iYzI2cGZBdUJibDlLdHJ3MG82di05a28yMldPM210ODZwREFfZFBzbXJxay1DUkN1cUROOVJMRE5iQ05CbGdtTExoc2JUNXZfSkg1aXk0ZTJLcFZKeDQwOVNyVTE3RGZGWA?oc=5"
         }
       ]
     }
