@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 18:27",
+  "updated_at": "2026-12-01 18:56",
   "taiwan": [
     {
       "rank": 1,
@@ -254,27 +254,6 @@
     },
     {
       "rank": 2,
-      "title": "為什麼 Rubrik 股票今天會暴跌？",
-      "summary": [
-        "Investing.com：為什麼 Rubrik 股票今天會暴跌？",
-        "WSJ Markets：今日股市：股票期貨小漲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼 Rubrik 股票今天會暴跌？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-rubrik-stock-tumbling-today-93CH-5057004"
-        },
-        {
-          "source": "WSJ Markets",
-          "title": "今日股市：股票期貨小漲",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "北韓總書記金正恩將於今天下午抵達北京",
       "summary": [
         "NHK新聞：北韓總書記金正恩將於今天下午抵達北京",
@@ -291,6 +270,27 @@
           "source": "BBC中文",
           "title": "金正恩訪華：專列預計下午抵達北京",
           "url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "今日股市：股票期貨小漲",
+      "summary": [
+        "WSJ Markets：今日股市：股票期貨小漲",
+        "Investing.com：為什麼威格斯股票今天會下跌？"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "今日股市：股票期貨小漲",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
+        },
+        {
+          "source": "Investing.com",
+          "title": "為什麼威格斯股票今天會下跌？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-victrex-stock-sliding-today-93CH-5057715"
         }
       ]
     },
@@ -422,22 +422,22 @@
     },
     {
       "rank": 10,
-      "title": "Nationwide稱英國房價連續第三個月下跌",
+      "title": "中國限制人形機器人及其基礎技術的出口",
       "summary": [
-        "Bloomberg Markets：Nationwide稱英國房價連續第三個月下跌",
-        "Financial Times：Nationwide稱英國房價連續第三個月下跌"
+        "CNBC：中國限制人形機器人及其基礎技術的出口",
+        "NHK新聞：中國限制高效能步行機器人出口，擔心軍事用途"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "Nationwide稱英國房價連續第三個月下跌",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/uk-house-prices-fall-for-third-straight-month-nationwide-says"
+          "source": "CNBC",
+          "title": "中國限制人形機器人及其基礎技術的出口",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
         },
         {
-          "source": "Financial Times",
-          "title": "Nationwide稱英國房價連續第三個月下跌",
-          "url": "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1"
+          "source": "NHK新聞",
+          "title": "中國限制高效能步行機器人出口，擔心軍事用途",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84643"
         }
       ]
     }
