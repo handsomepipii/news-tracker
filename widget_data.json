@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 18:56",
+  "updated_at": "2026-12-01 19:26",
   "taiwan": [
     {
       "rank": 1,
@@ -57,6 +57,33 @@
     },
     {
       "rank": 3,
+      "title": "Anthropic研究引發疑慮　後量子加密長期安全性受關注",
+      "summary": [
+        "經濟日報：Anthropic研究引發疑慮　後量子加密長期安全性受關注",
+        "自由時報：Anthropic研究引發疑慮 後量子加密長期安全性受關注",
+        "數位時代：網銀、LINE、比特幣還安全嗎？Anthropic證實AI找出「防量子加密」弱點，為何專家說現在免驚？"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "Anthropic研究引發疑慮　後量子加密長期安全性受關注",
+          "url": "https://money.udn.com/money/story/5599/9912630"
+        },
+        {
+          "source": "自由時報",
+          "title": "Anthropic研究引發疑慮 後量子加密長期安全性受關注",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5659230"
+        },
+        {
+          "source": "數位時代",
+          "title": "網銀、LINE、比特幣還安全嗎？Anthropic證實AI找出「防量子加密」弱點，為何專家說現在免驚？",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNkxJMHBiUnF3b1hmTVRfVDVWckhvc2Q3dUI0WU4xVDZJcmM4ZjdvSS1IblUyRlJUY2hfdk5ucE1Wam1pMnRQUi1SUGZPX0pnVkdvMGZUdjRoUEc3dkFzYnhhNFFNV3VKNHM4QWtxU2RIMklETERLRWppTFZkVmNJY1BjODhkdmp4U3pJSA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "商周Smart x 國泰投信【2027全球投資展望論壇-臺北場】",
       "summary": [
         "商業周刊：商周Smart x 國泰投信【2027全球投資展望論壇-臺北場】",
@@ -77,7 +104,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "中國留學生東京車站推陌生女撞電車慘死！被捕稱「鬧大事就能見媽媽」",
       "summary": [
         "經濟日報：中國留學生東京車站推陌生女撞電車慘死！被捕稱「鬧大事就能見媽媽」",
@@ -94,27 +121,6 @@
           "source": "自由時報",
           "title": "人渣！ 中國留學生在東京隨機推人落軌奪命 放話「想被判死刑」",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5659405"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "西半部今高溫上看29度 慎防日夜溫差！",
-      "summary": [
-        "自由時報：西半部今高溫上看29度 慎防日夜溫差！",
-        "公視新聞：20261201 公視AI手語天氣報導 ｜白天舒適早晚冷 西半部日夜溫差大"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "西半部今高溫上看29度 慎防日夜溫差！",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5658914"
-        },
-        {
-          "source": "公視新聞",
-          "title": "20261201 公視AI手語天氣報導 ｜白天舒適早晚冷 西半部日夜溫差大",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tREluWk4xS0hNUVBxa3k5MXZxWDVoR1FVSHZ4cmVsc2pwRk90VGQwZXVrNVhKMEVqMUd0UEFpREhUU0RSNFUtVTdobw?oc=5"
         }
       ]
     },
@@ -254,6 +260,33 @@
     },
     {
       "rank": 2,
+      "title": "Anthropic 表示密碼學研究結果不會威脅系統",
+      "summary": [
+        "Bloomberg Tech：Anthropic 表示密碼學研究結果不會威脅系統",
+        "CNBC：Anthropic 表示密碼學標準很脆弱，但不會構成直接威脅",
+        "Yahoo Finance：Anthropic 發現了密碼學的弱點，但沒有立即構成威脅"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Anthropic 表示密碼學研究結果不會威脅系統",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems"
+        },
+        {
+          "source": "CNBC",
+          "title": "Anthropic 表示密碼學標準很脆弱，但不會構成直接威脅",
+          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Anthropic 發現了密碼學的弱點，但沒有立即構成威脅",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlg0TXVCZjB6VWNaYXo1a0dlMDU1YzVSbHVZUVU2a3NncXV4UEEtR2F3VzNFT1F2dG5BYkJiMkU1d2dRSnFrNldUbWVVUmdkLThxTm9yaEd2dVlDdHZJSDdyLXNnWnBtWXJhZ2ExZUlWTHItd3c0eUw4d3NwRkw2TGVPTXVmSVhVdG5OamNPaE55X3RtTEpqaTFGZzBpSHFJUUdPSzBoNU9VUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "北韓總書記金正恩將於今天下午抵達北京",
       "summary": [
         "NHK新聞：北韓總書記金正恩將於今天下午抵達北京",
@@ -274,7 +307,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "今日股市：股票期貨小漲",
       "summary": [
         "WSJ Markets：今日股市：股票期貨小漲",
@@ -295,7 +328,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "法官在行刑前三天暫停對胡德堡槍手的處決",
       "summary": [
         "Washington Post：法官在行刑前三天暫停對胡德堡槍手的處決",
@@ -312,27 +345,6 @@
           "source": "BBC World",
           "title": "美國法官暫停行刑隊對胡德堡攻擊者的處決",
           "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Anthropic 表示密碼學研究結果不會威脅系統",
-      "summary": [
-        "Bloomberg Tech：Anthropic 表示密碼學研究結果不會威脅系統",
-        "CNBC：Anthropic 表示密碼學標準很脆弱，但不會構成直接威脅"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Anthropic 表示密碼學研究結果不會威脅系統",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems"
-        },
-        {
-          "source": "CNBC",
-          "title": "Anthropic 表示密碼學標準很脆弱，但不會構成直接威脅",
-          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
         }
       ]
     },
