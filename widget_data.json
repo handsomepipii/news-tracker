@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 10:56",
+  "updated_at": "2026-12-01 11:25",
   "taiwan": [
     {
       "rank": 1,
@@ -35,6 +35,33 @@
     },
     {
       "rank": 2,
+      "title": "中華電信突發重訊！遭駭客利用AI自動化工具攻擊 4.6萬筆個資疑遭未授權存取",
+      "summary": [
+        "財訊：中華電信突發重訊！遭駭客利用AI自動化工具攻擊 4.6萬筆個資疑遭未授權存取",
+        "iThome：中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
+        "公開資訊觀測站重訊：駭客用AI狂攻！中華電信「4.6萬筆抽獎個資」外洩 發重訊說明"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "財訊",
+          "title": "中華電信突發重訊！遭駭客利用AI自動化工具攻擊 4.6萬筆個資疑遭未授權存取",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43MmNqb3N2SUdoUW1MZi1pQzBBUlJPampuNVFNUFpBcWJ3aHpDMDNjZkhLaDNCeHFHWTRudURDbi1lTk9Jbmh5dUNWbzhyd2xZaUtxQVNqeTVvQU1MWTFvU1NsVmdjTkRRb1pQdUdwc0xRcWtWdW9Da2NqRQ?oc=5"
+        },
+        {
+          "source": "iThome",
+          "title": "中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
+          "url": "https://www.ithome.com.tw/news/180911"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "駭客用AI狂攻！中華電信「4.6萬筆抽獎個資」外洩 發重訊說明",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VcEJGWWtNd2lZUHlFRE5WRkFKNjljZmJ2STJQeE1wSkVRYV8xb1J5VzhqY3VEQ1dqUjVxQ0hSQzMyVmctbUNOOFYycHlnU2M?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
       "summary": [
         "自由時報：華府若重啟戰端　伊朗國安首長：美國將迎來經濟危機",
@@ -61,7 +88,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "黃仁勳將赴國會聯席約談　眾院情報委員會臨時退出",
       "summary": [
         "自由時報：黃仁勳將赴國會聯席約談　眾院情報委員會臨時退出",
@@ -82,7 +109,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "東京女大生遭推落鐵軌身亡 中國籍留學生涉隨機殺人",
       "summary": [
         "經濟日報：東京女大生遭推落鐵軌身亡 中國籍留學生涉隨機殺人",
@@ -103,7 +130,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "美股續強！費半早盤漲2％ 臺積ADR勁揚近4％",
       "summary": [
         "自由時報：美股續強！費半早盤漲2％ 臺積ADR勁揚近4％",
@@ -124,7 +151,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "20261130 8點新世界 完整版（無網路版權內容除外）｜西班牙大選變天，桑切斯8年執政告終，極右翼有望50年來首入閣",
       "summary": [
         "公視新聞：20261130 8點新世界 完整版（無網路版權內容除外）｜西班牙大選變天，桑切斯8年執政告終，極右翼有望50年來首入閣",
@@ -145,7 +172,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "拉下佀廣洋不夠！於北辰宣佈重整旗鼓  參選2028立委對決萬美玲",
       "summary": [
         "自由時報：拉下佀廣洋不夠！於北辰宣佈重整旗鼓  參選2028立委對決萬美玲",
@@ -166,7 +193,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "AI交易情緒轉弱　歐洲股市收盤小跌",
       "summary": [
         "自由時報：AI交易情緒轉弱　歐洲股市收盤小跌",
@@ -187,7 +214,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "南科紅利催生寳實頂級生活聚落- 日報",
       "summary": [
         "工商時報：南科紅利催生寳實頂級生活聚落- 日報",
@@ -206,64 +233,11 @@
           "url": "https://www.ettoday.net/news/20261201/3281302.htm"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "黃仁勳赴國會作證爆內鬥！民主黨控遭排除情報委員會 怒轟共和黨「阻擋真相」",
-      "summary": [
-        "自由時報：黃仁勳赴國會作證爆內鬥！民主黨控遭排除情報委員會 怒轟共和黨「阻擋真相」",
-        "經濟日報：黃仁勳赴國會 情報委員會卻被排除 民主黨怒批掩蓋醜聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黃仁勳赴國會作證爆內鬥！民主黨控遭排除情報委員會 怒轟共和黨「阻擋真相」",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5658942"
-        },
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳赴國會 情報委員會卻被排除 民主黨怒批掩蓋醜聞",
-          "url": "https://money.udn.com/money/story/5599/9912288"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "蘋果與新聞出版商達成協議，讓 Siri AI 更有用",
-      "summary": [
-        "TechCrunch：蘋果與新聞出版商達成協議，讓 Siri AI 更有用",
-        "The Verge：蘋果透過與多家新聞出版商達成許可協議來改善 Siri 人工智慧的反應",
-        "Investing.com：蘋果利用新聞出版商來增強 Siri AI 的反應能力"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "TechCrunch",
-          "title": "蘋果與新聞出版商達成協議，讓 Siri AI 更有用",
-          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
-        },
-        {
-          "source": "The Verge",
-          "title": "蘋果透過與多家新聞出版商達成許可協議來改善 Siri 人工智慧的反應",
-          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
-        },
-        {
-          "source": "Investing.com",
-          "title": "蘋果利用新聞出版商來增強 Siri AI 的反應能力",
-          "url": "https://www.investing.com/news/stock-market-news/apple-taps-news-publishers-to-power-responses-from-siri-ai-5056380"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "Apple 與新聞出版商合作改善 Siri 人工智慧回應",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-teams-up-with-news-publishers-to-improve-siri-ai-responses"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "美國警告：中國加強監管 美企在華經營風險上升",
       "summary": [
         "法廣RFI：美國警告：中國加強監管 美企在華經營風險上升",
@@ -290,70 +264,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "CoreWeave 為 Meta 推出 43 億美元錢包貸款",
-      "summary": [
-        "Bloomberg Tech：CoreWeave 為 Meta 推出 43 億美元錢包貸款",
-        "Yahoo Finance：CoreWeave 尋求與 Meta 合約相關的 43 億美元貸款"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "CoreWeave 為 Meta 推出 43 億美元錢包貸款",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-30/coreweave-launches-4-3-billion-chip-loan-for-meta-video"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "CoreWeave 尋求與 Meta 合約相關的 43 億美元貸款",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOFhmOFZvVmNiWmJnQzZBaW1wV1BhUUNhZTdyd2R0d2xwajlNNXFlMXRFRnA4ZHhNNC04U1d6SEJiSW1sWnZySG5LMUdyS2JLb3FGWGZDRS1vb1ZxdHBTTllxLUtyNHk5MFllOHdYUmlDSjQ2TS05cndGdV9zSVYtQURUTUI1aS00WlUxTG55dkJmZVVueTItLTBUb2dCQVlURy1tQklRSEgwcV9SQkFN?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Anthropic 推遲新模型，敦促制定規則以減緩人工智慧發展",
-      "summary": [
-        "Bloomberg Tech：Anthropic 推遲新模型，敦促制定規則以減緩人工智慧發展",
-        "TechCrunch：由於 Amodei 呼籲制定法律減緩前沿發展，Anthropic 推遲了其下一個人工智慧模型"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Anthropic 推遲新模型，敦促制定規則以減緩人工智慧發展",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "由於 Amodei 呼籲制定法律減緩前沿發展，Anthropic 推遲了其下一個人工智慧模型",
-          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "2026 年網路星期一最佳遊戲筆記型電腦優惠",
-      "summary": [
-        "Tom's Hardware：2026 年網路星期一最佳遊戲筆記型電腦優惠",
-        "Wired：我發現的最佳網路星期一遊戲優惠（2026）"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Tom's Hardware",
-          "title": "2026 年網路星期一最佳遊戲筆記型電腦優惠",
-          "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060"
-        },
-        {
-          "source": "Wired",
-          "title": "我發現的最佳網路星期一遊戲優惠（2026）",
-          "url": "https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026/"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 2,
       "title": "特斯拉與 SpaceX 合併：投資者的關鍵綜效、機會與風險",
       "summary": [
         "Investing.com：特斯拉與 SpaceX 合併：投資者的關鍵綜效、機會與風險",
@@ -374,7 +285,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 3,
       "title": "中國宣佈對部分機器人及相關技術實施出口管制",
       "summary": [
         "法廣RFI：中國宣佈對部分機器人及相關技術實施出口管制",
@@ -395,7 +306,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 4,
       "title": "伯納姆表示，針對英國退休金部門的網路攻擊是“人工智慧驅動的”",
       "summary": [
         "Financial Times：伯納姆表示，針對英國退休金部門的網路攻擊是“人工智慧驅動的”",
@@ -416,7 +327,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 5,
       "title": "Apple Music 的 Replay 2026 與新的「Replay All Time」儀錶板一起推出",
       "summary": [
         "TechCrunch：Apple Music 的 Replay 2026 與新的「Replay All Time」儀錶板一起推出",
@@ -437,7 +348,70 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 6,
+      "title": "我發現的最佳網路星期一遊戲優惠（2026）",
+      "summary": [
+        "Wired：我發現的最佳網路星期一遊戲優惠（2026）",
+        "Tom's Hardware：2026 網路星期一最佳遊戲椅優惠"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Wired",
+          "title": "我發現的最佳網路星期一遊戲優惠（2026）",
+          "url": "https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026/"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "2026 網路星期一最佳遊戲椅優惠",
+          "url": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts-sale"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "蘋果利用新聞出版商來增強 Siri AI 的反應能力",
+      "summary": [
+        "Investing.com：蘋果利用新聞出版商來增強 Siri AI 的反應能力",
+        "Bloomberg Tech：Apple 與新聞出版商合作改善 Siri 人工智慧回應"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "蘋果利用新聞出版商來增強 Siri AI 的反應能力",
+          "url": "https://www.investing.com/news/stock-market-news/apple-taps-news-publishers-to-power-responses-from-siri-ai-5056380"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "Apple 與新聞出版商合作改善 Siri 人工智慧回應",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-teams-up-with-news-publishers-to-improve-siri-ai-responses"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "由於 Amodei 呼籲制定法律減緩前沿發展，Anthropic 推遲了其下一個人工智慧模型",
+      "summary": [
+        "TechCrunch：由於 Amodei 呼籲制定法律減緩前沿發展，Anthropic 推遲了其下一個人工智慧模型",
+        "Bloomberg Tech：Anthropic 推遲新模型，敦促制定規則以減緩人工智慧發展"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "由於 Amodei 呼籲制定法律減緩前沿發展，Anthropic 推遲了其下一個人工智慧模型",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "Anthropic 推遲新模型，敦促制定規則以減緩人工智慧發展",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "特斯拉股價因 SpaceX 收購臨近而上漲",
       "summary": [
         "Bloomberg Tech：特斯拉股價因 SpaceX 收購臨近而上漲",
@@ -454,6 +428,27 @@
           "source": "Yahoo Finance",
           "title": "隨著合併談判的進展，特斯拉股價上漲，SpaceX 股價下跌",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWhSZHprT2ZybTU4cTN6MGRkTmsydFRtTTF1X0djMTlPbDNQMEMxQ2drRlZSYWFFQklkR2gtR1dCeTFJSENUNjFydVp2WkVJanMxdGhDVHNEUmw0YllBRUxvYnhzVENpd01kTjRNaDZhMjh1ZDNqaEI3MGdKNG1yR3N3dTdYMVh6TGpCYlhkeFd0VTdnb1Y0R1hiQ0dsUER3X1B2Nk81UzVTZ3o5TGk4cmcxZ19UNnNXQ0l4SzYtWUk3UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "CoreWeave 開始出售與 Meta 相關的 43 億美元貸款",
+      "summary": [
+        "Bloomberg Tech：CoreWeave 開始出售與 Meta 相關的 43 億美元貸款",
+        "Yahoo Finance：CoreWeave 尋求與 Meta 合約相關的 43 億美元貸款"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "CoreWeave 開始出售與 Meta 相關的 43 億美元貸款",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-30/ai-boom-has-upended-credit-s-playbook-for-market-stress-video"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "CoreWeave 尋求與 Meta 合約相關的 43 億美元貸款",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOFhmOFZvVmNiWmJnQzZBaW1wV1BhUUNhZTdyd2R0d2xwajlNNXFlMXRFRnA4ZHhNNC04U1d6SEJiSW1sWnZySG5LMUdyS2JLb3FGWGZDRS1vb1ZxdHBTTllxLUtyNHk5MFllOHdYUmlDSjQ2TS05cndGdV9zSVYtQURUTUI1aS00WlUxTG55dkJmZVVueTItLTBUb2dCQVlURy1tQklRSEgwcV9SQkFN?oc=5"
         }
       ]
     }
