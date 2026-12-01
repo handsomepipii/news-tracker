@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 13:56",
+  "updated_at": "2026-12-01 14:27",
   "taiwan": [
     {
       "rank": 1,
@@ -143,6 +143,27 @@
     },
     {
       "rank": 6,
+      "title": "新莊建案鄰棟磚牆倒塌 3工人活埋不治",
+      "summary": [
+        "自由時報：新莊建案鄰棟磚牆倒塌 3工人活埋不治",
+        "公視新聞：20261201 公視早安新聞完整版（無網路版權內容除外）｜新北新莊建案鄰房磚牆倒塌3名工人遭埋送醫不治｜ 公視新聞PNN"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "新莊建案鄰棟磚牆倒塌 3工人活埋不治",
+          "url": "https://news.ltn.com.tw/news/society/paper/1780545"
+        },
+        {
+          "source": "公視新聞",
+          "title": "20261201 公視早安新聞完整版（無網路版權內容除外）｜新北新莊建案鄰房磚牆倒塌3名工人遭埋送醫不治｜ 公視新聞PNN",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VV3I3UEd6Y09iX3JHMlpQTm9CT2hCWl9nY3dXbk1sUU13ZVR1bjExMi1uVXBLWEYtSUVSRTMxUVZELWRhMGNCMElsbw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "黃仁勳將赴國會聯席約談　眾院情報委員會臨時退出",
       "summary": [
         "自由時報：黃仁勳將赴國會聯席約談　眾院情報委員會臨時退出",
@@ -163,7 +184,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "鄭麗文結盟侯友宜進軍2028？侯幕僚斥：無中生有的放話毫無意義",
       "summary": [
         "自由時報：鄭麗文結盟侯友宜進軍2028？侯幕僚斥：無中生有的放話毫無意義",
@@ -184,7 +205,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "美國政府向企業示警　中國經商環境顯著惡化",
       "summary": [
         "經濟日報：美國政府向企業示警　中國經商環境顯著惡化",
@@ -205,7 +226,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "黃仁勳赴國會作證爆內鬥！民主黨控遭排除情報委員會 怒轟共和黨「阻擋真相」",
       "summary": [
         "自由時報：黃仁勳赴國會作證爆內鬥！民主黨控遭排除情報委員會 怒轟共和黨「阻擋真相」",
@@ -222,27 +243,6 @@
           "source": "經濟日報",
           "title": "黃仁勳赴國會 情報委員會卻被排除 民主黨怒批掩蓋醜聞",
           "url": "https://money.udn.com/money/story/5599/9912288"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "輝達華府GTC大會　皮衣造型黃仁勳將缺席",
-      "summary": [
-        "經濟日報：輝達華府GTC大會　皮衣造型黃仁勳將缺席",
-        "科技新報：輝達華府 GTC 大會，皮衣造型黃仁勳將缺席"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "輝達華府GTC大會　皮衣造型黃仁勳將缺席",
-          "url": "https://money.udn.com/money/story/5599/9912083"
-        },
-        {
-          "source": "科技新報",
-          "title": "輝達華府 GTC 大會，皮衣造型黃仁勳將缺席",
-          "url": "https://technews.tw/2026/12/01/jensen-huang-absent-nvidia-gtc-washington-dc-leather-jacket/"
         }
       ]
     }
@@ -298,6 +298,27 @@
     },
     {
       "rank": 3,
+      "title": "北韓總書記金正恩將於今天下午抵達北京",
+      "summary": [
+        "NHK新聞：北韓總書記金正恩將於今天下午抵達北京",
+        "BBC中文：金正恩訪華：專列預計下午抵達北京"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "北韓總書記金正恩將於今天下午抵達北京",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84122"
+        },
+        {
+          "source": "BBC中文",
+          "title": "金正恩訪華：專列預計下午抵達北京",
+          "url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "加州對私募股權投資青少年運動數十億美元展開調查",
       "summary": [
         "The Guardian：加州對私募股權投資青少年運動數十億美元展開調查",
@@ -318,7 +339,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Blackstone 支援的 Crux AI 旨在將晶片貸款增加至 290 億美元",
       "summary": [
         "Bloomberg Tech：Blackstone 支援的 Crux AI 旨在將晶片貸款增加至 290 億美元",
@@ -339,7 +360,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "洛杉磯地區準備迎接「危及生命」的降雨和洪水",
       "summary": [
         "Washington Post：洛杉磯地區準備迎接「危及生命」的降雨和洪水",
@@ -360,7 +381,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "多倫多證券交易所收高，人工智慧樂觀情緒抵消了強勁 GDP 資料帶來的利率擔憂",
       "summary": [
         "Investing.com：多倫多證券交易所收高，人工智慧樂觀情緒抵消了強勁 GDP 資料帶來的利率擔憂",
@@ -381,7 +402,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "中國的新出口規則可能會阻止美國獲得機器人硬體",
       "summary": [
         "Ars Technica：中國的新出口規則可能會阻止美國獲得機器人硬體",
@@ -402,7 +423,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "法官在行刑前三天暫停對胡德堡槍手的處決",
       "summary": [
         "Washington Post：法官在行刑前三天暫停對胡德堡槍手的處決",
@@ -423,7 +444,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "日本人山內義光當選國際刑事法院法官",
       "summary": [
         "NHK新聞：日本人山內義光當選國際刑事法院法官",
@@ -440,27 +461,6 @@
           "source": "Nikkei Asia",
           "title": "日本歡迎山內溥當選國際刑事法院法官",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVUMwWHZGcS1udWVkS1otelRQbDVjUFQ4NnFONllCeGlDM0NydEVsRGx3RDlkYVpzelpqRjJXMDhNSkpMbm9ZNndRR1hCS3d3ZEExVV90T25kMjczeC1SUGdvSnZsbC1iYzI2cGZBdUJibDlLdHJ3MG82di05a28yMldPM210ODZwREFfZFBzbXJxay1DUkN1cUROOVJMRE5iQ05CbGdtTExoc2JUNXZfSkg1aXk0ZTJLcFZKeDQwOVNyVTE3RGZGWA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "八人涉嫌協助槍殺警察的逃犯被捕",
-      "summary": [
-        "BBC World：八人涉嫌協助槍殺警察的逃犯被捕",
-        "The Guardian：德齊·弗里曼：警方稱，有八人因涉嫌幫助殺害逃犯而在三州被捕"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "八人涉嫌協助槍殺警察的逃犯被捕",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "The Guardian",
-          "title": "德齊·弗里曼：警方稱，有八人因涉嫌幫助殺害逃犯而在三州被捕",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR25LeVBSU1dTdFlGQTFkLURaNEdyRHJ1c1hrcGpNUkF0X0cxRG9hUXB0UUJCMGR5alNZRDNNdlNKeDdkTlIyeW5ZLXk5bW1QZG5TWGNPclZhWXd6UVdKZGtfR2VjdjVIZ3NUU1lkQlltUURoUnhIOVZSdFJtVmdxOFZNcWxEUk50Q0xrb2hINVRSOTNGV1RNd0pNbVc4V2xDeFNWeHpzcWxCYl9KTGN3YWs5MlJwTUR2bkVJbGZDbXZxamc0?oc=5"
         }
       ]
     }
