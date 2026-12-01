@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 11:25",
+  "updated_at": "2026-12-01 11:56",
   "taiwan": [
     {
       "rank": 1,
@@ -110,27 +110,6 @@
     },
     {
       "rank": 5,
-      "title": "東京女大生遭推落鐵軌身亡 中國籍留學生涉隨機殺人",
-      "summary": [
-        "經濟日報：東京女大生遭推落鐵軌身亡 中國籍留學生涉隨機殺人",
-        "自由時報：悚！東京JR站中國籍留學生隨機推人落軌 20歲女遭撞慘死"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "東京女大生遭推落鐵軌身亡 中國籍留學生涉隨機殺人",
-          "url": "https://money.udn.com/money/story/5599/9911771"
-        },
-        {
-          "source": "自由時報",
-          "title": "悚！東京JR站中國籍留學生隨機推人落軌 20歲女遭撞慘死",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5658880"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "美股續強！費半早盤漲2％ 臺積ADR勁揚近4％",
       "summary": [
         "自由時報：美股續強！費半早盤漲2％ 臺積ADR勁揚近4％",
@@ -147,6 +126,27 @@
           "source": "ETtoday",
           "title": "美股四大指數收紅！費半領漲2.74％　臺積電漲逾3％",
           "url": "https://www.ettoday.net/news/20261201/3281218.htm"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "悚！東京JR站中國籍留學生隨機推人落軌 20歲女遭撞慘死",
+      "summary": [
+        "自由時報：悚！東京JR站中國籍留學生隨機推人落軌 20歲女遭撞慘死",
+        "經濟日報：中國留學生東京車站推陌生女撞電車慘死！被捕稱「鬧大事就能見媽媽」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "悚！東京JR站中國籍留學生隨機推人落軌 20歲女遭撞慘死",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5658880"
+        },
+        {
+          "source": "經濟日報",
+          "title": "中國留學生東京車站推陌生女撞電車慘死！被捕稱「鬧大事就能見媽媽」",
+          "url": "https://money.udn.com/money/story/5599/9912530"
         }
       ]
     },
@@ -286,90 +286,6 @@
     },
     {
       "rank": 3,
-      "title": "中國宣佈對部分機器人及相關技術實施出口管制",
-      "summary": [
-        "法廣RFI：中國宣佈對部分機器人及相關技術實施出口管制",
-        "Nikkei Asia：中國將對某些機器人實施出口管制"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "中國宣佈對部分機器人及相關技術實施出口管制",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261130-%E4%B8%AD%E5%9C%8B%E5%B0%8D%E9%83%A8%E5%88%86%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%8F%8A%E7%9B%B8%E9%97%9C%E6%8A%80%E8%A1%93%E5%AF%A6%E6%96%BD%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "中國將對某些機器人實施出口管制",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlBwek95RVVMamxUbHZUWGZGY1FBQ3paX1dxLXRUNV9WQmIyVjJGU0dvVEFBTlFVX3k0OUhDVTVZVU5abFBRUl9DVnl3Sk1uY19ORXliY2U3U01jZzE3OWRwVm9wcV9JTUxCd19LcGJCc1R1Mm9lWVlWZDFKNUV6UEtFZTZUUWk2a29VX2VCMWRHZVJHejZKV0ZZWWo?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "伯納姆表示，針對英國退休金部門的網路攻擊是“人工智慧驅動的”",
-      "summary": [
-        "Financial Times：伯納姆表示，針對英國退休金部門的網路攻擊是“人工智慧驅動的”",
-        "TechCrunch：英國稱對福利部門的網路攻擊是“人工智慧驅動的”"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "伯納姆表示，針對英國退休金部門的網路攻擊是“人工智慧驅動的”",
-          "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "英國稱對福利部門的網路攻擊是“人工智慧驅動的”",
-          "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Apple Music 的 Replay 2026 與新的「Replay All Time」儀錶板一起推出",
-      "summary": [
-        "TechCrunch：Apple Music 的 Replay 2026 與新的「Replay All Time」儀錶板一起推出",
-        "The Verge：Apple Music Replay 2026 現已推出，可檢視您的整段歷史記錄"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TechCrunch",
-          "title": "Apple Music 的 Replay 2026 與新的「Replay All Time」儀錶板一起推出",
-          "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Apple Music Replay 2026 現已推出，可檢視您的整段歷史記錄",
-          "url": "https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "我發現的最佳網路星期一遊戲優惠（2026）",
-      "summary": [
-        "Wired：我發現的最佳網路星期一遊戲優惠（2026）",
-        "Tom's Hardware：2026 網路星期一最佳遊戲椅優惠"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Wired",
-          "title": "我發現的最佳網路星期一遊戲優惠（2026）",
-          "url": "https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026/"
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "2026 網路星期一最佳遊戲椅優惠",
-          "url": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts-sale"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "蘋果利用新聞出版商來增強 Siri AI 的反應能力",
       "summary": [
         "Investing.com：蘋果利用新聞出版商來增強 Siri AI 的反應能力",
@@ -390,28 +306,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "由於 Amodei 呼籲制定法律減緩前沿發展，Anthropic 推遲了其下一個人工智慧模型",
-      "summary": [
-        "TechCrunch：由於 Amodei 呼籲制定法律減緩前沿發展，Anthropic 推遲了其下一個人工智慧模型",
-        "Bloomberg Tech：Anthropic 推遲新模型，敦促制定規則以減緩人工智慧發展"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TechCrunch",
-          "title": "由於 Amodei 呼籲制定法律減緩前沿發展，Anthropic 推遲了其下一個人工智慧模型",
-          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "Anthropic 推遲新模型，敦促制定規則以減緩人工智慧發展",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 4,
       "title": "特斯拉股價因 SpaceX 收購臨近而上漲",
       "summary": [
         "Bloomberg Tech：特斯拉股價因 SpaceX 收購臨近而上漲",
@@ -432,7 +327,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 5,
+      "title": "中國將對某些機器人實施出口管制",
+      "summary": [
+        "Nikkei Asia：中國將對某些機器人實施出口管制",
+        "Financial Times：中國控制可能用於軍事用途的「有腿」機器人的出口"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "中國將對某些機器人實施出口管制",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlBwek95RVVMamxUbHZUWGZGY1FBQ3paX1dxLXRUNV9WQmIyVjJGU0dvVEFBTlFVX3k0OUhDVTVZVU5abFBRUl9DVnl3Sk1uY19ORXliY2U3U01jZzE3OWRwVm9wcV9JTUxCd19LcGJCc1R1Mm9lWVlWZDFKNUV6UEtFZTZUUWk2a29VX2VCMWRHZVJHejZKV0ZZWWo?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "中國控制可能用於軍事用途的「有腿」機器人的出口",
+          "url": "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "CoreWeave 開始出售與 Meta 相關的 43 億美元貸款",
       "summary": [
         "Bloomberg Tech：CoreWeave 開始出售與 Meta 相關的 43 億美元貸款",
@@ -449,6 +365,90 @@
           "source": "Yahoo Finance",
           "title": "CoreWeave 尋求與 Meta 合約相關的 43 億美元貸款",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOFhmOFZvVmNiWmJnQzZBaW1wV1BhUUNhZTdyd2R0d2xwajlNNXFlMXRFRnA4ZHhNNC04U1d6SEJiSW1sWnZySG5LMUdyS2JLb3FGWGZDRS1vb1ZxdHBTTllxLUtyNHk5MFllOHdYUmlDSjQ2TS05cndGdV9zSVYtQURUTUI1aS00WlUxTG55dkJmZVVueTItLTBUb2dCQVlURy1tQklRSEgwcV9SQkFN?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "加州對私募股權投資青少年運動數十億美元展開調查",
+      "summary": [
+        "The Guardian：加州對私募股權投資青少年運動數十億美元展開調查",
+        "Bloomberg Markets：隨著青少年運動成本飆升，加州瞄準私募股權"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "加州對私募股權投資青少年運動數十億美元展開調查",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmlqa0E2RHV2eE0tcEpaeXZEU1Z1c0VKRGRUZ1NIS3JVT2JjTTVUZlNpR2dsNUxXM3I4dVlNamtsbDl5TXZha2YzZmFTcklhYVFmTDFnc0I2ZzYteDdDZlVOY0hjY0xFMlJEUEx1ZXhRRWhaM0huVHBKaUYyeF9hbFpOby1xRnF1LS16OTRrT3EyR2gxMkpTUjRkRzZUVnJTa2c?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "隨著青少年運動成本飆升，加州瞄準私募股權",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/california-targets-private-equity-as-youth-sports-costs-soar"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Blackstone 支援的 Crux AI 旨在將晶片貸款增加至 290 億美元",
+      "summary": [
+        "Bloomberg Tech：Blackstone 支援的 Crux AI 旨在將晶片貸款增加至 290 億美元",
+        "Investing.com：Crux AI 尋求將晶片貸款提高至 $29B，由 Blackstone 支援"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Blackstone 支援的 Crux AI 旨在將晶片貸款增加至 290 億美元",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Crux AI 尋求將晶片貸款提高至 $29B，由 Blackstone 支援",
+          "url": "https://www.investing.com/news/stock-market-news/crux-ai-seeks-to-raise-chip-loan-to-29b-backed-by-blackstone-93CH-5056713"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "洛杉磯地區準備迎接「危及生命」的降雨和洪水",
+      "summary": [
+        "Washington Post：洛杉磯地區準備迎接「危及生命」的降雨和洪水",
+        "BBC World：洛杉磯為「危及生命」的風暴和山洪做好準備"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "洛杉磯地區準備迎接「危及生命」的降雨和洪水",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjY3X0JvaHVHVWhLZDRCcnZ4SmwwU1dmalQ3ZjgxeWF1WXl5LXl4c1Y3R3Y4aDZxVUl3MWU0WWZPTzhoaUpiUnlTaXRyYTdQVEwzd2ZCLVdveFRBN1NTdXV6NE9oTGJFQkM5VFJPQV9ZN2o4ZUNjSi13TkdQMDZlNFZKOXN0Vm5ubFp1WjBlSkpQRjRXbDJsYUtwZGkxUkx4VHhfSGVmblg?oc=5"
+        },
+        {
+          "source": "BBC World",
+          "title": "洛杉磯為「危及生命」的風暴和山洪做好準備",
+          "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "多倫多證券交易所收高，人工智慧樂觀情緒抵消了強勁 GDP 資料帶來的利率擔憂",
+      "summary": [
+        "Investing.com：多倫多證券交易所收高，人工智慧樂觀情緒抵消了強勁 GDP 資料帶來的利率擔憂",
+        "Bloomberg Tech：隨著人類反彈和人工智慧樂觀情緒回歸，股市上漲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "多倫多證券交易所收高，人工智慧樂觀情緒抵消了強勁 GDP 資料帶來的利率擔憂",
+          "url": "https://www.investing.com/news/stock-market-news/tsx-closes-higher-as-ai-optimism-offsets-rate-concerns-after-strong-gdp-data-5056924"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "隨著人類反彈和人工智慧樂觀情緒回歸，股市上漲",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-30/the-close-11-30-2026-video"
         }
       ]
     }
