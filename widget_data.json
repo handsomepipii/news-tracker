@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 20:27",
+  "updated_at": "2026-12-01 20:58",
   "taiwan": [
     {
       "rank": 1,
@@ -302,27 +302,6 @@
     },
     {
       "rank": 4,
-      "title": "日本人山內義光當選國際刑事法院法官",
-      "summary": [
-        "NHK新聞：日本人山內義光當選國際刑事法院法官",
-        "Nikkei Asia：日本歡迎山內溥當選國際刑事法院法官"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "日本人山內義光當選國際刑事法院法官",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84092"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "日本歡迎山內溥當選國際刑事法院法官",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVUMwWHZGcS1udWVkS1otelRQbDVjUFQ4NnFONllCeGlDM0NydEVsRGx3RDlkYVpzelpqRjJXMDhNSkpMbm9ZNndRR1hCS3d3ZEExVV90T25kMjczeC1SUGdvSnZsbC1iYzI2cGZBdUJibDlLdHJ3MG82di05a28yMldPM210ODZwREFfZFBzbXJxay1DUkN1cUROOVJMRE5iQ05CbGdtTExoc2JUNXZfSkg1aXk0ZTJLcFZKeDQwOVNyVTE3RGZGWA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "八人涉嫌協助槍殺警察的逃犯被捕",
       "summary": [
         "BBC World：八人涉嫌協助槍殺警察的逃犯被捕",
@@ -343,7 +322,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "西班牙右轉是對歐洲的警告嗎？",
       "summary": [
         "The Guardian：西班牙右轉是對歐洲的警告嗎？",
@@ -364,7 +343,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "中國限制人形機器人及其基礎技術的出口",
       "summary": [
         "CNBC：中國限制人形機器人及其基礎技術的出口",
@@ -385,7 +364,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Nationwide稱英國房價連續第三個月下跌",
       "summary": [
         "Bloomberg Markets：Nationwide稱英國房價連續第三個月下跌",
@@ -402,6 +381,27 @@
           "source": "Financial Times",
           "title": "Nationwide稱英國房價連續第三個月下跌",
           "url": "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "指控基金 Danantara Indonesia 首席投資長辭職",
+      "summary": [
+        "Investing.com：指控基金 Danantara Indonesia 首席投資長辭職",
+        "Financial Times：印尼主權財富基金投資老闆突然辭職"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "指控基金 Danantara Indonesia 首席投資長辭職",
+          "url": "https://www.investing.com/news/stock-market-news/sovereign-fund-danantara-indonesiaschief-investment-officer-steps-down-5057555"
+        },
+        {
+          "source": "Financial Times",
+          "title": "印尼主權財富基金投資老闆突然辭職",
+          "url": "https://www.ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1"
         }
       ]
     },
