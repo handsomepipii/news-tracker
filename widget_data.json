@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 04:28",
+  "updated_at": "2026-12-02 04:57",
   "taiwan": [
     {
       "rank": 1,
@@ -45,27 +45,6 @@
     },
     {
       "rank": 3,
-      "title": "日本年度流行語出爐  冬奧花滑金牌組合「璃來龍」獲大賞",
-      "summary": [
-        "自由時報：日本年度流行語出爐  冬奧花滑金牌組合「璃來龍」獲大賞",
-        "經濟日報：日本年度流行語出爐 冬奧花滑金牌組合「璃來龍」獲大賞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "日本年度流行語出爐  冬奧花滑金牌組合「璃來龍」獲大賞",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5659672"
-        },
-        {
-          "source": "經濟日報",
-          "title": "日本年度流行語出爐 冬奧花滑金牌組合「璃來龍」獲大賞",
-          "url": "https://money.udn.com/money/story/5599/9913490"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "新竹東興圳光藝節 週六登場",
       "summary": [
         "自由時報：新竹東興圳光藝節 週六登場",
@@ -86,7 +65,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "直擊1987解嚴原件！法務部走訪國家檔案館 深化行政透明與人權保障",
       "summary": [
         "自由時報：直擊1987解嚴原件！法務部走訪國家檔案館 深化行政透明與人權保障",
@@ -107,7 +86,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "傳黃仁勳擬「棄車保帥」平息高層內鬨 將撤換女財務長、限期騰空辦公室",
       "summary": [
         "自由時報：傳黃仁勳擬「棄車保帥」平息高層內鬨 將撤換女財務長、限期騰空辦公室",
@@ -128,7 +107,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "【資安日報】12月1日，中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
       "summary": [
         "iThome：【資安日報】12月1日，中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
@@ -149,7 +128,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "AWS 推 Quick 辦公三件套迎戰微軟、Google：AI 代理有自己的遊標，可與員工共編檔案",
       "summary": [
         "科技報橘：AWS 推 Quick 辦公三件套迎戰微軟、Google：AI 代理有自己的遊標，可與員工共編檔案",
@@ -170,7 +149,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "傳上海臺辦高層來不了雙城論壇　北市府：不樂見阻礙交流",
       "summary": [
         "ETtoday：傳上海臺辦高層來不了雙城論壇　北市府：不樂見阻礙交流",
@@ -191,7 +170,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "諾蘭拍《奧德賽》細節控！麥特戴蒙海上真綁桅杆　60公尺外踢碗嚇呆派汀森",
       "summary": [
         "ETtoday：諾蘭拍《奧德賽》細節控！麥特戴蒙海上真綁桅杆　60公尺外踢碗嚇呆派汀森",
@@ -208,6 +187,27 @@
           "source": "自由時報",
           "title": "諾蘭拍《奧德賽》實拍瘋了！麥特戴蒙真被綁桅杆 羅勃派汀森曝60公尺外「踢碗」細節",
           "url": "https://ent.ltn.com.tw/news/breakingnews/5659951"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "新北警爆派出所長涉性侵 檢方諭知30萬交保",
+      "summary": [
+        "自由時報：新北警爆派出所長涉性侵 檢方諭知30萬交保",
+        "ETtoday：快訊／新北派出所所長涉性侵女記者！檢方複訊後諭知30萬交保"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "新北警爆派出所長涉性侵 檢方諭知30萬交保",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5659902"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／新北派出所所長涉性侵女記者！檢方複訊後諭知30萬交保",
+          "url": "https://www.ettoday.net/news/20261201/3281716.htm"
         }
       ]
     }
@@ -252,6 +252,38 @@
     },
     {
       "rank": 2,
+      "title": "北韓金正恩在中國與習近平舉行會談",
+      "summary": [
+        "Financial Times：北韓金正恩在中國與習近平舉行會談",
+        "CNBC：北韓金正恩與中國習近平進行歷史性國事訪問",
+        "The Guardian：金正恩首次訪華期間與習近平舉行會談"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "北韓金正恩在中國與習近平舉行會談",
+          "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706?syn-25a6b1a6=1"
+        },
+        {
+          "source": "CNBC",
+          "title": "北韓金正恩與中國習近平進行歷史性國事訪問",
+          "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
+        },
+        {
+          "source": "The Guardian",
+          "title": "金正恩首次訪華期間與習近平舉行會談",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQXzhDWFpQYmUxN3dydkFDQUpPRDQ5aTFyS3ZUV2pjU3ZDcVg4ZmJxcFUzcC1jczlmazdYQ0o3ck4wR2RkelJDZkJ3UFhpNm9oaDRCNGwtS2tyeFZMNkNjWkxoTmt5YUZOY1UtYmswUFdweEp0SGhsMllMLXpIeHVJdkJrbVY1LThFM1NxX1M4eVV5Q05OMUx4ME43dV9sajM4R2NjQnFmbWc2b3I0TUg0MFZCdGhjQjgzVVJlZ3NpMTRFMk0?oc=5"
+        },
+        {
+          "source": "Washington Post",
+          "title": "金正恩會見習近平進行國事訪問，努力加強關係",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTndvZndHYnAwSVo1Zk1PcXJYWVZZOXpoREpNZklMOHVLMWttbHlFOElaclR2XzRqNUdwY01XT24yT2w5RS1xb2lBNWV2Zkx1WVNBbTVuSXd1alF4dHFJTkZQV1l6WWVhcldLNGliRzVlc2lXVkh2TFNsenF0cDJBMndPMlZ4Wm9qVXNNY3JCU1lramgwbTdrVW1CWUEtQ1dFQzRTVmFyQ0JWNVVud2xuelZR?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "當地媒體稱福特將結束在德國的汽車生產",
       "summary": [
         "Investing.com：當地媒體稱福特將結束在德國的汽車生產",
@@ -278,7 +310,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "中國對49國免簽政策延長至2028年底，前八月外國公民入境人次同比增20%",
       "summary": [
         "法廣RFI：中國對49國免簽政策延長至2028年底，前八月外國公民入境人次同比增20%",
@@ -305,7 +337,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "美國警告在華經營風險上升後，北京指責“抹黑中國營商環境”",
       "summary": [
         "法廣RFI：美國警告在華經營風險上升後，北京指責“抹黑中國營商環境”",
@@ -332,7 +364,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "Nvidia 開發太空 GPU 系統，將於明年與 SpaceX 一起發射",
       "summary": [
         "CNBC：Nvidia 開發太空 GPU 系統，將於明年與 SpaceX 一起發射",
@@ -359,7 +391,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "川普移民鎮壓後美國人口將下降",
       "summary": [
         "Financial Times：川普移民鎮壓後美國人口將下降",
@@ -386,7 +418,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
       "summary": [
         "Financial Times：聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
@@ -413,28 +445,28 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "今日股市：股票期貨小漲",
+      "rank": 9,
+      "title": "Anthropic 表示已發現加密技術的理論弱點",
       "summary": [
-        "WSJ Markets：今日股市：股票期貨小漲",
-        "Investing.com：為什麼威格斯股票今天會下跌？"
+        "BBC World：Anthropic 表示已發現加密技術的理論弱點",
+        "Bloomberg Tech：Anthropic 發現一些用於保護敏感資料的加密技術有缺陷"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "WSJ Markets",
-          "title": "今日股市：股票期貨小漲",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
+          "source": "BBC World",
+          "title": "Anthropic 表示已發現加密技術的理論弱點",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "Investing.com",
-          "title": "為什麼威格斯股票今天會下跌？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-victrex-stock-sliding-today-93CH-5057715"
+          "source": "Bloomberg Tech",
+          "title": "Anthropic 發現一些用於保護敏感資料的加密技術有缺陷",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-flaws-in-some-encryption-video"
         }
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "加州起訴伯克希爾涉嫌天然氣操縱計劃",
       "summary": [
         "Bloomberg Markets：加州起訴伯克希爾涉嫌天然氣操縱計劃",
@@ -451,27 +483,6 @@
           "source": "Investing.com",
           "title": "加州起訴伯克希爾試點單位涉嫌操縱天然氣價格",
           "url": "https://www.investing.com/news/stock-market-news/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices-5059048"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "金正恩抵京開啟首次對華國事訪問，分析指意在向美展示“中國站在他身後”",
-      "summary": [
-        "法廣RFI：金正恩抵京開啟首次對華國事訪問，分析指意在向美展示“中國站在他身後”",
-        "The Guardian：金正恩首次訪華期間與習近平舉行會談"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "金正恩抵京開啟首次對華國事訪問，分析指意在向美展示“中國站在他身後”",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261201-%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E4%BA%AC%EF%BC%8C%E5%88%86%E6%9E%90%E6%8C%87%E5%B8%8C%E6%9C%9B%E7%A2%BA%E8%AA%8D%E8%8B%A5%E7%BE%8E%E6%9C%9D%E9%87%8D%E5%95%9F%E5%B0%8D%E8%A9%B1%E8%83%BD%E5%90%A6%E7%8D%B2%E5%8F%96%E5%8C%97%E4%BA%AC%E6%94%AF%E6%8C%81"
-        },
-        {
-          "source": "The Guardian",
-          "title": "金正恩首次訪華期間與習近平舉行會談",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQXzhDWFpQYmUxN3dydkFDQUpPRDQ5aTFyS3ZUV2pjU3ZDcVg4ZmJxcFUzcC1jczlmazdYQ0o3ck4wR2RkelJDZkJ3UFhpNm9oaDRCNGwtS2tyeFZMNkNjWkxoTmt5YUZOY1UtYmswUFdweEp0SGhsMllMLXpIeHVJdkJrbVY1LThFM1NxX1M4eVV5Q05OMUx4ME43dV9sajM4R2NjQnFmbWc2b3I0TUg0MFZCdGhjQjgzVVJlZ3NpMTRFMk0?oc=5"
         }
       ]
     }
