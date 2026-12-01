@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 05:58",
+  "updated_at": "2026-12-02 06:27",
   "taiwan": [
     {
       "rank": 1,
@@ -284,60 +284,6 @@
     },
     {
       "rank": 3,
-      "title": "當地媒體稱福特將結束在德國的汽車生產",
-      "summary": [
-        "Investing.com：當地媒體稱福特將結束在德國的汽車生產",
-        "CNBC：福特將終止在德國的汽車生產 收取高達 22 億美元的費用",
-        "德國之聲：福特明年將停止在德國境內的汽車生產"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "當地媒體稱福特將結束在德國的汽車生產",
-          "url": "https://www.investing.com/news/stock-market-news/ford-to-end-vehicle-production-in-germany-ntv-reports-5057814"
-        },
-        {
-          "source": "CNBC",
-          "title": "福特將終止在德國的汽車生產 收取高達 22 億美元的費用",
-          "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
-        },
-        {
-          "source": "德國之聲",
-          "title": "福特明年將停止在德國境內的汽車生產",
-          "url": "https://www.dw.com/zh/福特明年将停止在德国境内的汽车生产/a-80108695?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Nvidia 開發太空 GPU 系統，將於明年與 SpaceX 一起發射",
-      "summary": [
-        "CNBC：Nvidia 開發太空 GPU 系統，將於明年與 SpaceX 一起發射",
-        "The Verge：Nvidia 公佈了專為 SpaceX 衛星設計的人工智慧伺服器，該衛星將於明年發射",
-        "Yahoo Finance：Nvidia 推出與 SpaceX 合作設計的軌道資料中心的天基人工智慧伺服器"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "Nvidia 開發太空 GPU 系統，將於明年與 SpaceX 一起發射",
-          "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
-        },
-        {
-          "source": "The Verge",
-          "title": "Nvidia 公佈了專為 SpaceX 衛星設計的人工智慧伺服器，該衛星將於明年發射",
-          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "Nvidia 推出與 SpaceX 合作設計的軌道資料中心的天基人工智慧伺服器",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSEJhbWNaZEFyR1BZSkVQdTZacGtDQVktcEU5TnQ1NTBEa0ZwZl9iMDJqUGFVOENtUFZSNXdFR0dFM0hTSnVIWjZROHZMSGtpOGNGOFgzSDZhNGVkbUYyUUNaTTdsM1hfZUxoQ0RNYkk2SFE2akFBQ0VUZ0RaQVB1NWQwbHNsYnJ2Njk3ay1QbF9FZ2RVMVIzTE5VOG53U1FySnA3Mzk1Y2dRUUtNX09QTjVPRGZIMmo0NnFOSlhfSVk4eU5kVDJyWW9wUUZuT042NE1xRjI5Mms?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "川普移民鎮壓後美國人口將下降",
       "summary": [
         "Financial Times：川普移民鎮壓後美國人口將下降",
@@ -364,7 +310,34 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "title": "由於高成本和中國競爭，福特將停止在德國生產汽車",
+      "summary": [
+        "Investing.com：由於高成本和中國競爭，福特將停止在德國生產汽車",
+        "CNBC：福特將終止在德國的汽車生產 收取高達 22 億美元的費用",
+        "德國之聲：福特明年將停止在德國境內的汽車生產"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "由於高成本和中國競爭，福特將停止在德國生產汽車",
+          "url": "https://www.investing.com/news/stock-market-news/ford-to-stop-producing-cars-in-germany-due-to-high-costs-chinese-rivalry-5057934"
+        },
+        {
+          "source": "CNBC",
+          "title": "福特將終止在德國的汽車生產 收取高達 22 億美元的費用",
+          "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
+        },
+        {
+          "source": "德國之聲",
+          "title": "福特明年將停止在德國境內的汽車生產",
+          "url": "https://www.dw.com/zh/福特明年将停止在德国境内的汽车生产/a-80108695?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
       "summary": [
         "Financial Times：聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
@@ -391,7 +364,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "加州起訴伯克希爾涉嫌天然氣操縱計劃",
       "summary": [
         "Bloomberg Markets：加州起訴伯克希爾涉嫌天然氣操縱計劃",
@@ -412,7 +385,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "資訊顯示，2026 年 OpenAI 的現金消耗將達到 450 億美元",
       "summary": [
         "Bloomberg Tech：資訊顯示，2026 年 OpenAI 的現金消耗將達到 450 億美元",
@@ -433,28 +406,7 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "福特汽車公司將結束德國汽車生產100年歷史",
-      "summary": [
-        "Financial Times：福特汽車公司將結束德國汽車生產100年歷史",
-        "BBC World：100多年後福特將結束在德國的汽車生產"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "福特汽車公司將結束德國汽車生產100年歷史",
-          "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1"
-        },
-        {
-          "source": "BBC World",
-          "title": "100多年後福特將結束在德國的汽車生產",
-          "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 8,
       "title": "Nvidia 宣佈 Nemotron 4，開放模型冠軍黃仁勳重新掌舵",
       "summary": [
         "CNBC：Nvidia 宣佈 Nemotron 4，開放模型冠軍黃仁勳重新掌舵",
@@ -471,6 +423,48 @@
           "source": "Yahoo Finance",
           "title": "自CEO傳奇以來，Nvidia在首屆GTC首次推出Nemotron 4系列開放式AI模型",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaExIVnFBcG1Va3NXNDBFS1N3Y2RWb0tUQjhVZzZoRmNmc01EWHFHbTJ2aURkNm9Ya2p5bW9YamdGak5zT3Nha3FldEJUMHdEaFdBQmxib2twR0RZTVVJLUtBZXBpckZvQ1UwZ1hDZGdMZFMySHZncF9HeHptZEMtRUo5anRJOVNqMTAwaUR5WDQwbThjZW5MY1VieVhENTZ2UGk1QmhmeDExNlM0QUMtNUdfZi1mZWlaNUdTYm5uNC0xQmxPRUV6alFKN2RlZ3g5WXBJ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "川普政府就中國風險向美國企業發出警告",
+      "summary": [
+        "Bloomberg Markets：川普政府就中國風險向美國企業發出警告",
+        "Washington Post：川普政府就在中國做生意的危險發出警告"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "川普政府就中國風險向美國企業發出警告",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/the-pulse-12-1-2026-video"
+        },
+        {
+          "source": "Washington Post",
+          "title": "川普政府就在中國做生意的危險發出警告",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2FxTWp6bEU1ZXE0MzczSUJkdWJjVjVacHBoOTlzZnRTV0NtTl9SLXd2dndDeTY3ZDB2Zkh2LWxuNks2ODlwWVl2blBhRVI5Y0plbHlYZjBLTWNKaE5vbk9mbE8za0dheDNxUnlJNXhNRkRzbm83VjNaRzlVdHYzTmlvUzNWOXJRcWYta3NOcjB5dzJveDlGYTBpUnREcUkzeDRNNHRsc2hzY09wZHJPUXZSTEVYMnUtXy0xRU12X2lFMGNVVDNSSDRWTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "黃仁勳因間諜醜聞面臨國會走鋼絲",
+      "summary": [
+        "CNBC：黃仁勳因間諜醜聞面臨國會走鋼絲",
+        "Financial Times：黃因與疑似間諜有染而受到國會盤問"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "黃仁勳因間諜醜聞面臨國會走鋼絲",
+          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html"
+        },
+        {
+          "source": "Financial Times",
+          "title": "黃因與疑似間諜有染而受到國會盤問",
+          "url": "https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343?syn-25a6b1a6=1"
         }
       ]
     }
