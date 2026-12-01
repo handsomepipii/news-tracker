@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 22:27",
+  "updated_at": "2026-12-01 22:57",
   "taiwan": [
     {
       "rank": 1,
@@ -30,27 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
-      "summary": [
-        "iThome：中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
-        "公開資訊觀測站重訊：駭客用AI狂攻！中華電信「4.6萬筆抽獎個資」外洩 發重訊說明"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "iThome",
-          "title": "中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
-          "url": "https://www.ithome.com.tw/news/180911"
-        },
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "駭客用AI狂攻！中華電信「4.6萬筆抽獎個資」外洩 發重訊說明",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VcEJGWWtNd2lZUHlFRE5WRkFKNjljZmJ2STJQeE1wSkVRYV8xb1J5VzhqY3VEQ1dqUjVxQ0hSQzMyVmctbUNOOFYycHlnU2M?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "中國留學生東京車站推陌生女撞電車慘死！被捕稱「鬧大事就能見媽媽」",
       "summary": [
         "經濟日報：中國留學生東京車站推陌生女撞電車慘死！被捕稱「鬧大事就能見媽媽」",
@@ -67,6 +46,27 @@
           "source": "自由時報",
           "title": "人渣！ 中國留學生在東京隨機推人落軌奪命 放話「想被判死刑」",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5659405"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "駭客用AI狂攻！中華電信「4.6萬筆抽獎個資」外洩 發重訊說明",
+      "summary": [
+        "公開資訊觀測站重訊：駭客用AI狂攻！中華電信「4.6萬筆抽獎個資」外洩 發重訊說明",
+        "iThome：【資安日報】12月1日，中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "駭客用AI狂攻！中華電信「4.6萬筆抽獎個資」外洩 發重訊說明",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VcEJGWWtNd2lZUHlFRE5WRkFKNjljZmJ2STJQeE1wSkVRYV8xb1J5VzhqY3VEQ1dqUjVxQ0hSQzMyVmctbUNOOFYycHlnU2M?oc=5"
+        },
+        {
+          "source": "iThome",
+          "title": "【資安日報】12月1日，中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
+          "url": "https://www.ithome.com.tw/news/180920"
         }
       ]
     },
@@ -114,106 +114,106 @@
     },
     {
       "rank": 6,
-      "title": "控OpenAI竊取至少481項機密 蘋果：這只是「冰山一角」",
+      "title": "美智庫：北京面臨抉擇 2028是否繼續押注鄭麗文",
       "summary": [
-        "自由時報：控OpenAI竊取至少481項機密 蘋果：這只是「冰山一角」",
-        "經濟日報：蘋果指控 OpenAI 竊取481項商業秘密 並表示硬體負責人扮演關鍵角色"
+        "自由時報：美智庫：北京面臨抉擇 2028是否繼續押注鄭麗文",
+        "ETtoday：美智庫學者：北京面臨抉擇　2028是否「繼續押注鄭麗文」"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "控OpenAI竊取至少481項機密 蘋果：這只是「冰山一角」",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5658952"
+          "title": "美智庫：北京面臨抉擇 2028是否繼續押注鄭麗文",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5659142"
         },
         {
-          "source": "經濟日報",
-          "title": "蘋果指控 OpenAI 竊取481項商業秘密 並表示硬體負責人扮演關鍵角色",
-          "url": "https://money.udn.com/money/story/5599/9912988"
+          "source": "ETtoday",
+          "title": "美智庫學者：北京面臨抉擇　2028是否「繼續押注鄭麗文」",
+          "url": "https://www.ettoday.net/news/20261201/3281495.htm"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "中國管制人型、帶腿機器人出口，強化科技戰略佈局",
+      "title": "希捷獲升評、估硬碟短缺延續至 2028 年  股價彈",
       "summary": [
-        "科技新報：中國管制人型、帶腿機器人出口，強化科技戰略佈局",
-        "科技報橘：中國腿式機器人出口新規：符合 7 項指標之一即列管，關節、軟體與技術也要許可"
+        "科技新報：希捷獲升評、估硬碟短缺延續至 2028 年  股價彈",
+        "MoneyDJ理財網：希捷獲升評、估硬碟短缺延續至2028年股價彈- 新聞"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "科技新報",
-          "title": "中國管制人型、帶腿機器人出口，強化科技戰略佈局",
-          "url": "https://technews.tw/2026/12/01/china-controls-export-of-legged-robots-with-possible-military-use/"
+          "title": "希捷獲升評、估硬碟短缺延續至 2028 年  股價彈",
+          "url": "https://finance.technews.tw/2026/12/01/seagate-upgraded-to-buy/"
         },
         {
-          "source": "科技報橘",
-          "title": "中國腿式機器人出口新規：符合 7 項指標之一即列管，關節、軟體與技術也要許可",
-          "url": "https://techorange.com/2026/12/01/china-legged-robot-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+          "source": "MoneyDJ理財網",
+          "title": "希捷獲升評、估硬碟短缺延續至2028年股價彈- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzI4cWNKQktPMGxOT3l3VVlHQVhjOUlDNU1PRnYyYXRIYmNZVmJHYlYtZTZhSm9BbVVpVlVGRzF0NV9wUmZnZDR4eU5xVV8tckoxazV5dnpBbHIyazBnOXdqRVdEMmhmYnZ4c1R6eGNSYmRpQ2thWVg2R0JfLTBCd3FTZERVQnQzNVJfSy1peFZ1QQ?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "美股觸底有譜？艾克曼：Fed 會後股市反攻有望",
+      "title": "測得AI工具入侵內部網路　加拿大擬暫時關閉公共網頁",
       "summary": [
-        "科技新報：美股觸底有譜？艾克曼：Fed 會後股市反攻有望",
-        "MoneyDJ理財網：美股觸底有譜？艾克曼：Fed會後股市反攻有望- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "美股觸底有譜？艾克曼：Fed 會後股市反攻有望",
-          "url": "https://finance.technews.tw/2026/12/01/us-stocks-bottoming-ackman-fed-meeting-rally-potential/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "美股觸底有譜？艾克曼：Fed會後股市反攻有望- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeTQwakFucjI3blNtUGx4aXZ3Zlg5M2dkOGp1bVgxblNfaGJsWFRUeGZ3V3FpcUE3aVRMUF92Y0tLN1FXZ3BBN0tiUks4ejh1R1pQNHl3TlB4RUY1cC1GX0F3WWNfMDgtLVJ3V1hFMnd5NmVHUi1YTzBBNWdvOHNXRy1tcENLTjFfNjR5Z1BGOGprQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "財富效應助攻  美網購星期一銷售額衝 156 億美元",
-      "summary": [
-        "科技新報：財富效應助攻  美網購星期一銷售額衝 156 億美元",
-        "MoneyDJ理財網：財富效應助攻美網購星期一銷售額衝156億美元- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "財富效應助攻  美網購星期一銷售額衝 156 億美元",
-          "url": "https://technews.tw/2026/12/01/cyber-monday-sales-reach-up-to-15-6-billion-in-us-despite-inflation-woes/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "財富效應助攻美網購星期一銷售額衝156億美元- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEhDNEZ5N0NWb3dCMGNoQXMwVnFtYjB0akdCNERacS0zeUM5RndqdDhDeFN6Z0hyQWtSM2lBaTBSQ3NpZE1WWFlUcEhVRFlXZWt1T1g4WFR2WldvUkR0WFhqbXUtS2lxMU8zY2V5YjkyZmY4ekZwbERKRFU4WmVXcHQ3WXdZRGNvdmV2T3prYmdZQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "川普：以色列組成新政府前　不應再打伊朗",
-      "summary": [
-        "經濟日報：川普：以色列組成新政府前　不應再打伊朗",
-        "ETtoday：川普潑冷水！反對以色列組成新政府前打伊朗　恐重挫納坦雅胡"
+        "經濟日報：測得AI工具入侵內部網路　加拿大擬暫時關閉公共網頁",
+        "科技新報：測得 AI 工具入侵內部網路，加拿大擬暫時關閉公共網頁"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "經濟日報",
-          "title": "川普：以色列組成新政府前　不應再打伊朗",
-          "url": "https://money.udn.com/money/story/5599/9912444"
+          "title": "測得AI工具入侵內部網路　加拿大擬暫時關閉公共網頁",
+          "url": "https://money.udn.com/money/story/5599/9912514"
+        },
+        {
+          "source": "科技新報",
+          "title": "測得 AI 工具入侵內部網路，加拿大擬暫時關閉公共網頁",
+          "url": "https://infosecu.technews.tw/2026/12/01/ai-tools-internal-network-detection-canada-public-webpage-shutdown/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "AI公司200億元售超微　芬蘭企業家薩林轉攻國防強調戰略自主",
+      "summary": [
+        "經濟日報：AI公司200億元售超微　芬蘭企業家薩林轉攻國防強調戰略自主",
+        "科技新報：AI 公司 200 億元售超微，芬蘭企業家薩林轉攻國防強調戰略自主"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "AI公司200億元售超微　芬蘭企業家薩林轉攻國防強調戰略自主",
+          "url": "https://money.udn.com/money/story/5599/9912492"
+        },
+        {
+          "source": "科技新報",
+          "title": "AI 公司 200 億元售超微，芬蘭企業家薩林轉攻國防強調戰略自主",
+          "url": "https://technews.tw/2026/12/01/ai-company-sells-to-amd-20-billion-yuan-finnish-entrepreneur-salin-pivots-to-defense-strategic-autonomy/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "睽違44年國是訪問！金正恩赴中國晤習近平 南韓情報院曝「1目的」",
+      "summary": [
+        "自由時報：睽違44年國是訪問！金正恩赴中國晤習近平 南韓情報院曝「1目的」",
+        "ETtoday：快訊／金正恩列車到了！44年首次國是訪問　北京車站維安現況曝"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "睽違44年國是訪問！金正恩赴中國晤習近平 南韓情報院曝「1目的」",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5659146"
         },
         {
           "source": "ETtoday",
-          "title": "川普潑冷水！反對以色列組成新政府前打伊朗　恐重挫納坦雅胡",
-          "url": "https://www.ettoday.net/news/20261201/3281363.htm"
+          "title": "快訊／金正恩列車到了！44年首次國是訪問　北京車站維安現況曝",
+          "url": "https://www.ettoday.net/news/20261201/3281506.htm"
         }
       ]
     }
@@ -221,6 +221,33 @@
   "global": [
     {
       "rank": 1,
+      "title": "金正恩訪華：專列預計下午抵達北京",
+      "summary": [
+        "BBC中文：金正恩訪華：專列預計下午抵達北京",
+        "NHK新聞：北韓總書記金正恩抵達中國北京 新華社",
+        "韓聯社：快訊：疑似金正恩所乘列車抵達北京"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "金正恩訪華：專列預計下午抵達北京",
+          "url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "北韓總書記金正恩抵達中國北京 新華社",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84303"
+        },
+        {
+          "source": "韓聯社",
+          "title": "快訊：疑似金正恩所乘列車抵達北京",
+          "url": "https://cn.yna.co.kr/view/ACK20261201002200881"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "華盛頓警告中國商業風險不斷增加",
       "summary": [
         "Bloomberg Markets：華盛頓警告中國商業風險不斷增加",
@@ -247,28 +274,61 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "北韓總書記金正恩將於今天下午抵達北京",
+      "rank": 3,
+      "title": "中國對49國免簽政策延長至2028年底，前八月外國公民入境人次同比增20%",
       "summary": [
-        "NHK新聞：北韓總書記金正恩將於今天下午抵達北京",
-        "BBC中文：金正恩訪華：專列預計下午抵達北京"
+        "法廣RFI：中國對49國免簽政策延長至2028年底，前八月外國公民入境人次同比增20%",
+        "德國之聲：中國延長對49國單方面免籤政策至2028年底",
+        "Nikkei Asia：中國將49個國家免簽入境政策延長至2028年"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "北韓總書記金正恩將於今天下午抵達北京",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84122"
+          "source": "法廣RFI",
+          "title": "中國對49國免簽政策延長至2028年底，前八月外國公民入境人次同比增20%",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261201-%E4%B8%AD%E5%9C%8B%E5%B0%87%E5%85%8D%E7%B0%BD%E5%85%A5%E5%A2%83%E6%94%BF%E7%AD%96%E5%BB%B6%E9%95%B7%E8%87%B32028%E5%B9%B4%E5%BA%95%EF%BC%8C%E5%89%8D%E5%85%AB%E6%9C%88%E5%A4%96%E5%9C%8B%E5%85%AC%E6%B0%91%E5%85%A5%E5%A2%83%E4%BA%BA%E6%AC%A1%E5%90%8C%E6%AF%94%E5%A2%9E20"
         },
         {
-          "source": "BBC中文",
-          "title": "金正恩訪華：專列預計下午抵達北京",
-          "url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss"
+          "source": "德國之聲",
+          "title": "中國延長對49國單方面免籤政策至2028年底",
+          "url": "https://www.dw.com/zh/中国延长对49国单方面免签政策至2028年底/a-80107127?maca=chi-rss-chi-all-1127-rdf"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "中國將49個國家免簽入境政策延長至2028年",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcWk2Nm5sUVFtT0hidHJYRmpWOVZHeXRoZVcwMktvR1UtVEdzOHB0ZXpKNzNKZGFTSDJxXzJhU002QmtwbXczYVJMQlBIanNTWTdEMXV6RGxuQTlIQVFZNEtmazZMRzF4X2luT2dtdVhORnJ0ams4N2U4Qm1XN1F0V0xYY1d1MGY2LUVWMkdzaTM0MEtqbFNWbFpBdTVON3R1Q1NJMFJJOVNhVGhsYVdfMkJHR1dEd2hZY0tCbl9B?oc=5"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "黃說他沒有向中國間諜嫌疑人提供敏感訊息",
+      "summary": [
+        "Financial Times：黃說他沒有向中國間諜嫌疑人提供敏感訊息",
+        "法廣RFI：黃仁勳出席閉門聽證會前表示：從不認為黃樂是中國間諜",
+        "BBC World：黃仁勳告訴立法者，他不相信自己向所謂的中國間諜提供了敏感訊息"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "黃說他沒有向中國間諜嫌疑人提供敏感訊息",
+          "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "黃仁勳出席閉門聽證會前表示：從不認為黃樂是中國間諜",
+          "url": "https://www.rfi.fr/tw/%E7%A7%91%E6%8A%80%E8%88%87%E6%96%87%E5%8C%96/20261201-%E9%BB%83%E4%BB%81%E5%8B%B3%E5%87%BA%E5%B8%AD%E9%96%89%E9%96%80%E8%81%BD%E8%AD%89%E6%9C%83%E5%89%8D%E8%A1%A8%E7%A4%BA-%E5%BE%9E%E6%9C%AA%E6%83%B3%E5%88%B0%E9%BB%83%E6%A8%82%E6%98%AF%E4%B8%AD%E5%9C%8B%E9%96%93%E8%AB%9C"
+        },
+        {
+          "source": "BBC World",
+          "title": "黃仁勳告訴立法者，他不相信自己向所謂的中國間諜提供了敏感訊息",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "今日股市：股票期貨小漲",
       "summary": [
         "WSJ Markets：今日股市：股票期貨小漲",
@@ -289,7 +349,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "當地媒體稱福特將結束在德國的汽車生產",
       "summary": [
         "Investing.com：當地媒體稱福特將結束在德國的汽車生產",
@@ -310,7 +370,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "中國限制人形機器人及其基礎技術的出口",
       "summary": [
         "CNBC：中國限制人形機器人及其基礎技術的出口",
@@ -331,7 +391,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "Nationwide稱英國房價連續第三個月下跌",
       "summary": [
         "Bloomberg Markets：Nationwide稱英國房價連續第三個月下跌",
@@ -352,7 +412,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "指控基金 Danantara Indonesia 首席投資長辭職",
       "summary": [
         "Investing.com：指控基金 Danantara Indonesia 首席投資長辭職",
@@ -373,7 +433,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "英偉達黃仁勳因涉嫌中國間諜而面臨國會國家安全質詢",
       "summary": [
         "BBC World：英偉達黃仁勳因涉嫌中國間諜而面臨國會國家安全質詢",
@@ -390,48 +450,6 @@
           "source": "BBC中文",
           "title": "黃仁勳涉「中國間諜」爭議，赴國會接受質詢",
           "url": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "詳訊：金正恩抵京 開啟首次對華國事訪問",
-      "summary": [
-        "韓聯社：詳訊：金正恩抵京 開啟首次對華國事訪問",
-        "法廣RFI：金正恩抵京開啟首次對華國事訪問，分析指意在向美展示“中國站在他身後”"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "韓聯社",
-          "title": "詳訊：金正恩抵京 開啟首次對華國事訪問",
-          "url": "https://cn.yna.co.kr/view/ACK20261201003800881"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "金正恩抵京開啟首次對華國事訪問，分析指意在向美展示“中國站在他身後”",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261201-%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E4%BA%AC%EF%BC%8C%E5%88%86%E6%9E%90%E6%8C%87%E5%B8%8C%E6%9C%9B%E7%A2%BA%E8%AA%8D%E8%8B%A5%E7%BE%8E%E6%9C%9D%E9%87%8D%E5%95%9F%E5%B0%8D%E8%A9%B1%E8%83%BD%E5%90%A6%E7%8D%B2%E5%8F%96%E5%8C%97%E4%BA%AC%E6%94%AF%E6%8C%81"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Anthropic 表示密碼學標準很脆弱，但不會構成直接威脅",
-      "summary": [
-        "CNBC：Anthropic 表示密碼學標準很脆弱，但不會構成直接威脅",
-        "Yahoo Finance：Anthropic 發現了密碼學的弱點，但沒有立即構成威脅"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "Anthropic 表示密碼學標準很脆弱，但不會構成直接威脅",
-          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "Anthropic 發現了密碼學的弱點，但沒有立即構成威脅",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlg0TXVCZjB6VWNaYXo1a0dlMDU1YzVSbHVZUVU2a3NncXV4UEEtR2F3VzNFT1F2dG5BYkJiMkU1d2dRSnFrNldUbWVVUmdkLThxTm9yaEd2dVlDdHZJSDdyLXNnWnBtWXJhZ2ExZUlWTHItd3c0eUw4d3NwRkw2TGVPTXVmSVhVdG5OamNPaE55X3RtTEpqaTFGZzBpSHFJUUdPSzBoNU9VUQ?oc=5"
         }
       ]
     }
