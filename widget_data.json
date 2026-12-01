@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 04:57",
+  "updated_at": "2026-12-02 05:27",
   "taiwan": [
     {
       "rank": 1,
@@ -45,27 +45,6 @@
     },
     {
       "rank": 3,
-      "title": "新竹東興圳光藝節 週六登場",
-      "summary": [
-        "自由時報：新竹東興圳光藝節 週六登場",
-        "ETtoday：選後假日何處去？富岡鐵道藝術生活節、桃園仙草嘉年華登場"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "新竹東興圳光藝節 週六登場",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5659718"
-        },
-        {
-          "source": "ETtoday",
-          "title": "選後假日何處去？富岡鐵道藝術生活節、桃園仙草嘉年華登場",
-          "url": "https://www.ettoday.net/news/20261201/3281697.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "直擊1987解嚴原件！法務部走訪國家檔案館 深化行政透明與人權保障",
       "summary": [
         "自由時報：直擊1987解嚴原件！法務部走訪國家檔案館 深化行政透明與人權保障",
@@ -86,7 +65,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "傳黃仁勳擬「棄車保帥」平息高層內鬨 將撤換女財務長、限期騰空辦公室",
       "summary": [
         "自由時報：傳黃仁勳擬「棄車保帥」平息高層內鬨 將撤換女財務長、限期騰空辦公室",
@@ -107,7 +86,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "【資安日報】12月1日，中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
       "summary": [
         "iThome：【資安日報】12月1日，中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
@@ -128,7 +107,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "AWS 推 Quick 辦公三件套迎戰微軟、Google：AI 代理有自己的遊標，可與員工共編檔案",
       "summary": [
         "科技報橘：AWS 推 Quick 辦公三件套迎戰微軟、Google：AI 代理有自己的遊標，可與員工共編檔案",
@@ -149,7 +128,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "傳上海臺辦高層來不了雙城論壇　北市府：不樂見阻礙交流",
       "summary": [
         "ETtoday：傳上海臺辦高層來不了雙城論壇　北市府：不樂見阻礙交流",
@@ -170,7 +149,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "諾蘭拍《奧德賽》細節控！麥特戴蒙海上真綁桅杆　60公尺外踢碗嚇呆派汀森",
       "summary": [
         "ETtoday：諾蘭拍《奧德賽》細節控！麥特戴蒙海上真綁桅杆　60公尺外踢碗嚇呆派汀森",
@@ -191,7 +170,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "新北警爆派出所長涉性侵 檢方諭知30萬交保",
       "summary": [
         "自由時報：新北警爆派出所長涉性侵 檢方諭知30萬交保",
@@ -208,6 +187,27 @@
           "source": "ETtoday",
           "title": "快訊／新北派出所所長涉性侵女記者！檢方複訊後諭知30萬交保",
           "url": "https://www.ettoday.net/news/20261201/3281716.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "臺積電世界排名第二僅小輸「它」 美國以外最有價值公司揭曉",
+      "summary": [
+        "自由時報：臺積電世界排名第二僅小輸「它」 美國以外最有價值公司揭曉",
+        "風傳媒：圖解》臺積電世界第二！美國以外「市值最高企業」排行榜出爐第一名不是半導體產業| 張大任| 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺積電世界排名第二僅小輸「它」 美國以外最有價值公司揭曉",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5659931"
+        },
+        {
+          "source": "風傳媒",
+          "title": "圖解》臺積電世界第二！美國以外「市值最高企業」排行榜出爐第一名不是半導體產業| 張大任| 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BcFpwTWdKWWt2bjFKZ1FGa09ZUTlOVG5naVFpSVdySVlSR2FublFXd2tHU1BjR01oQTJiUGpsTjRwdmN5cWNjb2lQX0NFQQ?oc=5"
         }
       ]
     }
@@ -311,33 +311,6 @@
     },
     {
       "rank": 4,
-      "title": "中國對49國免簽政策延長至2028年底，前八月外國公民入境人次同比增20%",
-      "summary": [
-        "法廣RFI：中國對49國免簽政策延長至2028年底，前八月外國公民入境人次同比增20%",
-        "德國之聲：中國延長對49國單方面免籤政策至2028年底",
-        "Nikkei Asia：中國將49個國家免簽入境政策延長至2028年"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "中國對49國免簽政策延長至2028年底，前八月外國公民入境人次同比增20%",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261201-%E4%B8%AD%E5%9C%8B%E5%B0%87%E5%85%8D%E7%B0%BD%E5%85%A5%E5%A2%83%E6%94%BF%E7%AD%96%E5%BB%B6%E9%95%B7%E8%87%B32028%E5%B9%B4%E5%BA%95%EF%BC%8C%E5%89%8D%E5%85%AB%E6%9C%88%E5%A4%96%E5%9C%8B%E5%85%AC%E6%B0%91%E5%85%A5%E5%A2%83%E4%BA%BA%E6%AC%A1%E5%90%8C%E6%AF%94%E5%A2%9E20"
-        },
-        {
-          "source": "德國之聲",
-          "title": "中國延長對49國單方面免籤政策至2028年底",
-          "url": "https://www.dw.com/zh/中国延长对49国单方面免签政策至2028年底/a-80107127?maca=chi-rss-chi-all-1127-rdf"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "中國將49個國家免簽入境政策延長至2028年",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcWk2Nm5sUVFtT0hidHJYRmpWOVZHeXRoZVcwMktvR1UtVEdzOHB0ZXpKNzNKZGFTSDJxXzJhU002QmtwbXczYVJMQlBIanNTWTdEMXV6RGxuQTlIQVFZNEtmazZMRzF4X2luT2dtdVhORnJ0ams4N2U4Qm1XN1F0V0xYY1d1MGY2LUVWMkdzaTM0MEtqbFNWbFpBdTVON3R1Q1NJMFJJOVNhVGhsYVdfMkJHR1dEd2hZY0tCbl9B?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "美國警告在華經營風險上升後，北京指責“抹黑中國營商環境”",
       "summary": [
         "法廣RFI：美國警告在華經營風險上升後，北京指責“抹黑中國營商環境”",
@@ -364,7 +337,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "Nvidia 開發太空 GPU 系統，將於明年與 SpaceX 一起發射",
       "summary": [
         "CNBC：Nvidia 開發太空 GPU 系統，將於明年與 SpaceX 一起發射",
@@ -391,7 +364,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "川普移民鎮壓後美國人口將下降",
       "summary": [
         "Financial Times：川普移民鎮壓後美國人口將下降",
@@ -418,7 +391,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
       "summary": [
         "Financial Times：聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
@@ -445,7 +418,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Anthropic 表示已發現加密技術的理論弱點",
       "summary": [
         "BBC World：Anthropic 表示已發現加密技術的理論弱點",
@@ -466,7 +439,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "加州起訴伯克希爾涉嫌天然氣操縱計劃",
       "summary": [
         "Bloomberg Markets：加州起訴伯克希爾涉嫌天然氣操縱計劃",
@@ -483,6 +456,27 @@
           "source": "Investing.com",
           "title": "加州起訴伯克希爾試點單位涉嫌操縱天然氣價格",
           "url": "https://www.investing.com/news/stock-market-news/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices-5059048"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "資訊顯示，2026 年 OpenAI 的現金消耗將達到 450 億美元",
+      "summary": [
+        "Bloomberg Tech：資訊顯示，2026 年 OpenAI 的現金消耗將達到 450 億美元",
+        "Investing.com：根據 The Information 報導，OpenAI 預計 2026 年資金消耗將激增至 450 億美元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "資訊顯示，2026 年 OpenAI 的現金消耗將達到 450 億美元",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says"
+        },
+        {
+          "source": "Investing.com",
+          "title": "根據 The Information 報導，OpenAI 預計 2026 年資金消耗將激增至 450 億美元",
+          "url": "https://www.investing.com/news/stock-market-news/openai-expects-cash-burn-to-surge-to-45-billion-in-2026-the-information-reports-5059434"
         }
       ]
     }
