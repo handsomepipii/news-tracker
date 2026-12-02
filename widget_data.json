@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 22:56",
+  "updated_at": "2026-12-02 23:27",
   "taiwan": [
     {
       "rank": 1,
@@ -30,27 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "投資傳奇巴菲特96歲辭世　商界緬懷其敏銳眼光與為人",
-      "summary": [
-        "經濟日報：投資傳奇巴菲特96歲辭世　商界緬懷其敏銳眼光與為人",
-        "科技新報：巴菲特 96 歲辭世傳奇謝幕，回顧六大理財心法與人生哲學"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "投資傳奇巴菲特96歲辭世　商界緬懷其敏銳眼光與為人",
-          "url": "https://money.udn.com/money/story/123398/9914932"
-        },
-        {
-          "source": "科技新報",
-          "title": "巴菲特 96 歲辭世傳奇謝幕，回顧六大理財心法與人生哲學",
-          "url": "https://finance.technews.tw/2026/12/02/buffett-passes-away-96-financial-wisdom-life-philosophy/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "北臺有感！宜蘭近海規模4.5地震 最大震度4級",
       "summary": [
         "自由時報：北臺有感！宜蘭近海規模4.5地震 最大震度4級",
@@ -71,11 +50,11 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基礎設施版圖再擴張",
       "summary": [
         "科技新報：亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基礎設施版圖再擴張",
-        "癮科技Cool3c：亞馬遜AWS推出Trainium3SR高速推論箱子，將Trainium3與有SRAM的新箱子互動結合"
+        "癮科技Cool3c：亞馬遜AWS推出Trainium3SR高速推論晶片，將Trainium3與具有SRAM新晶片互動結合"
       ],
       "media_count": 2,
       "links": [
@@ -86,13 +65,13 @@
         },
         {
           "source": "癮科技Cool3c",
-          "title": "亞馬遜AWS推出Trainium3SR高速推論箱子，將Trainium3與有SRAM的新箱子互動結合",
+          "title": "亞馬遜AWS推出Trainium3SR高速推論晶片，將Trainium3與具有SRAM新晶片互動結合",
           "url": "https://www.cool3c.com/article/254517"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "快訊／遭影射操控驗票…雲林縣長張麗善怒告網友！喊：持續蒐證",
       "summary": [
         "ETtoday：快訊／遭影射操控驗票…雲林縣長張麗善怒告網友！喊：持續蒐證",
@@ -113,7 +92,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "快訊》國民黨九合一慘敗！鄭麗文率黨務高層鞠躬道歉了- 政治",
       "summary": [
         "中時新聞：快訊》國民黨九合一慘敗！鄭麗文率黨務高層鞠躬道歉了- 政治",
@@ -134,86 +113,107 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "網友辦吃麻糬大賽　沈伯洋嚴肅：別拿這種事情開玩笑",
+      "rank": 6,
+      "title": "MQ-28「幽靈蝙蝠」首度完成空對地武器投放測試 將配備內建彈艙",
       "summary": [
-        "ETtoday：網友辦吃麻糬大賽　沈伯洋嚴肅：別拿這種事情開玩笑",
-        "自由時報：網友喊辦「長輩吃麻糬大賽」！林珍羽憶悲痛經歷：一點都不好笑"
+        "自由時報：MQ-28「幽靈蝙蝠」首度完成空對地武器投放測試 將配備內建彈艙",
+        "科技新報：從空戰到對地打擊，波音 MQ-28「幽靈蝙蝠」首度投彈"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "網友辦吃麻糬大賽　沈伯洋嚴肅：別拿這種事情開玩笑",
-          "url": "https://www.ettoday.net/news/20261202/3282030.htm"
+          "source": "自由時報",
+          "title": "MQ-28「幽靈蝙蝠」首度完成空對地武器投放測試 將配備內建彈艙",
+          "url": "https://news.ltn.com.tw/news/def/breakingnews/5660443"
         },
         {
-          "source": "自由時報",
-          "title": "網友喊辦「長輩吃麻糬大賽」！林珍羽憶悲痛經歷：一點都不好笑",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661120"
+          "source": "科技新報",
+          "title": "從空戰到對地打擊，波音 MQ-28「幽靈蝙蝠」首度投彈",
+          "url": "https://technews.tw/2026/12/02/boeings-mq-28-successfully-drop-sdb-i-bomb/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "快訊／股神巴菲特辭世！享耆壽96歲 波克夏發宣告證實",
+      "summary": [
+        "TVBS新聞：快訊／股神巴菲特辭世！享耆壽96歲 波克夏發宣告證實",
+        "ETtoday：巴菲特96歲辭世　王力宏曬同框照悼念：深深懷念您"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TVBS新聞",
+          "title": "快訊／股神巴菲特辭世！享耆壽96歲 波克夏發宣告證實",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51U1J3dFRHd1RCaWpVeTBtSG13MjB6aFhMRnBzeDEtai1HSUt6WkxfYmoxTzZfZ1E1bEZFdnhUaGFteXhoT0tMaTZ0Z1ZxWVE?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "巴菲特96歲辭世　王力宏曬同框照悼念：深深懷念您",
+          "url": "https://star.ettoday.net/news/3282441"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Outlook 大當機代價高  微軟自估損失上看 5 億美元",
+      "title": "韓國12/15將推政府AI服務　強化國家資料保護",
       "summary": [
-        "科技新報：Outlook 大當機代價高  微軟自估損失上看 5 億美元",
-        "MoneyDJ理財網：Outlook大當機代價高微軟自估損失上看5億美元- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "Outlook 大當機代價高  微軟自估損失上看 5 億美元",
-          "url": "https://finance.technews.tw/2026/12/02/microsoft-outlook-outage-could-cost-nearly-500-million-in-lost-revenue/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "Outlook大當機代價高微軟自估損失上看5億美元- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT1BaVzB3MUlYbE15WEhickpITTl4RnRxbV9tZDI3ZkFKZUFselcyMmxnU01yTDFCN25UMVVhTVpHY2xLQTJ1N1duWmNENWRidTh2S3FQdGd1a2ZoYVc5WDdCODA3LVp6RlZlVFFvNW5WVnhGNHc2bzJ6MGZFT3hmVDZ3RWpBTmpWQjZfeHFpTHp3UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "資安大廠 Okta 財測未滿足市場高標期待  盤後摔",
-      "summary": [
-        "科技新報：資安大廠 Okta 財測未滿足市場高標期待  盤後摔",
-        "MoneyDJ理財網：資安大廠Okta財測未滿足市場高標期待盤後摔- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "資安大廠 Okta 財測未滿足市場高標期待  盤後摔",
-          "url": "https://finance.technews.tw/2026/12/02/okta-guidance-falls-short-sending-shares-tumbling-after-hours/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "資安大廠Okta財測未滿足市場高標期待盤後摔- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObVdSYzhjdkFvOXdxVEZZVFVLX2JWOWZvWTYwa2ZmUG91RmVjc3hwbGV6bUZIT1BRb1NYMEluZFM4a1NvRTJtWm9oclBtbTNKMWhMZXlfenFLcGNXMi12OHVHQmNTLXpQSmFFMWhjNjR6enhSUUdNa0k0cXdVRVpCZzhJbTVMWE5sNi1fR0k5ZEkzdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "黃仁勳復任輝達執行長　盧比歐首度回應稱未介入",
-      "summary": [
-        "經濟日報：黃仁勳復任輝達執行長　盧比歐首度回應稱未介入",
-        "科技新報：黃仁勳復任輝達執行長，盧比歐首度回應稱未介入"
+        "經濟日報：韓國12/15將推政府AI服務　強化國家資料保護",
+        "科技新報：韓國 12/15 將推政府 AI 服務，強化國家資料保護"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "經濟日報",
-          "title": "黃仁勳復任輝達執行長　盧比歐首度回應稱未介入",
-          "url": "https://money.udn.com/money/story/5599/9915018"
+          "title": "韓國12/15將推政府AI服務　強化國家資料保護",
+          "url": "https://money.udn.com/money/story/5599/9915101"
         },
         {
           "source": "科技新報",
-          "title": "黃仁勳復任輝達執行長，盧比歐首度回應稱未介入",
-          "url": "https://finance.technews.tw/2026/12/02/marco-rubio-denies-involvement-in-jensen-huang-return-to-nvidia/"
+          "title": "韓國 12/15 將推政府 AI 服務，強化國家資料保護",
+          "url": "https://technews.tw/2026/12/02/south-korea-government-ai-service-data-protection/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "外媒：美司法部向輝達發傳票　要求協助晶片走私調查",
+      "summary": [
+        "經濟日報：外媒：美司法部向輝達發傳票　要求協助晶片走私調查",
+        "MoneyDJ理財網：傳美司法部向輝達發傳票要求協助調查晶片走私案- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "外媒：美司法部向輝達發傳票　要求協助晶片走私調查",
+          "url": "https://money.udn.com/money/story/5599/9915059"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "傳美司法部向輝達發傳票要求協助調查晶片走私案- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQVhWZlp5ZUhVV0FWNGE4ZW9TeGl2UDc5dVZDck02RGw3eDQzZXZkM0NrdGNEMGFJaUFFRGNYLTU3RE1idGN5NkEzR2NhNnoyVzJnWk9QbWFWSmxRU3FWSXZpdnQ0ZjA5UnktYjk5aXk5R3BheS1lUy1yZHF3bG1BUnhtRFcxRHhBWmRocklwclU4Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美眾議院透過法案 強化愛普斯坦案檔案公開",
+      "summary": [
+        "自由時報：美眾議院透過法案 強化愛普斯坦案檔案公開",
+        "經濟日報：美聯邦眾議院透過法案　強制公開更多艾普斯坦檔案"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美眾議院透過法案 強化愛普斯坦案檔案公開",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5660392"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美聯邦眾議院透過法案　強制公開更多艾普斯坦檔案",
+          "url": "https://money.udn.com/money/story/5599/9915626"
         }
       ]
     }
@@ -355,6 +355,27 @@
     },
     {
       "rank": 6,
+      "title": "中國菜獲得聯合國教科文組織文化遺產地位",
+      "summary": [
+        "BBC World：中國菜獲得聯合國教科文組織文化遺產地位",
+        "德國之聲：中餐入選聯合國教科文組織的文化遺產名錄"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "中國菜獲得聯合國教科文組織文化遺產地位",
+          "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "德國之聲",
+          "title": "中餐入選聯合國教科文組織的文化遺產名錄",
+          "url": "https://www.dw.com/zh/中餐入选联合国教科文组织的文化遗产名录/a-80120585?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "金正恩表示，與中國的關係是外交政策的首要任務",
       "summary": [
         "Bloomberg Markets：金正恩表示，與中國的關係是外交政策的首要任務",
@@ -375,7 +396,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "盧比歐警告烏克蘭戰爭有「轉移」到其他國家的風險",
       "summary": [
         "Financial Times：盧比歐警告烏克蘭戰爭有「轉移」到其他國家的風險",
@@ -396,7 +417,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Uber、現代汽車支援的 Motional 從拉斯維加斯機器人計程車中移除安全駕駛員",
       "summary": [
         "Bloomberg Tech：Uber、現代汽車支援的 Motional 從拉斯維加斯機器人計程車中移除安全駕駛員",
@@ -417,44 +438,23 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Revolut 支持者 Balderton 尋求資金募集 15 億美元",
+      "rank": 10,
+      "title": "Revolut 支持者 Balderton 尋求籌集 15 億美元資金",
       "summary": [
-        "Bloomberg Tech：Revolut 支持者 Balderton 尋求資金募集 15 億美元",
+        "Bloomberg Tech：Revolut 支持者 Balderton 尋求籌集 15 億美元資金",
         "Investing.com：Balderton 尋求透過兩隻新的創投基金籌集 15 億美元"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Bloomberg Tech",
-          "title": "Revolut 支持者 Balderton 尋求資金募集 15 億美元",
+          "title": "Revolut 支持者 Balderton 尋求籌集 15 億美元資金",
           "url": "https://www.bloomberg.com/news/articles/2026-12-02/revolut-backer-balderton-seeks-to-raise-1-5-billion-for-funds"
         },
         {
           "source": "Investing.com",
           "title": "Balderton 尋求透過兩隻新的創投基金籌集 15 億美元",
           "url": "https://www.investing.com/news/stock-market-news/balderton-seeks-to-raise-15-billion-across-two-new-vc-funds--bloomberg-93CH-5061696"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Spotify Wrapped 2026 推出 Audio Twins、藝術家交易卡和時間機器",
-      "summary": [
-        "TechCrunch：Spotify Wrapped 2026 推出 Audio Twins、藝術家交易卡和時間機器",
-        "The Verge：Spotify Wrapped 2026 為您提供最愛的藝術家"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TechCrunch",
-          "title": "Spotify Wrapped 2026 推出 Audio Twins、藝術家交易卡和時間機器",
-          "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Spotify Wrapped 2026 為您提供最愛的藝術家",
-          "url": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026"
         }
       ]
     }
