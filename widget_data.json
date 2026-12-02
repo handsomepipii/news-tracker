@@ -1,21 +1,16 @@
 {
-  "updated_at": "2026-12-02 18:56",
+  "updated_at": "2026-12-02 19:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "股神巴菲特辭世 享耆壽96歲",
+      "title": "「股神」巴菲特辭世 享耆壽96歲",
       "summary": [
-        "經濟日報：股神巴菲特辭世 享耆壽96歲",
         "自由時報：「股神」巴菲特辭世 享耆壽96歲",
-        "ETtoday：快訊／股神巴菲特逝世　享耆壽96歲"
+        "ETtoday：快訊／股神巴菲特逝世　享耆壽96歲",
+        "財訊：快訊／股神巴菲特辭世 享耆壽96歲"
       ],
       "media_count": 5,
       "links": [
-        {
-          "source": "經濟日報",
-          "title": "股神巴菲特辭世 享耆壽96歲",
-          "url": "https://money.udn.com/money/story/5599/9914477"
-        },
         {
           "source": "自由時報",
           "title": "「股神」巴菲特辭世 享耆壽96歲",
@@ -35,38 +30,16 @@
           "source": "工商時報",
           "title": "快訊》股神巴菲特辭世 享耆壽96歲",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oWEFPSlhHUExXYTVQT2ttVk52ZXJ4dUhYR2FlbW82N1JaMmlBT29WWVVjX19zUXBxM19jLUMwdV9VZURBcWd5dzBsOEFrak5mTUJzd0dFRks2SEhoeVBN?oc=5"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "投資傳奇謝幕「股神」巴菲特逝世享耆壽96歲",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQXhMaHlPSE1pRGlYTTZFeTN1a0xEUnVDQlNqMEJLcC1xX2xQSVJjb09UN0E3U1BqYVdVMnRraE44RUNEVlpWN3NFQ0JTWDhBTmlvWVNDOUlEdVVLWktFblpTMkRGOXQ1Q0U0ZERPWXZFT1EzTEZiU2xPcHRqWWlhQ3JXdDExRkE0YUJ6eW5NTExyZw?oc=5"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "S.H.E大巨蛋演唱告吹 傳Ella老公穿針引線失敗",
-      "summary": [
-        "自由時報：S.H.E大巨蛋演唱告吹 傳Ella老公穿針引線失敗",
-        "ETtoday：基隆山藥料理大餐12／19登場　邱佩琳：守護在地農產力挺農民",
-        "工商時報：算力荒騰訊砍虧損業務因應- 日報"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "S.H.E大巨蛋演唱告吹 傳Ella老公穿針引線失敗",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5660096"
-        },
-        {
-          "source": "ETtoday",
-          "title": "基隆山藥料理大餐12／19登場　邱佩琳：守護在地農產力挺農民",
-          "url": "https://www.ettoday.net/news/20261202/3282320.htm"
-        },
-        {
-          "source": "工商時報",
-          "title": "算力荒騰訊砍虧損業務因應- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tYUlzZFFCQzc2b2JiQ0lqY1ZLNElwRWNIUFBMSUMwTGp3cnJBS2k1TTBFUXB6ckRyZ2s0THBHS09Wdkh5WUpERnF0VTl4emlKcnR6cHZPYThYRktuRi1N?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "巴菲特掌舵波克夏60年　年化報酬率近20%寫傳奇",
       "summary": [
         "ETtoday：巴菲特掌舵波克夏60年　年化報酬率近20%寫傳奇",
@@ -93,7 +66,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "ChatGPT滿4週年　阿特曼：2027年AI將迎新文藝復興",
       "summary": [
         "經濟日報：ChatGPT滿4週年　阿特曼：2027年AI將迎新文藝復興",
@@ -120,7 +93,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "美議員：黃仁勳知曉晶片被運到中國 未說明是否包含輝達晶片",
       "summary": [
         "自由時報：美議員：黃仁勳知曉晶片被運到中國 未說明是否包含輝達晶片",
@@ -143,6 +116,27 @@
           "source": "經濟日報",
           "title": "美民主黨議員米克斯：黃仁勳承認部分輝達晶片被轉運至中國",
           "url": "https://money.udn.com/money/story/5599/9916155"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "輝達AI模組工廠鴻海搶頭香- 日報",
+      "summary": [
+        "工商時報：輝達AI模組工廠鴻海搶頭香- 日報",
+        "商業周刊：#AI搶電 AI帳單誰埋單？美國逼企業付、臺灣凍漲國庫付"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "輝達AI模組工廠鴻海搶頭香- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZamdodEU1NHlzTU9Ec09Lalh2aVhxZ25lZXVSbllyaUJibGtEZ2phSWl5SXpWT0hKRVpEVEEzbHBzRWI3YW9mdVF6RW04akZRNks4ZUxCREtpRUtpYWdZ?oc=5"
+        },
+        {
+          "source": "商業周刊",
+          "title": "#AI搶電 AI帳單誰埋單？美國逼企業付、臺灣凍漲國庫付",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kSnI3TzJXbFdOQlc5ZTRPaEZYVDhlYkVWU2tOYzdiS2NFMnNJWmlDQ21uaFBWcDJ2M0w3ai1CclhyVXdBZWsxQmRreHFXU0VIcWRVVEVpc0s2RmM4Z2tCb05GUE0wMEROSDhsSVBwUXA?oc=5"
         }
       ]
     },
@@ -255,23 +249,23 @@
   "global": [
     {
       "rank": 1,
-      "title": "一代又一代投資者的「先知」沃倫·巴菲特去世，享年 96 歲",
+      "title": "「投資之神」華倫‧巴菲特去世，享年96歲",
       "summary": [
-        "Bloomberg Markets：一代又一代投資者的「先知」沃倫·巴菲特去世，享年 96 歲",
-        "CNBC：億萬富翁投資聖人巴菲特去世，享年 96 歲",
+        "NHK新聞：「投資之神」華倫‧巴菲特去世，享年96歲",
+        "Bloomberg Markets：超級巨星投資者沃倫巴菲特去世，享年 96 歲",
         "Yahoo Finance：傳奇投資家巴菲特去世，享年 96 歲"
       ],
       "media_count": 5,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "一代又一代投資者的「先知」沃倫·巴菲特去世，享年 96 歲",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
+          "source": "NHK新聞",
+          "title": "「投資之神」華倫‧巴菲特去世，享年96歲",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84773"
         },
         {
-          "source": "CNBC",
-          "title": "億萬富翁投資聖人巴菲特去世，享年 96 歲",
-          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+          "source": "Bloomberg Markets",
+          "title": "超級巨星投資者沃倫巴菲特去世，享年 96 歲",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/superstar-investor-warren-buffett-dies-aged-96-video"
         },
         {
           "source": "Yahoo Finance",
@@ -292,43 +286,6 @@
     },
     {
       "rank": 2,
-      "title": "「奧馬哈先知」華倫‧巴菲特去世，享年 96 歲",
-      "summary": [
-        "WSJ Markets：「奧馬哈先知」華倫‧巴菲特去世，享年 96 歲",
-        "NHK新聞：「投資之神」華倫‧巴菲特去世，享年96歲",
-        "Bloomberg Markets：華倫巴菲特去世，享年 96 歲"
-      ],
-      "media_count": 5,
-      "links": [
-        {
-          "source": "WSJ Markets",
-          "title": "「奧馬哈先知」華倫‧巴菲特去世，享年 96 歲",
-          "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "「投資之神」華倫‧巴菲特去世，享年96歲",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84773"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "華倫巴菲特去世，享年 96 歲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-01/warren-buffett-dies-at-96-video"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "伯克希爾哈撒韋公司宣佈沃倫巴菲特去世，享年 96 歲",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2kyQ3c0dV9Zd2xHazJEWWZ4Zzk5d0MtMEVCMlVEVEczTVQ1RkxGMll5RnVTMWVLeTIwLWsyd3ptSVg5aUowcERPY2h0cC1McV9Hc0twQnNNSnhEQWhuNC1rZ3dSYnc5UEQyZUVJT3g2X0Yzc2dCRTBEU2tQdlVNdWsxTjQ1cjBvQ2tSbmFEb1B3clU2T0FZLXBxTlhVMDJVdFJPNUt2ZkE?oc=5"
-        },
-        {
-          "source": "紐約時報中文",
-          "title": "「股神」巴菲特逝世，享年96歲",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOVFJza2g2cUNtUE1SUGdxbUNoYkJMOTgtdngyQUd2cExZem5jcXRPeWRGdkYzUllGX0xpU0ZfY0FoOXU0TUFYMGpkX0tFOVlwQ1RydWRKOFFuYXdrVjlDZ3pVMm9GN2dKQzZTTmxWTGx4MEk?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "黃仁勳稱英偉達人工智慧晶片被轉移到中國",
       "summary": [
         "Bloomberg Tech：黃仁勳稱英偉達人工智慧晶片被轉移到中國",
@@ -355,7 +312,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "太空成新戰場？中國測試反衛星武器引美警戒",
       "summary": [
         "德國之聲：太空成新戰場？中國測試反衛星武器引美警戒",
@@ -382,7 +339,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
       "summary": [
         "Nikkei Asia：Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
@@ -403,7 +360,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "「第一條規則：永遠不要虧錢」：巴菲特關於商業、投資和生活的 15 條格言",
       "summary": [
         "Investing.com：「第一條規則：永遠不要虧錢」：巴菲特關於商業、投資和生活的 15 條格言",
@@ -424,7 +381,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "共和黨眾議員在英偉達執行長作證後表示，黃仁勳在晶片和國家安全問題上“故意視而不見”",
       "summary": [
         "CNBC：共和黨眾議員在英偉達執行長作證後表示，黃仁勳在晶片和國家安全問題上“故意視而不見”",
@@ -445,7 +402,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "針對包含敏感加拿大軍事資訊的系統的網路攻擊",
       "summary": [
         "NHK新聞：針對包含敏感加拿大軍事資訊的系統的網路攻擊",
@@ -466,7 +423,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "金正恩表示，與中國的關係是外交政策的首要任務",
       "summary": [
         "Bloomberg Markets：金正恩表示，與中國的關係是外交政策的首要任務",
@@ -487,7 +444,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "盧比歐警告烏克蘭戰爭有「轉移」到其他國家的風險",
       "summary": [
         "Financial Times：盧比歐警告烏克蘭戰爭有「轉移」到其他國家的風險",
@@ -504,6 +461,21 @@
           "source": "CNBC",
           "title": "盧比奧警告稱，隨著俄羅斯鄰國收緊邊境，烏克蘭戰爭將「轉移」到歐洲各地",
           "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為什麼Monadelphous股價今天會上漲？",
+      "summary": [
+        "Investing.com：為什麼Monadelphous股價今天會上漲？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼Monadelphous股價今天會上漲？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-monadelphous-stock-climbing-today-93CH-5060231"
         }
       ]
     }
