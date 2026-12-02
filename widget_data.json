@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 11:56",
+  "updated_at": "2026-12-02 12:26",
   "taiwan": [
     {
       "rank": 1,
@@ -180,27 +180,6 @@
     },
     {
       "rank": 7,
-      "title": "輝達公佈Nemotron 4 持續力挺開放權重模型",
-      "summary": [
-        "自由時報：輝達公佈Nemotron 4 持續力挺開放權重模型",
-        "科技新報：輝達公佈 Nemotron 4，持續力挺開放權重模型"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "輝達公佈Nemotron 4 持續力挺開放權重模型",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5660005"
-        },
-        {
-          "source": "科技新報",
-          "title": "輝達公佈 Nemotron 4，持續力挺開放權重模型",
-          "url": "https://technews.tw/2026/12/02/nvidia-unveils-nemotron-4-reinforces-commitment-open-weight-models/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "黃仁勳宣告：輝達遵守美出口管制　不認為黃樂是中國間諜",
       "summary": [
         "自由時報：黃仁勳宣告：輝達遵守美出口管制　不認為黃樂是中國間諜",
@@ -221,7 +200,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "沈伯洋其實都知道！遭「藍色天空」抹黃 周軒曝第一時間不澄清原因......",
       "summary": [
         "自由時報：沈伯洋其實都知道！遭「藍色天空」抹黃 周軒曝第一時間不澄清原因......",
@@ -242,7 +221,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "歐元區通膨放緩、製造業資料亮眼　歐股收盤揚升",
       "summary": [
         "自由時報：歐元區通膨放緩、製造業資料亮眼　歐股收盤揚升",
@@ -259,6 +238,27 @@
           "source": "經濟日報",
           "title": "歐元區通膨放緩、製造業資料亮眼　歐股收盤揚升",
           "url": "https://money.udn.com/money/story/5599/9914358"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "波斯灣頻傳油輪遇襲　國際油價勁揚",
+      "summary": [
+        "自由時報：波斯灣頻傳油輪遇襲　國際油價勁揚",
+        "經濟日報：波斯灣頻傳油輪遇襲　國際油價勁揚"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "波斯灣頻傳油輪遇襲　國際油價勁揚",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5660093"
+        },
+        {
+          "source": "經濟日報",
+          "title": "波斯灣頻傳油輪遇襲　國際油價勁揚",
+          "url": "https://money.udn.com/money/story/5599/9914426"
         }
       ]
     }
@@ -340,19 +340,13 @@
     },
     {
       "rank": 3,
-      "title": "黃仁勳表示他不知道黃愛麗是間諜，否認參與晶片走私",
+      "title": "黃說他沒有向被指控的中國間諜提供敏感訊息",
       "summary": [
-        "Tom's Hardware：黃仁勳表示他不知道黃愛麗是間諜，否認參與晶片走私",
         "Bloomberg Tech：黃說他沒有向被指控的中國間諜提供敏感訊息",
         "Financial Times：FirstFT：黃仁勳表示他沒有向所謂的中國間諜提供敏感訊息"
       ],
-      "media_count": 3,
+      "media_count": 2,
       "links": [
-        {
-          "source": "Tom's Hardware",
-          "title": "黃仁勳表示他不知道黃愛麗是間諜，否認參與晶片走私",
-          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china"
-        },
         {
           "source": "Bloomberg Tech",
           "title": "黃說他沒有向被指控的中國間諜提供敏感訊息",
@@ -388,69 +382,6 @@
     },
     {
       "rank": 5,
-      "title": "金正恩首次訪華期間與習近平舉行會談",
-      "summary": [
-        "The Guardian：金正恩首次訪華期間與習近平舉行會談",
-        "Washington Post：金正恩會見習近平進行國事訪問，努力加強關係"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "金正恩首次訪華期間與習近平舉行會談",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQXzhDWFpQYmUxN3dydkFDQUpPRDQ5aTFyS3ZUV2pjU3ZDcVg4ZmJxcFUzcC1jczlmazdYQ0o3ck4wR2RkelJDZkJ3UFhpNm9oaDRCNGwtS2tyeFZMNkNjWkxoTmt5YUZOY1UtYmswUFdweEp0SGhsMllMLXpIeHVJdkJrbVY1LThFM1NxX1M4eVV5Q05OMUx4ME43dV9sajM4R2NjQnFmbWc2b3I0TUg0MFZCdGhjQjgzVVJlZ3NpMTRFMk0?oc=5"
-        },
-        {
-          "source": "Washington Post",
-          "title": "金正恩會見習近平進行國事訪問，努力加強關係",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTndvZndHYnAwSVo1Zk1PcXJYWVZZOXpoREpNZklMOHVLMWttbHlFOElaclR2XzRqNUdwY01XT24yT2w5RS1xb2lBNWV2Zkx1WVNBbTVuSXd1alF4dHFJTkZQV1l6WWVhcldLNGliRzVlc2lXVkh2TFNsenF0cDJBMndPMlZ4Wm9qVXNNY3JCU1lramgwbTdrVW1CWUEtQ1dFQzRTVmFyQ0JWNVVud2xuelZR?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "俄羅斯在重大白天襲擊中襲擊了烏克蘭主要橋樑",
-      "summary": [
-        "BBC World：俄羅斯在重大白天襲擊中襲擊了烏克蘭主要橋樑",
-        "NHK新聞：俄羅斯襲擊烏克蘭首都 造成5人死亡 烏克蘭中部橋樑受損"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "俄羅斯在重大白天襲擊中襲擊了烏克蘭主要橋樑",
-          "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "俄羅斯襲擊烏克蘭首都 造成5人死亡 烏克蘭中部橋樑受損",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84761"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "《華爾街日報》敗訴後向川普索取100萬美元律師費",
-      "summary": [
-        "Investing.com：《華爾街日報》敗訴後向川普索取100萬美元律師費",
-        "Washington Post：《華爾街日報》就愛潑斯坦被駁回的訴訟向川普索要 100 萬美元的費用"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "《華爾街日報》敗訴後向川普索取100萬美元律師費",
-          "url": "https://www.investing.com/news/stock-market-news/wall-street-journal-seeks-1-million-in-legal-fees-from-trump-after-defeating-lawsuit-5059177"
-        },
-        {
-          "source": "Washington Post",
-          "title": "《華爾街日報》就愛潑斯坦被駁回的訴訟向川普索要 100 萬美元的費用",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT205VDZhM3VoTUFBdTUyMEsxUEhLTmN3cXN6Y1NnckphNXJRXy10SXJqNER3VG1RSDdRMGFrUWxVbzV3RlVjY0lEYTN0a3BMdXBIbFNqMkhrSTk1VW9MY1ZubmJnd0hzZ2I5R2RWN1phNkNTRjVUU0VOVkR1UHBqX1FKVi1hRm5VeWFHcVhKM0J5UFdvcy1JS3RjeXM5QU91SDhkb2s5UVVzZHplU0h4QXVmVFVRS1k5Q2xz?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "賽諾菲考慮發行 350 億美元債券取代 Insmed 貸款",
       "summary": [
         "Bloomberg Markets：賽諾菲考慮發行 350 億美元債券取代 Insmed 貸款",
@@ -471,7 +402,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "聯合國組織指責以色列在黎巴嫩犯下反人類罪",
       "summary": [
         "The Guardian：聯合國組織指責以色列在黎巴嫩犯下反人類罪",
@@ -492,7 +423,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "Muse Charm 本週推出，今天開始發售",
       "summary": [
         "The Verge：Muse Charm 本週推出，今天開始發售",
@@ -509,6 +440,69 @@
           "source": "TechCrunch",
           "title": "Meta Muse Charm 正式發售",
           "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "亞馬遜將部署更快的人工智慧晶片與 Cerebras 競爭",
+      "summary": [
+        "Bloomberg Tech：亞馬遜將部署更快的人工智慧晶片與 Cerebras 競爭",
+        "Investing.com：亞馬遜在年會上推出新的開放權重人工智慧模式和更快的晶片"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "亞馬遜將部署更快的人工智慧晶片與 Cerebras 競爭",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/amazon-to-deploy-faster-ai-chip-that-competes-with-cerebras"
+        },
+        {
+          "source": "Investing.com",
+          "title": "亞馬遜在年會上推出新的開放權重人工智慧模式和更快的晶片",
+          "url": "https://www.investing.com/news/stock-market-news/amazon-unveils-new-openweight-ai-model-faster-chip-at-annual-conference-5059340"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "由於幣安期貨關閉的審查，川普的加密代幣下跌近 70%",
+      "summary": [
+        "Yahoo Finance：由於幣安期貨關閉的審查，川普的加密代幣下跌近 70%",
+        "Bloomberg Tech：Trumps 的加密代幣下跌 50%"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "由於幣安期貨關閉的審查，川普的加密代幣下跌近 70%",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXU2VjlUREN5OE9fbkJzbWZVYTlKOUxWNFJ5RExnYUtIck0tb3VXcEJ1OU0xUTFDUGFvS2dJYnRqd29lU1kyck16ejNMQ0k5QV9pUDJkT0V5MXFUMzV4LW5xREFBd0pjZTlRRUVsNnVQLURNM1lhOGpzci1qYVc1WXBIYXV2aEdrT0Z5WjN1UHVLcWljQ29reXZpYmlTUQ?oc=5"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "Trumps 的加密代幣下跌 50%",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/trumps-crypto-token-sinks-50-video"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "谷歌被家長起訴試圖阻止人工智慧進入學校",
+      "summary": [
+        "Bloomberg Tech：谷歌被家長起訴試圖阻止人工智慧進入學校",
+        "Investing.com：家長起訴谷歌禁止在課堂上使用 Gemini AI 工具"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "谷歌被家長起訴試圖阻止人工智慧進入學校",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/google-sued-by-parents-trying-to-keep-ai-out-of-schools"
+        },
+        {
+          "source": "Investing.com",
+          "title": "家長起訴谷歌禁止在課堂上使用 Gemini AI 工具",
+          "url": "https://www.investing.com/news/stock-market-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-5059872"
         }
       ]
     }
