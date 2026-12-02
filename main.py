@@ -446,6 +446,10 @@ def fetch_all_feeds(conn):
             try:
                 is_gn = "news.google.com" in url
                 resp = httpx.get(url, headers=headers, timeout=15.0, follow_redirects=True)
+
+                if resp.status_code in (502, 503, 504):
+                    print(f"略過暫時性錯誤 - {source}: HTTP {resp.status_code}")
+                    continue                
                 if resp.status_code >= 400:
                     error_logs.append(f"• <b>{source}</b>: HTTP {resp.status_code}")
                     continue
