@@ -1,42 +1,15 @@
 {
-  "updated_at": "2026-12-03 06:58",
+  "updated_at": "2026-12-03 07:27",
   "taiwan": [
     {
       "rank": 1,
-      "title": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊",
-      "summary": [
-        "自由時報：駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊",
-        "ETtoday：遭駭客點名「取得55GB資料」勒索4.9億　鴻海緊急回應",
-        "風傳媒：鴻海被勒索近5億！駭客網攻聲稱取得「55 GB敏感資料」 公司重訊公開現況 | 張大任 | 新聞"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5661110"
-        },
-        {
-          "source": "ETtoday",
-          "title": "遭駭客點名「取得55GB資料」勒索4.9億　鴻海緊急回應",
-          "url": "https://finance.ettoday.net/news/3282428"
-        },
-        {
-          "source": "風傳媒",
-          "title": "鴻海被勒索近5億！駭客網攻聲稱取得「55 GB敏感資料」 公司重訊公開現況 | 張大任 | 新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGUTJMOURnZDNyQ2NBdWJpRFZTVnpyQnpFREZxamZJZ18taTF4aTV1MHZJdEVIdTYybXozRERFU2xqWGZWZkJtTGRIT2ZCZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "〈美股早盤〉AI股賣壓再起！輝達領跌科技股 標普與那指開低",
       "summary": [
         "鉅亨網：〈美股早盤〉AI股賣壓再起！輝達領跌科技股 標普與那指開低",
         "自由時報：AI概念股走跌　美股收盤漲跌互見",
         "經濟日報：AI概念股走跌　美股收盤漲跌互見"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "鉅亨網",
@@ -52,11 +25,16 @@
           "source": "經濟日報",
           "title": "AI概念股走跌　美股收盤漲跌互見",
           "url": "https://money.udn.com/money/story/123398/9916891"
+        },
+        {
+          "source": "ETtoday",
+          "title": "AI概念股領跌！美股漲跌互見　臺指期夜盤收紅277點",
+          "url": "https://finance.ettoday.net/news/3282493"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "輝達晶片轉運中國疑雲　美商務部長同意12/17赴參院作證",
       "summary": [
         "自由時報：輝達晶片轉運中國疑雲　美商務部長同意12/17赴參院作證",
@@ -83,7 +61,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "臺積電動土典禮　美媒：川普與黃仁勳擬同臺亮相",
       "summary": [
         "自由時報：臺積電動土典禮　美媒：川普與黃仁勳擬同臺亮相",
@@ -110,7 +88,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "美參院透過新法強制公佈更多艾普斯坦檔案　待川普簽署",
       "summary": [
         "自由時報：美參院透過新法強制公佈更多艾普斯坦檔案　待川普簽署",
@@ -137,49 +115,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "國臺辦稱金廈緊密「同城生活圈」  陸委會：非中方片面決定",
-      "summary": [
-        "自由時報：國臺辦稱金廈緊密「同城生活圈」  陸委會：非中方片面決定",
-        "工商時報：臺寶三方結盟攻美細胞新藥商機- 日報"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "國臺辦稱金廈緊密「同城生活圈」  陸委會：非中方片面決定",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661121"
-        },
-        {
-          "source": "工商時報",
-          "title": "臺寶三方結盟攻美細胞新藥商機- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZXZ3QVVSV0oyQWM2ampwZ0VvbE5SbnRIcTM3SFZUbmJDRXJraGc3cTNHLVAyazQ0RkUweldoUWR2cnEtQkVGd2hodUNOQlZkSURXeHFrVHVSRUR3LS13?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "高雄新增1例本土登革熱 防疫人員執勤遭叮感染",
-      "summary": [
-        "自由時報：高雄新增1例本土登革熱 防疫人員執勤遭叮感染",
-        "ETtoday：高雄本土登革熱＋1！防疫人員執勤遭蚊叮染疫　鼓山群聚累計12例"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "高雄新增1例本土登革熱 防疫人員執勤遭叮感染",
-          "url": "https://health.ltn.com.tw/article/breakingnews/5661116"
-        },
-        {
-          "source": "ETtoday",
-          "title": "高雄本土登革熱＋1！防疫人員執勤遭蚊叮染疫　鼓山群聚累計12例",
-          "url": "https://www.ettoday.net/news/20261202/3282410.htm"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "title": "就業穩？美10月職缺創兩年半新高、裁員減- 新聞",
       "summary": [
         "MoneyDJ理財網：就業穩？美10月職缺創兩年半新高、裁員減- 新聞",
@@ -200,7 +136,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "宜蘭南澳20:03發生規模4.1地震 最大震度2級 8縣市有感",
       "summary": [
         "自由時報：宜蘭南澳20:03發生規模4.1地震 最大震度2級 8縣市有感",
@@ -221,7 +157,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "title": "遭駭客點名「取得55GB資料」勒索4.9億　鴻海緊急回應",
+      "summary": [
+        "ETtoday：遭駭客點名「取得55GB資料」勒索4.9億　鴻海緊急回應",
+        "風傳媒：鴻海被勒索近5億！駭客網攻聲稱取得「55 GB敏感資料」 公司重訊公開現況 | 張大任 | 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "遭駭客點名「取得55GB資料」勒索4.9億　鴻海緊急回應",
+          "url": "https://finance.ettoday.net/news/3282428"
+        },
+        {
+          "source": "風傳媒",
+          "title": "鴻海被勒索近5億！駭客網攻聲稱取得「55 GB敏感資料」 公司重訊公開現況 | 張大任 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGUTJMOURnZDNyQ2NBdWJpRFZTVnpyQnpFREZxamZJZ18taTF4aTV1MHZJdEVIdTYybXozRERFU2xqWGZWZkJtTGRIT2ZCZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "臺視前總經理石永貴辭世　張雅琴悲痛憶長官：沒有他就沒有今天的我",
       "summary": [
         "ETtoday：臺視前總經理石永貴辭世　張雅琴悲痛憶長官：沒有他就沒有今天的我",
@@ -238,6 +195,48 @@
           "source": "中時新聞",
           "title": "前臺視總經理石永貴辭世！張雅琴喊悲痛：沒他沒今天的我- 娛樂",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JdnpXYVVIZWNWWTk4dlFhZzdfMl9ockxJQi1jRWlLZGZsU0NYRDVoai1sTlJjYjBOcWZjNzNtNVVRZElpVVEtbTVkSk1aSzQwNTRoNTRhaDRzdDMzUHpIczBnM25jU2NNX1BMU2Vn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "要藍講清楚2028 柯文哲：若搞到像新竹那樣 我們就自己選",
+      "summary": [
+        "中時新聞：要藍講清楚2028 柯文哲：若搞到像新竹那樣 我們就自己選",
+        "ETtoday：2028藍白合怎麼談？　柯文哲：搞到像新竹我們就自己選"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "中時新聞",
+          "title": "要藍講清楚2028 柯文哲：若搞到像新竹那樣 我們就自己選",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qYWVDSXNGOFZac2pKcmFNQWYwQUFXdm8xVGt1Q0wtdTJrRE5vVjRhb3gzaDdNOVNWY3BpYXJFRjh2V2hRTTNPX29WOXdFNXN4bEl6c2duWkppMnp5WTFsTG5LM1J6cGtMWVViVkVB?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "2028藍白合怎麼談？　柯文哲：搞到像新竹我們就自己選",
+          "url": "https://www.ettoday.net/news/20261203/3282496.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國會約談輝達法務長泰德　聚焦高階晶片管控",
+      "summary": [
+        "經濟日報：美國會約談輝達法務長泰德　聚焦高階晶片管控",
+        "自由時報：美國會約談輝達法務長 聚焦高階晶片管控"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美國會約談輝達法務長泰德　聚焦高階晶片管控",
+          "url": "https://money.udn.com/money/story/5599/9916536"
+        },
+        {
+          "source": "自由時報",
+          "title": "美國會約談輝達法務長 聚焦高階晶片管控",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5661262"
         }
       ]
     }
