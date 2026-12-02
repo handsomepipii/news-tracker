@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 13:57",
+  "updated_at": "2026-12-02 14:26",
   "taiwan": [
     {
       "rank": 1,
@@ -312,48 +312,6 @@
     },
     {
       "rank": 3,
-      "title": "亞馬遜將部署更快的人工智慧晶片與 Cerebras 競爭",
-      "summary": [
-        "Bloomberg Tech：亞馬遜將部署更快的人工智慧晶片與 Cerebras 競爭",
-        "Investing.com：亞馬遜在年會上推出新的開放權重人工智慧模式和更快的晶片"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "亞馬遜將部署更快的人工智慧晶片與 Cerebras 競爭",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/amazon-to-deploy-faster-ai-chip-that-competes-with-cerebras"
-        },
-        {
-          "source": "Investing.com",
-          "title": "亞馬遜在年會上推出新的開放權重人工智慧模式和更快的晶片",
-          "url": "https://www.investing.com/news/stock-market-news/amazon-unveils-new-openweight-ai-model-faster-chip-at-annual-conference-5059340"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Cerebras 股價飆升至與 Nvidia 合作後的最佳單日",
-      "summary": [
-        "MarketWatch：Cerebras 股價飆升至與 Nvidia 合作後的最佳單日",
-        "Yahoo Finance：由於與 Nvidia 合作的訊息，Cerebras 股價飆升超過 17%"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "Cerebras 股價飆升至與 Nvidia 合作後的最佳單日",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTE9GZG1HbDlFdG1hUDh6LXNobU56U05FeWRLTlVPRVVnLXN1NE5tNVpjNzRSOGZqbFdrLVFyZjhjTEJPTDVrNnBGNlM4QnJVRFNuRDJXSXBBY0phZTQ1RjdtMlJwdk1XUnExR0xLSjNpQ0NTV1BneGMtODg4cVpRQlBLV1FRcTlyMlR4T1RiZnNiRWtkOWhzM2ludU9OWUg4ekUzSEdjQ1dEOHdkRVQ3emVmNEM?oc=5"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "由於與 Nvidia 合作的訊息，Cerebras 股價飆升超過 17%",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbGdkVV9SSHJlX1V6MXhjVjFuRTFmRkp0WkJpbUxEdENQcWlPa21nakgxd1NuUVNUMmIzb2xwajZXbnZGUzZORWpyajdNSGY0SG9TdlZ5cU5fcnN6ZHRWUFVIZVB5dGlWMzBmZkNPVXRnMV9LY2dfOTBZTmVNZVhwLXVGTGRiMzRpd0dKZUVXelBNOUpBbDBsQ1huX200WnRJcjA1V0tybU0yVUtLZ1ZqV1ByMGN3YTFTUzB5WUJuMVFndw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "由於幣安期貨關閉的審查，川普的加密代幣下跌近 70%",
       "summary": [
         "Yahoo Finance：由於幣安期貨關閉的審查，川普的加密代幣下跌近 70%",
@@ -374,7 +332,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "北韓總書記金正恩確認與習主席發展關係，也可能討論與美國的關係",
       "summary": [
         "NHK新聞：北韓總書記金正恩確認與習主席發展關係，也可能討論與美國的關係",
@@ -395,7 +353,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "谷歌被家長起訴試圖阻止人工智慧進入學校",
       "summary": [
         "Bloomberg Tech：谷歌被家長起訴試圖阻止人工智慧進入學校",
@@ -416,7 +374,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "AMD推出內建NPU的全新Ryzen 8000和Ryzen PRO 8000處理器，擁有高達16 TOPS的AI算力，擴大AM5產品陣容",
       "summary": [
         "Wccftech：AMD推出內建NPU的全新Ryzen 8000和Ryzen PRO 8000處理器，擁有高達16 TOPS的AI算力，擴大AM5產品陣容",
@@ -437,7 +395,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "金正恩會見習近平進行國事訪問，努力加強關係",
       "summary": [
         "Washington Post：金正恩會見習近平進行國事訪問，努力加強關係",
@@ -458,7 +416,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "黃說他沒有向被指控的中國間諜提供敏感訊息",
       "summary": [
         "Bloomberg Tech：黃說他沒有向被指控的中國間諜提供敏感訊息",
@@ -475,6 +433,48 @@
           "source": "Financial Times",
           "title": "FirstFT：黃仁勳表示他沒有向所謂的中國間諜提供敏感訊息",
           "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "微軟探索墨西哥為資料中心提供能源",
+      "summary": [
+        "Bloomberg Tech：微軟探索墨西哥為資料中心提供能源",
+        "Investing.com：微軟著眼於墨西哥能源投資以促進資料中心成長"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "微軟探索墨西哥為資料中心提供能源",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/microsoft-exploring-mexico-for-energy-to-power-data-centers"
+        },
+        {
+          "source": "Investing.com",
+          "title": "微軟著眼於墨西哥能源投資以促進資料中心成長",
+          "url": "https://www.investing.com/news/stock-market-news/microsoft-eyes-mexico-energy-investments-for-data-center-growth-93CH-5059500"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "金正恩首次對華國事訪問 習近平重申堅定支援",
+      "summary": [
+        "法廣RFI：金正恩首次對華國事訪問 習近平重申堅定支援",
+        "BBC World：中國習近平在北韓領導人國事訪問的第一天誓言「堅定支援」金正恩"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "金正恩首次對華國事訪問 習近平重申堅定支援",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261201-%E9%87%91%E6%AD%A3%E6%81%A9%E9%A6%96%E6%AC%A1%E5%B0%8D%E8%8F%AF%E5%9C%8B%E4%BA%8B%E8%A8%AA%E5%95%8F-%E7%BF%92%E8%BF%91%E5%B9%B3%E9%87%8D%E7%94%B3%E5%A0%85%E5%AE%9A%E6%94%AF%E6%8C%81"
+        },
+        {
+          "source": "BBC World",
+          "title": "中國習近平在北韓領導人國事訪問的第一天誓言「堅定支援」金正恩",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
