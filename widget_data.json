@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 18:26",
+  "updated_at": "2026-12-02 18:56",
   "taiwan": [
     {
       "rank": 1,
@@ -148,27 +148,6 @@
     },
     {
       "rank": 6,
-      "title": "黃仁勳宣告「不認為黃樂是中國間諜」　川普：聽起來很真實",
-      "summary": [
-        "ETtoday：黃仁勳宣告「不認為黃樂是中國間諜」　川普：聽起來很真實",
-        "科技新報：「不認為黃樂是中國間諜」黃仁勳赴國會聽證談四宣告，開場陳述全文曝光"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "黃仁勳宣告「不認為黃樂是中國間諜」　川普：聽起來很真實",
-          "url": "https://www.ettoday.net/news/20261202/3281815.htm"
-        },
-        {
-          "source": "科技新報",
-          "title": "「不認為黃樂是中國間諜」黃仁勳赴國會聽證談四宣告，開場陳述全文曝光",
-          "url": "https://technews.tw/2026/12/02/jensen-huang-opening-remarks-to-congress/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基礎設施版圖再擴張",
       "summary": [
         "科技新報：亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基礎設施版圖再擴張",
@@ -189,7 +168,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "蘿莉塔失言翻車  公關女王：不該把性別作為焦點",
       "summary": [
         "自由時報：蘿莉塔失言翻車  公關女王：不該把性別作為焦點",
@@ -210,7 +189,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "今晨國際頭條一次看／股神巴菲特96歲辭世 一代投資傳奇落幕",
       "summary": [
         "經濟日報：今晨國際頭條一次看／股神巴菲特96歲辭世 一代投資傳奇落幕",
@@ -231,7 +210,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "NVIDIA 開發太空運算 GPU 系統，明年搭乘 SpaceX 火箭升空",
       "summary": [
         "科技新報：NVIDIA 開發太空運算 GPU 系統，明年搭乘 SpaceX 火箭升空",
@@ -248,6 +227,27 @@
           "source": "iThome",
           "title": "Nvidia攜手SpaceX打造太空AI超級電腦，預計2027年升空",
           "url": "https://www.ithome.com.tw/news/180958"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "福特不堪德國高昂製造成本　關廠轉向中法合作生產",
+      "summary": [
+        "經濟日報：福特不堪德國高昂製造成本　關廠轉向中法合作生產",
+        "科技新報：福特不堪德國高昂製造成本，關廠轉向中法合作生產"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "福特不堪德國高昂製造成本　關廠轉向中法合作生產",
+          "url": "https://money.udn.com/money/story/123398/9914520"
+        },
+        {
+          "source": "科技新報",
+          "title": "福特不堪德國高昂製造成本，關廠轉向中法合作生產",
+          "url": "https://technews.tw/2026/12/02/ford-germany-high-costs-plant-closure-china-france-production-shift/"
         }
       ]
     }
@@ -488,16 +488,22 @@
     },
     {
       "rank": 10,
-      "title": "為什麼Monadelphous股價今天會上漲？",
+      "title": "盧比歐警告烏克蘭戰爭有「轉移」到其他國家的風險",
       "summary": [
-        "Investing.com：為什麼Monadelphous股價今天會上漲？"
+        "Financial Times：盧比歐警告烏克蘭戰爭有「轉移」到其他國家的風險",
+        "CNBC：盧比奧警告稱，隨著俄羅斯鄰國收緊邊境，烏克蘭戰爭將「轉移」到歐洲各地"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "為什麼Monadelphous股價今天會上漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-monadelphous-stock-climbing-today-93CH-5060231"
+          "source": "Financial Times",
+          "title": "盧比歐警告烏克蘭戰爭有「轉移」到其他國家的風險",
+          "url": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1"
+        },
+        {
+          "source": "CNBC",
+          "title": "盧比奧警告稱，隨著俄羅斯鄰國收緊邊境，烏克蘭戰爭將「轉移」到歐洲各地",
+          "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
         }
       ]
     }
