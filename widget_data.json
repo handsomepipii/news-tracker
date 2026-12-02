@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 15:56",
+  "updated_at": "2026-12-02 16:29",
   "taiwan": [
     {
       "rank": 1,
@@ -40,65 +40,6 @@
     },
     {
       "rank": 2,
-      "title": "黃仁勳宣告稱不認為黃樂是中國間諜　川普：聽起來很真實",
-      "summary": [
-        "自由時報：黃仁勳宣告稱不認為黃樂是中國間諜　川普：聽起來很真實",
-        "經濟日報：黃仁勳宣告稱不認為黃樂是中國間諜　川普：聽起來很真實",
-        "ETtoday：黃仁勳宣告「不認為黃樂是中國間諜」　川普：聽起來很真實"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黃仁勳宣告稱不認為黃樂是中國間諜　川普：聽起來很真實",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5660088"
-        },
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳宣告稱不認為黃樂是中國間諜　川普：聽起來很真實",
-          "url": "https://money.udn.com/money/story/5599/9914398"
-        },
-        {
-          "source": "ETtoday",
-          "title": "黃仁勳宣告「不認為黃樂是中國間諜」　川普：聽起來很真實",
-          "url": "https://www.ettoday.net/news/20261202/3281815.htm"
-        },
-        {
-          "source": "科技新報",
-          "title": "「不認為黃樂是中國間諜」黃仁勳赴國會聽證談四宣告，開場陳述全文曝光",
-          "url": "https://technews.tw/2026/12/02/jensen-huang-opening-remarks-to-congress/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
-      "summary": [
-        "自由時報：輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
-        "經濟日報：輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
-        "科技新報：輝達財務長：公司成長不受出口管制影響、未見 AI 支出見頂"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5660090"
-        },
-        {
-          "source": "經濟日報",
-          "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
-          "url": "https://money.udn.com/money/story/123398/9914404"
-        },
-        {
-          "source": "科技新報",
-          "title": "輝達財務長：公司成長不受出口管制影響、未見 AI 支出見頂",
-          "url": "https://finance.technews.tw/2026/12/02/nvidia-cfo-growth-unaffected-export-controls-ai-spending-not-peaking/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "巴菲特掌舵波克夏60年　年化報酬率近20%寫傳奇",
       "summary": [
         "ETtoday：巴菲特掌舵波克夏60年　年化報酬率近20%寫傳奇",
@@ -125,7 +66,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "ChatGPT滿4週年　阿特曼：2027年AI將迎新文藝復興",
       "summary": [
         "經濟日報：ChatGPT滿4週年　阿特曼：2027年AI將迎新文藝復興",
@@ -152,7 +93,28 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "title": "黃仁勳宣告「不認為黃樂是中國間諜」　川普：聽起來很真實",
+      "summary": [
+        "ETtoday：黃仁勳宣告「不認為黃樂是中國間諜」　川普：聽起來很真實",
+        "科技新報：「不認為黃樂是中國間諜」黃仁勳赴國會聽證談四宣告，開場陳述全文曝光"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "黃仁勳宣告「不認為黃樂是中國間諜」　川普：聽起來很真實",
+          "url": "https://www.ettoday.net/news/20261202/3281815.htm"
+        },
+        {
+          "source": "科技新報",
+          "title": "「不認為黃樂是中國間諜」黃仁勳赴國會聽證談四宣告，開場陳述全文曝光",
+          "url": "https://technews.tw/2026/12/02/jensen-huang-opening-remarks-to-congress/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基礎設施版圖再擴張",
       "summary": [
         "科技新報：亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基礎設施版圖再擴張",
@@ -169,6 +131,27 @@
           "source": "癮科技Cool3c",
           "title": "亞馬遜AWS推出Trainium3SR高速推論箱子，將Trainium3與有SRAM的新箱子互動結合",
           "url": "https://www.cool3c.com/article/254517"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
+      "summary": [
+        "經濟日報：輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
+        "科技新報：輝達財務長：公司成長不受出口管制影響、未見 AI 支出見頂"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
+          "url": "https://money.udn.com/money/story/123398/9914404"
+        },
+        {
+          "source": "科技新報",
+          "title": "輝達財務長：公司成長不受出口管制影響、未見 AI 支出見頂",
+          "url": "https://finance.technews.tw/2026/12/02/nvidia-cfo-growth-unaffected-export-controls-ai-spending-not-peaking/"
         }
       ]
     },
@@ -329,69 +312,6 @@
     },
     {
       "rank": 3,
-      "title": "川普政府就在中國做生意的危險發出警告",
-      "summary": [
-        "Washington Post：川普政府就在中國做生意的危險發出警告",
-        "Financial Times：中國就商業「風險」警告反擊美國"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "川普政府就在中國做生意的危險發出警告",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2FxTWp6bEU1ZXE0MzczSUJkdWJjVjVacHBoOTlzZnRTV0NtTl9SLXd2dndDeTY3ZDB2Zkh2LWxuNks2ODlwWVl2blBhRVI5Y0plbHlYZjBLTWNKaE5vbk9mbE8za0dheDNxUnlJNXhNRkRzbm83VjNaRzlVdHYzTmlvUzNWOXJRcWYta3NOcjB5dzJveDlGYTBpUnREcUkzeDRNNHRsc2hzY09wZHJPUXZSTEVYMnUtXy0xRU12X2lFMGNVVDNSSDRWTQ?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "中國就商業「風險」警告反擊美國",
-          "url": "https://www.ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "谷歌被家長起訴試圖阻止人工智慧進入學校",
-      "summary": [
-        "Bloomberg Tech：谷歌被家長起訴試圖阻止人工智慧進入學校",
-        "Investing.com：家長起訴谷歌禁止在課堂上使用 Gemini AI 工具"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "谷歌被家長起訴試圖阻止人工智慧進入學校",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/google-sued-by-parents-trying-to-keep-ai-out-of-schools"
-        },
-        {
-          "source": "Investing.com",
-          "title": "家長起訴谷歌禁止在課堂上使用 Gemini AI 工具",
-          "url": "https://www.investing.com/news/stock-market-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-5059872"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "AMD推出內建NPU的全新Ryzen 8000和Ryzen PRO 8000處理器，擁有高達16 TOPS的AI算力，擴大AM5產品陣容",
-      "summary": [
-        "Wccftech：AMD推出內建NPU的全新Ryzen 8000和Ryzen PRO 8000處理器，擁有高達16 TOPS的AI算力，擴大AM5產品陣容",
-        "Tom's Hardware：AMD 適用於 AM5 插槽的全新 Ryzen 8000 APU"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Wccftech",
-          "title": "AMD推出內建NPU的全新Ryzen 8000和Ryzen PRO 8000處理器，擁有高達16 TOPS的AI算力，擴大AM5產品陣容",
-          "url": "https://wccftech.com/amd-expands-am5-lineup-by-introducing-new-ryzen-8000-and-ryzen-pro-8000-processors/"
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "AMD 適用於 AM5 插槽的全新 Ryzen 8000 APU",
-          "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "金正恩會見習近平進行國事訪問，努力加強關係",
       "summary": [
         "Washington Post：金正恩會見習近平進行國事訪問，努力加強關係",
@@ -412,7 +332,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
       "title": "黃說他沒有向被指控的中國間諜提供敏感訊息",
       "summary": [
         "Bloomberg Tech：黃說他沒有向被指控的中國間諜提供敏感訊息",
@@ -433,7 +353,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "微軟探索墨西哥為資料中心提供能源",
       "summary": [
         "Bloomberg Tech：微軟探索墨西哥為資料中心提供能源",
@@ -454,7 +374,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "金正恩首次對華國事訪問 習近平重申堅定支援",
       "summary": [
         "法廣RFI：金正恩首次對華國事訪問 習近平重申堅定支援",
@@ -475,7 +395,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
       "summary": [
         "Nikkei Asia：Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
@@ -492,6 +412,69 @@
           "source": "Yahoo Finance",
           "title": "Nvidia 執行長 Jensen Huang 在感知會前表示，他不相信 Alice Huang 是間諜",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa1ZTNzg3MVdUYm43NTlkNExCSDNGVE5EbjFFclA4RVo4Q2w4dVR3MnNuWFBrRFBMWXFtZlNVZzAxNmxHUGFud1VFQlBieDBidi1IMU14dGtudFFqbklQazk3eDNuY3hqVkhURW5xdmdGbXFFV0stQ1FqREFVZFEyNlMxMl9ic253dlhNbEdRamRvdjhwVk5lVnVVd3R6WHJFRWtnUHR6eDkyWEZxVEhLb01SdXpZVkpqNnlxVWVtUXFGSmJMd29mcTZMYzFrVlNlaVhjV2EzU2U0LWstaEV3?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "「第一條規則：永遠不要虧錢」：巴菲特關於商業、投資和生活的 15 條格言",
+      "summary": [
+        "Investing.com：「第一條規則：永遠不要虧錢」：巴菲特關於商業、投資和生活的 15 條格言",
+        "Yahoo Finance：「第一條規則：永遠不要虧錢」：巴菲特關於商業、投資和生活的 15 條格言"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "「第一條規則：永遠不要虧錢」：巴菲特關於商業、投資和生活的 15 條格言",
+          "url": "https://www.investing.com/news/stock-market-news/rule-no-1-never-lose-money-15-warren-buffett-aphorisms-on-business-investing-and-life-5060034"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "「第一條規則：永遠不要虧錢」：巴菲特關於商業、投資和生活的 15 條格言",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2pRUTFhemlNZnR2V0ZKTTFBRU0tY25NTHNoZE9SNFNKSlJ4Q0ItYlRqaFRxNTI2T25ZMUtfWnFjM0RCOGdTWWdEcFJhUnp2OEVLd3J5QU1HclRSMkxTZmIyTW0tc2JKNE1GQ3R3U2VHNDQ5a3JjMVp4SGhacEIwSHNtbTVuVzdkWHNDMnFB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "共和黨眾議員在英偉達執行長作證後表示，黃仁勳在晶片和國家安全問題上“故意視而不見”",
+      "summary": [
+        "CNBC：共和黨眾議員在英偉達執行長作證後表示，黃仁勳在晶片和國家安全問題上“故意視而不見”",
+        "BBC World：共和黨人稱黃仁勳在聽證會上迴避，並在中國間諜醜聞中“故意視而不見”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "共和黨眾議員在英偉達執行長作證後表示，黃仁勳在晶片和國家安全問題上“故意視而不見”",
+          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+        },
+        {
+          "source": "BBC World",
+          "title": "共和黨人稱黃仁勳在聽證會上迴避，並在中國間諜醜聞中“故意視而不見”",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "針對包含敏感加拿大軍事資訊的系統的網路攻擊",
+      "summary": [
+        "NHK新聞：針對包含敏感加拿大軍事資訊的系統的網路攻擊",
+        "Bloomberg Tech：加拿大在攻擊後更加關注惡意網路活動"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "針對包含敏感加拿大軍事資訊的系統的網路攻擊",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84947"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "加拿大在攻擊後更加關注惡意網路活動",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/canada-taking-greater-focus-on-malign-cyber-activity-video"
         }
       ]
     }
