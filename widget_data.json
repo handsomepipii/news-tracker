@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-03 00:56",
+  "updated_at": "2026-12-03 01:27",
   "taiwan": [
     {
       "rank": 1,
-      "title": "美議員：黃仁勳知曉晶片被運到中國 未說明是否包含輝達晶片",
+      "title": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊",
       "summary": [
-        "自由時報：美議員：黃仁勳知曉晶片被運到中國 未說明是否包含輝達晶片",
-        "科技新報：美議員：黃仁勳承認知悉晶片轉運中國，未說明是否含輝達",
-        "經濟日報：美民主黨議員米克斯：黃仁勳承認部分輝達晶片被轉運至中國"
+        "自由時報：駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊",
+        "ETtoday：遭駭客點名「取得55GB資料」勒索4.9億　鴻海緊急回應",
+        "風傳媒：鴻海被勒索近5億！駭客網攻聲稱取得「55 GB敏感資料」 公司重訊公開現況 | 張大任 | 新聞"
       ],
       "media_count": 3,
       "links": [
         {
           "source": "自由時報",
-          "title": "美議員：黃仁勳知曉晶片被運到中國 未說明是否包含輝達晶片",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5660531"
+          "title": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5661110"
         },
         {
-          "source": "科技新報",
-          "title": "美議員：黃仁勳承認知悉晶片轉運中國，未說明是否含輝達",
-          "url": "https://technews.tw/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials/"
+          "source": "ETtoday",
+          "title": "遭駭客點名「取得55GB資料」勒索4.9億　鴻海緊急回應",
+          "url": "https://finance.ettoday.net/news/3282428"
         },
         {
-          "source": "經濟日報",
-          "title": "美民主黨議員米克斯：黃仁勳承認部分輝達晶片被轉運至中國",
-          "url": "https://money.udn.com/money/story/5599/9916155"
+          "source": "風傳媒",
+          "title": "鴻海被勒索近5億！駭客網攻聲稱取得「55 GB敏感資料」 公司重訊公開現況 | 張大任 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGUTJMOURnZDNyQ2NBdWJpRFZTVnpyQnpFREZxamZJZ18taTF4aTV1MHZJdEVIdTYybXozRERFU2xqWGZWZkJtTGRIT2ZCZw?oc=5"
         }
       ]
     },
@@ -72,111 +72,6 @@
     },
     {
       "rank": 4,
-      "title": "ChatGPT問世滿4週年！阿特曼預言2027年AI迎新文藝復興 過去數年工作「1個下午搞定」",
-      "summary": [
-        "自由時報：ChatGPT問世滿4週年！阿特曼預言2027年AI迎新文藝復興 過去數年工作「1個下午搞定」",
-        "科技新報：ChatGPT 滿四週年，奧特曼：2027 年 AI 將迎新文藝復興"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "ChatGPT問世滿4週年！阿特曼預言2027年AI迎新文藝復興 過去數年工作「1個下午搞定」",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5660598"
-        },
-        {
-          "source": "科技新報",
-          "title": "ChatGPT 滿四週年，奧特曼：2027 年 AI 將迎新文藝復興",
-          "url": "https://technews.tw/2026/12/02/chatgpt-4th-anniversary-altman-ai-renaissance-2027/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "黃仁勳出席閉門聽證會 眾議員爆擔憂：他對中國非常天真",
-      "summary": [
-        "自由時報：黃仁勳出席閉門聽證會 眾議員爆擔憂：他對中國非常天真",
-        "經濟日報：黃仁勳閉門證詞兩黨議員都不滿！遭批對中國太天真 恐陷被勒索處境"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黃仁勳出席閉門聽證會 眾議員爆擔憂：他對中國非常天真",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5660475"
-        },
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳閉門證詞兩黨議員都不滿！遭批對中國太天真 恐陷被勒索處境",
-          "url": "https://money.udn.com/money/story/5599/9915480"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基建版圖再擴張",
-      "summary": [
-        "科技新報：亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基建版圖再擴張",
-        "癮科技Cool3c：亞馬遜AWS推出Trainium3SR高速推論箱子，將Trainium3與有SRAM的新箱子互動結合"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基建版圖再擴張",
-          "url": "https://technews.tw/2026/12/02/amazons-in-house-chips-undergo-a-comprehensive-evolution/"
-        },
-        {
-          "source": "癮科技Cool3c",
-          "title": "亞馬遜AWS推出Trainium3SR高速推論箱子，將Trainium3與有SRAM的新箱子互動結合",
-          "url": "https://www.cool3c.com/article/254517"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "美議員：黃仁勳對中國挑戰過於天真　約談過程常答「我不記得」",
-      "summary": [
-        "經濟日報：美議員：黃仁勳對中國挑戰過於天真　約談過程常答「我不記得」",
-        "科技新報：美議員：黃仁勳對中國挑戰過於天真，約談過程常答「我不記得」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美議員：黃仁勳對中國挑戰過於天真　約談過程常答「我不記得」",
-          "url": "https://money.udn.com/money/story/5599/9915467"
-        },
-        {
-          "source": "科技新報",
-          "title": "美議員：黃仁勳對中國挑戰過於天真，約談過程常答「我不記得」",
-          "url": "https://technews.tw/2026/12/02/us-lawmaker-jensen-huang-naive-china-challenge/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "白宮：盧特尼克將赴參院委員會　就輝達晶片出口作證",
-      "summary": [
-        "經濟日報：白宮：盧特尼克將赴參院委員會　就輝達晶片出口作證",
-        "科技新報：白宮：盧特尼克將赴參院委員會，就輝達晶片出口作證"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "白宮：盧特尼克將赴參院委員會　就輝達晶片出口作證",
-          "url": "https://money.udn.com/money/story/5599/9915398"
-        },
-        {
-          "source": "科技新報",
-          "title": "白宮：盧特尼克將赴參院委員會，就輝達晶片出口作證",
-          "url": "https://technews.tw/2026/12/02/white-house-says-lutnick-to-testify-about-nvidia-exports-before-senate-committee/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "推日女落軌致死！　中國男留學生認：怕推男的會「被拉下去陪葬」",
       "summary": [
         "ETtoday：推日女落軌致死！　中國男留學生認：怕推男的會「被拉下去陪葬」",
@@ -197,7 +92,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 5,
       "title": "華府智庫示警：川普移民政策拖累美 GDP 成長",
       "summary": [
         "科技新報：華府智庫示警：川普移民政策拖累美 GDP 成長",
@@ -214,6 +109,111 @@
           "source": "MoneyDJ理財網",
           "title": "華府智庫示警：川普移民政策拖累美GDP成長",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHhZY1kxNndWbV9JTlVvci1vdFRWUUtJSTRoc2hqbUpmcEdxbU9xVDVuTEFVNDVHOWx3TXFCTkFpc0ZyVFlCb1I1Y3I4MVo5X0Z4dzN3a082SWdkTXRHclJnR09MWWdScTl2cnFoMFdGR2N6QVU5ZWJlV3FSRVZXdDUyRFRNbzF3ZkN3dmdSZGZvZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Google 是客戶？Vicor 簽 AI 供電授權、臺達電官司未解",
+      "summary": [
+        "科技新報：Google 是客戶？Vicor 簽 AI 供電授權、臺達電官司未解",
+        "MoneyDJ理財網：谷歌是客戶？Vicor簽AI供電授權、臺達電官司未解- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "Google 是客戶？Vicor 簽 AI 供電授權、臺達電官司未解",
+          "url": "https://technews.tw/2026/12/02/vicor-signs-ai-power-supply-licensing-deal-possibly-with-google/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "谷歌是客戶？Vicor簽AI供電授權、臺達電官司未解- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaDVadlk5Tkc0eTVlY01NTHpMM3BudlZTNjJhVXpYeHpuX1lKU2w4eWdDajdPMXFQM2RzSDFuUTBDZ0lFalVqRjZSS0NYbG1CTXd0ZEo4UnZoSF83SGVyejBGcDFQUjFRUThCSVdmSTFnTExMbFMzQkFfcWk4QlBUQlFDeXo5SVRmRHpDaWRjLVM3dw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "全國防災教育夥伴齊聚基隆 謝國樑盼深化合作打造韌性校園",
+      "summary": [
+        "自由時報：全國防災教育夥伴齊聚基隆 謝國樑盼深化合作打造韌性校園",
+        "ETtoday：全國防災教育輔導團齊聚基隆　謝國樑盼打造韌性學習環境"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "全國防災教育夥伴齊聚基隆 謝國樑盼深化合作打造韌性校園",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5660678"
+        },
+        {
+          "source": "ETtoday",
+          "title": "全國防災教育輔導團齊聚基隆　謝國樑盼打造韌性學習環境",
+          "url": "https://www.ettoday.net/news/20261202/3282193.htm"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "快訊／鄭麗文鞠躬道歉了！　「九合一選舉結果未符合大家預期」",
+      "summary": [
+        "ETtoday：快訊／鄭麗文鞠躬道歉了！　「九合一選舉結果未符合大家預期」",
+        "財訊：鄭麗文鞠躬道歉了！鬆口承認「選舉失利、不符預期」 下一步動向曝光"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／鄭麗文鞠躬道歉了！　「九合一選舉結果未符合大家預期」",
+          "url": "https://www.ettoday.net/news/20261202/3282200.htm"
+        },
+        {
+          "source": "財訊",
+          "title": "鄭麗文鞠躬道歉了！鬆口承認「選舉失利、不符預期」 下一步動向曝光",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBael8xWDMzeDZNT2N6YnFKaktxSGw3OTUzMVNMREloNHMzWGdYcHdKN3prck1HX0tmRmNndHNSd0xMdktDczVVWkdRUmRLc0lQSWk1Y1M0ejg1SDlUUUVCdTZNeHFnellmdTZlSnFVRTk4LWpmYk8wVnV0TQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "SpaceX 掀太空太陽能商機，臺廠機會在哪裡？",
+      "summary": [
+        "科技新報：SpaceX 掀太空太陽能商機，臺廠機會在哪裡？",
+        "MoneyDJ理財網：輝達聯手SpaceX攻太空AI 太陽能供電、輻射散熱- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "SpaceX 掀太空太陽能商機，臺廠機會在哪裡？",
+          "url": "https://technews.tw/2026/12/02/spacex-space-solar-business-taiwan-opportunities/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "輝達聯手SpaceX攻太空AI 太陽能供電、輻射散熱- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNVUwOHNVN3ZaWXF6a0xLNFpzbVhOWE9qbXNwU3FrRVBjdkEzUU1WSnpBWXVuSHI4OUhlaWJ0c1JzX29FMEFmRmc5X1BsS05BUmdSS0VhMEM4MXJtZ3luelpoX0F0QjNRZnNVMUhMYmZ0cklMRmxJZFk5X3BreHRRSU9LRFpoeFR1dFJtaGhkcnRvZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "桃園購物節千萬得主出爐！ 健身房消費1288元抱回大獎 張善政連線喊「不是詐騙」",
+      "summary": [
+        "自由時報：桃園購物節千萬得主出爐！ 健身房消費1288元抱回大獎 張善政連線喊「不是詐騙」",
+        "ETtoday：桃園購物節抽千萬現金...幸運得主出爐　健身房消費喜獲大獎"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "桃園購物節千萬得主出爐！ 健身房消費1288元抱回大獎 張善政連線喊「不是詐騙」",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5660677"
+        },
+        {
+          "source": "ETtoday",
+          "title": "桃園購物節抽千萬現金...幸運得主出爐　健身房消費喜獲大獎",
+          "url": "https://www.ettoday.net/news/20261202/3282385.htm"
         }
       ]
     }
@@ -398,27 +398,6 @@
     },
     {
       "rank": 7,
-      "title": "針對包含敏感加拿大軍事資訊的系統的網路攻擊",
-      "summary": [
-        "NHK新聞：針對包含敏感加拿大軍事資訊的系統的網路攻擊",
-        "Bloomberg Tech：加拿大在攻擊後更加關注惡意網路活動"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "針對包含敏感加拿大軍事資訊的系統的網路攻擊",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84947"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "加拿大在攻擊後更加關注惡意網路活動",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-02/canada-taking-greater-focus-on-malign-cyber-activity-video"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "中國菜獲得聯合國教科文組織文化遺產地位",
       "summary": [
         "BBC World：中國菜獲得聯合國教科文組織文化遺產地位",
@@ -439,7 +418,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "金正恩表示，與中國的關係是外交政策的首要任務",
       "summary": [
         "Bloomberg Markets：金正恩表示，與中國的關係是外交政策的首要任務",
@@ -460,7 +439,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "巴菲特的投資智慧名言",
       "summary": [
         "WSJ Markets：巴菲特的投資智慧名言",
@@ -477,6 +456,27 @@
           "source": "Bloomberg Markets",
           "title": "華倫巴菲特投資成功的秘訣",
           "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-secret-to-investing-success-video"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Revolut 支持者 Balderton 尋求資金募集 15 億美元",
+      "summary": [
+        "Bloomberg Tech：Revolut 支持者 Balderton 尋求資金募集 15 億美元",
+        "Investing.com：Balderton 尋求透過兩隻新的創投基金籌集 15 億美元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Revolut 支持者 Balderton 尋求資金募集 15 億美元",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/revolut-backer-balderton-seeks-to-raise-1-5-billion-for-funds"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Balderton 尋求透過兩隻新的創投基金籌集 15 億美元",
+          "url": "https://www.investing.com/news/stock-market-news/balderton-seeks-to-raise-15-billion-across-two-new-vc-funds--bloomberg-93CH-5061696"
         }
       ]
     }
