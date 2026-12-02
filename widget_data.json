@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 00:27",
+  "updated_at": "2026-12-03 00:56",
   "taiwan": [
     {
       "rank": 1,
@@ -51,48 +51,6 @@
     },
     {
       "rank": 3,
-      "title": "北臺有感！宜蘭近海規模4.5地震 最大震度4級",
-      "summary": [
-        "自由時報：北臺有感！宜蘭近海規模4.5地震 最大震度4級",
-        "ETtoday：快訊／20:03宜蘭縣南澳鄉規模4.1地震　8縣市有感搖晃"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "北臺有感！宜蘭近海規模4.5地震 最大震度4級",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5660530"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／20:03宜蘭縣南澳鄉規模4.1地震　8縣市有感搖晃",
-          "url": "https://www.ettoday.net/news/20261202/3282427.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基礎設施版圖再擴張",
-      "summary": [
-        "科技新報：亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基礎設施版圖再擴張",
-        "癮科技Cool3c：亞馬遜AWS推出Trainium3SR高速推論箱子，將Trainium3與有SRAM的新箱子互動結合"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基礎設施版圖再擴張",
-          "url": "https://finance.technews.tw/2026/12/02/amazons-in-house-chips-undergo-a-comprehensive-evolution/"
-        },
-        {
-          "source": "癮科技Cool3c",
-          "title": "亞馬遜AWS推出Trainium3SR高速推論箱子，將Trainium3與有SRAM的新箱子互動結合",
-          "url": "https://www.cool3c.com/article/254517"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "快訊／遭影射操控驗票…雲林縣長張麗善怒告網友！喊：持續蒐證",
       "summary": [
         "ETtoday：快訊／遭影射操控驗票…雲林縣長張麗善怒告網友！喊：持續蒐證",
@@ -113,7 +71,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "ChatGPT問世滿4週年！阿特曼預言2027年AI迎新文藝復興 過去數年工作「1個下午搞定」",
       "summary": [
         "自由時報：ChatGPT問世滿4週年！阿特曼預言2027年AI迎新文藝復興 過去數年工作「1個下午搞定」",
@@ -134,7 +92,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "黃仁勳出席閉門聽證會 眾議員爆擔憂：他對中國非常天真",
       "summary": [
         "自由時報：黃仁勳出席閉門聽證會 眾議員爆擔憂：他對中國非常天真",
@@ -155,7 +113,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基建版圖再擴張",
+      "summary": [
+        "科技新報：亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基建版圖再擴張",
+        "癮科技Cool3c：亞馬遜AWS推出Trainium3SR高速推論箱子，將Trainium3與有SRAM的新箱子互動結合"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基建版圖再擴張",
+          "url": "https://technews.tw/2026/12/02/amazons-in-house-chips-undergo-a-comprehensive-evolution/"
+        },
+        {
+          "source": "癮科技Cool3c",
+          "title": "亞馬遜AWS推出Trainium3SR高速推論箱子，將Trainium3與有SRAM的新箱子互動結合",
+          "url": "https://www.cool3c.com/article/254517"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "美議員：黃仁勳對中國挑戰過於天真　約談過程常答「我不記得」",
       "summary": [
         "經濟日報：美議員：黃仁勳對中國挑戰過於天真　約談過程常答「我不記得」",
@@ -176,7 +155,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "白宮：盧特尼克將赴參院委員會　就輝達晶片出口作證",
       "summary": [
         "經濟日報：白宮：盧特尼克將赴參院委員會　就輝達晶片出口作證",
@@ -197,7 +176,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "推日女落軌致死！　中國男留學生認：怕推男的會「被拉下去陪葬」",
       "summary": [
         "ETtoday：推日女落軌致死！　中國男留學生認：怕推男的會「被拉下去陪葬」",
@@ -216,6 +195,27 @@
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5660800"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "華府智庫示警：川普移民政策拖累美 GDP 成長",
+      "summary": [
+        "科技新報：華府智庫示警：川普移民政策拖累美 GDP 成長",
+        "MoneyDJ理財網：華府智庫示警：川普移民政策拖累美GDP成長"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "華府智庫示警：川普移民政策拖累美 GDP 成長",
+          "url": "https://technews.tw/2026/12/02/trump-immigration-policies-weigh-on-us-gdp-growth/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "華府智庫示警：川普移民政策拖累美GDP成長",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHhZY1kxNndWbV9JTlVvci1vdFRWUUtJSTRoc2hqbUpmcEdxbU9xVDVuTEFVNDVHOWx3TXFCTkFpc0ZyVFlCb1I1Y3I4MVo5X0Z4dzN3a082SWdkTXRHclJnR09MWWdScTl2cnFoMFdGR2N6QVU5ZWJlV3FSRVZXdDUyRFRNbzF3ZkN3dmdSZGZvZw?oc=5"
+        }
+      ]
     }
   ],
   "global": [
@@ -227,7 +227,7 @@
         "BBC World：五角大廈稱中國測試了一種新型天基武器",
         "BBC中文：美國國防部稱中國測試新型太空武器，可擊中衛星"
       ],
-      "media_count": 4,
+      "media_count": 5,
       "links": [
         {
           "source": "德國之聲",
@@ -248,6 +248,11 @@
           "source": "Washington Post",
           "title": "五角大廈稱中國最近測試了太空武器",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQTJ3eDkwcWhVWnc1elVLRXoySHJwSDAwSmZUalIwVm13VjJ2ZmFFQXF1elMwQXJEQWQ4RVYwN1hlQ19HQjZxSG9IbXU2NnQwdUN4a0hoTG5ZY1pma3pIY1d2cGxnb1VKSlI4RkVtWGQwUzV2OGlDWTlZOEo5aVY2NUh6TlpPWjUwYmI2Q1JHTEYtS25GdjMtUlB6bWo3WkcxakE?oc=5"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "美國國防部稱中國進行了太空武器試驗",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261202-%E7%BE%8E%E5%9C%8B%E5%9C%8B%E9%98%B2%E9%83%A8%E7%A8%B1%E4%B8%AD%E5%9C%8B%E9%80%B2%E8%A1%8C%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8%E6%B8%AC%E8%A9%A6"
         }
       ]
     },
