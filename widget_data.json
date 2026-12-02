@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 16:29",
+  "updated_at": "2026-12-02 16:57",
   "taiwan": [
     {
       "rank": 1,
@@ -136,27 +136,6 @@
     },
     {
       "rank": 6,
-      "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
-      "summary": [
-        "經濟日報：輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
-        "科技新報：輝達財務長：公司成長不受出口管制影響、未見 AI 支出見頂"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
-          "url": "https://money.udn.com/money/story/123398/9914404"
-        },
-        {
-          "source": "科技新報",
-          "title": "輝達財務長：公司成長不受出口管制影響、未見 AI 支出見頂",
-          "url": "https://finance.technews.tw/2026/12/02/nvidia-cfo-growth-unaffected-export-controls-ai-spending-not-peaking/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "波斯灣頻傳油輪遇襲　國際油價勁揚",
       "summary": [
         "自由時報：波斯灣頻傳油輪遇襲　國際油價勁揚",
@@ -177,7 +156,49 @@
       ]
     },
     {
+      "rank": 7,
+      "title": "S.H.E大巨蛋演唱告吹 傳Ella老公穿針引線失敗",
+      "summary": [
+        "自由時報：S.H.E大巨蛋演唱告吹 傳Ella老公穿針引線失敗",
+        "ETtoday：基隆山藥料理大餐12／19登場　邱佩琳：守護在地農產力挺農民"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "S.H.E大巨蛋演唱告吹 傳Ella老公穿針引線失敗",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5660096"
+        },
+        {
+          "source": "ETtoday",
+          "title": "基隆山藥料理大餐12／19登場　邱佩琳：守護在地農產力挺農民",
+          "url": "https://www.ettoday.net/news/20261202/3282320.htm"
+        }
+      ]
+    },
+    {
       "rank": 8,
+      "title": "蘿莉塔失言翻車  公關女王：不該把性別作為焦點",
+      "summary": [
+        "自由時報：蘿莉塔失言翻車  公關女王：不該把性別作為焦點",
+        "ETtoday：公關女王揭「性羞辱文化」談蘿莉塔失言　喊話：不該把性別作焦點"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "蘿莉塔失言翻車  公關女王：不該把性別作為焦點",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5660106"
+        },
+        {
+          "source": "ETtoday",
+          "title": "公關女王揭「性羞辱文化」談蘿莉塔失言　喊話：不該把性別作焦點",
+          "url": "https://star.ettoday.net/news/3282279"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "今晨國際頭條一次看／股神巴菲特96歲辭世 一代投資傳奇落幕",
       "summary": [
         "經濟日報：今晨國際頭條一次看／股神巴菲特96歲辭世 一代投資傳奇落幕",
@@ -198,7 +219,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "NVIDIA 開發太空運算 GPU 系統，明年搭乘 SpaceX 火箭升空",
       "summary": [
         "科技新報：NVIDIA 開發太空運算 GPU 系統，明年搭乘 SpaceX 火箭升空",
@@ -215,27 +236,6 @@
           "source": "iThome",
           "title": "Nvidia攜手SpaceX打造太空AI超級電腦，預計2027年升空",
           "url": "https://www.ithome.com.tw/news/180958"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "福特不堪德國高昂製造成本　關廠轉向中法合作生產",
-      "summary": [
-        "經濟日報：福特不堪德國高昂製造成本　關廠轉向中法合作生產",
-        "科技新報：福特不堪德國高昂製造成本，關廠轉向中法合作生產"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "福特不堪德國高昂製造成本　關廠轉向中法合作生產",
-          "url": "https://money.udn.com/money/story/123398/9914520"
-        },
-        {
-          "source": "科技新報",
-          "title": "福特不堪德國高昂製造成本，關廠轉向中法合作生產",
-          "url": "https://technews.tw/2026/12/02/ford-germany-high-costs-plant-closure-china-france-production-shift/"
         }
       ]
     }
@@ -312,69 +312,6 @@
     },
     {
       "rank": 3,
-      "title": "金正恩會見習近平進行國事訪問，努力加強關係",
-      "summary": [
-        "Washington Post：金正恩會見習近平進行國事訪問，努力加強關係",
-        "BBC中文：金正恩將訪華，中方首次定性為「國事訪問」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "金正恩會見習近平進行國事訪問，努力加強關係",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTndvZndHYnAwSVo1Zk1PcXJYWVZZOXpoREpNZklMOHVLMWttbHlFOElaclR2XzRqNUdwY01XT24yT2w5RS1xb2lBNWV2Zkx1WVNBbTVuSXd1alF4dHFJTkZQV1l6WWVhcldLNGliRzVlc2lXVkh2TFNsenF0cDJBMndPMlZ4Wm9qVXNNY3JCU1lramgwbTdrVW1CWUEtQ1dFQzRTVmFyQ0JWNVVud2xuelZR?oc=5"
-        },
-        {
-          "source": "BBC中文",
-          "title": "金正恩將訪華，中方首次定性為「國事訪問」",
-          "url": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "黃說他沒有向被指控的中國間諜提供敏感訊息",
-      "summary": [
-        "Bloomberg Tech：黃說他沒有向被指控的中國間諜提供敏感訊息",
-        "Financial Times：FirstFT：黃仁勳表示他沒有向所謂的中國間諜提供敏感訊息"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "黃說他沒有向被指控的中國間諜提供敏感訊息",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-01/huang-says-his-affair-didn-t-hurt-us-security-video"
-        },
-        {
-          "source": "Financial Times",
-          "title": "FirstFT：黃仁勳表示他沒有向所謂的中國間諜提供敏感訊息",
-          "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "微軟探索墨西哥為資料中心提供能源",
-      "summary": [
-        "Bloomberg Tech：微軟探索墨西哥為資料中心提供能源",
-        "Investing.com：微軟著眼於墨西哥能源投資以促進資料中心成長"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "微軟探索墨西哥為資料中心提供能源",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/microsoft-exploring-mexico-for-energy-to-power-data-centers"
-        },
-        {
-          "source": "Investing.com",
-          "title": "微軟著眼於墨西哥能源投資以促進資料中心成長",
-          "url": "https://www.investing.com/news/stock-market-news/microsoft-eyes-mexico-energy-investments-for-data-center-growth-93CH-5059500"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "金正恩首次對華國事訪問 習近平重申堅定支援",
       "summary": [
         "法廣RFI：金正恩首次對華國事訪問 習近平重申堅定支援",
@@ -395,7 +332,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
       "title": "Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
       "summary": [
         "Nikkei Asia：Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
@@ -416,7 +353,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "「第一條規則：永遠不要虧錢」：巴菲特關於商業、投資和生活的 15 條格言",
       "summary": [
         "Investing.com：「第一條規則：永遠不要虧錢」：巴菲特關於商業、投資和生活的 15 條格言",
@@ -437,7 +374,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "共和黨眾議員在英偉達執行長作證後表示，黃仁勳在晶片和國家安全問題上“故意視而不見”",
       "summary": [
         "CNBC：共和黨眾議員在英偉達執行長作證後表示，黃仁勳在晶片和國家安全問題上“故意視而不見”",
@@ -458,7 +395,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "title": "黃仁勳稱英偉達人工智慧晶片被轉移到中國",
+      "summary": [
+        "Bloomberg Tech：黃仁勳稱英偉達人工智慧晶片被轉移到中國",
+        "Financial Times：黃承認英偉達晶片被走私到中國"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "黃仁勳稱英偉達人工智慧晶片被轉移到中國",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
+        },
+        {
+          "source": "Financial Times",
+          "title": "黃承認英偉達晶片被走私到中國",
+          "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "針對包含敏感加拿大軍事資訊的系統的網路攻擊",
       "summary": [
         "NHK新聞：針對包含敏感加拿大軍事資訊的系統的網路攻擊",
@@ -475,6 +433,36 @@
           "source": "Bloomberg Tech",
           "title": "加拿大在攻擊後更加關注惡意網路活動",
           "url": "https://www.bloomberg.com/news/videos/2026-12-02/canada-taking-greater-focus-on-malign-cyber-activity-video"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Nvidia、Broadcom 領漲 5,000 億美元，晶片市場將迎來近 30 年來最好的 12 月開局",
+      "summary": [
+        "Yahoo Finance：Nvidia、Broadcom 領漲 5,000 億美元，晶片市場將迎來近 30 年來最好的 12 月開局"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "Nvidia、Broadcom 領漲 5,000 億美元，晶片市場將迎來近 30 年來最好的 12 月開局",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcFl1bVd0NXh3XzdiQ2FLampJNUY1Vmt2bkVhS2pHb2ZtRzRLNGJMNjVfU21XTlZIMUZxbjBELVlyZDF4Zk9DQTQtMjExQXJ3TkZpSkp4RnNOSVR3LUxFSXpZZWFxa3huRW15Rnp3bFQ0cFR6N2dsa29ETHNaSEcwMEFBamxockZhUlk1NzJlV3pqVEh4WjdyOFdUeFgwa2gwR3RXSW5nazNPT01NQlYwMmN4cHVsWHlsMmlEdHVNRkIyRzRZTHZMVkVsdE9zRGVZUW9YOU0yN0dwYUx6b1NPNWJ5Nk9kUnpOcDRj?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為什麼信德科技股今天會下跌？",
+      "summary": [
+        "Investing.com：為什麼信德科技股今天會下跌？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼信德科技股今天會下跌？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-credo-technology-stock-sliding-today-93CH-5059719"
         }
       ]
     }
