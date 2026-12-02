@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-03 01:57",
+  "updated_at": "2026-12-03 02:27",
   "taiwan": [
     {
       "rank": 1,
+      "title": "#AI搶電 AI帳單誰埋單？美國逼企業付、臺灣凍漲國庫付",
+      "summary": [
+        "商業周刊：#AI搶電 AI帳單誰埋單？美國逼企業付、臺灣凍漲國庫付",
+        "財訊：林原慶：臺灣邁入「5兆元零售時代」",
+        "工商時報：臺寶三方結盟攻美細胞新藥商機- 日報"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "商業周刊",
+          "title": "#AI搶電 AI帳單誰埋單？美國逼企業付、臺灣凍漲國庫付",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kSnI3TzJXbFdOQlc5ZTRPaEZYVDhlYkVWU2tOYzdiS2NFMnNJWmlDQ21uaFBWcDJ2M0w3ai1CclhyVXdBZWsxQmRreHFXU0VIcWRVVEVpc0s2RmM4Z2tCb05GUE0wMEROSDhsSVBwUXA?oc=5"
+        },
+        {
+          "source": "財訊",
+          "title": "林原慶：臺灣邁入「5兆元零售時代」",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2ZFFVZ2VRTDRaS1VwZDYyZERsbjdlLXRfajhRbFZEYlAteXdxaW15WXRLOUFfTFNUUjdDSVFzZ0c2M0RFX2p4WGlvYVRWYUZrU2U2TVhJbzFuZG9DbGM0S2NUb3VRb3FWWm1xcGs5Z1JYYVBnTWlJNkc5aw?oc=5"
+        },
+        {
+          "source": "工商時報",
+          "title": "臺寶三方結盟攻美細胞新藥商機- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZXZ3QVVSV0oyQWM2ampwZ0VvbE5SbnRIcTM3SFZUbmJDRXJraGc3cTNHLVAyazQ0RkUweldoUWR2cnEtQkVGd2hodUNOQlZkSURXeHFrVHVSRUR3LS13?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊",
       "summary": [
         "自由時報：駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "快訊》國民黨九合一慘敗！鄭麗文率黨務高層鞠躬道歉了- 政治",
       "summary": [
         "中時新聞：快訊》國民黨九合一慘敗！鄭麗文率黨務高層鞠躬道歉了- 政治",
@@ -50,70 +77,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "全國防災教育夥伴齊聚基隆 謝國樑盼深化合作打造韌性校園",
-      "summary": [
-        "自由時報：全國防災教育夥伴齊聚基隆 謝國樑盼深化合作打造韌性校園",
-        "ETtoday：全國防災教育輔導團齊聚基隆　謝國樑盼打造韌性學習環境"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "全國防災教育夥伴齊聚基隆 謝國樑盼深化合作打造韌性校園",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5660678"
-        },
-        {
-          "source": "ETtoday",
-          "title": "全國防災教育輔導團齊聚基隆　謝國樑盼打造韌性學習環境",
-          "url": "https://www.ettoday.net/news/20261202/3282193.htm"
-        }
-      ]
-    },
-    {
       "rank": 4,
-      "title": "快訊／鄭麗文鞠躬道歉了！　「九合一選舉結果未符合大家預期」",
-      "summary": [
-        "ETtoday：快訊／鄭麗文鞠躬道歉了！　「九合一選舉結果未符合大家預期」",
-        "財訊：鄭麗文鞠躬道歉了！鬆口承認「選舉失利、不符預期」 下一步動向曝光"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／鄭麗文鞠躬道歉了！　「九合一選舉結果未符合大家預期」",
-          "url": "https://www.ettoday.net/news/20261202/3282200.htm"
-        },
-        {
-          "source": "財訊",
-          "title": "鄭麗文鞠躬道歉了！鬆口承認「選舉失利、不符預期」 下一步動向曝光",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBael8xWDMzeDZNT2N6YnFKaktxSGw3OTUzMVNMREloNHMzWGdYcHdKN3prck1HX0tmRmNndHNSd0xMdktDczVVWkdRUmRLc0lQSWk1Y1M0ejg1SDlUUUVCdTZNeHFnellmdTZlSnFVRTk4LWpmYk8wVnV0TQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "SpaceX 掀太空太陽能商機，臺廠機會在哪裡？",
-      "summary": [
-        "科技新報：SpaceX 掀太空太陽能商機，臺廠機會在哪裡？",
-        "MoneyDJ理財網：輝達聯手SpaceX攻太空AI 太陽能供電、輻射散熱- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "SpaceX 掀太空太陽能商機，臺廠機會在哪裡？",
-          "url": "https://technews.tw/2026/12/02/spacex-space-solar-business-taiwan-opportunities/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "輝達聯手SpaceX攻太空AI 太陽能供電、輻射散熱- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNVUwOHNVN3ZaWXF6a0xLNFpzbVhOWE9qbXNwU3FrRVBjdkEzUU1WSnpBWXVuSHI4OUhlaWJ0c1JzX29FMEFmRmc5X1BsS05BUmdSS0VhMEM4MXJtZ3luelpoX0F0QjNRZnNVMUhMYmZ0cklMRmxJZFk5X3BreHRRSU9LRFpoeFR1dFJtaGhkcnRvZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "桃園購物節千萬得主出爐！ 健身房消費1288元抱回大獎 張善政連線喊「不是詐騙」",
       "summary": [
         "自由時報：桃園購物節千萬得主出爐！ 健身房消費1288元抱回大獎 張善政連線喊「不是詐騙」",
@@ -134,7 +98,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "AI 停建恐釀衰退  桑德斯反嗆：科技巨頭早該想到",
       "summary": [
         "科技新報：AI 停建恐釀衰退  桑德斯反嗆：科技巨頭早該想到",
@@ -155,7 +119,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "紐時：輝達先進晶片伺服器流向中企　3家公司皆與黃樂有關",
       "summary": [
         "經濟日報：紐時：輝達先進晶片伺服器流向中企　3家公司皆與黃樂有關",
@@ -176,7 +140,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "MongoDB 成長放緩、新 CEO 人選未定   盤後摔",
       "summary": [
         "科技新報：MongoDB 成長放緩、新 CEO 人選未定   盤後摔",
@@ -197,7 +161,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "告別盲目快轉　NBA推AI戰報幫跨時區球迷挑重播",
       "summary": [
         "經濟日報：告別盲目快轉　NBA推AI戰報幫跨時區球迷挑重播",
@@ -214,6 +178,48 @@
           "source": "科技新報",
           "title": "告別盲目快轉，NBA 推 AI 戰報幫跨時區球迷挑重播",
           "url": "https://technews.tw/2026/12/02/nba-ai-recaps-cross-time-zone-fans/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "全球Q3 NAND營收季增23％創新高 長江儲存連兩季位元出貨居第三",
+      "summary": [
+        "自由時報：全球Q3 NAND營收季增23％創新高 長江儲存連兩季位元出貨居第三",
+        "MoneyDJ理財網：NAND全球前五大廠Q3營收季增逾25%，Q4 ASP看微漲- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "全球Q3 NAND營收季增23％創新高 長江儲存連兩季位元出貨居第三",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5660839"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "NAND全球前五大廠Q3營收季增逾25%，Q4 ASP看微漲- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOVVDM2pBdVpIRnhhVUtmTWdTZC1LUDVQVHNIa184cTRaOUwwSEVCSGdWeTBrcHctdl9RR3dTay04akY5X04xb083RUVBTEFXc1RTVU9VRUlFeWNuOHh1T3VnRWxQTGlQLXBXN3d0cEcxYmFsTU52VGJqVVhGdnV3VWJDX21QVEdLd051Ynh0UHlfQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "普發1萬年前入袋？ 賴清德籲立院明年1/20前透過總預算",
+      "summary": [
+        "自由時報：普發1萬年前入袋？ 賴清德籲立院明年1/20前透過總預算",
+        "ETtoday：賴清德喊話！1月20日前透過總預算　拚農曆年前普發1萬"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "普發1萬年前入袋？ 賴清德籲立院明年1/20前透過總預算",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5660825"
+        },
+        {
+          "source": "ETtoday",
+          "title": "賴清德喊話！1月20日前透過總預算　拚農曆年前普發1萬",
+          "url": "https://www.ettoday.net/news/20261202/3282263.htm"
         }
       ]
     }
