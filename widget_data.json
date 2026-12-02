@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 09:57",
+  "updated_at": "2026-12-02 10:26",
   "taiwan": [
     {
       "rank": 1,
@@ -99,33 +99,6 @@
     },
     {
       "rank": 4,
-      "title": "輝達公佈Nemotron 4　持續力挺開放權重模型",
-      "summary": [
-        "經濟日報：輝達公佈Nemotron 4　持續力挺開放權重模型",
-        "自由時報：輝達公佈Nemotron 4 持續力挺開放權重模型",
-        "科技新報：輝達公佈 Nemotron 4，持續力挺開放權重模型"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "輝達公佈Nemotron 4　持續力挺開放權重模型",
-          "url": "https://money.udn.com/money/story/123398/9914079"
-        },
-        {
-          "source": "自由時報",
-          "title": "輝達公佈Nemotron 4 持續力挺開放權重模型",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5660005"
-        },
-        {
-          "source": "科技新報",
-          "title": "輝達公佈 Nemotron 4，持續力挺開放權重模型",
-          "url": "https://technews.tw/2026/12/02/nvidia-unveils-nemotron-4-reinforces-commitment-open-weight-models/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
       "summary": [
         "自由時報：輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
@@ -152,7 +125,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "巴菲特掌舵波克夏60年　年化報酬率近20%寫傳奇",
       "summary": [
         "ETtoday：巴菲特掌舵波克夏60年　年化報酬率近20%寫傳奇",
@@ -179,7 +152,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "德國汽車製造業再受打擊　福特結束當地近1世紀業務",
       "summary": [
         "經濟日報：德國汽車製造業再受打擊　福特結束當地近1世紀業務",
@@ -200,28 +173,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "黃仁勳現身美國國會 就晶片與婚外情風波接受閉門約談",
-      "summary": [
-        "自由時報：黃仁勳現身美國國會 就晶片與婚外情風波接受閉門約談",
-        "經濟日報：黃仁勳現身美國國會　就晶片與婚外情風波接受閉門約談"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黃仁勳現身美國國會 就晶片與婚外情風波接受閉門約談",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5660001"
-        },
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳現身美國國會　就晶片與婚外情風波接受閉門約談",
-          "url": "https://money.udn.com/money/story/5599/9914059"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "title": "中國留學生涉推女大生落軌亡 日警研判有計畫犯案",
       "summary": [
         "自由時報：中國留學生涉推女大生落軌亡 日警研判有計畫犯案",
@@ -242,7 +194,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "2026 YouTube年度回顧搶先看！3分鐘Shorts溫習一整年",
       "summary": [
         "ETtoday：2026 YouTube年度回顧搶先看！3分鐘Shorts溫習一整年",
@@ -261,6 +213,48 @@
           "url": "https://3c.ltn.com.tw/news/68505"
         }
       ]
+    },
+    {
+      "rank": 9,
+      "title": "輝達公佈Nemotron 4 持續力挺開放權重模型",
+      "summary": [
+        "自由時報：輝達公佈Nemotron 4 持續力挺開放權重模型",
+        "科技新報：輝達公佈 Nemotron 4，持續力挺開放權重模型"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "輝達公佈Nemotron 4 持續力挺開放權重模型",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5660005"
+        },
+        {
+          "source": "科技新報",
+          "title": "輝達公佈 Nemotron 4，持續力挺開放權重模型",
+          "url": "https://technews.tw/2026/12/02/nvidia-unveils-nemotron-4-reinforces-commitment-open-weight-models/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "黃仁勳宣告：輝達遵守美出口管制　不認為黃樂是中國間諜",
+      "summary": [
+        "自由時報：黃仁勳宣告：輝達遵守美出口管制　不認為黃樂是中國間諜",
+        "經濟日報：黃仁勳宣告：輝達遵守美出口管制　不認為黃樂是中國間諜"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "黃仁勳宣告：輝達遵守美出口管制　不認為黃樂是中國間諜",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5660061"
+        },
+        {
+          "source": "經濟日報",
+          "title": "黃仁勳宣告：輝達遵守美出口管制　不認為黃樂是中國間諜",
+          "url": "https://money.udn.com/money/story/5599/9914338"
+        }
+      ]
     }
   ],
   "global": [
@@ -269,8 +263,8 @@
       "title": "一代又一代投資者的「先知」沃倫·巴菲特去世，享年 96 歲",
       "summary": [
         "Bloomberg Markets：一代又一代投資者的「先知」沃倫·巴菲特去世，享年 96 歲",
-        "CNBC：億萬富翁投資聖人巴菲特去世，享年 96 歲",
-        "NHK新聞：「投資之神」華倫‧巴菲特去世，享年96歲"
+        "WSJ Markets：「奧馬哈先知」華倫‧巴菲特去世，享年 96 歲",
+        "CNBC：億萬富翁投資聖人巴菲特去世，享年 96 歲"
       ],
       "media_count": 5,
       "links": [
@@ -278,6 +272,11 @@
           "source": "Bloomberg Markets",
           "title": "一代又一代投資者的「先知」沃倫·巴菲特去世，享年 96 歲",
           "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
+        },
+        {
+          "source": "WSJ Markets",
+          "title": "「奧馬哈先知」華倫‧巴菲特去世，享年 96 歲",
+          "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main"
         },
         {
           "source": "CNBC",
@@ -293,34 +292,19 @@
           "source": "Yahoo Finance",
           "title": "傳奇投資家巴菲特去世，享年 96 歲",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZGl6dlJZSnMxaWdsMmlWY0pCRGpGY3N1R245NFVMdml0UUJGUFBWSXplS3hGVnZmMklVMV8xeTNvU1p0b1NUMk9qZzhrRVJ5TDcybE50OTlKeXdweHVNc3U2M3Bmay1KRmpEMHhwd19hdjVpV3lOVk5rMkJUaDZKdS1fRTl2R3ZqcVlUbDBzaFIwQlhHNGVLYl9pbE84NEd5V2RubnktS1Y?oc=5"
-        },
-        {
-          "source": "Investing.com",
-          "title": "吸引大眾的投資巨頭巴菲特去世，享年 96 歲",
-          "url": "https://www.investing.com/news/stock-market-news/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96-5060007"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "黃說他沒有向中國間諜嫌疑人提供敏感訊息",
+      "title": "黃仁勳出席閉門聽證會前表示：從不認為黃樂是中國間諜",
       "summary": [
-        "Financial Times：黃說他沒有向中國間諜嫌疑人提供敏感訊息",
-        "Investing.com：英偉達的黃說，在互動過程中他不相信愛麗絲黃是中國間諜",
-        "法廣RFI：黃仁勳出席閉門聽證會前表示：從不認為黃樂是中國間諜"
+        "法廣RFI：黃仁勳出席閉門聽證會前表示：從不認為黃樂是中國間諜",
+        "BBC World：黃仁勳告訴立法者，他不相信自己向所謂的中國間諜提供了敏感訊息",
+        "Bloomberg Tech：黃說他沒有向被指控的中國間諜提供敏感訊息"
       ],
-      "media_count": 5,
+      "media_count": 4,
       "links": [
-        {
-          "source": "Financial Times",
-          "title": "黃說他沒有向中國間諜嫌疑人提供敏感訊息",
-          "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Investing.com",
-          "title": "英偉達的黃說，在互動過程中他不相信愛麗絲黃是中國間諜",
-          "url": "https://www.investing.com/news/stock-market-news/nvidias-huang-says-he-did-not-believe-alice-huang-was-a-chinese-spy-during-interactions-5058830"
-        },
         {
           "source": "法廣RFI",
           "title": "黃仁勳出席閉門聽證會前表示：從不認為黃樂是中國間諜",
@@ -332,32 +316,27 @@
           "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "Tom's Hardware",
-          "title": "黃仁勳表示他不知道黃愛麗是間諜，否認參與晶片走私",
-          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china"
+          "source": "Bloomberg Tech",
+          "title": "黃說他沒有向被指控的中國間諜提供敏感訊息",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/ed-ludlow-nvidia"
+        },
+        {
+          "source": "Financial Times",
+          "title": "FirstFT：黃仁勳表示他沒有向所謂的中國間諜提供敏感訊息",
+          "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "北韓金正恩在中國與習近平舉行會談",
+      "title": "金正恩首次訪華期間與習近平舉行會談",
       "summary": [
-        "Financial Times：北韓金正恩在中國與習近平舉行會談",
-        "CNBC：北韓金正恩與中國習近平進行歷史性國事訪問",
-        "The Guardian：金正恩首次訪華期間與習近平舉行會談"
+        "The Guardian：金正恩首次訪華期間與習近平舉行會談",
+        "Washington Post：金正恩會見習近平進行國事訪問，努力加強關係",
+        "法廣RFI：金正恩首次對華國事訪問 習近平重申堅定支援"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "Financial Times",
-          "title": "北韓金正恩在中國與習近平舉行會談",
-          "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706?syn-25a6b1a6=1"
-        },
-        {
-          "source": "CNBC",
-          "title": "北韓金正恩與中國習近平進行歷史性國事訪問",
-          "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
-        },
         {
           "source": "The Guardian",
           "title": "金正恩首次訪華期間與習近平舉行會談",
@@ -367,92 +346,16 @@
           "source": "Washington Post",
           "title": "金正恩會見習近平進行國事訪問，努力加強關係",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTndvZndHYnAwSVo1Zk1PcXJYWVZZOXpoREpNZklMOHVLMWttbHlFOElaclR2XzRqNUdwY01XT24yT2w5RS1xb2lBNWV2Zkx1WVNBbTVuSXd1alF4dHFJTkZQV1l6WWVhcldLNGliRzVlc2lXVkh2TFNsenF0cDJBMndPMlZ4Wm9qVXNNY3JCU1lramgwbTdrVW1CWUEtQ1dFQzRTVmFyQ0JWNVVud2xuelZR?oc=5"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "金正恩首次對華國事訪問 習近平重申堅定支援",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261201-%E9%87%91%E6%AD%A3%E6%81%A9%E9%A6%96%E6%AC%A1%E5%B0%8D%E8%8F%AF%E5%9C%8B%E4%BA%8B%E8%A8%AA%E5%95%8F-%E7%BF%92%E8%BF%91%E5%B9%B3%E9%87%8D%E7%94%B3%E5%A0%85%E5%AE%9A%E6%94%AF%E6%8C%81"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "「奧馬哈先知」華倫‧巴菲特去世，享年 96 歲",
-      "summary": [
-        "WSJ Markets：「奧馬哈先知」華倫‧巴菲特去世，享年 96 歲",
-        "Bloomberg Markets：華倫巴菲特去世，享年 96 歲",
-        "Nikkei Asia：伯克希爾哈撒韋公司宣佈沃倫巴菲特去世，享年 96 歲"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "WSJ Markets",
-          "title": "「奧馬哈先知」華倫‧巴菲特去世，享年 96 歲",
-          "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "華倫巴菲特去世，享年 96 歲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-01/warren-buffett-dies-at-96-video"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "伯克希爾哈撒韋公司宣佈沃倫巴菲特去世，享年 96 歲",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2kyQ3c0dV9Zd2xHazJEWWZ4Zzk5d0MtMEVCMlVEVEczTVQ1RkxGMll5RnVTMWVLeTIwLWsyd3ptSVg5aUowcERPY2h0cC1McV9Hc0twQnNNSnhEQWhuNC1rZ3dSYnc5UEQyZUVJT3g2X0Yzc2dCRTBEU2tQdlVNdWsxTjQ1cjBvQ2tSbmFEb1B3clU2T0FZLXBxTlhVMDJVdFJPNUt2ZkE?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
-      "summary": [
-        "Financial Times：聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
-        "The Guardian：聯合國組織指責以色列在黎巴嫩犯下反人類罪",
-        "BBC World：聯合國稱以色列和真主黨可能在黎巴嫩衝突中犯下戰爭罪"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "聯合國發現以色列在黎巴嫩犯下戰爭罪行的證據",
-          "url": "https://www.ft.com/content/06e46ca3-3c4e-401a-9cf4-45ff7f5fa4ee?syn-25a6b1a6=1"
-        },
-        {
-          "source": "The Guardian",
-          "title": "聯合國組織指責以色列在黎巴嫩犯下反人類罪",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLURGTjJnT3FJRjJIZWNYYjBLREh5Z1h0Tlo3MVNWdGhORmYtMkxBZkNMcjMtTmRha25JcHFTZ3pFN2cyd0hqSmNjcEU2SVd3MnBUdVQtVkZoY08zS0FEMlNfeEdxNV9ERWJ0bWliakRGbmt2TU1NSnJ6SE5rZDYxcVhfX3daaHhjV2JCRWZEbVJrcnlPM2VUYXp2R20tS21PTDF3c2FhQzFVRmlrVkluRGJsb0tqR25Q?oc=5"
-        },
-        {
-          "source": "BBC World",
-          "title": "聯合國稱以色列和真主黨可能在黎巴嫩衝突中犯下戰爭罪",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Nvidia 的 Jensen Huang 表示他不相信 Alice Huang 是中國間諜",
-      "summary": [
-        "CNBC：Nvidia 的 Jensen Huang 表示他不相信 Alice Huang 是中國間諜",
-        "Bloomberg Tech：Nvidia 黃告訴立法者他沒有與 Alice Huang 分享敏感訊息",
-        "Nikkei Asia：Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "Nvidia 的 Jensen Huang 表示他不相信 Alice Huang 是中國間諜",
-          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "Nvidia 黃告訴立法者他沒有與 Alice Huang 分享敏感訊息",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMXV5YjJkcEN4bmMxNms5WGVsOVBGM0xYQTk3eGoxeTY3TXl3MUdLMlJsTVZ4eFdWdE9taE5sN1VuV0h5QkwwbUdtc1liQk1FOTcxUFAxSDdvcWUzeWUxTFNWOW9nVU5NODFadGNHZjQyc054aG9RYnhQMEphbFYwZmFZRzdhNG5aT2VHZjJtaUxFQzg4V01UOFJVMDA2TWoxdm5ZTXJfUS1QNFpTbWo0dnpVcmRSR191enBpT0oyM1pPdzZU?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "加州起訴伯克希爾涉嫌天然氣操縱計劃",
       "summary": [
         "Bloomberg Markets：加州起訴伯克希爾涉嫌天然氣操縱計劃",
@@ -473,7 +376,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "資訊顯示，2026 年 OpenAI 的現金消耗將達到 450 億美元",
       "summary": [
         "Bloomberg Tech：資訊顯示，2026 年 OpenAI 的現金消耗將達到 450 億美元",
@@ -494,28 +397,7 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "伊隆馬斯克表示 SpaceX 耗資 240 億美元的 Starbase 計算站點總​​發電量可達 1​​0 吉瓦",
-      "summary": [
-        "Wccftech：伊隆馬斯克表示 SpaceX 耗資 240 億美元的 Starbase 計算站點總​​發電量可達 1​​0 吉瓦",
-        "TechCrunch：SpaceX 計畫每年向太空發射價值 190 億美元的晶片"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Wccftech",
-          "title": "伊隆馬斯克表示 SpaceX 耗資 240 億美元的 Starbase 計算站點總​​發電量可達 1​​0 吉瓦",
-          "url": "https://wccftech.com/elon-musk-says-spacexs-24-billion-starbase-compute-site-could-generate-up-to-10-gigawatts-in-total-power-generation/"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "SpaceX 計畫每年向太空發射價值 190 億美元的晶片",
-          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 6,
       "title": "100多年後福特將結束在德國的汽車生產",
       "summary": [
         "BBC World：100多年後福特將結束在德國的汽車生產",
@@ -532,6 +414,90 @@
           "source": "德國之聲",
           "title": "福特明年將停止在德國境內的汽車生產",
           "url": "https://www.dw.com/zh/福特明年将停止在德国境内的汽车生产/a-80108695?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Nvidia 黃告訴立法者他沒有與 Alice Huang 分享敏感訊息",
+      "summary": [
+        "Bloomberg Tech：Nvidia 黃告訴立法者他沒有與 Alice Huang 分享敏感訊息",
+        "Nikkei Asia：Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Nvidia 黃告訴立法者他沒有與 Alice Huang 分享敏感訊息",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMXV5YjJkcEN4bmMxNms5WGVsOVBGM0xYQTk3eGoxeTY3TXl3MUdLMlJsTVZ4eFdWdE9taE5sN1VuV0h5QkwwbUdtc1liQk1FOTcxUFAxSDdvcWUzeWUxTFNWOW9nVU5NODFadGNHZjQyc054aG9RYnhQMEphbFYwZmFZRzdhNG5aT2VHZjJtaUxFQzg4V01UOFJVMDA2TWoxdm5ZTXJfUS1QNFpTbWo0dnpVcmRSR191enBpT0oyM1pPdzZU?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Nvidia 公佈了專為 SpaceX 衛星設計的人工智慧伺服器，該衛星將於明年發射",
+      "summary": [
+        "The Verge：Nvidia 公佈了專為 SpaceX 衛星設計的人工智慧伺服器，該衛星將於明年發射",
+        "Yahoo Finance：Nvidia 推出與 SpaceX 合作設計的軌道資料中心的天基人工智慧伺服器"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Verge",
+          "title": "Nvidia 公佈了專為 SpaceX 衛星設計的人工智慧伺服器，該衛星將於明年發射",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Nvidia 推出與 SpaceX 合作設計的軌道資料中心的天基人工智慧伺服器",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSEJhbWNaZEFyR1BZSkVQdTZacGtDQVktcEU5TnQ1NTBEa0ZwZl9iMDJqUGFVOENtUFZSNXdFR0dFM0hTSnVIWjZROHZMSGtpOGNGOFgzSDZhNGVkbUYyUUNaTTdsM1hfZUxoQ0RNYkk2SFE2akFBQ0VUZ0RaQVB1NWQwbHNsYnJ2Njk3ay1QbF9FZ2RVMVIzTE5VOG53U1FySnA3Mzk1Y2dRUUtNX09QTjVPRGZIMmo0NnFOSlhfSVk4eU5kVDJyWW9wUUZuT042NE1xRjI5Mms?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "俄羅斯在重大白天襲擊中襲擊了烏克蘭主要橋樑",
+      "summary": [
+        "BBC World：俄羅斯在重大白天襲擊中襲擊了烏克蘭主要橋樑",
+        "NHK新聞：俄羅斯襲擊烏克蘭首都 造成5人死亡 烏克蘭中部橋樑受損"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "俄羅斯在重大白天襲擊中襲擊了烏克蘭主要橋樑",
+          "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "俄羅斯襲擊烏克蘭首都 造成5人死亡 烏克蘭中部橋樑受損",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84761"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "《華爾街日報》敗訴後向川普索取100萬美元律師費",
+      "summary": [
+        "Investing.com：《華爾街日報》敗訴後向川普索取100萬美元律師費",
+        "Washington Post：《華爾街日報》就愛潑斯坦被駁回的訴訟向川普索要 100 萬美元的費用"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "《華爾街日報》敗訴後向川普索取100萬美元律師費",
+          "url": "https://www.investing.com/news/stock-market-news/wall-street-journal-seeks-1-million-in-legal-fees-from-trump-after-defeating-lawsuit-5059177"
+        },
+        {
+          "source": "Washington Post",
+          "title": "《華爾街日報》就愛潑斯坦被駁回的訴訟向川普索要 100 萬美元的費用",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT205VDZhM3VoTUFBdTUyMEsxUEhLTmN3cXN6Y1NnckphNXJRXy10SXJqNER3VG1RSDdRMGFrUWxVbzV3RlVjY0lEYTN0a3BMdXBIbFNqMkhrSTk1VW9MY1ZubmJnd0hzZ2I5R2RWN1phNkNTRjVUU0VOVkR1UHBqX1FKVi1hRm5VeWFHcVhKM0J5UFdvcy1JS3RjeXM5QU91SDhkb2s5UVVzZHplU0h4QXVmVFVRS1k5Q2xz?oc=5"
         }
       ]
     }
