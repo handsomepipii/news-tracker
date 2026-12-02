@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-03 05:28",
+  "updated_at": "2026-12-03 05:58",
   "taiwan": [
     {
       "rank": 1,
+      "title": "林原慶：臺灣邁入「5兆元零售時代」",
+      "summary": [
+        "財訊：林原慶：臺灣邁入「5兆元零售時代」",
+        "ETtoday：臺南美食進軍首爾地鐵！上鳳站「臺南驛」開館　農特產常態展售",
+        "自由時報：臺銀主辦第一生技47億元聯貸 嘉義智慧新廠拚明年第4季投產"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "財訊",
+          "title": "林原慶：臺灣邁入「5兆元零售時代」",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2ZFFVZ2VRTDRaS1VwZDYyZERsbjdlLXRfajhRbFZEYlAteXdxaW15WXRLOUFfTFNUUjdDSVFzZ0c2M0RFX2p4WGlvYVRWYUZrU2U2TVhJbzFuZG9DbGM0S2NUb3VRb3FWWm1xcGs5Z1JYYVBnTWlJNkc5aw?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "臺南美食進軍首爾地鐵！上鳳站「臺南驛」開館　農特產常態展售",
+          "url": "https://www.ettoday.net/news/20261202/3282399.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "臺銀主辦第一生技47億元聯貸 嘉義智慧新廠拚明年第4季投產",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5661146"
+        },
+        {
+          "source": "工商時報",
+          "title": "宏碁小虎隊成金雞母- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90SUlzNVJtaVpfZ2hLb3h1RDY1MUgwbHZxQ3hGNlp0TWxleVlGU2NQbzQ0MHkzTnpoeHlsUGlTTkRteUlzZ2ZYSk5uZ2tuMzhmVHB3LXBHVTcxYXQwTFg0?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "快訊》國民黨九合一慘敗！鄭麗文率黨務高層鞠躬道歉了- 政治",
       "summary": [
         "中時新聞：快訊》國民黨九合一慘敗！鄭麗文率黨務高層鞠躬道歉了- 政治",
@@ -29,7 +61,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊",
       "summary": [
         "自由時報：駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊",
@@ -56,7 +88,34 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "〈美股早盤〉AI股賣壓再起！輝達領跌科技股 標普與那指開低",
+      "summary": [
+        "鉅亨網：〈美股早盤〉AI股賣壓再起！輝達領跌科技股 標普與那指開低",
+        "自由時報：AI概念股走跌　美股收盤漲跌互見",
+        "經濟日報：AI概念股走跌　美股收盤漲跌互見"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "鉅亨網",
+          "title": "〈美股早盤〉AI股賣壓再起！輝達領跌科技股 標普與那指開低",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QdnhiQWM4RS1yR0FvRGM1eVZqOWtDTFhQazlQOFJCcE9QVk1hV1RxeWQ1cDRuWEJHeFdPSzRUR0hSSVJZV0hoT3V2NG1ueDA?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "AI概念股走跌　美股收盤漲跌互見",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5661332"
+        },
+        {
+          "source": "經濟日報",
+          "title": "AI概念股走跌　美股收盤漲跌互見",
+          "url": "https://money.udn.com/money/story/123398/9916891"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "嘻小瓜認愛直男背後有苦衷！遭狠酸自作自受 揭演藝圈現實",
       "summary": [
         "自由時報：嘻小瓜認愛直男背後有苦衷！遭狠酸自作自受 揭演藝圈現實",
@@ -77,7 +136,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "無人挑戰！民眾黨主席僅黃國昌登記　預料連任毫無懸念",
       "summary": [
         "ETtoday：無人挑戰！民眾黨主席僅黃國昌登記　預料連任毫無懸念",
@@ -98,7 +157,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "中國留學生狠推落軌！日網回憶「韓籍男大生」：他救醉漢跳軌喪命",
       "summary": [
         "ETtoday：中國留學生狠推落軌！日網回憶「韓籍男大生」：他救醉漢跳軌喪命",
@@ -119,7 +178,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "快訊／臺股3檔「抓去關」新名單　散熱股王健策明起處置到12／9",
       "summary": [
         "ETtoday：快訊／臺股3檔「抓去關」新名單　散熱股王健策明起處置到12／9",
@@ -140,7 +199,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "黃仁勳赴聽證會免驚！多頭總司令張錫喊臺股落入委屈價 2027 年拚 6 萬",
       "summary": [
         "科技新報：黃仁勳赴聽證會免驚！多頭總司令張錫喊臺股落入委屈價 2027 年拚 6 萬",
@@ -161,7 +220,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "高雄新增1例本土登革熱 防疫人員執勤遭叮感染",
       "summary": [
         "自由時報：高雄新增1例本土登革熱 防疫人員執勤遭叮感染",
@@ -178,48 +237,6 @@
           "source": "ETtoday",
           "title": "高雄本土登革熱＋1！防疫人員執勤遭蚊叮染疫　鼓山群聚累計12例",
           "url": "https://www.ettoday.net/news/20261202/3282410.htm"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "就業穩？美10月職缺創兩年半新高、裁員減- 新聞",
-      "summary": [
-        "MoneyDJ理財網：就業穩？美10月職缺創兩年半新高、裁員減- 新聞",
-        "經濟日報：美國10月職位空缺數升至逾兩年最高 裁員人數下降"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "MoneyDJ理財網",
-          "title": "就業穩？美10月職缺創兩年半新高、裁員減- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV09tdGhuS3dlbEE3NGllZF9FN0VMa0FFUmJXYXgwaXdUTllWZ0NCN0xtNGMwQmhKZEw1clRRUUJ4b1Zqd2VIQnQzY1VrYXczQnNsOTZKd2xpa2pWajRDdjc2R2t0REVtMi1TSlFDSUQ4ZkRfSFlqZUh1ZWlVeHZJRkVacTdsTU9aVUlQcGhYRXNTdw?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美國10月職位空缺數升至逾兩年最高 裁員人數下降",
-          "url": "https://money.udn.com/money/story/5599/9914692"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "宜蘭南澳20:03發生規模4.1地震 最大震度2級 8縣市有感",
-      "summary": [
-        "自由時報：宜蘭南澳20:03發生規模4.1地震 最大震度2級 8縣市有感",
-        "ETtoday：快訊／20:03宜蘭縣南澳鄉規模4.1地震　8縣市有感搖晃"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "宜蘭南澳20:03發生規模4.1地震 最大震度2級 8縣市有感",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5661173"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／20:03宜蘭縣南澳鄉規模4.1地震　8縣市有感搖晃",
-          "url": "https://www.ettoday.net/news/20261202/3282427.htm"
         }
       ]
     }
