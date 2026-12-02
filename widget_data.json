@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 17:56",
+  "updated_at": "2026-12-02 18:26",
   "taiwan": [
     {
       "rank": 1,
@@ -121,6 +121,33 @@
     },
     {
       "rank": 5,
+      "title": "美議員：黃仁勳知曉晶片被運到中國 未說明是否包含輝達晶片",
+      "summary": [
+        "自由時報：美議員：黃仁勳知曉晶片被運到中國 未說明是否包含輝達晶片",
+        "科技新報：美議員：黃仁勳承認知悉晶片轉運中國，未說明是否含輝達",
+        "經濟日報：美民主黨議員米克斯：黃仁勳承認部分輝達晶片被轉運至中國"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美議員：黃仁勳知曉晶片被運到中國 未說明是否包含輝達晶片",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5660531"
+        },
+        {
+          "source": "科技新報",
+          "title": "美議員：黃仁勳承認知悉晶片轉運中國，未說明是否含輝達",
+          "url": "https://technews.tw/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials/"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美民主黨議員米克斯：黃仁勳承認部分輝達晶片被轉運至中國",
+          "url": "https://money.udn.com/money/story/5599/9916155"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "黃仁勳宣告「不認為黃樂是中國間諜」　川普：聽起來很真實",
       "summary": [
         "ETtoday：黃仁勳宣告「不認為黃樂是中國間諜」　川普：聽起來很真實",
@@ -141,7 +168,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基礎設施版圖再擴張",
       "summary": [
         "科技新報：亞馬遜自研晶片全面進化！Trainium3SR 結合 SRAM 技術，AI 基礎設施版圖再擴張",
@@ -162,7 +189,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "蘿莉塔失言翻車  公關女王：不該把性別作為焦點",
       "summary": [
         "自由時報：蘿莉塔失言翻車  公關女王：不該把性別作為焦點",
@@ -183,7 +210,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "今晨國際頭條一次看／股神巴菲特96歲辭世 一代投資傳奇落幕",
       "summary": [
         "經濟日報：今晨國際頭條一次看／股神巴菲特96歲辭世 一代投資傳奇落幕",
@@ -204,7 +231,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "NVIDIA 開發太空運算 GPU 系統，明年搭乘 SpaceX 火箭升空",
       "summary": [
         "科技新報：NVIDIA 開發太空運算 GPU 系統，明年搭乘 SpaceX 火箭升空",
@@ -221,27 +248,6 @@
           "source": "iThome",
           "title": "Nvidia攜手SpaceX打造太空AI超級電腦，預計2027年升空",
           "url": "https://www.ithome.com.tw/news/180958"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "福特不堪德國高昂製造成本　關廠轉向中法合作生產",
-      "summary": [
-        "經濟日報：福特不堪德國高昂製造成本　關廠轉向中法合作生產",
-        "科技新報：福特不堪德國高昂製造成本，關廠轉向中法合作生產"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "福特不堪德國高昂製造成本　關廠轉向中法合作生產",
-          "url": "https://money.udn.com/money/story/123398/9914520"
-        },
-        {
-          "source": "科技新報",
-          "title": "福特不堪德國高昂製造成本，關廠轉向中法合作生產",
-          "url": "https://technews.tw/2026/12/02/ford-germany-high-costs-plant-closure-china-france-production-shift/"
         }
       ]
     }
@@ -323,19 +329,41 @@
     },
     {
       "rank": 3,
-      "title": "據報中國10月份在近地軌道測試新型太空武器",
+      "title": "黃仁勳稱英偉達人工智慧晶片被轉移到中國",
       "summary": [
-        "法廣RFI：據報中國10月份在近地軌道測試新型太空武器",
-        "德國之聲：太空成新戰場？中國測試反衛星武器引美警戒",
-        "BBC World：五角大廈稱中國測試了一種新型天基武器"
+        "Bloomberg Tech：黃仁勳稱英偉達人工智慧晶片被轉移到中國",
+        "Financial Times：黃承認英偉達晶片被走私到中國",
+        "CNBC：立法者稱，黃仁勳承認英偉達晶片已轉移到中國"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "據報中國10月份在近地軌道測試新型太空武器",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261201-%E6%93%9A%E5%A0%B1%E4%B8%AD%E5%9C%8B10%E6%9C%88%E4%BB%BD%E5%9C%A8%E8%BF%91%E5%9C%B0%E8%BB%8C%E9%81%93%E6%B8%AC%E8%A9%A6%E6%96%B0%E5%9E%8B%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8"
+          "source": "Bloomberg Tech",
+          "title": "黃仁勳稱英偉達人工智慧晶片被轉移到中國",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
         },
+        {
+          "source": "Financial Times",
+          "title": "黃承認英偉達晶片被走私到中國",
+          "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1"
+        },
+        {
+          "source": "CNBC",
+          "title": "立法者稱，黃仁勳承認英偉達晶片已轉移到中國",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "太空成新戰場？中國測試反衛星武器引美警戒",
+      "summary": [
+        "德國之聲：太空成新戰場？中國測試反衛星武器引美警戒",
+        "BBC World：五角大廈稱中國測試了一種新型天基武器",
+        "BBC中文：美國國防部稱中國測試新型太空武器，可擊中衛星"
+      ],
+      "media_count": 3,
+      "links": [
         {
           "source": "德國之聲",
           "title": "太空成新戰場？中國測試反衛星武器引美警戒",
@@ -354,7 +382,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
       "summary": [
         "Nikkei Asia：Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
@@ -375,7 +403,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "「第一條規則：永遠不要虧錢」：巴菲特關於商業、投資和生活的 15 條格言",
       "summary": [
         "Investing.com：「第一條規則：永遠不要虧錢」：巴菲特關於商業、投資和生活的 15 條格言",
@@ -396,7 +424,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "共和黨眾議員在英偉達執行長作證後表示，黃仁勳在晶片和國家安全問題上“故意視而不見”",
       "summary": [
         "CNBC：共和黨眾議員在英偉達執行長作證後表示，黃仁勳在晶片和國家安全問題上“故意視而不見”",
@@ -413,27 +441,6 @@
           "source": "BBC World",
           "title": "共和黨人稱黃仁勳在聽證會上迴避，並在中國間諜醜聞中“故意視而不見”",
           "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "黃仁勳稱英偉達人工智慧晶片被轉移到中國",
-      "summary": [
-        "Bloomberg Tech：黃仁勳稱英偉達人工智慧晶片被轉移到中國",
-        "Financial Times：黃承認英偉達晶片被走私到中國"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "黃仁勳稱英偉達人工智慧晶片被轉移到中國",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
-        },
-        {
-          "source": "Financial Times",
-          "title": "黃承認英偉達晶片被走私到中國",
-          "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1"
         }
       ]
     },
