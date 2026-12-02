@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 23:57",
+  "updated_at": "2026-12-03 00:27",
   "taiwan": [
     {
       "rank": 1,
@@ -114,48 +114,6 @@
     },
     {
       "rank": 6,
-      "title": "美眾議院透過法案 強化愛普斯坦案檔案公開",
-      "summary": [
-        "自由時報：美眾議院透過法案 強化愛普斯坦案檔案公開",
-        "經濟日報：美聯邦眾議院透過法案　強制公開更多艾普斯坦檔案"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美眾議院透過法案 強化愛普斯坦案檔案公開",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5660392"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美聯邦眾議院透過法案　強制公開更多艾普斯坦檔案",
-          "url": "https://money.udn.com/money/story/5599/9915626"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "股神巴菲特辭世，享耆壽96歲！從紡織廠打造兆美元企業帝國，一代投資傳奇落幕",
-      "summary": [
-        "數位時代：股神巴菲特辭世，享耆壽96歲！從紡織廠打造兆美元企業帝國，一代投資傳奇落幕",
-        "商業周刊：股神巴菲特辭世享壽96歲！一手打造兆美元帝國，接班人悼念：史上最偉大投資人－中央社｜商周"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "數位時代",
-          "title": "股神巴菲特辭世，享耆壽96歲！從紡織廠打造兆美元企業帝國，一代投資傳奇落幕",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZzVoS3N1U0tQWHBQVERGLVNjUG04TzJBSDFpZzNDa2ZMT1R2U254VllaTlZhU2NqQ0paNjRoSmlxc3AwRjdVbjBWRjBicFRHcXFUZVBnNlZKaklJYkFkYUpEM2lCRU9DeWdlQ2d0SnJHMVYxX1FpRlFqT3ZPTWd3YWtFak9kSXc?oc=5"
-        },
-        {
-          "source": "商業周刊",
-          "title": "股神巴菲特辭世享壽96歲！一手打造兆美元帝國，接班人悼念：史上最偉大投資人－中央社｜商周",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iM1lXa3VLZGhkcXJSazNycmVGamVzYUViTnZNcmxlRGtDRG5SMDhrSjRJYWpKOVUtLUM2OE9ZNTVUNmd2b0RXcG0tYW5hUmFmdUt1ZzBhbVpacjFfZnNma1J6MGIzSi1BQThXcw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "ChatGPT問世滿4週年！阿特曼預言2027年AI迎新文藝復興 過去數年工作「1個下午搞定」",
       "summary": [
         "自由時報：ChatGPT問世滿4週年！阿特曼預言2027年AI迎新文藝復興 過去數年工作「1個下午搞定」",
@@ -176,7 +134,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "黃仁勳出席閉門聽證會 眾議員爆擔憂：他對中國非常天真",
       "summary": [
         "自由時報：黃仁勳出席閉門聽證會 眾議員爆擔憂：他對中國非常天真",
@@ -197,7 +155,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "美議員：黃仁勳對中國挑戰過於天真　約談過程常答「我不記得」",
       "summary": [
         "經濟日報：美議員：黃仁勳對中國挑戰過於天真　約談過程常答「我不記得」",
@@ -214,6 +172,48 @@
           "source": "科技新報",
           "title": "美議員：黃仁勳對中國挑戰過於天真，約談過程常答「我不記得」",
           "url": "https://technews.tw/2026/12/02/us-lawmaker-jensen-huang-naive-china-challenge/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "白宮：盧特尼克將赴參院委員會　就輝達晶片出口作證",
+      "summary": [
+        "經濟日報：白宮：盧特尼克將赴參院委員會　就輝達晶片出口作證",
+        "科技新報：白宮：盧特尼克將赴參院委員會，就輝達晶片出口作證"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "白宮：盧特尼克將赴參院委員會　就輝達晶片出口作證",
+          "url": "https://money.udn.com/money/story/5599/9915398"
+        },
+        {
+          "source": "科技新報",
+          "title": "白宮：盧特尼克將赴參院委員會，就輝達晶片出口作證",
+          "url": "https://technews.tw/2026/12/02/white-house-says-lutnick-to-testify-about-nvidia-exports-before-senate-committee/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "推日女落軌致死！　中國男留學生認：怕推男的會「被拉下去陪葬」",
+      "summary": [
+        "ETtoday：推日女落軌致死！　中國男留學生認：怕推男的會「被拉下去陪葬」",
+        "自由時報：隨機推人落軌奪命！網起底中國留學生「從小被虎媽家暴變巨嬰」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "推日女落軌致死！　中國男留學生認：怕推男的會「被拉下去陪葬」",
+          "url": "https://www.ettoday.net/news/20261202/3282112.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "隨機推人落軌奪命！網起底中國留學生「從小被虎媽家暴變巨嬰」",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5660800"
         }
       ]
     }
@@ -393,27 +393,6 @@
     },
     {
       "rank": 7,
-      "title": "黃仁勳稱英偉達人工智慧晶片被轉移到中國",
-      "summary": [
-        "Bloomberg Tech：黃仁勳稱英偉達人工智慧晶片被轉移到中國",
-        "Yahoo Finance：黃在國會聽證會上承認人工智慧晶片已被轉移到中國"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "黃仁勳稱英偉達人工智慧晶片被轉移到中國",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "黃在國會聽證會上承認人工智慧晶片已被轉移到中國",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQTgyVjFnM2VzZ2RCWk1fSWF4NjhxeWp1aHVjaXc2b3hLd2Raak9nX3NheUdlZ0NZQXE0TFptWWF5YnliYTUwLTlZZzFSVVVNd0VCclN5LVQzRTBrcy1Nd1NzVGFreDVjRERvdUdwR05DYUpab2VLNVdwMktuSXNxbkVxekEtNTlvWEJYSkZOMjl4RVdvX0Z6V0YzSTRzZGwzZWxJTTBUYkI0TjdCLUpmS0pNcnJUdjlPNVYyWk5GeWNkRG4yZjlzUGdqMENvYzNGejU0?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "針對包含敏感加拿大軍事資訊的系統的網路攻擊",
       "summary": [
         "NHK新聞：針對包含敏感加拿大軍事資訊的系統的網路攻擊",
@@ -434,7 +413,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "中國菜獲得聯合國教科文組織文化遺產地位",
       "summary": [
         "BBC World：中國菜獲得聯合國教科文組織文化遺產地位",
@@ -455,7 +434,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "金正恩表示，與中國的關係是外交政策的首要任務",
       "summary": [
         "Bloomberg Markets：金正恩表示，與中國的關係是外交政策的首要任務",
@@ -472,6 +451,27 @@
           "source": "CNBC",
           "title": "北韓誓言在歷史性會議上將與中國的關係作為外交政策的首要任務",
           "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "巴菲特的投資智慧名言",
+      "summary": [
+        "WSJ Markets：巴菲特的投資智慧名言",
+        "Bloomberg Markets：華倫巴菲特投資成功的秘訣"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "巴菲特的投資智慧名言",
+          "url": "https://www.wsj.com/finance/investing/warren-buffetts-words-of-investing-wisdom-481757ae?mod=rss_markets_main"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "華倫巴菲特投資成功的秘訣",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-secret-to-investing-success-video"
         }
       ]
     }
