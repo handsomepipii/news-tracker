@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 15:26",
+  "updated_at": "2026-12-02 15:56",
   "taiwan": [
     {
       "rank": 1,
@@ -216,6 +216,27 @@
     },
     {
       "rank": 9,
+      "title": "NVIDIA 開發太空運算 GPU 系統，明年搭乘 SpaceX 火箭升空",
+      "summary": [
+        "科技新報：NVIDIA 開發太空運算 GPU 系統，明年搭乘 SpaceX 火箭升空",
+        "iThome：Nvidia攜手SpaceX打造太空AI超級電腦，預計2027年升空"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "NVIDIA 開發太空運算 GPU 系統，明年搭乘 SpaceX 火箭升空",
+          "url": "https://technews.tw/2026/12/02/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex/"
+        },
+        {
+          "source": "iThome",
+          "title": "Nvidia攜手SpaceX打造太空AI超級電腦，預計2027年升空",
+          "url": "https://www.ithome.com.tw/news/180958"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "福特不堪德國高昂製造成本　關廠轉向中法合作生產",
       "summary": [
         "經濟日報：福特不堪德國高昂製造成本　關廠轉向中法合作生產",
@@ -232,27 +253,6 @@
           "source": "科技新報",
           "title": "福特不堪德國高昂製造成本，關廠轉向中法合作生產",
           "url": "https://technews.tw/2026/12/02/ford-germany-high-costs-plant-closure-china-france-production-shift/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "巴菲特辭世　接班人阿貝爾：歷史將銘記史上最偉大投資人",
-      "summary": [
-        "經濟日報：巴菲特辭世　接班人阿貝爾：歷史將銘記史上最偉大投資人",
-        "科技新報：巴菲特辭世，接班人阿貝爾：歷史將銘記史上最偉大投資人"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "巴菲特辭世　接班人阿貝爾：歷史將銘記史上最偉大投資人",
-          "url": "https://money.udn.com/money/story/123398/9914517"
-        },
-        {
-          "source": "科技新報",
-          "title": "巴菲特辭世，接班人阿貝爾：歷史將銘記史上最偉大投資人",
-          "url": "https://finance.technews.tw/2026/12/02/warren-buffett-passes-abel-greatest-investor-history-remembers/"
         }
       ]
     }
@@ -329,27 +329,6 @@
     },
     {
       "rank": 3,
-      "title": "北韓總書記金正恩確認與習主席發展關係，也可能討論與美國的關係",
-      "summary": [
-        "NHK新聞：北韓總書記金正恩確認與習主席發展關係，也可能討論與美國的關係",
-        "韓聯社：韓總統府：關注金正恩訪華及朝中元首會晤動向"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "北韓總書記金正恩確認與習主席發展關係，也可能討論與美國的關係",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84745"
-        },
-        {
-          "source": "韓聯社",
-          "title": "韓總統府：關注金正恩訪華及朝中元首會晤動向",
-          "url": "https://cn.yna.co.kr/view/ACK20261202002000881"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "川普政府就在中國做生意的危險發出警告",
       "summary": [
         "Washington Post：川普政府就在中國做生意的危險發出警告",
@@ -370,7 +349,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "谷歌被家長起訴試圖阻止人工智慧進入學校",
       "summary": [
         "Bloomberg Tech：谷歌被家長起訴試圖阻止人工智慧進入學校",
@@ -391,7 +370,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "AMD推出內建NPU的全新Ryzen 8000和Ryzen PRO 8000處理器，擁有高達16 TOPS的AI算力，擴大AM5產品陣容",
       "summary": [
         "Wccftech：AMD推出內建NPU的全新Ryzen 8000和Ryzen PRO 8000處理器，擁有高達16 TOPS的AI算力，擴大AM5產品陣容",
@@ -412,7 +391,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "金正恩會見習近平進行國事訪問，努力加強關係",
       "summary": [
         "Washington Post：金正恩會見習近平進行國事訪問，努力加強關係",
@@ -433,7 +412,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "黃說他沒有向被指控的中國間諜提供敏感訊息",
       "summary": [
         "Bloomberg Tech：黃說他沒有向被指控的中國間諜提供敏感訊息",
@@ -454,7 +433,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "微軟探索墨西哥為資料中心提供能源",
       "summary": [
         "Bloomberg Tech：微軟探索墨西哥為資料中心提供能源",
@@ -475,7 +454,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "金正恩首次對華國事訪問 習近平重申堅定支援",
       "summary": [
         "法廣RFI：金正恩首次對華國事訪問 習近平重申堅定支援",
@@ -492,6 +471,27 @@
           "source": "BBC World",
           "title": "中國習近平在北韓領導人國事訪問的第一天誓言「堅定支援」金正恩",
           "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
+      "summary": [
+        "Nikkei Asia：Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
+        "Yahoo Finance：Nvidia 執行長 Jensen Huang 在感知會前表示，他不相信 Alice Huang 是間諜"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Nvidia 的 Jensen Huang 否認瞭解 Alice Huang 所謂的中國聯絡方式",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMXV5YjJkcEN4bmMxNms5WGVsOVBGM0xYQTk3eGoxeTY3TXl3MUdLMlJsTVZ4eFdWdE9taE5sN1VuV0h5QkwwbUdtc1liQk1FOTcxUFAxSDdvcWUzeWUxTFNWOW9nVU5NODFadGNHZjQyc054aG9RYnhQMEphbFYwZmFZRzdhNG5aT2VHZjJtaUxFQzg4V01UOFJVMDA2TWoxdm5ZTXJfUS1QNFpTbWo0dnpVcmRSR191enBpT0oyM1pPdzZU?oc=5"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Nvidia 執行長 Jensen Huang 在感知會前表示，他不相信 Alice Huang 是間諜",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa1ZTNzg3MVdUYm43NTlkNExCSDNGVE5EbjFFclA4RVo4Q2w4dVR3MnNuWFBrRFBMWXFtZlNVZzAxNmxHUGFud1VFQlBieDBidi1IMU14dGtudFFqbklQazk3eDNuY3hqVkhURW5xdmdGbXFFV0stQ1FqREFVZFEyNlMxMl9ic253dlhNbEdRamRvdjhwVk5lVnVVd3R6WHJFRWtnUHR6eDkyWEZxVEhLb01SdXpZVkpqNnlxVWVtUXFGSmJMd29mcTZMYzFrVlNlaVhjV2EzU2U0LWstaEV3?oc=5"
         }
       ]
     }
