@@ -1,45 +1,8 @@
 {
-  "updated_at": "2026-12-03 21:26",
+  "updated_at": "2026-12-03 21:58",
   "taiwan": [
     {
       "rank": 1,
-      "title": "Google發表Gemini 4 Live與Live Translate：語音延遲最小化0.39秒，新增主動式影像語音",
-      "summary": [
-        "科技新報：Google發表Gemini 4 Live與Live Translate：語音延遲最小化0.39秒，新增主動式影像語音",
-        "數位時代：AI語音不再慢半拍！ Google釋出Gemini 4 Live，看畫面會主動提醒、口譯開始縮到2內",
-        "iThome：Google新一代推出即時語音模式Gemini 4 Live，力拼語音AI代理商及即時翻譯市場"
-      ],
-      "media_count": 5,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "Google發表Gemini 4 Live與Live Translate：語音延遲最小化0.39秒，新增主動式影像語音",
-          "url": "https://technews.tw/2026/12/03/google-says-its-new-gemini-4-voice-model-is-faster/"
-        },
-        {
-          "source": "數位時代",
-          "title": "AI語音不再慢半拍！ Google釋出Gemini 4 Live，看畫面會主動提醒、口譯開始縮到2內",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTW9BQl9aUk5ia01pR09tYlc5Szg0eURoNFlqQzRtV1lYVXpJVHNMb1Uwc0lKUnpKcngweUlveFpOa1Q1OTFXY0RGc0JsUmZDVGdzVGc3WFRZelUxZFdnSlA5UmNBUThIS1lEQWhUU28xNTQzOVpxTHVmb25Tb3pTajd3Zw?oc=5"
-        },
-        {
-          "source": "iThome",
-          "title": "Google新一代推出即時語音模式Gemini 4 Live，力拼語音AI代理商及即時翻譯市場",
-          "url": "https://www.ithome.com.tw/news/180994"
-        },
-        {
-          "source": "科技報橘",
-          "title": "語音代理要快還是準？ Google讓Gemini 4 Live可調整「思考等級」",
-          "url": "https://techorange.com/2026/12/03/google-gemini-4-live-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        },
-        {
-          "source": "癮科技Cool3c",
-          "title": "Google推出Gemini 4 Live與Gemini 4 Live Translate，即時對話與翻譯更自然流暢",
-          "url": "https://www.cool3c.com/article/254557"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "日圓貶破 161 關卡，日美財長今擬線上會商匯率問題",
       "summary": [
         "科技新報：日圓貶破 161 關卡，日美財長今擬線上會商匯率問題",
@@ -66,34 +29,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "黃樂曾想在輝達工作！　法務長證詞曝「看新聞才知黃仁勳外遇」",
-      "summary": [
-        "ETtoday：黃樂曾想在輝達工作！　法務長證詞曝「看新聞才知黃仁勳外遇」",
-        "自由時報：輝達法務長證詞與黃仁勳出現多處矛盾！沈榮欽揭黃樂曾要求任職輝達",
-        "MoneyDJ理財網：輝達法務長證詞打臉黃仁勳黃樂、出口合規存疑- 新聞"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "黃樂曾想在輝達工作！　法務長證詞曝「看新聞才知黃仁勳外遇」",
-          "url": "https://www.ettoday.net/news/20261203/3282559.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "輝達法務長證詞與黃仁勳出現多處矛盾！沈榮欽揭黃樂曾要求任職輝達",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5661466"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "輝達法務長證詞打臉黃仁勳黃樂、出口合規存疑- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSmJmanE4OXFuTm8xRVRfbm1LTmpHNXM2WXpOVzFsMGhBWG9uZ01XTnNRdGRkSjlmR2dkUmdCZ2phRmRSWXR5LUxfMGlkLWIzenR3ZE5RZ3JHNXRMU2FmMFFpTzBiLTdxM0FXT0NvQnVZWldRbTB5WUVvZ3dtQWRWOTBQVDg5NlNObWM0MDlMcXhadw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
+      "rank": 2,
       "title": "傳 Terafab 砸 400 億美元購 ASML EUV，英特爾成新備援選擇",
       "summary": [
         "科技新報：傳 Terafab 砸 400 億美元購 ASML EUV，英特爾成新備援選擇",
@@ -120,7 +56,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "追趕臺積電遇瓶頸 Rapidus 高效能 AI 晶片量產傳延至2028年",
       "summary": [
         "經濟日報：追趕臺積電遇瓶頸 Rapidus 高效能 AI 晶片量產傳延至2028年",
@@ -147,7 +83,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "鴻海發生資料外洩，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
       "summary": [
         "iThome：鴻海發生資料外洩，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
@@ -168,7 +104,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "AI新發現威脅現行加密技術 美NSA急籲國安系統改用後量子密碼",
       "summary": [
         "自由時報：AI新發現威脅現行加密技術 美NSA急籲國安系統改用後量子密碼",
@@ -189,65 +125,107 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "民進黨「鏡面黨證」開箱搶翻！　入黨潮塞爆網站",
+      "rank": 6,
+      "title": "輝達法務長證詞與黃仁勳出現多處矛盾！沈榮欽揭黃樂曾要求任職輝達",
       "summary": [
-        "ETtoday：民進黨「鏡面黨證」開箱搶翻！　入黨潮塞爆網站",
-        "自由時報：選後掀入黨潮！民進黨官網一度塞爆 超美鏡面黨證吸網朝聖"
+        "自由時報：輝達法務長證詞與黃仁勳出現多處矛盾！沈榮欽揭黃樂曾要求任職輝達",
+        "MoneyDJ理財網：輝達法務長證詞打臉黃仁勳黃樂、出口合規存疑- 新聞"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "民進黨「鏡面黨證」開箱搶翻！　入黨潮塞爆網站",
-          "url": "https://www.ettoday.net/news/20261203/3282566.htm"
+          "source": "自由時報",
+          "title": "輝達法務長證詞與黃仁勳出現多處矛盾！沈榮欽揭黃樂曾要求任職輝達",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5661466"
         },
         {
+          "source": "MoneyDJ理財網",
+          "title": "輝達法務長證詞打臉黃仁勳黃樂、出口合規存疑- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSmJmanE4OXFuTm8xRVRfbm1LTmpHNXM2WXpOVzFsMGhBWG9uZ01XTnNRdGRkSjlmR2dkUmdCZ2phRmRSWXR5LUxfMGlkLWIzenR3ZE5RZ3JHNXRMU2FmMFFpTzBiLTdxM0FXT0NvQnVZWldRbTB5WUVvZ3dtQWRWOTBQVDg5NlNObWM0MDlMcXhadw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "AI語音不再慢半拍！ Google釋出Gemini 4 Live，看畫面會主動提醒、口譯開始縮到2內",
+      "summary": [
+        "數位時代：AI語音不再慢半拍！ Google釋出Gemini 4 Live，看畫面會主動提醒、口譯開始縮到2內",
+        "科技報橘：語音代理要快還是準？ Google讓Gemini 4 Live可調整「思考等級」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "數位時代",
+          "title": "AI語音不再慢半拍！ Google釋出Gemini 4 Live，看畫面會主動提醒、口譯開始縮到2內",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTW9BQl9aUk5ia01pR09tYlc5Szg0eURoNFlqQzRtV1lYVXpJVHNMb1Uwc0lKUnpKcngweUlveFpOa1Q1OTFXY0RGc0JsUmZDVGdzVGc3WFRZelUxZFdnSlA5UmNBUThIS1lEQWhUU28xNTQzOVpxTHVmb25Tb3pTajd3Zw?oc=5"
+        },
+        {
+          "source": "科技報橘",
+          "title": "語音代理要快還是準？ Google讓Gemini 4 Live可調整「思考等級」",
+          "url": "https://techorange.com/2026/12/03/google-gemini-4-live-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "國防預算交鋒》馬文君：看到無人機都不可刪凍？ 王定宇：觀念混淆",
+      "summary": [
+        "自由時報：國防預算交鋒》馬文君：看到無人機都不可刪凍？ 王定宇：觀念混淆",
+        "關鍵評論網：中島聰《2034未來預測》：AI無人機如何幫人類的愚蠢踩煞車，甚至終結核武？"
+      ],
+      "media_count": 2,
+      "links": [
+        {
           "source": "自由時報",
-          "title": "選後掀入黨潮！民進黨官網一度塞爆 超美鏡面黨證吸網朝聖",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661823"
+          "title": "國防預算交鋒》馬文君：看到無人機都不可刪凍？ 王定宇：觀念混淆",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661570"
+        },
+        {
+          "source": "關鍵評論網",
+          "title": "中島聰《2034未來預測》：AI無人機如何幫人類的愚蠢踩煞車，甚至終結核武？",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtNGNSZ2g2RU80RTdSbDl2SjVpWlRNblYwRGdyd2FPWVlXaHY2V1o5UDBNWHNTYldoYlhTekdhYzFNRkpyMnJoU1RHZDNzZXlkNVdIQw?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "快訊／「九天玄女」涉斂財害命！楊繡惠兄10萬交保...嫂遭聲押",
+      "title": "Snowflake 上修財測、擴大與微軟合作  盤後上揚",
       "summary": [
-        "ETtoday：快訊／「九天玄女」涉斂財害命！楊繡惠兄10萬交保...嫂遭聲押",
-        "TVBS新聞：陽明山道場命案兄嫂涉案楊繡惠開直播反駁澄清｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／「九天玄女」涉斂財害命！楊繡惠兄10萬交保...嫂遭聲押",
-          "url": "https://www.ettoday.net/news/20261203/3282546.htm"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "陽明山道場命案兄嫂涉案楊繡惠開直播反駁澄清｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oT1ZUcmxUcUhHWU5ZVVFGc3MtbVlIaEtoTk1Vb0YyLTNVSzZwU2ttcFVQWGh3V0RESVU3XzBCcEZlNThaX05oZzFWV20zcjlwV0tYU3B3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Google 再砸 170 億美元蓋資料中心，多州多元能源佈局未來",
-      "summary": [
-        "科技新報：Google 再砸 170 億美元蓋資料中心，多州多元能源佈局未來",
-        "經濟日報：Google 砸170億美元建資料中心 反對新建的喬治亞州新州長上臺添變數"
+        "科技新報：Snowflake 上修財測、擴大與微軟合作  盤後上揚",
+        "MoneyDJ理財網：Snowflake上修財測、擴大與微軟合作盤後上揚- 新聞"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "科技新報",
-          "title": "Google 再砸 170 億美元蓋資料中心，多州多元能源佈局未來",
-          "url": "https://technews.tw/2026/12/03/google-state-170-data-center/"
+          "title": "Snowflake 上修財測、擴大與微軟合作  盤後上揚",
+          "url": "https://finance.technews.tw/2026/12/03/snowflake-raises-forecast-expands-microsoft-partnership/"
         },
         {
-          "source": "經濟日報",
-          "title": "Google 砸170億美元建資料中心 反對新建的喬治亞州新州長上臺添變數",
-          "url": "https://money.udn.com/money/story/5599/9917467"
+          "source": "MoneyDJ理財網",
+          "title": "Snowflake上修財測、擴大與微軟合作盤後上揚- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQnFTX28xRDlEM05HOGJyMmNuOVh4enAtNXFEVjJjRkRPN2p6c1NmRHMyaTV1MklEQ2Uzc2EzT0Z1U3dzRDZfT0xLTE5xbnJOZndmSzBWVy1TXzl5d2xmdXltZ3lqVl8wcHcxbVNHaE5OcHRwV0UxZC1RUlhaangtMHBFNFN1LUhFNW5JT19rMGFrQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "OpenAI 2026 年預估燒掉 450 億美元，比原先預測高出約 80%",
+      "summary": [
+        "科技新報：OpenAI 2026 年預估燒掉 450 億美元，比原先預測高出約 80%",
+        "INSIDE硬塞：傳 OpenAI 今年燒錢將達 450 億美元，較 2 月預估高出約 8 成"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "OpenAI 2026 年預估燒掉 450 億美元，比原先預測高出約 80%",
+          "url": "https://finance.technews.tw/2026/12/03/openai-expects-to-burn-45bn-in-cash-this-year/"
+        },
+        {
+          "source": "INSIDE硬塞",
+          "title": "傳 OpenAI 今年燒錢將達 450 億美元，較 2 月預估高出約 8 成",
+          "url": "https://www.inside.com.tw/article/43078-openai-cash-burn-45-billion-2026-revenue-105-billion-next-year-the-information"
         }
       ]
     }
@@ -297,27 +275,6 @@
     },
     {
       "rank": 3,
-      "title": "巴菲特如何安排身後財富？",
-      "summary": [
-        "FT中文網：巴菲特如何安排身後財富？",
-        "CNBC：巴菲特 1580 億美元的財富將何去何從？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "FT中文網",
-          "title": "巴菲特如何安排身後財富？",
-          "url": "https://www.ftchinese.com/story/c80cfa9a-97f3-4985-bf43-91fb0e3f0de8"
-        },
-        {
-          "source": "CNBC",
-          "title": "巴菲特 1580 億美元的財富將何去何從？",
-          "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "Anthropic 和蘋果聯合呼籲對人工智慧威脅進行加密改革",
       "summary": [
         "Bloomberg Tech：Anthropic 和蘋果聯合呼籲對人工智慧威脅進行加密改革",
@@ -338,7 +295,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "福特在德國結束近一個世紀的汽車生產",
       "summary": [
         "The Guardian：福特在德國結束近一個世紀的汽車生產",
@@ -359,7 +316,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "俄羅斯襲擊購物中心，致命攻擊浪潮在基輔造成混亂",
       "summary": [
         "BBC World：俄羅斯襲擊購物中心，致命攻擊浪潮在基輔造成混亂",
@@ -380,17 +337,17 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Anthropic、OpenAI等推動加密緊急升級至進階",
+      "rank": 6,
+      "title": "Anthropic、OpenAI等推動緊急升級至進階加密",
       "summary": [
-        "The Verge：Anthropic、OpenAI等推動加密緊急升級至進階",
+        "The Verge：Anthropic、OpenAI等推動緊急升級至進階加密",
         "The Guardian：「不再是演習」：OpenAI、Anthropic 和微軟呼籲緊急轉向高階加密"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "The Verge",
-          "title": "Anthropic、OpenAI等推動加密緊急升級至進階",
+          "title": "Anthropic、OpenAI等推動緊急升級至進階加密",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
         },
         {
@@ -401,7 +358,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
       "summary": [
         "CNBC：英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
@@ -418,6 +375,27 @@
           "source": "法廣RFI",
           "title": "英偉達A800據報被用於訓練一中國衛星AI模型 伊朗用該衛星監視美軍設施",
           "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261203-%E8%8B%B1%E5%81%89%E9%81%94a800%E6%93%9A%E5%A0%B1%E8%A2%AB%E7%94%A8%E6%96%BC%E8%A8%93%E7%B7%B4%E4%B8%80%E4%B8%AD%E5%9C%8B%E8%A1%9B%E6%98%9Fai%E6%A8%A1%E5%9E%8B-%E4%BC%8A%E6%9C%97%E7%94%A8%E8%A9%B2%E8%A1%9B%E6%98%9F%E7%9B%A3%E8%A6%96%E7%BE%8E%E8%BB%8D%E8%A8%AD%E6%96%BD"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "利斯納德民調刺激法國債券上漲引發懷疑",
+      "summary": [
+        "Bloomberg Markets：利斯納德民調刺激法國債券上漲引發懷疑",
+        "Financial Times：法國政府債券因利斯納德民調激增而上漲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "利斯納德民調刺激法國債券上漲引發懷疑",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/french-bond-rally-spurred-by-lisnard-polls-draws-skepticism"
+        },
+        {
+          "source": "Financial Times",
+          "title": "法國政府債券因利斯納德民調激增而上漲",
+          "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1"
         }
       ]
     },
