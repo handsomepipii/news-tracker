@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 17:27",
+  "updated_at": "2026-12-03 17:56",
   "taiwan": [
     {
       "rank": 1,
@@ -99,33 +99,6 @@
     },
     {
       "rank": 4,
-      "title": "AI概念股走跌　美股收盤漲跌互見",
-      "summary": [
-        "自由時報：AI概念股走跌　美股收盤漲跌互見",
-        "經濟日報：AI概念股走跌　美股收盤漲跌互見",
-        "ETtoday：AI概念股領跌！美股漲跌互見　臺指期夜盤收紅277點"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "AI概念股走跌　美股收盤漲跌互見",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5661332"
-        },
-        {
-          "source": "經濟日報",
-          "title": "AI概念股走跌　美股收盤漲跌互見",
-          "url": "https://money.udn.com/money/story/123398/9916891"
-        },
-        {
-          "source": "ETtoday",
-          "title": "AI概念股領跌！美股漲跌互見　臺指期夜盤收紅277點",
-          "url": "https://finance.ettoday.net/news/3282493"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "美媒：川普、黃仁勳擬同臺　出席臺積電動土典禮",
       "summary": [
         "ETtoday：美媒：川普、黃仁勳擬同臺　出席臺積電動土典禮",
@@ -152,7 +125,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "蘋果折疊機又遇考驗！iPhone Duo 螢幕破裂維修零件缺貨 顧客得排隊等",
       "summary": [
         "經濟日報：蘋果折疊機又遇考驗！iPhone Duo 螢幕破裂維修零件缺貨 顧客得排隊等",
@@ -179,7 +152,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "黃仁勳麻煩大了！華倫、懷登質疑「改會計手法」掩蓋晶片走私 逼交稅務資料",
       "summary": [
         "自由時報：黃仁勳麻煩大了！華倫、懷登質疑「改會計手法」掩蓋晶片走私 逼交稅務資料",
@@ -206,7 +179,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "傳 Terafab 砸 400 億美元購 ASML EUV，英特爾成新備援選擇",
       "summary": [
         "科技新報：傳 Terafab 砸 400 億美元購 ASML EUV，英特爾成新備援選擇",
@@ -233,7 +206,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "追趕臺積電遇瓶頸 Rapidus 高效能 AI 晶片量產傳延至2028年",
       "summary": [
         "經濟日報：追趕臺積電遇瓶頸 Rapidus 高效能 AI 晶片量產傳延至2028年",
@@ -260,7 +233,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "AI新發現威脅現行加密技術 美NSA急籲國安系統改用後量子密碼",
       "summary": [
         "自由時報：AI新發現威脅現行加密技術 美NSA急籲國安系統改用後量子密碼",
@@ -279,74 +252,32 @@
           "url": "https://techorange.com/2026/12/03/nsa-immediate-post-quantum-transition/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "川普：俄羅斯將出席G20峰會　普丁是否前來尚不清楚",
+      "summary": [
+        "自由時報：川普：俄羅斯將出席G20峰會　普丁是否前來尚不清楚",
+        "經濟日報：川普：俄羅斯將出席G20峰會　普丁是否前來尚不清楚"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川普：俄羅斯將出席G20峰會　普丁是否前來尚不清楚",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5661335"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普：俄羅斯將出席G20峰會　普丁是否前來尚不清楚",
+          "url": "https://money.udn.com/money/story/5599/9916896"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "隨著人工智慧顛覆的擔憂加劇，Salesforce 營收前景疲軟，股價下滑 13%結束鐘聲",
-      "summary": [
-        "Bloomberg Markets：隨著人工智慧顛覆的擔憂加劇，Salesforce 營收前景疲軟，股價下滑 13%結束鐘聲",
-        "MarketWatch：由於獲利引發華爾街對人工智慧成長的擔憂，Salesforce 股價下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "隨著人工智慧顛覆的擔憂加劇，Salesforce 營收前景疲軟，股價下滑 13%結束鐘聲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-02/salesforce-slides-on-weak-outlook-closing-bell-video"
-        },
-        {
-          "source": "MarketWatch",
-          "title": "由於獲利引發華爾街對人工智慧成長的擔憂，Salesforce 股價下跌",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3pobzFVMnBvR0hZNXp5ZENoUjA4VEV5elJTT3ZEbXFVYVhaVWtySTFyVlhZZXZBeXhWNDF1V0ViSWNRaG00WEs5LVh1R2hDWW5SVWlTck9Gb2xSYW1zMTFpRGZkSFFtekttcjZxcXg3S0UxUm51V2NxTVV1b21hZlZGa3BPemVvakFVcVVBRWluTjdyYzRmQVZycUFYX0o3NjA4VjhfTnpwRlpZN3Y4RlVaUHphM2JSTDYw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "巴西 Patria 以 10 億美元收購聯合健康資產",
-      "summary": [
-        "Bloomberg Markets：巴西 Patria 以 10 億美元收購聯合健康資產",
-        "Investing.com：Patria 與 UnitedHealth 達成價值 10 億美元的交易，擴大在哥倫比亞和智利的業務"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "巴西 Patria 以 10 億美元收購聯合健康資產",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-patria-buys-unitedhealth-assets-in-1-billion-deal"
-        },
-        {
-          "source": "Investing.com",
-          "title": "Patria 與 UnitedHealth 達成價值 10 億美元的交易，擴大在哥倫比亞和智利的業務",
-          "url": "https://www.investing.com/news/stock-market-news/patria-expands-in-colombia-and-chile-with-1-billion-unitedhealth-deal--bloomberg-5062774"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "根據彭博社報道，蘋果零售店面臨 iPhone Duo 零件短缺的問題",
-      "summary": [
-        "Investing.com：根據彭博社報道，蘋果零售店面臨 iPhone Duo 零件短缺的問題",
-        "TechCrunch：蘋果 iPhone Duo 的推出仍舉步維艱，零售店螢幕短缺"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "根據彭博社報道，蘋果零售店面臨 iPhone Duo 零件短缺的問題",
-          "url": "https://www.investing.com/news/stock-market-news/apple-retail-stores-faceiphone-duo-parts-shortages-bloomberg-news-reports-5062506"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "蘋果 iPhone Duo 的推出仍舉步維艱，零售店螢幕短缺",
-          "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "北方之星表示尚未對最新金礦競標形成看法",
       "summary": [
         "Bloomberg Markets：北方之星表示尚未對最新金礦競標形成看法",
@@ -367,7 +298,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 2,
       "title": "營收預測弱於預期 Salesforce 股價下跌",
       "summary": [
         "Investing.com：營收預測弱於預期 Salesforce 股價下跌",
@@ -388,7 +319,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 3,
       "title": "金正恩離京移步天津參觀後啟程回國",
       "summary": [
         "韓聯社：金正恩離京移步天津參觀後啟程回國",
@@ -409,7 +340,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
       "title": "隨著汽車製造商在韓國開設新的電動車工廠，現代汽車股價上漲",
       "summary": [
         "Investing.com：隨著汽車製造商在韓國開設新的電動車工廠，現代汽車股價上漲",
@@ -430,7 +361,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "福特在德國結束近一個世紀的汽車生產",
       "summary": [
         "The Guardian：福特在德國結束近一個世紀的汽車生產",
@@ -451,7 +382,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "為什麼 Netskope 股票今天飆升？",
       "summary": [
         "Investing.com：為什麼 Netskope 股票今天飆升？"
@@ -466,7 +397,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "為什麼迅銷公司的股價今天會下跌？",
       "summary": [
         "Investing.com：為什麼迅銷公司的股價今天會下跌？"
@@ -477,6 +408,51 @@
           "source": "Investing.com",
           "title": "為什麼迅銷公司的股價今天會下跌？",
           "url": "https://www.investing.com/news/stock-market-news/why-is-fast-retailing-stock-sliding-today-93CH-5063263"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "為什麼American Eagle Outfitters的股價今天下跌？",
+      "summary": [
+        "Investing.com：為什麼American Eagle Outfitters的股價今天下跌？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼American Eagle Outfitters的股價今天下跌？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-american-eagle-outfitters-stock-sliding-today-93CH-5062849"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "為什麼 C3.ai 股票今天會暴跌？",
+      "summary": [
+        "Investing.com：為什麼 C3.ai 股票今天會暴跌？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼 C3.ai 股票今天會暴跌？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-c3ai-stock-tumbling-today-93CH-5062846"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美軍護航霍爾木茲海峽，中國受益- 紐約時報中文網",
+      "summary": [
+        "紐約時報中文：美軍護航霍爾木茲海峽，中國受益- 紐約時報中文網"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "紐約時報中文",
+          "title": "美軍護航霍爾木茲海峽，中國受益- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeHNtYUwzanE2dFFLTHJUUnhKZW1URWE1VkxseHpXWnVEWnVXa0xuLTJTbzJNN2JnS3VhT00xZ3VKUFdJb2loNXFUbUR6OEhGRFVvRWlaa1hkNHlZUlJlY1BINHNyREEtYy1HTHpmYk96U0ZScDNRX2FTdkdNRWlOTA?oc=5"
         }
       ]
     }
