@@ -1,40 +1,8 @@
 {
-  "updated_at": "2026-12-03 15:27",
+  "updated_at": "2026-12-03 15:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "臺積電動土典禮　美媒：川普與黃仁勳擬同臺亮相",
-      "summary": [
-        "自由時報：臺積電動土典禮　美媒：川普與黃仁勳擬同臺亮相",
-        "經濟日報：臺積電動土典禮　美媒：川普與黃仁勳擬同臺亮相",
-        "ETtoday：美媒：川普、黃仁勳擬同臺　出席臺積電動土典禮"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "臺積電動土典禮　美媒：川普與黃仁勳擬同臺亮相",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5661322"
-        },
-        {
-          "source": "經濟日報",
-          "title": "臺積電動土典禮　美媒：川普與黃仁勳擬同臺亮相",
-          "url": "https://money.udn.com/money/story/5599/9916856"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美媒：川普、黃仁勳擬同臺　出席臺積電動土典禮",
-          "url": "https://www.ettoday.net/news/20261203/3282486.htm"
-        },
-        {
-          "source": "科技新報",
-          "title": "臺積電動土典禮，美媒：川普與黃仁勳擬同臺亮相",
-          "url": "https://technews.tw/2026/12/03/trump-and-jensen-huang-considering-joint-appearance-following-week-of-congressional-scrutiny/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Google發表Gemini 4 Live與Live Translate：語音延遲最小化0.39秒，新增主動式影像語音",
       "summary": [
         "科技新報：Google發表Gemini 4 Live與Live Translate：語音延遲最小化0.39秒，新增主動式影像語音",
@@ -66,7 +34,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "日圓貶破 161 關卡，日美財長今擬線上會商匯率問題",
       "summary": [
         "科技新報：日圓貶破 161 關卡，日美財長今擬線上會商匯率問題",
@@ -93,34 +61,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "黃仁勳突現身GTC！600人歡呼　自嘲「只離開輝達2周」全場笑翻",
-      "summary": [
-        "ETtoday：黃仁勳突現身GTC！600人歡呼　自嘲「只離開輝達2周」全場笑翻",
-        "經濟日報：影／黃仁勳驚喜現身 GTC 大會引發歡呼 拿辭職風波自嘲：兩周沒來輝達",
-        "自由時報：黃仁勳驚喜現身GTC大會！自嘲「只離開輝達2週」 600人熱烈歡呼"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "黃仁勳突現身GTC！600人歡呼　自嘲「只離開輝達2周」全場笑翻",
-          "url": "https://www.ettoday.net/news/20261203/3282477.htm"
-        },
-        {
-          "source": "經濟日報",
-          "title": "影／黃仁勳驚喜現身 GTC 大會引發歡呼 拿辭職風波自嘲：兩周沒來輝達",
-          "url": "https://money.udn.com/money/story/5599/9916958"
-        },
-        {
-          "source": "自由時報",
-          "title": "黃仁勳驚喜現身GTC大會！自嘲「只離開輝達2週」 600人熱烈歡呼",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5661345"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "美參院透過新法強制公佈更多艾普斯坦檔案　待川普簽署",
       "summary": [
         "自由時報：美參院透過新法強制公佈更多艾普斯坦檔案　待川普簽署",
@@ -147,7 +88,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "AI概念股走跌　美股收盤漲跌互見",
       "summary": [
         "自由時報：AI概念股走跌　美股收盤漲跌互見",
@@ -170,6 +111,60 @@
           "source": "ETtoday",
           "title": "AI概念股領跌！美股漲跌互見　臺指期夜盤收紅277點",
           "url": "https://finance.ettoday.net/news/3282493"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "美媒：川普、黃仁勳擬同臺　出席臺積電動土典禮",
+      "summary": [
+        "ETtoday：美媒：川普、黃仁勳擬同臺　出席臺積電動土典禮",
+        "自由時報：臺積電動土典禮 美媒爆川普擬合體黃仁勳",
+        "科技新報：臺積電動土典禮，美媒：川普與黃仁勳擬同臺亮相"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "美媒：川普、黃仁勳擬同臺　出席臺積電動土典禮",
+          "url": "https://www.ettoday.net/news/20261203/3282486.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "臺積電動土典禮 美媒爆川普擬合體黃仁勳",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5661344"
+        },
+        {
+          "source": "科技新報",
+          "title": "臺積電動土典禮，美媒：川普與黃仁勳擬同臺亮相",
+          "url": "https://technews.tw/2026/12/03/trump-and-jensen-huang-considering-joint-appearance-following-week-of-congressional-scrutiny/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "黃國昌任新北副市長？　李四川：用人不分顏色",
+      "summary": [
+        "ETtoday：黃國昌任新北副市長？　李四川：用人不分顏色",
+        "工商時報：效法股神巴菲特「價值投資」 16檔臺股入列- 日報",
+        "TVBS新聞：陽明山道場命案兄嫂涉案楊繡惠開直播反駁澄清｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "黃國昌任新北副市長？　李四川：用人不分顏色",
+          "url": "https://www.ettoday.net/news/20261203/3282495.htm"
+        },
+        {
+          "source": "工商時報",
+          "title": "效法股神巴菲特「價值投資」 16檔臺股入列- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82VkgyRmZGWTFpS3hxTE9RZnBfOVg3QTVGNkdPbExoUWZnZjhpWjZEWFE2QXM0eDg5Qzc2YkxPSFE2LUJoY3FKMTZ5UDUyR1hMTktaenRKazlscnBfdUx3?oc=5"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "陽明山道場命案兄嫂涉案楊繡惠開直播反駁澄清｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oT1ZUcmxUcUhHWU5ZVVFGc3MtbVlIaEtoTk1Vb0YyLTNVSzZwU2ttcFVQWGh3V0RESVU3XzBCcEZlNThaX05oZzFWV20zcjlwV0tYU3B3?oc=5"
         }
       ]
     },
@@ -256,22 +251,22 @@
     },
     {
       "rank": 10,
-      "title": "玩楓之谷爆殺機！「殺手陳彥蓉」落網還在打電動　遭羈押禁見",
+      "title": "Netflix等公司電影拿大衛像下體開玩笑　義大利重罰",
       "summary": [
-        "ETtoday：玩楓之谷爆殺機！「殺手陳彥蓉」落網還在打電動　遭羈押禁見",
-        "自由時報：「新楓之谷」道具糾紛爆殺機！ 狠男持刀刺死網友被收押禁見"
+        "自由時報：Netflix等公司電影拿大衛像下體開玩笑　義大利重罰",
+        "經濟日報：Netflix等公司電影拿大衛像下體開玩笑　義大利重罰"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "玩楓之谷爆殺機！「殺手陳彥蓉」落網還在打電動　遭羈押禁見",
-          "url": "https://www.ettoday.net/news/20261203/3282335.htm"
+          "source": "自由時報",
+          "title": "Netflix等公司電影拿大衛像下體開玩笑　義大利重罰",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5661327"
         },
         {
-          "source": "自由時報",
-          "title": "「新楓之谷」道具糾紛爆殺機！ 狠男持刀刺死網友被收押禁見",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5661346"
+          "source": "經濟日報",
+          "title": "Netflix等公司電影拿大衛像下體開玩笑　義大利重罰",
+          "url": "https://money.udn.com/money/story/5599/9916866"
         }
       ]
     }
@@ -480,16 +475,16 @@
     },
     {
       "rank": 10,
-      "title": "為什麼今天豪華股票暴跌？",
+      "title": "Okta 獲利分析：問題解答與下一步催化劑",
       "summary": [
-        "Investing.com：為什麼今天豪華股票暴跌？"
+        "Investing.com：Okta 獲利分析：問題解答與下一步催化劑"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Investing.com",
-          "title": "為什麼今天豪華股票暴跌？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-deluxe-stock-plunging-today-93CH-5062359"
+          "title": "Okta 獲利分析：問題解答與下一步催化劑",
+          "url": "https://www.investing.com/news/stock-market-news/okta-earnings-analysis-questions-answered-and-next-catalysts-93CH-5062412"
         }
       ]
     }
