@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 06:57",
+  "updated_at": "2026-12-04 07:27",
   "taiwan": [
     {
       "rank": 1,
@@ -78,27 +78,6 @@
     },
     {
       "rank": 4,
-      "title": "秦慧珠嘆選後未接獲致電  蔣萬安：已安排近期見面",
-      "summary": [
-        "自由時報：秦慧珠嘆選後未接獲致電  蔣萬安：已安排近期見面",
-        "ETtoday：秦慧珠嘆落選後未接獲致電　蔣萬安：有安排跟她和鍾小平見面"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "秦慧珠嘆選後未接獲致電  蔣萬安：已安排近期見面",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662251"
-        },
-        {
-          "source": "ETtoday",
-          "title": "秦慧珠嘆落選後未接獲致電　蔣萬安：有安排跟她和鍾小平見面",
-          "url": "https://www.ettoday.net/news/20261203/3283083.htm"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "快訊／香港黑幫來臺攻擊矢板明夫濺血！1拳價碼40萬法院判4年半",
       "summary": [
         "TVBS新聞：快訊／香港黑幫來臺攻擊矢板明夫濺血！1拳價碼40萬法院判4年半",
@@ -119,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "AI 破解加密擔憂蔓延 比特幣「天崩開局」暴跌至兩年低 金價轉機來了",
       "summary": [
         "經濟日報：AI 破解加密擔憂蔓延 比特幣「天崩開局」暴跌至兩年低 金價轉機來了",
@@ -140,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "臺北耶誕月！大安森林公園4大燈區今晚亮燈",
       "summary": [
         "自由時報：臺北耶誕月！大安森林公園4大燈區今晚亮燈",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "韓國瑜、盧秀燕戰立委補選？蔣萬安：黨務必改革 在野力量極大化",
       "summary": [
         "自由時報：韓國瑜、盧秀燕戰立委補選？蔣萬安：黨務必改革 在野力量極大化",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "三線一警官摩鐵開毒趴被免職！同房竟是慈濟醫師…最重可廢證",
       "summary": [
         "ETtoday：三線一警官摩鐵開毒趴被免職！同房竟是慈濟醫師…最重可廢證",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "孫淑媚無助發文「姐姐突然腦溢血」  邱議瑩暖回：我處理中",
       "summary": [
         "自由時報：孫淑媚無助發文「姐姐突然腦溢血」  邱議瑩暖回：我處理中",
@@ -220,6 +199,27 @@
           "source": "ETtoday",
           "title": "孫淑媚姊突發腦溢血昏迷！邱議瑩喊「我處理」反挨轟...已悄刪留言",
           "url": "https://www.ettoday.net/news/20261203/3283125.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "歐盟初步認定Meta違反數位服務法　未有效防堵詐騙廣告",
+      "summary": [
+        "經濟日報：歐盟初步認定Meta違反數位服務法　未有效防堵詐騙廣告",
+        "自由時報：歐盟初步認定Meta違反數位服務法 未有效防堵詐騙廣告"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "歐盟初步認定Meta違反數位服務法　未有效防堵詐騙廣告",
+          "url": "https://money.udn.com/money/story/5599/9918877"
+        },
+        {
+          "source": "自由時報",
+          "title": "歐盟初步認定Meta違反數位服務法 未有效防堵詐騙廣告",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662363"
         }
       ]
     }
@@ -281,27 +281,6 @@
     },
     {
       "rank": 3,
-      "title": "英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
-      "summary": [
-        "CNBC：英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
-        "法廣RFI：英偉達A800據報被用於訓練一中國衛星AI模型 伊朗用該衛星監視美軍設施"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
-          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "英偉達A800據報被用於訓練一中國衛星AI模型 伊朗用該衛星監視美軍設施",
-          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261203-%E8%8B%B1%E5%81%89%E9%81%94a800%E6%93%9A%E5%A0%B1%E8%A2%AB%E7%94%A8%E6%96%BC%E8%A8%93%E7%B7%B4%E4%B8%80%E4%B8%AD%E5%9C%8B%E8%A1%9B%E6%98%9Fai%E6%A8%A1%E5%9E%8B-%E4%BC%8A%E6%9C%97%E7%94%A8%E8%A9%B2%E8%A1%9B%E6%98%9F%E7%9B%A3%E8%A6%96%E7%BE%8E%E8%BB%8D%E8%A8%AD%E6%96%BD"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "「不再是演習」：OpenAI、Anthropic 和微軟呼籲緊急轉向高階加密",
       "summary": [
         "The Guardian：「不再是演習」：OpenAI、Anthropic 和微軟呼籲緊急轉向高階加密",
@@ -322,7 +301,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "英偉達在國會作證的要點",
       "summary": [
         "Investing.com：英偉達在國會作證的要點",
@@ -343,7 +322,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "ICE 拘留俄羅斯國家記者",
       "summary": [
         "Financial Times：ICE 拘留俄羅斯國家記者",
@@ -364,7 +343,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Andreessen Horowitz 領投人工智慧整合新創公司 Pangram 5,000 萬美元融資",
       "summary": [
         "Bloomberg Tech：Andreessen Horowitz 領投人工智慧整合新創公司 Pangram 5,000 萬美元融資",
@@ -385,7 +364,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "利斯納德民調刺激法國債券上漲引發懷疑",
       "summary": [
         "Bloomberg Markets：利斯納德民調刺激法國債券上漲引發懷疑",
@@ -406,7 +385,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "閱讀黃仁勳在參議院銀行委員會的開場發言",
       "summary": [
         "Washington Post：閱讀黃仁勳在參議院銀行委員會的開場發言",
@@ -427,7 +406,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "高盛調整主機板評級：美光、MKS上調；NXP、Onsemi、Camtek下跌",
       "summary": [
         "Investing.com：高盛調整主機板評級：美光、MKS上調；NXP、Onsemi、Camtek下跌",
@@ -444,6 +423,27 @@
           "source": "Yahoo Finance",
           "title": "高盛調整主機板評級：美光、MKS上調；NXP、Onsemi、Camtek下跌",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdDIydlZYWU84UWNMYldMaXQyNVpLRk9lYUtLbkNNWGZqSW5yWExvSTltS2s2NVdyb2VkYmU2S0Y2a2I3UTZSdEZuR1A3bDVablZ0U0EzUHNIbFRPekZSN2ZISlVfeHk5N2xmSG0xRm9EZFp2MXJQdi13WUtUQlBXX0tDNUZtbkstRk1MTkw4MElTTHpZblBjY1lmT29pa1JhdnlJ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Snap 規格評測：2,195 美元的 AR 眼鏡尚未為消費者做好準備",
+      "summary": [
+        "Bloomberg Tech：Snap 規格評測：2,195 美元的 AR 眼鏡尚未為消費者做好準備",
+        "The Verge：Snap 售價 2,195 美元的擴增實境眼鏡來了，誰想要一些規格？"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Snap 規格評測：2,195 美元的 AR 眼鏡尚未為消費者做好準備",
+          "url": "https://www.bloomberg.com/news/features/2026-12-03/snap-specs-review-2-195-ar-glasses-aren-t-ready-for-consumers"
+        },
+        {
+          "source": "The Verge",
+          "title": "Snap 售價 2,195 美元的擴增實境眼鏡來了，誰想要一些規格？",
+          "url": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping"
         }
       ]
     }
