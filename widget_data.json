@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 23:56",
+  "updated_at": "2026-12-04 00:27",
   "taiwan": [
     {
       "rank": 1,
@@ -126,90 +126,6 @@
     },
     {
       "rank": 6,
-      "title": "AI 掀核能復興  杜克能源核電廠拚延役至 2050 年後",
-      "summary": [
-        "科技新報：AI 掀核能復興  杜克能源核電廠拚延役至 2050 年後",
-        "MoneyDJ理財網：AI掀核能復興杜克能源核電廠拚延役至2050年後- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "AI 掀核能復興  杜克能源核電廠拚延役至 2050 年後",
-          "url": "https://technews.tw/2026/12/03/duke-energy-seeks-second-extension-for-brunswick-nuclear-plant/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "AI掀核能復興杜克能源核電廠拚延役至2050年後- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWlmYzNGaWNramRiVkhrUWVZN2tNOENYVVZiMXVJR21OYlNZS0VSWHdKRHFOT1N5T2ZFblQ4LUhwNmp6Y0V6azZndXpIV2ZZTjRWTlgtU3l4cUYtWWRaTzNtOTA4VWI5Y0lvLU9wbF85bVZJTWE3QWd3cTZOY2FqcDA3RVVNbWwwVDQxNDNCSTN1Zw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "華倫等議員質疑輝達是否改變會計做法，隱匿可疑晶片銷售",
-      "summary": [
-        "科技新報：華倫等議員質疑輝達是否改變會計做法，隱匿可疑晶片銷售",
-        "經濟日報：華倫等議員質疑輝達是否改變會計作法　隱匿可疑晶片銷售"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "華倫等議員質疑輝達是否改變會計做法，隱匿可疑晶片銷售",
-          "url": "https://technews.tw/2026/12/03/warren-wyden-question-whether-nvidia-changed-accounting-practices-to-hide-suspect-chip-sales/"
-        },
-        {
-          "source": "經濟日報",
-          "title": "華倫等議員質疑輝達是否改變會計作法　隱匿可疑晶片銷售",
-          "url": "https://money.udn.com/money/story/5599/9917519"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "AI耗電有解？AWS攜新創向腦細胞取經、AI生成快10倍",
-      "summary": [
-        "經濟日報：AI耗電有解？AWS攜新創向腦細胞取經、AI生成快10倍",
-        "科技新報：AI 耗電有解？AWS 攜新創向腦細胞取經、AI 生成快 10 倍"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "AI耗電有解？AWS攜新創向腦細胞取經、AI生成快10倍",
-          "url": "https://money.udn.com/money/story/5599/9917580"
-        },
-        {
-          "source": "科技新報",
-          "title": "AI 耗電有解？AWS 攜新創向腦細胞取經、AI 生成快 10 倍",
-          "url": "https://technews.tw/2026/12/03/mischief-1-aws-tbc/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "馬斯克傳放棄特斯拉車用 AI 4.5晶片開發計畫 因記憶體頻寬問題卡關",
-      "summary": [
-        "經濟日報：馬斯克傳放棄特斯拉車用 AI 4.5晶片開發計畫 因記憶體頻寬問題卡關",
-        "科技新報：記憶體頻寬持續卡關！特斯拉傳取消車用 AI4.5 晶片，可能以 AI5 / AI6 補位"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "馬斯克傳放棄特斯拉車用 AI 4.5晶片開發計畫 因記憶體頻寬問題卡關",
-          "url": "https://money.udn.com/money/story/5599/9917573"
-        },
-        {
-          "source": "科技新報",
-          "title": "記憶體頻寬持續卡關！特斯拉傳取消車用 AI4.5 晶片，可能以 AI5 / AI6 補位",
-          "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "AI 公司通報密碼學新發現，NSA 促國安系統加速轉向後量子密碼，列出 6 項優先行動",
       "summary": [
         "科技報橘：AI 公司通報密碼學新發現，NSA 促國安系統加速轉向後量子密碼，列出 6 項優先行動",
@@ -228,27 +144,111 @@
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5662014"
         }
       ]
+    },
+    {
+      "rank": 7,
+      "title": "Perplexity 揭自主 AI 駭客同攻三家：靠基本功全數擋下，另兩家疑栽在憑證與 API",
+      "summary": [
+        "科技報橘：Perplexity 揭自主 AI 駭客同攻三家：靠基本功全數擋下，另兩家疑栽在憑證與 API",
+        "iThome：AI公司Perplexity遭遇AI自主攻擊，駭客企圖竊取雲端憑證"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技報橘",
+          "title": "Perplexity 揭自主 AI 駭客同攻三家：靠基本功全數擋下，另兩家疑栽在憑證與 API",
+          "url": "https://techorange.com/2026/12/03/perplexity-autonomous-ai-hacker-defense/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        },
+        {
+          "source": "iThome",
+          "title": "AI公司Perplexity遭遇AI自主攻擊，駭客企圖竊取雲端憑證",
+          "url": "https://www.ithome.com.tw/news/180999"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "輝達法務長稱從未聽過中國國安部！美議員痛批：無知得令人憂心",
+      "summary": [
+        "經濟日報：輝達法務長稱從未聽過中國國安部！美議員痛批：無知得令人憂心",
+        "ETtoday：輝達法務長「不知道中國國安部」　美議員震驚"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "輝達法務長稱從未聽過中國國安部！美議員痛批：無知得令人憂心",
+          "url": "https://money.udn.com/money/story/5599/9917680"
+        },
+        {
+          "source": "ETtoday",
+          "title": "輝達法務長「不知道中國國安部」　美議員震驚",
+          "url": "https://www.ettoday.net/news/20261203/3283070.htm"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "AI代理加速資安攻防　駭客鎖定漏洞最快僅87秒",
+      "summary": [
+        "經濟日報：AI代理加速資安攻防　駭客鎖定漏洞最快僅87秒",
+        "科技新報：AI 代理加速資安攻防，駭客鎖定漏洞最快僅 87 秒"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "AI代理加速資安攻防　駭客鎖定漏洞最快僅87秒",
+          "url": "https://money.udn.com/money/story/5599/9917788"
+        },
+        {
+          "source": "科技新報",
+          "title": "AI 代理加速資安攻防，駭客鎖定漏洞最快僅 87 秒",
+          "url": "https://infosecu.technews.tw/2026/12/03/ai-agents-accelerate-cybersecurity-hackers-target-vulnerabilities-87-seconds/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國會兩黨達協議  擬立法封殺中國車至 2042 年",
+      "summary": [
+        "科技新報：美國會兩黨達協議  擬立法封殺中國車至 2042 年",
+        "MoneyDJ理財網：美國會兩黨達協議 擬立法封殺中國車至2042年"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "美國會兩黨達協議  擬立法封殺中國車至 2042 年",
+          "url": "https://technews.tw/2026/12/03/us-bipartisan-congress-ban-chinese-cars-2042/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "美國會兩黨達協議 擬立法封殺中國車至2042年",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObUN4QnFsYmVMT2xVTlpFek9iVGJ5MzlBdFo3TElfM0Z6QXUyUm42VnRUWi1weUlpWXBFUS05VDg5YlFDNUhXWDhDS0lJNmU3ZmFiZXdGZkQ5cTBNZmxJeTRZeUI3ZThUcEpBMDlBQlNlbHY2UTc2eG1ldWhvRDZ4Zm0xR095MnJVNU1mQ05nUFlGZw?oc=5"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "隨著汽車製造商在韓國開設新的電動車工廠，現代汽車股價上漲",
+      "title": "Ezra Klein 談人工智慧、基礎設施和豐富性",
       "summary": [
-        "Investing.com：隨著汽車製造商在韓國開設新的電動車工廠，現代汽車股價上漲",
-        "Nikkei Asia：現代汽車在銷售放緩的情況下在韓國開設新的電動車工廠"
+        "Bloomberg Markets：Ezra Klein 談人工智慧、基礎設施和豐富性",
+        "Bloomberg Tech：奇怪的事情：Ezra Klein 談黃仁勳的人工智慧自我監管願景"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "隨著汽車製造商在韓國開設新的電動車工廠，現代汽車股價上漲",
-          "url": "https://www.investing.com/news/stock-market-news/hyundai-motor-shares-rise-as-automaker-opens-new-ev-factory-in-south-korea-5063198"
+          "source": "Bloomberg Markets",
+          "title": "Ezra Klein 談人工智慧、基礎設施和豐富性",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ezra-klein-on-ai-infrastructure-and-abundance"
         },
         {
-          "source": "Nikkei Asia",
-          "title": "現代汽車在銷售放緩的情況下在韓國開設新的電動車工廠",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQzY5ZFBBQ0lkQjlwZnBWZFdnQzRnOWhncWs2S1AxdWVGcVZoQjBzQWhoeWQxNnBfakl3cFkyRXlNOWRPODNRaHh0WmtjdUQyRllSNlZMN2ZscHNpdkFDaHZDZXdLN2QxcF8yc2E0RVR6dTNFNmNteVpwTU5zRzlYU1ZwWXExd2F0UlU2ZnpxNUNhdmZuNnMySUdfSEt5VG0yaWdvdzRlSW5UdVpSbVlnaXdvOGJJUzdpVkh3R2xCcWV1dU9vMDF4ODZudzdTNkRJ?oc=5"
+          "source": "Bloomberg Tech",
+          "title": "奇怪的事情：Ezra Klein 談黃仁勳的人工智慧自我監管願景",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/ezra-klein-on-jensen-huang-s-vision-for-ai-regulation-video"
         }
       ]
     },
@@ -275,27 +275,6 @@
     },
     {
       "rank": 3,
-      "title": "巴菲特如何安排身後財富？",
-      "summary": [
-        "FT中文網：巴菲特如何安排身後財富？",
-        "CNBC：巴菲特 1580 億美元的財富將何去何從？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "FT中文網",
-          "title": "巴菲特如何安排身後財富？",
-          "url": "https://www.ftchinese.com/story/c80cfa9a-97f3-4985-bf43-91fb0e3f0de8"
-        },
-        {
-          "source": "CNBC",
-          "title": "巴菲特 1580 億美元的財富將何去何從？",
-          "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "Anthropic 和蘋果聯合呼籲對人工智慧威脅進行加密改革",
       "summary": [
         "Bloomberg Tech：Anthropic 和蘋果聯合呼籲對人工智慧威脅進行加密改革",
@@ -316,7 +295,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "福特在德國結束近一個世紀的汽車生產",
       "summary": [
         "The Guardian：福特在德國結束近一個世紀的汽車生產",
@@ -337,7 +316,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "俄羅斯襲擊購物中心，致命攻擊浪潮在基輔造成混亂",
       "summary": [
         "BBC World：俄羅斯襲擊購物中心，致命攻擊浪潮在基輔造成混亂",
@@ -358,7 +337,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "「不要忽視這一點」：在美國國家安全域性發出網路安全警告後，科技巨頭敦促採用後量子加密",
       "summary": [
         "CNBC：「不要忽視這一點」：在美國國家安全域性發出網路安全警告後，科技巨頭敦促採用後量子加密",
@@ -379,7 +358,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "德國大使館和英國特使官邸遭到攻擊後，俄羅斯敦促外國外交官離開基輔",
       "summary": [
         "CNBC：德國大使館和英國特使官邸遭到攻擊後，俄羅斯敦促外國外交官離開基輔",
@@ -400,17 +379,17 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Anthropic、OpenAI等推動加密緊急升級至進階",
+      "rank": 8,
+      "title": "Anthropic、OpenAI等推動緊急升級至進階加密",
       "summary": [
-        "The Verge：Anthropic、OpenAI等推動加密緊急升級至進階",
+        "The Verge：Anthropic、OpenAI等推動緊急升級至進階加密",
         "The Guardian：「不再是演習」：OpenAI、Anthropic 和微軟呼籲緊急轉向高階加密"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "The Verge",
-          "title": "Anthropic、OpenAI等推動加密緊急升級至進階",
+          "title": "Anthropic、OpenAI等推動緊急升級至進階加密",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
         },
         {
@@ -421,7 +400,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
       "summary": [
         "CNBC：英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
@@ -438,6 +417,27 @@
           "source": "法廣RFI",
           "title": "英偉達A800據報被用於訓練一中國衛星AI模型 伊朗用該衛星監視美軍設施",
           "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261203-%E8%8B%B1%E5%81%89%E9%81%94a800%E6%93%9A%E5%A0%B1%E8%A2%AB%E7%94%A8%E6%96%BC%E8%A8%93%E7%B7%B4%E4%B8%80%E4%B8%AD%E5%9C%8B%E8%A1%9B%E6%98%9Fai%E6%A8%A1%E5%9E%8B-%E4%BC%8A%E6%9C%97%E7%94%A8%E8%A9%B2%E8%A1%9B%E6%98%9F%E7%9B%A3%E8%A6%96%E7%BE%8E%E8%BB%8D%E8%A8%AD%E6%96%BD"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "加密股票因加密警告而下跌，量子股、證券股上漲",
+      "summary": [
+        "Investing.com：加密股票因加密警告而下跌，量子股、證券股上漲",
+        "Bloomberg Tech：加密問題引發量子股飆漲； Salesforce 因 Outlook 而受挫庫存搬運工"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "加密股票因加密警告而下跌，量子股、證券股上漲",
+          "url": "https://www.investing.com/news/stock-market-news/quantum-security-stocks-rally-as-crypto-shares-sink-on-encryption-warning-5063963"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "加密問題引發量子股飆漲； Salesforce 因 Outlook 而受挫庫存搬運工",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/quantum-stocks-encryption-concern-salesforce-falls-video"
         }
       ]
     }
