@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-04 00:27",
+  "updated_at": "2026-12-04 00:58",
   "taiwan": [
     {
       "rank": 1,
-      "title": "議員爆輝達併邁倫科技與中共秘密協議　承諾不將關鍵技術移美",
-      "summary": [
-        "經濟日報：議員爆輝達併邁倫科技與中共秘密協議　承諾不將關鍵技術移美",
-        "科技新報：議員爆輝達併邁倫科技與中共秘密協議，承諾不將關鍵技術移美",
-        "財經新報：議員爆輝達併邁倫科技與中共秘密協議，承諾不將關鍵技術移美"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "議員爆輝達併邁倫科技與中共秘密協議　承諾不將關鍵技術移美",
-          "url": "https://money.udn.com/money/story/5599/9917698"
-        },
-        {
-          "source": "科技新報",
-          "title": "議員爆輝達併邁倫科技與中共秘密協議，承諾不將關鍵技術移美",
-          "url": "https://technews.tw/2026/12/03/councilor-nvidia-secret-agreement-ccp-mellanox-no-tech-transfer-us/"
-        },
-        {
-          "source": "財經新報",
-          "title": "議員爆輝達併邁倫科技與中共秘密協議，承諾不將關鍵技術移美",
-          "url": "https://finance.technews.tw/2026/12/03/councilor-nvidia-secret-agreement-ccp-mellanox-no-tech-transfer-us/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Google新一代推出即時語音模式Gemini 4 Live，力拼語音AI代理商及即時翻譯市場",
       "summary": [
         "iThome：Google新一代推出即時語音模式Gemini 4 Live，力拼語音AI代理商及即時翻譯市場",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "輝達法務長作證與黃仁勳說法有落差　公司宣告強調法遵",
       "summary": [
         "經濟日報：輝達法務長作證與黃仁勳說法有落差　公司宣告強調法遵",
@@ -83,112 +56,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "鴻海發生資料外洩，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
-      "summary": [
-        "iThome：鴻海發生資料外洩，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
-        "公開資訊觀測站重訊：鴻海傳出資料外洩，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "iThome",
-          "title": "鴻海發生資料外洩，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
-          "url": "https://www.ithome.com.tw/news/180986"
-        },
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "鴻海傳出資料外洩，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZUGZhZC1ac0JpQWt3cURNOF9fdmszNkRjVF9UbDVWcHZxTjFtVmloRml3VEdVTzJxdnBBSGlrUXdvM1JLd3dTNnFKZW1MZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "日圓貶破161關卡　市場關注日美升息動向",
-      "summary": [
-        "經濟日報：日圓貶破161關卡　市場關注日美升息動向",
-        "MoneyDJ理財網：日圓貶破161 日美財長傳今晚會談、可能討論匯率- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "日圓貶破161關卡　市場關注日美升息動向",
-          "url": "https://money.udn.com/money/story/5599/9917650"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "日圓貶破161 日美財長傳今晚會談、可能討論匯率- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2E2dURWZ0xiaFJFWXZhbE1GVTVFUUZNV2h1ZjZXR0RPS0haM1VZaUlzcnpzeFc5My1qajJpVlgwSzVUeTBXS3YyY1VLVnZfSXI4Zlc2elFGdno0SXBSTFVDQjFkMk1LUU9QaEIweTNFUWdiU1lyY2U0anpCN1FvQzhyUDNxS0gzaVBLRWk5R1cxdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "AI 公司通報密碼學新發現，NSA 促國安系統加速轉向後量子密碼，列出 6 項優先行動",
-      "summary": [
-        "科技報橘：AI 公司通報密碼學新發現，NSA 促國安系統加速轉向後量子密碼，列出 6 項優先行動",
-        "自由時報：AI公司揭加密技術潛在漏洞 美國籲加速網路安全升級"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技報橘",
-          "title": "AI 公司通報密碼學新發現，NSA 促國安系統加速轉向後量子密碼，列出 6 項優先行動",
-          "url": "https://techorange.com/2026/12/03/nsa-immediate-post-quantum-transition/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        },
-        {
-          "source": "自由時報",
-          "title": "AI公司揭加密技術潛在漏洞 美國籲加速網路安全升級",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662014"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Perplexity 揭自主 AI 駭客同攻三家：靠基本功全數擋下，另兩家疑栽在憑證與 API",
-      "summary": [
-        "科技報橘：Perplexity 揭自主 AI 駭客同攻三家：靠基本功全數擋下，另兩家疑栽在憑證與 API",
-        "iThome：AI公司Perplexity遭遇AI自主攻擊，駭客企圖竊取雲端憑證"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技報橘",
-          "title": "Perplexity 揭自主 AI 駭客同攻三家：靠基本功全數擋下，另兩家疑栽在憑證與 API",
-          "url": "https://techorange.com/2026/12/03/perplexity-autonomous-ai-hacker-defense/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        },
-        {
-          "source": "iThome",
-          "title": "AI公司Perplexity遭遇AI自主攻擊，駭客企圖竊取雲端憑證",
-          "url": "https://www.ithome.com.tw/news/180999"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "輝達法務長稱從未聽過中國國安部！美議員痛批：無知得令人憂心",
-      "summary": [
-        "經濟日報：輝達法務長稱從未聽過中國國安部！美議員痛批：無知得令人憂心",
-        "ETtoday：輝達法務長「不知道中國國安部」　美議員震驚"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "輝達法務長稱從未聽過中國國安部！美議員痛批：無知得令人憂心",
-          "url": "https://money.udn.com/money/story/5599/9917680"
-        },
-        {
-          "source": "ETtoday",
-          "title": "輝達法務長「不知道中國國安部」　美議員震驚",
-          "url": "https://www.ettoday.net/news/20261203/3283070.htm"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 3,
       "title": "AI代理加速資安攻防　駭客鎖定漏洞最快僅87秒",
       "summary": [
         "經濟日報：AI代理加速資安攻防　駭客鎖定漏洞最快僅87秒",
@@ -209,7 +77,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 4,
       "title": "美國會兩黨達協議  擬立法封殺中國車至 2042 年",
       "summary": [
         "科技新報：美國會兩黨達協議  擬立法封殺中國車至 2042 年",
@@ -228,11 +96,164 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObUN4QnFsYmVMT2xVTlpFek9iVGJ5MzlBdFo3TElfM0Z6QXUyUm42VnRUWi1weUlpWXBFUS05VDg5YlFDNUhXWDhDS0lJNmU3ZmFiZXdGZkQ5cTBNZmxJeTRZeUI3ZThUcEpBMDlBQlNlbHY2UTc2eG1ldWhvRDZ4Zm0xR095MnJVNU1mQ05nUFlGZw?oc=5"
         }
       ]
+    },
+    {
+      "rank": 5,
+      "title": "議員爆輝達併邁倫科技與中共秘密協議，承諾不將關鍵技術移美",
+      "summary": [
+        "科技新報：議員爆輝達併邁倫科技與中共秘密協議，承諾不將關鍵技術移美",
+        "財經新報：議員爆輝達併邁倫科技與中共秘密協議，承諾不將關鍵技術移美"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "議員爆輝達併邁倫科技與中共秘密協議，承諾不將關鍵技術移美",
+          "url": "https://technews.tw/2026/12/03/councilor-nvidia-secret-agreement-ccp-mellanox-no-tech-transfer-us/"
+        },
+        {
+          "source": "財經新報",
+          "title": "議員爆輝達併邁倫科技與中共秘密協議，承諾不將關鍵技術移美",
+          "url": "https://finance.technews.tw/2026/12/03/councilor-nvidia-secret-agreement-ccp-mellanox-no-tech-transfer-us/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Laravel跨出PHP生態系，推出針對AI輔助開發設計的Rust與Go全端框架",
+      "summary": [
+        "iThome：Laravel跨出PHP生態系，推出針對AI輔助開發設計的Rust與Go全端框架",
+        "自由時報：跨出PHP，Laravel推出AI輔助Rust、Go全端開發框架"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "Laravel跨出PHP生態系，推出針對AI輔助開發設計的Rust與Go全端框架",
+          "url": "https://www.ithome.com.tw/news/180993"
+        },
+        {
+          "source": "自由時報",
+          "title": "跨出PHP，Laravel推出AI輔助Rust、Go全端開發框架",
+          "url": "https://news.ltn.com.tw/news/aichannel/breakingnews/5661967"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "盧特尼克嗆「沒什麼好隱瞞」！17日赴國會公開直球對決輝達案",
+      "summary": [
+        "自由時報：盧特尼克嗆「沒什麼好隱瞞」！17日赴國會公開直球對決輝達案",
+        "ETtoday：盧特尼克嗆「沒什麼好隱瞞」態度大轉彎　17日赴國會作證"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "盧特尼克嗆「沒什麼好隱瞞」！17日赴國會公開直球對決輝達案",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5661809"
+        },
+        {
+          "source": "ETtoday",
+          "title": "盧特尼克嗆「沒什麼好隱瞞」態度大轉彎　17日赴國會作證",
+          "url": "https://www.ettoday.net/news/20261203/3282880.htm"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "桃園男逆向撞分隔島還一路漏油 毒品快篩陽性送辦",
+      "summary": [
+        "自由時報：桃園男逆向撞分隔島還一路漏油 毒品快篩陽性送辦",
+        "ETtoday：桃園賓士逆向撞分隔島！駕駛無視漏油繼續開　毒品快篩陽送辦"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "桃園男逆向撞分隔島還一路漏油 毒品快篩陽性送辦",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5661827"
+        },
+        {
+          "source": "ETtoday",
+          "title": "桃園賓士逆向撞分隔島！駕駛無視漏油繼續開　毒品快篩陽送辦",
+          "url": "https://www.ettoday.net/news/20261203/3282869.htm"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "聯合國公佈首版全球電池監測 臺灣每人廢電池量高於全球平均",
+      "summary": [
+        "自由時報：聯合國公佈首版全球電池監測 臺灣每人廢電池量高於全球平均",
+        "經濟日報：聯合國發布首版全球電池監測報告 臺灣人均廢電池量高於全球平均"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "聯合國公佈首版全球電池監測 臺灣每人廢電池量高於全球平均",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5661865"
+        },
+        {
+          "source": "經濟日報",
+          "title": "聯合國發布首版全球電池監測報告 臺灣人均廢電池量高於全球平均",
+          "url": "https://money.udn.com/money/story/5599/9918786"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "不只間諜疑雲，美議員揭黃仁勳中國關係、矛頭指向商務部",
+      "summary": [
+        "科技新報：不只間諜疑雲，美議員揭黃仁勳中國關係、矛頭指向商務部",
+        "經濟日報：不只間諜疑雲　美議員揭黃仁勳中國關係、矛頭指向商務部"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "不只間諜疑雲，美議員揭黃仁勳中國關係、矛頭指向商務部",
+          "url": "https://technews.tw/2026/12/03/top-republican-alleges-larger-nvidia-china-scandal/"
+        },
+        {
+          "source": "經濟日報",
+          "title": "不只間諜疑雲　美議員揭黃仁勳中國關係、矛頭指向商務部",
+          "url": "https://money.udn.com/money/story/5599/9918004"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
+      "title": "大型科技公司警告加密危險後，網路安全股上漲，比特幣下跌",
+      "summary": [
+        "MarketWatch：大型科技公司警告加密危險後，網路安全股上漲，比特幣下跌",
+        "Investing.com：加密股票因加密警告而下跌，量子股、證券股上漲",
+        "Yahoo Finance：比特幣下滑和網路安全股票因加密警告而上漲"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "MarketWatch",
+          "title": "大型科技公司警告加密危險後，網路安全股上漲，比特幣下跌",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU3N2N3o2Ui1aNExSWEpBMC1NNE1wS2duMHRSUWtuOEZxSDMyWkEyUDBpaFdjTl9TblBfX0U0LU9MbGdhM2VteUNBWDhMT1pkdU51cHhFOGFoZ0dBWkI1RTRpeXB5OHBleUliNkx6NVpPbnlRLXVOTjFSR3h6X1hJLXE5U0pCVHlCTGk3VE1MSzZNNjdrLUp4elFNWVRFZTYwbkRUQ21ScXNHYUQ0RE9RcS14UGZEZ2tVQVlGdnFXV3o5Q0U?oc=5"
+        },
+        {
+          "source": "Investing.com",
+          "title": "加密股票因加密警告而下跌，量子股、證券股上漲",
+          "url": "https://www.investing.com/news/stock-market-news/quantum-security-stocks-rally-as-crypto-shares-sink-on-encryption-warning-5063963"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "比特幣下滑和網路安全股票因加密警告而上漲",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOUJhSWVhLUdfc2ZuUHhqYnZKNmZmc2tLTnJnSmtLY1lyRFpVaUswR3ItZV90NVgwMDA5MDc2aThfUWQxZ2g2ZXJnVG83aWFYRndrZ25DcGQ1YlRFM0FxeTRyUGlmaS1Gdld6a3ByT2t1MVY1R0xVMWxvaDBLajVYMWRKbG5Ib1NUdkF5SFgwZWFvSDc4SW1maWNBaGM0cENtY2JCUXByOTU?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Ezra Klein 談人工智慧、基礎設施和豐富性",
       "summary": [
         "Bloomberg Markets：Ezra Klein 談人工智慧、基礎設施和豐富性",
@@ -253,7 +274,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "美國科技公司告訴組織「盡快」遷移到高階加密",
       "summary": [
         "Investing.com：美國科技公司告訴組織「盡快」遷移到高階加密",
@@ -274,7 +295,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Anthropic 和蘋果聯合呼籲對人工智慧威脅進行加密改革",
       "summary": [
         "Bloomberg Tech：Anthropic 和蘋果聯合呼籲對人工智慧威脅進行加密改革",
@@ -295,7 +316,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "福特在德國結束近一個世紀的汽車生產",
       "summary": [
         "The Guardian：福特在德國結束近一個世紀的汽車生產",
@@ -316,7 +337,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "俄羅斯襲擊購物中心，致命攻擊浪潮在基輔造成混亂",
       "summary": [
         "BBC World：俄羅斯襲擊購物中心，致命攻擊浪潮在基輔造成混亂",
@@ -337,7 +358,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "「不要忽視這一點」：在美國國家安全域性發出網路安全警告後，科技巨頭敦促採用後量子加密",
       "summary": [
         "CNBC：「不要忽視這一點」：在美國國家安全域性發出網路安全警告後，科技巨頭敦促採用後量子加密",
@@ -358,7 +379,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "德國大使館和英國特使官邸遭到攻擊後，俄羅斯敦促外國外交官離開基輔",
       "summary": [
         "CNBC：德國大使館和英國特使官邸遭到攻擊後，俄羅斯敦促外國外交官離開基輔",
@@ -379,7 +400,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Anthropic、OpenAI等推動緊急升級至進階加密",
       "summary": [
         "The Verge：Anthropic、OpenAI等推動緊急升級至進階加密",
@@ -400,7 +421,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
       "summary": [
         "CNBC：英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
@@ -417,27 +438,6 @@
           "source": "法廣RFI",
           "title": "英偉達A800據報被用於訓練一中國衛星AI模型 伊朗用該衛星監視美軍設施",
           "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261203-%E8%8B%B1%E5%81%89%E9%81%94a800%E6%93%9A%E5%A0%B1%E8%A2%AB%E7%94%A8%E6%96%BC%E8%A8%93%E7%B7%B4%E4%B8%80%E4%B8%AD%E5%9C%8B%E8%A1%9B%E6%98%9Fai%E6%A8%A1%E5%9E%8B-%E4%BC%8A%E6%9C%97%E7%94%A8%E8%A9%B2%E8%A1%9B%E6%98%9F%E7%9B%A3%E8%A6%96%E7%BE%8E%E8%BB%8D%E8%A8%AD%E6%96%BD"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "加密股票因加密警告而下跌，量子股、證券股上漲",
-      "summary": [
-        "Investing.com：加密股票因加密警告而下跌，量子股、證券股上漲",
-        "Bloomberg Tech：加密問題引發量子股飆漲； Salesforce 因 Outlook 而受挫庫存搬運工"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "加密股票因加密警告而下跌，量子股、證券股上漲",
-          "url": "https://www.investing.com/news/stock-market-news/quantum-security-stocks-rally-as-crypto-shares-sink-on-encryption-warning-5063963"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "加密問題引發量子股飆漲； Salesforce 因 Outlook 而受挫庫存搬運工",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-03/quantum-stocks-encryption-concern-salesforce-falls-video"
         }
       ]
     }
