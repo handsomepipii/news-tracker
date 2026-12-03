@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 08:57",
+  "updated_at": "2026-12-03 09:26",
   "taiwan": [
     {
       "rank": 1,
@@ -250,33 +250,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "Uber、現代汽車支援的 Motional 從拉斯維加斯機器人計程車中移除安全駕駛員",
-      "summary": [
-        "Bloomberg Tech：Uber、現代汽車支援的 Motional 從拉斯維加斯機器人計程車中移除安全駕駛員",
-        "Ars Technica：現在您可以在拉斯維加斯透過 Uber 叫一輛機器人計程車",
-        "Investing.com：Uber 和 Motional 在 Uber 應用程式在拉斯維加斯上推出無人駕駛機器人計畫車"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Uber、現代汽車支援的 Motional 從拉斯維加斯機器人計程車中移除安全駕駛員",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/uber-hyundai-backed-motional-remove-safety-drivers-from-las-vegas-robotaxis"
-        },
-        {
-          "source": "Ars Technica",
-          "title": "現在您可以在拉斯維加斯透過 Uber 叫一輛機器人計程車",
-          "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/"
-        },
-        {
-          "source": "Investing.com",
-          "title": "Uber 和 Motional 在 Uber 應用程式在拉斯維加斯上推出無人駕駛機器人計畫車",
-          "url": "https://www.investing.com/news/stock-market-news/uber-motional-launch-driverless-robotaxis-in-las-vegas-on-uber-app-93CH-5061960"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "五角大廈稱中國最近測試了太空武器",
       "summary": [
         "Washington Post：五角大廈稱中國最近測試了太空武器",
@@ -303,7 +276,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "黃仁勳造訪國會山莊後驚喜現身 Nvidia GTC DC",
       "summary": [
         "CNBC：黃仁勳造訪國會山莊後驚喜現身 Nvidia GTC DC",
@@ -330,7 +303,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Twitch 的 Dan Clancy 在上任四年後辭職",
       "summary": [
         "Bloomberg Tech：Twitch 的 Dan Clancy 在上任四年後辭職",
@@ -357,7 +330,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "蘋果因 iPhone Duo 螢幕出現裂痕而面臨缺貨和其他維修配件的問題",
       "summary": [
         "Bloomberg Tech：蘋果因 iPhone Duo 螢幕出現裂痕而面臨缺貨和其他維修配件的問題",
@@ -384,7 +357,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "由於獲利和營收預測疲軟，Salesforce 股價下跌 10%",
       "summary": [
         "CNBC：由於獲利和營收預測疲軟，Salesforce 股價下跌 10%",
@@ -411,70 +384,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "議員指黃仁勳現承認部分英偉達晶片被轉運至中國 堅稱不認識康偉",
-      "summary": [
-        "法廣RFI：議員指黃仁勳現承認部分英偉達晶片被轉運至中國 堅稱不認識康偉",
-        "德國之聲：美議員：黃仁勳承認英偉達部分晶片流向中國"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "議員指黃仁勳現承認部分英偉達晶片被轉運至中國 堅稱不認識康偉",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261202-%E8%AD%B0%E5%93%A1%E6%8C%87%E9%BB%83%E4%BB%81%E5%8B%B3%E7%8F%BE%E6%89%BF%E8%AA%8D%E9%83%A8%E5%88%86%E8%8B%B1%E5%81%89%E9%81%94%E8%8A%AF%E7%89%87%E8%A2%AB%E8%BD%89%E9%81%8B%E8%87%B3%E4%B8%AD%E5%9C%8B-%E5%A0%85%E7%A8%B1%E4%B8%8D%E8%AA%8D%E8%AD%98%E5%BA%B7%E5%81%89"
-        },
-        {
-          "source": "德國之聲",
-          "title": "美議員：黃仁勳承認英偉達部分晶片流向中國",
-          "url": "https://www.dw.com/zh/美议员：黄仁勋承认英伟达部分芯片流向中国/a-80120991?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Revolut 支持者 Balderton 尋求資金募集 15 億美元",
-      "summary": [
-        "Bloomberg Tech：Revolut 支持者 Balderton 尋求資金募集 15 億美元",
-        "Investing.com：Balderton 尋求透過兩隻新的創投基金籌集 15 億美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Revolut 支持者 Balderton 尋求資金募集 15 億美元",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/revolut-backer-balderton-seeks-to-raise-1-5-billion-for-funds"
-        },
-        {
-          "source": "Investing.com",
-          "title": "Balderton 尋求透過兩隻新的創投基金籌集 15 億美元",
-          "url": "https://www.investing.com/news/stock-market-news/balderton-seeks-to-raise-15-billion-across-two-new-vc-funds--bloomberg-93CH-5061696"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Spotify Wrapped 2026 推出 Audio Twins、藝術家交易卡和時間機器",
-      "summary": [
-        "TechCrunch：Spotify Wrapped 2026 推出 Audio Twins、藝術家交易卡和時間機器",
-        "The Verge：Spotify Wrapped 2026 為您提供最愛的藝術家"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TechCrunch",
-          "title": "Spotify Wrapped 2026 推出 Audio Twins、藝術家交易卡和時間機器",
-          "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/"
-        },
-        {
-          "source": "The Verge",
-          "title": "Spotify Wrapped 2026 為您提供最愛的藝術家",
-          "url": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 6,
       "title": "Vistra、Diamondback 計畫斥資 23 億美元在德州西部建造資料中心",
       "summary": [
         "Bloomberg Tech：Vistra、Diamondback 計畫斥資 23 億美元在德州西部建造資料中心",
@@ -491,6 +401,90 @@
           "source": "Investing.com",
           "title": "Vistra 和 Diamondback 與 KKR 部門合作建造價值 23 億美元的德州資料中心",
           "url": "https://www.investing.com/news/stock-market-news/vistra-and-diamondback-partner-with-kkr-unit-on-23-billion-texas-data-center-5062079"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "英國《金融時報》稱，前Google人工智慧科學家 Dean 籌集了 12 億美元資金",
+      "summary": [
+        "Bloomberg Tech：英國《金融時報》稱，前Google人工智慧科學家 Dean 籌集了 12 億美元資金",
+        "Investing.com：谷歌前首席科學家 Jeff Dean 為人工智慧新創公司籌集 12 億美元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "英國《金融時報》稱，前Google人工智慧科學家 Dean 籌集了 12 億美元資金",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says"
+        },
+        {
+          "source": "Investing.com",
+          "title": "谷歌前首席科學家 Jeff Dean 為人工智慧新創公司籌集 12 億美元",
+          "url": "https://www.investing.com/news/stock-market-news/former-google-chief-scientist-jeff-dean-raises-12-billion-for-ai-startup--ft-5062143"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "朝鮮第一副總理率團訪俄 金正恩據報已從天津啟程返朝",
+      "summary": [
+        "法廣RFI：朝鮮第一副總理率團訪俄 金正恩據報已從天津啟程返朝",
+        "韓聯社：金正恩離京移步天津參觀後啟程回國"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "朝鮮第一副總理率團訪俄 金正恩據報已從天津啟程返朝",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261202-%E6%9C%9D%E9%AE%AE%E7%AC%AC%E4%B8%80%E5%89%AF%E7%B8%BD%E7%90%86%E7%8E%87%E5%9C%98%E8%A8%AA%E4%BF%84-%E9%87%91%E6%AD%A3%E6%81%A9%E6%93%9A%E5%A0%B1%E6%AD%A3%E5%BE%9E%E5%A4%A9%E6%B4%A5%E8%BF%94%E5%9B%9E%E6%9C%9D%E9%AE%AE"
+        },
+        {
+          "source": "韓聯社",
+          "title": "金正恩離京移步天津參觀後啟程回國",
+          "url": "https://cn.yna.co.kr/view/ACK20261203000200881"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Google 投資 170 億美元興建喬治亞州新資料中心園區",
+      "summary": [
+        "Bloomberg Tech：Google 投資 170 億美元興建喬治亞州新資料中心園區",
+        "Investing.com：谷歌將投資 170 億美元建設喬治亞州新資料中心園區"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Google 投資 170 億美元興建喬治亞州新資料中心園區",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center"
+        },
+        {
+          "source": "Investing.com",
+          "title": "谷歌將投資 170 億美元建設喬治亞州新資料中心園區",
+          "url": "https://www.investing.com/news/stock-market-news/google-to-invest-17-billion-in-new-data-center-campus-in-georgia-5062096"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "參議院委員會就納粹帳戶向瑞銀施壓",
+      "summary": [
+        "WSJ Markets：參議院委員會就納粹帳戶向瑞銀施壓",
+        "Investing.com：美國參議員就歷史上與納粹有關的帳號質疑瑞銀銀行章程"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "參議院委員會就納粹帳戶向瑞銀施壓",
+          "url": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main"
+        },
+        {
+          "source": "Investing.com",
+          "title": "美國參議員就歷史上與納粹有關的帳號質疑瑞銀銀行章程",
+          "url": "https://www.investing.com/news/stock-market-news/us-senator-questions-ubs-bank-charter-over-historic-nazilinked-accounts-5062346"
         }
       ]
     }
