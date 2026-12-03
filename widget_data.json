@@ -1,45 +1,8 @@
 {
-  "updated_at": "2026-12-03 20:28",
+  "updated_at": "2026-12-03 20:59",
   "taiwan": [
     {
       "rank": 1,
-      "title": "Google發表Gemini 4 Live與Live Translate：語音延遲最小化0.39秒，新增主動式影像語音",
-      "summary": [
-        "科技新報：Google發表Gemini 4 Live與Live Translate：語音延遲最小化0.39秒，新增主動式影像語音",
-        "數位時代：AI語音不再慢半拍！ Google釋出Gemini 4 Live，看畫面會主動提醒、口譯開始縮到2內",
-        "iThome：Google新一代推出即時語音模式Gemini 4 Live，力拼語音AI代理商及即時翻譯市場"
-      ],
-      "media_count": 5,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "Google發表Gemini 4 Live與Live Translate：語音延遲最小化0.39秒，新增主動式影像語音",
-          "url": "https://technews.tw/2026/12/03/google-says-its-new-gemini-4-voice-model-is-faster/"
-        },
-        {
-          "source": "數位時代",
-          "title": "AI語音不再慢半拍！ Google釋出Gemini 4 Live，看畫面會主動提醒、口譯開始縮到2內",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTW9BQl9aUk5ia01pR09tYlc5Szg0eURoNFlqQzRtV1lYVXpJVHNMb1Uwc0lKUnpKcngweUlveFpOa1Q1OTFXY0RGc0JsUmZDVGdzVGc3WFRZelUxZFdnSlA5UmNBUThIS1lEQWhUU28xNTQzOVpxTHVmb25Tb3pTajd3Zw?oc=5"
-        },
-        {
-          "source": "iThome",
-          "title": "Google新一代推出即時語音模式Gemini 4 Live，力拼語音AI代理商及即時翻譯市場",
-          "url": "https://www.ithome.com.tw/news/180994"
-        },
-        {
-          "source": "科技報橘",
-          "title": "語音代理要快還是準？ Google讓Gemini 4 Live可調整「思考等級」",
-          "url": "https://techorange.com/2026/12/03/google-gemini-4-live-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        },
-        {
-          "source": "癮科技Cool3c",
-          "title": "Google推出Gemini 4 Live與Gemini 4 Live Translate，即時對話與翻譯更自然流暢",
-          "url": "https://www.cool3c.com/article/254557"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "日圓貶破 161 關卡，日美財長今擬線上會商匯率問題",
       "summary": [
         "科技新報：日圓貶破 161 關卡，日美財長今擬線上會商匯率問題",
@@ -66,29 +29,56 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "黃仁勳麻煩大了！華倫、懷登質疑「改會計手法」掩蓋晶片走私 逼交稅務資料",
+      "rank": 2,
+      "title": "黃樂曾想在輝達工作！　法務長證詞曝「看新聞才知黃仁勳外遇」",
       "summary": [
-        "自由時報：黃仁勳麻煩大了！華倫、懷登質疑「改會計手法」掩蓋晶片走私 逼交稅務資料",
-        "科技新報：華倫等議員質疑輝達是否改變會計做法，隱匿可疑晶片銷售",
-        "經濟日報：華倫等議員質疑輝達是否改變會計作法　隱匿可疑晶片銷售"
+        "ETtoday：黃樂曾想在輝達工作！　法務長證詞曝「看新聞才知黃仁勳外遇」",
+        "自由時報：輝達法務長證詞與黃仁勳出現多處矛盾！沈榮欽揭黃樂曾要求任職輝達",
+        "MoneyDJ理財網：輝達法務長證詞打臉黃仁勳黃樂、出口合規存疑- 新聞"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "自由時報",
-          "title": "黃仁勳麻煩大了！華倫、懷登質疑「改會計手法」掩蓋晶片走私 逼交稅務資料",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5661353"
+          "source": "ETtoday",
+          "title": "黃樂曾想在輝達工作！　法務長證詞曝「看新聞才知黃仁勳外遇」",
+          "url": "https://www.ettoday.net/news/20261203/3282559.htm"
         },
+        {
+          "source": "自由時報",
+          "title": "輝達法務長證詞與黃仁勳出現多處矛盾！沈榮欽揭黃樂曾要求任職輝達",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5661466"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "輝達法務長證詞打臉黃仁勳黃樂、出口合規存疑- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSmJmanE4OXFuTm8xRVRfbm1LTmpHNXM2WXpOVzFsMGhBWG9uZ01XTnNRdGRkSjlmR2dkUmdCZ2phRmRSWXR5LUxfMGlkLWIzenR3ZE5RZ3JHNXRMU2FmMFFpTzBiLTdxM0FXT0NvQnVZWldRbTB5WUVvZ3dtQWRWOTBQVDg5NlNObWM0MDlMcXhadw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Google 發表 Gemini 4 Live 與 Live Translate：語音延遲最小化 0.39 秒，新增主動式影像語音",
+      "summary": [
+        "科技新報：Google 發表 Gemini 4 Live 與 Live Translate：語音延遲最小化 0.39 秒，新增主動式影像語音",
+        "數位時代：AI語音不再慢半拍！ Google釋出Gemini 4 Live，看畫面會主動提醒、口譯開始縮到2內",
+        "科技報橘：語音代理要快還是準？ Google讓Gemini 4 Live可調整「思考等級」"
+      ],
+      "media_count": 3,
+      "links": [
         {
           "source": "科技新報",
-          "title": "華倫等議員質疑輝達是否改變會計做法，隱匿可疑晶片銷售",
-          "url": "https://technews.tw/2026/12/03/warren-wyden-question-whether-nvidia-changed-accounting-practices-to-hide-suspect-chip-sales/"
+          "title": "Google 發表 Gemini 4 Live 與 Live Translate：語音延遲最小化 0.39 秒，新增主動式影像語音",
+          "url": "https://technews.tw/2026/12/03/google-says-its-new-gemini-4-voice-model-is-faster/"
         },
         {
-          "source": "經濟日報",
-          "title": "華倫等議員質疑輝達是否改變會計作法　隱匿可疑晶片銷售",
-          "url": "https://money.udn.com/money/story/5599/9917519"
+          "source": "數位時代",
+          "title": "AI語音不再慢半拍！ Google釋出Gemini 4 Live，看畫面會主動提醒、口譯開始縮到2內",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTW9BQl9aUk5ia01pR09tYlc5Szg0eURoNFlqQzRtV1lYVXpJVHNMb1Uwc0lKUnpKcngweUlveFpOa1Q1OTFXY0RGc0JsUmZDVGdzVGc3WFRZelUxZFdnSlA5UmNBUThIS1lEQWhUU28xNTQzOVpxTHVmb25Tb3pTajd3Zw?oc=5"
+        },
+        {
+          "source": "科技報橘",
+          "title": "語音代理要快還是準？ Google讓Gemini 4 Live可調整「思考等級」",
+          "url": "https://techorange.com/2026/12/03/google-gemini-4-live-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
         }
       ]
     },
@@ -211,43 +201,43 @@
     },
     {
       "rank": 9,
-      "title": "斗六知名店家喝到「壁虎奶茶」！他喝一半驚見屍體當場狂噁",
+      "title": "全國運動中心首創！ 高雄大寮「無人機足球常設球場」啟用",
       "summary": [
-        "自由時報：斗六知名店家喝到「壁虎奶茶」！他喝一半驚見屍體當場狂噁",
-        "ETtoday：斗六知名豆漿店爆加料奶茶！他喝一半挖出大壁虎　在地網友反應曝"
+        "自由時報：全國運動中心首創！ 高雄大寮「無人機足球常設球場」啟用",
+        "風傳媒：高雄大寮運動中心匯入無人機足球！全國首座常設場地啟用培養科技運動新風潮| 徐炳文 | 地方新聞"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "斗六知名店家喝到「壁虎奶茶」！他喝一半驚見屍體當場狂噁",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5661362"
+          "title": "全國運動中心首創！ 高雄大寮「無人機足球常設球場」啟用",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5661377"
         },
         {
-          "source": "ETtoday",
-          "title": "斗六知名豆漿店爆加料奶茶！他喝一半挖出大壁虎　在地網友反應曝",
-          "url": "https://www.ettoday.net/news/20261203/3282717.htm"
+          "source": "風傳媒",
+          "title": "高雄大寮運動中心匯入無人機足球！全國首座常設場地啟用培養科技運動新風潮| 徐炳文 | 地方新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGck9tbkQyYlB0dXp4SjJFLUxmaW1aQW91ZVVnTXlPSG9Sbzk1VEVKZ19kRGtGMWtHLTBSNkpMa2g3dVRUM2Y4blAxcTJCQQ?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "企業推AI代理卡關　AWS副總裁：關鍵是缺語意而非資料",
+      "title": "卓榮泰稱廢非核公投「多餘」挨轟 行政院喊冤：核能政策秉持3原則 | 劉庭宇 | 新聞",
       "summary": [
-        "經濟日報：企業推AI代理卡關　AWS副總裁：關鍵是缺語意而非資料",
-        "科技新報：企業推 AI 代理卡關，AWS 副總裁：關鍵是缺語意而非資料"
+        "風傳媒：卓榮泰稱廢非核公投「多餘」挨轟 行政院喊冤：核能政策秉持3原則 | 劉庭宇 | 新聞",
+        "自由時報：關注核電公投 李四川質疑：卓榮泰要的最高共識是什麼？"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "企業推AI代理卡關　AWS副總裁：關鍵是缺語意而非資料",
-          "url": "https://money.udn.com/money/story/5599/9917035"
+          "source": "風傳媒",
+          "title": "卓榮泰稱廢非核公投「多餘」挨轟 行政院喊冤：核能政策秉持3原則 | 劉庭宇 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kS1EzUjh0ZXZrbmczTmo2R05iaHNNUTFIYUF1c0QtRXd5SjVYZGJXQW55dW14eXNLWjlUWFNYT2piQ05KUzRLZlNiNmNRUQ?oc=5"
         },
         {
-          "source": "科技新報",
-          "title": "企業推 AI 代理卡關，AWS 副總裁：關鍵是缺語意而非資料",
-          "url": "https://technews.tw/2026/12/03/enterprise-ai-agents-stall-aws-vp-semantics-over-data/"
+          "source": "自由時報",
+          "title": "關注核電公投 李四川質疑：卓榮泰要的最高共識是什麼？",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661993"
         }
       ]
     }
@@ -423,16 +413,16 @@
     },
     {
       "rank": 9,
-      "title": "Anthropic、OpenAI等推動緊急升級至進階加密",
+      "title": "Anthropic、OpenAI 等推動緊急升級至進階加密",
       "summary": [
-        "The Verge：Anthropic、OpenAI等推動緊急升級至進階加密",
+        "The Verge：Anthropic、OpenAI 等推動緊急升級至進階加密",
         "The Guardian：「不再是演習」：OpenAI、Anthropic 和微軟呼籲緊急轉向高階加密"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "The Verge",
-          "title": "Anthropic、OpenAI等推動緊急升級至進階加密",
+          "title": "Anthropic、OpenAI 等推動緊急升級至進階加密",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
         },
         {
