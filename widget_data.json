@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 17:56",
+  "updated_at": "2026-12-03 18:27",
   "taiwan": [
     {
       "rank": 1,
@@ -99,33 +99,6 @@
     },
     {
       "rank": 4,
-      "title": "美媒：川普、黃仁勳擬同臺　出席臺積電動土典禮",
-      "summary": [
-        "ETtoday：美媒：川普、黃仁勳擬同臺　出席臺積電動土典禮",
-        "自由時報：臺積電動土典禮 美媒爆川普擬合體黃仁勳",
-        "科技新報：臺積電動土典禮，美媒：川普與黃仁勳擬同臺亮相"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "美媒：川普、黃仁勳擬同臺　出席臺積電動土典禮",
-          "url": "https://www.ettoday.net/news/20261203/3282486.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "臺積電動土典禮 美媒爆川普擬合體黃仁勳",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5661344"
-        },
-        {
-          "source": "科技新報",
-          "title": "臺積電動土典禮，美媒：川普與黃仁勳擬同臺亮相",
-          "url": "https://technews.tw/2026/12/03/trump-and-jensen-huang-considering-joint-appearance-following-week-of-congressional-scrutiny/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "蘋果折疊機又遇考驗！iPhone Duo 螢幕破裂維修零件缺貨 顧客得排隊等",
       "summary": [
         "經濟日報：蘋果折疊機又遇考驗！iPhone Duo 螢幕破裂維修零件缺貨 顧客得排隊等",
@@ -152,7 +125,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "黃仁勳麻煩大了！華倫、懷登質疑「改會計手法」掩蓋晶片走私 逼交稅務資料",
       "summary": [
         "自由時報：黃仁勳麻煩大了！華倫、懷登質疑「改會計手法」掩蓋晶片走私 逼交稅務資料",
@@ -179,7 +152,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "傳 Terafab 砸 400 億美元購 ASML EUV，英特爾成新備援選擇",
       "summary": [
         "科技新報：傳 Terafab 砸 400 億美元購 ASML EUV，英特爾成新備援選擇",
@@ -206,7 +179,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "追趕臺積電遇瓶頸 Rapidus 高效能 AI 晶片量產傳延至2028年",
       "summary": [
         "經濟日報：追趕臺積電遇瓶頸 Rapidus 高效能 AI 晶片量產傳延至2028年",
@@ -233,7 +206,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "AI新發現威脅現行加密技術 美NSA急籲國安系統改用後量子密碼",
       "summary": [
         "自由時報：AI新發現威脅現行加密技術 美NSA急籲國安系統改用後量子密碼",
@@ -254,23 +227,44 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "川普：俄羅斯將出席G20峰會　普丁是否前來尚不清楚",
+      "rank": 9,
+      "title": "臺積電動土典禮 美媒爆川普擬合體黃仁勳",
       "summary": [
-        "自由時報：川普：俄羅斯將出席G20峰會　普丁是否前來尚不清楚",
-        "經濟日報：川普：俄羅斯將出席G20峰會　普丁是否前來尚不清楚"
+        "自由時報：臺積電動土典禮 美媒爆川普擬合體黃仁勳",
+        "科技新報：臺積電動土典禮，美媒：川普與黃仁勳擬同臺亮相"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "川普：俄羅斯將出席G20峰會　普丁是否前來尚不清楚",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5661335"
+          "title": "臺積電動土典禮 美媒爆川普擬合體黃仁勳",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5661344"
         },
         {
+          "source": "科技新報",
+          "title": "臺積電動土典禮，美媒：川普與黃仁勳擬同臺亮相",
+          "url": "https://technews.tw/2026/12/03/trump-and-jensen-huang-considering-joint-appearance-following-week-of-congressional-scrutiny/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "影／黃仁勳驚喜現身 GTC 大會引發歡呼 拿辭職風波自嘲：兩周沒來輝達",
+      "summary": [
+        "經濟日報：影／黃仁勳驚喜現身 GTC 大會引發歡呼 拿辭職風波自嘲：兩周沒來輝達",
+        "自由時報：黃仁勳驚喜現身GTC大會！自嘲「只離開輝達2週」 600人熱烈歡呼"
+      ],
+      "media_count": 2,
+      "links": [
+        {
           "source": "經濟日報",
-          "title": "川普：俄羅斯將出席G20峰會　普丁是否前來尚不清楚",
-          "url": "https://money.udn.com/money/story/5599/9916896"
+          "title": "影／黃仁勳驚喜現身 GTC 大會引發歡呼 拿辭職風波自嘲：兩周沒來輝達",
+          "url": "https://money.udn.com/money/story/5599/9916958"
+        },
+        {
+          "source": "自由時報",
+          "title": "黃仁勳驚喜現身GTC大會！自嘲「只離開輝達2週」 600人熱烈歡呼",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5661345"
         }
       ]
     }
@@ -278,27 +272,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "北方之星表示尚未對最新金礦競標形成看法",
-      "summary": [
-        "Bloomberg Markets：北方之星表示尚未對最新金礦競標形成看法",
-        "Investing.com：Northern Star修改表示尚未對Gold Fields後的256億美元報價有任何看法"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "北方之星表示尚未對最新金礦競標形成看法",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-says-hasn-t-formed-view-on-latest-gold-fields-bid"
-        },
-        {
-          "source": "Investing.com",
-          "title": "Northern Star修改表示尚未對Gold Fields後的256億美元報價有任何看法",
-          "url": "https://www.investing.com/news/stock-market-news/northern-star-says-no-view-yet-on-gold-fields-revised-256-billion-offer-5063056"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "營收預測弱於預期 Salesforce 股價下跌",
       "summary": [
         "Investing.com：營收預測弱於預期 Salesforce 股價下跌",
@@ -319,7 +292,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "金正恩離京移步天津參觀後啟程回國",
       "summary": [
         "韓聯社：金正恩離京移步天津參觀後啟程回國",
@@ -340,7 +313,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "隨著汽車製造商在韓國開設新的電動車工廠，現代汽車股價上漲",
       "summary": [
         "Investing.com：隨著汽車製造商在韓國開設新的電動車工廠，現代汽車股價上漲",
@@ -357,6 +330,27 @@
           "source": "Nikkei Asia",
           "title": "現代汽車在銷售放緩的情況下在韓國開設新的電動車工廠",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQzY5ZFBBQ0lkQjlwZnBWZFdnQzRnOWhncWs2S1AxdWVGcVZoQjBzQWhoeWQxNnBfakl3cFkyRXlNOWRPODNRaHh0WmtjdUQyRllSNlZMN2ZscHNpdkFDaHZDZXdLN2QxcF8yc2E0RVR6dTNFNmNteVpwTU5zRzlYU1ZwWXExd2F0UlU2ZnpxNUNhdmZuNnMySUdfSEt5VG0yaWdvdzRlSW5UdVpSbVlnaXdvOGJJUzdpVkh3R2xCcWV1dU9vMDF4ODZudzdTNkRJ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "科技公司和美國警告緊急加密威脅",
+      "summary": [
+        "Financial Times：科技公司和美國警告緊急加密威脅",
+        "CNBC：「不要忽視這一點」：在美國國家安全域性發出網路安全警告後，科技巨頭敦促採用後量子加密"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "科技公司和美國警告緊急加密威脅",
+          "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1"
+        },
+        {
+          "source": "CNBC",
+          "title": "「不要忽視這一點」：在美國國家安全域性發出網路安全警告後，科技巨頭敦促採用後量子加密",
+          "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
         }
       ]
     },
