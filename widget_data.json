@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 04:57",
+  "updated_at": "2026-12-04 05:27",
   "taiwan": [
     {
       "rank": 1,
@@ -253,9 +253,9 @@
     },
     {
       "rank": 2,
-      "title": "Anthropic、OpenAI等推動加密緊急升級至進階",
+      "title": "Anthropic、OpenAI等推動緊急升級至進階加密",
       "summary": [
-        "The Verge：Anthropic、OpenAI等推動加密緊急升級至進階",
+        "The Verge：Anthropic、OpenAI等推動緊急升級至進階加密",
         "The Guardian：「不再是演習」：OpenAI、Anthropic 和微軟呼籲緊急轉向高階加密",
         "Financial Times：OpenAI 和 Anthropic 揭露引發美國加密警告"
       ],
@@ -263,7 +263,7 @@
       "links": [
         {
           "source": "The Verge",
-          "title": "Anthropic、OpenAI等推動加密緊急升級至進階",
+          "title": "Anthropic、OpenAI等推動緊急升級至進階加密",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
         },
         {
@@ -280,48 +280,6 @@
     },
     {
       "rank": 3,
-      "title": "Ezra Klein 談人工智慧、基礎設施和豐富性",
-      "summary": [
-        "Bloomberg Markets：Ezra Klein 談人工智慧、基礎設施和豐富性",
-        "Bloomberg Tech：奇怪的事情：Ezra Klein 談黃仁勳的人工智慧自我監管願景"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "Ezra Klein 談人工智慧、基礎設施和豐富性",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ezra-klein-on-ai-infrastructure-and-abundance"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "奇怪的事情：Ezra Klein 談黃仁勳的人工智慧自我監管願景",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-03/ezra-klein-on-jensen-huang-s-vision-for-ai-regulation-video"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "福特在德國結束近一個世紀的汽車生產",
-      "summary": [
-        "The Guardian：福特在德國結束近一個世紀的汽車生產",
-        "Investing.com：福特在德國結束近一個世紀的汽車生產"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "福特在德國結束近一個世紀的汽車生產",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUdvWmlFdmJIYVN6YThpRUVaWFZlUnRBLUZQYVZQTVlGM3pIU3ROREEyM0duT21Kaks0WVBKTEZyR1Ywb0dkeTBmTngtTzVFaU94dk1KSXlOWXR2aWUyWS04TDRTbWM2N2E0YzdpSEZGNXU2bWFGbXRIc3Z5RWV0aTFsNG9vTDU4cmhfQTBBN25mVTBOSGtlZDlabHQ2UlE?oc=5"
-        },
-        {
-          "source": "Investing.com",
-          "title": "福特在德國結束近一個世紀的汽車生產",
-          "url": "https://www.investing.com/news/stock-market-news/ford-to-end-car-production-in-germany-after-nearly-a-century-5061935"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "俄羅斯襲擊購物中心，致命攻擊浪潮在基輔造成混亂",
       "summary": [
         "BBC World：俄羅斯襲擊購物中心，致命攻擊浪潮在基輔造成混亂",
@@ -342,7 +300,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "「不要忽視這一點」：在美國國家安全域性發出網路安全警告後，科技巨頭敦促採用後量子加密",
       "summary": [
         "CNBC：「不要忽視這一點」：在美國國家安全域性發出網路安全警告後，科技巨頭敦促採用後量子加密",
@@ -363,7 +321,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "亞馬遜從貝佐斯的藍色起源公司購買了 120 枚火箭發射器",
       "summary": [
         "Bloomberg Tech：亞馬遜從貝佐斯的藍色起源公司購買了 120 枚火箭發射器",
@@ -384,7 +342,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "德國大使館和英國特使官邸遭到攻擊後，俄羅斯敦促外國外交官離開基輔",
       "summary": [
         "CNBC：德國大使館和英國特使官邸遭到攻擊後，俄羅斯敦促外國外交官離開基輔",
@@ -405,7 +363,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
       "summary": [
         "CNBC：英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
@@ -426,7 +384,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "英偉達在國會作證的要點",
       "summary": [
         "Investing.com：英偉達在國會作證的要點",
@@ -443,6 +401,48 @@
           "source": "Washington Post",
           "title": "分析|黃仁勳向國會公開作證的早期收穫",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1pVSGYxc0hDSi1PWnc5bUZtYWtKM0RQUDJmMGN6Q2UxWnVlQ2llZTdULU5XYzVtbEtPejlJMTJHbG55dlAxdUQ2OFdmbEJWckFQN2JVbTk0Sm9yRG5wakZwd0pzckw4anN3VWpjNEQycWkzUXpOczJBeFpacXVUcDlpcklJR1dSdWJSYmYzTzdpOFBjY2xkbjNZX3hVTndrM016V3gtSC1kVkFVZVBWUGd3?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "ICE 拘留俄羅斯國家記者",
+      "summary": [
+        "Financial Times：ICE 拘留俄羅斯國家記者",
+        "The Guardian：俄羅斯大使館要求釋放據稱被 ICE 拘留的記者"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "ICE 拘留俄羅斯國家記者",
+          "url": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1"
+        },
+        {
+          "source": "The Guardian",
+          "title": "俄羅斯大使館要求釋放據稱被 ICE 拘留的記者",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZXVsMktVdGZOMkI0RW5jS2YwejlvbkNLSXNxdzA2U0llN19NQTBjOHFRWDBsWGlxZmtmQ09NdFRKbGVzWUFlWXloWDZGcTYtNU5HUG94emdVd0huTUR4V3RPd05BQXNraHBLdmUtVmZEWVlGbEVlVW41c2h4eGN0U1FiTUVOa2Fxc29sd3BZUm5GOC1hYXNV?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Andreessen Horowitz 領投人工智慧整合新創公司 Pangram 5,000 萬美元融資",
+      "summary": [
+        "Bloomberg Tech：Andreessen Horowitz 領投人工智慧整合新創公司 Pangram 5,000 萬美元融資",
+        "Investing.com：Andreessen Horowitz 為人工智慧整合新創公司 Pangram 領投 5,000 萬美元 A 輪融資"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Andreessen Horowitz 領投人工智慧整合新創公司 Pangram 5,000 萬美元融資",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Andreessen Horowitz 為人工智慧整合新創公司 Pangram 領投 5,000 萬美元 A 輪融資",
+          "url": "https://www.investing.com/news/stock-market-news/andreessen-horowitz-leads-50m-series-a-for-ai-detection-startup-pangram--bloomberg-93CH-5064835"
         }
       ]
     }
