@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 08:28",
+  "updated_at": "2026-12-03 08:57",
   "taiwan": [
     {
       "rank": 1,
@@ -143,27 +143,6 @@
     },
     {
       "rank": 6,
-      "title": "遭駭客點名「取得55GB資料」勒索4.9億　鴻海緊急回應",
-      "summary": [
-        "ETtoday：遭駭客點名「取得55GB資料」勒索4.9億　鴻海緊急回應",
-        "風傳媒：鴻海被勒索近5億！駭客網攻聲稱取得「55 GB敏感資料」 公司重訊公開現況 | 張大任 | 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "遭駭客點名「取得55GB資料」勒索4.9億　鴻海緊急回應",
-          "url": "https://finance.ettoday.net/news/3282428"
-        },
-        {
-          "source": "風傳媒",
-          "title": "鴻海被勒索近5億！駭客網攻聲稱取得「55 GB敏感資料」 公司重訊公開現況 | 張大任 | 新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGUTJMOURnZDNyQ2NBdWJpRFZTVnpyQnpFREZxamZJZ18taTF4aTV1MHZJdEVIdTYybXozRERFU2xqWGZWZkJtTGRIT2ZCZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "開啟茶香新篇  TWG Tea臺北101旗艦茶沙龍暨精品門市煥新登場",
       "summary": [
         "自由時報：開啟茶香新篇  TWG Tea臺北101旗艦茶沙龍暨精品門市煥新登場",
@@ -180,6 +159,27 @@
           "source": "ETtoday",
           "title": "黃國昌任新北副市長？　李四川：用人不分顏色",
           "url": "https://www.ettoday.net/news/20261203/3282495.htm"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "美國務卿：若輝達晶片流入中國　須追究責任",
+      "summary": [
+        "經濟日報：美國務卿：若輝達晶片流入中國　須追究責任",
+        "科技新報：美國務卿：若輝達晶片流入中國，須追究責任"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美國務卿：若輝達晶片流入中國　須追究責任",
+          "url": "https://money.udn.com/money/story/5599/9916491"
+        },
+        {
+          "source": "科技新報",
+          "title": "美國務卿：若輝達晶片流入中國，須追究責任",
+          "url": "https://technews.tw/2026/12/03/rubio-vows-accountability-if-china-received-nvidia-chips/"
         }
       ]
     },
@@ -412,48 +412,6 @@
     },
     {
       "rank": 7,
-      "title": "黃的證詞後股市下跌；華倫巴菲特去世，享年 96 歲",
-      "summary": [
-        "Bloomberg Markets：黃的證詞後股市下跌；華倫巴菲特去世，享年 96 歲",
-        "Yahoo Finance：華倫巴菲特去世，享年 96 歲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "黃的證詞後股市下跌；華倫巴菲特去世，享年 96 歲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-brief-12-02-2026-video"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "華倫巴菲特去世，享年 96 歲",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdHZmRzJlVlBmU0VDc2ZTM1J1YUNuWkwyNEtvbnUxbzJ0aDBwSnE0M1VybHoxcjN4bEhsNXRJSFpOQzhZTTMzMEVXNlN4MWxGaEJXSWhrTk9ad3lIR21TOXVLTWVTN0dDQ2FRczNaLXZDSGk5RWZVd01FWkFfUE9UUUZEelVXRDI5Y3BuNEV2UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Apple 贏得英國最高法院推翻 5.02 億美元專利費的訴訟",
-      "summary": [
-        "Bloomberg Tech：Apple 贏得英國最高法院推翻 5.02 億美元專利費的訴訟",
-        "Financial Times：英國最高法院推翻蘋果 5 億美元專利法案"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Apple 贏得英國最高法院推翻 5.02 億美元專利費的訴訟",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/apple-wins-uk-top-court-case-overturning-502-million-patent-fee"
-        },
-        {
-          "source": "Financial Times",
-          "title": "英國最高法院推翻蘋果 5 億美元專利法案",
-          "url": "https://www.ft.com/content/fbff9c7c-4346-4e30-9110-50c6d13b8534?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "議員指黃仁勳現承認部分英偉達晶片被轉運至中國 堅稱不認識康偉",
       "summary": [
         "法廣RFI：議員指黃仁勳現承認部分英偉達晶片被轉運至中國 堅稱不認識康偉",
@@ -474,7 +432,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "Revolut 支持者 Balderton 尋求資金募集 15 億美元",
       "summary": [
         "Bloomberg Tech：Revolut 支持者 Balderton 尋求資金募集 15 億美元",
@@ -491,6 +449,48 @@
           "source": "Investing.com",
           "title": "Balderton 尋求透過兩隻新的創投基金籌集 15 億美元",
           "url": "https://www.investing.com/news/stock-market-news/balderton-seeks-to-raise-15-billion-across-two-new-vc-funds--bloomberg-93CH-5061696"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Spotify Wrapped 2026 推出 Audio Twins、藝術家交易卡和時間機器",
+      "summary": [
+        "TechCrunch：Spotify Wrapped 2026 推出 Audio Twins、藝術家交易卡和時間機器",
+        "The Verge：Spotify Wrapped 2026 為您提供最愛的藝術家"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "Spotify Wrapped 2026 推出 Audio Twins、藝術家交易卡和時間機器",
+          "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Spotify Wrapped 2026 為您提供最愛的藝術家",
+          "url": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Vistra、Diamondback 計畫斥資 23 億美元在德州西部建造資料中心",
+      "summary": [
+        "Bloomberg Tech：Vistra、Diamondback 計畫斥資 23 億美元在德州西部建造資料中心",
+        "Investing.com：Vistra 和 Diamondback 與 KKR 部門合作建造價值 23 億美元的德州資料中心"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Vistra、Diamondback 計畫斥資 23 億美元在德州西部建造資料中心",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/vistra-diamondback-plan-2-3-billion-data-center-in-west-texas"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Vistra 和 Diamondback 與 KKR 部門合作建造價值 23 億美元的德州資料中心",
+          "url": "https://www.investing.com/news/stock-market-news/vistra-and-diamondback-partner-with-kkr-unit-on-23-billion-texas-data-center-5062079"
         }
       ]
     }
