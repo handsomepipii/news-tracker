@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 21:58",
+  "updated_at": "2026-12-03 22:27",
   "taiwan": [
     {
       "rank": 1,
@@ -338,6 +338,27 @@
     },
     {
       "rank": 6,
+      "title": "德國大使館和英國特使官邸遭到攻擊後，俄羅斯敦促外國外交官離開基輔",
+      "summary": [
+        "CNBC：德國大使館和英國特使官邸遭到攻擊後，俄羅斯敦促外國外交官離開基輔",
+        "德國之聲：德駐基輔使館受損 德國外交部召見俄羅斯大使"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "德國大使館和英國特使官邸遭到攻擊後，俄羅斯敦促外國外交官離開基輔",
+          "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+        },
+        {
+          "source": "德國之聲",
+          "title": "德駐基輔使館受損 德國外交部召見俄羅斯大使",
+          "url": "https://www.dw.com/zh/德驻基辅使馆受损-德国外交部召见俄罗斯大使/a-80132061?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "Anthropic、OpenAI等推動緊急升級至進階加密",
       "summary": [
         "The Verge：Anthropic、OpenAI等推動緊急升級至進階加密",
@@ -358,7 +379,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
       "summary": [
         "CNBC：英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
@@ -379,7 +400,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "利斯納德民調刺激法國債券上漲引發懷疑",
       "summary": [
         "Bloomberg Markets：利斯納德民調刺激法國債券上漲引發懷疑",
@@ -400,7 +421,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "為什麼MONY股票今天飆升？",
       "summary": [
         "Investing.com：為什麼MONY股票今天飆升？"
@@ -411,21 +432,6 @@
           "source": "Investing.com",
           "title": "為什麼MONY股票今天飆升？",
           "url": "https://www.investing.com/news/stock-market-news/why-is-mony-stock-surging-today-93CH-5063605"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "為什麼迅銷公司的股價今天會下跌？",
-      "summary": [
-        "Investing.com：為什麼迅銷公司的股價今天會下跌？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼迅銷公司的股價今天會下跌？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-fast-retailing-stock-sliding-today-93CH-5063263"
         }
       ]
     }
