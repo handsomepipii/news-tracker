@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 05:27",
+  "updated_at": "2026-12-04 05:58",
   "taiwan": [
     {
       "rank": 1,
@@ -280,27 +280,6 @@
     },
     {
       "rank": 3,
-      "title": "俄羅斯襲擊購物中心，致命攻擊浪潮在基輔造成混亂",
-      "summary": [
-        "BBC World：俄羅斯襲擊購物中心，致命攻擊浪潮在基輔造成混亂",
-        "Financial Times：俄羅斯襲擊基輔購物中心"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "俄羅斯襲擊購物中心，致命攻擊浪潮在基輔造成混亂",
-          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Financial Times",
-          "title": "俄羅斯襲擊基輔購物中心",
-          "url": "https://www.ft.com/content/61b954f1-fa46-4799-b941-664284e127de"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "「不要忽視這一點」：在美國國家安全域性發出網路安全警告後，科技巨頭敦促採用後量子加密",
       "summary": [
         "CNBC：「不要忽視這一點」：在美國國家安全域性發出網路安全警告後，科技巨頭敦促採用後量子加密",
@@ -321,7 +300,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "亞馬遜從貝佐斯的藍色起源公司購買了 120 枚火箭發射器",
       "summary": [
         "Bloomberg Tech：亞馬遜從貝佐斯的藍色起源公司購買了 120 枚火箭發射器",
@@ -342,7 +321,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "德國大使館和英國特使官邸遭到攻擊後，俄羅斯敦促外國外交官離開基輔",
       "summary": [
         "CNBC：德國大使館和英國特使官邸遭到攻擊後，俄羅斯敦促外國外交官離開基輔",
@@ -363,7 +342,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
       "summary": [
         "CNBC：英偉達的晶片幫助訓練了中國衛星的人工智慧。然後伊朗用它來攻擊美國",
@@ -384,7 +363,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "英偉達在國會作證的要點",
       "summary": [
         "Investing.com：英偉達在國會作證的要點",
@@ -405,7 +384,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "ICE 拘留俄羅斯國家記者",
       "summary": [
         "Financial Times：ICE 拘留俄羅斯國家記者",
@@ -426,7 +405,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Andreessen Horowitz 領投人工智慧整合新創公司 Pangram 5,000 萬美元融資",
       "summary": [
         "Bloomberg Tech：Andreessen Horowitz 領投人工智慧整合新創公司 Pangram 5,000 萬美元融資",
@@ -443,6 +422,27 @@
           "source": "Investing.com",
           "title": "Andreessen Horowitz 為人工智慧整合新創公司 Pangram 領投 5,000 萬美元 A 輪融資",
           "url": "https://www.investing.com/news/stock-market-news/andreessen-horowitz-leads-50m-series-a-for-ai-detection-startup-pangram--bloomberg-93CH-5064835"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "利斯納德民調刺激法國債券上漲引發懷疑",
+      "summary": [
+        "Bloomberg Markets：利斯納德民調刺激法國債券上漲引發懷疑",
+        "Financial Times：法國政府債券因利斯納德民調激增而上漲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "利斯納德民調刺激法國債券上漲引發懷疑",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/french-bond-rally-spurred-by-lisnard-polls-draws-skepticism"
+        },
+        {
+          "source": "Financial Times",
+          "title": "法國政府債券因利斯納德民調激增而上漲",
+          "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1"
         }
       ]
     }
