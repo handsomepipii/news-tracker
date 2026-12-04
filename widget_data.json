@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 20:26",
+  "updated_at": "2026-12-04 20:56",
   "taiwan": [
     {
       "rank": 1,
@@ -164,27 +164,6 @@
     },
     {
       "rank": 7,
-      "title": "川普簽署法案加速能源基建審批　再生能源可望受惠",
-      "summary": [
-        "經濟日報：川普簽署法案加速能源基建審批　再生能源可望受惠",
-        "科技新報：川普簽署法案加速能源基建審批，再生能源可望受惠"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "川普簽署法案加速能源基建審批　再生能源可望受惠",
-          "url": "https://money.udn.com/money/story/5599/9919410"
-        },
-        {
-          "source": "科技新報",
-          "title": "川普簽署法案加速能源基建審批，再生能源可望受惠",
-          "url": "https://technews.tw/2026/12/04/trump-signs-energy-infrastructure-permitting-bill-renewables-benefit/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "腦溢血昏迷！孫淑媚爆姐姐開刀搶命 深夜更新病況",
       "summary": [
         "自由時報：腦溢血昏迷！孫淑媚爆姐姐開刀搶命 深夜更新病況",
@@ -205,7 +184,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "傳輝達晶片助訓練中國衛星 AI 用於鎖定美軍目標，黃仁勳稱將調查",
       "summary": [
         "科技新報：傳輝達晶片助訓練中國衛星 AI 用於鎖定美軍目標，黃仁勳稱將調查",
@@ -226,7 +205,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "23歲酒店妹留宿恩公   被男友狂揍1小時撐11天慘死",
       "summary": [
         "自由時報：23歲酒店妹留宿恩公   被男友狂揍1小時撐11天慘死",
@@ -245,11 +224,64 @@
           "url": "https://www.ettoday.net/news/20261204/3283382.htm"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "假買家、無標紙箱、繞道星馬日印！美臺聯手追查輝達 AI 晶片暗渡中國黑幕",
+      "summary": [
+        "科技新報：假買家、無標紙箱、繞道星馬日印！美臺聯手追查輝達 AI 晶片暗渡中國黑幕",
+        "財訊：假買家、無標紙箱、繞道星馬日印！美臺聯手追查輝達AI晶片暗渡中國黑幕"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "假買家、無標紙箱、繞道星馬日印！美臺聯手追查輝達 AI 晶片暗渡中國黑幕",
+          "url": "https://technews.tw/2026/12/04/us-taiwan-ai-chip-smuggling/"
+        },
+        {
+          "source": "財訊",
+          "title": "假買家、無標紙箱、繞道星馬日印！美臺聯手追查輝達AI晶片暗渡中國黑幕",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fa0IxLXpRUEhMOWV1RmsxVFhlNkV5bEJybG5PelFfdUxpQ3NyVnY4bHhxTFEteW95SnIyQmhlam53SFlUNUJzYVNVTHJfZ2tSTTE3c2NmOVo5aVU5N1h6ODRPbUpPVlUzTDIyMkJPbTJFamlpR0lhUV9nQQ?oc=5"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
+      "title": "美國情報機構擔心加密安全，比特幣暴跌",
+      "summary": [
+        "NHK新聞：美國情報機構擔心加密安全，比特幣暴跌",
+        "Financial Times：加密貨幣高層認為比特幣在加密威脅中存在「生存」風險",
+        "Bloomberg Markets：面對生存威脅，加密貨幣正在崩潰"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "美國情報機構擔心加密安全，比特幣暴跌",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261204de86065"
+        },
+        {
+          "source": "Financial Times",
+          "title": "加密貨幣高層認為比特幣在加密威脅中存在「生存」風險",
+          "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "面對生存威脅，加密貨幣正在崩潰",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/crypto-is-melting-down-in-the-face-of-an-existential-threat"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "人工智慧加密威脅引發加密貨幣潰敗",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-encryption-threats-spark-crypto-rout-video"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "俄羅斯核中心發生嚴重事故五人死亡",
       "summary": [
         "BBC World：俄羅斯核中心發生嚴重事故五人死亡",
@@ -277,33 +309,6 @@
           "source": "Financial Times",
           "title": "俄羅斯秘密核武中心發生“嚴重事件”，五人死亡",
           "url": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "美國情報機構擔心加密安全，比特幣暴跌",
-      "summary": [
-        "NHK新聞：美國情報機構擔心加密安全，比特幣暴跌",
-        "Financial Times：加密貨幣高層認為比特幣在加密威脅中存在「生存」風險",
-        "Bloomberg Markets：面對生存威脅，加密貨幣正在崩潰"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "美國情報機構擔心加密安全，比特幣暴跌",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261204de86065"
-        },
-        {
-          "source": "Financial Times",
-          "title": "加密貨幣高層認為比特幣在加密威脅中存在「生存」風險",
-          "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "面對生存威脅，加密貨幣正在崩潰",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/crypto-is-melting-down-in-the-face-of-an-existential-threat"
         }
       ]
     },
@@ -336,6 +341,27 @@
     },
     {
       "rank": 4,
+      "title": "OpenAI 收入短缺重燃人工智慧支出擔憂，亞洲股市下滑",
+      "summary": [
+        "Investing.com：OpenAI 收入短缺重燃人工智慧支出擔憂，亞洲股市下滑",
+        "Bloomberg Tech：OpenAI 收入放緩​​報告引發全球人工智慧衰退"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "OpenAI 收入短缺重燃人工智慧支出擔憂，亞洲股市下滑",
+          "url": "https://www.investing.com/news/stock-market-news/asian-stocks-slide-as-openai-revenue-shortfall-rekindles-ai-spending-fears-5066099"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "OpenAI 收入放緩​​報告引發全球人工智慧衰退",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/openai-revenue-slowdown-report-sparks-global-ai-slump-video"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
       "summary": [
         "BBC中文：黃仁勳在聽證會承認「晶片被走私到中國」",
@@ -356,7 +382,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "致命車禍後紐約市將禁止快速電動腳踏車",
       "summary": [
         "BBC World：致命車禍後紐約市將禁止快速電動腳踏車",
@@ -377,7 +403,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "法院裁定澳洲雜貨巨頭 Woolworths 透過虛假折扣誤導顧客",
       "summary": [
         "BBC World：法院裁定澳洲雜貨巨頭 Woolworths 透過虛假折扣誤導顧客",
@@ -398,7 +424,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "英偉達執行長黃仁勳在參議院作證的六個關鍵時刻",
       "summary": [
         "Financial Times：英偉達執行長黃仁勳在參議院作證的六個關鍵時刻",
@@ -419,7 +445,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "中國提新規 擬限制人類與機器人建立情感關係",
       "summary": [
         "BBC中文：中國提新規 擬限制人類與機器人建立情感關係",
@@ -440,7 +466,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "由於人工智慧相關加密擔憂刺激升級推動，亞洲網路安全股票上漲",
       "summary": [
         "Investing.com：由於人工智慧相關加密擔憂刺激升級推動，亞洲網路安全股票上漲",
@@ -457,27 +483,6 @@
           "source": "Nikkei Asia",
           "title": "人工智慧威脅引發亞洲網路安全股上漲",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0hxYm5WNmNBaENqVU5RaEhHTWsxZ3l5cTNzcjN6U3VmV3hHQVczVmJNY3M2LUxyYjdNbXpXUGJjRmVtcWVJRVQ4ekRkeFZCOTY2R2pwVlFjcXY0eU5SbG9JWFN3TmM2blV1S1lZd0JkR2NLNXBvMXp5a2cwOHRXSXoyMDNMTV9weEFiVEtKRkk1OGFVS3BNdEc1WQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "OpenAI 報告引發人工智慧擔憂後軟銀集團股價下跌",
-      "summary": [
-        "Bloomberg Markets：OpenAI 報告引發人工智慧擔憂後軟銀集團股價下跌",
-        "Investing.com：OpenAI 營收未達內部目標導致全球 AI 晶片股下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "OpenAI 報告引發人工智慧擔憂後軟銀集團股價下跌",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry"
-        },
-        {
-          "source": "Investing.com",
-          "title": "OpenAI 營收未達內部目標導致全球 AI 晶片股下跌",
-          "url": "https://www.investing.com/news/stock-market-news/global-ai-chip-stocks-fall-on-report-openai-revenue-missed-internal-target-5066719"
         }
       ]
     }
