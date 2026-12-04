@@ -1,67 +1,8 @@
 {
-  "updated_at": "2026-12-04 14:56",
+  "updated_at": "2026-12-04 15:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "AI威脅加密技術安全！比特幣重挫14％ 加密貨幣市值跌破2兆美元",
-      "summary": [
-        "自由時報：AI威脅加密技術安全！比特幣重挫14％ 加密貨幣市值跌破2兆美元",
-        "科技新報：AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
-        "商業周刊：AI突破威脅現行密碼技術，後量子加密成本恐超Y2K－MoneyDJ 理財網｜商周"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "AI威脅加密技術安全！比特幣重挫14％ 加密貨幣市值跌破2兆美元",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5662535"
-        },
-        {
-          "source": "科技新報",
-          "title": "AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
-          "url": "https://infosecu.technews.tw/2026/12/04/upgrading-encryption-is-y2k-without-a-deadline/"
-        },
-        {
-          "source": "商業周刊",
-          "title": "AI突破威脅現行密碼技術，後量子加密成本恐超Y2K－MoneyDJ 理財網｜商周",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FeU5YbzlXQ0RxWDgtWkxzbXRwUEJTLXZhZF9kVG1kbUh0Q1F2TGlQaFcxLUw0UEFYaXowdUdLZWRfTUlKWi12YzA5dmZFeGVQb0oyVkJtS3pRdmdBcFN1S3V2VlVOUQ?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "加密幣市值跌破2兆美元 比特幣急補防線 升級共識恐趕不上 AI 威脅",
-          "url": "https://money.udn.com/money/story/122381/9920311"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "黃仁勳赴參院公開作證　川普發文暗示正在收看",
-      "summary": [
-        "自由時報：黃仁勳赴參院公開作證　川普發文暗示正在收看",
-        "經濟日報：黃仁勳赴參院公開作證　川普發文暗示正在收看",
-        "科技新報：黃仁勳聽證會重點整理，川普致電內幕、晶片走私疑雲一次看"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黃仁勳赴參院公開作證　川普發文暗示正在收看",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662465"
-        },
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳赴參院公開作證　川普發文暗示正在收看",
-          "url": "https://money.udn.com/money/story/5599/9919240"
-        },
-        {
-          "source": "科技新報",
-          "title": "黃仁勳聽證會重點整理，川普致電內幕、晶片走私疑雲一次看",
-          "url": "https://technews.tw/2026/12/04/jensen-huang-hearing-trump-call-chip-smuggling/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "參院聽證會兩黨圍剿黃仁勳　晶片流向與婚外情受矚目",
       "summary": [
         "自由時報：參院聽證會兩黨圍剿黃仁勳　晶片流向與婚外情受矚目",
@@ -88,7 +29,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "川普將首訪臺積電鳳凰城廠　黃仁勳是否同臺受矚",
       "summary": [
         "自由時報：川普將首訪臺積電鳳凰城廠　黃仁勳是否同臺受矚",
@@ -115,7 +56,34 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
+      "title": "傳輝達晶片助訓練中國衛星AI用於鎖定美軍目標　黃仁勳稱將調查",
+      "summary": [
+        "經濟日報：傳輝達晶片助訓練中國衛星AI用於鎖定美軍目標　黃仁勳稱將調查",
+        "科技新報：傳輝達晶片助訓練中國衛星 AI 用於鎖定美軍目標，黃仁勳稱將調查",
+        "工商時報：黃仁勳難題再＋1... 輝達晶片涉助訓練中國衛星AI、伊朗用於鎖定美軍基地- 國際"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "傳輝達晶片助訓練中國衛星AI用於鎖定美軍目標　黃仁勳稱將調查",
+          "url": "https://money.udn.com/money/story/5599/9919348"
+        },
+        {
+          "source": "科技新報",
+          "title": "傳輝達晶片助訓練中國衛星 AI 用於鎖定美軍目標，黃仁勳稱將調查",
+          "url": "https://technews.tw/2026/12/04/nvidias-chips-helped-train-a-chinese-satellites-ai-then-iran-used-it-to-attack-the-u-s/"
+        },
+        {
+          "source": "工商時報",
+          "title": "黃仁勳難題再＋1... 輝達晶片涉助訓練中國衛星AI、伊朗用於鎖定美軍基地- 國際",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5amN0VW95b1dMX0w5NS1LSkVyQl8ySmVKVmRHVmRKVlFoVlN0ODdpOVZ6ZGo1NG5tZUJNUnJqRi1xUWNFMndUd2hVWnNxaVBRck50SFo5ZW5jMm82WV9F?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "快訊／不來臺灣！小園海鬥「喪屍菸彈」風波後　傳加盟羅德",
       "summary": [
         "ETtoday：快訊／不來臺灣！小園海鬥「喪屍菸彈」風波後　傳加盟羅德",
@@ -136,7 +104,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
       "summary": [
         "自由時報：黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
@@ -157,23 +125,44 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "美日財長視訊共商日圓前景　市場預期將有聯合行動",
+      "rank": 6,
+      "title": "今高溫飆破30度！ 下週鋒面、東北季風接力報到",
       "summary": [
-        "自由時報：美日財長視訊共商日圓前景　市場預期將有聯合行動",
-        "經濟日報：美日財長視訊共商日圓前景　市場預期將有聯合行動"
+        "自由時報：今高溫飆破30度！ 下週鋒面、東北季風接力報到",
+        "TVBS新聞：天氣/週末更熱! 高溫上看33度 下週二鋒面接近週三影響 北東降雨機會增加轉濕涼｜TVBS新聞 @TVBSNEWS01"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "美日財長視訊共商日圓前景　市場預期將有聯合行動",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662469"
+          "title": "今高溫飆破30度！ 下週鋒面、東北季風接力報到",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5662482"
         },
         {
-          "source": "經濟日報",
-          "title": "美日財長視訊共商日圓前景　市場預期將有聯合行動",
-          "url": "https://money.udn.com/money/story/5599/9919244"
+          "source": "TVBS新聞",
+          "title": "天氣/週末更熱! 高溫上看33度 下週二鋒面接近週三影響 北東降雨機會增加轉濕涼｜TVBS新聞 @TVBSNEWS01",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02N0hsaThsV1M3MDZxbjBOLXJGVi1YTWh1SkpkZGJudXpwc2U2czVJdUEzRHo2anptemh4U2d5clo2NkhGLW0zRVBIanMzMHdxaVRZNHFn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
+      "summary": [
+        "科技新報：AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
+        "商業周刊：AI突破威脅現行密碼技術，後量子加密成本恐超Y2K－MoneyDJ 理財網｜商周"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
+          "url": "https://infosecu.technews.tw/2026/12/04/upgrading-encryption-is-y2k-without-a-deadline/"
+        },
+        {
+          "source": "商業周刊",
+          "title": "AI突破威脅現行密碼技術，後量子加密成本恐超Y2K－MoneyDJ 理財網｜商周",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FeU5YbzlXQ0RxWDgtWkxzbXRwUEJTLXZhZF9kVG1kbUh0Q1F2TGlQaFcxLUw0UEFYaXowdUdLZWRfTUlKWi12YzA5dmZFeGVQb0oyVkJtS3pRdmdBcFN1S3V2VlVOUQ?oc=5"
         }
       ]
     },
@@ -244,33 +233,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "如何理解美國國家安全域性和大型科技公司的人工智慧加密警告",
-      "summary": [
-        "Wired：如何理解美國國家安全域性和大型科技公司的人工智慧加密警告",
-        "Financial Times：OpenAI 和 Anthropic 揭露引發美國加密警告",
-        "Investing.com：美國國家安全域性警告背後的人工智慧加密發現的更多細節浮出水面"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Wired",
-          "title": "如何理解美國國家安全域性和大型科技公司的人工智慧加密警告",
-          "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/"
-        },
-        {
-          "source": "Financial Times",
-          "title": "OpenAI 和 Anthropic 揭露引發美國加密警告",
-          "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美國國家安全域性警告背後的人工智慧加密發現的更多細節浮出水面",
-          "url": "https://www.investing.com/news/stock-market-news/more-details-emerge-on-ai-encryption-discoveries-behind-nsa-warning-5065338"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "人工智慧正在威脅吞噬加密貨幣貿易",
       "summary": [
         "WSJ Markets：人工智慧正在威脅吞噬加密貨幣貿易",
@@ -291,49 +253,28 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "敘利亞稱，胡塞武裝聲稱發動攻擊，海軍司令在沙烏地阿拉伯演習中喪生",
+      "rank": 2,
+      "title": "OpenAI 和 Anthropic 揭露引發美國加密警告",
       "summary": [
-        "BBC World：敘利亞稱，胡塞武裝聲稱發動攻擊，海軍司令在沙烏地阿拉伯演習中喪生",
-        "Financial Times：敘利亞海軍司令和軍官在沙烏地阿拉伯遇害"
+        "Financial Times：OpenAI 和 Anthropic 揭露引發美國加密警告",
+        "Investing.com：美國國家安全域性警告背後的人工智慧加密發現的更多細節浮出水面"
       ],
       "media_count": 2,
       "links": [
-        {
-          "source": "BBC World",
-          "title": "敘利亞稱，胡塞武裝聲稱發動攻擊，海軍司令在沙烏地阿拉伯演習中喪生",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
-        },
         {
           "source": "Financial Times",
-          "title": "敘利亞海軍司令和軍官在沙烏地阿拉伯遇害",
-          "url": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "英偉達黃仁勳面臨參議院嚴厲質問：“你出賣了你的國家”",
-      "summary": [
-        "Washington Post：英偉達黃仁勳面臨參議院嚴厲質問：“你出賣了你的國家”",
-        "Bloomberg Tech：參議員加萊戈稱英偉達的黃仁勳「出賣」了他的國家"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "英偉達黃仁勳面臨參議院嚴厲質問：“你出賣了你的國家”",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDRObTNjeWZTS29Qa2luQlhQVXJkZzlNRk42R0hwYXdidmJnanp1LXB6U2VLdFhVSV9MY19kWTZUbzRIMTM0UXU0bmZhUzBvb2ZVY1hWYktSX1J5X21kaHp5cGUxeTVLSWEtU0Q3X0wtcWoxVlB6VEVqVW1SWmtfc1RKZmJlbjdFOGs2dDZQRGFnMFFBdjQ5YVNoeEw5My04TGtUZnA5SEEyVDFoMUgtVVlubjh0anFocUpvVXVxTEVXd3dZ?oc=5"
+          "title": "OpenAI 和 Anthropic 揭露引發美國加密警告",
+          "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1"
         },
         {
-          "source": "Bloomberg Tech",
-          "title": "參議員加萊戈稱英偉達的黃仁勳「出賣」了他的國家",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-03/sen-gallego-says-nvidia-s-jensen-huang-sold-out-his-country"
+          "source": "Investing.com",
+          "title": "美國國家安全域性警告背後的人工智慧加密發現的更多細節浮出水面",
+          "url": "https://www.investing.com/news/stock-market-news/more-details-emerge-on-ai-encryption-discoveries-behind-nsa-warning-5065338"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "俄羅斯記者在美國被拘留；俄羅斯提出反制措施",
       "summary": [
         "NHK新聞：俄羅斯記者在美國被拘留；俄羅斯提出反制措施",
@@ -354,7 +295,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "加密風險：為什麼人工智慧、量子運算引發安全性擔憂",
       "summary": [
         "Bloomberg Tech：加密風險：為什麼人工智慧、量子運算引發安全性擔憂",
@@ -375,7 +316,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "特斯拉和 SpaceX 尚未合併。 “我們不能保證我們會。”",
       "summary": [
         "TechCrunch：特斯拉和 SpaceX 尚未合併。 “我們不能保證我們會。”",
@@ -396,7 +337,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
+      "summary": [
+        "BBC中文：黃仁勳在聽證會承認「晶片被走私到中國」",
+        "德國之聲：黃仁勳醜聞後首公開聽證 回應晶片走私中國疑雲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
+          "url": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "德國之聲",
+          "title": "黃仁勳醜聞後首公開聽證 回應晶片走私中國疑雲",
+          "url": "https://www.dw.com/zh/黃仁勳醜聞後首公開聽證-回應晶片走私中國疑雲/a-80137713?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "致命車禍後紐約市將禁止快速電動腳踏車",
       "summary": [
         "BBC World：致命車禍後紐約市將禁止快速電動腳踏車",
@@ -417,7 +379,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "法院裁定澳洲雜貨巨頭 Woolworths 透過虛假折扣誤導顧客",
       "summary": [
         "BBC World：法院裁定澳洲雜貨巨頭 Woolworths 透過虛假折扣誤導顧客",
@@ -438,7 +400,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "中國提新規 擬限制人類與機器人建立情感關係",
       "summary": [
         "BBC中文：中國提新規 擬限制人類與機器人建立情感關係",
@@ -455,6 +417,27 @@
           "source": "The Guardian",
           "title": "中國提出機器人伴侶的“情感殺手開關”",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYm9hWm04WmpVQV93dFZ2X3ctX0NmdUJDQUtKMi1XRkJHcjd1LWptUzJFa1dULXZSZWxNYkxCOHduajJVOGpmV0FxOGJmYUstMDFFdktxWmQ0MDRzdW9NMGFpc2xrZUhoMGs1dWxEZ3hFNzVydWtIalFFNHNyR19fNE1fU2hIcmhQc2FUSlRBQnVwQkt3UzQtU25LWEJSekV1bXh0WEwwTFNEdjg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "布魯克菲爾德遭遇英國稅務調查",
+      "summary": [
+        "Financial Times：布魯克菲爾德遭遇英國稅務調查",
+        "Investing.com：布魯克菲爾德因集團內部貸款面臨英國稅務調查"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "布魯克菲爾德遭遇英國稅務調查",
+          "url": "https://www.ft.com/content/3de95597-b594-46be-91ac-170b7220d058?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Investing.com",
+          "title": "布魯克菲爾德因集團內部貸款面臨英國稅務調查",
+          "url": "https://www.investing.com/news/stock-market-news/brookfield-faces-uk-tax-probe-over-intragroup-loans-ft-93CH-5066174"
         }
       ]
     }
