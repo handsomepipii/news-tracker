@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 11:57",
+  "updated_at": "2026-12-04 12:26",
   "taiwan": [
     {
       "rank": 1,
@@ -132,27 +132,6 @@
     },
     {
       "rank": 6,
-      "title": "子瑜回臺嗑傳統早餐！眼鏡妹超甜 網化身鍵盤柯南挖出店家",
-      "summary": [
-        "中時新聞：子瑜回臺嗑傳統早餐！眼鏡妹超甜 網化身鍵盤柯南挖出店家",
-        "自由時報：子瑜想家了！回臺嗑滿桌「臺式早餐」 穿成小辣妹咬燒餅蘿蔔糕"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "子瑜回臺嗑傳統早餐！眼鏡妹超甜 網化身鍵盤柯南挖出店家",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15eG1VUTB0cVpsMld5NDdPRG1zMzJaM2FiYXlBYmt0NXB0WVdZWjA4Y1BPdkVyMWw2VUFNR2xLVEpWbGtZNGl0WU1NalRwNVJXS3ZLQ0hTRmJ5RlVPZXJPTWZwVlRFbGh4X3dYNEZB?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "子瑜想家了！回臺嗑滿桌「臺式早餐」 穿成小辣妹咬燒餅蘿蔔糕",
-          "url": "https://istyle.ltn.com.tw/article/41804"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
       "summary": [
         "自由時報：英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
@@ -173,7 +152,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "眾院情報委員會以國安為由　要求黃仁勳9日出席秘密聽證會",
       "summary": [
         "自由時報：眾院情報委員會以國安為由　要求黃仁勳9日出席秘密聽證會",
@@ -194,7 +173,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "黃仁勳：不認為Megaspeed曾將輝達晶片轉運至中國",
       "summary": [
         "自由時報：黃仁勳：不認為Megaspeed曾將輝達晶片轉運至中國",
@@ -215,7 +194,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "黃仁勳國會作證　坦言曾和黃樂及輝達高階主管發生關係",
       "summary": [
         "自由時報：黃仁勳國會作證　坦言曾和黃樂及輝達高階主管發生關係",
@@ -232,6 +211,27 @@
           "source": "經濟日報",
           "title": "黃仁勳國會作證　坦言曾和黃樂及輝達高階主管發生關係",
           "url": "https://money.udn.com/money/story/5599/9919222"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "歐股收盤近乎持平　倫敦FTSE 100指數續創新高",
+      "summary": [
+        "經濟日報：歐股收盤近乎持平　倫敦FTSE 100指數續創新高",
+        "自由時報：歐股收盤近乎持平　倫敦FTSE 100指數續創新高"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "歐股收盤近乎持平　倫敦FTSE 100指數續創新高",
+          "url": "https://money.udn.com/money/story/5599/9919237"
+        },
+        {
+          "source": "自由時報",
+          "title": "歐股收盤近乎持平　倫敦FTSE 100指數續創新高",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5662462"
         }
       ]
     }
@@ -308,27 +308,6 @@
     },
     {
       "rank": 4,
-      "title": "MiniMax 推出在中國晶片上執行的新人工智慧模型",
-      "summary": [
-        "Bloomberg Tech：MiniMax 推出在中國晶片上執行的新人工智慧模型",
-        "Investing.com：MiniMax推出專為國產晶片設計的M4 AI模型"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "MiniMax 推出在中國晶片上執行的新人工智慧模型",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips"
-        },
-        {
-          "source": "Investing.com",
-          "title": "MiniMax推出專為國產晶片設計的M4 AI模型",
-          "url": "https://www.investing.com/news/stock-market-news/minimax-unveils-m4-ai-model-engineered-for-domestic-chips-5065129"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "訊息人士告訴 CNBC，特斯拉和 SpaceX 計劃在聖誕節前宣佈合併",
       "summary": [
         "CNBC：訊息人士告訴 CNBC，特斯拉和 SpaceX 計劃在聖誕節前宣佈合併",
@@ -349,7 +328,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "解釋者-為什麼要展開保護加密免受人工智慧和量子電腦攻擊的競賽",
       "summary": [
         "Investing.com：解釋者-為什麼要展開保護加密免受人工智慧和量子電腦攻擊的競賽",
@@ -370,7 +349,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "YouTube TV 的基本套餐價格上漲後現為每月 89.99 美元",
       "summary": [
         "The Verge：YouTube TV 的基本套餐價格上漲後現為每月 89.99 美元",
@@ -391,7 +370,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "黃仁勳在國會山莊作證第二天，股市下跌",
       "summary": [
         "Bloomberg Markets：黃仁勳在國會山莊作證第二天，股市下跌",
@@ -412,7 +391,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "AI 編碼新創公司 Cognition 在新一輪融資中估值達 780 億美元",
       "summary": [
         "Bloomberg Tech：AI 編碼新創公司 Cognition 在新一輪融資中估值達 780 億美元",
@@ -429,6 +408,27 @@
           "source": "Investing.com",
           "title": "人工智慧新創公司 Cognition 在 30 億美元融資中估值達 780 億美元",
           "url": "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "敘利亞稱，胡塞武裝聲稱發動攻擊，海軍司令在沙烏地阿拉伯演習中喪生",
+      "summary": [
+        "BBC World：敘利亞稱，胡塞武裝聲稱發動攻擊，海軍司令在沙烏地阿拉伯演習中喪生",
+        "Financial Times：敘利亞海軍司令和軍官在沙烏地阿拉伯遇害"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "敘利亞稱，胡塞武裝聲稱發動攻擊，海軍司令在沙烏地阿拉伯演習中喪生",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Financial Times",
+          "title": "敘利亞海軍司令和軍官在沙烏地阿拉伯遇害",
+          "url": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1"
         }
       ]
     },
