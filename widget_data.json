@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 13:56",
+  "updated_at": "2026-12-04 14:27",
   "taiwan": [
     {
       "rank": 1,
@@ -153,27 +153,6 @@
     },
     {
       "rank": 7,
-      "title": "歐股收盤近乎持平　倫敦FTSE 100指數續創新高",
-      "summary": [
-        "經濟日報：歐股收盤近乎持平　倫敦FTSE 100指數續創新高",
-        "自由時報：歐股收盤近乎持平　倫敦FTSE 100指數續創新高"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "歐股收盤近乎持平　倫敦FTSE 100指數續創新高",
-          "url": "https://money.udn.com/money/story/5599/9919237"
-        },
-        {
-          "source": "自由時報",
-          "title": "歐股收盤近乎持平　倫敦FTSE 100指數續創新高",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5662462"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "美日財長視訊共商日圓前景　市場預期將有聯合行動",
       "summary": [
         "自由時報：美日財長視訊共商日圓前景　市場預期將有聯合行動",
@@ -194,7 +173,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "黃仁勳國會作證　稱不知川普是輝達投資人",
       "summary": [
         "自由時報：黃仁勳國會作證　稱不知川普是輝達投資人",
@@ -215,7 +194,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "美眾議員閉門詢問九小時 輝達法務長泰特證詞 與黃仁勳有多處矛盾",
       "summary": [
         "經濟日報：美眾議員閉門詢問九小時 輝達法務長泰特證詞 與黃仁勳有多處矛盾",
@@ -232,6 +211,27 @@
           "source": "公視新聞",
           "title": "輝達法務長眾院閉門作證 部分說法與黃仁勳矛盾",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pV2tla3BjR1MwTEtQbmo1M0FYT0sxYllwaTFPR1YyT0pGSnQxY3NkQ3pSOHB4WEl5cDM4b3M1dVRaLWJqS3NyMi1MVWRjbVk?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚",
+      "summary": [
+        "自由時報：美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚",
+        "經濟日報：美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662472"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚",
+          "url": "https://money.udn.com/money/story/5599/9919259"
         }
       ]
     }
@@ -287,48 +287,6 @@
     },
     {
       "rank": 3,
-      "title": "AI 編碼新創公司 Cognition 在新一輪融資中估值達 780 億美元",
-      "summary": [
-        "Bloomberg Tech：AI 編碼新創公司 Cognition 在新一輪融資中估值達 780 億美元",
-        "Investing.com：人工智慧新創公司 Cognition 在 30 億美元融資中估值達 780 億美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "AI 編碼新創公司 Cognition 在新一輪融資中估值達 780 億美元",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round"
-        },
-        {
-          "source": "Investing.com",
-          "title": "人工智慧新創公司 Cognition 在 30 億美元融資中估值達 780 億美元",
-          "url": "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "中國尋求規範人類與機器人之間的關係",
-      "summary": [
-        "BBC World：中國尋求規範人類與機器人之間的關係",
-        "BBC中文：中國提新規 擬限制人類與機器人建立情感關係"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "中國尋求規範人類與機器人之間的關係",
-          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC中文",
-          "title": "中國提新規 擬限制人類與機器人建立情感關係",
-          "url": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "英偉達黃仁勳面臨參議院嚴厲質問：“你出賣了你的國家”",
       "summary": [
         "Washington Post：英偉達黃仁勳面臨參議院嚴厲質問：“你出賣了你的國家”",
@@ -349,7 +307,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "俄羅斯記者在美國被拘留；俄羅斯提出反制措施",
       "summary": [
         "NHK新聞：俄羅斯記者在美國被拘留；俄羅斯提出反制措施",
@@ -370,7 +328,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "加密風險：為什麼人工智慧、量子運算引發安全性擔憂",
       "summary": [
         "Bloomberg Tech：加密風險：為什麼人工智慧、量子運算引發安全性擔憂",
@@ -391,7 +349,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "特斯拉和 SpaceX 尚未合併。 “我們不能保證我們會。”",
       "summary": [
         "TechCrunch：特斯拉和 SpaceX 尚未合併。 “我們不能保證我們會。”",
@@ -412,7 +370,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "致命車禍後紐約市將禁止快速電動腳踏車",
       "summary": [
         "BBC World：致命車禍後紐約市將禁止快速電動腳踏車",
@@ -433,7 +391,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "法院裁定澳洲雜貨巨頭 Woolworths 透過虛假折扣誤導顧客",
       "summary": [
         "BBC World：法院裁定澳洲雜貨巨頭 Woolworths 透過虛假折扣誤導顧客",
@@ -450,6 +408,48 @@
           "source": "Investing.com",
           "title": "法院裁定 Woolworths 透過「降價」促銷誤導顧客",
           "url": "https://www.investing.com/news/stock-market-news/woolworths-misled-customers-with-prices-dropped-promotions-court-rules-5066042"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "中國提新規 擬限制人類與機器人建立情感關係",
+      "summary": [
+        "BBC中文：中國提新規 擬限制人類與機器人建立情感關係",
+        "The Guardian：中國提出機器人伴侶的“情感殺手開關”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "中國提新規 擬限制人類與機器人建立情感關係",
+          "url": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian",
+          "title": "中國提出機器人伴侶的“情感殺手開關”",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYm9hWm04WmpVQV93dFZ2X3ctX0NmdUJDQUtKMi1XRkJHcjd1LWptUzJFa1dULXZSZWxNYkxCOHduajJVOGpmV0FxOGJmYUstMDFFdktxWmQ0MDRzdW9NMGFpc2xrZUhoMGs1dWxEZ3hFNzVydWtIalFFNHNyR19fNE1fU2hIcmhQc2FUSlRBQnVwQkt3UzQtU25LWEJSekV1bXh0WEwwTFNEdjg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "布魯克菲爾德遭遇英國稅務調查",
+      "summary": [
+        "Financial Times：布魯克菲爾德遭遇英國稅務調查",
+        "Investing.com：布魯克菲爾德因集團內部貸款面臨英國稅務調查"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "布魯克菲爾德遭遇英國稅務調查",
+          "url": "https://www.ft.com/content/3de95597-b594-46be-91ac-170b7220d058?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Investing.com",
+          "title": "布魯克菲爾德因集團內部貸款面臨英國稅務調查",
+          "url": "https://www.investing.com/news/stock-market-news/brookfield-faces-uk-tax-probe-over-intragroup-loans-ft-93CH-5066174"
         }
       ]
     }
