@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 18:55",
+  "updated_at": "2026-12-04 19:27",
   "taiwan": [
     {
       "rank": 1,
@@ -84,6 +84,27 @@
     },
     {
       "rank": 4,
+      "title": "獨家》電話打爆？何欣純考量標準曝 傳臺中市府有現任首長將留任",
+      "summary": [
+        "自由時報：獨家》電話打爆？何欣純考量標準曝 傳臺中市府有現任首長將留任",
+        "ETtoday：快訊／農路弊案擴大！新科臺東縣長吳秀華遭檢察官傳喚偵訊"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "獨家》電話打爆？何欣純考量標準曝 傳臺中市府有現任首長將留任",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662522"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／農路弊案擴大！新科臺東縣長吳秀華遭檢察官傳喚偵訊",
+          "url": "https://www.ettoday.net/news/20261204/3283293.htm"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
       "summary": [
         "科技新報：AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
@@ -104,7 +125,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "找到了！雲林遺失2本選舉人名冊竟藏在「這裡」  尚有1袋用餘票失蹤",
       "summary": [
         "自由時報：找到了！雲林遺失2本選舉人名冊竟藏在「這裡」  尚有1袋用餘票失蹤",
@@ -121,27 +142,6 @@
           "source": "公視新聞",
           "title": "雲林3袋消失用餘票尋獲2袋 選舉人名冊仍遺失｜20261203 公視晚間新聞 ｜ 公視新聞 PNN",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DcXdWSVo2SmM5RmF4OXBlMDVDWUxDSHk4QWZlWjh6WXhmWmtra19xcmQ3eUQzTFdta2pRcnh4VTBLQ2pySDAycFQwMA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "量子運算威脅幣圈安全　科技巨頭促升級防護比特幣重挫",
-      "summary": [
-        "經濟日報：量子運算威脅幣圈安全　科技巨頭促升級防護比特幣重挫",
-        "科技新報：量子運算威脅幣圈安全，科技巨頭促升級防護比特幣重挫"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "量子運算威脅幣圈安全　科技巨頭促升級防護比特幣重挫",
-          "url": "https://money.udn.com/money/story/5599/9919342"
-        },
-        {
-          "source": "科技新報",
-          "title": "量子運算威脅幣圈安全，科技巨頭促升級防護比特幣重挫",
-          "url": "https://infosecu.technews.tw/2026/12/04/stocks-rise-bitcoin-tumbles-on-encryption-worries/"
         }
       ]
     },
@@ -168,27 +168,6 @@
     },
     {
       "rank": 8,
-      "title": "獨家》電話打爆？何欣純考量標準曝 傳臺中市府有現任首長將留任",
-      "summary": [
-        "自由時報：獨家》電話打爆？何欣純考量標準曝 傳臺中市府有現任首長將留任",
-        "ETtoday：快訊／農路弊案擴大！新科臺東縣長吳秀華遭檢察官傳喚偵訊"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "獨家》電話打爆？何欣純考量標準曝 傳臺中市府有現任首長將留任",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662522"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／農路弊案擴大！新科臺東縣長吳秀華遭檢察官傳喚偵訊",
-          "url": "https://www.ettoday.net/news/20261204/3283293.htm"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "瑞薩傳收購夏普龜山第 2 工廠、生產 AI 半導體",
       "summary": [
         "科技新報：瑞薩傳收購夏普龜山第 2 工廠、生產 AI 半導體",
@@ -209,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "中國移送美籍學者敏辛至刑事拘留所　恐面臨正式起訴美促放人",
       "summary": [
         "經濟日報：中國移送美籍學者敏辛至刑事拘留所　恐面臨正式起訴美促放人",
@@ -228,11 +207,118 @@
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5663219"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "川普簽署法案加速能源基建審批　再生能源可望受惠",
+      "summary": [
+        "經濟日報：川普簽署法案加速能源基建審批　再生能源可望受惠",
+        "科技新報：川普簽署法案加速能源基建審批，再生能源可望受惠"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普簽署法案加速能源基建審批　再生能源可望受惠",
+          "url": "https://money.udn.com/money/story/5599/9919410"
+        },
+        {
+          "source": "科技新報",
+          "title": "川普簽署法案加速能源基建審批，再生能源可望受惠",
+          "url": "https://technews.tw/2026/12/04/trump-signs-energy-infrastructure-permitting-bill-renewables-benefit/"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
+      "title": "俄羅斯核中心發生嚴重事故五人死亡",
+      "summary": [
+        "BBC World：俄羅斯核中心發生嚴重事故五人死亡",
+        "NHK新聞：俄羅斯西部核設施火災造成5人死亡 國家通訊社",
+        "法廣RFI：俄羅斯薩羅夫一核研究中心發生事故，已致5人死亡"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "俄羅斯核中心發生嚴重事故五人死亡",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "俄羅斯西部核設施火災造成5人死亡 國家通訊社",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261204de86536"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "俄羅斯薩羅夫一核研究中心發生事故，已致5人死亡",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261204-%E4%BF%84%E7%BE%85%E6%96%AF%E8%96%A9%E7%BE%85%E5%A4%AB%E4%B8%80%E6%A0%B8%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83%E7%99%BC%E7%94%9F%E4%BA%8B%E6%95%85%EF%BC%8C%E5%B7%B2%E8%87%B45%E4%BA%BA%E6%AD%BB%E4%BA%A1"
+        },
+        {
+          "source": "Financial Times",
+          "title": "俄羅斯秘密核武中心發生“嚴重事件”，五人死亡",
+          "url": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "美國情報機構擔心加密安全，比特幣暴跌",
+      "summary": [
+        "NHK新聞：美國情報機構擔心加密安全，比特幣暴跌",
+        "Financial Times：加密貨幣高層認為比特幣在加密威脅中存在「生存」風險",
+        "Bloomberg Markets：面對生存威脅，加密貨幣正在崩潰"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "美國情報機構擔心加密安全，比特幣暴跌",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261204de86065"
+        },
+        {
+          "source": "Financial Times",
+          "title": "加密貨幣高層認為比特幣在加密威脅中存在「生存」風險",
+          "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "面對生存威脅，加密貨幣正在崩潰",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/crypto-is-melting-down-in-the-face-of-an-existential-threat"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Anthropic 將加入納斯達克 100 指數年度審核",
+      "summary": [
+        "Bloomberg Tech：Anthropic 將加入納斯達克 100 指數年度審核",
+        "Financial Times：Anthropic 將於 12 月加入納斯達克 100 指數",
+        "Yahoo Finance：Anthropic 將加入納斯達克 100 指數年度審核"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Anthropic 將加入納斯達克 100 指數年度審核",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
+        },
+        {
+          "source": "Financial Times",
+          "title": "Anthropic 將於 12 月加入納斯達克 100 指數",
+          "url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Anthropic 將加入納斯達克 100 指數年度審核",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPODdCT2lWd185b011dlhmVFRXQ3RUaFdvbGFTOUxST3hpdWVjMUpMUXJTSl92Qmd4MWhDT3Ridmc1OHRiYXlqUk9JSHE5RmlZZWUxd2Z6bmdPZjRKOG5RRXRpVzJWclJGZHpuS25qb1Qwb19zeTdHUld4eXZBMmxXeUdXdGRaRHp3QnR5N2ROelFnWS1lN3VCSmFQUHRNQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
       "summary": [
         "BBC中文：黃仁勳在聽證會承認「晶片被走私到中國」",
@@ -253,7 +339,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 5,
       "title": "致命車禍後紐約市將禁止快速電動腳踏車",
       "summary": [
         "BBC World：致命車禍後紐約市將禁止快速電動腳踏車",
@@ -274,7 +360,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 6,
       "title": "法院裁定澳洲雜貨巨頭 Woolworths 透過虛假折扣誤導顧客",
       "summary": [
         "BBC World：法院裁定澳洲雜貨巨頭 Woolworths 透過虛假折扣誤導顧客",
@@ -295,28 +381,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "Anthropic 將加入納斯達克 100 指數年度審核",
-      "summary": [
-        "Bloomberg Tech：Anthropic 將加入納斯達克 100 指數年度審核",
-        "Financial Times：Anthropic 將於 12 月加入納斯達克 100 指數"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Anthropic 將加入納斯達克 100 指數年度審核",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
-        },
-        {
-          "source": "Financial Times",
-          "title": "Anthropic 將於 12 月加入納斯達克 100 指數",
-          "url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 7,
       "title": "英偉達執行長黃仁勳在參議院作證的六個關鍵時刻",
       "summary": [
         "Financial Times：英偉達執行長黃仁勳在參議院作證的六個關鍵時刻",
@@ -337,7 +402,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "中國提新規 擬限制人類與機器人建立情感關係",
       "summary": [
         "BBC中文：中國提新規 擬限制人類與機器人建立情感關係",
@@ -358,7 +423,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "由於人工智慧相關加密擔憂刺激升級推動，亞洲網路安全股票上漲",
       "summary": [
         "Investing.com：由於人工智慧相關加密擔憂刺激升級推動，亞洲網路安全股票上漲",
@@ -379,7 +444,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "OpenAI 報告引發人工智慧擔憂後軟銀集團股價下跌",
       "summary": [
         "Bloomberg Markets：OpenAI 報告引發人工智慧擔憂後軟銀集團股價下跌",
@@ -396,48 +461,6 @@
           "source": "Investing.com",
           "title": "OpenAI 營收未達內部目標導致全球 AI 晶片股下跌",
           "url": "https://www.investing.com/news/stock-market-news/global-ai-chip-stocks-fall-on-report-openai-revenue-missed-internal-target-5066719"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "布魯克菲爾德遭遇英國稅務調查",
-      "summary": [
-        "Financial Times：布魯克菲爾德遭遇英國稅務調查",
-        "Investing.com：布魯克菲爾德因集團內部貸款面臨英國稅務調查"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "布魯克菲爾德遭遇英國稅務調查",
-          "url": "https://www.ft.com/content/3de95597-b594-46be-91ac-170b7220d058?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Investing.com",
-          "title": "布魯克菲爾德因集團內部貸款面臨英國稅務調查",
-          "url": "https://www.investing.com/news/stock-market-news/brookfield-faces-uk-tax-probe-over-intragroup-loans-ft-93CH-5066174"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "由於對人工智慧的懷疑超過美國資料，新興市場股市下跌",
-      "summary": [
-        "Bloomberg Tech：由於對人工智慧的懷疑超過美國資料，新興市場股市下跌",
-        "Yahoo Finance：隨著人工智慧恐慌回歸，股市下跌，比特幣因加密擔憂而延續跌勢"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "由於對人工智慧的懷疑超過美國資料，新興市場股市下跌",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "隨著人工智慧恐慌回歸，股市下跌，比特幣因加密擔憂而延續跌勢",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTc0WGg3VEo1dHVSdlBUSFFyNVFOOGQxelR1NTRpOVozSUloSlZUWmt1azlFSlk2VnlWRXVoYkQ5bzJyNTVJWERhb3RFTE5YNF9ibElXclJOR09OeDY2VHRHY2tUcnNxNWVRNFA3d01lZzhrT2ZmbWU2N1ZDUExZdk9MX3Z5MFJYSDhLa2VLOA?oc=5"
         }
       ]
     }
