@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-04 08:56",
+  "updated_at": "2026-12-04 09:26",
   "taiwan": [
     {
       "rank": 1,
+      "title": "參院聽證會兩黨圍剿黃仁勳　晶片流向與婚外情受矚目",
+      "summary": [
+        "自由時報：參院聽證會兩黨圍剿黃仁勳　晶片流向與婚外情受矚目",
+        "經濟日報：參院聽證會兩黨圍剿黃仁勳　晶片流向與婚外情受矚目",
+        "科技新報：參院聽證會兩黨圍剿黃仁勳，晶片流向與婚外情受矚目"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "參院聽證會兩黨圍剿黃仁勳　晶片流向與婚外情受矚目",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662473"
+        },
+        {
+          "source": "經濟日報",
+          "title": "參院聽證會兩黨圍剿黃仁勳　晶片流向與婚外情受矚目",
+          "url": "https://money.udn.com/money/story/5599/9919271"
+        },
+        {
+          "source": "科技新報",
+          "title": "參院聽證會兩黨圍剿黃仁勳，晶片流向與婚外情受矚目",
+          "url": "https://technews.tw/2026/12/04/senators-grill-jensen-huang-chip-exports-affair/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "川普將首訪臺積電鳳凰城廠　黃仁勳是否同臺受矚",
       "summary": [
         "自由時報：川普將首訪臺積電鳳凰城廠　黃仁勳是否同臺受矚",
@@ -29,28 +56,49 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "孫淑媚無助發文「姐姐突然腦溢血」  邱議瑩暖回：我處理中",
+      "rank": 3,
+      "title": "CNBC：輝達晶片助訓練中國衛星AI　遭伊朗用於鎖定美軍目標",
       "summary": [
-        "自由時報：孫淑媚無助發文「姐姐突然腦溢血」  邱議瑩暖回：我處理中",
-        "ETtoday：孫淑媚姊突發腦溢血昏迷！邱議瑩喊「我處理」反挨轟...已悄刪留言"
+        "經濟日報：CNBC：輝達晶片助訓練中國衛星AI　遭伊朗用於鎖定美軍目標",
+        "科技新報：傳輝達晶片助訓練中國衛星 AI 用於鎖定美軍目標，黃仁勳稱將調查"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "CNBC：輝達晶片助訓練中國衛星AI　遭伊朗用於鎖定美軍目標",
+          "url": "https://money.udn.com/money/story/5599/9918969"
+        },
+        {
+          "source": "科技新報",
+          "title": "傳輝達晶片助訓練中國衛星 AI 用於鎖定美軍目標，黃仁勳稱將調查",
+          "url": "https://technews.tw/2026/12/04/nvidias-chips-helped-train-a-chinese-satellites-ai-then-iran-used-it-to-attack-the-u-s/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "比特幣暴跌逾13％失守5.2萬美元！AI加密技術突破引發市場恐慌",
+      "summary": [
+        "自由時報：比特幣暴跌逾13％失守5.2萬美元！AI加密技術突破引發市場恐慌",
+        "經濟日報：AI 威脅加密技術 比特幣暴跌至5萬美元"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "孫淑媚無助發文「姐姐突然腦溢血」  邱議瑩暖回：我處理中",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5662352"
+          "title": "比特幣暴跌逾13％失守5.2萬美元！AI加密技術突破引發市場恐慌",
+          "url": "https://news.ltn.com.tw/news/aichannel/breakingnews/5662367"
         },
         {
-          "source": "ETtoday",
-          "title": "孫淑媚姊突發腦溢血昏迷！邱議瑩喊「我處理」反挨轟...已悄刪留言",
-          "url": "https://www.ettoday.net/news/20261203/3283125.htm"
+          "source": "經濟日報",
+          "title": "AI 威脅加密技術 比特幣暴跌至5萬美元",
+          "url": "https://money.udn.com/money/story/5599/9919075"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "歐盟初步認定Meta違反數位服務法　未有效防堵詐騙廣告",
       "summary": [
         "經濟日報：歐盟初步認定Meta違反數位服務法　未有效防堵詐騙廣告",
@@ -71,7 +119,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "虐死女信徒！「九天玄女」周雪收押禁見理由曝 楊繡惠嫂嫂交保",
       "summary": [
         "自由時報：虐死女信徒！「九天玄女」周雪收押禁見理由曝 楊繡惠嫂嫂交保",
@@ -92,7 +140,28 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
+      "title": "2機車猛烈相撞！57歲騎士命危、74歲婦墜溝　消防隊搶救",
+      "summary": [
+        "ETtoday：2機車猛烈相撞！57歲騎士命危、74歲婦墜溝　消防隊搶救",
+        "自由時報：彰化2機車猛撞！74歲婦命危 57歲男噴飛排水溝摔泥漿緩衝救命"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "2機車猛烈相撞！57歲騎士命危、74歲婦墜溝　消防隊搶救",
+          "url": "https://www.ettoday.net/news/20261203/3283108.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "彰化2機車猛撞！74歲婦命危 57歲男噴飛排水溝摔泥漿緩衝救命",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5662550"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "美國初領失業金人數降至18.1萬人　創1960年代以來新低",
       "summary": [
         "經濟日報：美國初領失業金人數降至18.1萬人　創1960年代以來新低",
@@ -113,7 +182,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "川普否認撤換戰爭部長　稱滿意赫格塞斯工作表現",
       "summary": [
         "經濟日報：川普否認撤換戰爭部長　稱滿意赫格塞斯工作表現",
@@ -134,7 +203,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "黃仁勳首赴參院公開聽證會　國安與私人關係料成焦點",
       "summary": [
         "經濟日報：黃仁勳首赴參院公開聽證會　國安與私人關係料成焦點",
@@ -151,69 +220,6 @@
           "source": "自由時報",
           "title": "黃仁勳首赴參議院公開聽證會 直球對決國安與私人關係",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5662420"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
-      "summary": [
-        "自由時報：英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
-        "經濟日報：英國開北約第一槍　制裁俄版星鏈「曙光」開發商"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662437"
-        },
-        {
-          "source": "經濟日報",
-          "title": "英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
-          "url": "https://money.udn.com/money/story/5599/9919198"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "眾院情報委員會以國安為由　要求黃仁勳9日出席秘密聽證會",
-      "summary": [
-        "自由時報：眾院情報委員會以國安為由　要求黃仁勳9日出席秘密聽證會",
-        "經濟日報：眾院情報委員會以國安為由　要求黃仁勳9日出席秘密聽證會"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "眾院情報委員會以國安為由　要求黃仁勳9日出席秘密聽證會",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662446"
-        },
-        {
-          "source": "經濟日報",
-          "title": "眾院情報委員會以國安為由　要求黃仁勳9日出席秘密聽證會",
-          "url": "https://money.udn.com/money/story/5599/9919208"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "黃仁勳：不認為Megaspeed曾將輝達晶片轉運至中國",
-      "summary": [
-        "自由時報：黃仁勳：不認為Megaspeed曾將輝達晶片轉運至中國",
-        "經濟日報：黃仁勳：不認為Megaspeed曾將輝達晶片轉運至中國"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黃仁勳：不認為Megaspeed曾將輝達晶片轉運至中國",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662445"
-        },
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳：不認為Megaspeed曾將輝達晶片轉運至中國",
-          "url": "https://money.udn.com/money/story/5599/9919207"
         }
       ]
     }
@@ -317,27 +323,6 @@
     },
     {
       "rank": 5,
-      "title": "利斯納德民調刺激法國債券上漲引發懷疑",
-      "summary": [
-        "Bloomberg Markets：利斯納德民調刺激法國債券上漲引發懷疑",
-        "Financial Times：法國政府債券因利斯納德民調激增而上漲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "利斯納德民調刺激法國債券上漲引發懷疑",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/french-bond-rally-spurred-by-lisnard-polls-draws-skepticism"
-        },
-        {
-          "source": "Financial Times",
-          "title": "法國政府債券因利斯納德民調激增而上漲",
-          "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "第一件事：黃仁勳在立法者批評早期證據後公開作證",
       "summary": [
         "The Guardian：第一件事：黃仁勳在立法者批評早期證據後公開作證",
@@ -358,7 +343,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "閱讀黃仁勳在參議院銀行委員會的開場發言",
       "summary": [
         "Washington Post：閱讀黃仁勳在參議院銀行委員會的開場發言",
@@ -379,7 +364,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "高盛調整主機板評級：美光、MKS上調；NXP、Onsemi、Camtek下跌",
       "summary": [
         "Investing.com：高盛調整主機板評級：美光、MKS上調；NXP、Onsemi、Camtek下跌",
@@ -400,7 +385,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Snap 規格評測：2,195 美元的 AR 眼鏡尚未為消費者做好準備",
       "summary": [
         "Bloomberg Tech：Snap 規格評測：2,195 美元的 AR 眼鏡尚未為消費者做好準備",
@@ -417,6 +402,27 @@
           "source": "The Verge",
           "title": "Snap 售價 2,195 美元的擴增實境眼鏡來了，誰想要一些規格？",
           "url": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "解釋者－英偉達面臨國會新一輪限制中國取得人工智慧晶片的推動",
+      "summary": [
+        "Investing.com：解釋者－英偉達面臨國會新一輪限制中國取得人工智慧晶片的推動",
+        "Bloomberg Tech：國會進一步採取更嚴格的中國人工智慧晶片限制措施"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "解釋者－英偉達面臨國會新一輪限制中國取得人工智慧晶片的推動",
+          "url": "https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5064726"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "國會進一步採取更嚴格的中國人工智慧晶片限制措施",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
         }
       ]
     },
