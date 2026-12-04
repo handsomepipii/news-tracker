@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 01:27",
+  "updated_at": "2026-12-05 01:56",
   "taiwan": [
     {
       "rank": 1,
@@ -258,19 +258,68 @@
     },
     {
       "rank": 2,
-      "title": "美國經濟11月意外減少6,000個工作機會",
+      "title": "由於對人工智慧的懷疑超過美國資料，新興市場股市下跌",
       "summary": [
-        "Financial Times：美國經濟11月意外減少6,000個工作機會",
-        "CNBC：11 月就業人數減少 6,000 人，勞動市場急煞車；失業率為 4%",
-        "BBC World：聯準會利率決定前 11 月美國就業機會意外減少 6,000 人"
+        "Bloomberg Tech：由於對人工智慧的懷疑超過美國資料，新興市場股市下跌",
+        "Yahoo Finance：隨著人工智慧恐慌回歸，股市下跌，比特幣因加密擔憂而延續跌勢",
+        "BBC World：由於持續的人工智慧擔憂，英偉達股價暴跌，美國市場下滑"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
         {
-          "source": "Financial Times",
-          "title": "美國經濟11月意外減少6,000個工作機會",
-          "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1"
+          "source": "Bloomberg Tech",
+          "title": "由於對人工智慧的懷疑超過美國資料，新興市場股市下跌",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data"
         },
+        {
+          "source": "Yahoo Finance",
+          "title": "隨著人工智慧恐慌回歸，股市下跌，比特幣因加密擔憂而延續跌勢",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTc0WGg3VEo1dHVSdlBUSFFyNVFOOGQxelR1NTRpOVozSUloSlZUWmt1azlFSlk2VnlWRXVoYkQ5bzJyNTVJWERhb3RFTE5YNF9ibElXclJOR09OeDY2VHRHY2tUcnNxNWVRNFA3d01lZzhrT2ZmbWU2N1ZDUExZdk9MX3Z5MFJYSDhLa2VLOA?oc=5"
+        },
+        {
+          "source": "BBC World",
+          "title": "由於持續的人工智慧擔憂，英偉達股價暴跌，美國市場下滑",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "OpenAI 收入短缺報告引發新一輪 AI 股票拋售",
+      "summary": [
+        "Bloomberg Markets：OpenAI 收入短缺報告引發新一輪 AI 股票拋售",
+        "MarketWatch：由於 OpenAI 財務問題出現新問題，英偉達、甲骨文和其他人工智慧股票下跌",
+        "Yahoo Finance：OpenAI 收入擔憂擾亂人工智慧貿易，晶片和 Neocloud 股票暴跌"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "OpenAI 收入短缺報告引發新一輪 AI 股票拋售",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-pulse-12-4-2026-video"
+        },
+        {
+          "source": "MarketWatch",
+          "title": "由於 OpenAI 財務問題出現新問題，英偉達、甲骨文和其他人工智慧股票下跌",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb0RyWk5aX2pzelRGNFVhM0pHb1g2VHJWdUJpWGlHTnNSZ19TVEVtNXNaLVFpNTNFbVFzRUJ1WjE4RlFFczNhYndMUFBrUWhrMEVfS2tJSFVMb3NYTHRZU25udDV1LWRSU2NTempGdURsN09UY1NTMW9UREhiZ3kyZ1NkY0dUX2RNRzZ2ZW1haEdRT0NBSU1xVkpTWGZyQ3NaM0dOczNYd2xyV01KdzZYQ3BGRER2SDExWllKNk1GR1hVX1dlQ2JF?oc=5"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "OpenAI 收入擔憂擾亂人工智慧貿易，晶片和 Neocloud 股票暴跌",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc19mTUlibmUwZ3h4ekxtT0ZqVkx3VnJwWk9ZU0xmVi1lTHhOd1lKX1hlNE9yUzVNZVhSZGpabXhvSGVRaWVTYVBycWxqVEdnUVIwZVk5R0VOYlB0b1NjaXVmWnJUenIwa2J0S2lqRzFaUVZicmpmM2pjd215djRVcmM1RnVJQ2d0Q1B4WHc4SGctT2JYa3BCRkhpcE1Ic0lnclR6TjM4ZFBCOUM0YkU5N1NJbFltQjZRNm1qaTBaZW1ZcHB6aUFoYQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "11 月就業人數減少 6,000 人，勞動市場急煞車；失業率為 4%",
+      "summary": [
+        "CNBC：11 月就業人數減少 6,000 人，勞動市場急煞車；失業率為 4%",
+        "BBC World：聯準會利率決定前 11 月美國就業機會意外減少 6,000 人",
+        "Yahoo Finance：11月就業報告：美國失業6,000人，前月下修"
+      ],
+      "media_count": 3,
+      "links": [
         {
           "source": "CNBC",
           "title": "11 月就業人數減少 6,000 人，勞動市場急煞車；失業率為 4%",
@@ -282,35 +331,14 @@
           "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "Washington Post",
-          "title": "由於勞動市場停滯，美國11月意外失去6,000個工作機會",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUc3WTREUm9VV1lxY1RENzVBRUtzVmRwLURxQnpUWHdheFBqc0xWMTZSVWxmZnFTa1R6WlMwbVBQYTJ1LVFLcmF2QTZIaXNqMEpnMVp2bnNzMnRtSkRwemRpVzAtQTVKYl9Ncmt4UEVqWGttYV9sZEU5Nk5TOE54THhLR2xOakt5ajZhYVo4cTE0U2NqRWdXdFBtWWtYM2tOem80UmtxZXRILW9MbjVRRThtUUgtTmZVT2c?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "由於對人工智慧的懷疑超過美國資料，新興市場股市下跌",
-      "summary": [
-        "Bloomberg Tech：由於對人工智慧的懷疑超過美國資料，新興市場股市下跌",
-        "Yahoo Finance：隨著人工智慧恐慌回歸，股市下跌，比特幣因加密擔憂而延續跌勢"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "由於對人工智慧的懷疑超過美國資料，新興市場股市下跌",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data"
-        },
-        {
           "source": "Yahoo Finance",
-          "title": "隨著人工智慧恐慌回歸，股市下跌，比特幣因加密擔憂而延續跌勢",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTc0WGg3VEo1dHVSdlBUSFFyNVFOOGQxelR1NTRpOVozSUloSlZUWmt1azlFSlk2VnlWRXVoYkQ5bzJyNTVJWERhb3RFTE5YNF9ibElXclJOR09OeDY2VHRHY2tUcnNxNWVRNFA3d01lZzhrT2ZmbWU2N1ZDUExZdk9MX3Z5MFJYSDhLa2VLOA?oc=5"
+          "title": "11月就業報告：美國失業6,000人，前月下修",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVI5ZTM5Tk1DTHUteU5rS016eEFfQkRBSzlCRlZTSnZoZzhMNjRiS3FZTTZsejRDakpMLUd0MENZdVdHQjl4cWhKazhaSWZhNDRnUGNRTDlRcjUwdTR3WDFENEZ1QzdCSjFXbEo4cExNX3ZwZlBZZm9Fb0ZXMWhtZTJuNkh0bjVlX0RmS0FwX3hWOHEzRzRoZnpsUk51bmJhbWdPSkdzMzE5Z0tPVUtMeU5mS0hjaDBDdEdJZEt1akk?oc=5"
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "OpenAI 營收未達內部目標導致全球 AI 晶片股下跌",
       "summary": [
         "Investing.com：OpenAI 營收未達內部目標導致全球 AI 晶片股下跌",
@@ -331,44 +359,23 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "GTA VI 因描繪臺灣國旗而引發中國強烈反對",
-      "summary": [
-        "Bloomberg Tech：GTA VI 因描繪臺灣國旗而引發中國強烈反對",
-        "Financial Times：《GTA VI》臺灣國旗引發中國憤怒"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "GTA VI 因描繪臺灣國旗而引發中國強烈反對",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/gta-vi-sparks-china-backlash-over-depictation-of-taiwanese-flag"
-        },
-        {
-          "source": "Financial Times",
-          "title": "《GTA VI》臺灣國旗引發中國憤怒",
-          "url": "https://www.ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "title": "布魯克菲爾德因集團內部貸款面臨英國稅務調查",
+      "title": "面對生存威脅，加密貨幣正在崩潰",
       "summary": [
-        "Investing.com：布魯克菲爾德因集團內部貸款面臨英國稅務調查",
-        "Bloomberg Markets：布魯克菲爾德面臨英國公司間貸款稅務挑戰"
+        "Bloomberg Markets：面對生存威脅，加密貨幣正在崩潰",
+        "Bloomberg Tech：人工智慧加密威脅引發加密貨幣潰敗"
       ],
       "media_count": 2,
       "links": [
-        {
-          "source": "Investing.com",
-          "title": "布魯克菲爾德因集團內部貸款面臨英國稅務調查",
-          "url": "https://www.investing.com/news/stock-market-news/brookfield-faces-uk-tax-probe-over-intragroup-loans-ft-93CH-5066174"
-        },
         {
           "source": "Bloomberg Markets",
-          "title": "布魯克菲爾德面臨英國公司間貸款稅務挑戰",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/brookfield-faces-uk-tax-challenge-over-inter-company-loans"
+          "title": "面對生存威脅，加密貨幣正在崩潰",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/crypto-is-melting-down-in-the-face-of-an-existential-threat"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "人工智慧加密威脅引發加密貨幣潰敗",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-encryption-threats-spark-crypto-rout-video"
         }
       ]
     },
