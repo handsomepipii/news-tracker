@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-05 07:27",
+  "updated_at": "2026-12-05 07:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "神盾以換股加現金收購創星電路設計 95% 股權，搶攻 AI 與智慧記憶體版圖",
-      "summary": [
-        "科技新報：神盾以換股加現金收購創星電路設計 95% 股權，搶攻 AI 與智慧記憶體版圖",
-        "工商時報：神盾再啟併購收購創星95％股權搶攻AI記憶體商機- 產業",
-        "MoneyDJ理財網：神盾收購創星95%股權，補足AI記憶體技術佈局- 新聞"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "神盾以換股加現金收購創星電路設計 95% 股權，搶攻 AI 與智慧記憶體版圖",
-          "url": "https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/"
-        },
-        {
-          "source": "工商時報",
-          "title": "神盾再啟併購收購創星95％股權搶攻AI記憶體商機- 產業",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nWVFQY0ZSd210bEtRMS12Wmp2V2lSUnhjTHFENi1YX1NMYUlOaU5tbVRLVjktZ2tKODhkeEhYVVRiVHpRODYzSWhLSW1xYU9QWDRXZkhybERzcU1QRkRB?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "神盾收購創星95%股權，補足AI記憶體技術佈局- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ2VMRXNSS3puNGF5UTQ4bVlucGJjbWFKOE1GemEyZFo5bUpnVHdYaW93SlMydjU0NndVLUlZc2hwYzhob291U1FmS0d0R29uT3NXR2hUVGZDM2Ywc0FBelhXN1dXZlBpLVoycl83UE1qTWo3NFBnWEZwQk5TYXg5dGpmMjA2VV9LM3FHWUEzcGxJQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "川普稱追加1000億美元　臺積電：對美投資仍為2650億美元",
       "summary": [
         "自由時報：川普稱追加1000億美元　臺積電：對美投資仍為2650億美元",
@@ -52,6 +25,33 @@
           "source": "ETtoday",
           "title": "臺積電緊急澄清：對美投資仍為2650億美元　川普宣稱追加1000億",
           "url": "https://www.ettoday.net/news/20261205/3283726.htm"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "神盾以換股加現金收購創星電路設計 95% 股權，搶攻 AI 與智慧記憶體版圖",
+      "summary": [
+        "科技新報：神盾以換股加現金收購創星電路設計 95% 股權，搶攻 AI 與智慧記憶體版圖",
+        "工商時報：神盾再啟併購收購創星95％股權搶攻AI記憶體商機- 產業",
+        "MoneyDJ理財網：神盾收購創星95%股權，補足AI記憶體技術佈局- 新聞"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "神盾以換股加現金收購創星電路設計 95% 股權，搶攻 AI 與智慧記憶體版圖",
+          "url": "https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/"
+        },
+        {
+          "source": "工商時報",
+          "title": "神盾再啟併購收購創星95％股權搶攻AI記憶體商機- 產業",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nWVFQY0ZSd210bEtRMS12Wmp2V2lSUnhjTHFENi1YX1NMYUlOaU5tbVRLVjktZ2tKODhkeEhYVVRiVHpRODYzSWhLSW1xYU9QWDRXZkhybERzcU1QRkRB?oc=5"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "神盾收購創星95%股權，補足AI記憶體技術佈局- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ2VMRXNSS3puNGF5UTQ4bVlucGJjbWFKOE1GemEyZFo5bUpnVHdYaW93SlMydjU0NndVLUlZc2hwYzhob291U1FmS0d0R29uT3NXR2hUVGZDM2Ywc0FBelhXN1dXZlBpLVoycl83UE1qTWo3NFBnWEZwQk5TYXg5dGpmMjA2VV9LM3FHWUEzcGxJQQ?oc=5"
         }
       ]
     },
@@ -254,111 +254,6 @@
     },
     {
       "rank": 2,
-      "title": "OpenAI 收入短缺報告引發新一輪 AI 股票拋售",
-      "summary": [
-        "Bloomberg Markets：OpenAI 收入短缺報告引發新一輪 AI 股票拋售",
-        "Investing.com：在人工智慧股票出現短缺後，OpenAI 將重點轉向收入"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "OpenAI 收入短缺報告引發新一輪 AI 股票拋售",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-pulse-12-4-2026-video"
-        },
-        {
-          "source": "Investing.com",
-          "title": "在人工智慧股票出現短缺後，OpenAI 將重點轉向收入",
-          "url": "https://www.investing.com/news/stock-market-news/openai-shifts-focus-to-revenue-after-shortfall-rattles-ai-stocks-5067882"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "OpenAI 收入放緩​​報告引發全球人工智慧衰退",
-      "summary": [
-        "Bloomberg Tech：OpenAI 收入放緩​​報告引發全球人工智慧衰退",
-        "Investing.com：盤前走勢：人工智慧股因 OpenAI 收入擔憂而下跌； SentinelOne 跳躍"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "OpenAI 收入放緩​​報告引發全球人工智慧衰退",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-04/openai-revenue-slowdown-report-sparks-global-ai-slump-video"
-        },
-        {
-          "source": "Investing.com",
-          "title": "盤前走勢：人工智慧股因 OpenAI 收入擔憂而下跌； SentinelOne 跳躍",
-          "url": "https://www.investing.com/news/stock-market-news/premarket-movers-ai-stocks-fall-on-openai-revenue-concerns-sentinelone-jumps-5067181"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "蘋果、谷歌和 DeepSeek 警告人工智慧發現帶來的加密風險",
-      "summary": [
-        "Bloomberg Tech：蘋果、谷歌和 DeepSeek 警告人工智慧發現帶來的加密風險",
-        "Nikkei Asia：美國安全機構和大型科技公司對人工智慧對加密的威脅發出警報"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "蘋果、谷歌和 DeepSeek 警告人工智慧發現帶來的加密風險",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/apple-google-deepseek-warn-of-encryption-risks-from-ai-discoveries"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "美國安全機構和大型科技公司對人工智慧對加密的威脅發出警報",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTzVZS0dqSkQtLUFSZU03aVVqMkQ1UTRmMUl3Q3Q5clFibGhKclUydmtuRXVlUnppc1dQa3JZNVEyWVdveTRFU2RTTEJIemhhRkZfZU44VzA2akdsM3VoZV9QdlhtejVWam5uczJ3NV9vQU1mTjNaZWNnMXFBTWNxSVViM0NZYVRpNHRkTWdKdWpPdlpELWREZzNlZEJfbWdybzFwcTdKdWYtMXdBbEpIcm8wZlZLQWwxS0dwSWtYRHlfSlI0alNmNkUxVmcyRXJKTmc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "比特幣拋售考驗川普媒體新的 2 億美元貸款",
-      "summary": [
-        "CNBC：比特幣拋售考驗川普媒體新的 2 億美元貸款",
-        "Bloomberg Markets：比特幣暴跌讓川普媒體的 2 億美元貸款成為焦點"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "比特幣拋售考驗川普媒體新的 2 億美元貸款",
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "比特幣暴跌讓川普媒體的 2 億美元貸款成為焦點",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "根據報導 eBay 停止競標價值，GameStop 1 億美元的 Game Informer Vault 拍賣陷入困境",
-      "summary": [
-        "Tom's Hardware：根據報導 eBay 停止競標價值，GameStop 1 億美元的 Game Informer Vault 拍賣陷入困境",
-        "Bloomberg Tech：eBay 因違反政策取消了 1 億美元的 GameStop 拍賣"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Tom's Hardware",
-          "title": "根據報導 eBay 停止競標價值，GameStop 1 億美元的 Game Informer Vault 拍賣陷入困境",
-          "url": "https://www.tomshardware.com/video-games/gamestops-usd100-million-game-informer-vault-auction-hits-a-wall-as-ebay-reportedly-halts-bidding-relaunched-magazine-steps-in-with-offer-to-turn-35-year-archive-into-a-museum-following-controversial-sale-attempt"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "eBay 因違反政策取消了 1 億美元的 GameStop 拍賣",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/ebay-to-remove-100-million-gamestop-auction-citing-violation"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "印度提供稅收確定性以平息老虎全球影響",
       "summary": [
         "Bloomberg Markets：印度提供稅收確定性以平息老虎全球影響",
@@ -379,7 +274,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 3,
       "title": "俄羅斯就涉嫌延長烏克蘭戰爭陰謀的可疑「記錄」召見英國和法國大使",
       "summary": [
         "The Guardian：俄羅斯就涉嫌延長烏克蘭戰爭陰謀的可疑「記錄」召見英國和法國大使",
@@ -400,7 +295,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 4,
       "title": "俄羅斯核子研究中心火災致五人死亡",
       "summary": [
         "The Guardian：俄羅斯核子研究中心火災致五人死亡",
@@ -421,7 +316,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 5,
       "title": "美國經濟11月意外減少6,000個工作機會",
       "summary": [
         "Financial Times：美國經濟11月意外減少6,000個工作機會",
@@ -438,6 +333,111 @@
           "source": "Washington Post",
           "title": "由於勞動市場停滯，美國11月意外失去6,000個工作機會",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUc3WTREUm9VV1lxY1RENzVBRUtzVmRwLURxQnpUWHdheFBqc0xWMTZSVWxmZnFTa1R6WlMwbVBQYTJ1LVFLcmF2QTZIaXNqMEpnMVp2bnNzMnRtSkRwemRpVzAtQTVKYl9Ncmt4UEVqWGttYV9sZEU5Nk5TOE54THhLR2xOakt5ajZhYVo4cTE0U2NqRWdXdFBtWWtYM2tOem80UmtxZXRILW9MbjVRRThtUUgtTmZVT2c?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "川普表示，他在黃的證詞中“沒有看到任何犯罪行為”，希望國會結束聽證會",
+      "summary": [
+        "CNBC：川普表示，他在黃的證詞中“沒有看到任何犯罪行為”，希望國會結束聽證會",
+        "Financial Times：川普表示，他在黃的證詞中“沒有看到任何犯罪行為”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "川普表示，他在黃的證詞中“沒有看到任何犯罪行為”，希望國會結束聽證會",
+          "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+        },
+        {
+          "source": "Financial Times",
+          "title": "川普表示，他在黃的證詞中“沒有看到任何犯罪行為”",
+          "url": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Semafor 報道稱，英偉達可能推遲發布季度財務報告",
+      "summary": [
+        "Investing.com：Semafor 報道稱，英偉達可能推遲發布季度財務報告",
+        "CNBC：英偉達表示將推遲季度收益報告"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "Semafor 報道稱，英偉達可能推遲發布季度財務報告",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539"
+        },
+        {
+          "source": "CNBC",
+          "title": "英偉達表示將推遲季度收益報告",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "紐約證券交易所如何準備讓股票整夜交易",
+      "summary": [
+        "Bloomberg Markets：紐約證券交易所如何準備讓股票整夜交易",
+        "BBC World：華爾街將推出通宵股票交易"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "紐約證券交易所如何準備讓股票整夜交易",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/how-the-nyse-is-preparing-to-let-stocks-trade-all-night-video"
+        },
+        {
+          "source": "BBC World",
+          "title": "華爾街將推出通宵股票交易",
+          "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "英偉達股價因 10 季申報延遲而下跌",
+      "summary": [
+        "Bloomberg Tech：英偉達股價因 10 季申報延遲而下跌",
+        "MarketWatch：英偉達股價下跌，有報告指出該公司可能會錯過 10 季的申報截止日期"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "英偉達股價因 10 季申報延遲而下跌",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-shares-fall-on-report-of-delayed-10-q-filing-video"
+        },
+        {
+          "source": "MarketWatch",
+          "title": "英偉達股價下跌，有報告指出該公司可能會錯過 10 季的申報截止日期",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHhUVGM5TExmaWp6VWJGSG8zdDdpc0FkS0xHaDRVSUgyWE02bVNfLXJtVkhhb094T3BmYzV1Q0FidFJ4R1JQSW9iNHp1LTRGNURpT0NaOThTczU0MHBFMlJKNC1ZZ3NwYmEzdzR6TG5uOHVFUGszbjBQR3gtTW5aNkhOUDBib2JRSXliRFZySndBeFpmcTBtYmVvWXozODdfbVZzRW9SZ3prSmUxOVNLQThWSVVLa2F4QjBSUFI2d0x4UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "由於量子擔憂和人工智慧拋售打擊加密貨幣，比特幣跌至 5 萬美元",
+      "summary": [
+        "Yahoo Finance：由於量子擔憂和人工智慧拋售打擊加密貨幣，比特幣跌至 5 萬美元",
+        "Bloomberg Markets：由於人工智慧驅動的加密擔憂，比特幣跌破 5 萬美元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "由於量子擔憂和人工智慧拋售打擊加密貨幣，比特幣跌至 5 萬美元",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaVBHOFFBN2FvNnJxWmZtUTFERm11MDRQaGpHNUo4RExIYUhXdHVOODg3b0lGU2x5UnhPYm5EazBvUTM1VjVRUE9SUGh1eFNiZEYwby1YWDFieV9HdTIza29EQXFOY28zLTRPdFZ6cXRodUdGZTVaZkUxZm11VnRLX0plUmxfZXdWM3dBUWNOaEljdkU0SFJFVw?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "由於人工智慧驅動的加密擔憂，比特幣跌破 5 萬美元",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears"
         }
       ]
     }
