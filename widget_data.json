@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 15:56",
+  "updated_at": "2026-12-04 16:26",
   "taiwan": [
     {
       "rank": 1,
@@ -195,27 +195,6 @@
     },
     {
       "rank": 9,
-      "title": "美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚",
-      "summary": [
-        "自由時報：美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚",
-        "經濟日報：美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662472"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚",
-          "url": "https://money.udn.com/money/story/5599/9919259"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "美國庫存增加且產量創高　國際油價走跌",
       "summary": [
         "經濟日報：美國庫存增加且產量創高　國際油價走跌",
@@ -232,6 +211,27 @@
           "source": "自由時報",
           "title": "美國原油庫存暴增、產量再創紀錄  國際油價應聲重挫",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5662656"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "量子運算威脅幣圈安全　科技巨頭促升級防護比特幣重挫",
+      "summary": [
+        "經濟日報：量子運算威脅幣圈安全　科技巨頭促升級防護比特幣重挫",
+        "科技新報：量子運算威脅幣圈安全，科技巨頭促升級防護比特幣重挫"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "量子運算威脅幣圈安全　科技巨頭促升級防護比特幣重挫",
+          "url": "https://money.udn.com/money/story/5599/9919342"
+        },
+        {
+          "source": "科技新報",
+          "title": "量子運算威脅幣圈安全，科技巨頭促升級防護比特幣重挫",
+          "url": "https://infosecu.technews.tw/2026/12/04/stocks-rise-bitcoin-tumbles-on-encryption-worries/"
         }
       ]
     }
@@ -260,22 +260,22 @@
     },
     {
       "rank": 2,
-      "title": "OpenAI 和 Anthropic 揭露引發美國加密警告",
+      "title": "美國國家安全域性警告背後的人工智慧加密發現的更多細節浮出水面",
       "summary": [
-        "Financial Times：OpenAI 和 Anthropic 揭露引發美國加密警告",
-        "Investing.com：美國國家安全域性警告背後的人工智慧加密發現的更多細節浮出水面"
+        "Investing.com：美國國家安全域性警告背後的人工智慧加密發現的更多細節浮出水面",
+        "The Verge：關於加密人工智慧末日的謠言不斷出現"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Financial Times",
-          "title": "OpenAI 和 Anthropic 揭露引發美國加密警告",
-          "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1"
-        },
-        {
           "source": "Investing.com",
           "title": "美國國家安全域性警告背後的人工智慧加密發現的更多細節浮出水面",
           "url": "https://www.investing.com/news/stock-market-news/more-details-emerge-on-ai-encryption-discoveries-behind-nsa-warning-5065338"
+        },
+        {
+          "source": "The Verge",
+          "title": "關於加密人工智慧末日的謠言不斷出現",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
         }
       ]
     },
@@ -407,6 +407,27 @@
     },
     {
       "rank": 9,
+      "title": "Anthropic 將加入納斯達克 100 指數年度審核",
+      "summary": [
+        "Bloomberg Tech：Anthropic 將加入納斯達克 100 指數年度審核",
+        "Financial Times：Anthropic 將於 12 月加入納斯達克 100 指數"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Anthropic 將加入納斯達克 100 指數年度審核",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
+        },
+        {
+          "source": "Financial Times",
+          "title": "Anthropic 將於 12 月加入納斯達克 100 指數",
+          "url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "中國提新規 擬限制人類與機器人建立情感關係",
       "summary": [
         "BBC中文：中國提新規 擬限制人類與機器人建立情感關係",
@@ -423,27 +444,6 @@
           "source": "The Guardian",
           "title": "中國提出機器人伴侶的“情感殺手開關”",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYm9hWm04WmpVQV93dFZ2X3ctX0NmdUJDQUtKMi1XRkJHcjd1LWptUzJFa1dULXZSZWxNYkxCOHduajJVOGpmV0FxOGJmYUstMDFFdktxWmQ0MDRzdW9NMGFpc2xrZUhoMGs1dWxEZ3hFNzVydWtIalFFNHNyR19fNE1fU2hIcmhQc2FUSlRBQnVwQkt3UzQtU25LWEJSekV1bXh0WEwwTFNEdjg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "布魯克菲爾德遭遇英國稅務調查",
-      "summary": [
-        "Financial Times：布魯克菲爾德遭遇英國稅務調查",
-        "Investing.com：布魯克菲爾德因集團內部貸款面臨英國稅務調查"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "布魯克菲爾德遭遇英國稅務調查",
-          "url": "https://www.ft.com/content/3de95597-b594-46be-91ac-170b7220d058?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Investing.com",
-          "title": "布魯克菲爾德因集團內部貸款面臨英國稅務調查",
-          "url": "https://www.investing.com/news/stock-market-news/brookfield-faces-uk-tax-probe-over-intragroup-loans-ft-93CH-5066174"
         }
       ]
     }
