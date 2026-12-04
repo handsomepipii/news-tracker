@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-04 14:27",
+  "updated_at": "2026-12-04 14:56",
   "taiwan": [
     {
       "rank": 1,
+      "title": "AI威脅加密技術安全！比特幣重挫14％ 加密貨幣市值跌破2兆美元",
+      "summary": [
+        "自由時報：AI威脅加密技術安全！比特幣重挫14％ 加密貨幣市值跌破2兆美元",
+        "科技新報：AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
+        "商業周刊：AI突破威脅現行密碼技術，後量子加密成本恐超Y2K－MoneyDJ 理財網｜商周"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "AI威脅加密技術安全！比特幣重挫14％ 加密貨幣市值跌破2兆美元",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5662535"
+        },
+        {
+          "source": "科技新報",
+          "title": "AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
+          "url": "https://infosecu.technews.tw/2026/12/04/upgrading-encryption-is-y2k-without-a-deadline/"
+        },
+        {
+          "source": "商業周刊",
+          "title": "AI突破威脅現行密碼技術，後量子加密成本恐超Y2K－MoneyDJ 理財網｜商周",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FeU5YbzlXQ0RxWDgtWkxzbXRwUEJTLXZhZF9kVG1kbUh0Q1F2TGlQaFcxLUw0UEFYaXowdUdLZWRfTUlKWi12YzA5dmZFeGVQb0oyVkJtS3pRdmdBcFN1S3V2VlVOUQ?oc=5"
+        },
+        {
+          "source": "經濟日報",
+          "title": "加密幣市值跌破2兆美元 比特幣急補防線 升級共識恐趕不上 AI 威脅",
+          "url": "https://money.udn.com/money/story/122381/9920311"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "黃仁勳赴參院公開作證　川普發文暗示正在收看",
       "summary": [
         "自由時報：黃仁勳赴參院公開作證　川普發文暗示正在收看",
@@ -29,7 +61,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "參院聽證會兩黨圍剿黃仁勳　晶片流向與婚外情受矚目",
       "summary": [
         "自由時報：參院聽證會兩黨圍剿黃仁勳　晶片流向與婚外情受矚目",
@@ -56,7 +88,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "川普將首訪臺積電鳳凰城廠　黃仁勳是否同臺受矚",
       "summary": [
         "自由時報：川普將首訪臺積電鳳凰城廠　黃仁勳是否同臺受矚",
@@ -83,55 +115,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "AI威脅加密技術安全！比特幣重挫14％ 加密貨幣市值跌破2兆美元",
-      "summary": [
-        "自由時報：AI威脅加密技術安全！比特幣重挫14％ 加密貨幣市值跌破2兆美元",
-        "科技新報：AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
-        "商業周刊：AI突破威脅現行密碼技術，後量子加密成本恐超Y2K－MoneyDJ 理財網｜商周"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "AI威脅加密技術安全！比特幣重挫14％ 加密貨幣市值跌破2兆美元",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5662535"
-        },
-        {
-          "source": "科技新報",
-          "title": "AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
-          "url": "https://infosecu.technews.tw/2026/12/04/upgrading-encryption-is-y2k-without-a-deadline/"
-        },
-        {
-          "source": "商業周刊",
-          "title": "AI突破威脅現行密碼技術，後量子加密成本恐超Y2K－MoneyDJ 理財網｜商周",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FeU5YbzlXQ0RxWDgtWkxzbXRwUEJTLXZhZF9kVG1kbUh0Q1F2TGlQaFcxLUw0UEFYaXowdUdLZWRfTUlKWi12YzA5dmZFeGVQb0oyVkJtS3pRdmdBcFN1S3V2VlVOUQ?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
-      "summary": [
-        "自由時報：黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
-        "經濟日報：黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662474"
-        },
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
-          "url": "https://money.udn.com/money/story/5599/9919274"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "快訊／不來臺灣！小園海鬥「喪屍菸彈」風波後　傳加盟羅德",
       "summary": [
         "ETtoday：快訊／不來臺灣！小園海鬥「喪屍菸彈」風波後　傳加盟羅德",
@@ -148,6 +132,27 @@
           "source": "自由時報",
           "title": "獨家》電話打爆？何欣純考量標準曝 傳臺中市府有現任首長將留任",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662522"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
+      "summary": [
+        "自由時報：黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
+        "經濟日報：黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662474"
+        },
+        {
+          "source": "經濟日報",
+          "title": "黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
+          "url": "https://money.udn.com/money/story/5599/9919274"
         }
       ]
     },
@@ -287,6 +292,27 @@
     },
     {
       "rank": 3,
+      "title": "敘利亞稱，胡塞武裝聲稱發動攻擊，海軍司令在沙烏地阿拉伯演習中喪生",
+      "summary": [
+        "BBC World：敘利亞稱，胡塞武裝聲稱發動攻擊，海軍司令在沙烏地阿拉伯演習中喪生",
+        "Financial Times：敘利亞海軍司令和軍官在沙烏地阿拉伯遇害"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "敘利亞稱，胡塞武裝聲稱發動攻擊，海軍司令在沙烏地阿拉伯演習中喪生",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Financial Times",
+          "title": "敘利亞海軍司令和軍官在沙烏地阿拉伯遇害",
+          "url": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "英偉達黃仁勳面臨參議院嚴厲質問：“你出賣了你的國家”",
       "summary": [
         "Washington Post：英偉達黃仁勳面臨參議院嚴厲質問：“你出賣了你的國家”",
@@ -307,7 +333,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "俄羅斯記者在美國被拘留；俄羅斯提出反制措施",
       "summary": [
         "NHK新聞：俄羅斯記者在美國被拘留；俄羅斯提出反制措施",
@@ -328,7 +354,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "加密風險：為什麼人工智慧、量子運算引發安全性擔憂",
       "summary": [
         "Bloomberg Tech：加密風險：為什麼人工智慧、量子運算引發安全性擔憂",
@@ -349,7 +375,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "特斯拉和 SpaceX 尚未合併。 “我們不能保證我們會。”",
       "summary": [
         "TechCrunch：特斯拉和 SpaceX 尚未合併。 “我們不能保證我們會。”",
@@ -370,7 +396,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "致命車禍後紐約市將禁止快速電動腳踏車",
       "summary": [
         "BBC World：致命車禍後紐約市將禁止快速電動腳踏車",
@@ -391,7 +417,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "法院裁定澳洲雜貨巨頭 Woolworths 透過虛假折扣誤導顧客",
       "summary": [
         "BBC World：法院裁定澳洲雜貨巨頭 Woolworths 透過虛假折扣誤導顧客",
@@ -412,7 +438,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "中國提新規 擬限制人類與機器人建立情感關係",
       "summary": [
         "BBC中文：中國提新規 擬限制人類與機器人建立情感關係",
@@ -429,27 +455,6 @@
           "source": "The Guardian",
           "title": "中國提出機器人伴侶的“情感殺手開關”",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYm9hWm04WmpVQV93dFZ2X3ctX0NmdUJDQUtKMi1XRkJHcjd1LWptUzJFa1dULXZSZWxNYkxCOHduajJVOGpmV0FxOGJmYUstMDFFdktxWmQ0MDRzdW9NMGFpc2xrZUhoMGs1dWxEZ3hFNzVydWtIalFFNHNyR19fNE1fU2hIcmhQc2FUSlRBQnVwQkt3UzQtU25LWEJSekV1bXh0WEwwTFNEdjg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "布魯克菲爾德遭遇英國稅務調查",
-      "summary": [
-        "Financial Times：布魯克菲爾德遭遇英國稅務調查",
-        "Investing.com：布魯克菲爾德因集團內部貸款面臨英國稅務調查"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "布魯克菲爾德遭遇英國稅務調查",
-          "url": "https://www.ft.com/content/3de95597-b594-46be-91ac-170b7220d058?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Investing.com",
-          "title": "布魯克菲爾德因集團內部貸款面臨英國稅務調查",
-          "url": "https://www.investing.com/news/stock-market-news/brookfield-faces-uk-tax-probe-over-intragroup-loans-ft-93CH-5066174"
         }
       ]
     }
