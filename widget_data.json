@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 05:27",
+  "updated_at": "2026-12-05 05:57",
   "taiwan": [
     {
       "rank": 1,
@@ -78,27 +78,6 @@
     },
     {
       "rank": 4,
-      "title": "週日最熱「高溫飆33度」　下週5天北東有雨降溫",
-      "summary": [
-        "ETtoday：週日最熱「高溫飆33度」　下週5天北東有雨降溫",
-        "中時新聞：天氣》週末最大溫差14度！下週降溫、雨一路下5天"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "週日最熱「高溫飆33度」　下週5天北東有雨降溫",
-          "url": "https://www.ettoday.net/news/20261204/3283587.htm"
-        },
-        {
-          "source": "中時新聞",
-          "title": "天氣》週末最大溫差14度！下週降溫、雨一路下5天",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04NTR4eU8wS1NhdVVlNUg1VHVhS3BjY2lZQ0N2ZVFzTUpmR3p0aF9hQm1wZXNkbWJNWmVlaGZsbF8tTmsydy1zcklFc1Qtd3R1V3g0SFVmVnlHaUJJVFoyQTlKV1F5OFdHU2FFbXN3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "吳東亮領臺新新光金 8 地標聖誕點燈！銀行整併前林淑真籲防詐「認明官網」",
       "summary": [
         "科技新報：吳東亮領臺新新光金 8 地標聖誕點燈！銀行整併前林淑真籲防詐「認明官網」",
@@ -119,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "華邦電11月營收衝破300億元 再創新高",
       "summary": [
         "自由時報：華邦電11月營收衝破300億元 再創新高",
@@ -140,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "AI 打穿加密技術疑慮升溫，比特幣單日重挫近 14% 一度跌至 5 萬美元",
       "summary": [
         "INSIDE硬塞：AI 打穿加密技術疑慮升溫，比特幣單日重挫近 14% 一度跌至 5 萬美元",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "華新董事會決議處分華邦電30,000張",
       "summary": [
         "MoneyDJ理財網：華新董事會決議處分華邦電30,000張",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "川普參與臺積電亞利桑那新廠動土典禮  傳黃仁勳將缺席",
       "summary": [
         "自由時報：川普參與臺積電亞利桑那新廠動土典禮  傳黃仁勳將缺席",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "比爾蓋茲致函美國議員　籲將AI列為下屆國會優先要務",
       "summary": [
         "經濟日報：比爾蓋茲致函美國議員　籲將AI列為下屆國會優先要務",
@@ -222,23 +201,44 @@
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5663450"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "美國11月非農就業人數意外減少6千人　失業率降至4%",
+      "summary": [
+        "經濟日報：美國11月非農就業人數意外減少6千人　失業率降至4%",
+        "ETtoday：美國非農就業爆冷！11月反減6000人　失業率卻降至4%"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美國11月非農就業人數意外減少6千人　失業率降至4%",
+          "url": "https://money.udn.com/money/story/5599/9921108"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美國非農就業爆冷！11月反減6000人　失業率卻降至4%",
+          "url": "https://www.ettoday.net/news/20261204/3283691.htm"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "俄羅斯西部核設施火災造成5人死亡 國家通訊社",
+      "title": "俄羅斯薩羅夫一核研究中心發生事故，已致5人死亡",
       "summary": [
-        "NHK新聞：俄羅斯西部核設施火災造成5人死亡 國家通訊社",
+        "法廣RFI：俄羅斯薩羅夫一核研究中心發生事故，已致5人死亡",
         "Financial Times：俄羅斯秘密核武中心發生“嚴重事件”，五人死亡",
         "The Guardian：俄羅斯核子研究中心火災致五人死亡"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "俄羅斯西部核設施火災造成5人死亡 國家通訊社",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261204de86536"
+          "source": "法廣RFI",
+          "title": "俄羅斯薩羅夫一核研究中心發生事故，已致5人死亡",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261204-%E4%BF%84%E7%BE%85%E6%96%AF%E8%96%A9%E7%BE%85%E5%A4%AB%E4%B8%80%E6%A0%B8%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83%E7%99%BC%E7%94%9F%E4%BA%8B%E6%95%85%EF%BC%8C%E5%B7%B2%E8%87%B45%E4%BA%BA%E6%AD%BB%E4%BA%A1"
         },
         {
           "source": "Financial Times",
