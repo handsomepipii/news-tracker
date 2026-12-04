@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-04 09:56",
+  "updated_at": "2026-12-04 10:27",
   "taiwan": [
     {
       "rank": 1,
+      "title": "黃仁勳赴參院公開作證　川普發文暗示正在收看",
+      "summary": [
+        "自由時報：黃仁勳赴參院公開作證　川普發文暗示正在收看",
+        "經濟日報：黃仁勳赴參院公開作證　川普發文暗示正在收看",
+        "科技新報：黃仁勳聽證會重點整理，川普致電內幕、晶片走私疑雲一次看"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "黃仁勳赴參院公開作證　川普發文暗示正在收看",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662465"
+        },
+        {
+          "source": "經濟日報",
+          "title": "黃仁勳赴參院公開作證　川普發文暗示正在收看",
+          "url": "https://money.udn.com/money/story/5599/9919240"
+        },
+        {
+          "source": "科技新報",
+          "title": "黃仁勳聽證會重點整理，川普致電內幕、晶片走私疑雲一次看",
+          "url": "https://technews.tw/2026/12/04/jensen-huang-hearing-trump-call-chip-smuggling/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "參院聽證會兩黨圍剿黃仁勳　晶片流向與婚外情受矚目",
       "summary": [
         "自由時報：參院聽證會兩黨圍剿黃仁勳　晶片流向與婚外情受矚目",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "川普將首訪臺積電鳳凰城廠　黃仁勳是否同臺受矚",
       "summary": [
         "自由時報：川普將首訪臺積電鳳凰城廠　黃仁勳是否同臺受矚",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "CNBC：輝達晶片助訓練中國衛星AI　遭伊朗用於鎖定美軍目標",
       "summary": [
         "經濟日報：CNBC：輝達晶片助訓練中國衛星AI　遭伊朗用於鎖定美軍目標",
@@ -77,49 +104,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "比特幣暴跌逾13％失守5.2萬美元！AI加密技術突破引發市場恐慌",
-      "summary": [
-        "自由時報：比特幣暴跌逾13％失守5.2萬美元！AI加密技術突破引發市場恐慌",
-        "經濟日報：AI 威脅加密技術 比特幣暴跌至5萬美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "比特幣暴跌逾13％失守5.2萬美元！AI加密技術突破引發市場恐慌",
-          "url": "https://news.ltn.com.tw/news/aichannel/breakingnews/5662367"
-        },
-        {
-          "source": "經濟日報",
-          "title": "AI 威脅加密技術 比特幣暴跌至5萬美元",
-          "url": "https://money.udn.com/money/story/5599/9919075"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "歐盟初步認定Meta違反數位服務法　未有效防堵詐騙廣告",
-      "summary": [
-        "經濟日報：歐盟初步認定Meta違反數位服務法　未有效防堵詐騙廣告",
-        "自由時報：歐盟初步認定Meta違反數位服務法 未有效防堵詐騙廣告"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "歐盟初步認定Meta違反數位服務法　未有效防堵詐騙廣告",
-          "url": "https://money.udn.com/money/story/5599/9918877"
-        },
-        {
-          "source": "自由時報",
-          "title": "歐盟初步認定Meta違反數位服務法 未有效防堵詐騙廣告",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662363"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "虐死女信徒！「九天玄女」周雪收押禁見理由曝 楊繡惠嫂嫂交保",
       "summary": [
         "自由時報：虐死女信徒！「九天玄女」周雪收押禁見理由曝 楊繡惠嫂嫂交保",
@@ -140,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "2機車猛烈相撞！57歲騎士命危、74歲婦墜溝　消防隊搶救",
       "summary": [
         "ETtoday：2機車猛烈相撞！57歲騎士命危、74歲婦墜溝　消防隊搶救",
@@ -161,7 +146,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美國初領失業金人數降至18.1萬人　創1960年代以來新低",
       "summary": [
         "經濟日報：美國初領失業金人數降至18.1萬人　創1960年代以來新低",
@@ -182,7 +167,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "川普否認撤換戰爭部長　稱滿意赫格塞斯工作表現",
       "summary": [
         "經濟日報：川普否認撤換戰爭部長　稱滿意赫格塞斯工作表現",
@@ -203,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "黃仁勳首赴參院公開聽證會　國安與私人關係料成焦點",
       "summary": [
         "經濟日報：黃仁勳首赴參院公開聽證會　國安與私人關係料成焦點",
@@ -220,6 +205,27 @@
           "source": "自由時報",
           "title": "黃仁勳首赴參議院公開聽證會 直球對決國安與私人關係",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5662420"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
+      "summary": [
+        "自由時報：英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
+        "經濟日報：英國開北約第一槍　制裁俄版星鏈「曙光」開發商"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662437"
+        },
+        {
+          "source": "經濟日報",
+          "title": "英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
+          "url": "https://money.udn.com/money/story/5599/9919198"
         }
       ]
     }
@@ -323,58 +329,16 @@
     },
     {
       "rank": 5,
-      "title": "Snap 規格評測：2,195 美元的 AR 眼鏡尚未為消費者做好準備",
+      "title": "Backbone 的 PlayStation 操作控制器現在外觀更邪惡 DualShock",
       "summary": [
-        "Bloomberg Tech：Snap 規格評測：2,195 美元的 AR 眼鏡尚未為消費者做好準備",
-        "The Verge：Snap 售價 2,195 美元的擴增實境眼鏡來了，誰想要一些規格？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Snap 規格評測：2,195 美元的 AR 眼鏡尚未為消費者做好準備",
-          "url": "https://www.bloomberg.com/news/features/2026-12-03/snap-specs-review-2-195-ar-glasses-aren-t-ready-for-consumers"
-        },
-        {
-          "source": "The Verge",
-          "title": "Snap 售價 2,195 美元的擴增實境眼鏡來了，誰想要一些規格？",
-          "url": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "解釋者－英偉達面臨國會新一輪限制中國取得人工智慧晶片的推動",
-      "summary": [
-        "Investing.com：解釋者－英偉達面臨國會新一輪限制中國取得人工智慧晶片的推動",
-        "Bloomberg Tech：國會進一步採取更嚴格的中國人工智慧晶片限制措施"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "解釋者－英偉達面臨國會新一輪限制中國取得人工智慧晶片的推動",
-          "url": "https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5064726"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "國會進一步採取更嚴格的中國人工智慧晶片限制措施",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Backbone 的 PlayStation 友善操作控制器現在外觀更輕 DualShock",
-      "summary": [
-        "The Verge：Backbone 的 PlayStation 友善操作控制器現在外觀更輕 DualShock",
+        "The Verge：Backbone 的 PlayStation 操作控制器現在外觀更邪惡 DualShock",
         "TechCrunch：Backbone 進軍 PC 遊戲領域並推出全新 PlayStation 風格控制器"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "The Verge",
-          "title": "Backbone 的 PlayStation 友善操作控制器現在外觀更輕 DualShock",
+          "title": "Backbone 的 PlayStation 操作控制器現在外觀更邪惡 DualShock",
           "url": "https://www.theverge.com/tech/1048953/backbone-neo-playstation-mobile-controller-ios-android-pc-streaming"
         },
         {
@@ -385,7 +349,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "黃仁勳現場證詞：英偉達執行長出席參議院銀行委員會",
+      "summary": [
+        "Investing.com：黃仁勳現場證詞：英偉達執行長出席參議院銀行委員會",
+        "Financial Times：英偉達執行長黃仁勳在參議院作證的六個關鍵時刻"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "黃仁勳現場證詞：英偉達執行長出席參議院銀行委員會",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slip-ahead-of-huang-appearance-before-senate-committee-5064148"
+        },
+        {
+          "source": "Financial Times",
+          "title": "英偉達執行長黃仁勳在參議院作證的六個關鍵時刻",
+          "url": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "GameStop 在 eBay 上拍賣的 14,000 件遊戲紀念品總價值達 1 億美元",
       "summary": [
         "Tom's Hardware：GameStop 在 eBay 上拍賣的 14,000 件遊戲紀念品總價值達 1 億美元",
@@ -406,7 +391,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Meta 考慮將類似手機的裝置納入圍繞 Muse 構建的硬體「星座」中",
       "summary": [
         "Bloomberg Tech：Meta 考慮將類似手機的裝置納入圍繞 Muse 構建的硬體「星座」中",
@@ -427,7 +412,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "為什麼 GE Vernova 股票今天飆升？",
       "summary": [
         "Investing.com：為什麼 GE Vernova 股票今天飆升？",
@@ -444,6 +429,27 @@
           "source": "CNBC",
           "title": "GE Vernova 股價上漲，執行長發出強勁訂單訊號，緩解軟銀風險敞口擔憂",
           "url": "https://www.cnbc.com/investingclub/2026/12/03/homestretch-nsa-nvidia-ge-vernova.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "MiniMax 推出在中國晶片上執行的新人工智慧模型",
+      "summary": [
+        "Bloomberg Tech：MiniMax 推出在中國晶片上執行的新人工智慧模型",
+        "Investing.com：MiniMax推出專為國產晶片設計的M4 AI模型"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "MiniMax 推出在中國晶片上執行的新人工智慧模型",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips"
+        },
+        {
+          "source": "Investing.com",
+          "title": "MiniMax推出專為國產晶片設計的M4 AI模型",
+          "url": "https://www.investing.com/news/stock-market-news/minimax-unveils-m4-ai-model-engineered-for-domestic-chips-5065129"
         }
       ]
     }
