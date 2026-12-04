@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-04 18:26",
+  "updated_at": "2026-12-04 18:55",
   "taiwan": [
     {
       "rank": 1,
-      "title": "今高溫飆破30度！ 下週鋒面、東北季風接力報到",
-      "summary": [
-        "自由時報：今高溫飆破30度！ 下週鋒面、東北季風接力報到",
-        "TVBS新聞：天氣/週末更熱! 高溫上看33度 下週二鋒面接近週三影響 北東降雨機會增加轉濕涼｜TVBS新聞 @TVBSNEWS01",
-        "ETtoday：週日最熱「高溫飆33度」　下週5天北東有雨降溫"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "今高溫飆破30度！ 下週鋒面、東北季風接力報到",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5662482"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "天氣/週末更熱! 高溫上看33度 下週二鋒面接近週三影響 北東降雨機會增加轉濕涼｜TVBS新聞 @TVBSNEWS01",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02N0hsaThsV1M3MDZxbjBOLXJGVi1YTWh1SkpkZGJudXpwc2U2czVJdUEzRHo2anptemh4U2d5clo2NkhGLW0zRVBIanMzMHdxaVRZNHFn?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "週日最熱「高溫飆33度」　下週5天北東有雨降溫",
-          "url": "https://www.ettoday.net/news/20261204/3283587.htm"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "傳輝達晶片助訓練中國衛星AI用於鎖定美軍目標　黃仁勳稱將調查",
       "summary": [
         "經濟日報：傳輝達晶片助訓練中國衛星AI用於鎖定美軍目標　黃仁勳稱將調查",
@@ -52,6 +25,33 @@
           "source": "工商時報",
           "title": "黃仁勳難題再＋1... 輝達晶片涉助訓練中國衛星AI、伊朗用於鎖定美軍基地- 國際",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5amN0VW95b1dMX0w5NS1LSkVyQl8ySmVKVmRHVmRKVlFoVlN0ODdpOVZ6ZGo1NG5tZUJNUnJqRi1xUWNFMndUd2hVWnNxaVBRck50SFo5ZW5jMm82WV9F?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "冬天熱到33度！好天氣持續至下週一 天氣粉專曝轉雨降溫時間",
+      "summary": [
+        "自由時報：冬天熱到33度！好天氣持續至下週一 天氣粉專曝轉雨降溫時間",
+        "TVBS新聞：天氣/週末更熱! 高溫上看33度 下週二鋒面接近週三影響 北東降雨機會增加轉濕涼｜TVBS新聞 @TVBSNEWS01",
+        "ETtoday：週日最熱「高溫飆33度」　下週5天北東有雨降溫"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "冬天熱到33度！好天氣持續至下週一 天氣粉專曝轉雨降溫時間",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5662561"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "天氣/週末更熱! 高溫上看33度 下週二鋒面接近週三影響 北東降雨機會增加轉濕涼｜TVBS新聞 @TVBSNEWS01",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02N0hsaThsV1M3MDZxbjBOLXJGVi1YTWh1SkpkZGJudXpwc2U2czVJdUEzRHo2anptemh4U2d5clo2NkhGLW0zRVBIanMzMHdxaVRZNHFn?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "週日最熱「高溫飆33度」　下週5天北東有雨降溫",
+          "url": "https://www.ettoday.net/news/20261204/3283587.htm"
         }
       ]
     },
@@ -359,6 +359,27 @@
     },
     {
       "rank": 7,
+      "title": "由於人工智慧相關加密擔憂刺激升級推動，亞洲網路安全股票上漲",
+      "summary": [
+        "Investing.com：由於人工智慧相關加密擔憂刺激升級推動，亞洲網路安全股票上漲",
+        "Nikkei Asia：人工智慧威脅引發亞洲網路安全股上漲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "由於人工智慧相關加密擔憂刺激升級推動，亞洲網路安全股票上漲",
+          "url": "https://www.investing.com/news/stock-market-news/asian-cybersecurity-stocks-gain-as-airelated-encryption-fears-spur-upgrade-push-5066030"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "人工智慧威脅引發亞洲網路安全股上漲",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0hxYm5WNmNBaENqVU5RaEhHTWsxZ3l5cTNzcjN6U3VmV3hHQVczVmJNY3M2LUxyYjdNbXpXUGJjRmVtcWVJRVQ4ekRkeFZCOTY2R2pwVlFjcXY0eU5SbG9JWFN3TmM2blV1S1lZd0JkR2NLNXBvMXp5a2cwOHRXSXoyMDNMTV9weEFiVEtKRkk1OGFVS3BNdEc1WQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "OpenAI 報告引發人工智慧擔憂後軟銀集團股價下跌",
       "summary": [
         "Bloomberg Markets：OpenAI 報告引發人工智慧擔憂後軟銀集團股價下跌",
@@ -379,7 +400,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "布魯克菲爾德遭遇英國稅務調查",
       "summary": [
         "Financial Times：布魯克菲爾德遭遇英國稅務調查",
@@ -400,44 +421,23 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "比特幣價格前景：量子密碼學的擔憂將如何發揮？",
+      "rank": 10,
+      "title": "由於對人工智慧的懷疑超過美國資料，新興市場股市下跌",
       "summary": [
-        "Investing.com：比特幣價格前景：量子密碼學的擔憂將如何發揮？",
-        "Yahoo Finance：為什麼對量子運算的擔憂導致加密代幣價格下跌"
+        "Bloomberg Tech：由於對人工智慧的懷疑超過美國資料，新興市場股市下跌",
+        "Yahoo Finance：隨著人工智慧恐慌回歸，股市下跌，比特幣因加密擔憂而延續跌勢"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "比特幣價格前景：量子密碼學的擔憂將如何發揮？",
-          "url": "https://www.investing.com/news/stock-market-news/bitcoin-price-outlook-how-will-quantum-cryptography-concerns-play-out-93CH-5066183"
+          "source": "Bloomberg Tech",
+          "title": "由於對人工智慧的懷疑超過美國資料，新興市場股市下跌",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data"
         },
         {
           "source": "Yahoo Finance",
-          "title": "為什麼對量子運算的擔憂導致加密代幣價格下跌",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlZmNVZWRkFEVjA0LTVXeGF0UlhwYnB4X2Q5VUUxaGZTYXY0RnhkMTdZTkdIUExtU2g5X04tOTlOVERCaUNoZk1DVVlOcDExQjNWZUQ0TVpmQVNoZm5DS0wySGItMVdGNDZKQ3plRkE5akxYN095c2VOTE55MWRhUlJFTmowQ1Y5MWZUaHp6d1YwcTJzbGVjRVFEYVBWazRWUDZ4cHE2NkZlTDZ6VGQtT09HaHI0Vjl2N0FONENR?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Kioxia 宣佈回購 137 億美元股票併申請美國上市",
-      "summary": [
-        "Investing.com：Kioxia 宣佈回購 137 億美元股票併申請美國上市",
-        "Nikkei Asia：日本 Kioxia 宣佈回購高達 136 億美元的股票"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "Kioxia 宣佈回購 137 億美元股票併申請美國上市",
-          "url": "https://www.investing.com/news/stock-market-news/kioxia-to-buy-back-up-to-137-bln-shares-files-for-us-listing-5066320"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "日本 Kioxia 宣佈回購高達 136 億美元的股票",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXJVUTV3T3JpTlhVZ2dQNlpvdWRmZzlVNkp3S1JyN1lTN24wazZjNjg3aHZwS3NKRUJJNTlsUlFIdGdGMUNnV1JlMnNSWTlPandreDBkbE1rdlVfOVlKR1plMXJBNTFLM0tKNG5fV1hxQjFJWlc0dmU0elU3Z1J5czlDUl9LT2p0V1I4WXk5ZW5MNFBsM1J1Z1RvbVhqOWpSaWNZdg?oc=5"
+          "title": "隨著人工智慧恐慌回歸，股市下跌，比特幣因加密擔憂而延續跌勢",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTc0WGg3VEo1dHVSdlBUSFFyNVFOOGQxelR1NTRpOVozSUloSlZUWmt1azlFSlk2VnlWRXVoYkQ5bzJyNTVJWERhb3RFTE5YNF9ibElXclJOR09OeDY2VHRHY2tUcnNxNWVRNFA3d01lZzhrT2ZmbWU2N1ZDUExZdk9MX3Z5MFJYSDhLa2VLOA?oc=5"
         }
       ]
     }
