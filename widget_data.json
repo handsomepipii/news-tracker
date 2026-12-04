@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 15:26",
+  "updated_at": "2026-12-04 15:56",
   "taiwan": [
     {
       "rank": 1,
@@ -84,6 +84,33 @@
     },
     {
       "rank": 4,
+      "title": "Tesla Cybercab 無人計程車首度登臺！雙座、無方向盤設計 6 城市巡展",
+      "summary": [
+        "自由時報：Tesla Cybercab 無人計程車首度登臺！雙座、無方向盤設計 6 城市巡展",
+        "科技新報：沒方向盤的特斯拉無人車 Cybercab 今天開始全臺巡迴",
+        "INSIDE硬塞：Tesla Cybercab 無人駕駛計程車首度登臺，巡迴全臺六座城市、揭雙座設計與純視覺自駕技術"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "Tesla Cybercab 無人計程車首度登臺！雙座、無方向盤設計 6 城市巡展",
+          "url": "https://auto.ltn.com.tw/news/33627"
+        },
+        {
+          "source": "科技新報",
+          "title": "沒方向盤的特斯拉無人車 Cybercab 今天開始全臺巡迴",
+          "url": "https://technews.tw/2026/12/04/tesla-cybercab-taiwan-tour/"
+        },
+        {
+          "source": "INSIDE硬塞",
+          "title": "Tesla Cybercab 無人駕駛計程車首度登臺，巡迴全臺六座城市、揭雙座設計與純視覺自駕技術",
+          "url": "https://www.inside.com.tw/article/43099-tesla-cybercab-taiwan"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "快訊／不來臺灣！小園海鬥「喪屍菸彈」風波後　傳加盟羅德",
       "summary": [
         "ETtoday：快訊／不來臺灣！小園海鬥「喪屍菸彈」風波後　傳加盟羅德",
@@ -104,7 +131,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
       "summary": [
         "自由時報：黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
@@ -125,7 +152,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "今高溫飆破30度！ 下週鋒面、東北季風接力報到",
       "summary": [
         "自由時報：今高溫飆破30度！ 下週鋒面、東北季風接力報到",
@@ -146,7 +173,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
       "summary": [
         "科技新報：AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
@@ -167,49 +194,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "黃仁勳國會作證　稱不知川普是輝達投資人",
-      "summary": [
-        "自由時報：黃仁勳國會作證　稱不知川普是輝達投資人",
-        "經濟日報：黃仁勳國會作證　稱不知川普是輝達投資人"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黃仁勳國會作證　稱不知川普是輝達投資人",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662471"
-        },
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳國會作證　稱不知川普是輝達投資人",
-          "url": "https://money.udn.com/money/story/5599/9919249"
-        }
-      ]
-    },
-    {
       "rank": 9,
-      "title": "美眾議員閉門詢問九小時 輝達法務長泰特證詞 與黃仁勳有多處矛盾",
-      "summary": [
-        "經濟日報：美眾議員閉門詢問九小時 輝達法務長泰特證詞 與黃仁勳有多處矛盾",
-        "公視新聞：輝達法務長眾院閉門作證 部分說法與黃仁勳矛盾"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美眾議員閉門詢問九小時 輝達法務長泰特證詞 與黃仁勳有多處矛盾",
-          "url": "https://money.udn.com/money/story/5599/9919006"
-        },
-        {
-          "source": "公視新聞",
-          "title": "輝達法務長眾院閉門作證 部分說法與黃仁勳矛盾",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pV2tla3BjR1MwTEtQbmo1M0FYT0sxYllwaTFPR1YyT0pGSnQxY3NkQ3pSOHB4WEl5cDM4b3M1dVRaLWJqS3NyMi1MVWRjbVk?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚",
       "summary": [
         "自由時報：美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚",
@@ -226,6 +211,27 @@
           "source": "經濟日報",
           "title": "美參院要求商務部長說明輝達議題　缺席12月聽證會將遭傳喚",
           "url": "https://money.udn.com/money/story/5599/9919259"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國庫存增加且產量創高　國際油價走跌",
+      "summary": [
+        "經濟日報：美國庫存增加且產量創高　國際油價走跌",
+        "自由時報：美國原油庫存暴增、產量再創紀錄  國際油價應聲重挫"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美國庫存增加且產量創高　國際油價走跌",
+          "url": "https://money.udn.com/money/story/5599/9919283"
+        },
+        {
+          "source": "自由時報",
+          "title": "美國原油庫存暴增、產量再創紀錄  國際油價應聲重挫",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5662656"
         }
       ]
     }
