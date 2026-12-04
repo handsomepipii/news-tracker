@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 16:56",
+  "updated_at": "2026-12-04 17:26",
   "taiwan": [
     {
       "rank": 1,
@@ -105,27 +105,6 @@
     },
     {
       "rank": 5,
-      "title": "黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
-      "summary": [
-        "自由時報：黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
-        "經濟日報：黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662474"
-        },
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳赴美參院作證　民主黨議員華倫指控他說謊企圖卸責",
-          "url": "https://money.udn.com/money/story/5599/9919274"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "今高溫飆破30度！ 下週鋒面、東北季風接力報到",
       "summary": [
         "自由時報：今高溫飆破30度！ 下週鋒面、東北季風接力報到",
@@ -146,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
       "summary": [
         "科技新報：AI 突破威脅現行密碼技術  後量子加密成本恐超 Y2K",
@@ -167,7 +146,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美國庫存增加且產量創高　國際油價走跌",
       "summary": [
         "經濟日報：美國庫存增加且產量創高　國際油價走跌",
@@ -188,7 +167,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "量子運算威脅幣圈安全　科技巨頭促升級防護比特幣重挫",
       "summary": [
         "經濟日報：量子運算威脅幣圈安全　科技巨頭促升級防護比特幣重挫",
@@ -209,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "黃仁勳參院作證遭輪番質問！一改往日自信 說話吞吞吐吐還咬唇",
       "summary": [
         "經濟日報：黃仁勳參院作證遭輪番質問！一改往日自信 說話吞吞吐吐還咬唇",
@@ -226,6 +205,27 @@
           "source": "ETtoday",
           "title": "黃仁勳遭參院輪番提問！反常態「頻咬唇」失自信　出軌走私全曝光",
           "url": "https://www.ettoday.net/news/20261204/3283250.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "瑞薩傳收購夏普龜山第 2 工廠、生產 AI 半導體",
+      "summary": [
+        "科技新報：瑞薩傳收購夏普龜山第 2 工廠、生產 AI 半導體",
+        "MoneyDJ理財網：瑞薩傳收購夏普龜山第2工廠、生產AI半導體"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "瑞薩傳收購夏普龜山第 2 工廠、生產 AI 半導體",
+          "url": "https://technews.tw/2026/12/04/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "瑞薩傳收購夏普龜山第2工廠、生產AI半導體",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcWZna2prZ2RxODgwS1YzU3ozTVdjWXhWajFrQlRJTmVsOTRoZy1uYk1tcThVWDlRQUtBamcySWpzVm1Eb2V6UWhLZVhlVW9yVHJJd0NqcHF5eWhqLXlNV3F2bTRRZXRNTVBoRnMxZmxGQVJBdXlJLTVyX1Q0eC1veVo1LVR0Q0stTzRTZHZxTUxPZw?oc=5"
         }
       ]
     }
