@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 12:26",
+  "updated_at": "2026-12-04 12:57",
   "taiwan": [
     {
       "rank": 1,
@@ -132,27 +132,6 @@
     },
     {
       "rank": 6,
-      "title": "英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
-      "summary": [
-        "自由時報：英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
-        "經濟日報：英國開北約第一槍　制裁俄版星鏈「曙光」開發商"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662437"
-        },
-        {
-          "source": "經濟日報",
-          "title": "英國開北約第一槍　制裁俄版星鏈「曙光」開發商",
-          "url": "https://money.udn.com/money/story/5599/9919198"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "眾院情報委員會以國安為由　要求黃仁勳9日出席秘密聽證會",
       "summary": [
         "自由時報：眾院情報委員會以國安為由　要求黃仁勳9日出席秘密聽證會",
@@ -173,7 +152,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "黃仁勳：不認為Megaspeed曾將輝達晶片轉運至中國",
       "summary": [
         "自由時報：黃仁勳：不認為Megaspeed曾將輝達晶片轉運至中國",
@@ -194,7 +173,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "黃仁勳國會作證　坦言曾和黃樂及輝達高階主管發生關係",
       "summary": [
         "自由時報：黃仁勳國會作證　坦言曾和黃樂及輝達高階主管發生關係",
@@ -215,7 +194,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "歐股收盤近乎持平　倫敦FTSE 100指數續創新高",
       "summary": [
         "經濟日報：歐股收盤近乎持平　倫敦FTSE 100指數續創新高",
@@ -232,6 +211,27 @@
           "source": "自由時報",
           "title": "歐股收盤近乎持平　倫敦FTSE 100指數續創新高",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5662462"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美日財長視訊共商日圓前景　市場預期將有聯合行動",
+      "summary": [
+        "自由時報：美日財長視訊共商日圓前景　市場預期將有聯合行動",
+        "經濟日報：美日財長視訊共商日圓前景　市場預期將有聯合行動"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美日財長視訊共商日圓前景　市場預期將有聯合行動",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5662469"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美日財長視訊共商日圓前景　市場預期將有聯合行動",
+          "url": "https://money.udn.com/money/story/5599/9919244"
         }
       ]
     }
@@ -266,27 +266,6 @@
     },
     {
       "rank": 2,
-      "title": "比特幣下滑和網路安全股票因加密警告而上漲",
-      "summary": [
-        "Yahoo Finance：比特幣下滑和網路安全股票因加密警告而上漲",
-        "Bloomberg Tech：由於對加密的擔憂導致加密貨幣和銀行股下跌，網路股票飆升"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "比特幣下滑和網路安全股票因加密警告而上漲",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOUJhSWVhLUdfc2ZuUHhqYnZKNmZmc2tLTnJnSmtLY1lyRFpVaUswR3ItZV90NVgwMDA5MDc2aThfUWQxZ2g2ZXJnVG83aWFYRndrZ25DcGQ1YlRFM0FxeTRyUGlmaS1Gdld6a3ByT2t1MVY1R0xVMWxvaDBLajVYMWRKbG5Ib1NUdkF5SFgwZWFvSDc4SW1maWNBaGM0cENtY2JCUXByOTU?oc=5"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "由於對加密的擔憂導致加密貨幣和銀行股下跌，網路股票飆升",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/cyber-stocks-soar-as-encryption-fears-sink-crypto-bank-shares"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "人工智慧正在威脅吞噬加密貨幣貿易",
       "summary": [
         "WSJ Markets：人工智慧正在威脅吞噬加密貨幣貿易",
@@ -307,70 +286,28 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "訊息人士告訴 CNBC，特斯拉和 SpaceX 計劃在聖誕節前宣佈合併",
+      "rank": 3,
+      "title": "由於對加密的擔憂導致加密貨幣和銀行股下跌，網路股票飆升",
       "summary": [
-        "CNBC：訊息人士告訴 CNBC，特斯拉和 SpaceX 計劃在聖誕節前宣佈合併",
-        "Yahoo Finance：特斯拉和 SpaceX 可能在聖誕節前合併：報告"
+        "Bloomberg Tech：由於對加密的擔憂導致加密貨幣和銀行股下跌，網路股票飆升",
+        "Yahoo Finance：隨著加密恐懼席捲加密市場，比特幣下跌，網路安全和量子上漲：AlphaCheck"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "CNBC",
-          "title": "訊息人士告訴 CNBC，特斯拉和 SpaceX 計劃在聖誕節前宣佈合併",
-          "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+          "source": "Bloomberg Tech",
+          "title": "由於對加密的擔憂導致加密貨幣和銀行股下跌，網路股票飆升",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/cyber-stocks-soar-as-encryption-fears-sink-crypto-bank-shares"
         },
         {
           "source": "Yahoo Finance",
-          "title": "特斯拉和 SpaceX 可能在聖誕節前合併：報告",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmNMVzE1TkppcFF0T05DVE05R2VTRnFzY2Y5cXYzNkZ6QkdOWUs1cmtuUVV3MmdnTTBIb2NYNTNZaGhyeW5YTGZqQzNaanR1SDBDb3NWSGJiZmlhdjVuLUh3SXJfclNrSE94YWczd1ViQ2pQblZVR3dlaXdqV3VRUXFHNGRBN2dDUGN1UjJCLTZOVGZEak11YnhXVzNzMllRYXZVTkIxQ2h0QS1Y?oc=5"
+          "title": "隨著加密恐懼席捲加密市場，比特幣下跌，網路安全和量子上漲：AlphaCheck",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaDFsaERyZDZzMW00cllzOGJjYWY2bm94ZTZna3ZVV3N5amxpQzJHQVNRLWNEUDNxX3NBNmtLODhTeDVUX1JNWUJBNFZpOHFZNzY1SUluVzFiSGZURjRGWnJrV3ZGUTMwV2JRQ09sdm5VNnNDazlrbjl3SmFBZTRKazJOVTRXcy13S1hUcVZVSEd0eXAwWmJkcG1KSTQyajNOS0QtX1hJdmk3NzBuZGU2ZlQ3amFsWUd5VXdZN1Izb0Jnd2pySnlDbXBWNkc1ZnducUE?oc=5"
         }
       ]
     },
     {
-      "rank": 5,
-      "title": "解釋者-為什麼要展開保護加密免受人工智慧和量子電腦攻擊的競賽",
-      "summary": [
-        "Investing.com：解釋者-為什麼要展開保護加密免受人工智慧和量子電腦攻擊的競賽",
-        "Bloomberg Tech：加密風險：為什麼人工智慧、量子運算引發安全性擔憂"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "解釋者-為什麼要展開保護加密免受人工智慧和量子電腦攻擊的競賽",
-          "url": "https://www.investing.com/news/stock-market-news/explainerwhy-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers-5065073"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "加密風險：為什麼人工智慧、量子運算引發安全性擔憂",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/encryption-risks-why-ai-quantum-computing-are-raising-security-fears"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "YouTube TV 的基本套餐價格上漲後現為每月 89.99 美元",
-      "summary": [
-        "The Verge：YouTube TV 的基本套餐價格上漲後現為每月 89.99 美元",
-        "TechCrunch：YouTube TV 的基本套餐價格上漲 7 美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Verge",
-          "title": "YouTube TV 的基本套餐價格上漲後現為每月 89.99 美元",
-          "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "YouTube TV 的基本套餐價格上漲 7 美元",
-          "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 4,
       "title": "黃仁勳在國會山莊作證第二天，股市下跌",
       "summary": [
         "Bloomberg Markets：黃仁勳在國會山莊作證第二天，股市下跌",
@@ -391,7 +328,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "AI 編碼新創公司 Cognition 在新一輪融資中估值達 780 億美元",
       "summary": [
         "Bloomberg Tech：AI 編碼新創公司 Cognition 在新一輪融資中估值達 780 億美元",
@@ -412,7 +349,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "敘利亞稱，胡塞武裝聲稱發動攻擊，海軍司令在沙烏地阿拉伯演習中喪生",
       "summary": [
         "BBC World：敘利亞稱，胡塞武裝聲稱發動攻擊，海軍司令在沙烏地阿拉伯演習中喪生",
@@ -433,7 +370,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "中國尋求規範人類與機器人之間的關係",
       "summary": [
         "BBC World：中國尋求規範人類與機器人之間的關係",
@@ -450,6 +387,69 @@
           "source": "BBC中文",
           "title": "中國提新規 擬限制人類與機器人建立情感關係",
           "url": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "英偉達黃仁勳面臨參議院嚴厲質問：“你出賣了你的國家”",
+      "summary": [
+        "Washington Post：英偉達黃仁勳面臨參議院嚴厲質問：“你出賣了你的國家”",
+        "Bloomberg Tech：參議員加萊戈稱英偉達的黃仁勳「出賣」了他的國家"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "英偉達黃仁勳面臨參議院嚴厲質問：“你出賣了你的國家”",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDRObTNjeWZTS29Qa2luQlhQVXJkZzlNRk42R0hwYXdidmJnanp1LXB6U2VLdFhVSV9MY19kWTZUbzRIMTM0UXU0bmZhUzBvb2ZVY1hWYktSX1J5X21kaHp5cGUxeTVLSWEtU0Q3X0wtcWoxVlB6VEVqVW1SWmtfc1RKZmJlbjdFOGs2dDZQRGFnMFFBdjQ5YVNoeEw5My04TGtUZnA5SEEyVDFoMUgtVVlubjh0anFocUpvVXVxTEVXd3dZ?oc=5"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "參議員加萊戈稱英偉達的黃仁勳「出賣」了他的國家",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/sen-gallego-says-nvidia-s-jensen-huang-sold-out-his-country"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "俄羅斯記者在美國被拘留；俄羅斯提出反制措施",
+      "summary": [
+        "NHK新聞：俄羅斯記者在美國被拘留；俄羅斯提出反制措施",
+        "Washington Post：俄羅斯記者因涉嫌違反制裁被國土安全部拘留"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "俄羅斯記者在美國被拘留；俄羅斯提出反制措施",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261204de86046"
+        },
+        {
+          "source": "Washington Post",
+          "title": "俄羅斯記者因涉嫌違反制裁被國土安全部拘留",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGlmX3l3bjczY0VnZDFGem5SUEYxdF9oZklVR1NwMFI0dlZ2QW01YmkxdG02NUJmVzh6N1NLaEdfWVg3WXBSejBqQ3hnTHJSajNNWV9yZTdnYm10ZUZVVXlOQUhMS19xNTlfRDI1bE5VY0U1MEJMMjNiX3dac3hlUE5lR1pMX2lWSUdnQXJJQTVCMzI4NjBPYWdyX3N4Z0RBRTlFTWFpNUo3SXN3VEdGcXZUZnJXdThoSF9LX20wdkYzMHA0eDRN?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "致命車禍後紐約市將禁止快速電動腳踏車",
+      "summary": [
+        "BBC World：致命車禍後紐約市將禁止快速電動腳踏車",
+        "The Guardian：紐約市議會透過立法禁止最快的電動腳踏車"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "致命車禍後紐約市將禁止快速電動腳踏車",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian",
+          "title": "紐約市議會透過立法禁止最快的電動腳踏車",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbzJEcC1odEVRYVJkd1VrRUdVOUQ0Q3FSRVd1cVBrQ1BPOVpheDBJeDY2Q20wTUhreTBsRXFSdW0wXy1kMEsxWFNWbXJyekJ4T3BYaC1nWEhXLUxHR2h0YXE3eWRrUEFQeDRqVU1PQ1ZwdGs3ZTZqOUMxbTdRZjhYLUVxVDc1SU0?oc=5"
         }
       ]
     }
