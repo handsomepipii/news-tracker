@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-04 17:26",
+  "updated_at": "2026-12-04 17:56",
   "taiwan": [
     {
       "rank": 1,
+      "title": "今高溫飆破30度！ 下週鋒面、東北季風接力報到",
+      "summary": [
+        "自由時報：今高溫飆破30度！ 下週鋒面、東北季風接力報到",
+        "TVBS新聞：天氣/週末更熱! 高溫上看33度 下週二鋒面接近週三影響 北東降雨機會增加轉濕涼｜TVBS新聞 @TVBSNEWS01",
+        "ETtoday：週日最熱「高溫飆33度」　下週5天北東有雨降溫"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "今高溫飆破30度！ 下週鋒面、東北季風接力報到",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5662482"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "天氣/週末更熱! 高溫上看33度 下週二鋒面接近週三影響 北東降雨機會增加轉濕涼｜TVBS新聞 @TVBSNEWS01",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02N0hsaThsV1M3MDZxbjBOLXJGVi1YTWh1SkpkZGJudXpwc2U2czVJdUEzRHo2anptemh4U2d5clo2NkhGLW0zRVBIanMzMHdxaVRZNHFn?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "週日最熱「高溫飆33度」　下週5天北東有雨降溫",
+          "url": "https://www.ettoday.net/news/20261204/3283587.htm"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "川普將首訪臺積電鳳凰城廠　黃仁勳是否同臺受矚",
       "summary": [
         "自由時報：川普將首訪臺積電鳳凰城廠　黃仁勳是否同臺受矚",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "傳輝達晶片助訓練中國衛星AI用於鎖定美軍目標　黃仁勳稱將調查",
       "summary": [
         "經濟日報：傳輝達晶片助訓練中國衛星AI用於鎖定美軍目標　黃仁勳稱將調查",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Tesla Cybercab 無人計程車首度登臺！雙座、無方向盤設計 6 城市巡展",
       "summary": [
         "自由時報：Tesla Cybercab 無人計程車首度登臺！雙座、無方向盤設計 6 城市巡展",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "快訊／不來臺灣！小園海鬥「喪屍菸彈」風波後　傳加盟羅德",
       "summary": [
         "ETtoday：快訊／不來臺灣！小園海鬥「喪屍菸彈」風波後　傳加盟羅德",
@@ -100,27 +127,6 @@
           "source": "自由時報",
           "title": "獨家》電話打爆？何欣純考量標準曝 傳臺中市府有現任首長將留任",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662522"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "今高溫飆破30度！ 下週鋒面、東北季風接力報到",
-      "summary": [
-        "自由時報：今高溫飆破30度！ 下週鋒面、東北季風接力報到",
-        "TVBS新聞：天氣/週末更熱! 高溫上看33度 下週二鋒面接近週三影響 北東降雨機會增加轉濕涼｜TVBS新聞 @TVBSNEWS01"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "今高溫飆破30度！ 下週鋒面、東北季風接力報到",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5662482"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "天氣/週末更熱! 高溫上看33度 下週二鋒面接近週三影響 北東降雨機會增加轉濕涼｜TVBS新聞 @TVBSNEWS01",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02N0hsaThsV1M3MDZxbjBOLXJGVi1YTWh1SkpkZGJudXpwc2U2czVJdUEzRHo2anptemh4U2d5clo2NkhGLW0zRVBIanMzMHdxaVRZNHFn?oc=5"
         }
       ]
     },
