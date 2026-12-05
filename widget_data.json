@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 23:26",
+  "updated_at": "2026-12-05 23:56",
   "taiwan": [
     {
       "rank": 1,
@@ -248,27 +248,6 @@
     },
     {
       "rank": 2,
-      "title": "CIA與FBI網路攻擊：中國駭客組織參與？美國紙本報告",
-      "summary": [
-        "NHK新聞：CIA與FBI網路攻擊：中國駭客組織參與？美國紙本報告",
-        "法廣RFI：美官員稱對中情局等機構系統入侵或為中國關聯駭客使用AI工具所為"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "CIA與FBI網路攻擊：中國駭客組織參與？美國紙本報告",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86721"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "美官員稱對中情局等機構系統入侵或為中國關聯駭客使用AI工具所為",
-          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261205-%E7%BE%8E%E5%AE%98%E5%93%A1%E7%A8%B1%E5%B0%8D%E4%B8%AD%E6%83%85%E5%B1%80%E7%AD%89%E6%A9%9F%E6%A7%8B%E7%B3%BB%E7%B5%B1%E5%85%A5%E4%BE%B5%E6%88%96%E7%82%BA%E4%B8%AD%E5%9C%8B%E9%97%9C%E8%81%AF%E9%BB%91%E5%AE%A2%E4%BD%BF%E7%94%A8ai%E5%B7%A5%E5%85%B7%E6%89%80%E7%82%BA"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "美軍戰鬥機在霍爾木茲海峽被擊落 飛行員獲救",
       "summary": [
         "BBC World：美軍戰鬥機在霍爾木茲海峽被擊落 飛行員獲救",
@@ -289,7 +268,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "美國駐聯合國大使麥克沃爾茲被任命為新任白宮新聞秘書",
       "summary": [
         "BBC World：美國駐聯合國大使麥克沃爾茲被任命為新任白宮新聞秘書",
@@ -310,7 +289,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "川普任命麥可沃爾茲為白宮新聞秘書",
       "summary": [
         "CNBC：川普任命麥可沃爾茲為白宮新聞秘書",
@@ -331,7 +310,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "武裝份子襲擊巴基斯坦礦井，造成五人死亡，外國人質被扣押",
       "summary": [
         "BBC World：武裝份子襲擊巴基斯坦礦井，造成五人死亡，外國人質被扣押",
@@ -352,62 +331,77 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "美國銀行的 Kiremidjian 認為邁阿密金融業的成長將填滿新大樓",
+      "rank": 6,
+      "title": "人工智慧的繁榮意味著世界現在比以往任何時候都擁有更多的億萬富翁",
       "summary": [
-        "Bloomberg Markets：美國銀行的 Kiremidjian 認為邁阿密金融業的成長將填滿新大樓"
+        "Washington Post：人工智慧的繁榮意味著世界現在比以往任何時候都擁有更多的億萬富翁"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "美國銀行的 Kiremidjian 認為邁阿密金融業的成長將填滿新大樓",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers"
+          "source": "Washington Post",
+          "title": "人工智慧的繁榮意味著世界現在比以往任何時候都擁有更多的億萬富翁",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQUlNVk5VUHp6VTlzZGcyZHh5ckJLQkFwLUEtbGlsdFhlWV9ITzlEZmJ0Z29qOE5rejB5Tk4xa2FtUDNLakJWVGtTU0ZXWFA0Wl9iQ2piS0RqOWJzYWRmVnNLZjBoS2ZmUXpJS2NGTmNlTFJCcHoySm1fdkRKeTI1MEZrQV9mSDVfc3JqSXR0alBtWW5CTGZzbg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "民主黨調查向公園管理局捐款 3.45 億美元——以及是否用於川普專案",
+      "summary": [
+        "Washington Post：民主黨調查向公園管理局捐款 3.45 億美元——以及是否用於川普專案"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "民主黨調查向公園管理局捐款 3.45 億美元——以及是否用於川普專案",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTF3czFjNnhOckd4b3BKdGxqRUxXZV9hRzNyWHB1a3ZVSFI1Z0hLQXJvZF9TcTQ4b0UwOWxsWXpScFVjcVpoSkNZSUMyaE1ia0d0ZEM0amNHTmtzYkNYM21aY0Y3ekNWSjl6WHg2NDViTnc3eWRUUGdMWnZpTjgtZDVmTGVtbXFiQjMtM2M4YkdLZVlZcmdFaUhLT1pjU1ZvZ21KdGw0Qkc5SnJMY1ZIMlJqZlFLZnc?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "巴基斯坦西南部採礦設施遭到攻擊；多名人質，包括外國人",
+      "title": "黃仁勳的閉門眾議院證詞：五點要點",
       "summary": [
-        "NHK新聞：巴基斯坦西南部採礦設施遭到攻擊；多名人質，包括外國人"
+        "Financial Times：黃仁勳的閉門眾議院證詞：五點要點"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "巴基斯坦西南部採礦設施遭到攻擊；多名人質，包括外國人",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86734"
+          "source": "Financial Times",
+          "title": "黃仁勳的閉門眾議院證詞：五點要點",
+          "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "日裔美國人國家博物館在重新開放前發布新的永久展覽",
+      "title": "英偉達申請延遲給晶片組帶來新問題",
       "summary": [
-        "NHK新聞：日裔美國人國家博物館在重新開放前發布新的永久展覽"
+        "Financial Times：英偉達申請延遲給晶片組帶來新問題"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "日裔美國人國家博物館在重新開放前發布新的永久展覽",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86732"
+          "source": "Financial Times",
+          "title": "英偉達申請延遲給晶片組帶來新問題",
+          "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "阿里巴巴的 Qwen4-35B-A3B LLM 的魔力，57B 稀疏引擎和 1M 上下文視窗，能夠在日常筆記型電腦上舒適執行",
+      "title": "黃仁勳 11 小時聽證會記錄的要點",
       "summary": [
-        "Wccftech：阿里巴巴的 Qwen4-35B-A3B LLM 的魔力，57B 稀疏引擎和 1M 上下文視窗，能夠在日常筆記型電腦上舒適執行"
+        "Bloomberg Tech：黃仁勳 11 小時聽證會記錄的要點"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Wccftech",
-          "title": "阿里巴巴的 Qwen4-35B-A3B LLM 的魔力，57B 稀疏引擎和 1M 上下文視窗，能夠在日常筆記型電腦上舒適執行",
-          "url": "https://wccftech.com/alibaba-qwen4-35b-a3b-llm-1m-context-run-everyday-laptops/"
+          "source": "Bloomberg Tech",
+          "title": "黃仁勳 11 小時聽證會記錄的要點",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript"
         }
       ]
     }
