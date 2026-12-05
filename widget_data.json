@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 04:02",
+  "updated_at": "2026-12-06 04:26",
   "taiwan": [
     {
       "rank": 1,
@@ -332,76 +332,82 @@
     },
     {
       "rank": 6,
-      "title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭",
+      "title": "OpenAI 和 Anthropic 加速努力防止加密攻擊",
       "summary": [
-        "BBC中文：Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭"
+        "Investing.com：OpenAI 和 Anthropic 加速努力防止加密攻擊",
+        "TechCrunch：OpenAI 和 Anthropic 表示新發現的加密漏洞“並不是直接威脅”"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "BBC中文",
-          "title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭",
-          "url": "https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss"
+          "source": "Investing.com",
+          "title": "OpenAI 和 Anthropic 加速努力防止加密攻擊",
+          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "OpenAI 和 Anthropic 表示新發現的加密漏洞“並不是直接威脅”",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "以色列指伊朗研發化學武器 伊朗稱其為新戰爭找藉口",
+      "title": "《傲慢與偏見》評論——立即與奧斯汀電視鉅著並駕齊驅",
       "summary": [
-        "德國之聲：以色列指伊朗研發化學武器 伊朗稱其為新戰爭找藉口"
+        "The Guardian：《傲慢與偏見》評論——立即與奧斯汀電視鉅著並駕齊驅"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "德國之聲",
-          "title": "以色列指伊朗研發化學武器 伊朗稱其為新戰爭找藉口",
-          "url": "https://www.dw.com/zh/以色列指伊朗研发化学武器-伊朗称其为新战争找借口/a-80143694?maca=chi-rss-chi-all-1127-rdf"
+          "source": "The Guardian",
+          "title": "《傲慢與偏見》評論——立即與奧斯汀電視鉅著並駕齊驅",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYWpyeXByUU8zVF94UnFPN1JqdmFlNXg4Zm0xcThWTy1INkF2aklVVEdRODFOYTY0bFF3bVFvWnlrSFN3X0w3VkJVUElxcHJxWldnaXQxdnhjNm14VloxRkN0blFxRVZOUG9lRnNDX0hTOTBPYUU5bG1BV3RUVTREQXViNjREZnhzNlUzMHNFSUh5ZkVHNGYzUTRzVTA3SzBoN3A4ZWpacEVKa245U1R0cFEtQ3ZJUkhadUhwRUJDVHA0V1E?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "高市首相在SNS上表示，“化妝費是總統選舉用，公務費是自費”",
+      "title": "2026 年最佳犯罪與驚悚片",
       "summary": [
-        "NHK新聞：高市首相在SNS上表示，“化妝費是總統選舉用，公務費是自費”"
+        "The Guardian：2026 年最佳犯罪與驚悚片"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "高市首相在SNS上表示，“化妝費是總統選舉用，公務費是自費”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86800"
+          "source": "The Guardian",
+          "title": "2026 年最佳犯罪與驚悚片",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS0R3TnRLbjBuLUgwY0hFU0pqRTd0eFQ1dXZqOGpIZnRacXVCZHJMUmIzM2pTbDktN1J6NlN2QU8xRzZRYTFERlRZZlM4TmVNV3RKUGxkRkg4OTA2SEhsUjR6X3ZEMlFsOTVDWktjbmFpTUxMNEZNcFBtR2k2ZFUyZmlR?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Nadeshiko 日本隊以積分制擊敗巴西隊",
+      "title": "薪資成長處於疫情最嚴重時期以來的最低水平",
       "summary": [
-        "NHK新聞：Nadeshiko 日本隊以積分制擊敗巴西隊"
+        "Washington Post：薪資成長處於疫情最嚴重時期以來的最低水平"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "Nadeshiko 日本隊以積分制擊敗巴西隊",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86816"
+          "source": "Washington Post",
+          "title": "薪資成長處於疫情最嚴重時期以來的最低水平",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWnRkcEVNLXBscUkzRWxqVVdHUTJUV0VEcVFxdDBUMktnNVJOMjJjb0p0VTJra3dib25iX3FPU2I4dUQ5eElfZUR5WGZVeV9DZUN4UldPZjZaSzZnQThIMmxtMEtYVG84ZWIyRHVvUzFIaktUbmZVN2N2bFBDLTlIUnpvUzk2cnp5TklNNVVHWE1fNHRoMWs4UkJkWXBPUDg?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Arara發布調查結果，確認約8,200萬則資訊洩露",
+      "title": "英偉達調查臺灣出貨量，延後獲利報告",
       "summary": [
-        "NHK新聞：Arara發布調查結果，確認約8,200萬則資訊洩露"
+        "Nikkei Asia：英偉達調查臺灣出貨量，延後獲利報告"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "Arara發布調查結果，確認約8,200萬則資訊洩露",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86801"
+          "source": "Nikkei Asia",
+          "title": "英偉達調查臺灣出貨量，延後獲利報告",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNmY5bFlTREJoNzJFSVNPZnBsWFVOcWhvMmFFZWdpUTk0VWVUN3pkeE9QQTZWWEFfc1ZIczhSU1pOdC1DcXk4SFlwTUE5R1c1cFhIMi1hMDZib0NQOGhfTlVLTjFoVWpJREhCVDRGRGl1dzgwTGZJSXE2SkhndlgtcUZmWEpOaF9ZR0lDSXotZ2FlMGNHZHl2bFMyUUNfNFNpa2dCREROZ2tVbk03QTRVSHM4OWFJQmxJVTdJdElR?oc=5"
         }
       ]
     }
