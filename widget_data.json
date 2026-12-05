@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 10:26",
+  "updated_at": "2026-12-05 10:56",
   "taiwan": [
     {
       "rank": 1,
@@ -221,27 +221,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "Semafor 報道稱，英偉達可能推遲發布季度財務報告",
-      "summary": [
-        "Investing.com：Semafor 報道稱，英偉達可能推遲發布季度財務報告",
-        "CNBC：英偉達表示將推遲季度收益報告"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "Semafor 報道稱，英偉達可能推遲發布季度財務報告",
-          "url": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539"
-        },
-        {
-          "source": "CNBC",
-          "title": "英偉達表示將推遲季度收益報告",
-          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "聯準會利率決定前 11 月美國就業機會意外減少 6,000 人",
       "summary": [
         "BBC World：聯準會利率決定前 11 月美國就業機會意外減少 6,000 人",
@@ -262,7 +241,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "紐約證券交易所如何準備讓股票整夜交易",
       "summary": [
         "Bloomberg Markets：紐約證券交易所如何準備讓股票整夜交易",
@@ -283,7 +262,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "英偉達股價因 10 季申報延遲而下跌",
       "summary": [
         "Bloomberg Tech：英偉達股價因 10 季申報延遲而下跌",
@@ -304,7 +283,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "由於量子擔憂和人工智慧拋售打擊加密貨幣，比特幣跌至 5 萬美元",
       "summary": [
         "Yahoo Finance：由於量子擔憂和人工智慧拋售打擊加密貨幣，比特幣跌至 5 萬美元",
@@ -325,7 +304,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "人工智慧交易再度緊張，英偉達股價下跌",
       "summary": [
         "Yahoo Finance：人工智慧交易再度緊張，英偉達股價下跌",
@@ -346,7 +325,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "川普前顧問約翰博爾頓因保留國防資訊而被判刑",
       "summary": [
         "CNBC：川普前顧問約翰博爾頓因保留國防資訊而被判刑",
@@ -367,7 +346,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "由於 OpenAI 財務問題出現新問題，英偉達、甲骨文和其他人工智慧股票下跌",
       "summary": [
         "MarketWatch：由於 OpenAI 財務問題出現新問題，英偉達、甲骨文和其他人工智慧股票下跌",
@@ -388,7 +367,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "OpenAI 告訴員工在 IPO 前將收入目標定為“北極星”",
       "summary": [
         "Bloomberg Tech：OpenAI 告訴員工在 IPO 前將收入目標定為“北極星”",
@@ -409,7 +388,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Anthro 和 OpenAI 系統容易受到中國國家駭客的攻擊",
       "summary": [
         "Financial Times：Anthro 和 OpenAI 系統容易受到中國國家駭客的攻擊",
@@ -426,6 +405,27 @@
           "source": "Investing.com",
           "title": "根據《金融時報》報道，人類和 OpenAI 系統容易受到中國國家駭客的攻擊",
           "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普前顧問約翰博爾頓被判處六個月監禁",
+      "summary": [
+        "Washington Post：川普前顧問約翰博爾頓被判處六個月監禁",
+        "NHK新聞：川普總統的政治對手前助手博爾頓被判處六個月監禁"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "川普前顧問約翰博爾頓被判處六個月監禁",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUG9zSllQaGVUTkJydVlMWTNkS21tMGp0aXNYS3dBd1AxZXlNbFBzUW1MYzNiMExrYmhXVmlWeWFJZk1xZnlmWDhONTV2bXNJYUdrTnlKZjAzbHRFUWM5YjVVenFwclhpZkhuTk1KUEM2MU9ua1EtWjVyRjA0amF2aWJJN0R6b1dySzBCS051RGthaDFpcVR2WnRHd0o1RHJ6eGp4QWxfVWphaE5NTGVYS3JBbGs3TjNQWmdkdFZB?oc=5"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "川普總統的政治對手前助手博爾頓被判處六個月監禁",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86686"
         }
       ]
     }
