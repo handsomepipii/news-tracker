@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 07:56",
+  "updated_at": "2026-12-05 08:26",
   "taiwan": [
     {
       "rank": 1,
@@ -254,27 +254,6 @@
     },
     {
       "rank": 2,
-      "title": "印度提供稅收確定性以平息老虎全球影響",
-      "summary": [
-        "Bloomberg Markets：印度提供稅收確定性以平息老虎全球影響",
-        "TechCrunch：Tiger Global 遭遇挫折後，印度為全球新創投資者提供了更清晰的稅務策略"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "印度提供稅收確定性以平息老虎全球影響",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-eases-tax-rule-in-relief-to-tiger-global-pe-investments"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Tiger Global 遭遇挫折後，印度為全球新創投資者提供了更清晰的稅務策略",
-          "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "俄羅斯就涉嫌延長烏克蘭戰爭陰謀的可疑「記錄」召見英國和法國大使",
       "summary": [
         "The Guardian：俄羅斯就涉嫌延長烏克蘭戰爭陰謀的可疑「記錄」召見英國和法國大使",
@@ -295,7 +274,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "俄羅斯核子研究中心火災致五人死亡",
       "summary": [
         "The Guardian：俄羅斯核子研究中心火災致五人死亡",
@@ -316,7 +295,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "美國經濟11月意外減少6,000個工作機會",
       "summary": [
         "Financial Times：美國經濟11月意外減少6,000個工作機會",
@@ -337,7 +316,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "川普表示，他在黃的證詞中“沒有看到任何犯罪行為”，希望國會結束聽證會",
       "summary": [
         "CNBC：川普表示，他在黃的證詞中“沒有看到任何犯罪行為”，希望國會結束聽證會",
@@ -358,7 +337,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Semafor 報道稱，英偉達可能推遲發布季度財務報告",
       "summary": [
         "Investing.com：Semafor 報道稱，英偉達可能推遲發布季度財務報告",
@@ -379,7 +358,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "紐約證券交易所如何準備讓股票整夜交易",
       "summary": [
         "Bloomberg Markets：紐約證券交易所如何準備讓股票整夜交易",
@@ -400,7 +379,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "英偉達股價因 10 季申報延遲而下跌",
       "summary": [
         "Bloomberg Tech：英偉達股價因 10 季申報延遲而下跌",
@@ -421,7 +400,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "由於量子擔憂和人工智慧拋售打擊加密貨幣，比特幣跌至 5 萬美元",
       "summary": [
         "Yahoo Finance：由於量子擔憂和人工智慧拋售打擊加密貨幣，比特幣跌至 5 萬美元",
@@ -438,6 +417,27 @@
           "source": "Bloomberg Markets",
           "title": "由於人工智慧驅動的加密擔憂，比特幣跌破 5 萬美元",
           "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "人工智慧交易再度緊張，英偉達股價下跌",
+      "summary": [
+        "Yahoo Finance：人工智慧交易再度緊張，英偉達股價下跌",
+        "BBC World：由於持續的人工智慧擔憂，英偉達股價暴跌，美國市場下滑"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "人工智慧交易再度緊張，英偉達股價下跌",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0?oc=5"
+        },
+        {
+          "source": "BBC World",
+          "title": "由於持續的人工智慧擔憂，英偉達股價暴跌，美國市場下滑",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
