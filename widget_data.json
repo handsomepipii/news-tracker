@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 12:26",
+  "updated_at": "2026-12-05 12:56",
   "taiwan": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
         "經濟日報：川普稱追加1000億美元　臺積電：對美投資仍為2650億美元",
         "ETtoday：臺積電緊急澄清：對美投資仍為2650億美元　川普宣稱追加1000億"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "自由時報",
@@ -25,6 +25,11 @@
           "source": "ETtoday",
           "title": "臺積電緊急澄清：對美投資仍為2650億美元　川普宣稱追加1000億",
           "url": "https://www.ettoday.net/news/20261205/3283726.htm"
+        },
+        {
+          "source": "風傳媒",
+          "title": "川普稱臺積電對美投資加碼到3650億美元，臺積電卻澄清：目前宣佈的是2650億美元| 中央社 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PcmtWYmtndEpiT0ZWRkxraVBKNG9nX1U1RTV0SjNjbDBmOGpoemttZDUzSW9pT1oxemlkMDRSaEs0NjM2Y2tscHY4QzRpQQ?oc=5"
         }
       ]
     },
@@ -326,6 +331,21 @@
     },
     {
       "rank": 6,
+      "title": "YouTube開放考慮給予第三方廣告庫存，Trade Desk股價上漲8%",
+      "summary": [
+        "Yahoo Finance：YouTube開放考慮給予第三方廣告庫存，Trade Desk股價上漲8%"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "YouTube開放考慮給予第三方廣告庫存，Trade Desk股價上漲8%",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU2NOcFhKT00yZWZkVHJqaHg0Y2ZqcUc1TnFhNER3OGVfcEJBVkJUNzNXdG9wR19TRG1DTUN4WTdPNzM4N3FsNVhHVFdkUmNWeGl4blFmdDd0cmJQNUxYa0x6VTZUZ0pwS3NqaEdJOWlMbWQ4b1dBaFVJVGZUS2R0dlRHU0xPb1VtTnNmY2wxeXdmX3hNNFJrQ01n?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "為什麼伊坎企業股票今天暴跌？",
       "summary": [
         "Investing.com：為什麼伊坎企業股票今天暴跌？"
@@ -340,7 +360,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "瑞典股市收盤走低； OMX 斯德哥爾摩 30 指數下跌 0.10%",
       "summary": [
         "Investing.com：瑞典股市收盤走低； OMX 斯德哥爾摩 30 指數下跌 0.10%"
@@ -355,7 +375,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "加密貨幣的信仰危機因人工智慧威脅而加劇",
       "summary": [
         "Bloomberg Tech：加密貨幣的信仰危機因人工智慧威脅而加劇"
@@ -370,7 +390,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "葡萄牙股市收盤走低；PSI下跌0.23%",
       "summary": [
         "Investing.com：葡萄牙股市收盤走低；PSI下跌0.23%"
@@ -381,21 +401,6 @@
           "source": "Investing.com",
           "title": "葡萄牙股市收盤走低；PSI下跌0.23%",
           "url": "https://www.investing.com/news/stock-market-news/portugal-stocks-lower-at-close-of-trade-psi-down-023-5067763"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "為什麼應用材料公司的股票今天會下跌？",
-      "summary": [
-        "Investing.com：為什麼應用材料公司的股票今天會下跌？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼應用材料公司的股票今天會下跌？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-applied-materials-stock-sliding-today-93CH-5067856"
         }
       ]
     }
