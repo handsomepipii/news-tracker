@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 02:56",
+  "updated_at": "2026-12-06 03:26",
   "taiwan": [
     {
       "rank": 1,
@@ -221,19 +221,14 @@
   "global": [
     {
       "rank": 1,
-      "title": "官方媒體通報，中國公路隧道火災已造成 26 人死亡",
+      "title": "福建隧道火災致26死：貨車司機棄燃車逃離",
       "summary": [
-        "BBC World：官方媒體通報，中國公路隧道火災已造成 26 人死亡",
         "德國之聲：福建隧道火災致26死：貨車司機棄燃車逃離",
-        "NHK新聞：中國高速公路隧道起火，濃煙滾滾，一輛公車造成26人死亡"
+        "NHK新聞：中國高速公路隧道起火，濃煙滾滾，一輛公車造成26人死亡",
+        "法廣RFI：中國高速公路隧道火災致26人死亡"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "BBC World",
-          "title": "官方媒體通報，中國公路隧道火災已造成 26 人死亡",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
-        },
         {
           "source": "德國之聲",
           "title": "福建隧道火災致26死：貨車司機棄燃車逃離",
@@ -316,91 +311,91 @@
     },
     {
       "rank": 5,
-      "title": "自由國家黨煽動對青少年犯罪的憤怒，以擊敗工黨。所謂的校園毆打事件讓他們面臨同樣的憤怒",
+      "title": "隨著俄羅斯繼續襲擊基輔，烏克蘭公共廣播公司也遭受損失",
       "summary": [
-        "The Guardian：自由國家黨煽動對青少年犯罪的憤怒，以擊敗工黨。所謂的校園毆打事件讓他們面臨同樣的憤怒"
+        "NHK新聞：隨著俄羅斯繼續襲擊基輔，烏克蘭公共廣播公司也遭受損失"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "自由國家黨煽動對青少年犯罪的憤怒，以擊敗工黨。所謂的校園毆打事件讓他們面臨同樣的憤怒",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMll2VlY1YkFnUXZLN0U0NFZQNGlYSXpvTGZKUHBtS1djTVVaRFdsVDBMalNzbGZZN1RGTm1naTV2UURQNXNpTkNQZVhJQ2pQRS1zNkxwcEEzdmVYbTdDM1hvRVBkTjJjYkk4Uld0eFpqakZlanQwOFVXU09VcTRDdkZWUDJKWm5ONV85bGktRUhvWm9mRThIbkI0ZmhVdEJXVGNzNkhzYWpCZGdYMjlMQjRhTEx4Q3FacWhsdnBjSi13emZ4RHZvcnkzbFhRNFl4enV4czQycFFGVDJkVnNwNHVKaTRhb1Q5WG94TFhvaUxseVE?oc=5"
+          "source": "NHK新聞",
+          "title": "隨著俄羅斯繼續襲擊基輔，烏克蘭公共廣播公司也遭受損失",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86793"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "馬杜羅時代的法官及其批評者爭奪委內瑞拉新最高法院的席位",
+      "title": "英偉達在美國合規審查中標示臺灣晶片出貨量",
       "summary": [
-        "Washington Post：馬杜羅時代的法官及其批評者爭奪委內瑞拉新最高法院的席位"
+        "Bloomberg Tech：英偉達在美國合規審查中標示臺灣晶片出貨量"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "馬杜羅時代的法官及其批評者爭奪委內瑞拉新最高法院的席位",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWlFtOTNhMk5BMi1tQVo1azlQSmgxVlBLQmJZLTgtNXMwdDBxdVFIazFLQkhuSU9WdWk3U3FuQjdiRXNNVURPX25ZOGdQTkl5TFFybVU4Ync3UmI5eWdDQ0dpNUVoSnZfUVFwY0ZUcDJfY3B4c2RsOTg5Wk11UGNmWTgtWF9MZEI1SzFOV2ROOWNyTm8zNUZmWjJ3Q1VyN1RBZWhYdnVzWFdSaXdURExMd2gtM2g5TlZEbmFJ?oc=5"
+          "source": "Bloomberg Tech",
+          "title": "英偉達在美國合規審查中標示臺灣晶片出貨量",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "每週時事分析：朝核議題無進展，中朝關係難行遠",
+      "title": "印尼龐克樂團 Dongker 將音樂會變成了團結的行為",
       "summary": [
-        "FT中文網：每週時事分析：朝核議題無進展，中朝關係難行遠"
+        "Nikkei Asia：印尼龐克樂團 Dongker 將音樂會變成了團結的行為"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "FT中文網",
-          "title": "每週時事分析：朝核議題無進展，中朝關係難行遠",
-          "url": "https://www.ftchinese.com/story/3f67bcc3-09d4-44ab-baf8-f0f061dd12ac"
+          "source": "Nikkei Asia",
+          "title": "印尼龐克樂團 Dongker 將音樂會變成了團結的行為",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUTJoQWFHZFZSR192b19pRXhFRU9YS2VsX2lmeUJWaUhQYkNhQjlNcUxrMnNrM21EQUs4VG1ibXZMUjIxblBTeGtPMHFlMVFaSFFZTWRfYkhsMlV6dWtHWWVUMlNiaTNlaTNYZFY5SGRLTlQxRUx5aGNQenMzZWhGSDhUQVB0ZHNpalZfcGVPOHpoTXpSRnFURk5zMVd1NDZsTGtqWi1ZN2NQQQ?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "儘管與川普達成協議增加支出，英國藥品法案仍將下降",
+      "title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭",
       "summary": [
-        "Financial Times：儘管與川普達成協議增加支出，英國藥品法案仍將下降"
+        "BBC中文：Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Financial Times",
-          "title": "儘管與川普達成協議增加支出，英國藥品法案仍將下降",
-          "url": "https://www.ft.com/content/e08aca74-6498-4647-8fdc-7971c89f66d6?syn-25a6b1a6=1"
+          "source": "BBC中文",
+          "title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭",
+          "url": "https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "民粹右翼的崛起並不神秘",
+      "title": "以色列指伊朗研發化學武器 伊朗稱其為新戰爭找藉口",
       "summary": [
-        "Financial Times：民粹右翼的崛起並不神秘"
+        "德國之聲：以色列指伊朗研發化學武器 伊朗稱其為新戰爭找藉口"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Financial Times",
-          "title": "民粹右翼的崛起並不神秘",
-          "url": "https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1"
+          "source": "德國之聲",
+          "title": "以色列指伊朗研發化學武器 伊朗稱其為新戰爭找藉口",
+          "url": "https://www.dw.com/zh/以色列指伊朗研发化学武器-伊朗称其为新战争找借口/a-80143694?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "具有印度根源的石油公司正在悄悄建立奈及利亞帝國",
+      "title": "高市首相在SNS上表示，“化妝費是總統選舉用，公務費是自費”",
       "summary": [
-        "Bloomberg Markets：具有印度根源的石油公司正在悄悄建立奈及利亞帝國"
+        "NHK新聞：高市首相在SNS上表示，“化妝費是總統選舉用，公務費是自費”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "具有印度根源的石油公司正在悄悄建立奈及利亞帝國",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire"
+          "source": "NHK新聞",
+          "title": "高市首相在SNS上表示，“化妝費是總統選舉用，公務費是自費”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86800"
         }
       ]
     }
