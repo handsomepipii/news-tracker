@@ -1,21 +1,16 @@
 {
-  "updated_at": "2026-12-05 17:26",
+  "updated_at": "2026-12-05 17:56",
   "taiwan": [
     {
       "rank": 1,
       "title": "川普稱追加1000億美元　臺積電：對美投資仍為2650億美元",
       "summary": [
-        "自由時報：川普稱追加1000億美元　臺積電：對美投資仍為2650億美元",
         "經濟日報：川普稱追加1000億美元　臺積電：對美投資仍為2650億美元",
-        "ETtoday：臺積電緊急澄清：對美投資仍為2650億美元　川普宣稱追加1000億"
+        "ETtoday：臺積電緊急澄清：對美投資仍為2650億美元　川普宣稱追加1000億",
+        "自由時報：川普稱臺積電對美投資承諾增至3650億美元 臺積電澄清：仍是2650億"
       ],
       "media_count": 4,
       "links": [
-        {
-          "source": "自由時報",
-          "title": "川普稱追加1000億美元　臺積電：對美投資仍為2650億美元",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5663554"
-        },
         {
           "source": "經濟日報",
           "title": "川普稱追加1000億美元　臺積電：對美投資仍為2650億美元",
@@ -25,6 +20,11 @@
           "source": "ETtoday",
           "title": "臺積電緊急澄清：對美投資仍為2650億美元　川普宣稱追加1000億",
           "url": "https://www.ettoday.net/news/20261205/3283726.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普稱臺積電對美投資承諾增至3650億美元 臺積電澄清：仍是2650億",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663561"
         },
         {
           "source": "風傳媒",
@@ -167,27 +167,6 @@
     },
     {
       "rank": 8,
-      "title": "股市受挫及年末交投清淡構成壓力　油價跌",
-      "summary": [
-        "自由時報：股市受挫及年末交投清淡構成壓力　油價跌",
-        "經濟日報：股市受挫及年末交投清淡構成壓力　油價跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "股市受挫及年末交投清淡構成壓力　油價跌",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5663553"
-        },
-        {
-          "source": "經濟日報",
-          "title": "股市受挫及年末交投清淡構成壓力　油價跌",
-          "url": "https://money.udn.com/money/story/5599/9921431"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "川普出席臺積電擴廠典禮 魏哲家承諾在美打造最先進生態系",
       "summary": [
         "自由時報：川普出席臺積電擴廠典禮 魏哲家承諾在美打造最先進生態系",
@@ -208,7 +187,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普盛讚臺積電擴張計畫　聚焦AI熱潮帶來就業提振經濟",
       "summary": [
         "經濟日報：川普盛讚臺積電擴張計畫　聚焦AI熱潮帶來就業提振經濟",
@@ -227,6 +206,27 @@
           "url": "https://ec.ltn.com.tw/article/breakingnews/5663562"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "陳淑樺神隱28年超難找！滿頭銀白髮被拍 消失演藝圈秘辛曝光",
+      "summary": [
+        "自由時報：陳淑樺神隱28年超難找！滿頭銀白髮被拍 消失演藝圈秘辛曝光",
+        "TVBS新聞：陳淑樺露面了！消失28年「滿頭白髮」長這樣 神隱內幕曝：有些事很複雜"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "陳淑樺神隱28年超難找！滿頭銀白髮被拍 消失演藝圈秘辛曝光",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5663545"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "陳淑樺露面了！消失28年「滿頭白髮」長這樣 神隱內幕曝：有些事很複雜",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43cVZpMTZpXzUyakF3M0Y5TWZEMjhoeGtTaURVNXRzZUVacWFWaUF6ZjBvLWxRU2hTcm5MZU9JeE1hUDBaRkNnX1B1QVNNYWRtNnctSjVQbm1yczVlT3NlZGlR?oc=5"
+        }
+      ]
     }
   ],
   "global": [
@@ -235,7 +235,7 @@
       "title": "F-16戰鬥機在伊朗附近被擊落，美國飛行員獲救",
       "summary": [
         "Financial Times：F-16戰鬥機在伊朗附近被擊落，美國飛行員獲救",
-        "Washington Post：美軍飛機在伊朗附近墜毀；飛行員已安全獲救"
+        "法廣RFI：美國F-16戰鬥機墜毀，特朗普說原因不明，伊朗說是被美國戰鬥機擊落的"
       ],
       "media_count": 2,
       "links": [
@@ -245,9 +245,9 @@
           "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1"
         },
         {
-          "source": "Washington Post",
-          "title": "美軍飛機在伊朗附近墜毀；飛行員已安全獲救",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMHJBUzRoSnpmRThZUTE2eWl0LUY0WE9HekdsWXozS084ajJUM1ZhN0Y4bVdBUGFjcnhNTjBuRTVNYl9aQ1N3S0lLTHh3MGlUazJ5M2xud3ZYUHVFMlgtT1ZIX0w2WjJ1X0FtMHM0SzVEeEZ3LTRPekJzV292ZmRPZlRhaEhLREJUUEMzakhxaE9zVy1kcUJEM3BWbkFUYkg2aF90U1dDSjJNR0VHTHVBc2h3UGN2ajJ5XzFsMg?oc=5"
+          "source": "法廣RFI",
+          "title": "美國F-16戰鬥機墜毀，特朗普說原因不明，伊朗說是被美國戰鬥機擊落的",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261205-%E7%BE%8E%E5%9C%8Bf-16%E6%88%B0%E9%AC%A5%E6%A9%9F%E5%A2%9C%E6%AF%80%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E8%AA%AA%E4%BA%8B%E5%AF%A6%E5%8E%9F%E5%9B%A0%E4%B8%8D%E6%B8%85%E6%A5%9A%EF%BC%8C%E4%BC%8A%E6%9C%97%E8%AA%AA%E6%98%AF%E8%A2%AB%E7%BE%8E%E5%9C%8B%E6%88%B0%E9%AC%A5%E6%A9%9F%E6%93%8A%E8%90%BD%E7%9A%84"
         }
       ]
     },
@@ -274,6 +274,27 @@
     },
     {
       "rank": 3,
+      "title": "美軍戰鬥機在霍爾木茲海峽被擊落 飛行員獲救",
+      "summary": [
+        "BBC World：美軍戰鬥機在霍爾木茲海峽被擊落 飛行員獲救",
+        "Washington Post：美軍飛機在伊朗附近墜毀；飛行員已安全獲救"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "美軍戰鬥機在霍爾木茲海峽被擊落 飛行員獲救",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Washington Post",
+          "title": "美軍飛機在伊朗附近墜毀；飛行員已安全獲救",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMHJBUzRoSnpmRThZUTE2eWl0LUY0WE9HekdsWXozS084ajJUM1ZhN0Y4bVdBUGFjcnhNTjBuRTVNYl9aQ1N3S0lLTHh3MGlUazJ5M2xud3ZYUHVFMlgtT1ZIX0w2WjJ1X0FtMHM0SzVEeEZ3LTRPekJzV292ZmRPZlRhaEhLREJUUEMzakhxaE9zVy1kcUJEM3BWbkFUYkg2aF90U1dDSjJNR0VHTHVBc2h3UGN2ajJ5XzFsMg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "美國駐聯合國大使麥克沃爾茲被任命為新任白宮新聞秘書",
       "summary": [
         "BBC World：美國駐聯合國大使麥克沃爾茲被任命為新任白宮新聞秘書",
@@ -294,107 +315,92 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "加密貨幣的廢墟中，對華爾街科技繁榮的警告",
-      "summary": [
-        "Bloomberg Tech：加密貨幣的廢墟中，對華爾街科技繁榮的警告"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "加密貨幣的廢墟中，對華爾街科技繁榮的警告",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "特朗普出席臺積電亞利桑那州工廠五期動工儀式，黃仁勳最終或不會現身",
+      "title": "納斯達克股指跌幅超2%；賣單蔓延至人工智慧相關股票",
       "summary": [
-        "法廣RFI：特朗普出席臺積電亞利桑那州工廠五期動工儀式，黃仁勳最終或不會現身"
+        "NHK新聞：納斯達克股指跌幅超2%；賣單蔓延至人工智慧相關股票"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "特朗普出席臺積電亞利桑那州工廠五期動工儀式，黃仁勳最終或不會現身",
-          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261204-%E7%89%B9%E6%9C%97%E6%99%AE%E5%87%BA%E5%B8%AD%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E5%B7%9E%E5%B7%A5%E5%BB%A0%E4%BA%94%E6%9C%9F%E5%8B%95%E5%B7%A5%E5%84%80%E5%BC%8F%EF%BC%8C%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9C%80%E7%B5%82%E6%88%96%E4%B8%8D%E6%9C%83%E7%8F%BE%E8%BA%AB"
+          "source": "NHK新聞",
+          "title": "納斯達克股指跌幅超2%；賣單蔓延至人工智慧相關股票",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86664"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "川普追授爵士傳奇人物比莉哈樂黛",
+      "title": "歐洲國家同意擴大對俄羅斯「影子艦隊」的製裁",
       "summary": [
-        "BBC World：川普追授爵士傳奇人物比莉哈樂黛"
+        "NHK新聞：歐洲國家同意擴大對俄羅斯「影子艦隊」的製裁"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC World",
-          "title": "川普追授爵士傳奇人物比莉哈樂黛",
-          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+          "source": "NHK新聞",
+          "title": "歐洲國家同意擴大對俄羅斯「影子艦隊」的製裁",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86677"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "威斯康辛州和德克薩斯州的 ICE 拘留者因惡劣條件絕食",
+      "title": "小型飛機在古巴散發反政府傳單；政府“明顯挑釁”",
       "summary": [
-        "The Guardian：威斯康辛州和德克薩斯州的 ICE 拘留者因惡劣條件絕食"
+        "NHK新聞：小型飛機在古巴散發反政府傳單；政府“明顯挑釁”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "威斯康辛州和德克薩斯州的 ICE 拘留者因惡劣條件絕食",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnhjdUZtVFE3WDlPRWM4WktVWGVjN1RKbWN1VDAyWE1KWEhJdFVtdk5WQ3RPVmNMdjY0Rzh2ZXNWeXk5N0tHaTNoTl9vbGlFQl9tSWs4elU3NDg1OGF4ZTZyRTlRclJGY1R0Zk4yZi1NU3hrbVpSRGxwSzRnSVNmNkFISnFlX1YtcW9rWEFR?oc=5"
+          "source": "NHK新聞",
+          "title": "小型飛機在古巴散發反政府傳單；政府“明顯挑釁”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86678"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "維多利亞工黨面臨「瀕臨滅絕的事件」。怎樣才能重建呢？",
+      "title": "Makybe Diva 的三座墨爾本杯據稱被融化成金條",
       "summary": [
-        "The Guardian：維多利亞工黨面臨「瀕臨滅絕的事件」。怎樣才能重建呢？"
+        "The Guardian：Makybe Diva 的三座墨爾本杯據稱被融化成金條"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "維多利亞工黨面臨「瀕臨滅絕的事件」。怎樣才能重建呢？",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLTNrbzh0amViXzhVb0JxUU9yTU1YdFRQWkQxUWRUSjhDTS1sOS1tRFQzU05tNklwNmRJaUQ2ZXFPZVByUnV1cEZxc21kQmZjcXVzblZTWWNKMkdwNUMyTDVZMUVVN19VUEtVSC11VE4tYW14YlZzS25ELWtXcEJidzVlaFU5TjFYVnRsZjZpYjdybG5ycVZTM3dESFZrMV9PT1ctbHZGT1h2aE5yNGxqem8tZTB5Qi13YXd3SENkemk?oc=5"
+          "title": "Makybe Diva 的三座墨爾本杯據稱被融化成金條",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRExyVzU2TzFwWUJXd2tQTWJxanFVcG53cjRiQ09oQWpnMENmRlFoQWV0NDdMWlpCc0Q4OGJTRzRnbWgwLVFNVFhUd2RkYWlKUVlQWXU5SU9TT0NaMW1pT2x0YXVTcTJTbDNrUUt5R0VuTk5uUzcyRENvLVg0aDY5cDlBWGtTaUtMcHlvRHZfZ0Exenh6d3MtRlhYQnkyc0VLMnNPdXFlbw?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "川普在製裁打擊中失去了出售被扣押油輪的競標",
+      "title": "新的冠狀病毒變種在美國和加拿大流行",
       "summary": [
-        "Bloomberg Markets：川普在製裁打擊中失去了出售被扣押油輪的競標"
+        "Washington Post：新的冠狀病毒變種在美國和加拿大流行"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "川普在製裁打擊中失去了出售被扣押油輪的競標",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow"
+          "source": "Washington Post",
+          "title": "新的冠狀病毒變種在美國和加拿大流行",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTk0aDFxeUZMQVRKUHg2ZkVaYUN6dUtwWk5LNS11RHE0LXg2T01VYTVxS1NwUmdNamQzQ0FBQnFVMzFreUVqMThHX0R3WF82SjVjWDByMXBWNTg4MkM0WV9ra3lEaGRScUtoUnZ3MW9kTUhJQ19nMGwza1ZjekJEaHNwX2xyOUZrWTZNYVR6WFhtWWMxTlpmMGFGaWIyWUE?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "對沖基金以四個月來最快的速度增加看漲石油押注",
+      "title": "因黃仁勳醜聞，英偉達將推遲 SEC 報告",
       "summary": [
-        "Bloomberg Markets：對沖基金以四個月來最快的速度增加看漲石油押注"
+        "Bloomberg Markets：因黃仁勳醜聞，英偉達將推遲 SEC 報告"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "對沖基金以四個月來最快的速度增加看漲石油押注",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months"
+          "title": "因黃仁勳醜聞，英偉達將推遲 SEC 報告",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
         }
       ]
     }
