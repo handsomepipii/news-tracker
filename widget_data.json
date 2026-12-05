@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 16:57",
+  "updated_at": "2026-12-05 17:26",
   "taiwan": [
     {
       "rank": 1,
@@ -167,27 +167,6 @@
     },
     {
       "rank": 8,
-      "title": "川普前國安顧問波頓遭判6個月徒刑　川普稱罪有應得",
-      "summary": [
-        "自由時報：川普前國安顧問波頓遭判6個月徒刑　川普稱罪有應得",
-        "經濟日報：川普前國安顧問波頓遭判6個月徒刑　川普稱罪有應得"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普前國安顧問波頓遭判6個月徒刑　川普稱罪有應得",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663552"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普前國安顧問波頓遭判6個月徒刑　川普稱罪有應得",
-          "url": "https://money.udn.com/money/story/5599/9921423"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "股市受挫及年末交投清淡構成壓力　油價跌",
       "summary": [
         "自由時報：股市受挫及年末交投清淡構成壓力　油價跌",
@@ -208,7 +187,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普出席臺積電擴廠典禮 魏哲家承諾在美打造最先進生態系",
       "summary": [
         "自由時報：川普出席臺積電擴廠典禮 魏哲家承諾在美打造最先進生態系",
@@ -227,32 +206,32 @@
           "url": "https://money.udn.com/money/story/5599/9921445"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "川普盛讚臺積電擴張計畫　聚焦AI熱潮帶來就業提振經濟",
+      "summary": [
+        "經濟日報：川普盛讚臺積電擴張計畫　聚焦AI熱潮帶來就業提振經濟",
+        "自由時報：川普盛讚臺積電擴張計畫 聚焦AI熱潮帶來就業提振經濟"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普盛讚臺積電擴張計畫　聚焦AI熱潮帶來就業提振經濟",
+          "url": "https://money.udn.com/money/story/5599/9921495"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普盛讚臺積電擴張計畫 聚焦AI熱潮帶來就業提振經濟",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663562"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "美法官批准肯尼迪中心關閉翻修兩年",
-      "summary": [
-        "法廣RFI：美法官批准肯尼迪中心關閉翻修兩年",
-        "Washington Post：法官允許甘迺迪中心關閉進行兩年整修"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "美法官批准肯尼迪中心關閉翻修兩年",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261204-%E7%BE%8E%E6%B3%95%E5%AE%98%E6%89%B9%E5%87%86%E8%82%AF%E5%B0%BC%E8%BF%AA%E4%B8%AD%E5%BF%83%E9%97%9C%E9%96%89%E7%BF%BB%E4%BF%AE%E5%85%A9%E5%B9%B4"
-        },
-        {
-          "source": "Washington Post",
-          "title": "法官允許甘迺迪中心關閉進行兩年整修",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORS1GZUw3V1F4djVzMFY4MkpDbE1GVDgtYnJieXgwOTQ4b0RydGZQUWVRX3dyeFdSSVpaRmE1bFZYbmhVUFhYTGJqSk9DVkhtYVdsS05MS3hFR0YxSUY3S2lCR3dTRWZka0ZmS3hqODdkd1RhTVVtZ3VyWTJNVjExUjlCRkt3bzdLSUhad1JlUDhPNkZmLUpGWA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "F-16戰鬥機在伊朗附近被擊落，美國飛行員獲救",
       "summary": [
         "Financial Times：F-16戰鬥機在伊朗附近被擊落，美國飛行員獲救",
@@ -273,7 +252,49 @@
       ]
     },
     {
+      "rank": 2,
+      "title": "中央電視臺稱福建省公路隧道火災已造成22人死亡",
+      "summary": [
+        "Bloomberg Markets：中央電視臺稱福建省公路隧道火災已造成22人死亡",
+        "BBC World：官方媒體通報，中國公路隧道火災已造成 26 人死亡"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "中央電視臺稱福建省公路隧道火災已造成22人死亡",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says"
+        },
+        {
+          "source": "BBC World",
+          "title": "官方媒體通報，中國公路隧道火災已造成 26 人死亡",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "rank": 3,
+      "title": "美國駐聯合國大使麥克沃爾茲被任命為新任白宮新聞秘書",
+      "summary": [
+        "BBC World：美國駐聯合國大使麥克沃爾茲被任命為新任白宮新聞秘書",
+        "CNBC：川普任命麥可沃爾茲為白宮新聞秘書"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "美國駐聯合國大使麥克沃爾茲被任命為新任白宮新聞秘書",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "CNBC",
+          "title": "川普任命麥可沃爾茲為白宮新聞秘書",
+          "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "加密貨幣的廢墟中，對華爾街科技繁榮的警告",
       "summary": [
         "Bloomberg Tech：加密貨幣的廢墟中，對華爾街科技繁榮的警告"
@@ -288,107 +309,92 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "Bitcoin plunges below $43,000 as quantum computing fears mount",
-      "summary": [
-        "Yahoo Finance：Bitcoin plunges below $43,000 as quantum computing fears mount"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "Bitcoin plunges below $43,000 as quantum computing fears mount",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmpaSFNjaVFBRF80Zk55S2dXeF9iVnB6cU13R25Mc0V6VFVPZkhyVEVSdWxMU3Z6eVoyOEI3OFdxNFl2TENwdUxKRTE3WGtyYnQyTEJzYnFEMnpsQ2lUcS1IMF9aRjlzbDJZb3I4bzlEUW1tN2hKbm1Qd2lwY0JNdFVYTy14d25TNjRsZHFISHVIeE5ERGF3cHZsUTVKeVBZZ25NT0M1OVoxTDVaY1puTERiaW1aemU3clEyV3RWWVYxQQ?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "特朗普：英偉達完全依賴黃仁勳",
+      "title": "特朗普出席臺積電亞利桑那州工廠五期動工儀式，黃仁勳最終或不會現身",
       "summary": [
-        "法廣RFI：特朗普：英偉達完全依賴黃仁勳"
+        "法廣RFI：特朗普出席臺積電亞利桑那州工廠五期動工儀式，黃仁勳最終或不會現身"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "法廣RFI",
-          "title": "特朗普：英偉達完全依賴黃仁勳",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261204-%E7%89%B9%E6%9C%97%E6%99%AE-%E8%8B%B1%E5%81%89%E9%81%94%E5%AE%8C%E5%85%A8%E4%BE%9D%E8%B3%B4%E9%BB%83%E4%BB%81%E5%8B%B3"
+          "title": "特朗普出席臺積電亞利桑那州工廠五期動工儀式，黃仁勳最終或不會現身",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261204-%E7%89%B9%E6%9C%97%E6%99%AE%E5%87%BA%E5%B8%AD%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E5%B7%9E%E5%B7%A5%E5%BB%A0%E4%BA%94%E6%9C%9F%E5%8B%95%E5%B7%A5%E5%84%80%E5%BC%8F%EF%BC%8C%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9C%80%E7%B5%82%E6%88%96%E4%B8%8D%E6%9C%83%E7%8F%BE%E8%BA%AB"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "特朗普對前顧問博爾頓被定罪表示他是“人渣”",
+      "title": "川普追授爵士傳奇人物比莉哈樂黛",
       "summary": [
-        "法廣RFI：特朗普對前顧問博爾頓被定罪表示他是“人渣”"
+        "BBC World：川普追授爵士傳奇人物比莉哈樂黛"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "特朗普對前顧問博爾頓被定罪表示他是“人渣”",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261204-%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%8D%E5%89%8D%E9%A1%A7%E5%95%8F%E5%8D%9A%E7%88%BE%E9%A0%93%E8%A2%AB%E5%AE%9A%E7%BD%AA%E8%A1%A8%E7%A4%BA%E4%BB%96%E6%98%AF-%E4%BA%BA%E6%B8%A3"
+          "source": "BBC World",
+          "title": "川普追授爵士傳奇人物比莉哈樂黛",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "胡德堡槍擊案兇手將於週六被執行死刑",
+      "title": "威斯康辛州和德克薩斯州的 ICE 拘留者因惡劣條件絕食",
       "summary": [
-        "法廣RFI：胡德堡槍擊案兇手將於週六被執行死刑"
+        "The Guardian：威斯康辛州和德克薩斯州的 ICE 拘留者因惡劣條件絕食"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "胡德堡槍擊案兇手將於週六被執行死刑",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261204-%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%A7%8D%E6%93%8A%E6%A1%88%E5%85%87%E6%89%8B%E5%B0%87%E6%96%BC%E5%91%A8%E5%85%AD%E8%A2%AB%E5%9F%B7%E8%A1%8C%E6%AD%BB%E5%88%91"
+          "source": "The Guardian",
+          "title": "威斯康辛州和德克薩斯州的 ICE 拘留者因惡劣條件絕食",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnhjdUZtVFE3WDlPRWM4WktVWGVjN1RKbWN1VDAyWE1KWEhJdFVtdk5WQ3RPVmNMdjY0Rzh2ZXNWeXk5N0tHaTNoTl9vbGlFQl9tSWs4elU3NDg1OGF4ZTZyRTlRclJGY1R0Zk4yZi1NU3hrbVpSRGxwSzRnSVNmNkFISnFlX1YtcW9rWEFR?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "中國：從工業霸主到軍事霸主",
+      "title": "維多利亞工黨面臨「瀕臨滅絕的事件」。怎樣才能重建呢？",
       "summary": [
-        "法廣RFI：中國：從工業霸主到軍事霸主"
+        "The Guardian：維多利亞工黨面臨「瀕臨滅絕的事件」。怎樣才能重建呢？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "中國：從工業霸主到軍事霸主",
-          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261204-%E4%B8%AD%E5%9C%8B-%E5%BE%9E%E5%B7%A5%E6%A5%AD%E9%9C%B8%E4%B8%BB%E5%88%B0%E8%BB%8D%E4%BA%8B%E9%9C%B8%E4%B8%BB"
+          "source": "The Guardian",
+          "title": "維多利亞工黨面臨「瀕臨滅絕的事件」。怎樣才能重建呢？",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLTNrbzh0amViXzhVb0JxUU9yTU1YdFRQWkQxUWRUSjhDTS1sOS1tRFQzU05tNklwNmRJaUQ2ZXFPZVByUnV1cEZxc21kQmZjcXVzblZTWWNKMkdwNUMyTDVZMUVVN19VUEtVSC11VE4tYW14YlZzS25ELWtXcEJidzVlaFU5TjFYVnRsZjZpYjdybG5ycVZTM3dESFZrMV9PT1ctbHZGT1h2aE5yNGxqem8tZTB5Qi13YXd3SENkemk?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "烏正努力避免農產品出口“災難性”下滑",
+      "title": "川普在製裁打擊中失去了出售被扣押油輪的競標",
       "summary": [
-        "法廣RFI：烏正努力避免農產品出口“災難性”下滑"
+        "Bloomberg Markets：川普在製裁打擊中失去了出售被扣押油輪的競標"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "烏正努力避免農產品出口“災難性”下滑",
-          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261204-%E7%83%8F%E6%AD%A3%E5%8A%AA%E5%8A%9B%E9%81%BF%E5%85%8D%E8%BE%B2%E7%94%A2%E5%93%81%E5%87%BA%E5%8F%A3-%E7%81%BD%E9%9B%A3%E6%80%A7-%E4%B8%8B%E6%BB%91"
+          "source": "Bloomberg Markets",
+          "title": "川普在製裁打擊中失去了出售被扣押油輪的競標",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "被判刑後   薩科齊首次發聲喊冤",
+      "title": "對沖基金以四個月來最快的速度增加看漲石油押注",
       "summary": [
-        "法廣RFI：被判刑後   薩科齊首次發聲喊冤"
+        "Bloomberg Markets：對沖基金以四個月來最快的速度增加看漲石油押注"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "被判刑後   薩科齊首次發聲喊冤",
-          "url": "https://www.rfi.fr/tw/%E9%9D%9E%E6%B4%B2/20261204-%E8%A2%AB%E5%88%A4%E5%88%91%E5%BE%8C-%E8%96%A9%E7%A7%91%E9%BD%8A%E9%A6%96%E6%AC%A1%E7%99%BC%E8%81%B2%E5%96%8A%E5%86%A4"
+          "source": "Bloomberg Markets",
+          "title": "對沖基金以四個月來最快的速度增加看漲石油押注",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months"
         }
       ]
     }
