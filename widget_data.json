@@ -1,40 +1,8 @@
 {
-  "updated_at": "2026-12-05 18:26",
+  "updated_at": "2026-12-05 18:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "臺積電緊急澄清：對美投資仍為2650億美元　川普宣稱追加1000億",
-      "summary": [
-        "ETtoday：臺積電緊急澄清：對美投資仍為2650億美元　川普宣稱追加1000億",
-        "自由時報：川普稱臺積電對美投資承諾增至3650億美元 臺積電澄清：仍是2650億",
-        "經濟日報：臺積電美國投資仍為2650億美元　川普喊價3650億"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "臺積電緊急澄清：對美投資仍為2650億美元　川普宣稱追加1000億",
-          "url": "https://www.ettoday.net/news/20261205/3283726.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "川普稱臺積電對美投資承諾增至3650億美元 臺積電澄清：仍是2650億",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5663561"
-        },
-        {
-          "source": "經濟日報",
-          "title": "臺積電美國投資仍為2650億美元　川普喊價3650億",
-          "url": "https://money.udn.com/money/story/5599/9921550"
-        },
-        {
-          "source": "風傳媒",
-          "title": "川普稱臺積電對美投資加碼到3650億美元，臺積電卻澄清：目前宣佈的是2650億美元| 中央社 | 新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PcmtWYmtndEpiT0ZWRkxraVBKNG9nX1U1RTV0SjNjbDBmOGpoemttZDUzSW9pT1oxemlkMDRSaEs0NjM2Y2tscHY4QzRpQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "美軍F-16戰機墜毀荷莫茲海峽附近！無人艇救起飛行員 CNN：初判遭擊落",
       "summary": [
         "經濟日報：美軍F-16戰機墜毀荷莫茲海峽附近！無人艇救起飛行員 CNN：初判遭擊落",
@@ -61,6 +29,33 @@
       ]
     },
     {
+      "rank": 2,
+      "title": "川普稱臺積電對美投資承諾增至3650億美元 臺積電澄清：仍是2650億",
+      "summary": [
+        "自由時報：川普稱臺積電對美投資承諾增至3650億美元 臺積電澄清：仍是2650億",
+        "經濟日報：臺積電美國投資仍為2650億美元　川普喊價3650億",
+        "風傳媒：川普稱臺積電對美投資加碼到3650億美元，臺積電卻澄清：目前宣佈的是2650億美元| 中央社 | 新聞"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川普稱臺積電對美投資承諾增至3650億美元 臺積電澄清：仍是2650億",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663561"
+        },
+        {
+          "source": "經濟日報",
+          "title": "臺積電美國投資仍為2650億美元　川普喊價3650億",
+          "url": "https://money.udn.com/money/story/5599/9921550"
+        },
+        {
+          "source": "風傳媒",
+          "title": "川普稱臺積電對美投資加碼到3650億美元，臺積電卻澄清：目前宣佈的是2650億美元| 中央社 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PcmtWYmtndEpiT0ZWRkxraVBKNG9nX1U1RTV0SjNjbDBmOGpoemttZDUzSW9pT1oxemlkMDRSaEs0NjM2Y2tscHY4QzRpQQ?oc=5"
+        }
+      ]
+    },
+    {
       "rank": 3,
       "title": "臺灣學生稱霸EDA國際賽 臺大陽明交大包辦冠亞軍",
       "summary": [
@@ -83,27 +78,6 @@
     },
     {
       "rank": 4,
-      "title": "神盾繼延伸至IP授權、NRE及ASIC後擬收購收購創星電路設計，投入智慧記憶體開發",
-      "summary": [
-        "公開資訊觀測站重訊：神盾繼延伸至IP授權、NRE及ASIC後擬收購收購創星電路設計，投入智慧記憶體開發",
-        "MoneyDJ理財網：神盾繼延伸至IP授權、NRE及ASIC後擬收購收購創星電路設計，投入智慧記憶體開發- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "神盾繼延伸至IP授權、NRE及ASIC後擬收購收購創星電路設計，投入智慧記憶體開發",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHZPNmZmQXl5c0ZwQXFEdHp3SHpRc1QyMDk4MmRXeWFPamQ2OURrd3B2cFdibHlIeVhNZ3hvSE56UWxmbDdac3FhSFpMcy1uR0UwYm1HTXNfX3ZNZUVHOHFmdllsR0doQXczdG9vYkNVV2JVekZqXzVhMTk2UFZXY1g5VTBtNko0b3V3dHFRalpRdw?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "神盾繼延伸至IP授權、NRE及ASIC後擬收購收購創星電路設計，投入智慧記憶體開發- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS1luRTNQcXlnNU9ZNlFFYXIwQ1llTWZZbG9kY1hlUEJPMFBwWlkyTEtjcVo5d2d5aEdVMkNuQUZHRXVqNnRYMVBSa2xIcmZCYlRfdTd6SGZUWUtpSTJzY2Vja043MEVNcnBoRFlYeTZucmdYVU42VTlKbDRRTUFoU1Nsd2RtSHB3VGhoRTRYaDRzdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "神盾董事會決議以約1：0.227273股份交換及每股現金395.83元收購創星電路設計",
       "summary": [
         "公開資訊觀測站重訊：神盾董事會決議以約1：0.227273股份交換及每股現金395.83元收購創星電路設計",
@@ -124,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "黃仁勳眾院閉門作證逐字稿曝光！說不記得138次、說不知道122次",
       "summary": [
         "經濟日報：黃仁勳眾院閉門作證逐字稿曝光！說不記得138次、說不知道122次",
@@ -145,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "中國福建隧道火燒車！半聯結車起火釀22死4傷",
       "summary": [
         "自由時報：中國福建隧道火燒車！半聯結車起火釀22死4傷",
@@ -166,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "川普盛讚臺積電擴張計畫　聚焦AI熱潮帶來就業提振經濟",
       "summary": [
         "經濟日報：川普盛讚臺積電擴張計畫　聚焦AI熱潮帶來就業提振經濟",
@@ -187,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "陳淑樺神隱28年超難找！滿頭銀白髮被拍 消失演藝圈秘辛曝光",
       "summary": [
         "自由時報：陳淑樺神隱28年超難找！滿頭銀白髮被拍 消失演藝圈秘辛曝光",
@@ -208,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "神盾董事會決議擬增資發行2,112,000股與創星電路設計進行股份交換",
       "summary": [
         "公開資訊觀測站重訊：神盾董事會決議擬增資發行2,112,000股與創星電路設計進行股份交換",
@@ -225,6 +199,27 @@
           "source": "MoneyDJ理財網",
           "title": "神盾董事會決議擬增資發行2,112,000股與創星電路設計進行股份交換- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY3NoeFlaaHBmclhVd2V3Mm1Td29RSWNFek1pNGp0VXgzeVZ0MGp1bEVUU0w0bkxTWUx5Qlc2ZnJlN0JsOThpWC10anZ1OGNjTGMxakQxMkVua1JPNWZZcnNKV2xiSzUybHBmZmlhdW1PbzBFY1o2djRQdFZSbGpfVWVlUVR3RDdwRjhPa3JMWFFnZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "臺積電亞利桑那廠動土 川普超愛這「神器」帶上空軍一號",
+      "summary": [
+        "自由時報：臺積電亞利桑那廠動土 川普超愛這「神器」帶上空軍一號",
+        "經濟日報：川普出席臺積電亞利桑那州擴廠動土　金色鏟子帶上空軍一號"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺積電亞利桑那廠動土 川普超愛這「神器」帶上空軍一號",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663578"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普出席臺積電亞利桑那州擴廠動土　金色鏟子帶上空軍一號",
+          "url": "https://money.udn.com/money/story/5599/9921567"
         }
       ]
     }
@@ -301,6 +296,27 @@
     },
     {
       "rank": 4,
+      "title": "CIA與FBI網路攻擊：中國駭客組織參與？美國紙本報告",
+      "summary": [
+        "NHK新聞：CIA與FBI網路攻擊：中國駭客組織參與？美國紙本報告",
+        "法廣RFI：美官員稱對中情局等機構系統入侵或為中國關聯駭客使用AI工具所為"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "CIA與FBI網路攻擊：中國駭客組織參與？美國紙本報告",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86721"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "美官員稱對中情局等機構系統入侵或為中國關聯駭客使用AI工具所為",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261205-%E7%BE%8E%E5%AE%98%E5%93%A1%E7%A8%B1%E5%B0%8D%E4%B8%AD%E6%83%85%E5%B1%80%E7%AD%89%E6%A9%9F%E6%A7%8B%E7%B3%BB%E7%B5%B1%E5%85%A5%E4%BE%B5%E6%88%96%E7%82%BA%E4%B8%AD%E5%9C%8B%E9%97%9C%E8%81%AF%E9%BB%91%E5%AE%A2%E4%BD%BF%E7%94%A8ai%E5%B7%A5%E5%85%B7%E6%89%80%E7%82%BA"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "美軍戰鬥機在霍爾木茲海峽被擊落 飛行員獲救",
       "summary": [
         "BBC World：美軍戰鬥機在霍爾木茲海峽被擊落 飛行員獲救",
@@ -321,92 +337,77 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "英偉達發現財務報告控制有“重大缺陷”",
-      "summary": [
-        "Financial Times：英偉達發現財務報告控制有“重大缺陷”"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "英偉達發現財務報告控制有“重大缺陷”",
-          "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "title": "從 Stonks 到 24/7 交易：Vlad Tenev 的商業碩士",
+      "title": "【天氣解說影片】謹防反季節大雨",
       "summary": [
-        "Bloomberg Markets：從 Stonks 到 24/7 交易：Vlad Tenev 的商業碩士"
+        "NHK新聞：【天氣解說影片】謹防反季節大雨"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "從 Stonks 到 24/7 交易：Vlad Tenev 的商業碩士",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video"
+          "source": "NHK新聞",
+          "title": "【天氣解說影片】謹防反季節大雨",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86680"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "英偉達黃仁勳下週將向眾議院情報委員會通報狀況",
+      "title": "一週韓娛：《可能的愛》獲國際獎項 HOSHI因傷退伍",
       "summary": [
-        "Bloomberg Tech：英偉達黃仁勳下週將向眾議院情報委員會通報狀況"
+        "韓聯社：一週韓娛：《可能的愛》獲國際獎項 HOSHI因傷退伍"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "英偉達黃仁勳下週將向眾議院情報委員會通報狀況",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week"
+          "source": "韓聯社",
+          "title": "一週韓娛：《可能的愛》獲國際獎項 HOSHI因傷退伍",
+          "url": "https://cn.yna.co.kr/view/ACK20261204002300881"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Nvidia 董事會調查黃、前銷售主管 Puri 的違規行為",
+      "title": "近期動盪後市場正在消化銀行獲利",
       "summary": [
-        "Bloomberg Tech：Nvidia 董事會調查黃、前銷售主管 Puri 的違規行為"
+        "CNN World：近期動盪後市場正在消化銀行獲利"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "Nvidia 董事會調查黃、前銷售主管 Puri 的違規行為",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations"
+          "source": "CNN World",
+          "title": "近期動盪後市場正在消化銀行獲利",
+          "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "期待立法打擊晶片走私：Kilcrease",
+      "title": "還沒報稅嗎？這是你需要知道的",
       "summary": [
-        "Bloomberg Tech：期待立法打擊晶片走私：Kilcrease"
+        "CNN World：還沒報稅嗎？這是你需要知道的"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "期待立法打擊晶片走私：Kilcrease",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-04/expecting-legislation-fighting-chip-smuggling-kilcrease-video"
+          "source": "CNN World",
+          "title": "還沒報稅嗎？這是你需要知道的",
+          "url": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "高盛喜歡英偉達。但不要指望該股很快就能跑贏同業。",
+      "title": "由於消費者減少，三月零售支出下降",
       "summary": [
-        "Yahoo Finance：高盛喜歡英偉達。但不要指望該股很快就能跑贏同業。"
+        "CNN World：由於消費者減少，三月零售支出下降"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "高盛喜歡英偉達。但不要指望該股很快就能跑贏同業。",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXdsSGViUTZsQXhxSm9FR0R2bGVqVFREeFRmT1dnMWQ0c2p0YUloZXE3RFFhM1Z6aHplY05KTV9SODcyemtIMzQ4REFqYS13N2dFVjZHYWV4VUhlbEVvaFFoSWNiLW5MX2had19ZaDlPcWJXS2VIRUVmbUdWQmhNcGNfYXdtQ1RiaHBfZV9aZEVPSGpHQ0VaNlZJdEc1UHA1aTlfaDFDRFo1bC02T09zT0Z3UFRrSHhLMS1UOHNzZDkybmNPVEYyZGQ5dlFrdWs?oc=5"
+          "source": "CNN World",
+          "title": "由於消費者減少，三月零售支出下降",
+          "url": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html"
         }
       ]
     }
