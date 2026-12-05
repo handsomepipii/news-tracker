@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 11:58",
+  "updated_at": "2026-12-05 12:26",
   "taiwan": [
     {
       "rank": 1,
@@ -221,27 +221,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "川普前顧問約翰博爾頓因保留國防資訊而被判刑",
-      "summary": [
-        "CNBC：川普前顧問約翰博爾頓因保留國防資訊而被判刑",
-        "BBC World：前川普顧問約翰博爾頓因處理機密資料不當而入獄"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "川普前顧問約翰博爾頓因保留國防資訊而被判刑",
-          "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
-        },
-        {
-          "source": "BBC World",
-          "title": "前川普顧問約翰博爾頓因處理機密資料不當而入獄",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "由於 OpenAI 財務問題出現新問題，英偉達、甲骨文和其他人工智慧股票下跌",
       "summary": [
         "MarketWatch：由於 OpenAI 財務問題出現新問題，英偉達、甲骨文和其他人工智慧股票下跌",
@@ -262,7 +241,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "OpenAI 告訴員工在 IPO 前將收入目標定為“北極星”",
       "summary": [
         "Bloomberg Tech：OpenAI 告訴員工在 IPO 前將收入目標定為“北極星”",
@@ -283,7 +262,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Anthro 和 OpenAI 系統容易受到中國國家駭客的攻擊",
       "summary": [
         "Financial Times：Anthro 和 OpenAI 系統容易受到中國國家駭客的攻擊",
@@ -304,7 +283,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "川普前顧問約翰博爾頓被判處六個月監禁",
       "summary": [
         "Washington Post：川普前顧問約翰博爾頓被判處六個月監禁",
@@ -325,7 +304,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "美法官批准肯尼迪中心關閉翻修兩年",
       "summary": [
         "法廣RFI：美法官批准肯尼迪中心關閉翻修兩年",
@@ -346,22 +325,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "挪威股市收盤走高；奧斯陸OBX上漲0.10%",
-      "summary": [
-        "Investing.com：挪威股市收盤走高；奧斯陸OBX上漲0.10%"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "挪威股市收盤走高；奧斯陸OBX上漲0.10%",
-          "url": "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-010-5067681"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "title": "為什麼伊坎企業股票今天暴跌？",
       "summary": [
         "Investing.com：為什麼伊坎企業股票今天暴跌？"
@@ -376,7 +340,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "瑞典股市收盤走低； OMX 斯德哥爾摩 30 指數下跌 0.10%",
       "summary": [
         "Investing.com：瑞典股市收盤走低； OMX 斯德哥爾摩 30 指數下跌 0.10%"
@@ -391,7 +355,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "加密貨幣的信仰危機因人工智慧威脅而加劇",
       "summary": [
         "Bloomberg Tech：加密貨幣的信仰危機因人工智慧威脅而加劇"
@@ -402,6 +366,36 @@
           "source": "Bloomberg Tech",
           "title": "加密貨幣的信仰危機因人工智慧威脅而加劇",
           "url": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-s-crisis-of-faith-grows-over-ai-threat-video"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "葡萄牙股市收盤走低；PSI下跌0.23%",
+      "summary": [
+        "Investing.com：葡萄牙股市收盤走低；PSI下跌0.23%"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "葡萄牙股市收盤走低；PSI下跌0.23%",
+          "url": "https://www.investing.com/news/stock-market-news/portugal-stocks-lower-at-close-of-trade-psi-down-023-5067763"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為什麼應用材料公司的股票今天會下跌？",
+      "summary": [
+        "Investing.com：為什麼應用材料公司的股票今天會下跌？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼應用材料公司的股票今天會下跌？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-applied-materials-stock-sliding-today-93CH-5067856"
         }
       ]
     }
