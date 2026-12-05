@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 14:55",
+  "updated_at": "2026-12-05 15:27",
   "taiwan": [
     {
       "rank": 1,
@@ -62,6 +62,27 @@
     },
     {
       "rank": 3,
+      "title": "臺灣學生稱霸EDA國際賽 臺大陽明交大包辦冠亞軍",
+      "summary": [
+        "自由時報：臺灣學生稱霸EDA國際賽 臺大陽明交大包辦冠亞軍",
+        "ETtoday：快訊／臺鐵區間車「扯斷電車線」！　臺南永康-臺東雙線暫不通"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺灣學生稱霸EDA國際賽 臺大陽明交大包辦冠亞軍",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5663593"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／臺鐵區間車「扯斷電車線」！　臺南永康-臺東雙線暫不通",
+          "url": "https://www.ettoday.net/news/20261205/3283764.htm"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "川普出席臺積電亞利桑那州擴廠動土　美晶片製造迴流關鍵計畫",
       "summary": [
         "自由時報：川普出席臺積電亞利桑那州擴廠動土　美晶片製造迴流關鍵計畫",
@@ -82,7 +103,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "神盾繼延伸至IP授權、NRE及ASIC後擬收購收購創星電路設計，投入智慧記憶體開發",
       "summary": [
         "公開資訊觀測站重訊：神盾繼延伸至IP授權、NRE及ASIC後擬收購收購創星電路設計，投入智慧記憶體開發",
@@ -103,7 +124,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "神盾董事會決議以約1：0.227273股份交換及每股現金395.83元收購創星電路設計",
       "summary": [
         "公開資訊觀測站重訊：神盾董事會決議以約1：0.227273股份交換及每股現金395.83元收購創星電路設計",
@@ -124,7 +145,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "黃仁勳眾院閉門作證逐字稿曝光！說不記得138次、說不知道122次",
       "summary": [
         "經濟日報：黃仁勳眾院閉門作證逐字稿曝光！說不記得138次、說不知道122次",
@@ -145,7 +166,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "美消費者信心連2月回升　通貨膨脹仍是最大隱憂",
       "summary": [
         "自由時報：美消費者信心連2月回升　通貨膨脹仍是最大隱憂",
@@ -166,7 +187,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "川普前國安顧問波頓遭判6個月徒刑　川普稱罪有應得",
       "summary": [
         "自由時報：川普前國安顧問波頓遭判6個月徒刑　川普稱罪有應得",
@@ -187,7 +208,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "股市受挫及年末交投清淡構成壓力　油價跌",
       "summary": [
         "自由時報：股市受挫及年末交投清淡構成壓力　油價跌",
@@ -206,53 +227,11 @@
           "url": "https://money.udn.com/money/story/5599/9921431"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "川普出席臺積電擴廠典禮 魏哲家承諾在美打造最先進生態系",
-      "summary": [
-        "自由時報：川普出席臺積電擴廠典禮 魏哲家承諾在美打造最先進生態系",
-        "經濟日報：川普出席臺積電擴廠典禮　魏哲家承諾在美打造最先進生態系"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普出席臺積電擴廠典禮 魏哲家承諾在美打造最先進生態系",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5663555"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普出席臺積電擴廠典禮　魏哲家承諾在美打造最先進生態系",
-          "url": "https://money.udn.com/money/story/5599/9921445"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "OpenAI 告訴員工在 IPO 前將收入目標定為“北極星”",
-      "summary": [
-        "Bloomberg Tech：OpenAI 告訴員工在 IPO 前將收入目標定為“北極星”",
-        "Bloomberg Markets：OpenAI 告訴員工在 IPO 前將收入目標定為“北極星”"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "OpenAI 告訴員工在 IPO 前將收入目標定為“北極星”",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "OpenAI 告訴員工在 IPO 前將收入目標定為“北極星”",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-04/openai-tells-staff-to-target-revenue-before-ipo-video"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Anthro 和 OpenAI 系統容易受到中國國家駭客的攻擊",
       "summary": [
         "Financial Times：Anthro 和 OpenAI 系統容易受到中國國家駭客的攻擊",
@@ -273,7 +252,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "川普前顧問約翰博爾頓被判處六個月監禁",
       "summary": [
         "Washington Post：川普前顧問約翰博爾頓被判處六個月監禁",
@@ -294,7 +273,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "美法官批准肯尼迪中心關閉翻修兩年",
       "summary": [
         "法廣RFI：美法官批准肯尼迪中心關閉翻修兩年",
@@ -315,7 +294,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "F-16戰鬥機在伊朗附近被擊落，美國飛行員獲救",
       "summary": [
         "Financial Times：F-16戰鬥機在伊朗附近被擊落，美國飛行員獲救",
@@ -336,22 +315,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "量子運算擔憂考驗投資者信心，比特幣跌破 5 萬美元",
-      "summary": [
-        "Yahoo Finance：量子運算擔憂考驗投資者信心，比特幣跌破 5 萬美元"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "量子運算擔憂考驗投資者信心，比特幣跌破 5 萬美元",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGd1YWlYLWZPdTFKUEZhbV8zc2xNZHZwRjBpSjlyaThGY3hCUVNOaGRrYy1nYk1pN0VycnpWY0JhYkU5UHZBMm9wYTBhMU9PYUpzV0haYVhYZnh4QkNFTXlUUG11cklBZUJpMHVSeHdpaExBeVBEZWxfcnU2Z1RKNVNzZldkX3NUZVNIQTBqaU5zR2lhT292TkNyMlFUOGFTN3A2Rk5CT2JJQmZuWlNaTnI1OUZSQktISUN4aDRBTVJ5OGt3UWxKcWFQNjJzRl9OZHJvTmNWUlFZUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "title": "加密貨幣的廢墟中，對華爾街科技繁榮的警告",
       "summary": [
         "Bloomberg Tech：加密貨幣的廢墟中，對華爾街科技繁榮的警告"
@@ -366,47 +330,77 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "冬季來臨，烏克蘭持續努力恢復電力",
+      "rank": 6,
+      "title": "Bitcoin plunges below $43,000 as quantum computing fears mount",
       "summary": [
-        "NHK新聞：冬季來臨，烏克蘭持續努力恢復電力"
+        "Yahoo Finance：Bitcoin plunges below $43,000 as quantum computing fears mount"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "冬季來臨，烏克蘭持續努力恢復電力",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86665"
+          "source": "Yahoo Finance",
+          "title": "Bitcoin plunges below $43,000 as quantum computing fears mount",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmpaSFNjaVFBRF80Zk55S2dXeF9iVnB6cU13R25Mc0V6VFVPZkhyVEVSdWxMU3Z6eVoyOEI3OFdxNFl2TENwdUxKRTE3WGtyYnQyTEJzYnFEMnpsQ2lUcS1IMF9aRjlzbDJZb3I4bzlEUW1tN2hKbm1Qd2lwY0JNdFVYTy14d25TNjRsZHFISHVIeE5ERGF3cHZsUTVKeVBZZ25NT0M1OVoxTDVaY1puTERiaW1aemU3clEyV3RWWVYxQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "意見 |永遠不要邀請總統發表國情諮文",
+      "summary": [
+        "Washington Post：意見 |永遠不要邀請總統發表國情諮文"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "意見 |永遠不要邀請總統發表國情諮文",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ25aZFF3eFBTbUxFekk3dTItZGpkYWF3NVAzMm1udm9LZ0V2dkFkSnEwX3NwejRGQlFWeC0ya1dxSUVabkw1MlA1T2RDUk4wa2lCUUxDREVSbWUyN25HSWotQUZhWGlVRExHcThGZ3l5UjBDNjBoSmhEVFNiS3M2S090V1ZTcmcycnpuVGpFeUV3cFpPU3dB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Nvidia 延遲的 10-Q 加劇了人們的焦慮",
+      "summary": [
+        "Bloomberg Markets：Nvidia 延遲的 10-Q 加劇了人們的焦慮"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "Nvidia 延遲的 10-Q 加劇了人們的焦慮",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-slow-10-q-adds-to-anxiety-video"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "「他有一個非常好的廢話探測器」：卡尼什卡·納拉揚 (Kanishka Narayan) 如何讓總理認真對待人工智慧",
+      "title": "希瑟布希表示，薪資成長緩慢導致負擔能力危機和經濟焦慮",
       "summary": [
-        "The Guardian：「他有一個非常好的廢話探測器」：卡尼什卡·納拉揚 (Kanishka Narayan) 如何讓總理認真對待人工智慧"
+        "Bloomberg Markets：希瑟布希表示，薪資成長緩慢導致負擔能力危機和經濟焦慮"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "「他有一個非常好的廢話探測器」：卡尼什卡·納拉揚 (Kanishka Narayan) 如何讓總理認真對待人工智慧",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ2sxckRTVXJ5ZGU0ZHdZai1mR0FjamppSTBqQ3pyTW9EbzNqelhuRkFPSWdwOGFhWkNnT05nbUNmM0c0YTI2ZC1LRURKcmt1NGNpSkFQSWdGV0R6YUNBS3lkRE0xVEtYenpiaGlxU2M3a2IwaTNZVHUzc0tyZUhUeWFRdlFVTkw0OWlHc1hCZDBkRl91WUJqYnBzOUI0eVA2RTNiZnpLbVQ0VHhPRkE?oc=5"
+          "source": "Bloomberg Markets",
+          "title": "希瑟布希表示，薪資成長緩慢導致負擔能力危機和經濟焦慮",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/slow-wage-growth-driving-affordability-crisis-boushey-video"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "麥可凱恩大搖大擺的風格讓他在銀幕外和銀幕上一樣令人難忘",
+      "title": "人工智慧產業面臨流動性緊縮",
       "summary": [
-        "The Guardian：麥可凱恩大搖大擺的風格讓他在銀幕外和銀幕上一樣令人難忘"
+        "Bloomberg Markets：人工智慧產業面臨流動性緊縮"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "麥可凱恩大搖大擺的風格讓他在銀幕外和銀幕上一樣令人難忘",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUUI3dUVqdFR5dXFHZC1DSzI4NnJBSjB1cGNaQm5tVnFrMmcyQS1rSGJuVGNncGRmLUNCdG9NSVRpNmxDV3hqblRrRU83cnZFV1RTOFdVb182OGZqQVBuaUV2c01OQUlxYzI1cGdKb0JscE9yMVRZVWRCUHZ4eUo3ZXp1eE5pNm8xQUdlOF9lb3FSMWc5ZWlv?oc=5"
+          "source": "Bloomberg Markets",
+          "title": "人工智慧產業面臨流動性緊縮",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/the-liquidity-crunch-comes-for-the-ai-trade"
         }
       ]
     }
