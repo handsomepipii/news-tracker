@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 16:25",
+  "updated_at": "2026-12-06 16:55",
   "taiwan": [
     {
       "rank": 1,
@@ -263,6 +263,63 @@
     },
     {
       "rank": 3,
+      "title": "澳洲東部衝浪者遭鯊魚襲擊身亡",
+      "summary": [
+        "BBC World：澳洲東部衝浪者遭鯊魚襲擊身亡",
+        "The Guardian：新南威爾斯州南海岸 20 多歲衝浪者涉嫌鯊魚襲擊身亡"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "澳洲東部衝浪者遭鯊魚襲擊身亡",
+          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian",
+          "title": "新南威爾斯州南海岸 20 多歲衝浪者涉嫌鯊魚襲擊身亡",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzBIcnlQc19jNUFPU2owNk9QdWZveVZSZGlYXzNoZkdmYlNzWFdLd0hGUjR2MW1xc3MzNTlURWpoOXBXcHBVTHpOVHMtY3FsX2xsdHc3TGxZQmF5cVl5QTE3Q3kwN3lHVk5TZDB1UVhQN2IzWGR3VzBLTkR2dFpIWjVac0ZLQjFpc04zUGhtN0dzUk15VVJCb0pZOGJkclRNRWhMaHc3RklDVXc1MHJBS2o3RlpkM0d3cWc?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Meta 根據澳洲社群媒體禁令刪除了 150 萬個青少年帳戶",
+      "summary": [
+        "Nikkei Asia：Meta 根據澳洲社群媒體禁令刪除了 150 萬個青少年帳戶",
+        "The Guardian：該公司稱，澳洲 16 歲以下社群媒體禁令第一年就有超過 150 萬個 Meta 帳號被刪除"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Meta 根據澳洲社群媒體禁令刪除了 150 萬個青少年帳戶",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZERhWEthTE9qeHpKak1scFpqUnNRVWNFNTdBbHVZb1N2OGJqQmhZYVpCakxBN3ZPb084enJZd1gwQk40bkJONXVIYjVoMUtnUXU4bk5KTG5mQU5xakw2VWVwWkdyNXRzaXY1SXQwS3dZUldHSExTdEN5QTRNdE1KVGxxRVhFQ0ZxSXFYVEFEVVBoak5xLWM1bGlMYUUzalRtWTBoejVPcWpfWjdFcVpv?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "title": "該公司稱，澳洲 16 歲以下社群媒體禁令第一年就有超過 150 萬個 Meta 帳號被刪除",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS0d4WmdWX1pGWFF3c2pEbEFPUkppSkJXSzNHbjc0WGMtOEM1WlJReFZCRl9mNDJ2WmY5Qk5EYl9RTTh4aTBfRjJXb1d6OXBLUFFwX1lITmkxQzJ0aXJlZUI5eEJFOTh2V2U2QkY5WU13OVIzb1JYdlZ3b2NiUlhVcm45aVB2MktZZFFLRE9KYVVsUUNrUm9BNFNIc3p6QlRUZkRMVWpGMnZfc3VjSVJiN0d5LWh2SFNnNndId2hmVTZTRS1vSWZvUHJuMERuYzFlek00ckNOY0U0d1U4dWZfNA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "日本氣象廳公佈福岡、大分、佐賀的“線性降水帶最後一刻預報”",
+      "summary": [
+        "NHK新聞：日本氣象廳公佈福岡、大分、佐賀的“線性降水帶最後一刻預報”"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "日本氣象廳公佈福岡、大分、佐賀的“線性降水帶最後一刻預報”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261206de86934"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "胡德堡基地槍擊案罪犯哈桑已於12月5日被執行死刑",
       "summary": [
         "法廣RFI：胡德堡基地槍擊案罪犯哈桑已於12月5日被執行死刑"
@@ -277,7 +334,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 7,
       "title": "特朗普：不赴美設廠企業恐面臨300%的關稅",
       "summary": [
         "法廣RFI：特朗普：不赴美設廠企業恐面臨300%的關稅"
@@ -292,7 +349,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 8,
       "title": "巴基斯坦向澳大利亞和南非表示哀悼",
       "summary": [
         "法廣RFI：巴基斯坦向澳大利亞和南非表示哀悼"
@@ -307,7 +364,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "萊昂·馬爾尚在四項比賽中均打破世界紀錄",
       "summary": [
         "法廣RFI：萊昂·馬爾尚在四項比賽中均打破世界紀錄"
@@ -322,7 +379,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "中國國際航空航天博覽會即將開幕",
       "summary": [
         "法廣RFI：中國國際航空航天博覽會即將開幕"
@@ -333,51 +390,6 @@
           "source": "法廣RFI",
           "title": "中國國際航空航天博覽會即將開幕",
           "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261205-%E4%B8%AD%E5%9C%8B%E5%9C%8B%E9%9A%9B%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%8D%9A%E8%A6%BD%E6%9C%83%E5%8D%B3%E5%B0%87%E9%96%8B%E5%B9%95"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "槍殺美醫保巨頭總裁槍手請求法官不要重判他",
-      "summary": [
-        "法廣RFI：槍殺美醫保巨頭總裁槍手請求法官不要重判他"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "槍殺美醫保巨頭總裁槍手請求法官不要重判他",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261205-%E6%A7%8D%E6%AE%BA%E7%BE%8E%E9%86%AB%E4%BF%9D%E5%B7%A8%E9%A0%AD%E7%B8%BD%E8%A3%81%E6%A7%8D%E6%89%8B%E8%AB%8B%E6%B1%82%E6%B3%95%E5%AE%98%E4%B8%8D%E8%A6%81%E9%87%8D%E5%88%A4%E4%BB%96"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "印第安納州報告該州首例麻疹相關死亡病例",
-      "summary": [
-        "The Guardian：印第安納州報告該州首例麻疹相關死亡病例"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "印第安納州報告該州首例麻疹相關死亡病例",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFRKUFZlQktld2tCZHVHRHdLUnNRTVpXVGdPTXM1MS12ckxkcGRYVUZrOGNaZHhJRm9FQ0RHczNXRTlEYjg5Z3NHeTFQNnBwZFBOQ0FETGFoYkI3VzBkNS1sdE1lRGRZVndqZ3o5UHpfX2FBMGlDNl9SX0JweEtPMlVrcmNBNHF0U09vcw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Meloni 承諾提供能源援助點燃 2027 年連任競選活動",
-      "summary": [
-        "Bloomberg Markets：Meloni 承諾提供能源援助點燃 2027 年連任競選活動"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "Meloni 承諾提供能源援助點燃 2027 年連任競選活動",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign"
         }
       ]
     }
