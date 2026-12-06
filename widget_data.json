@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 00:25",
+  "updated_at": "2026-12-07 00:56",
   "taiwan": [
     {
       "rank": 1,
@@ -57,22 +57,28 @@
     },
     {
       "rank": 3,
-      "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
+      "title": "美司法部長：無證據顯示輝達或黃仁勳涉及犯罪",
       "summary": [
-        "科技新報：Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
-        "公開資訊觀測站重訊：傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清"
+        "自由時報：美司法部長：無證據顯示輝達或黃仁勳涉及犯罪",
+        "經濟日報：美司法部長：無證據顯示輝達或黃仁勳涉及犯罪",
+        "鉅亨網：美司法部：目前無證據顯示輝達、黃仁勳犯罪"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "科技新報",
-          "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
-          "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus/"
+          "source": "自由時報",
+          "title": "美司法部長：無證據顯示輝達或黃仁勳涉及犯罪",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5665003"
         },
         {
-          "source": "公開資訊觀測站重訊",
-          "title": "傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zV1dScmF1NEhiUkpfODQ5MGh0cXRlaVdBYXZ6MlFxUVlpdDhGY0lPcFNBTmVvdmhYNEJSY2VxV04zWWxiQW1xTkp2VGM4ZTR1NHZLQmVtVmFNY0s1SDU0cU5FVXZBc0VsMHFKT0ZBTjhfVWN1Zy1zV0xR?oc=5"
+          "source": "經濟日報",
+          "title": "美司法部長：無證據顯示輝達或黃仁勳涉及犯罪",
+          "url": "https://money.udn.com/money/story/5599/9923913"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "美司法部：目前無證據顯示輝達、黃仁勳犯罪",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIR1ZIcXF3YkhVb3BRUkNnYkd2MjVYODNuMnd3RUpPYmI4Tm93TjNWX2c2QTJLR0M0bTB6Wnk2MzhiS3NVRElZaHpaUzl2a2s?oc=5"
         }
       ]
     },
@@ -290,6 +296,27 @@
     },
     {
       "rank": 4,
+      "title": "舒默表示不會在 2028 年尋求連任",
+      "summary": [
+        "Washington Post：舒默表示不會在 2028 年尋求連任",
+        "BBC World：民主黨參議院領袖舒默不會在 2028 年尋求連任"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "舒默表示不會在 2028 年尋求連任",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM28zVGhrMmYzMURlYlV3RVk1Sk5sT2RwRUFlZndkTXpoelUzbkRlTFVka09OdGVRaG9zOU9WbFpGazFPTXlNbmlSMnQxbklzeDJlVl9FZWpkemlVVjBta1p5ZjREbUxVSlJ3SmxiaFVZU3pyT0FfbjFLclpBYzI2SEFGd2lNLVZnVHdabG9pcG5LTnRzTEZDeThseWkxaUk?oc=5"
+        },
+        {
+          "source": "BBC World",
+          "title": "民主黨參議院領袖舒默不會在 2028 年尋求連任",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "根據天空新聞報道，Authentic Brands 正在為紐約 IPO 尋找銀行",
       "summary": [
         "Investing.com：根據天空新聞報道，Authentic Brands 正在為紐約 IPO 尋找銀行"
@@ -304,7 +331,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "黃仁勳在參議院的表現很能說明問題，但不是因為他的回答",
       "summary": [
         "MarketWatch：黃仁勳在參議院的表現很能說明問題，但不是因為他的回答"
@@ -319,67 +346,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
-      "summary": [
-        "BBC中文：OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
-          "url": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "rank": 7,
-      "title": "YouTube 將完全由人工智慧創作的歌曲排除在收益分享之外",
-      "summary": [
-        "NHK新聞：YouTube 將完全由人工智慧創作的歌曲排除在收益分享之外"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "YouTube 將完全由人工智慧創作的歌曲排除在收益分享之外",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261206de87062"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "報告：韓國明年出口額有望增至1.4萬億美元",
-      "summary": [
-        "韓聯社：報告：韓國明年出口額有望增至1.4萬億美元"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "韓聯社",
-          "title": "報告：韓國明年出口額有望增至1.4萬億美元",
-          "url": "https://cn.yna.co.kr/view/ACK20261206001000881"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "AI檢測亂象：傳播學者從教室前線看社會信任危機",
-      "summary": [
-        "FT中文網：AI檢測亂象：傳播學者從教室前線看社會信任危機"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "FT中文網",
-          "title": "AI檢測亂象：傳播學者從教室前線看社會信任危機",
-          "url": "https://www.ftchinese.com/story/424a7e57-7c79-41f0-8bd7-8a5ce97ddaed"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
       "summary": [
         "BBC中文：香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生"
@@ -390,6 +357,51 @@
           "source": "BBC中文",
           "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
           "url": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "CORTIS《REDRED》Spotify播放量破3億次",
+      "summary": [
+        "韓聯社：CORTIS《REDRED》Spotify播放量破3億次"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "韓聯社",
+          "title": "CORTIS《REDRED》Spotify播放量破3億次",
+          "url": "https://cn.yna.co.kr/view/ACK20261206001100881"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "波蘭裸拳拳手雅努斯·馬格登 (Janusz Magdon) 在比賽後去世",
+      "summary": [
+        "The Guardian：波蘭裸拳拳手雅努斯·馬格登 (Janusz Magdon) 在比賽後去世"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "波蘭裸拳拳手雅努斯·馬格登 (Janusz Magdon) 在比賽後去世",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWw0aUduSDdaemllcE1xYlA4MXZBODZONDZmSGl1R2RTeDNPaEs2X1FLMjZPTmlsQWl3dzVIRVczdWI1YXYyOHlldFBiU1dVS1FLSFNBTklKVnJoUVFKMkc0aTBPYTM0dkNReUM0eVNiY1Y1cjVNUHVfODEyTjZMUHg3S3k5eDlhODVyLU1Fa3FnWWpHWHI4b29NZ0lhY1lNbXZEaDJB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "鮑澤與白宮達成協議後，國家兒童隊將獲得新家",
+      "summary": [
+        "Washington Post：鮑澤與白宮達成協議後，國家兒童隊將獲得新家"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "鮑澤與白宮達成協議後，國家兒童隊將獲得新家",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYkxZREJSc2ZibERoVzVaTnQ3ZXFSc285dUE1cHdrdjZoYkUxTVYtd3R6SExWVWhRaDdjVk96ZmFlWWJ1NUNKdlo0QTduM3ZfUEhMMTg4LV9sVTE3WUlzVWwxRGZnbTA2NHJvZWJsWjk0aW5Zdk9QRXg3eUs2N25oZVhad3BFV1QtUnRJVTdJRWJRaHRsOEVCQ1dnRUp4VkVVNE9iank3VlUxU3E0cFVOb3UxaGExMEFaRHVmTW84ZnhNRGl5d0pLOEpMOEg?oc=5"
         }
       ]
     }
