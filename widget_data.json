@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 11:55",
+  "updated_at": "2026-12-06 12:25",
   "taiwan": [
     {
       "rank": 1,
@@ -57,6 +57,33 @@
     },
     {
       "rank": 3,
+      "title": "輝達季報最新與熱門精選文章",
+      "summary": [
+        "今周刊：輝達季報最新與熱門精選文章",
+        "自由時報：李多慧紅到香江  13日空降港超聯熱舞",
+        "ETtoday：王品澔衰捲粿王事件後新人生　見面會爸媽南投奔赴力挺"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "今周刊",
+          "title": "輝達季報最新與熱門精選文章",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWo4T2RCQ1N6dWFHTVlyZk0tOTBGNG5SYmR1a1dpLWFzcE9yUzV5eGRIc21VWDlnMXpxR2t4V3pITkdTNlBGNU5sb2F5NjRhbzN1dVBmRnFSTEUyNDluUUVvTDlOb1hadGl2d05yUFBXOWJDLVNjbFhSRkhuYkZNZE1oZkE?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "李多慧紅到香江  13日空降港超聯熱舞",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5664338"
+        },
+        {
+          "source": "ETtoday",
+          "title": "王品澔衰捲粿王事件後新人生　見面會爸媽南投奔赴力挺",
+          "url": "https://star.ettoday.net/news/3284218"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑",
       "summary": [
         "自由時報：胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑",
@@ -77,7 +104,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "中國太空測試 藉在軌衛星攔截飛彈",
       "summary": [
         "自由時報：中國太空測試 藉在軌衛星攔截飛彈",
@@ -94,27 +121,6 @@
           "source": "經濟日報",
           "title": "外媒爆中國首度從太空試射武器攔截飛彈！美印太司令示警太空戰威脅",
           "url": "https://money.udn.com/money/story/5599/9922796"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "CBS：輝達核心夥伴偉仕佳傑有中國政府持股、與解放軍有關連",
-      "summary": [
-        "經濟日報：CBS：輝達核心夥伴偉仕佳傑有中國政府持股、與解放軍有關連",
-        "ETtoday：CBS：輝達「核心合作商」有中國政府持股！　還跟解放軍有關"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "CBS：輝達核心夥伴偉仕佳傑有中國政府持股、與解放軍有關連",
-          "url": "https://money.udn.com/money/story/123398/9922654"
-        },
-        {
-          "source": "ETtoday",
-          "title": "CBS：輝達「核心合作商」有中國政府持股！　還跟解放軍有關",
-          "url": "https://www.ettoday.net/news/20261206/3284136.htm"
         }
       ]
     },
@@ -183,27 +189,6 @@
     },
     {
       "rank": 9,
-      "title": "輝達季報最新與熱門精選文章",
-      "summary": [
-        "今周刊：輝達季報最新與熱門精選文章",
-        "自由時報：李多慧紅到香江  13日空降港超聯熱舞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "今周刊",
-          "title": "輝達季報最新與熱門精選文章",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWo4T2RCQ1N6dWFHTVlyZk0tOTBGNG5SYmR1a1dpLWFzcE9yUzV5eGRIc21VWDlnMXpxR2t4V3pITkdTNlBGNU5sb2F5NjRhbzN1dVBmRnFSTEUyNDluUUVvTDlOb1hadGl2d05yUFBXOWJDLVNjbFhSRkhuYkZNZE1oZkE?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "李多慧紅到香江  13日空降港超聯熱舞",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5664338"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "瓦爾茲將重返白宮任新聞秘書　駐聯合國期間挺臺國際參與",
       "summary": [
         "經濟日報：瓦爾茲將重返白宮任新聞秘書　駐聯合國期間挺臺國際參與",
@@ -220,6 +205,27 @@
           "source": "自由時報",
           "title": "瓦爾茲將重返白宮任新聞秘書 駐聯合國期間挺臺國際參與",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5664316"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
+      "summary": [
+        "自由時報：桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
+        "ETtoday：桃園電器行凌晨大火！屋主受困獲救　延燒4小時撲滅"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664324"
+        },
+        {
+          "source": "ETtoday",
+          "title": "桃園電器行凌晨大火！屋主受困獲救　延燒4小時撲滅",
+          "url": "https://www.ettoday.net/news/20261206/3284139.htm"
         }
       ]
     }
@@ -296,106 +302,106 @@
     },
     {
       "rank": 4,
-      "title": "相信我，我是醫生……或者我是嗎？人工智慧醫療影響者兜售你不需要的補充劑",
+      "title": "德前副總理稱訪華期間酒店床邊發現20年前的未公開合影",
       "summary": [
-        "The Guardian：相信我，我是醫生……或者我是嗎？人工智慧醫療影響者兜售你不需要的補充劑"
+        "法廣RFI：德前副總理稱訪華期間酒店床邊發現20年前的未公開合影"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "相信我，我是醫生……或者我是嗎？人工智慧醫療影響者兜售你不需要的補充劑",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNczlRdExDeTlvbFpIS2d4OGZZSEZROW56em5Oa1ZkZHpaVzM0NFdfNzFIUnF0YUJTdzV0UFdOaXpYRU9rQTVYVEtuLTk4ZmFheGpBbVY3RktnUWN2YzVMY01VRkhfVGMwWHF4ZXBZckZNMDRzTzdpV0d0TUcwbTlSamVETHVIdXROaVRiTDJYTmVscW5EbFhBdklsQUFINm4teVB0QUsxaUpqNndkZktYSmwzaWh4Q0RSU0xXdjJ5Nkg5TDE4SF9walR5QVJrdXZh?oc=5"
+          "source": "法廣RFI",
+          "title": "德前副總理稱訪華期間酒店床邊發現20年前的未公開合影",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261205-%E5%BE%B7%E5%89%8D%E5%89%AF%E7%B8%BD%E7%90%86%E7%A8%B1%E8%A8%AA%E8%8F%AF%E6%9C%9F%E9%96%93%E9%85%92%E5%BA%97%E5%BA%8A%E9%82%8A%E7%99%BC%E7%8F%BE20%E5%B9%B4%E5%89%8D%E7%9A%84%E6%9C%AA%E5%85%AC%E9%96%8B%E5%90%88%E5%BD%B1"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "足球日報 |冠軍仍然是絕對的票房－投入吧！",
+      "title": "Palantir 保安被指控在布魯克林的公司假日聚會上襲擊記者",
       "summary": [
-        "The Guardian：足球日報 |冠軍仍然是絕對的票房－投入吧！"
+        "The Guardian：Palantir 保安被指控在布魯克林的公司假日聚會上襲擊記者"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "足球日報 |冠軍仍然是絕對的票房－投入吧！",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGp3UklkMjV6aERGXzU1RUZKVkVxZXE0bUxKQU1xVG9VQmtaTzN6QVBUWTFoeEtJeHFDSFYzY29Yc2o0VEhoNEJxSVhWVmtVdFY3SGd4dVhCT1VSc2lQZGdzTHdPYWtEWmY2M1VRLUlnNDE4dFU0RktFVEw2MlpsbnAzNDN6cU5zb0VuWGVXNkE1YWVuUEE?oc=5"
+          "title": "Palantir 保安被指控在布魯克林的公司假日聚會上襲擊記者",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUk9ta0U4U1otdzhMOTFwelpyOUJDcVdBRERJNUlUd0M3OTJLRW40d3NCYnpMSnZsdTNNSEVMbllnWXFJNzROQlozRVZJWVNHS3pDVlRBTFpDOEFubEF6NUQwS0dGMTNRSGpEaGx1NUZrUllwVHBkd004YUR5M181NVhNV1l2aklIQl81bVZiMXpubDVJSkdlLWZB?oc=5"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "舊比特幣錢包轉移 12 億美元，擾亂加密貨幣市場",
+      "title": "雪梨76人隊戲劇性擊敗珀斯隊，奪得WBBL冠軍，加德納的榮耀",
       "summary": [
-        "Bloomberg Markets：舊比特幣錢包轉移 12 億美元，擾亂加密貨幣市場"
+        "The Guardian：雪梨76人隊戲劇性擊敗珀斯隊，奪得WBBL冠軍，加德納的榮耀"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "舊比特幣錢包轉移 12 億美元，擾亂加密貨幣市場",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market"
+          "source": "The Guardian",
+          "title": "雪梨76人隊戲劇性擊敗珀斯隊，奪得WBBL冠軍，加德納的榮耀",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOC1xUFMxWW1RZ1h0Ni1nRWpNQlBWUkFuLU5USzBzcjJiUEctMlR1RE81MGdKaENVSEQxYkpfMDkxOFBzRmMySXMweVJFcWY5QTZpZVdnSjhZZWV2UkJaQ0NvcnVsbm5salBVVzg3TTYwaUF4aFhHVkRfb0hGR3c4UVExQ1N0YmY3NVhLZ3pJcDFkYUplQ3dEYUZPZk1EeTYw?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "最高法院權衡槍枝禁令和驅逐規則",
+      "title": "尖！彭博社針對冒險者的每週新聞測驗",
       "summary": [
-        "Bloomberg Markets：最高法院權衡槍枝禁令和驅逐規則"
+        "Bloomberg Markets：尖！彭博社針對冒險者的每週新聞測驗"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "最高法院權衡槍枝禁令和驅逐規則",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/supreme-court-weighs-gun-bans-and-deportation-rules-video"
+          "title": "尖！彭博社針對冒險者的每週新聞測驗",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "為什麼不斷增長的人工智慧採用引發了關於隱私的警報",
+      "title": "順便說一句：您可能錯過的頭條新聞",
       "summary": [
-        "Bloomberg Tech：為什麼不斷增長的人工智慧採用引發了關於隱私的警報"
+        "Bloomberg Markets：順便說一句：您可能錯過的頭條新聞"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "為什麼不斷增長的人工智慧採用引發了關於隱私的警報",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy"
+          "source": "Bloomberg Markets",
+          "title": "順便說一句：您可能錯過的頭條新聞",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "eBay 押注 Z 世代和轉售市場",
+      "title": "英偉達是 2026 年表現最差的晶片股，美光領先",
       "summary": [
-        "Bloomberg Tech：eBay 押注 Z 世代和轉售市場"
+        "Yahoo Finance：英偉達是 2026 年表現最差的晶片股，美光領先"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "eBay 押注 Z 世代和轉售市場",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/ebay-bets-on-gen-z-and-the-resale-market-video"
+          "source": "Yahoo Finance",
+          "title": "英偉達是 2026 年表現最差的晶片股，美光領先",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "觀點：如何像華倫‧巴菲特一樣投資您的退休帳戶",
+      "title": "黃仁勳不記得了",
       "summary": [
-        "MarketWatch：觀點：如何像華倫‧巴菲特一樣投資您的退休帳戶"
+        "TechCrunch：黃仁勳不記得了"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "觀點：如何像華倫‧巴菲特一樣投資您的退休帳戶",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWxnS0lETklLVVpQQjg4ZHJlV1dla1ZFMGJNTkZnQW9Hd2lfanVrak9CNUhKd05jVFd6SVoweTlJN3dPa1B6WFZ3V01rRTlBS1dsTW1NNXpRaFk5bUQ5WmxCU2lxYTJ4NXRCWlRNaHJrel9HV2Fabko5YjFOR2I3OXZkbFRkX280TEZzaUd4WXRTUElCTkgxM1lQQkFPa3k0Tmc?oc=5"
+          "source": "TechCrunch",
+          "title": "黃仁勳不記得了",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
         }
       ]
     }
