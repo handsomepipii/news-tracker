@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 14:25",
+  "updated_at": "2026-12-06 14:55",
   "taiwan": [
     {
       "rank": 1,
@@ -93,27 +93,6 @@
     },
     {
       "rank": 5,
-      "title": "川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅",
-      "summary": [
-        "自由時報：川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅",
-        "經濟日報：川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664306"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅",
-          "url": "https://money.udn.com/money/story/5599/9922687"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "三重鐵皮屋歌坊深夜陷火海！延燒緊鄰汽修廠 消防員熱衰竭送醫",
       "summary": [
         "TVBS新聞：三重鐵皮屋歌坊深夜陷火海！延燒緊鄰汽修廠 消防員熱衰竭送醫",
@@ -134,7 +113,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "密碼安全受威脅：Anthropic、OpenAI加速升級防護",
       "summary": [
         "自由時報：密碼安全受威脅：Anthropic、OpenAI加速升級防護",
@@ -155,7 +134,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "瓦爾茲將重返白宮任新聞秘書　駐聯合國期間挺臺國際參與",
       "summary": [
         "經濟日報：瓦爾茲將重返白宮任新聞秘書　駐聯合國期間挺臺國際參與",
@@ -176,7 +155,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
       "summary": [
         "自由時報：桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
@@ -197,7 +176,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "AI破解加密？　數位安全岌岌可危",
       "summary": [
         "ETtoday：AI破解加密？　數位安全岌岌可危",
@@ -214,6 +193,27 @@
           "source": "工商時報",
           "title": "AI進步恐威脅加密貨幣技術？比特幣續跌 重挫13.8％",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mRkxTSjlhNlAxejh3Tm9iY3JKdzBVd3NJS05mUTBZNlU0V3FaaDFrRUtORzA5NWcweVRpM2JEREdKeTY1WGY4dktaYjlzVmxHRllxMUZhU3lBUnVTT2Nr?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "把握好天氣！　週二鋒面接近轉雨",
+      "summary": [
+        "ETtoday：把握好天氣！　週二鋒面接近轉雨",
+        "中央社：早安世界》本週2波鋒面接力晴雨交替 6、7日各地恐有大雨"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "把握好天氣！　週二鋒面接近轉雨",
+          "url": "https://www.ettoday.net/news/20261206/3284098.htm"
+        },
+        {
+          "source": "中央社",
+          "title": "早安世界》本週2波鋒面接力晴雨交替 6、7日各地恐有大雨",
+          "url": "https://www.cna.com.tw/news/ahel/202505055001.aspx"
         }
       ]
     }
@@ -248,48 +248,6 @@
     },
     {
       "rank": 2,
-      "title": "Anthropic 和 OpenAI 表示人工智慧模型發現了加密缺陷",
-      "summary": [
-        "Investing.com：Anthropic 和 OpenAI 表示人工智慧模型發現了加密缺陷",
-        "The Verge：OpenAI 和 Anthropic 發現網路密碼學的“弱點”"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "Anthropic 和 OpenAI 表示人工智慧模型發現了加密缺陷",
-          "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-say-ai-models-found-encryption-flaws-5069107"
-        },
-        {
-          "source": "The Verge",
-          "title": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "YouTube 表示將取消訂閱付費中的「全人工智慧」曲目",
-      "summary": [
-        "TechCrunch：YouTube 表示將取消訂閱付費中的「全人工智慧」曲目",
-        "NHK新聞：YouTube 將完全由人工智慧創作的歌曲排除在收益分享之外"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TechCrunch",
-          "title": "YouTube 表示將取消訂閱付費中的「全人工智慧」曲目",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "YouTube 將完全由人工智慧創作的歌曲排除在收益分享之外",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261206de87062"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "OpenAI 和 Anthropic 加速努力防止加密攻擊",
       "summary": [
         "Investing.com：OpenAI 和 Anthropic 加速努力防止加密攻擊",
@@ -310,92 +268,122 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "中國高速公路隧道火災致26人死亡",
+      "rank": 3,
+      "title": "調查：中國與西歐幾乎並列非洲青年海外首選",
       "summary": [
-        "法廣RFI：中國高速公路隧道火災致26人死亡"
+        "法廣RFI：調查：中國與西歐幾乎並列非洲青年海外首選"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "法廣RFI",
-          "title": "中國高速公路隧道火災致26人死亡",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261205-%E4%B8%AD%E5%9C%8B%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BD%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1"
+          "title": "調查：中國與西歐幾乎並列非洲青年海外首選",
+          "url": "https://www.rfi.fr/tw/%E9%9D%9E%E6%B4%B2/20261205-%E8%AA%BF%E6%9F%A5-%E4%B8%AD%E5%9C%8B%E8%88%87%E8%A5%BF%E6%AD%90%E5%B9%BE%E4%B9%8E%E4%B8%A6%E5%88%97%E9%9D%9E%E6%B4%B2%E9%9D%92%E5%B9%B4%E6%B5%B7%E5%A4%96%E9%A6%96%E9%81%B8"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "德國外長瓦德富爾訪問巴基斯坦和中國",
+      "summary": [
+        "法廣RFI：德國外長瓦德富爾訪問巴基斯坦和中國"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "德國外長瓦德富爾訪問巴基斯坦和中國",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261205-%E5%BE%B7%E5%9C%8B%E5%A4%96%E9%95%B7%E7%93%A6%E5%BE%B7%E5%AF%8C%E7%88%BE%E8%A8%AA%E5%95%8F%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%92%8C%E4%B8%AD%E5%9C%8B"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "真主黨表示正在發起政治運動來捍衛其存在",
+      "summary": [
+        "BBC World：真主黨表示正在發起政治運動來捍衛其存在"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "真主黨表示正在發起政治運動來捍衛其存在",
+          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "艾森科特拒絕了內塔尼亞胡在第11小時提出的聯合政府推動",
+      "title": "《郵報》在胡德堡，陸軍在那裡向媒體介紹了計劃執行的處決行動",
       "summary": [
-        "Washington Post：艾森科特拒絕了內塔尼亞胡在第11小時提出的聯合政府推動"
+        "Washington Post：《郵報》在胡德堡，陸軍在那裡向媒體介紹了計劃執行的處決行動"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Washington Post",
-          "title": "艾森科特拒絕了內塔尼亞胡在第11小時提出的聯合政府推動",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORHFIZFd3TTQ5TDNubDBYdTdCV3J0OEJOOFY1aFpTTWdIRS1Wd0JTY2tZaXFITEtZcmVFeDFfdWVYRFZjMUtTZzNoejBHdWVWWjkxazVnNWRiZmdpZEE0aTdCN1hOdGppRWNuUHluM2c2RHotSGNsZnJwQWtZbkFTZHI0dWplc3czSkptamQ0UVk0bTc5YkFxeHA0bmpzVVEwRHNxTGFJWXlGcFUxT3NB?oc=5"
+          "title": "《郵報》在胡德堡，陸軍在那裡向媒體介紹了計劃執行的處決行動",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNkxsR3pSYjI4bk43UUFqandfcEEtOUFhbTdZY3BISEQ5ZE9NeExHMVFiX0pOb19HUWphcjRMV3o1THJhb294MUVPelFkWGlENGptdUs0VHRyWTloeHQxUkJ6a3EyZnlhTGJ5aEw2MWxLVDduYnVlTmllZTN5a0pQVnpCT09Fb3lnSWxDa1kxempDOHZRdjhSUTZ1S2MxUE1EbFJhMmN3MnI2TnhIZm5F?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "黃在雷根國防論壇閉門現場所說的話",
+      "title": "美國轉捩點將興建活動場地並擴建校園，設立查理·柯克紀念館",
       "summary": [
-        "Bloomberg Tech：黃在雷根國防論壇閉門現場所說的話"
+        "Washington Post：美國轉捩點將興建活動場地並擴建校園，設立查理·柯克紀念館"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "黃在雷根國防論壇閉門現場所說的話",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/bloomberg-this-weekend-12-05-2026-video"
+          "source": "Washington Post",
+          "title": "美國轉捩點將興建活動場地並擴建校園，設立查理·柯克紀念館",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVTZkbjNkUnJrRDZ1ZDg5NzVqSFdCeDNoZXhrX1NoMXB3ZGE5T1k0d2wwVlhoMloyZDhpVUgyWlVPeWp6U2VLVzgtSFNNNzM1aVZwMDMtVE93ZFduaUhKcVk2eVpRUlJHbk5vbzJWTlhidDB5ZG1LVU82eFlFbTd4ZzRnUGc5Qm1ZNkRrb1RZcnRUanVlR2RJbkdaM1hqd29QZFh1SmxITVg4X3Axb1M0WUswYzktZl9hcVVQdDFoUHZ4N2JWRkE?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "英偉達因調查黃仁勳的事務而錯過了美國證券交易委員會提交季度報告的最後期限",
+      "title": "意見 |穆裡爾·鮑澤 (Muriel Bowser) 送給華盛頓家庭的臨別禮物",
       "summary": [
-        "Yahoo Finance：英偉達因調查黃仁勳的事務而錯過了美國證券交易委員會提交季度報告的最後期限"
+        "Washington Post：意見 |穆裡爾·鮑澤 (Muriel Bowser) 送給華盛頓家庭的臨別禮物"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "英偉達因調查黃仁勳的事務而錯過了美國證券交易委員會提交季度報告的最後期限",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnhhVHlZakdEdUFCUl9fSFJtSU1fVkdrQ0pSaHRhWEt5M05ia3QzUEVpMzZya1dYSzBLcFplVnlSU2VzMzlVRE4wYi1NVEgzemJEVld1WWdqZTM4Sk81UTJPY3d3aDRvMTZuWVlEREVva19OOUpwNzhKR20tOVhoWDVKVlh5OEpmMTJyVUVSS2syb1NCWGVVSHlfOFBxV28?oc=5"
+          "source": "Washington Post",
+          "title": "意見 |穆裡爾·鮑澤 (Muriel Bowser) 送給華盛頓家庭的臨別禮物",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUGs5dDhpOXo0blpmbmlZbVpfN1lZczR3Tl9VdE5LTWgyVVlpd1Y4a25sMVJIY1dTOUZCMllnZ3RQNFRxVC0zaHpKRFZMeV9wbnpLWDB3Smk3S2sxR1JkWTIwU0NyZUozcVg5bms5OUFIYUhmbEZ1Z0RUa25vY0JUcUx5WjJLZXNCbE1ZUGJlTVhiSVhfdmxGbFRkcEJlalpHMlROVjVXWXo5UW9F?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "OpenAI 如何提醒華爾街人工智慧的集中度問題",
+      "title": "伊隆馬斯克開玩笑說比特幣「目前」是安全的，因為美國國家安全域性的後量子指導方針引發了行業不安",
       "summary": [
-        "Yahoo Finance：OpenAI 如何提醒華爾街人工智慧的集中度問題"
+        "Yahoo Finance：伊隆馬斯克開玩笑說比特幣「目前」是安全的，因為美國國家安全域性的後量子指導方針引發了行業不安"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Yahoo Finance",
-          "title": "OpenAI 如何提醒華爾街人工智慧的集中度問題",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSkJsVENLUWFsZjRvaXFuOUdLeGpyenlBSU9NdTJ3Zkk5MEV4Wmw4N04tdEJBLXJrSHZiNHRkRGNYeE5XYmJMOUQwUV9KTWlGal9oU0laaTVJOFl2S1lUcUlZMWplNnJPV3ZVeWw5Vkk5d0tpS25PaktEZmN0ZWlpX0pkalVoZkRqQWFNeExhZUdzVDhTRjdWMVdKWExlN0x1eUViaVFBeDF2V3daMGZR?oc=5"
+          "title": "伊隆馬斯克開玩笑說比特幣「目前」是安全的，因為美國國家安全域性的後量子指導方針引發了行業不安",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYTNOOFdXWUVTbUhSWEU2MGNpSFdpSXE4SkZFLTBjc09tcFBzdXotSDlHbnJ5Q1F2elpCcDRkbU1FTWJFVFNOMkNhVVFCQXpFM3VOZEgzY0pZd1NRd1BsVk9fOE1HM21hRlhiWnFqc2VhS0VaZUU5YTVHOXN5MnFQNC1jYWFqSU9ELVJtUTJYRWJzRHVTdlJ0ZQ?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "武裝份子襲擊巴基斯坦巴里克金礦，劫持外國人質",
+      "title": "Anthropic 和 OpenAI 表示他們正在加快實施人工智慧保障措施",
       "summary": [
-        "Nikkei Asia：武裝份子襲擊巴基斯坦巴里克金礦，劫持外國人質"
+        "The Guardian：Anthropic 和 OpenAI 表示他們正在加快實施人工智慧保障措施"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Nikkei Asia",
-          "title": "武裝份子襲擊巴基斯坦巴里克金礦，劫持外國人質",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbkdXQWZhTW1wRFIxTXVULTBVS2wyWFhvWm1ZMnhZbl9FZjZfQkNGX2RVMWVrVERsVUVBeFNHRUxTZzRScGwzeDY3VjNReUdmSi14LWduX1ZLRWpWazZXT1BhUDVfVnZkMllJUlA0N2NXX2tPOXZJZ2JzNTEybS1HcWZSNE14MjVDcTZPX2RDdXFxLUt2MnZpcy00UEJnV0NFSDM0?oc=5"
+          "source": "The Guardian",
+          "title": "Anthropic 和 OpenAI 表示他們正在加快實施人工智慧保障措施",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5"
         }
       ]
     }
