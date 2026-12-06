@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 05:26",
+  "updated_at": "2026-12-07 05:56",
   "taiwan": [
     {
       "rank": 1,
@@ -84,69 +84,27 @@
     },
     {
       "rank": 4,
-      "title": "明天還暖　週三起變天「雨區擴大」",
+      "title": "明天還是熱！北、中午後短暫雨  週二晚轉折連日濕涼",
       "summary": [
-        "ETtoday：明天還暖　週三起變天「雨區擴大」",
-        "自由時報：明天還是熱！北、中午後短暫雨  週二晚轉折連日濕涼"
+        "自由時報：明天還是熱！北、中午後短暫雨  週二晚轉折連日濕涼",
+        "ETtoday：好天氣要沒了！下週「降溫轉雨」變天時間軸一次看"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "明天還暖　週三起變天「雨區擴大」",
-          "url": "https://www.ettoday.net/news/20261206/3284354.htm"
-        },
-        {
           "source": "自由時報",
           "title": "明天還是熱！北、中午後短暫雨  週二晚轉折連日濕涼",
           "url": "https://news.ltn.com.tw/news/life/breakingnews/5664828"
+        },
+        {
+          "source": "ETtoday",
+          "title": "好天氣要沒了！下週「降溫轉雨」變天時間軸一次看",
+          "url": "https://www.ettoday.net/news/20261206/3284439.htm"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "蛋價本週再漲2元！批發價52元逼近蛋荒高點 春節前恐難降",
-      "summary": [
-        "自由時報：蛋價本週再漲2元！批發價52元逼近蛋荒高點 春節前恐難降",
-        "工商時報：明起蛋價漲2元！批發價衝52元蛋商：過年恐再調漲- 產業"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "蛋價本週再漲2元！批發價52元逼近蛋荒高點 春節前恐難降",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5664817"
-        },
-        {
-          "source": "工商時報",
-          "title": "明起蛋價漲2元！批發價衝52元蛋商：過年恐再調漲- 產業",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIQkZkMnZyd1QxWUNJamVobE1BQ3l4V0lDODJIS1ZBbUFtanNLUGRBUV9kelJzNkswYnFieFNmbjBrdGFOdTRzdnBlU2hfM1gtWXBIUHI1TXYzZ3A5R1lN?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "輝達內部調查負責人是他！　曾讓紐約州長下臺",
-      "summary": [
-        "ETtoday：輝達內部調查負責人是他！　曾讓紐約州長下臺",
-        "經濟日報：曾促使紐約州長請辭　輝達內部調查負責人金俊鉉是誰？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "輝達內部調查負責人是他！　曾讓紐約州長下臺",
-          "url": "https://www.ettoday.net/news/20261206/3284336.htm"
-        },
-        {
-          "source": "經濟日報",
-          "title": "曾促使紐約州長請辭　輝達內部調查負責人金俊鉉是誰？",
-          "url": "https://money.udn.com/money/story/5599/9923538"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "川普又添金色收藏！白宮影片曝臺積電送「簽名晶圓」 金鏟也留下了",
       "summary": [
         "自由時報：川普又添金色收藏！白宮影片曝臺積電送「簽名晶圓」 金鏟也留下了",
@@ -167,7 +125,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清",
       "summary": [
         "科技新報：傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清",
@@ -188,7 +146,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "輝達醜聞壯大美國會對中鷹派聲勢　考驗川普休戰路線",
       "summary": [
         "經濟日報：輝達醜聞壯大美國會對中鷹派聲勢　考驗川普休戰路線",
@@ -209,7 +167,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視",
       "summary": [
         "經濟日報：傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視",
@@ -226,6 +184,48 @@
           "source": "自由時報",
           "title": "傳獄方預演黎智英獄中「後事」 英國會議員致函李家超要求探視",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5664967"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "伊朗首度準許女性考機車駕照　但上路仍得戴頭巾",
+      "summary": [
+        "經濟日報：伊朗首度準許女性考機車駕照　但上路仍得戴頭巾",
+        "自由時報：伊朗宣佈女性可考機車駕照 22日上路但須戴頭巾"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "伊朗首度準許女性考機車駕照　但上路仍得戴頭巾",
+          "url": "https://money.udn.com/money/story/5599/9923811"
+        },
+        {
+          "source": "自由時報",
+          "title": "伊朗宣佈女性可考機車駕照 22日上路但須戴頭巾",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664999"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "快訊／桃園男「行刑式槍殺」福海宮主委　深夜羈押禁見",
+      "summary": [
+        "ETtoday：快訊／桃園男「行刑式槍殺」福海宮主委　深夜羈押禁見",
+        "風傳媒：楊岡儒觀點：檢方作秀之省思─ 邢泰釗與國王的新衣"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／桃園男「行刑式槍殺」福海宮主委　深夜羈押禁見",
+          "url": "https://www.ettoday.net/news/20261206/3284367.htm"
+        },
+        {
+          "source": "風傳媒",
+          "title": "楊岡儒觀點：檢方作秀之省思─ 邢泰釗與國王的新衣",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VN3lLSjAtdVhWSC1LQlNCWGtjSmxwSlVlNFAtV0FoaXh0RnBlekRJR0dtWjlYYVJoWUUzMlhmeEEtLTdFSWZEbVUyRGUwZw?oc=5"
         }
       ]
     }
@@ -422,16 +422,16 @@
     },
     {
       "rank": 10,
-      "title": "關東大學橄欖球賽：明治大學在傳統的「和瀨名」比賽中取得二連勝",
+      "title": "“生存還是死亡？ ”德國汽車行業面臨“生死選擇”",
       "summary": [
-        "NHK新聞：關東大學橄欖球賽：明治大學在傳統的「和瀨名」比賽中取得二連勝"
+        "德國之聲：“生存還是死亡？ ”德國汽車行業面臨“生死選擇”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "關東大學橄欖球賽：明治大學在傳統的「和瀨名」比賽中取得二連勝",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261206de87232"
+          "source": "德國之聲",
+          "title": "“生存還是死亡？ ”德國汽車行業面臨“生死選擇”",
+          "url": "https://www.dw.com/zh/生存还是死亡？-德国汽车行业面临-生死选择/a-80152214?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     }
