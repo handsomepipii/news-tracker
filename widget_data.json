@@ -1,29 +1,8 @@
 {
-  "updated_at": "2026-12-06 20:26",
+  "updated_at": "2026-12-06 20:58",
   "taiwan": [
     {
       "rank": 1,
-      "title": "李多慧紅到香江  13日空降港超聯熱舞",
-      "summary": [
-        "自由時報：李多慧紅到香江  13日空降港超聯熱舞",
-        "ETtoday：王品澔衰捲粿王事件後新人生　見面會爸媽南投奔赴力挺"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "李多慧紅到香江  13日空降港超聯熱舞",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5664338"
-        },
-        {
-          "source": "ETtoday",
-          "title": "王品澔衰捲粿王事件後新人生　見面會爸媽南投奔赴力挺",
-          "url": "https://star.ettoday.net/news/3284218"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
       "summary": [
         "科技新報：Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
@@ -44,7 +23,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "快訊／輝達AI伺服器停出貨風波！　華碩、仁寶假日發重訊駁斥",
       "summary": [
         "ETtoday：快訊／輝達AI伺服器停出貨風波！　華碩、仁寶假日發重訊駁斥",
@@ -65,7 +44,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "黃仁勳的命運看他了？輝達內部調查負責人曝光 曾讓紐約州長下臺",
       "summary": [
         "經濟日報：黃仁勳的命運看他了？輝達內部調查負責人曝光 曾讓紐約州長下臺",
@@ -86,49 +65,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "印度動物園老虎脫逃　出動無人機、活羊誘捕",
-      "summary": [
-        "經濟日報：印度動物園老虎脫逃　出動無人機、活羊誘捕",
-        "自由時報：曾咬死2人被逮！印度動物園老虎脫逃  出動無人機、活羊誘捕"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "印度動物園老虎脫逃　出動無人機、活羊誘捕",
-          "url": "https://money.udn.com/money/story/5599/9922786"
-        },
-        {
-          "source": "自由時報",
-          "title": "曾咬死2人被逮！印度動物園老虎脫逃  出動無人機、活羊誘捕",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664347"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "影/不只帶走金鏟子！白宮曝光川普獲臺積電贈「金光晶圓片」",
-      "summary": [
-        "經濟日報：影/不只帶走金鏟子！白宮曝光川普獲臺積電贈「金光晶圓片」",
-        "自由時報：川普又添金色收藏！白宮影片曝臺積電送「簽名晶圓」 金鏟也留下了"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "影/不只帶走金鏟子！白宮曝光川普獲臺積電贈「金光晶圓片」",
-          "url": "https://money.udn.com/money/story/5599/9922783"
-        },
-        {
-          "source": "自由時報",
-          "title": "川普又添金色收藏！白宮影片曝臺積電送「簽名晶圓」 金鏟也留下了",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5664807"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 4,
       "title": "澳洲東部再傳鯊魚咬死人　人體遺骸被尋獲",
       "summary": [
         "經濟日報：澳洲東部再傳鯊魚咬死人　人體遺骸被尋獲",
@@ -149,7 +86,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "AI進步恐威脅加密貨幣技術？比特幣續跌 重挫13.8％",
       "summary": [
         "工商時報：AI進步恐威脅加密貨幣技術？比特幣續跌 重挫13.8％",
@@ -170,7 +107,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "卓揆不副署普發2萬 蔣萬安轟：還要創多少憲政惡例？",
       "summary": [
         "自由時報：卓揆不副署普發2萬 蔣萬安轟：還要創多少憲政惡例？",
@@ -191,7 +128,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "title": "王品澔衰捲粿王事件後新人生　見面會爸媽南投奔赴力挺",
+      "summary": [
+        "ETtoday：王品澔衰捲粿王事件後新人生　見面會爸媽南投奔赴力挺",
+        "自由時報：威力盃》前職棒選手讚協調性佳 花蓮王牌黃志堅4支4完投勝晉8強"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "王品澔衰捲粿王事件後新人生　見面會爸媽南投奔赴力挺",
+          "url": "https://star.ettoday.net/news/3284218"
+        },
+        {
+          "source": "自由時報",
+          "title": "威力盃》前職棒選手讚協調性佳 花蓮王牌黃志堅4支4完投勝晉8強",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5664678"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "美股明起23小時交易！臺灣上午10點開盤　投資人免熬夜",
       "summary": [
         "ETtoday：美股明起23小時交易！臺灣上午10點開盤　投資人免熬夜",
@@ -208,6 +166,48 @@
           "source": "今周刊",
           "title": "美股「23小時交易」12/7上路！不用再熬夜、臺灣白天就能買賣，新制如何運作、投資人注意事項一次看",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFZhSlVaa193Qk1jNGFrYVdFcl9XbkZaNmJuWnE4NjI2NDZpc1B2TjlkMGJaRHNBWHBtTDJlLVpEMHV6QjFGYzZLT3JHUXY2MHlZc21iSXdsU2kydVFfUENtcWhTaXRacFpxX0RSSFZjVUpEX2IwMm5BOF9mQU5oMQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "桃園2酒醉男子遭小黃拒載 持電擊棒追逐、恐嚇司機",
+      "summary": [
+        "公視新聞：桃園2酒醉男子遭小黃拒載 持電擊棒追逐、恐嚇司機",
+        "自由時報：桃園​2醉男搭車被拒載暴走  亮電擊器追運將雙雙送辦"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公視新聞",
+          "title": "桃園2酒醉男子遭小黃拒載 持電擊棒追逐、恐嚇司機",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mY1RKcFY2a1pObWRMbWpVWnkwTDRGTmVFRXRFYVlXbXVzcXRMdFNwWVl6NlVXRFhOTHBZUzNLR19Ucm9iamtMWW5qbWFKR00?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "桃園​2醉男搭車被拒載暴走  亮電擊器追運將雙雙送辦",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664591"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "花蓮海岸植下8500株原生植物 打造臺灣狐蝠友善棲地",
+      "summary": [
+        "自由時報：花蓮海岸植下8500株原生植物 打造臺灣狐蝠友善棲地",
+        "ETtoday：打造臺灣狐蝠友善棲地！七星潭海岸復育累計8500株原生植物"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "花蓮海岸植下8500株原生植物 打造臺灣狐蝠友善棲地",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5664542"
+        },
+        {
+          "source": "ETtoday",
+          "title": "打造臺灣狐蝠友善棲地！七星潭海岸復育累計8500株原生植物",
+          "url": "https://www.ettoday.net/news/20261206/3284255.htm"
         }
       ]
     }
@@ -278,106 +278,106 @@
     },
     {
       "rank": 4,
-      "title": "福岡朝倉全城發布疏散令，所有人撤離危險地區",
+      "title": "根據天空新聞報道，Authentic Brands 正在為紐約 IPO 尋找銀行",
       "summary": [
-        "NHK新聞：福岡朝倉全城發布疏散令，所有人撤離危險地區"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "福岡朝倉全城發布疏散令，所有人撤離危險地區",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261206de86976"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "「我們不能活在永久的恐懼中」：邦迪大屠殺一年後雪梨猶太社群的悲傷和復原力",
-      "summary": [
-        "The Guardian：「我們不能活在永久的恐懼中」：邦迪大屠殺一年後雪梨猶太社群的悲傷和復原力"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "「我們不能活在永久的恐懼中」：邦迪大屠殺一年後雪梨猶太社群的悲傷和復原力",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVE4xdFkzY3dnZkJYX05FZFVPdmQxZVRPMUY1cVd2Rk5rNHg5QnJVakRaUVd2NmdKSTdDOWxvRXg5OWdlN3pibEJJQWEweS1IQXE5WV9XQkVtOXdHTHdxbUlranRtXzczZlBZSDdWLXUwWUZkQjhEVEdzYlRyN3hGWkl6a1M3Q2ozMDZzdmE4QW1PdnoxdG1DTElNTjZRZWRscW0wcXJxS0llR0JGQUE4Vlg3eDJlQnBtMlk5S1puVUt2VF9BUlBQaWVkbkp3QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "愛爾蘭益智遊戲 Boreen 走向全球，玩家將重溫記憶之旅",
-      "summary": [
-        "The Guardian：愛爾蘭益智遊戲 Boreen 走向全球，玩家將重溫記憶之旅"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "愛爾蘭益智遊戲 Boreen 走向全球，玩家將重溫記憶之旅",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1RVa0tacWNCd0JwYlE4dUF4TXNCbFZGRVJjdEdfY01IeVFmUHN4LTVBMkNHUnRBRHVKNDNWeE9QQllhX1FHbFpCSTYwOVdKSGJhQlBldXZkMTdmMF9oSTJLSFNHMnFOVE1CV0tvdWlQSmNjMlU4a0NjaU5EVlJXMHZrY2kycnVUVmc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "中央情報局局長稱伊朗將在年底前失去所有石油收入",
-      "summary": [
-        "Bloomberg Markets：中央情報局局長稱伊朗將在年底前失去所有石油收入"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "中央情報局局長稱伊朗將在年底前失去所有石油收入",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "中國頂級基金經理在經歷痛苦逆轉後轉向人工智慧以外的領域",
-      "summary": [
-        "Bloomberg Markets：中國頂級基金經理在經歷痛苦逆轉後轉向人工智慧以外的領域"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "中國頂級基金經理在經歷痛苦逆轉後轉向人工智慧以外的領域",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "鮮為人知的澳洲工人工資規則可少繳6000澳元稅：“值得檢查”",
-      "summary": [
-        "Yahoo Finance：鮮為人知的澳洲工人工資規則可少繳6000澳元稅：“值得檢查”"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "鮮為人知的澳洲工人工資規則可少繳6000澳元稅：“值得檢查”",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmZ6ZkpndDl5M1VZSTBvTGRWOXN5S0U5NXR5N20xb1hnUC1XQ2wybFhKd25fSDUxNGNickFkN0JFS3hHbFJrZ2VYMGxHV0cyOC1QNVB4T3QwNE9pcFhKaXdTbVdrN2VOWk15eXhHSTZrdGVSckdueFZ3NnNhZGNseUdzbFZvMER5OW9sak9KNlFZZXhTWlhjYjNSRkgzdkpqOXcyVk9aMVMzeDZDS2IxWGRrMVpIZV8yY185S1dHcHJEOC1vM2tB?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "美國國防部長敦促五角大廈大幅增加開支",
-      "summary": [
-        "Investing.com：美國國防部長敦促五角大廈大幅增加開支"
+        "Investing.com：根據天空新聞報道，Authentic Brands 正在為紐約 IPO 尋找銀行"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Investing.com",
-          "title": "美國國防部長敦促五角大廈大幅增加開支",
-          "url": "https://www.investing.com/news/stock-market-news/us-defense-chief-presses-for-massive-pentagon-spending-boost-5069353"
+          "title": "根據天空新聞報道，Authentic Brands 正在為紐約 IPO 尋找銀行",
+          "url": "https://www.investing.com/news/stock-market-news/authentic-brands-lines-up-banks-for-new-york-ipo-sky-news-reports-5069608"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "朝媒總結金正恩訪華：推動雙邊關係邁入戰略新階段",
+      "summary": [
+        "韓聯社：朝媒總結金正恩訪華：推動雙邊關係邁入戰略新階段"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "韓聯社",
+          "title": "朝媒總結金正恩訪華：推動雙邊關係邁入戰略新階段",
+          "url": "https://cn.yna.co.kr/view/ACK20261206000200881"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "教師的專案展示了人工智慧如何改變對大屠殺受害者的搜尋",
+      "summary": [
+        "Washington Post：教師的專案展示了人工智慧如何改變對大屠殺受害者的搜尋"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "教師的專案展示了人工智慧如何改變對大屠殺受害者的搜尋",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEkwcnJpQmpIZDZEYzczbFF0WmZjVUs0cEVBTE82bGJxNTlNT2NURmZqdTkyRTNmaFNQLUFQSFhVc1RGdHRCTWtpRXhzYXUyNGFDNTVPbnFWdmVmd3AzWmxETGNOUlVpMUtUQlM5WEF1OHM2aUNmbkhpeXlWZ041TFRvNXJudXd3b0JzeXYwenkzd1VQTExtMWNva005OEM1LU1oM1BYNzFnYVJjWlZScmVB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "在倫敦經營中國味道",
+      "summary": [
+        "FT中文網：在倫敦經營中國味道"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "FT中文網",
+          "title": "在倫敦經營中國味道",
+          "url": "https://www.ftchinese.com/story/fb1bf96e-cb9a-4dda-ae6f-7c3af5448eb7"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "委內瑞拉反對派領袖馬查多成為暴力抗議者的目標",
+      "summary": [
+        "Financial Times：委內瑞拉反對派領袖馬查多成為暴力抗議者的目標"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "委內瑞拉反對派領袖馬查多成為暴力抗議者的目標",
+          "url": "https://www.ft.com/content/3dd918ca-96f1-411c-82fb-02266c68574c"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美股近 24 小時交易：亞洲投資者需要了解什麼",
+      "summary": [
+        "Bloomberg Markets：美股近 24 小時交易：亞洲投資者需要了解什麼"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "美股近 24 小時交易：亞洲投資者需要了解什麼",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "退休時最艱難的財務決定不是你的投資組合。這是你的房子。",
+      "summary": [
+        "WSJ Markets：退休時最艱難的財務決定不是你的投資組合。這是你的房子。"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "退休時最艱難的財務決定不是你的投資組合。這是你的房子。",
+          "url": "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc?mod=rss_markets_main"
         }
       ]
     }
