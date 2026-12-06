@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 16:55",
+  "updated_at": "2026-12-06 17:25",
   "taiwan": [
     {
       "rank": 1,
@@ -30,27 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑",
-      "summary": [
-        "自由時報：胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑",
-        "經濟日報：胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664311"
-        },
-        {
-          "source": "經濟日報",
-          "title": "胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑",
-          "url": "https://money.udn.com/money/story/5599/9922698"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "中國太空測試 藉在軌衛星攔截飛彈",
       "summary": [
         "自由時報：中國太空測試 藉在軌衛星攔截飛彈",
@@ -71,7 +50,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "快訊／輝達AI伺服器停出貨風波！　華碩、仁寶假日發重訊駁斥",
       "summary": [
         "ETtoday：快訊／輝達AI伺服器停出貨風波！　華碩、仁寶假日發重訊駁斥",
@@ -92,28 +71,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "密碼安全受威脅：Anthropic、OpenAI加速升級防護",
-      "summary": [
-        "自由時報：密碼安全受威脅：Anthropic、OpenAI加速升級防護",
-        "經濟日報：密碼安全受威脅：Anthropic、OpenAI加速升級防護"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "密碼安全受威脅：Anthropic、OpenAI加速升級防護",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5664312"
-        },
-        {
-          "source": "經濟日報",
-          "title": "密碼安全受威脅：Anthropic、OpenAI加速升級防護",
-          "url": "https://money.udn.com/money/story/123398/9922699"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "title": "瓦爾茲將重返白宮任新聞秘書　駐聯合國期間挺臺國際參與",
       "summary": [
         "經濟日報：瓦爾茲將重返白宮任新聞秘書　駐聯合國期間挺臺國際參與",
@@ -134,7 +92,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
       "summary": [
         "自由時報：桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
@@ -155,7 +113,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "美軍65年首次執行死刑 胡德堡13死槍擊案兇手伏法",
+      "summary": [
+        "自由時報：美軍65年首次執行死刑 胡德堡13死槍擊案兇手伏法",
+        "經濟日報：美軍65年來首度處決軍人！胡德堡13死兇手伏法 美記者曝光行刑過程"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美軍65年首次執行死刑 胡德堡13死槍擊案兇手伏法",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664322"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美軍65年來首度處決軍人！胡德堡13死兇手伏法 美記者曝光行刑過程",
+          "url": "https://money.udn.com/money/story/5599/9922769"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "AI破解加密？　數位安全岌岌可危",
       "summary": [
         "ETtoday：AI破解加密？　數位安全岌岌可危",
@@ -176,7 +155,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "把握好天氣！　週二鋒面接近轉雨",
       "summary": [
         "ETtoday：把握好天氣！　週二鋒面接近轉雨",
@@ -197,7 +176,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "英軍情六處首長示警AI威脅升高　籲西方與中國建立危機熱線",
       "summary": [
         "ETtoday：英軍情六處首長示警AI威脅升高　籲西方與中國建立危機熱線",
@@ -216,32 +195,32 @@
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5664330"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "印度動物園老虎脫逃　出動無人機、活羊誘捕",
+      "summary": [
+        "經濟日報：印度動物園老虎脫逃　出動無人機、活羊誘捕",
+        "自由時報：曾咬死2人被逮！印度動物園老虎脫逃  出動無人機、活羊誘捕"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "印度動物園老虎脫逃　出動無人機、活羊誘捕",
+          "url": "https://money.udn.com/money/story/5599/9922786"
+        },
+        {
+          "source": "自由時報",
+          "title": "曾咬死2人被逮！印度動物園老虎脫逃  出動無人機、活羊誘捕",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664347"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "美軍行刑隊處決胡德堡兇手",
-      "summary": [
-        "Financial Times：美軍行刑隊處決胡德堡兇手",
-        "Washington Post：陸軍行刑隊處決胡德堡槍手尼達爾·哈桑"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "美軍行刑隊處決胡德堡兇手",
-          "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Washington Post",
-          "title": "陸軍行刑隊處決胡德堡槍手尼達爾·哈桑",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1FDODV3TGsxdEJzSFNUTG81WVNEQzhNVmswNVU4SURNejM2dkUwVXEtTXpxMG1lM3NHRUFxTWM1S29kemVhZ2ktQmU4QnRkRUx2WHdKRFEyNmpyNmFLZTQ1RTNLSFNKZjZuSkNtU21vS2pOTkVRaDgxWEdMeHhXSmNndUNrOEtrUmtUZmc4QzdJaDFIcnJvRUtMcmt0V094Z1JHUnVGYlhiZXFQcmVSRGhGNjRXRW41T250N2pROA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
       "summary": [
         "BBC中文：黃仁勳在聽證會承認「晶片被走私到中國」",
@@ -262,7 +241,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "澳洲東部衝浪者遭鯊魚襲擊身亡",
       "summary": [
         "BBC World：澳洲東部衝浪者遭鯊魚襲擊身亡",
@@ -283,7 +262,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Meta 根據澳洲社群媒體禁令刪除了 150 萬個青少年帳戶",
       "summary": [
         "Nikkei Asia：Meta 根據澳洲社群媒體禁令刪除了 150 萬個青少年帳戶",
@@ -304,7 +283,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "日本氣象廳公佈福岡、大分、佐賀的“線性降水帶最後一刻預報”",
       "summary": [
         "NHK新聞：日本氣象廳公佈福岡、大分、佐賀的“線性降水帶最後一刻預報”"
@@ -319,77 +298,92 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "胡德堡基地槍擊案罪犯哈桑已於12月5日被執行死刑",
+      "rank": 5,
+      "title": "社群媒體上紛紛發文「我不再去日本旅遊了」——目的是刺激情緒、賺錢嗎？",
       "summary": [
-        "法廣RFI：胡德堡基地槍擊案罪犯哈桑已於12月5日被執行死刑"
+        "NHK新聞：社群媒體上紛紛發文「我不再去日本旅遊了」——目的是刺激情緒、賺錢嗎？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "胡德堡基地槍擊案罪犯哈桑已於12月5日被執行死刑",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261205-%E8%83%A1%E5%BE%B7%E5%A0%A1%E5%9F%BA%E5%9C%B0%E6%A7%8D%E6%93%8A%E6%A1%88%E7%BD%AA%E7%8A%AF%E5%93%88%E6%A1%91%E5%B7%B2%E6%96%BC12%E6%9C%885%E6%97%A5%E8%A2%AB%E5%9F%B7%E8%A1%8C%E6%AD%BB%E5%88%91"
+          "source": "NHK新聞",
+          "title": "社群媒體上紛紛發文「我不再去日本旅遊了」——目的是刺激情緒、賺錢嗎？",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86900"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "英國外交情報總監：“俄軍死亡人數超過60萬人”",
+      "summary": [
+        "NHK新聞：英國外交情報總監：“俄軍死亡人數超過60萬人”"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "英國外交情報總監：“俄軍死亡人數超過60萬人”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261206de86919"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "特朗普：不赴美設廠企業恐面臨300%的關稅",
+      "title": "陸軍行刑隊處決胡德堡槍手尼達爾·哈桑",
       "summary": [
-        "法廣RFI：特朗普：不赴美設廠企業恐面臨300%的關稅"
+        "Washington Post：陸軍行刑隊處決胡德堡槍手尼達爾·哈桑"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "特朗普：不赴美設廠企業恐面臨300%的關稅",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261205-%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E8%B5%B4%E7%BE%8E%E8%A8%AD%E5%BB%A0%E4%BC%81%E6%A5%AD%E6%81%90%E9%9D%A2%E8%87%A8300-%E7%9A%84%E9%97%9C%E7%A8%85"
+          "source": "Washington Post",
+          "title": "陸軍行刑隊處決胡德堡槍手尼達爾·哈桑",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1FDODV3TGsxdEJzSFNUTG81WVNEQzhNVmswNVU4SURNejM2dkUwVXEtTXpxMG1lM3NHRUFxTWM1S29kemVhZ2ktQmU4QnRkRUx2WHdKRFEyNmpyNmFLZTQ1RTNLSFNKZjZuSkNtU21vS2pOTkVRaDgxWEdMeHhXSmNndUNrOEtrUmtUZmc4QzdJaDFIcnJvRUtMcmt0V094Z1JHUnVGYlhiZXFQcmVSRGhGNjRXRW41T250N2pROA?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "巴基斯坦向澳大利亞和南非表示哀悼",
+      "title": "現在每個人的社會安全保障完全退休年齡是 67 歲——可能需要再次改變",
       "summary": [
-        "法廣RFI：巴基斯坦向澳大利亞和南非表示哀悼"
+        "MarketWatch：現在每個人的社會安全保障完全退休年齡是 67 歲——可能需要再次改變"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "巴基斯坦向澳大利亞和南非表示哀悼",
-          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261205-%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%90%91%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9E%E5%92%8C%E5%8D%97%E9%9D%9E%E8%A1%A8%E7%A4%BA%E5%93%80%E6%82%BC"
+          "source": "MarketWatch",
+          "title": "現在每個人的社會安全保障完全退休年齡是 67 歲——可能需要再次改變",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT0dUU2JQVXZ6UHNHSkVPT1NROVhoLVgxb09mRTRBREdhRUFJbHNJZ1hkUmNGSlhWMkRtX0lwSk1SVzRSQjRUbGV5ejhoQW9uVkxRSEFITXFaOXpsa2JHYlBmN1ZMXzNSUC15UTBoQzVnLWZWOEtlek1xUlRVNDUzZHc0aW9EajJXQlFzazIxQmVNTzU2QXNnUjFQcHdwVDkxcXlTQmw1ZVNLQUNWUzFzZU0wVElITzF1bjJJcS04MG1LbWNMempyQ201dnlxVjQ?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "萊昂·馬爾尚在四項比賽中均打破世界紀錄",
+      "title": "諾和諾德的 Wegovy 藥丸正在改變其肥胖症銷售組合",
       "summary": [
-        "法廣RFI：萊昂·馬爾尚在四項比賽中均打破世界紀錄"
+        "Yahoo Finance：諾和諾德的 Wegovy 藥丸正在改變其肥胖症銷售組合"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "萊昂·馬爾尚在四項比賽中均打破世界紀錄",
-          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261205-%E8%90%8A%E6%98%82%C2%B7%E9%A6%AC%E7%88%BE%E5%B0%9A%E5%9C%A8%E5%9B%9B%E9%A0%85%E6%AF%94%E8%B3%BD%E4%B8%AD%E5%9D%87%E6%89%93%E7%A0%B4%E4%B8%96%E7%95%8C%E7%B4%80%E9%8C%84"
+          "source": "Yahoo Finance",
+          "title": "諾和諾德的 Wegovy 藥丸正在改變其肥胖症銷售組合",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUU3QUpxYldxNlk0UVZ6Y3gtdTFfdFFvcTZXZ29TMjJVVXEteWh5dkNfbUFPeWJzZXlVMzVKajc3WmNLZ3NnQW5PR2NPYVVCaDQtd2cyNmRmNEVNZjNXTncyRG9EUk5HS0JOQ1kxSTZDTjk4X3JOTkNxNXQ5azlBR2huOGdtZGpzN29pNnRMbGcwVEl6NFZldXpR?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "中國國際航空航天博覽會即將開幕",
+      "title": "英偉達承認“其財務報告內部控制存在重大缺陷”",
       "summary": [
-        "法廣RFI：中國國際航空航天博覽會即將開幕"
+        "Yahoo Finance：英偉達承認“其財務報告內部控制存在重大缺陷”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "中國國際航空航天博覽會即將開幕",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261205-%E4%B8%AD%E5%9C%8B%E5%9C%8B%E9%9A%9B%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%8D%9A%E8%A6%BD%E6%9C%83%E5%8D%B3%E5%B0%87%E9%96%8B%E5%B9%95"
+          "source": "Yahoo Finance",
+          "title": "英偉達承認“其財務報告內部控制存在重大缺陷”",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcXhxTm1DblR4RHVpQThQYVc0QV9nRWtyMmhBRTdObTZWRXF0aEFHZUpDeHVWQWJOcllWaWo3djd1RWZWYjBoZmo2SGQxY3V5ZUEwZ2s4TUtoVlpFaVJqOGl3ODNLNEc4ZGpOb1RRTnFYbnRkUFFkWkRoZ0g1R1BURTdmWVd2UkxwalBtcTNUMHJRNWxVbXVuMmJXdkVNYWJsWC1IS3Z3enVpTFYwWVduXzA1Zw?oc=5"
         }
       ]
     }
