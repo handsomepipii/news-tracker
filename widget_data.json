@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-06 21:56",
+  "updated_at": "2026-12-06 22:26",
   "taiwan": [
     {
       "rank": 1,
+      "title": "陪伴全球10億人！　Windows XP經典桌布攝影師84歲癌逝",
+      "summary": [
+        "ETtoday：陪伴全球10億人！　Windows XP經典桌布攝影師84歲癌逝",
+        "經濟日報：Windows XP藍天綠地經典桌布拍攝者癌逝　享壽84歲",
+        "自由時報：Windows XP藍天綠地經典桌布拍攝者癌逝 享壽84歲"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "陪伴全球10億人！　Windows XP經典桌布攝影師84歲癌逝",
+          "url": "https://www.ettoday.net/news/20261206/3284371.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "Windows XP藍天綠地經典桌布拍攝者癌逝　享壽84歲",
+          "url": "https://money.udn.com/money/story/5599/9923634"
+        },
+        {
+          "source": "自由時報",
+          "title": "Windows XP藍天綠地經典桌布拍攝者癌逝 享壽84歲",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664912"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
       "summary": [
         "科技新報：Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
@@ -23,7 +50,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "快訊／輝達AI伺服器停出貨風波！　華碩、仁寶假日發重訊駁斥",
       "summary": [
         "ETtoday：快訊／輝達AI伺服器停出貨風波！　華碩、仁寶假日發重訊駁斥",
@@ -44,7 +71,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "黃仁勳的命運看他了？輝達內部調查負責人曝光 曾讓紐約州長下臺",
       "summary": [
         "經濟日報：黃仁勳的命運看他了？輝達內部調查負責人曝光 曾讓紐約州長下臺",
@@ -61,27 +88,6 @@
           "source": "ETtoday",
           "title": "輝達內部調查負責人是他！　曾讓紐約州長下臺",
           "url": "https://www.ettoday.net/news/20261206/3284336.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "高雄嘉興國小雨豆樹獲列受保護樹木  岡山區首棵百年老樹揭牌",
-      "summary": [
-        "自由時報：高雄嘉興國小雨豆樹獲列受保護樹木  岡山區首棵百年老樹揭牌",
-        "公視新聞：高雄嘉興國小百年雨豆樹 成岡山區唯一「受保護樹木」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "高雄嘉興國小雨豆樹獲列受保護樹木  岡山區首棵百年老樹揭牌",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5664398"
-        },
-        {
-          "source": "公視新聞",
-          "title": "高雄嘉興國小百年雨豆樹 成岡山區唯一「受保護樹木」",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yX3M1ZVc3RmRWZDFITGlSLWx5NHNtT0RaaW9tNTRFTGZwM281Y1JlVkd1WC1hY05QekZSUW5qUVZRZ19xdnFrTV9iekdNSVk?oc=5"
         }
       ]
     },
@@ -215,27 +221,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
-      "summary": [
-        "BBC中文：黃仁勳在聽證會承認「晶片被走私到中國」",
-        "德國之聲：黃仁勳醜聞後首公開聽證 回應晶片走私中國疑雲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
-          "url": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "德國之聲",
-          "title": "黃仁勳醜聞後首公開聽證 回應晶片走私中國疑雲",
-          "url": "https://www.dw.com/zh/黃仁勳醜聞後首公開聽證-回應晶片走私中國疑雲/a-80137713?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "澳洲東部衝浪者遭鯊魚襲擊身亡",
       "summary": [
         "BBC World：澳洲東部衝浪者遭鯊魚襲擊身亡",
@@ -256,7 +241,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "Meta 根據澳洲社群媒體禁令刪除了 150 萬個青少年帳戶",
       "summary": [
         "Nikkei Asia：Meta 根據澳洲社群媒體禁令刪除了 150 萬個青少年帳戶",
@@ -277,7 +262,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "根據天空新聞報道，Authentic Brands 正在為紐約 IPO 尋找銀行",
       "summary": [
         "Investing.com：根據天空新聞報道，Authentic Brands 正在為紐約 IPO 尋找銀行"
@@ -292,7 +277,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "黃仁勳在參議院的表現很能說明問題，但不是因為他的回答",
       "summary": [
         "MarketWatch：黃仁勳在參議院的表現很能說明問題，但不是因為他的回答"
@@ -307,77 +292,92 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "AI人工智慧能破解數學界最大謎團，但誰有資格獲得100萬美元獎金呢？",
+      "rank": 5,
+      "title": "川普態度轉變，稱對黃仁勛的支援有限度- 紐約時報中文網",
       "summary": [
-        "BBC中文：AI人工智慧能破解數學界最大謎團，但誰有資格獲得100萬美元獎金呢？"
+        "紐約時報中文：川普態度轉變，稱對黃仁勛的支援有限度- 紐約時報中文網"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC中文",
-          "title": "AI人工智慧能破解數學界最大謎團，但誰有資格獲得100萬美元獎金呢？",
-          "url": "https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad?at_medium=RSS&at_campaign=rss"
+          "source": "紐約時報中文",
+          "title": "川普態度轉變，稱對黃仁勛的支援有限度- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SZnNrclJlT0JxUnZLVTUtR1VOcEhkWkV2WW1pNDFYZTJEZGVLX0w2bGdQc1Fvdm5IQjY3dG9nalZpSld2aUt1bldJRnFpZ3N2Y015Sm5wX3pzZjdaYmZhc21HZWwzeFhvOV9ONnhJcTNLZk5oNE1LOE9n?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "國會改革：眾議院討論提高效率和加強審議的意見",
+      "summary": [
+        "NHK新聞：國會改革：眾議院討論提高效率和加強審議的意見"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "國會改革：眾議院討論提高效率和加強審議的意見",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261206de87029"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "在太空建造AI資料中心：更環保的方案還是高風險的實驗？",
+      "title": "「我們靠退休金和社會安全生活」：我和妻子在經濟上有保障，但我們害怕動用我們的積蓄。我們怎麼了？",
       "summary": [
-        "BBC中文：在太空建造AI資料中心：更環保的方案還是高風險的實驗？"
+        "MarketWatch：「我們靠退休金和社會安全生活」：我和妻子在經濟上有保障，但我們害怕動用我們的積蓄。我們怎麼了？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC中文",
-          "title": "在太空建造AI資料中心：更環保的方案還是高風險的實驗？",
-          "url": "https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss"
+          "source": "MarketWatch",
+          "title": "「我們靠退休金和社會安全生活」：我和妻子在經濟上有保障，但我們害怕動用我們的積蓄。我們怎麼了？",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVkZJRDE2UDJNMTB1WWNOUjhKLW5XelExV2pwQUFkX2NLRm5rUFE0c0haWnpLM0tyYVk1bEhOS0x4TjJkQS1KUUpmLTBnaXV0UnBJaXlHNFlMSEdHV0FUdkY1MjZQblkxcUZMc21kOTlLTXNWWmw3ZEhLbDd1MFV1c1lpU0hnc01ocHA4LUgxQkU4azhsN3BLZ0lwRWFzVjl1RV9odUVFaFkxVXdQMmFfakZKdl9pY0l3TmpZTGx5MF9YUmNUeXdEdFhXRms5OHhFUjJQOHQtSnFYT1hsVzhpQUR2eGxuWTJqX0FGRkVB?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "首爾市長吳世勳率團赴深參觀考察先進產業設施",
+      "title": "分析師表示，現在不要出售你的比特幣",
       "summary": [
-        "韓聯社：首爾市長吳世勳率團赴深參觀考察先進產業設施"
+        "Yahoo Finance：分析師表示，現在不要出售你的比特幣"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "韓聯社",
-          "title": "首爾市長吳世勳率團赴深參觀考察先進產業設施",
-          "url": "https://cn.yna.co.kr/view/ACK20261206000100881"
+          "source": "Yahoo Finance",
+          "title": "分析師表示，現在不要出售你的比特幣",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWE5JU0ZZQ0xmeHhaUmxqVWFkNHBFLWVPY3dndlk3QV94eXhWVVEtdVN4Y2EyNmpURWpwMHdFbE5YM2RsUUY2NkFJc251bGFjdFI4LVoydE1XV0NCSlg1QTV2U0haMTE1WUREb2ZXVXNZT2NPTTg0NHZYRFpxSWdNdEdTUzM0Ylp3R2IwSDREWmw0N1dGbnZZbjN3?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "埃琳娜·斯維託麗娜 (Elina Svitolina) 的車禍採訪揭示了在戰爭中打球的壓力",
+      "title": "即使Anthropic鋪平了道路，OpenAI還是盲目地進行IPO",
       "summary": [
-        "The Guardian：埃琳娜·斯維託麗娜 (Elina Svitolina) 的車禍採訪揭示了在戰爭中打球的壓力"
+        "Yahoo Finance：即使Anthropic鋪平了道路，OpenAI還是盲目地進行IPO"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "埃琳娜·斯維託麗娜 (Elina Svitolina) 的車禍採訪揭示了在戰爭中打球的壓力",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXExWFdmTWFkc3VaamM1c2UzWHdlUHhRV05RaVhRSHNOVVVtY0lkMmhoWW11aEJPQktyZGNOVFJ2SVpJWnB5c2IxZGlld2tjUVB4VTNrZDN0bDdyOVA2QzJMUUJYTVI0eEdVRFlLME9namdKZWVtVHdrSU9oVlhkZmM1dUtGODBpSnN3bWRUQ3Z5amtWVkZXVG1Yb3V3T2RKY3FtQUtBcw?oc=5"
+          "source": "Yahoo Finance",
+          "title": "即使Anthropic鋪平了道路，OpenAI還是盲目地進行IPO",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0piTVg5UFJCeWt2cGFOazFBM2hnX2RqS1NVb2paSFI2RnpETGkzbkw4MmUwQngydUFaVFVsUWZvY2huZXg0ZVlvNDNYWWxpSlFPbGZoMkpUN2ozcE1UNDFRbTZxcDFXRUQ4V1BpYkJfYnhPZXJBdWhFczkwSTBrZndDQkdLVUZMeEhGU0w0UjBXV1lQVi1nQy1lbjVDc1RLQ1A2QktJQkNlTC0zX3FFY3d5WGs0YXJDcDNaSUZJSW0wYUJHVlZzcGQwMA?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "像休·愛德華茲這樣的男人點選了兒童的性影象，導致了一個墮落的世界。他們應該知道那是什麼樣的 |瑪格麗特·西蒙斯",
+      "title": "中國男子在東京將女大學生推落站臺致死- 紐約時報中文網",
       "summary": [
-        "The Guardian：像休·愛德華茲這樣的男人點選了兒童的性影象，導致了一個墮落的世界。他們應該知道那是什麼樣的 |瑪格麗特·西蒙斯"
+        "紐約時報中文：中國男子在東京將女大學生推落站臺致死- 紐約時報中文網"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "像休·愛德華茲這樣的男人點選了兒童的性影象，導致了一個墮落的世界。他們應該知道那是什麼樣的 |瑪格麗特·西蒙斯",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkJBaFY4SEN1U0VLd25JSFFLZ183azFoOUU2LWo4dVhoWlkydURKNUU1cGxpdHdGd1JaQjJGYXAxWGEweTl2cVBwLVpMc05qNjIyYU1KTWV3ZGhkV0pxNXhfdll2SW12cUhrOHE2VHlTTEs0a1BPZTgwa1FvUnk3RXJZRHU0VXQ3eXJaUzlWejNza08xeUdtLTFsQ2ZMcG9pYkZaazVZVm5OaERRTU1RSUl3VHpEbTdZ?oc=5"
+          "source": "紐約時報中文",
+          "title": "中國男子在東京將女大學生推落站臺致死- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMWE0YURLLTVQbXNDamhINVNwdldVU1NyWFk1ZUQzZVhXQXpSc0U0NXBiZzBJc0JCRXpXcUgwSUp1TVc4RXc5LVBpMjYzU0p1Z3VWTFFpVnBZNUdmRk45ajlfbUY3aTRVdnJtQlRMZ1FaeVA4WnI0aEVkTzl5Mk0zV0JpenppY24yMFZac0x3VUVjSWNOMldvTHlJbXc?oc=5"
         }
       ]
     }
