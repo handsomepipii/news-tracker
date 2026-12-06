@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 15:26",
+  "updated_at": "2026-12-06 15:55",
   "taiwan": [
     {
       "rank": 1,
@@ -248,6 +248,27 @@
     },
     {
       "rank": 2,
+      "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
+      "summary": [
+        "BBC中文：黃仁勳在聽證會承認「晶片被走私到中國」",
+        "德國之聲：黃仁勳醜聞後首公開聽證 回應晶片走私中國疑雲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
+          "url": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "德國之聲",
+          "title": "黃仁勳醜聞後首公開聽證 回應晶片走私中國疑雲",
+          "url": "https://www.dw.com/zh/黃仁勳醜聞後首公開聽證-回應晶片走私中國疑雲/a-80137713?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "Anthropic 和 OpenAI 表示他們正在加快實施人工智慧保障措施",
       "summary": [
         "The Guardian：Anthropic 和 OpenAI 表示他們正在加快實施人工智慧保障措施"
@@ -262,7 +283,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "川普在中期選舉慘敗後仍強烈捍衛與伊朗的戰爭",
       "summary": [
         "The Guardian：川普在中期選舉慘敗後仍強烈捍衛與伊朗的戰爭"
@@ -277,7 +298,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "筆錄顯示，黃仁勳在閉門作證期間說了 138 次“我不記得了”",
       "summary": [
         "The Guardian：筆錄顯示，黃仁勳在閉門作證期間說了 138 次“我不記得了”"
@@ -292,7 +313,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "前陸軍少校尼達爾·哈桑在胡德堡被行刑隊處決，他在那裡殺死了 13 人",
       "summary": [
         "CNBC：前陸軍少校尼達爾·哈桑在胡德堡被行刑隊處決，他在那裡殺死了 13 人"
@@ -307,7 +328,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "厭倦了人工智慧鞭打？一位基金經理人表示，應該買進這 4 隻「瓶頸」股票。",
       "summary": [
         "MarketWatch：厭倦了人工智慧鞭打？一位基金經理人表示，應該買進這 4 隻「瓶頸」股票。"
@@ -322,7 +343,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "英偉達以執行長黃仁勳與員工的風流為由延後季度報告",
       "summary": [
         "Yahoo Finance：英偉達以執行長黃仁勳與員工的風流為由延後季度報告"
@@ -337,7 +358,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
       "summary": [
         "The Verge：OpenAI 和 Anthropic 發現網路密碼學的“弱點”"
@@ -352,7 +373,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "執行長黃把電腦留在了嫌疑女子所在的房間，會議紀錄公佈",
       "summary": [
         "NHK新聞：執行長黃把電腦留在了嫌疑女子所在的房間，會議紀錄公佈"
@@ -363,21 +384,6 @@
           "source": "NHK新聞",
           "title": "執行長黃把電腦留在了嫌疑女子所在的房間，會議紀錄公佈",
           "url": "https://news.web.nhk/newsweb/na/nd-20261206de86910"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "希臘稅務網站因網路攻擊暫時下線",
-      "summary": [
-        "BBC World：希臘稅務網站因網路攻擊暫時下線"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "希臘稅務網站因網路攻擊暫時下線",
-          "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
