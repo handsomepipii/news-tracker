@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 18:55",
+  "updated_at": "2026-12-06 19:26",
   "taiwan": [
     {
       "rank": 1,
@@ -24,6 +24,27 @@
     },
     {
       "rank": 2,
+      "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
+      "summary": [
+        "科技新報：Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
+        "公開資訊觀測站重訊：傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
+          "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus/"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zV1dScmF1NEhiUkpfODQ5MGh0cXRlaVdBYXZ6MlFxUVlpdDhGY0lPcFNBTmVvdmhYNEJSY2VxV04zWWxiQW1xTkp2VGM4ZTR1NHZLQmVtVmFNY0s1SDU0cU5FVXZBc0VsMHFKT0ZBTjhfVWN1Zy1zV0xR?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "快訊／輝達AI伺服器停出貨風波！　華碩、仁寶假日發重訊駁斥",
       "summary": [
         "ETtoday：快訊／輝達AI伺服器停出貨風波！　華碩、仁寶假日發重訊駁斥",
@@ -44,7 +65,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "黃仁勳的命運看他了？輝達內部調查負責人曝光 曾讓紐約州長下臺",
       "summary": [
         "經濟日報：黃仁勳的命運看他了？輝達內部調查負責人曝光 曾讓紐約州長下臺",
@@ -61,27 +82,6 @@
           "source": "ETtoday",
           "title": "輝達內部調查負責人是他！　曾讓紐約州長下臺",
           "url": "https://www.ettoday.net/news/20261206/3284336.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
-      "summary": [
-        "自由時報：桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
-        "ETtoday：桃園電器行凌晨大火！屋主受困獲救　延燒4小時撲滅"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664324"
-        },
-        {
-          "source": "ETtoday",
-          "title": "桃園電器行凌晨大火！屋主受困獲救　延燒4小時撲滅",
-          "url": "https://www.ettoday.net/news/20261206/3284139.htm"
         }
       ]
     },
@@ -278,106 +278,106 @@
     },
     {
       "rank": 4,
-      "title": "觀看：我們對巴基斯坦礦井襲擊事件瞭解多少",
+      "title": "以色列最大反對派領袖6日報告有可能組成政府",
       "summary": [
-        "BBC World：觀看：我們對巴基斯坦礦井襲擊事件瞭解多少"
+        "NHK新聞：以色列最大反對派領袖6日報告有可能組成政府"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC World",
-          "title": "觀看：我們對巴基斯坦礦井襲擊事件瞭解多少",
-          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
+          "source": "NHK新聞",
+          "title": "以色列最大反對派領袖6日報告有可能組成政府",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261206de86943"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "邦迪是徹底改革澳洲槍支法的機會。這是錯失良機的一年 |槍枝管制",
+      "title": "人工智慧如何影響就業結構與收入分配？",
       "summary": [
-        "The Guardian：邦迪是徹底改革澳洲槍支法的機會。這是錯失良機的一年 |槍枝管制"
+        "FT中文網：人工智慧如何影響就業結構與收入分配？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "邦迪是徹底改革澳洲槍支法的機會。這是錯失良機的一年 |槍枝管制",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR1VidE5iTm9ELVBpcEdaQkQ0cW9FQmJxMDVqRWhIaHExT1Z2ZHVITmVhb0JHSFFWS2ZtY1ZzYlc1bEQ3eGszbDkwYURzbG5ZN1huMjB1VVRabTJrRXFGVW1KOFhRS0FEendDak1GRVlJcU5EU0U2Yjh0cG9mdWlZeFMtX2FyMENkaUxRckVtckNCZEstWEpjOHZud21YbVlOUUFRZjVNdWJqZXgzRmVua0o2amRiWnhhaE5WN3h6aEJPYnFnc01JMFdPRzFlb0Zra2lhTXFwX25ocDIzTjdB?oc=5"
+          "source": "FT中文網",
+          "title": "人工智慧如何影響就業結構與收入分配？",
+          "url": "https://www.ftchinese.com/story/1fb8c4be-e29c-4b27-ba65-e99fb7b9a654"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "阿波羅就創始人涉嫌甜心稅收協議的訴訟達成和解",
+      "title": "「這是 8 年的折磨」：我姐姐掏空了我父母 180 萬美元的遺產。她就這麼輕鬆地做到了。",
       "summary": [
-        "Financial Times：阿波羅就創始人涉嫌甜心稅收協議的訴訟達成和解"
+        "MarketWatch：「這是 8 年的折磨」：我姐姐掏空了我父母 180 萬美元的遺產。她就這麼輕鬆地做到了。"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Financial Times",
-          "title": "阿波羅就創始人涉嫌甜心稅收協議的訴訟達成和解",
-          "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1"
+          "source": "MarketWatch",
+          "title": "「這是 8 年的折磨」：我姐姐掏空了我父母 180 萬美元的遺產。她就這麼輕鬆地做到了。",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSGE0ODlwTmQ4LUdzN1h2MHB0Rzh5RzdsSGg4Y1AzMTRCbGpqSUc2akxDY2RHdWxPbmVLbmJvM0dheGRfU0ZYSGQzYnpDd2Rwd0t2cEVzcmtTU1RWc1YxMUo5QzE1dFlNX0puUnZsc3pYSDgyeE1ZVnFFbjhOUmh2NHE3T3VjOFJMdE9qOVlxMVlSLWd3TEdoR2xRUVFMR1VkbngycVFDVHdzbjhweHZVV3FRYjdGbjVPWHZHSHBDMW85ZXh4?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "路徑：一位母親治療天使症候群的鬥爭",
+      "title": "蘇茲·奧曼（Suze Orman）獲得，在黃仁勳回歸之前，她不會出售自己持有的 Nvidia 股份。儘管如此，她還是保留了大部分",
       "summary": [
-        "CNBC：路徑：一位母親治療天使症候群的鬥爭"
+        "Yahoo Finance：蘇茲·奧曼（Suze Orman）獲得，在黃仁勳回歸之前，她不會出售自己持有的 Nvidia 股份。儘管如此，她還是保留了大部分"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNBC",
-          "title": "路徑：一位母親治療天使症候群的鬥爭",
-          "url": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html"
+          "source": "Yahoo Finance",
+          "title": "蘇茲·奧曼（Suze Orman）獲得，在黃仁勳回歸之前，她不會出售自己持有的 Nvidia 股份。儘管如此，她還是保留了大部分",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY3BvMjBVeTg1WmItZnQ3RDJQbHdFY1JyeUpzQ3Y0RnRxVXZ6RThsY1FoVzh5aDI3aTJwTWowb3pIS212amR1VmN3RnVWQ2tKWmlrYnVma1BjSmRaSjFaaUktSDRMOUpwOGdsU1ZTdzR2MFFacGpwd2FNbGNJZ3NFRUhBWG94VjV5bmtiaGNrMVBmWmI0dV9BVA?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "臺積電表示尚未增加對亞利桑那工廠的投資",
+      "title": "按地點分類的新聞",
       "summary": [
-        "Yahoo Finance：臺積電表示尚未增加對亞利桑那工廠的投資"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "臺積電表示尚未增加對亞利桑那工廠的投資",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYzRIZ2JFY0ROM09ub2NVVGVFTTYzUEdETlBzUnRGd3ZnR0lsQWRCX29qSmlVOG1qejM0Y3VjS0YydHBhWWlDOTFlRUozNXpzczVSWmNWTzEtSTNuM1JjajN2Nk5QcE5oakJzcDQ4aE1maXVPTE9RNVNzUHVscE8xc0V5OFBiR1hvVW13QzVBNXhsbHQ2TDFxbW55VQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "起訴英偉達的律師在黃參議院證詞中奪取“金礦”",
-      "summary": [
-        "Yahoo Finance：起訴英偉達的律師在黃參議院證詞中奪取“金礦”"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "起訴英偉達的律師在黃參議院證詞中奪取“金礦”",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdUVMMUxiUU0xU3NKdzJkeDVRblptelNNM2VucHhPMHlOV1BoZ21wWkNqM0xSc2dVdXhVZGw0bFl5YVRkME1kd0lES3J2NFlWTGNLNUN4MXpCTGQzWlJBdUFFTnZtSW5VY1BveG95eVRUUDhlc1lGY1B5TFNwbGZubEJOX1JLTG9Pa0RzRVpzdk94VUwzSW1CT285RHg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "韓國 Coupang 急於追趕臺灣電商龍頭企業",
-      "summary": [
-        "Nikkei Asia：韓國 Coupang 急於追趕臺灣電商龍頭企業"
+        "Nikkei Asia：按地點分類的新聞"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Nikkei Asia",
-          "title": "韓國 Coupang 急於追趕臺灣電商龍頭企業",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1dHUDVQMHp0UmlVOEgya2hwLVF5TEdwMW5pY2tKdlM5SzU5b2pXVjI2ODMtX0dadFR2Q1RoYmN4MENfMWRNaXpFRGcwNjVEclgtcWVLV0xiYVJNdUlaVzlROFVYQV9teU1HRmlYU0hxcUNvcUt6UTBtbVlBckQyUFZWYkl6Qm9jZ2NjUE5mdG9pcFlibVJ4Q2xiSlRBTERSdlp5cUE4VzZmdk0?oc=5"
+          "title": "按地點分類的新聞",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwd1EyVXpkV0JqMFlrSjIzSFVMOGsySmFfR2dyM0k5MDNUeWF2MFNCb21LRmw1cXZQWXZZU1NFdk9vMEplQ200?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "是還是不是？ 《衛報》影評評論本週上映的英國電影",
+      "summary": [
+        "The Guardian：是還是不是？ 《衛報》影評評論本週上映的英國電影"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "是還是不是？ 《衛報》影評評論本週上映的英國電影",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGlGZGxyWmdZV0o5eVFkRkpCTV9uMTNkV2M5SGMxTHdWQ1dVQ0Jwc3J2a3N6WFlLZVhDWUpkb3RKTF9LVC0tN3lBV0FDSjUzeVZzdFd1dnZxeHFfRTBiX19tTFU1OFFaYlp0SS1xNWRBcVh5V2k1VWI2cVdPX1c2RWFUZXRkNmhuRlBTcExOcHV5UGkwUGNMalY0NTJlNzdUYmxjNHF5S1V4WjliT25IR1lHWFFfSVlTc1JZTUV3RklXVGs?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "自由臺：新聞自由團體警告烏克蘭令人擔憂的趨勢",
+      "summary": [
+        "Washington Post：自由臺：新聞自由團體警告烏克蘭令人擔憂的趨勢"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "自由臺：新聞自由團體警告烏克蘭令人擔憂的趨勢",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTUybGN2cGxFRFRNSGRPaWtNNG4zM0Y0YVZra1JPZlgwTVkxR2dyTjVZa0dTTVUxbUtNbFNkUkRNRmR2NTVOa2FJY09JLS1yTXpnbGtKVUVFdmRvdU1yWm1hRVE1dmUzaGM4bW11ZTZLNldXemhNN21Ed2xnOHp5TTdHX0VQS1ZhQXVvc3hHMDVkcHBrb2djOHVDZ2twZUtSOXBnTnVsLURPOG5PbTdrb1BRbkNsMDl5dW9qMFJiQ09tdw?oc=5"
         }
       ]
     }
