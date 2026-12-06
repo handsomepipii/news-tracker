@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 17:25",
+  "updated_at": "2026-12-06 17:55",
   "taiwan": [
     {
       "rank": 1,
@@ -30,27 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "中國太空測試 藉在軌衛星攔截飛彈",
-      "summary": [
-        "自由時報：中國太空測試 藉在軌衛星攔截飛彈",
-        "經濟日報：外媒爆中國首度從太空試射武器攔截飛彈！美印太司令示警太空戰威脅"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "中國太空測試 藉在軌衛星攔截飛彈",
-          "url": "https://news.ltn.com.tw/news/world/paper/1781227"
-        },
-        {
-          "source": "經濟日報",
-          "title": "外媒爆中國首度從太空試射武器攔截飛彈！美印太司令示警太空戰威脅",
-          "url": "https://money.udn.com/money/story/5599/9922796"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "快訊／輝達AI伺服器停出貨風波！　華碩、仁寶假日發重訊駁斥",
       "summary": [
         "ETtoday：快訊／輝達AI伺服器停出貨風波！　華碩、仁寶假日發重訊駁斥",
@@ -71,7 +50,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "瓦爾茲將重返白宮任新聞秘書　駐聯合國期間挺臺國際參與",
       "summary": [
         "經濟日報：瓦爾茲將重返白宮任新聞秘書　駐聯合國期間挺臺國際參與",
@@ -92,7 +71,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
       "summary": [
         "自由時報：桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
@@ -113,7 +92,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "美軍65年首次執行死刑 胡德堡13死槍擊案兇手伏法",
       "summary": [
         "自由時報：美軍65年首次執行死刑 胡德堡13死槍擊案兇手伏法",
@@ -134,7 +113,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "AI破解加密？　數位安全岌岌可危",
       "summary": [
         "ETtoday：AI破解加密？　數位安全岌岌可危",
@@ -155,7 +134,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "把握好天氣！　週二鋒面接近轉雨",
       "summary": [
         "ETtoday：把握好天氣！　週二鋒面接近轉雨",
@@ -176,7 +155,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "英軍情六處首長示警AI威脅升高　籲西方與中國建立危機熱線",
       "summary": [
         "ETtoday：英軍情六處首長示警AI威脅升高　籲西方與中國建立危機熱線",
@@ -197,7 +176,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "印度動物園老虎脫逃　出動無人機、活羊誘捕",
       "summary": [
         "經濟日報：印度動物園老虎脫逃　出動無人機、活羊誘捕",
@@ -214,6 +193,27 @@
           "source": "自由時報",
           "title": "曾咬死2人被逮！印度動物園老虎脫逃  出動無人機、活羊誘捕",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5664347"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "影/不只帶走金鏟子！白宮曝光川普獲臺積電贈「金光晶圓片」",
+      "summary": [
+        "經濟日報：影/不只帶走金鏟子！白宮曝光川普獲臺積電贈「金光晶圓片」",
+        "今周刊：影／不只帶走金鏟子！白宮曝光魏哲家贈大禮「金光晶圓片」…川普喊加碼千億美元投資，臺積電回應了"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "影/不只帶走金鏟子！白宮曝光川普獲臺積電贈「金光晶圓片」",
+          "url": "https://money.udn.com/money/story/5599/9922783"
+        },
+        {
+          "source": "今周刊",
+          "title": "影／不只帶走金鏟子！白宮曝光魏哲家贈大禮「金光晶圓片」…川普喊加碼千億美元投資，臺積電回應了",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY3RYSGZ3cnBDRmxTNHl0Qk9zcFVILVB5alJxWjRoUkE5aEszaXlDUmhiV1cyaXNsRlppRWNrS29NUDB2MkNHZEgyZk1ESGhCMkQ2bFVyMWJPVG9UQ2xNRjAtOTlOZldGcEJwbzZsLXZabHJlU2FuaXBTeUFXVHljNw?oc=5"
         }
       ]
     }
@@ -299,91 +299,91 @@
     },
     {
       "rank": 5,
-      "title": "社群媒體上紛紛發文「我不再去日本旅遊了」——目的是刺激情緒、賺錢嗎？",
+      "title": "密碼技術中發現人為和開放人工智慧漏洞，加強應對措施",
       "summary": [
-        "NHK新聞：社群媒體上紛紛發文「我不再去日本旅遊了」——目的是刺激情緒、賺錢嗎？"
+        "NHK新聞：密碼技術中發現人為和開放人工智慧漏洞，加強應對措施"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "社群媒體上紛紛發文「我不再去日本旅遊了」——目的是刺激情緒、賺錢嗎？",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261205de86900"
+          "title": "密碼技術中發現人為和開放人工智慧漏洞，加強應對措施",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261206de86929"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "英國外交情報總監：“俄軍死亡人數超過60萬人”",
+      "title": "「這只是一項空稅」：隨著假期的升溫，小型零售商因川普關稅而陷入困境",
       "summary": [
-        "NHK新聞：英國外交情報總監：“俄軍死亡人數超過60萬人”"
+        "The Guardian：「這只是一項空稅」：隨著假期的升溫，小型零售商因川普關稅而陷入困境"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "英國外交情報總監：“俄軍死亡人數超過60萬人”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261206de86919"
+          "source": "The Guardian",
+          "title": "「這只是一項空稅」：隨著假期的升溫，小型零售商因川普關稅而陷入困境",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1LUJ2YXhZbW1LbnNOTl9uaWVVR2M4R3BSVUgwMnlJVmFUQWhsWkZpdG5SUlhocGpyenNUa0pKOEU2aTdZX1pNN2cyanB3QVE5X054cmpPdVlIYlRlU0xUZXhXU01RM3RjTUg2VFptZGZLRk9iWUktb2p2aF90N0k?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "陸軍行刑隊處決胡德堡槍手尼達爾·哈桑",
+      "title": "金融服務綜述：市場討論",
       "summary": [
-        "Washington Post：陸軍行刑隊處決胡德堡槍手尼達爾·哈桑"
+        "WSJ Markets：金融服務綜述：市場討論"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "陸軍行刑隊處決胡德堡槍手尼達爾·哈桑",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1FDODV3TGsxdEJzSFNUTG81WVNEQzhNVmswNVU4SURNejM2dkUwVXEtTXpxMG1lM3NHRUFxTWM1S29kemVhZ2ktQmU4QnRkRUx2WHdKRFEyNmpyNmFLZTQ1RTNLSFNKZjZuSkNtU21vS2pOTkVRaDgxWEdMeHhXSmNndUNrOEtrUmtUZmc4QzdJaDFIcnJvRUtMcmt0V094Z1JHUnVGYlhiZXFQcmVSRGhGNjRXRW41T250N2pROA?oc=5"
+          "source": "WSJ Markets",
+          "title": "金融服務綜述：市場討論",
+          "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "現在每個人的社會安全保障完全退休年齡是 67 歲——可能需要再次改變",
+      "title": "對沖基金中最受歡迎的 5 隻人工智慧基礎設施股票",
       "summary": [
-        "MarketWatch：現在每個人的社會安全保障完全退休年齡是 67 歲——可能需要再次改變"
+        "Yahoo Finance：對沖基金中最受歡迎的 5 隻人工智慧基礎設施股票"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "現在每個人的社會安全保障完全退休年齡是 67 歲——可能需要再次改變",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT0dUU2JQVXZ6UHNHSkVPT1NROVhoLVgxb09mRTRBREdhRUFJbHNJZ1hkUmNGSlhWMkRtX0lwSk1SVzRSQjRUbGV5ejhoQW9uVkxRSEFITXFaOXpsa2JHYlBmN1ZMXzNSUC15UTBoQzVnLWZWOEtlek1xUlRVNDUzZHc0aW9EajJXQlFzazIxQmVNTzU2QXNnUjFQcHdwVDkxcXlTQmw1ZVNLQUNWUzFzZU0wVElITzF1bjJJcS04MG1LbWNMempyQ201dnlxVjQ?oc=5"
+          "source": "Yahoo Finance",
+          "title": "對沖基金中最受歡迎的 5 隻人工智慧基礎設施股票",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMExQWHFoekRyTTloNHNncnpMLU9WbUxIZ2xBZWFhS1ZHdGlvUENOV0lsakxTUkF1RE42Y1dIUGQyN3NkbndlbTVNa0I2d0N1SEQ3S1VyZ2ozM3lvQngxVGV3M3F0d3oxMEV3UElTc2pLWHVnTWwydk9wMHN5c0M2XzZrN2hNWWlxSTRVdV9mUFlCcTZxZ0dYNHNYZ3c?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "諾和諾德的 Wegovy 藥丸正在改變其肥胖症銷售組合",
+      "title": "在墨爾本遠郊探索藝術與歷史",
       "summary": [
-        "Yahoo Finance：諾和諾德的 Wegovy 藥丸正在改變其肥胖症銷售組合"
+        "Nikkei Asia：在墨爾本遠郊探索藝術與歷史"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "諾和諾德的 Wegovy 藥丸正在改變其肥胖症銷售組合",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUU3QUpxYldxNlk0UVZ6Y3gtdTFfdFFvcTZXZ29TMjJVVXEteWh5dkNfbUFPeWJzZXlVMzVKajc3WmNLZ3NnQW5PR2NPYVVCaDQtd2cyNmRmNEVNZjNXTncyRG9EUk5HS0JOQ1kxSTZDTjk4X3JOTkNxNXQ5azlBR2huOGdtZGpzN29pNnRMbGcwVEl6NFZldXpR?oc=5"
+          "source": "Nikkei Asia",
+          "title": "在墨爾本遠郊探索藝術與歷史",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0FHVGMtQ203bDVJdHpYUlFzajVfOXU3cnR2X0l2SEtodFQ3bGNkN3k0ZEhHSElwTm1RUEUycW92WTEtZzQ0eXFQbEhoNi1qaWJnODNCSHpuS2RpYVN3ZnQzc1lON1hoOURMWmtTMXpKN0RTQXJuQy0ydHNGZ1d1NTYxMl84cVBqMVMycWpuTjlqa2VsNG5nM3ZjVQ?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "英偉達承認“其財務報告內部控制存在重大缺陷”",
+      "title": "前橋熊衝破木板逃出地下水道；報告的傷害訊息",
       "summary": [
-        "Yahoo Finance：英偉達承認“其財務報告內部控制存在重大缺陷”"
+        "NHK新聞：前橋熊衝破木板逃出地下水道；報告的傷害訊息"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "英偉達承認“其財務報告內部控制存在重大缺陷”",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcXhxTm1DblR4RHVpQThQYVc0QV9nRWtyMmhBRTdObTZWRXF0aEFHZUpDeHVWQWJOcllWaWo3djd1RWZWYjBoZmo2SGQxY3V5ZUEwZ2s4TUtoVlpFaVJqOGl3ODNLNEc4ZGpOb1RRTnFYbnRkUFFkWkRoZ0g1R1BURTdmWVd2UkxwalBtcTNUMHJRNWxVbXVuMmJXdkVNYWJsWC1IS3Z3enVpTFYwWVduXzA1Zw?oc=5"
+          "source": "NHK新聞",
+          "title": "前橋熊衝破木板逃出地下水道；報告的傷害訊息",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261206de86942"
         }
       ]
     }
