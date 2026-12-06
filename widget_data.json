@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 12:25",
+  "updated_at": "2026-12-06 12:55",
   "taiwan": [
     {
       "rank": 1,
@@ -126,27 +126,6 @@
     },
     {
       "rank": 6,
-      "title": "臺鐵新市至永康電車線脫落　凌晨4時30分首班車前恢復雙線行車",
-      "summary": [
-        "自由時報：臺鐵新市至永康電車線脫落　凌晨4時30分首班車前恢復雙線行車",
-        "ETtoday：臺鐵新市至永康電車線脫落　最快今晨4：30首班車前恢復雙線通行"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "臺鐵新市至永康電車線脫落　凌晨4時30分首班車前恢復雙線行車",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5664301"
-        },
-        {
-          "source": "ETtoday",
-          "title": "臺鐵新市至永康電車線脫落　最快今晨4：30首班車前恢復雙線通行",
-          "url": "https://www.ettoday.net/news/20261206/3284092.htm"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅",
       "summary": [
         "自由時報：川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅",
@@ -167,7 +146,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "密碼安全受威脅：Anthropic、OpenAI加速升級防護",
       "summary": [
         "自由時報：密碼安全受威脅：Anthropic、OpenAI加速升級防護",
@@ -188,7 +167,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "瓦爾茲將重返白宮任新聞秘書　駐聯合國期間挺臺國際參與",
       "summary": [
         "經濟日報：瓦爾茲將重返白宮任新聞秘書　駐聯合國期間挺臺國際參與",
@@ -209,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
       "summary": [
         "自由時報：桃園​大園民宅凌晨火警！堆滿電器延燒4、5樓 1受困者獲救",
@@ -226,6 +205,27 @@
           "source": "ETtoday",
           "title": "桃園電器行凌晨大火！屋主受困獲救　延燒4小時撲滅",
           "url": "https://www.ettoday.net/news/20261206/3284139.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "AI破解加密？　數位安全岌岌可危",
+      "summary": [
+        "ETtoday：AI破解加密？　數位安全岌岌可危",
+        "工商時報：AI進步恐威脅加密貨幣技術？比特幣續跌 重挫13.8％"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "AI破解加密？　數位安全岌岌可危",
+          "url": "https://forum.ettoday.net/news/3283606"
+        },
+        {
+          "source": "工商時報",
+          "title": "AI進步恐威脅加密貨幣技術？比特幣續跌 重挫13.8％",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mRkxTSjlhNlAxejh3Tm9iY3JKdzBVd3NJS05mUTBZNlU0V3FaaDFrRUtORzA5NWcweVRpM2JEREdKeTY1WGY4dktaYjlzVmxHRllxMUZhU3lBUnVTT2Nr?oc=5"
         }
       ]
     }
@@ -281,6 +281,27 @@
     },
     {
       "rank": 3,
+      "title": "YouTube 表示將取消訂閱付費中的「全人工智慧」曲目",
+      "summary": [
+        "TechCrunch：YouTube 表示將取消訂閱付費中的「全人工智慧」曲目",
+        "NHK新聞：YouTube 將完全由人工智慧創作的歌曲排除在收益分享之外"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "YouTube 表示將取消訂閱付費中的「全人工智慧」曲目",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "YouTube 將完全由人工智慧創作的歌曲排除在收益分享之外",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261206de87062"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "OpenAI 和 Anthropic 加速努力防止加密攻擊",
       "summary": [
         "Investing.com：OpenAI 和 Anthropic 加速努力防止加密攻擊",
@@ -301,107 +322,92 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "德前副總理稱訪華期間酒店床邊發現20年前的未公開合影",
-      "summary": [
-        "法廣RFI：德前副總理稱訪華期間酒店床邊發現20年前的未公開合影"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "德前副總理稱訪華期間酒店床邊發現20年前的未公開合影",
-          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261205-%E5%BE%B7%E5%89%8D%E5%89%AF%E7%B8%BD%E7%90%86%E7%A8%B1%E8%A8%AA%E8%8F%AF%E6%9C%9F%E9%96%93%E9%85%92%E5%BA%97%E5%BA%8A%E9%82%8A%E7%99%BC%E7%8F%BE20%E5%B9%B4%E5%89%8D%E7%9A%84%E6%9C%AA%E5%85%AC%E9%96%8B%E5%90%88%E5%BD%B1"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "Palantir 保安被指控在布魯克林的公司假日聚會上襲擊記者",
+      "title": "川普以約翰·韋恩的名字重新命名加州森林",
       "summary": [
-        "The Guardian：Palantir 保安被指控在布魯克林的公司假日聚會上襲擊記者"
+        "BBC World：川普以約翰·韋恩的名字重新命名加州森林"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "Palantir 保安被指控在布魯克林的公司假日聚會上襲擊記者",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUk9ta0U4U1otdzhMOTFwelpyOUJDcVdBRERJNUlUd0M3OTJLRW40d3NCYnpMSnZsdTNNSEVMbllnWXFJNzROQlozRVZJWVNHS3pDVlRBTFpDOEFubEF6NUQwS0dGMTNRSGpEaGx1NUZrUllwVHBkd004YUR5M181NVhNV1l2aklIQl81bVZiMXpubDVJSkdlLWZB?oc=5"
+          "source": "BBC World",
+          "title": "川普以約翰·韋恩的名字重新命名加州森林",
+          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "雪梨76人隊戲劇性擊敗珀斯隊，奪得WBBL冠軍，加德納的榮耀",
+      "title": "川普盟友的公司在與國會的鬥爭中擁有了新武器",
       "summary": [
-        "The Guardian：雪梨76人隊戲劇性擊敗珀斯隊，奪得WBBL冠軍，加德納的榮耀"
+        "Washington Post：川普盟友的公司在與國會的鬥爭中擁有了新武器"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "雪梨76人隊戲劇性擊敗珀斯隊，奪得WBBL冠軍，加德納的榮耀",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOC1xUFMxWW1RZ1h0Ni1nRWpNQlBWUkFuLU5USzBzcjJiUEctMlR1RE81MGdKaENVSEQxYkpfMDkxOFBzRmMySXMweVJFcWY5QTZpZVdnSjhZZWV2UkJaQ0NvcnVsbm5salBVVzg3TTYwaUF4aFhHVkRfb0hGR3c4UVExQ1N0YmY3NVhLZ3pJcDFkYUplQ3dEYUZPZk1EeTYw?oc=5"
+          "source": "Washington Post",
+          "title": "川普盟友的公司在與國會的鬥爭中擁有了新武器",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON01lRE9uY1N2NnhLOXZ4Y21oamR5OVUwYkh6Wkh4WVh1QzgyWm9VYlh4Z001TkNWTHJ0djNuZnFHVXg5VzlYeU5oU19XVkpiWElRUmMydnVPTjQ5V1ZCN2tTMDM2bXdmdzViOGxvclI3UTg3WGF1VlVjUVF2d2k4Um5HU0NmMFltV284QVhGbFpjSFZNUUN4ZHVRTFA2akQ4REVRRmlwVkpJVW9valpSdU9DQVNjNUNJb2FZRS1Qc0g?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "尖！彭博社針對冒險者的每週新聞測驗",
+      "title": "美國政府持有 Nvidia 股份將花費超過 3000 億美元：每日圖表",
       "summary": [
-        "Bloomberg Markets：尖！彭博社針對冒險者的每週新聞測驗"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "尖！彭博社針對冒險者的每週新聞測驗",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "順便說一句：您可能錯過的頭條新聞",
-      "summary": [
-        "Bloomberg Markets：順便說一句：您可能錯過的頭條新聞"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "順便說一句：您可能錯過的頭條新聞",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "英偉達是 2026 年表現最差的晶片股，美光領先",
-      "summary": [
-        "Yahoo Finance：英偉達是 2026 年表現最差的晶片股，美光領先"
+        "Yahoo Finance：美國政府持有 Nvidia 股份將花費超過 3000 億美元：每日圖表"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Yahoo Finance",
-          "title": "英偉達是 2026 年表現最差的晶片股，美光領先",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5"
+          "title": "美國政府持有 Nvidia 股份將花費超過 3000 億美元：每日圖表",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGFtQ3F0Z01pV3ZtUFpzb0pjbVNiemd0LWNjeWZjLUVCYXQxbi10WUtsZG90c3pEcnhBdF8yQWoyMlN0MVlURGlrX1lKa0gzeDJlYlk0SUhVWjF5LTBaaVVjR2lIUVRtWFlVeDFEc0FXRkZfaDBJdm90emdLM1dielozT3NuWEV5U3h1ZDRaZU1HNjR6SXRQSFVib0JJU1JUcDhzQjBmV2VERFVFbkxsYV9fRUY4Y2tvSXFhZUh3ZDF4RmRKTWhDYUk1MFZhb2pwNFpONg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "OpenAI 的營收報告影響了 AI 雲端股票，IREN 暴跌 10%。 IREN 對於 66 歲的人來說意味著什麼 100,000 美元",
+      "summary": [
+        "Yahoo Finance：OpenAI 的營收報告影響了 AI 雲端股票，IREN 暴跌 10%。 IREN 對於 66 歲的人來說意味著什麼 100,000 美元"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "OpenAI 的營收報告影響了 AI 雲端股票，IREN 暴跌 10%。 IREN 對於 66 歲的人來說意味著什麼 100,000 美元",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1kwRVJualRYVnEyT3BpZURHalJINWFEdmtHbEVERno1eGVIc2p3RlBnNTBsQUZPMW1ZMVNRZURCeG43UWNURlg2TTFHSld6NVp1TEY4MGFpMHIyMGJfOS1UbzdVVVE0UVZ4WFBLODE1aEtJcFktVl9lcVF0UHVqUlU0cG9GSVlXaHo0aVVhQ2I0ZmMwR3c?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "新加坡-馬來西亞航空公司達成協議，讓旅客改搭乘較早的航班",
+      "summary": [
+        "Nikkei Asia：新加坡-馬來西亞航空公司達成協議，讓旅客改搭乘較早的航班"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "新加坡-馬來西亞航空公司達成協議，讓旅客改搭乘較早的航班",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVGhnZTc4bWxwLWNuSnZtOUUzcHdFSmlhNlpiNFZUZE1hVGQ3a05tVXZDbl9BbUNUSHlVMVFWOXhrSzRMeTQzcmcwZnEtTjNHS0tLU2lLR1lhN29kVWszU25BNWFMaHQ1Qlc2UXRKZ1R2TlVtcFlHSklxaVRvbDhaLVlWMElfUDIzMEtoaklQeHZ0MFd3MGNaSWQ0UzFfYjR1M1ZoakVRaTR2aEVIYkc4N3Jqd2szTFYyaE5VRjBmSTA?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "黃仁勳不記得了",
+      "title": "韓國公私合作推動「休息」年輕人重返工作崗位",
       "summary": [
-        "TechCrunch：黃仁勳不記得了"
+        "Nikkei Asia：韓國公私合作推動「休息」年輕人重返工作崗位"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "TechCrunch",
-          "title": "黃仁勳不記得了",
-          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+          "source": "Nikkei Asia",
+          "title": "韓國公私合作推動「休息」年輕人重返工作崗位",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVlNPUnJ0X2ZadmFxbnZWd2FmZlJWN0dXM0hxS2pFZ1dnRDRWdXBGUktqUk9Oem1NMFBQaFdzajE4NXVGenE2RllUWk9iY2kwYkpjNjJ5RTBHQ204OUNjYnI4NTZjdzFGTjJ4a0JtX01FVU1uYjBGaHE4cTZRbDd2NGRpemxadUF5NmVKVDl6dXFfX2MwWDhxSHljWm56OTRPazlXMXlWOEZoTzRzUHpYM0dTWTB4Zw?oc=5"
         }
       ]
     }
