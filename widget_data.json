@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 00:58",
+  "updated_at": "2026-12-08 01:27",
   "taiwan": [
     {
       "rank": 1,
@@ -84,27 +84,6 @@
     },
     {
       "rank": 4,
-      "title": "韓國LG能源解決方案遭網攻　全球生產停擺股價重挫",
-      "summary": [
-        "經濟日報：韓國LG能源解決方案遭網攻　全球生產停擺股價重挫",
-        "科技新報：韓國 LG 能源解決方案遭網攻，全球生產停擺股價重挫"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "韓國LG能源解決方案遭網攻　全球生產停擺股價重挫",
-          "url": "https://money.udn.com/money/story/5599/9924800"
-        },
-        {
-          "source": "科技新報",
-          "title": "韓國 LG 能源解決方案遭網攻，全球生產停擺股價重挫",
-          "url": "https://finance.technews.tw/2026/12/07/lg-energy-solution-hit-by-cyberattack-halting-global-production/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "張忠謀愛店孫生媽也凍未條！大啖霸王餐被訴 庭上囂張嗆聲後認罪",
       "summary": [
         "自由時報：張忠謀愛店孫生媽也凍未條！大啖霸王餐被訴 庭上囂張嗆聲後認罪",
@@ -125,7 +104,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "軍公教要調薪了！明年1/1起「通案增4%」 愈基層調越高",
       "summary": [
         "TVBS新聞：軍公教要調薪了！明年1/1起「通案增4%」 愈基層調越高",
@@ -146,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "駭客攻擊忙善後　日軟體商WHI取消首次公開募股",
       "summary": [
         "經濟日報：駭客攻擊忙善後　日軟體商WHI取消首次公開募股",
@@ -167,7 +146,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "旺宏11月營收79.8億元 月減5％",
       "summary": [
         "自由時報：旺宏11月營收79.8億元 月減5％",
@@ -188,7 +167,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "12/4 盤後零股 16 檔權值股跌停，摩根大通坦承人為疏失",
       "summary": [
         "科技新報：12/4 盤後零股 16 檔權值股跌停，摩根大通坦承人為疏失",
@@ -209,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "美光遭降評  傳統 DRAM 佔比高恐轉為劣勢",
       "summary": [
         "科技新報：美光遭降評  傳統 DRAM 佔比高恐轉為劣勢",
@@ -226,6 +205,27 @@
           "source": "MoneyDJ理財網",
           "title": "美光遭降評傳統DRAM佔比高恐轉為劣勢- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOUVVUVFqdnROMjd6cUlXZ05sWjdqdWRMdWJ1SGtObWZsZzRYeFBHZ1pCRDFQNGw5TUZqdlFjR2JYd21Vc3FodlJpUE5CTGI5UHhmMzFDcEd3eUVNaDZqei1oTUpsbEVKSHpob2RPYkN5R2x2Y1J3MElpM3VWSThRWGxobE5JMjZjR3ZRSUFMYTQ5UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "數字科技網站出現異常流量，疑有資料遭異常讀取",
+      "summary": [
+        "iThome：數字科技網站出現異常流量，疑有資料遭異常讀取",
+        "公開資訊觀測站重訊：數字科技網站出現異常流量，疑有資料遭異常讀取"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "數字科技網站出現異常流量，疑有資料遭異常讀取",
+          "url": "https://www.ithome.com.tw/news/181077"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "數字科技網站出現異常流量，疑有資料遭異常讀取",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lVEdrLWhRZmlzc1pMLTdQR05SVC1HS3RHUGFvb3hEdnhuc1JITEpRV2NDZ0JQdGVlUk44bXI0bFNieVZwWEZCOEUtakJwQQ?oc=5"
         }
       ]
     }
@@ -302,6 +302,38 @@
     },
     {
       "rank": 3,
+      "title": "《紐約時報》斥資 3.3 億美元收購 Letterboxd",
+      "summary": [
+        "The Verge：《紐約時報》斥資 3.3 億美元收購 Letterboxd",
+        "Investing.com：《紐約時報》以 3.3 億美元收購電影社群平臺 Letterboxd",
+        "TechCrunch：《紐約時報》將以 3.3 億美元收購 Letterboxd"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "The Verge",
+          "title": "《紐約時報》斥資 3.3 億美元收購 Letterboxd",
+          "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition"
+        },
+        {
+          "source": "Investing.com",
+          "title": "《紐約時報》以 3.3 億美元收購電影社群平臺 Letterboxd",
+          "url": "https://www.investing.com/news/stock-market-news/new-york-times-to-buy-film-community-platform-letterboxd-for-330-million-5071111"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "《紐約時報》將以 3.3 億美元收購 Letterboxd",
+          "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
+        },
+        {
+          "source": "Washington Post",
+          "title": "《紐約時報》將以 3.3 億美元收購電影網站 Letterboxd",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWERVNHV1UzJpU2xzWmJXU2dKRy1SWFhNNEVTc1BSQkt3Z0w1U05RX1o2RDVxRUtxLTFNYUN5Z0FDOFYtX1BZZXpOTUstN29oYWFuU3BBdTVBUGZYTE9VNkZBUTFaUUlzenRKaXMtY3VTQXdscjRsQ1RCb0xDMTRKNWo1R3JEOUV3VXQ3UW5WSmRWc3p5UFJhSEYwa25Ya3hFSG42Sm81UmZvdG1oQV9jSg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "Anthropic執行長表示美國不應暫停人工智慧，除非中國加入",
       "summary": [
         "Bloomberg Tech：Anthropic執行長表示美國不應暫停人工智慧，除非中國加入",
@@ -328,7 +360,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "埃森哲因個人關係解僱美洲區執行長",
       "summary": [
         "Bloomberg Tech：埃森哲因個人關係解僱美洲區執行長",
@@ -355,7 +387,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "荷蘭貿易部長將訪問美國以阻止 ASML 出口限制",
       "summary": [
         "Bloomberg Tech：荷蘭貿易部長將訪問美國以阻止 ASML 出口限制",
@@ -382,33 +414,6 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "《紐約時報》斥資 3.3 億美元收購 Letterboxd",
-      "summary": [
-        "The Verge：《紐約時報》斥資 3.3 億美元收購 Letterboxd",
-        "Investing.com：《紐約時報》以 3.3 億美元收購電影社群平臺 Letterboxd",
-        "TechCrunch：《紐約時報》將以 3.3 億美元收購 Letterboxd"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "The Verge",
-          "title": "《紐約時報》斥資 3.3 億美元收購 Letterboxd",
-          "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition"
-        },
-        {
-          "source": "Investing.com",
-          "title": "《紐約時報》以 3.3 億美元收購電影社群平臺 Letterboxd",
-          "url": "https://www.investing.com/news/stock-market-news/new-york-times-to-buy-film-community-platform-letterboxd-for-330-million-5071111"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "《紐約時報》將以 3.3 億美元收購 Letterboxd",
-          "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
-        }
-      ]
-    },
-    {
       "rank": 7,
       "title": "特斯拉和 SpaceX 合併談判陷入僵局",
       "summary": [
@@ -431,27 +436,6 @@
     },
     {
       "rank": 8,
-      "title": "AI 運算 Neoclouds 將在資料中心問題上減少 40% 的支出",
-      "summary": [
-        "Bloomberg Tech：AI 運算 Neoclouds 將在資料中心問題上減少 40% 的支出",
-        "Yahoo Finance：AI 運算 Neoclouds 將在資料中心問題上減少 40% 的支出"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "AI 運算 Neoclouds 將在資料中心問題上減少 40% 的支出",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "AI 運算 Neoclouds 將在資料中心問題上減少 40% 的支出",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ2Z1bDVXSnVJSHdYNWxHbk9xLVNqZUN1YXRwUTR6TFNCVU5KWnVVckZzbFlvemMtNTI5ZXpSM2QzSmt3RHhHclFBY19udWMzT2RBZFNvb0pLNlRFbzZOZXhHUXdFbGc2UXdpXzNnemxEUmFEV1hQN1ZuN3pyQ0tIUjhTTXVicXp2YzdYTUFTSGJ3THB1amtRblhLZHo?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "中國政治局誓言2027年財政貨幣政策更積極主動",
       "summary": [
         "Investing.com：中國政治局誓言2027年財政貨幣政策更積極主動",
@@ -472,7 +456,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "貝佐斯的藍色起源在完成第一輪外部融資後估值約為 1400 億美元",
       "summary": [
         "CNBC：貝佐斯的藍色起源在完成第一輪外部融資後估值約為 1400 億美元",
@@ -489,6 +473,27 @@
           "source": "Investing.com",
           "title": "藍色起源表示首次外部融資突破 100 億美元，估值達 1,400 億美元",
           "url": "https://www.investing.com/news/stock-market-news/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation-5070315"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普要求聯準會在預期升息前幾天大幅降息",
+      "summary": [
+        "Yahoo Finance：川普要求聯準會在預期升息前幾天大幅降息",
+        "Bloomberg Markets：川普希望聯準會沃什實施「大幅」降息"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "川普要求聯準會在預期升息前幾天大幅降息",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUZyNi1xLXZsMS05eE5zVEk4d3N2UFZPM0paczAwdDF3RzBrd3p4SlExa3o4MVFSZ2RZczBZbWQ2VWdkN3loaUY4Sno0RkJON1dXT2VpS19kaVBtSUI0aGNSWlo4Z1Q1N3hGQzBlMVRIT0Fma2lUVUxkSDNMVGdOYWlQY1I3aG5SeEFZUlFSWVk3S1VFbF8xdw?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "川普希望聯準會沃什實施「大幅」降息",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/trump-wants-warsh-to-deliver-giant-rate-cut-video"
         }
       ]
     }
