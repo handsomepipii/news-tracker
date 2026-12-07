@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 01:27",
+  "updated_at": "2026-12-08 01:56",
   "taiwan": [
     {
       "rank": 1,
@@ -84,27 +84,6 @@
     },
     {
       "rank": 4,
-      "title": "張忠謀愛店孫生媽也凍未條！大啖霸王餐被訴 庭上囂張嗆聲後認罪",
-      "summary": [
-        "自由時報：張忠謀愛店孫生媽也凍未條！大啖霸王餐被訴 庭上囂張嗆聲後認罪",
-        "ETtoday：孫生媽涉吃霸王餐　店家出庭無奈：第三次了...她罵：胡說八道"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "張忠謀愛店孫生媽也凍未條！大啖霸王餐被訴 庭上囂張嗆聲後認罪",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5665389"
-        },
-        {
-          "source": "ETtoday",
-          "title": "孫生媽涉吃霸王餐　店家出庭無奈：第三次了...她罵：胡說八道",
-          "url": "https://www.ettoday.net/news/20261207/3284710.htm"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "軍公教要調薪了！明年1/1起「通案增4%」 愈基層調越高",
       "summary": [
         "TVBS新聞：軍公教要調薪了！明年1/1起「通案增4%」 愈基層調越高",
@@ -125,7 +104,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "駭客攻擊忙善後　日軟體商WHI取消首次公開募股",
       "summary": [
         "經濟日報：駭客攻擊忙善後　日軟體商WHI取消首次公開募股",
@@ -146,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "旺宏11月營收79.8億元 月減5％",
       "summary": [
         "自由時報：旺宏11月營收79.8億元 月減5％",
@@ -167,7 +146,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "12/4 盤後零股 16 檔權值股跌停，摩根大通坦承人為疏失",
       "summary": [
         "科技新報：12/4 盤後零股 16 檔權值股跌停，摩根大通坦承人為疏失",
@@ -188,7 +167,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "美光遭降評  傳統 DRAM 佔比高恐轉為劣勢",
       "summary": [
         "科技新報：美光遭降評  傳統 DRAM 佔比高恐轉為劣勢",
@@ -209,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "數字科技網站出現異常流量，疑有資料遭異常讀取",
       "summary": [
         "iThome：數字科技網站出現異常流量，疑有資料遭異常讀取",
@@ -226,6 +205,27 @@
           "source": "公開資訊觀測站重訊",
           "title": "數字科技網站出現異常流量，疑有資料遭異常讀取",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lVEdrLWhRZmlzc1pMLTdQR05SVC1HS3RHUGFvb3hEdnhuc1JITEpRV2NDZ0JQdGVlUk44bXI0bFNieVZwWEZCOEUtakJwQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "九州暴雨破12月紀錄　濟州島降高爾夫球大冰雹",
+      "summary": [
+        "經濟日報：九州暴雨破12月紀錄　濟州島降高爾夫球大冰雹",
+        "自由時報：九州暴雨破12月紀錄 濟州島降高爾夫球大冰雹"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "九州暴雨破12月紀錄　濟州島降高爾夫球大冰雹",
+          "url": "https://money.udn.com/money/story/5599/9925155"
+        },
+        {
+          "source": "自由時報",
+          "title": "九州暴雨破12月紀錄 濟州島降高爾夫球大冰雹",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665542"
         }
       ]
     }
