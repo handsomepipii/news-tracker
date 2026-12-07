@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 12:56",
+  "updated_at": "2026-12-07 13:26",
   "taiwan": [
     {
       "rank": 1,
@@ -201,27 +201,6 @@
     },
     {
       "rank": 9,
-      "title": "利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
-      "summary": [
-        "自由時報：利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
-        "經濟日報：利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665017"
-        },
-        {
-          "source": "經濟日報",
-          "title": "利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
-          "url": "https://money.udn.com/money/story/5599/9923998"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "「美國面臨的是通縮」 川普要求大幅降息：高利率致房市「死寂」 Fed難辭其咎",
       "summary": [
         "鉅亨網：「美國面臨的是通縮」 川普要求大幅降息：高利率致房市「死寂」 Fed難辭其咎",
@@ -238,6 +217,27 @@
           "source": "自由時報",
           "title": "Fed升息在即 川普施壓：應「大幅降息」",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5665133"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "法國瑪琳．雷朋會晤梅洛尼　盼攜手義大利、西班牙重塑歐洲",
+      "summary": [
+        "自由時報：法國瑪琳．雷朋會晤梅洛尼　盼攜手義大利、西班牙重塑歐洲",
+        "經濟日報：法國瑪琳．雷朋會晤梅洛尼　盼攜手義大利、西班牙重塑歐洲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "法國瑪琳．雷朋會晤梅洛尼　盼攜手義大利、西班牙重塑歐洲",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665025"
+        },
+        {
+          "source": "經濟日報",
+          "title": "法國瑪琳．雷朋會晤梅洛尼　盼攜手義大利、西班牙重塑歐洲",
+          "url": "https://money.udn.com/money/story/5599/9924013"
         }
       ]
     }
@@ -272,54 +272,33 @@
     },
     {
       "rank": 2,
-      "title": "利雅德費沙利亞塔在胡塞武裝攻擊中被無人機擊中",
+      "title": "電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
       "summary": [
-        "Investing.com：利雅德費沙利亞塔在胡塞武裝攻擊中被無人機擊中",
-        "Financial Times：胡塞武裝無人機攻擊利雅德中央商務區的法沙利亞大廈",
-        "法廣RFI：利雅得市中心地標摩天樓遭無人機襲擊"
+        "Nikkei Asia：電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
+        "Bloomberg Tech：網路攻擊後 LG 暫停全球電池生產",
+        "韓聯社：LG新能源因遭網路攻擊全面暫停生產活動"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "利雅德費沙利亞塔在胡塞武裝攻擊中被無人機擊中",
-          "url": "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681"
+          "source": "Nikkei Asia",
+          "title": "電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjVNUVZlcjJ6ZUR1WnVMTUhSelFWNFdTTHZ5aXBRei04TDhsa2hkNEp5ZnJCQmNkSFBNUGt0bHA4WVp5V19aeVN5RGJ6bU05cFVMSXpoNGE1UUlpZ29CTjdacHpoMTdiRmQ2MXVnXzlHX3F1N2VGeVo2ZUswY085THVXOTNVRWk4VVRNaGZZdlU0TnJuanZxYTJfZmJidi1Gai0tUzVYX1QxRnZnMDdCWEVnd0RCUnh6TTN6Y2tMa2o?oc=5"
         },
         {
-          "source": "Financial Times",
-          "title": "胡塞武裝無人機攻擊利雅德中央商務區的法沙利亞大廈",
-          "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1"
+          "source": "Bloomberg Tech",
+          "title": "網路攻擊後 LG 暫停全球電池生產",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/lg-suspends-global-battery-output-after-cyberattack-video"
         },
         {
-          "source": "法廣RFI",
-          "title": "利雅得市中心地標摩天樓遭無人機襲擊",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261206-%E5%88%A9%E9%9B%85%E5%BE%97%E5%B8%82%E4%B8%AD%E5%BF%83%E5%9C%B0%E6%A8%99%E6%91%A9%E5%A4%A9%E6%A8%93%E9%81%AD%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E6%93%8A"
+          "source": "韓聯社",
+          "title": "LG新能源因遭網路攻擊全面暫停生產活動",
+          "url": "https://cn.yna.co.kr/view/ACK20261207001700881"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "伊朗稱女性可以騎摩托車——但前提是她們戴頭巾",
-      "summary": [
-        "BBC World：伊朗稱女性可以騎摩托車——但前提是她們戴頭巾",
-        "BBC中文：伊朗宣佈女性可騎摩托車，但須戴頭巾"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "伊朗稱女性可以騎摩托車——但前提是她們戴頭巾",
-          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC中文",
-          "title": "伊朗宣佈女性可騎摩托車，但須戴頭巾",
-          "url": "https://www.bbc.com/zhongwen/articles/cwp9dv2p132jo/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "布蘭奇表示，司法部沒有證據顯示 Nvidia 或黃仁勳違法",
       "summary": [
         "Washington Post：布蘭奇表示，司法部沒有證據顯示 Nvidia 或黃仁勳違法",
@@ -340,7 +319,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "甘比亞總統在激烈的選舉中贏得第三個任期",
       "summary": [
         "BBC World：甘比亞總統在激烈的選舉中贏得第三個任期",
@@ -357,6 +336,27 @@
           "source": "法廣RFI",
           "title": "甘比亞總統巴羅再贏得連任",
           "url": "https://www.rfi.fr/tw/%E9%9D%9E%E6%B4%B2/20261206-%E5%B2%A1%E6%AF%94%E4%BA%9E%E7%B8%BD%E7%B5%B1%E5%B7%B4%E7%BE%85%E5%86%8D%E8%B4%8F%E5%BE%97%E9%80%A3%E4%BB%BB"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "胡塞武裝無人機攻擊利雅德中央商務區的法沙利亞大廈",
+      "summary": [
+        "Financial Times：胡塞武裝無人機攻擊利雅德中央商務區的法沙利亞大廈",
+        "法廣RFI：利雅得市中心地標摩天樓遭無人機襲擊"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "胡塞武裝無人機攻擊利雅德中央商務區的法沙利亞大廈",
+          "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "利雅得市中心地標摩天樓遭無人機襲擊",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261206-%E5%88%A9%E9%9B%85%E5%BE%97%E5%B8%82%E4%B8%AD%E5%BF%83%E5%9C%B0%E6%A8%99%E6%91%A9%E5%A4%A9%E6%A8%93%E9%81%AD%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E6%93%8A"
         }
       ]
     },
@@ -446,22 +446,22 @@
     },
     {
       "rank": 10,
-      "title": "電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
+      "title": "馬航MH370搜尋重啟，家屬表示「仍抱希望」",
       "summary": [
-        "Nikkei Asia：電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
-        "Bloomberg Tech：網路攻擊後 LG 暫停全球電池生產"
+        "BBC中文：馬航MH370搜尋重啟，家屬表示「仍抱希望」",
+        "BBC World：失蹤的 MH370 客機搜尋工作已恢復，家屬表示，他們“仍然充滿希望”"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Nikkei Asia",
-          "title": "電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjVNUVZlcjJ6ZUR1WnVMTUhSelFWNFdTTHZ5aXBRei04TDhsa2hkNEp5ZnJCQmNkSFBNUGt0bHA4WVp5V19aeVN5RGJ6bU05cFVMSXpoNGE1UUlpZ29CTjdacHpoMTdiRmQ2MXVnXzlHX3F1N2VGeVo2ZUswY085THVXOTNVRWk4VVRNaGZZdlU0TnJuanZxYTJfZmJidi1Gai0tUzVYX1QxRnZnMDdCWEVnd0RCUnh6TTN6Y2tMa2o?oc=5"
+          "source": "BBC中文",
+          "title": "馬航MH370搜尋重啟，家屬表示「仍抱希望」",
+          "url": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "Bloomberg Tech",
-          "title": "網路攻擊後 LG 暫停全球電池生產",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-07/lg-suspends-global-battery-output-after-cyberattack-video"
+          "source": "BBC World",
+          "title": "失蹤的 MH370 客機搜尋工作已恢復，家屬表示，他們“仍然充滿希望”",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
