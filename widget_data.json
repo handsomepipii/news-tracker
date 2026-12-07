@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 02:27",
+  "updated_at": "2026-12-08 02:57",
   "taiwan": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
         "自由時報：估值談不攏！特斯拉與SpaceX合併談判破局 特斯拉盤前重挫逾9％",
         "鉅亨網：合併SpaceX破局！特斯拉盤前重挫逾7% 交易條件談不攏"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "經濟日報",
@@ -25,6 +25,11 @@
           "source": "鉅亨網",
           "title": "合併SpaceX破局！特斯拉盤前重挫逾7% 交易條件談不攏",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oSTd2c2ctS0wtWktCY0Ryck85RU16ZHdvM0xZWm1fR0VPTm4wRzNZanlFQVR1TERNX09aOGh4ZWhFN1NhSUFKQm5Fd3pQTGc?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "與SpaceX合併談判宣告破局　特斯拉早盤股價重挫逾12%",
+          "url": "https://finance.ettoday.net/news/3284983"
         }
       ]
     },
@@ -84,27 +89,6 @@
     },
     {
       "rank": 4,
-      "title": "駭客攻擊忙善後　日軟體商WHI取消首次公開募股",
-      "summary": [
-        "經濟日報：駭客攻擊忙善後　日軟體商WHI取消首次公開募股",
-        "科技新報：駭客攻擊忙善後，日軟體商 WHI 取消首次公開募股"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "駭客攻擊忙善後　日軟體商WHI取消首次公開募股",
-          "url": "https://money.udn.com/money/story/5599/9925043"
-        },
-        {
-          "source": "科技新報",
-          "title": "駭客攻擊忙善後，日軟體商 WHI 取消首次公開募股",
-          "url": "https://infosecu.technews.tw/2026/12/07/bain-backed-software-firm-whi-pulls-ipo-after-cyberattack/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "旺宏11月營收79.8億元 月減5％",
       "summary": [
         "自由時報：旺宏11月營收79.8億元 月減5％",
@@ -125,7 +109,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "12/4 盤後零股 16 檔權值股跌停，摩根大通坦承人為疏失",
       "summary": [
         "科技新報：12/4 盤後零股 16 檔權值股跌停，摩根大通坦承人為疏失",
@@ -146,7 +130,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "美光遭降評  傳統 DRAM 佔比高恐轉為劣勢",
       "summary": [
         "科技新報：美光遭降評  傳統 DRAM 佔比高恐轉為劣勢",
@@ -167,7 +151,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "數字科技網站出現異常流量，疑有資料遭異常讀取",
       "summary": [
         "iThome：數字科技網站出現異常流量，疑有資料遭異常讀取",
@@ -188,7 +172,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "九州暴雨破12月紀錄　濟州島降高爾夫球大冰雹",
       "summary": [
         "經濟日報：九州暴雨破12月紀錄　濟州島降高爾夫球大冰雹",
@@ -209,7 +193,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "勞保紓困貸款最高10萬來了！12／18開辦 申請資格、流程一次看",
       "summary": [
         "中時新聞：勞保紓困貸款最高10萬來了！12／18開辦 申請資格、流程一次看",
@@ -226,6 +210,27 @@
           "source": "財訊",
           "title": "勞工「10萬救命錢」錢來了！紓困貸款「這天起」開辦 申請條件曝光",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QRndnN2tfYlNNMWtBR0ZxVVZQR1AzbU15V2dSU2NEN0lablNjR3ZWWTl2NVlsbGQwM3BkdTBfWUVtNjFvS3BLeWg4WFk5a0ZGczBscUU0T2pzMjBRQ2pJNWVVdW5mTWQxeXBuVEtCSTJnMjNaZFdIdkozMA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "臺灣永生委外電子發票廠商PayNow遭駭，涉及消費者資料",
+      "summary": [
+        "iThome：臺灣永生委外電子發票廠商PayNow遭駭，涉及消費者資料",
+        "公開資訊觀測站重訊：臺灣永生委外電子發票廠商PayNow遭駭，涉及消費者資料"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "臺灣永生委外電子發票廠商PayNow遭駭，涉及消費者資料",
+          "url": "https://www.ithome.com.tw/news/181078"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "臺灣永生委外電子發票廠商PayNow遭駭，涉及消費者資料",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01bnhlaG1pLU51SFNMN1gwNy05ZF84LTh5ZzBpQUdYQ2NnUkQxZ2xFUlF6cTA3OUFRYmIxZjZjdG5RZXlNTHVsTmVpNGJudw?oc=5"
         }
       ]
     }
@@ -415,6 +420,33 @@
     },
     {
       "rank": 7,
+      "title": "Nvidia、OpenAI 和微軟聯手讓 AI 代理程式更有用",
+      "summary": [
+        "Bloomberg Tech：Nvidia、OpenAI 和微軟聯手讓 AI 代理程式更有用",
+        "Investing.com：根據彭博社報道，Nvidia、OpenAI 和微軟將組成聯盟，以實現人工智慧代理的互通性",
+        "The Verge：Nvidia、微軟和 OpenAI 聯手連線人工智慧代理"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Nvidia、OpenAI 和微軟聯手讓 AI 代理程式更有用",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
+        },
+        {
+          "source": "Investing.com",
+          "title": "根據彭博社報道，Nvidia、OpenAI 和微軟將組成聯盟，以實現人工智慧代理的互通性",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503"
+        },
+        {
+          "source": "The Verge",
+          "title": "Nvidia、微軟和 OpenAI 聯手連線人工智慧代理",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "特斯拉和 SpaceX 合併談判陷入僵局",
       "summary": [
         "Bloomberg Tech：特斯拉和 SpaceX 合併談判陷入僵局",
@@ -435,7 +467,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "中國政治局誓言2027年財政貨幣政策更積極主動",
       "summary": [
         "Investing.com：中國政治局誓言2027年財政貨幣政策更積極主動",
@@ -456,7 +488,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "貝佐斯的藍色起源在完成第一輪外部融資後估值約為 1400 億美元",
       "summary": [
         "CNBC：貝佐斯的藍色起源在完成第一輪外部融資後估值約為 1400 億美元",
@@ -473,27 +505,6 @@
           "source": "Investing.com",
           "title": "藍色起源表示首次外部融資突破 100 億美元，估值達 1,400 億美元",
           "url": "https://www.investing.com/news/stock-market-news/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation-5070315"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "川普要求聯準會在預期升息前幾天大幅降息",
-      "summary": [
-        "Yahoo Finance：川普要求聯準會在預期升息前幾天大幅降息",
-        "Bloomberg Markets：川普希望聯準會沃什實施「大幅」降息"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "川普要求聯準會在預期升息前幾天大幅降息",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUZyNi1xLXZsMS05eE5zVEk4d3N2UFZPM0paczAwdDF3RzBrd3p4SlExa3o4MVFSZ2RZczBZbWQ2VWdkN3loaUY4Sno0RkJON1dXT2VpS19kaVBtSUI0aGNSWlo4Z1Q1N3hGQzBlMVRIT0Fma2lUVUxkSDNMVGdOYWlQY1I3aG5SeEFZUlFSWVk3S1VFbF8xdw?oc=5"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "川普希望聯準會沃什實施「大幅」降息",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-07/trump-wants-warsh-to-deliver-giant-rate-cut-video"
         }
       ]
     }
