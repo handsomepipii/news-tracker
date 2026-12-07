@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 21:57",
+  "updated_at": "2026-12-07 22:26",
   "taiwan": [
     {
       "rank": 1,
@@ -57,27 +57,6 @@
     },
     {
       "rank": 3,
-      "title": "比爾蓋茲呼籲新國會將AI列為最高優先事項，提出7項政策建議",
-      "summary": [
-        "iThome：比爾蓋茲呼籲新國會將AI列為最高優先事項，提出7項政策建議",
-        "科技新報：比爾蓋茲發公開信提 7 大建議，籲美新國會 100 天內立法管 AI"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "iThome",
-          "title": "比爾蓋茲呼籲新國會將AI列為最高優先事項，提出7項政策建議",
-          "url": "https://www.ithome.com.tw/news/181052"
-        },
-        {
-          "source": "科技新報",
-          "title": "比爾蓋茲發公開信提 7 大建議，籲美新國會 100 天內立法管 AI",
-          "url": "https://technews.tw/2026/12/07/bill-gates-urges-congress-to-make-ai-its-chief-priority/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "中國銷售欲振乏力  Nike 再遭穆迪降評至「A3」",
       "summary": [
         "科技新報：中國銷售欲振乏力  Nike 再遭穆迪降評至「A3」",
@@ -98,7 +77,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "AI威脅加密系統　比特幣近3年低點徘徊",
       "summary": [
         "經濟日報：AI威脅加密系統　比特幣近3年低點徘徊",
@@ -119,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "Netflix 公開 GlowNet AI 影像修復技術，低畫質 8-bit 影片直上專業級 16-bit 4K HDR 素材",
       "summary": [
         "科技新報：Netflix 公開 GlowNet AI 影像修復技術，低畫質 8-bit 影片直上專業級 16-bit 4K HDR 素材",
@@ -140,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "鴻海、三菱Fuso電動巴士最快2027年公開- 新聞",
       "summary": [
         "MoneyDJ理財網：鴻海、三菱Fuso電動巴士最快2027年公開- 新聞",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "快訊／高雄女警騎車被抓酒駕！恐遭記2大過免職超懊悔",
       "summary": [
         "ETtoday：快訊／高雄女警騎車被抓酒駕！恐遭記2大過免職超懊悔",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "通膨降溫、AI 股回穩  資金迴流按讚全球股票基金",
       "summary": [
         "科技新報：通膨降溫、AI 股回穩  資金迴流按讚全球股票基金",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "AI 自我改進衝支出？馬斯克：高速互連 GPU 租價飆",
       "summary": [
         "科技新報：AI 自我改進衝支出？馬斯克：高速互連 GPU 租價飆",
@@ -222,6 +201,27 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZGtsOUI3M1BDN05SaDJkQm1pZXQtdzdJNjhVQVZPSjZJQ2NyVzh6cWZjd2VyS1Q5UmFfcFFOeFd0WXRCSWNCeEZRZFFNTWNMNUg5SVlNZXJuNGFRVWlkU0MyWDVETVBiS2lnSC13N0RibEdLcGZaUk4wc0lfQ0xla0NfZWpBRHpzUHRjaUZCUFFFUQ?oc=5"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "AI密碼學研究牽動國安　阿特曼稱美政府有意介入監管",
+      "summary": [
+        "經濟日報：AI密碼學研究牽動國安　阿特曼稱美政府有意介入監管",
+        "科技新報：AI 密碼學研究牽動國安，奧特曼稱美政府有意介入監管"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "AI密碼學研究牽動國安　阿特曼稱美政府有意介入監管",
+          "url": "https://money.udn.com/money/story/5599/9924598"
+        },
+        {
+          "source": "科技新報",
+          "title": "AI 密碼學研究牽動國安，奧特曼稱美政府有意介入監管",
+          "url": "https://infosecu.technews.tw/2026/12/07/ai-cryptography-research-national-security-altman-us-regulation/"
+        }
+      ]
     }
   ],
   "global": [
@@ -230,8 +230,8 @@
       "title": "特斯拉和 SpaceX 結束了轟動一時的合併談判",
       "summary": [
         "Financial Times：特斯拉和 SpaceX 結束了轟動一時的合併談判",
-        "Bloomberg Tech：特斯拉和 SpaceX 合併談判陷入僵局",
-        "CNBC：SpaceX 與特斯拉終止合併談判"
+        "CNBC：SpaceX 與特斯拉終止合併談判",
+        "Investing.com：估值陷入僵局後，特斯拉和 SpaceX 取消了合併談判"
       ],
       "media_count": 5,
       "links": [
@@ -239,11 +239,6 @@
           "source": "Financial Times",
           "title": "特斯拉和 SpaceX 結束了轟動一時的合併談判",
           "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "特斯拉和 SpaceX 合併談判陷入僵局",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms"
         },
         {
           "source": "CNBC",
@@ -259,6 +254,11 @@
           "source": "MarketWatch",
           "title": "SpaceX 合併談判取消，特斯拉股價下跌",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ05xaDJPLTk1bV9tdVhzUUoyaU5ZNVJKRUdfSUVSVWo1SlF1aTdCSGZpNkt5UWR2V3ZYMHZQOTc4QUNjZXhhSmNGODgxd0JfbDIzczdyMW1vWDlPZWhKWHQtQ3pTTklkcVpFMEFUaEVPX1d0dUpDYnJLNVVoSERfRmJSeXExbWdGemtSZE9oRGRPSDEwVkNrNHcxSkM1R2xIclE?oc=5"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "特斯拉和 SpaceX 取消合併談判",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQck5pT3RsQVN4Wmw0SjJJRFpnUnJfS2lvc01DSnJGMmJjaDBGa09SeENTekVfaHFuLUs5cF9xRXF6NDdXN1FwSUNlWUFKZGdGSlVtR2E2NjVCbWpJMldJNHZzTmRQRk9PMi1VaUxxaTdvbjhOb1FiNFljcy1ySkYySWluTndtaVZ0eGpvRHE0Wld4OGdLcmtta25pRlpWRFVMeTMxdg?oc=5"
         }
       ]
     },
@@ -372,27 +372,6 @@
     },
     {
       "rank": 6,
-      "title": "據哥倫比亞廣播公司新聞報道，聯邦調查局正在調查愛麗絲黃的外國特工違規行為",
-      "summary": [
-        "Investing.com：據哥倫比亞廣播公司新聞報道，聯邦調查局正在調查愛麗絲黃的外國特工違規行為",
-        "CNBC：哥倫比亞廣播公司稱，司法部正在調查愛麗絲·黃潛在的外國代理人違規行為"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "據哥倫比亞廣播公司新聞報道，聯邦調查局正在調查愛麗絲黃的外國特工違規行為",
-          "url": "https://www.investing.com/news/stock-market-news/fbi-investigating-alice-huang-for-foreign-agent-violations-cbs-news-reports-5069847"
-        },
-        {
-          "source": "CNBC",
-          "title": "哥倫比亞廣播公司稱，司法部正在調查愛麗絲·黃潛在的外國代理人違規行為",
-          "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "馬航MH370搜尋重啟，家屬表示「仍抱希望」",
       "summary": [
         "BBC中文：馬航MH370搜尋重啟，家屬表示「仍抱希望」",
@@ -413,7 +392,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "新的每日 23 小時華爾街股票交易在亞洲啟動",
       "summary": [
         "BBC World：新的每日 23 小時華爾街股票交易在亞洲啟動",
@@ -434,7 +413,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "嚴重的加密風險促使人工智慧巨頭罕見地團結起來",
       "summary": [
         "Bloomberg Tech：嚴重的加密風險促使人工智慧巨頭罕見地團結起來",
@@ -455,7 +434,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "日本年度最大規模IPO因資料外洩而擱置",
       "summary": [
         "Bloomberg Tech：日本年度最大規模IPO因資料外洩而擱置",
@@ -472,6 +451,27 @@
           "source": "Financial Times",
           "title": "網路攻擊導致日本今年規模最大的首次公開募股 (IPO) 脫軌",
           "url": "https://www.ft.com/content/0e9a2473-a814-4c82-8099-1a7838484300?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Anthropic 執行長 Amodei 呼籲全球暫停可驗證的人工智慧，包括中國",
+      "summary": [
+        "Investing.com：Anthropic 執行長 Amodei 呼籲全球暫停可驗證的人工智慧，包括中國",
+        "Bloomberg Tech：Anthropic執行長表示，任何全球人工智慧放緩都必須包括中國"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "Anthropic 執行長 Amodei 呼籲全球暫停可驗證的人工智慧，包括中國",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "Anthropic執行長表示，任何全球人工智慧放緩都必須包括中國",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/anthropic-ceo-says-any-ai-slowdown-must-include-china-video"
         }
       ]
     }
