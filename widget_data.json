@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-07 19:26",
+  "updated_at": "2026-12-07 19:57",
   "taiwan": [
     {
       "rank": 1,
-      "title": "F-16戰機在荷姆茲海峽墜毀 美軍證實另一軍機錯誤鎖定所致",
-      "summary": [
-        "自由時報：F-16戰機在荷姆茲海峽墜毀 美軍證實另一軍機錯誤鎖定所致",
-        "ETtoday：F-16墜荷莫茲海峽　美國軍方：遭另一架美軍飛機「錯誤鎖定」",
-        "關鍵評論網：兩年折損第5架戰機！美軍F-16荷姆茲海峽遭誤擊，五角大廈改稱「錯誤鎖定」"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "F-16戰機在荷姆茲海峽墜毀 美軍證實另一軍機錯誤鎖定所致",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665036"
-        },
-        {
-          "source": "ETtoday",
-          "title": "F-16墜荷莫茲海峽　美國軍方：遭另一架美軍飛機「錯誤鎖定」",
-          "url": "https://www.ettoday.net/news/20261207/3284472.htm"
-        },
-        {
-          "source": "關鍵評論網",
-          "title": "兩年折損第5架戰機！美軍F-16荷姆茲海峽遭誤擊，五角大廈改稱「錯誤鎖定」",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fdDdhc3ZsYXpQbGoyNDVWZmRMRW1PSi1LREthdThWYUFwWlVZSV84OVdLV1ZlcG5YTWNBZmpEdXg2OG1GM3JuLWpDV1BEQXN4NDZlcA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "美司法部長不排除約談黃仁勳　稱由檢察官決定",
       "summary": [
         "經濟日報：美司法部長不排除約談黃仁勳　稱由檢察官決定",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "涉違反外國代理人法 傳美司法部對黃樂展開刑事調查",
       "summary": [
         "自由時報：涉違反外國代理人法 傳美司法部對黃樂展開刑事調查",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "拋2028藍白比民調贏當正、輸當副！ 黃國昌談參選：拭目以待",
       "summary": [
         "自由時報：拋2028藍白比民調贏當正、輸當副！ 黃國昌談參選：拭目以待",
@@ -110,18 +83,18 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "怕AI找出加密漏洞 美NSA擬限制研究！專家：數學不可能被壟斷",
+      "rank": 4,
+      "title": "防AI找出加密漏洞　傳美國安局擬限制AI業者密碼學研究",
       "summary": [
-        "經濟日報：怕AI找出加密漏洞 美NSA擬限制研究！專家：數學不可能被壟斷",
+        "經濟日報：防AI找出加密漏洞　傳美國安局擬限制AI業者密碼學研究",
         "科技新報：防 AI 找出加密漏洞，傳美國安局擬限制 AI 業者密碼學研究"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "經濟日報",
-          "title": "怕AI找出加密漏洞 美NSA擬限制研究！專家：數學不可能被壟斷",
-          "url": "https://money.udn.com/money/story/5599/9924125"
+          "title": "防AI找出加密漏洞　傳美國安局擬限制AI業者密碼學研究",
+          "url": "https://money.udn.com/money/story/5599/9924135"
         },
         {
           "source": "科技新報",
@@ -131,70 +104,49 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實",
+      "rank": 5,
+      "title": "輝達嚴查臺灣出貨情況鴻海、華碩等臺鏈誰會受影響？美BIS新規一表看懂- 日報",
       "summary": [
-        "公開資訊觀測站重訊：輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實",
-        "MoneyDJ理財網：輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTU5RXzFYMVRZRkhlVE01S2FGTno0cHoxNV9laVNFdDNJVXZMMjBSbWRycTR1T0taUGhIaE1FRjRMQWxJWFRjUlhwa3ZWeURiVEhmYzRHQmVOeFRLNTkxUEl0RURKbjBVTjkyT3NoYzJKTWJidmlrRW9zSjBCM2lrYnlwdVRVTFlNRlhyVzJTQUVHZw?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZzVWWG5MNzFjbVJjOWdyNUVXQW50Tl9NanMxVTY2LVUxU3lfYzJhVm8wd2NVdy1uLV9tQUZmR1BMMDFCV2RRM1hMTjZZakZKekNNOU5zNGxsSmtoLU56X3UwSWlPZVVLYmVpWDExS0g0amlZMDd6Yzh0SERodEZQdDl0Q0hfejNJZEh1QXR1N1hRUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "亞馬遜晶片紅火世芯、臺積旺- 日報",
-      "summary": [
-        "工商時報：亞馬遜晶片紅火世芯、臺積旺- 日報",
-        "自由時報：高雄首發花季登場  大寮捷運站出口繽紛花海滿開迎賓"
+        "工商時報：輝達嚴查臺灣出貨情況鴻海、華碩等臺鏈誰會受影響？美BIS新規一表看懂- 日報",
+        "自由時報：大江「一星衣益」10週年12/11登場 公益義賣最低1折起"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "工商時報",
-          "title": "亞馬遜晶片紅火世芯、臺積旺- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04ZmE2QTVEc19JQm16VlhQT3RPUnlIbGpZTEtpSzlIUTB3bXBmMC1pNk5HMC1adkFhdktNZ3RmYTFlN2NON2daQTZuSEZDNUtJbE1reXpLRDVYc1hiZ2VN?oc=5"
+          "title": "輝達嚴查臺灣出貨情況鴻海、華碩等臺鏈誰會受影響？美BIS新規一表看懂- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96UGVxQXI2RXBlTUlFSEptemZ6Sko3djlGUGZ1ekdiSWJja2xvWTRoY0Y5RlBpRHJ2eHFFU3k2aUY1ZmxrVV9RcXZvSEtvSlJmRDZVYXA0dDBTQjVBdEpN?oc=5"
         },
         {
           "source": "自由時報",
-          "title": "高雄首發花季登場  大寮捷運站出口繽紛花海滿開迎賓",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5665438"
+          "title": "大江「一星衣益」10週年12/11登場 公益義賣最低1折起",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5665305"
         }
       ]
     },
     {
-      "rank": 8,
-      "title": "華碩：公司伺服器營運與出貨均遵循相關規範並正常進行中- 新聞",
+      "rank": 6,
+      "title": "F-16墜荷莫茲海峽　美國軍方：遭另一架美軍飛機「錯誤鎖定」",
       "summary": [
-        "MoneyDJ理財網：華碩：公司伺服器營運與出貨均遵循相關規範並正常進行中- 新聞",
-        "公開資訊觀測站重訊：華碩：公司伺服器營運與出貨均遵循相關規範並正常進行中"
+        "ETtoday：F-16墜荷莫茲海峽　美國軍方：遭另一架美軍飛機「錯誤鎖定」",
+        "關鍵評論網：兩年折損第5架戰機！美軍F-16荷姆茲海峽遭誤擊，五角大廈改稱「錯誤鎖定」"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "MoneyDJ理財網",
-          "title": "華碩：公司伺服器營運與出貨均遵循相關規範並正常進行中- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEY1eHpkZFJqV2tTWXVobldBeVVla3h3QWVTNmNaX2I1R2ZTQlRCaXh2MXFQdUZIMGtOaWhJZTFXekVhLWYzN2ZQOHpUaDdjTE52WnJHbG05VXpZcVhWZzNRRXhZOWtCR0k1Y1p0cXhqLW5jbEdCclczaWhLWGIzeUgzWE5qUHlsUDhxdkIwYlNKdw?oc=5"
+          "source": "ETtoday",
+          "title": "F-16墜荷莫茲海峽　美國軍方：遭另一架美軍飛機「錯誤鎖定」",
+          "url": "https://www.ettoday.net/news/20261207/3284472.htm"
         },
         {
-          "source": "公開資訊觀測站重訊",
-          "title": "華碩：公司伺服器營運與出貨均遵循相關規範並正常進行中",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2w0SWc3NjVZZ3FLZFBWdUphbDBMZTVlS281eGM5bmpmeW90SmxnYVUydGl0MEp6RDBFMTAtSEpabW5GUTJqd3NaUUtNaTJ4MThkVk8xaHNYYkFfYnBkVEZWVkF4bFlpc041Zm16WlNmOG0zWHdWbV9vWmxwNW9mNnZpeWRZV3o4ZmZJX19jckx5UQ?oc=5"
+          "source": "關鍵評論網",
+          "title": "兩年折損第5架戰機！美軍F-16荷姆茲海峽遭誤擊，五角大廈改稱「錯誤鎖定」",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fdDdhc3ZsYXpQbGoyNDVWZmRMRW1PSi1LREthdThWYUFwWlVZSV84OVdLV1ZlcG5YTWNBZmpEdXg2OG1GM3JuLWpDV1BEQXN4NDZlcA?oc=5"
         }
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "美司法部稱無黃仁勳罪證  輝達、臺積永續合約嗨",
       "summary": [
         "科技新報：美司法部稱無黃仁勳罪證  輝達、臺積永續合約嗨",
@@ -215,7 +167,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓- 新聞",
       "summary": [
         "MoneyDJ理財網：AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓- 新聞",
@@ -234,38 +186,53 @@
           "url": "https://technews.tw/2026/12/07/seaj-reports-third-quarter-2026-worldwide-semiconductor-equipment-figures/"
         }
       ]
+    },
+    {
+      "rank": 9,
+      "title": "輝達最大客戶變心？OpenAI自研晶片效能逼近GB200兩倍 量產時間曝光",
+      "summary": [
+        "自由時報：輝達最大客戶變心？OpenAI自研晶片效能逼近GB200兩倍 量產時間曝光",
+        "鉅亨網：輝達該擔心嗎？最大客戶OpenAI開始自研晶片 推理效能高出GB200近一倍"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "輝達最大客戶變心？OpenAI自研晶片效能逼近GB200兩倍 量產時間曝光",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5665069"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "輝達該擔心嗎？最大客戶OpenAI開始自研晶片 推理效能高出GB200近一倍",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9keGNiMXE1SlNfSzVOdkpuRkgtUXBBbXMtZWRaYW53Q3NpQjR1d2NiaDZCcHBkZjBSMlV2Y29Eb0k5Q0QxQ0lKdzUtSElZenM?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "被美半導體出口管制卡死  SK 海力士放棄紐約設廠",
+      "summary": [
+        "科技新報：被美半導體出口管制卡死  SK 海力士放棄紐約設廠",
+        "MoneyDJ理財網：被美半導體出口管制卡死SK海力士放棄紐約設廠- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "被美半導體出口管制卡死  SK 海力士放棄紐約設廠",
+          "url": "https://technews.tw/2026/12/07/sk-hynix-drops-plans-for-45-billion-chip-factory-in-new-york/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "被美半導體出口管制卡死SK海力士放棄紐約設廠- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVFZBMWJIMjJzM0JWM25qOFFoM0EzbUFBNG1IeFdDZ2FhRURlVnVfVHVzX1dKdjBGTWVoRXl3Qy0yc1g2ZkFlLXVtckdCVnRVR1FxRVoxOFRGbDZTVlNSLTZCTjdzT3QtRG0tek1MaXI0RWJHZmpRcDBRR2tCSTUzMlREV21UcTBjdnlTR1gxSG0zZw?oc=5"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "哥倫比亞廣播公司稱，司法部對愛麗絲·黃進行刑事調查",
-      "summary": [
-        "Bloomberg Tech：哥倫比亞廣播公司稱，司法部對愛麗絲·黃進行刑事調查",
-        "Investing.com：據哥倫比亞廣播公司報道，司法部正在調查愛麗絲·黃涉嫌與外國代理人的關係",
-        "CNBC：哥倫比亞廣播公司稱，司法部正在調查愛麗絲·黃潛在的外國代理人違規行為"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "哥倫比亞廣播公司稱，司法部對愛麗絲·黃進行刑事調查",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/doj-conducting-criminal-probe-against-alice-huang-cbs-says"
-        },
-        {
-          "source": "Investing.com",
-          "title": "據哥倫比亞廣播公司報道，司法部正在調查愛麗絲·黃涉嫌與外國代理人的關係",
-          "url": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808"
-        },
-        {
-          "source": "CNBC",
-          "title": "哥倫比亞廣播公司稱，司法部正在調查愛麗絲·黃潛在的外國代理人違規行為",
-          "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
       "summary": [
         "Nikkei Asia：電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
@@ -292,7 +259,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "華爾街開始23小時交易",
       "summary": [
         "Financial Times：華爾街開始23小時交易",
@@ -315,6 +282,27 @@
           "source": "Bloomberg Tech",
           "title": "華爾街23小時交易日開始，科技股佔主導地位",
           "url": "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-s-23-hour-day-begins-tech-stocks-dominate-video"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "據哥倫比亞廣播公司報道，司法部正在調查愛麗絲·黃涉嫌與外國代理人的關係",
+      "summary": [
+        "Investing.com：據哥倫比亞廣播公司報道，司法部正在調查愛麗絲·黃涉嫌與外國代理人的關係",
+        "CNBC：哥倫比亞廣播公司稱，司法部正在調查愛麗絲·黃潛在的外國代理人違規行為"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "據哥倫比亞廣播公司報道，司法部正在調查愛麗絲·黃涉嫌與外國代理人的關係",
+          "url": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808"
+        },
+        {
+          "source": "CNBC",
+          "title": "哥倫比亞廣播公司稱，司法部正在調查愛麗絲·黃潛在的外國代理人違規行為",
+          "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
         }
       ]
     },
