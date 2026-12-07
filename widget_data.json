@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 09:56",
+  "updated_at": "2026-12-07 10:26",
   "taiwan": [
     {
       "rank": 1,
@@ -143,6 +143,81 @@
     },
     {
       "rank": 6,
+      "title": "美司法部長不排除約談黃仁勳　稱由檢察官決定",
+      "summary": [
+        "經濟日報：美司法部長不排除約談黃仁勳　稱由檢察官決定",
+        "ETtoday：不排除約談黃仁勳　美司法部長：全交給檢察官決定",
+        "自由時報：美司法部長不排除約談黃仁勳 稱由檢察官決定"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美司法部長不排除約談黃仁勳　稱由檢察官決定",
+          "url": "https://money.udn.com/money/story/5599/9924129"
+        },
+        {
+          "source": "ETtoday",
+          "title": "不排除約談黃仁勳　美司法部長：全交給檢察官決定",
+          "url": "https://www.ettoday.net/news/20261207/3284478.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "美司法部長不排除約談黃仁勳 稱由檢察官決定",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5665061"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "涉違反外國代理人法 傳美司法部對黃樂展開刑事調查",
+      "summary": [
+        "自由時報：涉違反外國代理人法 傳美司法部對黃樂展開刑事調查",
+        "ETtoday：美司法部調查黃樂　疑違法擔任「外國政府代理人」",
+        "經濟日報：傳美司法部正調查黃樂　釐清是否違反外國代理人法"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "涉違反外國代理人法 傳美司法部對黃樂展開刑事調查",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5665077"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美司法部調查黃樂　疑違法擔任「外國政府代理人」",
+          "url": "https://www.ettoday.net/news/20261207/3284476.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "傳美司法部正調查黃樂　釐清是否違反外國代理人法",
+          "url": "https://money.udn.com/money/story/5599/9924344"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "臺中13處投開票所票數與何欣純相同江啟臣喊話中選會- 政治",
+      "summary": [
+        "中時新聞：臺中13處投開票所票數與何欣純相同江啟臣喊話中選會- 政治",
+        "TVBS新聞：何欣純、江啟臣「13投開票所票數全相同」 臺中選委會回應了"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "中時新聞",
+          "title": "臺中13處投開票所票數與何欣純相同江啟臣喊話中選會- 政治",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HQzNyVEVLdDlWRXpETXB1Y0NwUFVBbndzUDlwZ3FVcDFEYV91RzRKMGZLQzIta3QtZDZ3LW5wY2t6eldrYlh0SXJ4SmdYaUhpZUFrbU1ub1JGTTVxMkY2SHhETER0ZEw4UjhYZWNn?oc=5"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "何欣純、江啟臣「13投開票所票數全相同」 臺中選委會回應了",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96bEx3Zk45cGZtNDlWTUp1V21GOVY2UDRfOXhYZWtSSFJhMDV4TzZrbHpTajUzeUtEazFBNFdzSUZGdjNvS1VPX09wQjlmcmZqSno4?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "怕AI找出加密漏洞 美NSA擬限制研究！專家：數學不可能被壟斷",
       "summary": [
         "經濟日報：怕AI找出加密漏洞 美NSA擬限制研究！專家：數學不可能被壟斷",
@@ -163,7 +238,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實- 新聞",
       "summary": [
         "MoneyDJ理財網：輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實- 新聞",
@@ -180,69 +255,6 @@
           "source": "公開資訊觀測站重訊",
           "title": "輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTU5RXzFYMVRZRkhlVE01S2FGTno0cHoxNV9laVNFdDNJVXZMMjBSbWRycTR1T0taUGhIaE1FRjRMQWxJWFRjUlhwa3ZWeURiVEhmYzRHQmVOeFRLNTkxUEl0RURKbjBVTjkyT3NoYzJKTWJidmlrRW9zSjBCM2lrYnlwdVRVTFlNRlhyVzJTQUVHZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓-新聞內容-基金",
-      "summary": [
-        "MoneyDJ理財網：AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓-新聞內容-基金",
-        "科技新報：AI 旺、全球晶片裝置銷售額破紀錄；臺灣續超韓國"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "MoneyDJ理財網",
-          "title": "AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓-新聞內容-基金",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcy03d2JodkRMQTJXNVBJS0VBU2JOMGY5TzNEV3p6TWhOMGt3emhXa3JHenNaaXFqamZwNWdVVlB2R3RBYzBTcFJERm1yOGdObTdFYUd4elNZd1VDOU9SWDRiNlRhTTEyQXg4X2pPWlRsSFdnX0dTeWdDUlN4QUd4cTZoaGxQRU9hN0FicmNDNXk?oc=5"
-        },
-        {
-          "source": "科技新報",
-          "title": "AI 旺、全球晶片裝置銷售額破紀錄；臺灣續超韓國",
-          "url": "https://technews.tw/2026/12/07/seaj-reports-third-quarter-2026-worldwide-semiconductor-equipment-figures/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視",
-      "summary": [
-        "經濟日報：傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視",
-        "自由時報：傳獄方預演黎智英獄中「後事」 英國會議員致函李家超要求探視"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視",
-          "url": "https://money.udn.com/money/story/5599/9923757"
-        },
-        {
-          "source": "自由時報",
-          "title": "傳獄方預演黎智英獄中「後事」 英國會議員致函李家超要求探視",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664967"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "伊朗首度準許女性考機車駕照　但上路仍得戴頭巾",
-      "summary": [
-        "經濟日報：伊朗首度準許女性考機車駕照　但上路仍得戴頭巾",
-        "自由時報：伊朗宣佈女性可考機車駕照 22日上路但須戴頭巾"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "伊朗首度準許女性考機車駕照　但上路仍得戴頭巾",
-          "url": "https://money.udn.com/money/story/5599/9923811"
-        },
-        {
-          "source": "自由時報",
-          "title": "伊朗宣佈女性可考機車駕照 22日上路但須戴頭巾",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664999"
         }
       ]
     }
@@ -403,46 +415,46 @@
     },
     {
       "rank": 8,
-      "title": "莫札特：完整的管樂協奏曲專輯評論",
+      "title": "中情局等遭入侵 媒體：美官員懷疑背後是中國",
       "summary": [
-        "The Guardian：莫札特：完整的管樂協奏曲專輯評論"
+        "德國之聲：中情局等遭入侵 媒體：美官員懷疑背後是中國"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "莫札特：完整的管樂協奏曲專輯評論",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdFZiN043MFY3aGpMVWtUUFEzYVJtY0t2V0hJMHBsVzdieTZFNFB2MFJCSi1YcnpwQll6WnRxck9XM3B5N3kxTk5Ea2c5N3dKdXl3Rk0wdWN5RWVYcnJGbEtDbXBTYTN4UjhqZUwzeWNNZmthV2o1MDU1SWNlcWVPQzA2Vk5PTnJob2cwajY5SVJBTkh6OV95YjFILTRvbEJpV0w0Ui1LX09RN01lRWdXZndjbE9UV3FRMWlGa1ZGUHkzUkpGN1E?oc=5"
+          "source": "德國之聲",
+          "title": "中情局等遭入侵 媒體：美官員懷疑背後是中國",
+          "url": "https://www.dw.com/zh/中情局等遭入侵-媒体：美官员怀疑背后是中国/a-80153085?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "從License-in到共同開發：一家美國藥企眼中的中國創新藥",
+      "title": "美中情局局長首度公開談黃樂事件：我們做到了識別國家安全擔憂",
       "summary": [
-        "FT中文網：從License-in到共同開發：一家美國藥企眼中的中國創新藥"
+        "法廣RFI：美中情局局長首度公開談黃樂事件：我們做到了識別國家安全擔憂"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "FT中文網",
-          "title": "從License-in到共同開發：一家美國藥企眼中的中國創新藥",
-          "url": "https://www.ftchinese.com/story/b3a56e35-be0e-47bd-bc30-5bb462eccad5"
+          "source": "法廣RFI",
+          "title": "美中情局局長首度公開談黃樂事件：我們做到了識別國家安全擔憂",
+          "url": "https://www.rfi.fr/tw/%E7%A7%91%E6%8A%80%E8%88%87%E6%96%87%E5%8C%96/20261206-%E7%BE%8E%E4%B8%AD%E6%83%85%E5%B1%80%E5%B1%80%E9%95%B7%E9%A6%96%E5%BA%A6%E5%85%AC%E9%96%8B%E8%AB%87%E9%BB%83%E6%A8%82%E4%BA%8B%E4%BB%B6-%E6%88%91%E5%80%91%E5%81%9A%E5%88%B0%E4%BA%86%E8%AD%98%E5%88%A5%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%E6%93%94%E6%86%82"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "海軍司令稱中國正在關注美國伊朗行動",
+      "title": "特朗普：直接把盧比奧空降到古巴就行了",
       "summary": [
-        "Bloomberg Markets：海軍司令稱中國正在關注美國伊朗行動"
+        "法廣RFI：特朗普：直接把盧比奧空降到古巴就行了"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "海軍司令稱中國正在關注美國伊朗行動",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video"
+          "source": "法廣RFI",
+          "title": "特朗普：直接把盧比奧空降到古巴就行了",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E5%A0%B1%E7%B4%99%E6%91%98%E8%A6%81/20261206-%E7%89%B9%E6%9C%97%E6%99%AE-%E7%9B%B4%E6%8E%A5%E6%8A%8A%E7%9B%A7%E6%AF%94%E5%A5%A7%E7%A9%BA%E9%99%8D%E5%88%B0%E5%8F%A4%E5%B7%B4%E5%B0%B1%E8%A1%8C%E4%BA%86"
         }
       ]
     }
