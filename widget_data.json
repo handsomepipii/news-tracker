@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 05:56",
+  "updated_at": "2026-12-08 06:27",
   "taiwan": [
     {
       "rank": 1,
@@ -62,6 +62,33 @@
     },
     {
       "rank": 3,
+      "title": "川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
+      "summary": [
+        "自由時報：川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
+        "經濟日報：川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
+        "ETtoday：川普警告美政府若停擺　恐被迫撤出亞洲、歐洲美軍"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665989"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
+          "url": "https://money.udn.com/money/story/5599/9926142"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川普警告美政府若停擺　恐被迫撤出亞洲、歐洲美軍",
+          "url": "https://www.ettoday.net/news/20261208/3285013.htm"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "中國移民廚師命案　紐約市長稱川普準發家屬簽證",
       "summary": [
         "經濟日報：中國移民廚師命案　紐約市長稱川普準發家屬簽證",
@@ -82,49 +109,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "中國若參與，Anthropic 執行長支援全球暫停 AI 發展",
-      "summary": [
-        "科技新報：中國若參與，Anthropic 執行長支援全球暫停 AI 發展",
-        "自由時報：Anthropic執行長支援全球暫停先進AI開發 前提是中國也得跟進"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "中國若參與，Anthropic 執行長支援全球暫停 AI 發展",
-          "url": "https://technews.tw/2026/12/07/anthropic-ceo-supports-global-ai-moratorium-china-participation/"
-        },
-        {
-          "source": "自由時報",
-          "title": "Anthropic執行長支援全球暫停先進AI開發 前提是中國也得跟進",
-          "url": "https://ai.ltn.com.tw/article/breakingnews/5665959"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "日相高市擬降消費稅　首提外匯特會賸餘金當財源",
-      "summary": [
-        "經濟日報：日相高市擬降消費稅　首提外匯特會賸餘金當財源",
-        "自由時報：高市早苗擬降消費稅 提出外匯特會賸餘金當財源"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "日相高市擬降消費稅　首提外匯特會賸餘金當財源",
-          "url": "https://money.udn.com/money/story/5599/9925544"
-        },
-        {
-          "source": "自由時報",
-          "title": "高市早苗擬降消費稅 提出外匯特會賸餘金當財源",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665791"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "韓國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口",
       "summary": [
         "經濟日報：韓國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口",
@@ -145,7 +130,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "2028藍白合要繼續？黃國昌喊用這事決定正副手 立委選舉願景曝光",
       "summary": [
         "財訊：2028藍白合要繼續？黃國昌喊用這事決定正副手 立委選舉願景曝光",
@@ -162,6 +147,27 @@
           "source": "風傳媒",
           "title": "陳世軒參選立委？黃國昌表態力挺「但有1前提」 鬆口2028藍白合佈局 | 蔣季容 | 新聞",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01TUhlSzZTVEktRVY2ZUY3WEczNHNxcW1UU0w5bmNUWUpDY2xYbUZNUjBXRFp6X3dPTnF5UUlyS1JFbnJiaFRocVRxc2JIdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "自由開講》金廈小三通藏主權敘事 交流莫成矮化臺灣工具",
+      "summary": [
+        "自由時報：自由開講》金廈小三通藏主權敘事 交流莫成矮化臺灣工具",
+        "ETtoday：港籍AV女優繪麗奈睽違3年再回歸！新作主打「in臺灣」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "自由開講》金廈小三通藏主權敘事 交流莫成矮化臺灣工具",
+          "url": "https://talk.ltn.com.tw/article/breakingnews/5663239"
+        },
+        {
+          "source": "ETtoday",
+          "title": "港籍AV女優繪麗奈睽違3年再回歸！新作主打「in臺灣」",
+          "url": "https://www.ettoday.net/news/20261208/3284976.htm"
         }
       ]
     },
