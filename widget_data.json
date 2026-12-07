@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 10:56",
+  "updated_at": "2026-12-07 11:26",
   "taiwan": [
     {
       "rank": 1,
@@ -289,48 +289,6 @@
     },
     {
       "rank": 2,
-      "title": "對沖基金對更廣泛的人工智慧動盪進行長期選擇權押注",
-      "summary": [
-        "Bloomberg Markets：對沖基金對更廣泛的人工智慧動盪進行長期選擇權押注",
-        "Yahoo Finance：對沖基金對更廣泛的人工智慧動盪進行長期選擇權押注"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "對沖基金對更廣泛的人工智慧動盪進行長期選擇權押注",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "對沖基金對更廣泛的人工智慧動盪進行長期選擇權押注",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQXR4dFNTT3RNT25IV3hNQWVYUkpYR0dPVDRERzUycm1PY3Q2YkJFaDFXMEdLVTcwMzdWVk4xMXFEQmxtZ0Y1dlh5akpxSnNQZUIzOXhYZ05MejluVHYwbWcxRDFIb3FjMTBkeG1zVTdhTEk3Q0FlcnZxb0lPcmJrZGxNanFUSUR5SXBUSzZwby10YlViUi1KbERkOA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "蘋果討論 AI Agent 應用商店，探索仿皮革 TechWoven 替代品",
-      "summary": [
-        "Bloomberg Tech：蘋果討論 AI Agent 應用商店，探索仿皮革 TechWoven 替代品",
-        "The Verge：蘋果可以為人工智慧代理建立一個應用商店"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "蘋果討論 AI Agent 應用商店，探索仿皮革 TechWoven 替代品",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
-        },
-        {
-          "source": "The Verge",
-          "title": "蘋果可以為人工智慧代理建立一個應用商店",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "民主黨參議院領袖舒默不會在 2028 年尋求連任",
       "summary": [
         "BBC World：民主黨參議院領袖舒默不會在 2028 年尋求連任",
@@ -351,7 +309,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "布蘭奇表示，司法部沒有證據顯示 Nvidia 或黃仁勳違法",
       "summary": [
         "Washington Post：布蘭奇表示，司法部沒有證據顯示 Nvidia 或黃仁勳違法",
@@ -372,7 +330,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "甘比亞總統在激烈的選舉中贏得第三個任期",
       "summary": [
         "BBC World：甘比亞總統在激烈的選舉中贏得第三個任期",
@@ -393,7 +351,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "哥倫比亞廣播公司稱，司法部對愛麗絲·黃進行刑事調查",
       "summary": [
         "Bloomberg Tech：哥倫比亞廣播公司稱，司法部對愛麗絲·黃進行刑事調查",
@@ -414,7 +372,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "LG能源因網路攻擊而停止全球生產；股價下跌",
       "summary": [
         "Bloomberg Tech：LG能源因網路攻擊而停止全球生產；股價下跌",
@@ -435,32 +393,62 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "美國選手凱特道格​​拉斯在短池錦標賽上第三次打破 50 公尺自由式世界紀錄",
+      "rank": 7,
+      "title": "福岡腳踏車停車場持刀傷人案因涉嫌搶劫殺人罪再次被捕",
       "summary": [
-        "The Guardian：美國選手凱特道格​​拉斯在短池錦標賽上第三次打破 50 公尺自由式世界紀錄"
+        "NHK新聞：福岡腳踏車停車場持刀傷人案因涉嫌搶劫殺人罪再次被捕"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "美國選手凱特道格​​拉斯在短池錦標賽上第三次打破 50 公尺自由式世界紀錄",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMFdNRzh4Q09TWjJrc2hlTmFlcTc5T0d1X0JXenRCUHN1VXRnUkFVTGwyWld6b0NpVi15aWxMREdXVVp5cERUclZmNWFadVhySUZzVTE5Wl8xSlJZa0V2c24zUjJYaGI5d0k2WDVzTFNyRkRqWnFkY25OdjNGM3YyTjlTTWQ2M0VFS3BCTGlvSnhhWnplVFRHZ3FGNzJHWU9ocnNaV083YmhNNlZTeEszSUxFWjFfTjdTZmJocHVubl9qMGJMQ0tVYVdnR1gxYk93V2N1TU5BTmd2Y28?oc=5"
+          "source": "NHK新聞",
+          "title": "福岡腳踏車停車場持刀傷人案因涉嫌搶劫殺人罪再次被捕",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261207de87406"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "華裔廚師在紐約地鐵被毆打致死：目前我們所知的- 紐約時報中文網",
+      "summary": [
+        "紐約時報中文：華裔廚師在紐約地鐵被毆打致死：目前我們所知的- 紐約時報中文網"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "紐約時報中文",
+          "title": "華裔廚師在紐約地鐵被毆打致死：目前我們所知的- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM3VVcEhMUHFDLWFieWdCTjcxaHg4cWVoLWlwM1RBUUZ6NHUwMlcyUHBudk1YbUljd3dZTDVweXV3bmhrdkxzbm1ZZFVXdlRXNC1kTUFoWjZwLVFCX2ZIakRDYmxCbjlCMlR6QWlCalZvaEswSUZjRHh6Q0h4OHU2OFZHUzJhZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "德外長時隔一年再訪華：老問題 新挑戰？",
+      "summary": [
+        "德國之聲：德外長時隔一年再訪華：老問題 新挑戰？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "德國之聲",
+          "title": "德外長時隔一年再訪華：老問題 新挑戰？",
+          "url": "https://www.dw.com/zh/德外长时隔一年再访华：老问题-新挑战？/a-80152778?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "這是管理洛杉磯的強大機構——而黑人的代表性已降至 1963 年以來的最低水平 |洛杉磯",
+      "title": "斯里蘭卡警方獲中方協助打擊電詐逮捕120名外國人",
       "summary": [
-        "The Guardian：這是管理洛杉磯的強大機構——而黑人的代表性已降至 1963 年以來的最低水平 |洛杉磯"
+        "法廣RFI：斯里蘭卡警方獲中方協助打擊電詐逮捕120名外國人"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "這是管理洛杉磯的強大機構——而黑人的代表性已降至 1963 年以來的最低水平 |洛杉磯",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUnBNR0FyaHpiVFZfaXl2QUdiaXNVbEpvc3c1cWE0UXRrQTZmQ1Y3OFVOTW5FNmNuTHNFTWdKbmZQaVcxUE5DNzg1OTIxNXZDV3RWN0k2ZGlRN05SQ2RmNWtPTlBsSnlTaHZnd3owcHNaU3F2a1pMcmlERFpBNVJ1NWtwSXQyZDFCdHFEWnlxNmxoMnhBREpJUg?oc=5"
+          "source": "法廣RFI",
+          "title": "斯里蘭卡警方獲中方協助打擊電詐逮捕120名外國人",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261206-%E6%96%AF%E9%87%8C%E8%98%AD%E5%8D%A1%E8%AD%A6%E6%96%B9%E7%8D%B2%E4%B8%AD%E6%96%B9%E5%8D%94%E5%8A%A9%E6%89%93%E6%93%8A%E9%9B%BB%E8%A9%90%E9%80%AE%E6%8D%95120%E5%90%8D%E5%A4%96%E5%9C%8B%E4%BA%BA"
         }
       ]
     }
