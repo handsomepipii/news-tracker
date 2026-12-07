@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 20:56",
+  "updated_at": "2026-12-07 21:26",
   "taiwan": [
     {
       "rank": 1,
@@ -78,27 +78,6 @@
     },
     {
       "rank": 4,
-      "title": "OpenAI、Anthropic發現加密技術弱點 專家推測指向橢圓曲線密碼學",
-      "summary": [
-        "自由時報：OpenAI、Anthropic發現加密技術弱點 專家推測指向橢圓曲線密碼學",
-        "科技新報：研究人員發現密碼學弱點，Anthropic 與 OpenAI 加速轉向後量子加密"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "OpenAI、Anthropic發現加密技術弱點 專家推測指向橢圓曲線密碼學",
-          "url": "https://news.ltn.com.tw/news/aichannel/breakingnews/5665088"
-        },
-        {
-          "source": "科技新報",
-          "title": "研究人員發現密碼學弱點，Anthropic 與 OpenAI 加速轉向後量子加密",
-          "url": "https://infosecu.technews.tw/2026/12/07/anthropic-and-openai-issue-joint-statement-on-recent-cryptographic-advances/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "AI伺服器走私風波延燒！路透 : 臺美正聯手追查「非法轉運」至中國",
       "summary": [
         "自由時報：AI伺服器走私風波延燒！路透 : 臺美正聯手追查「非法轉運」至中國",
@@ -119,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "不排除約談黃仁勳　美司法部長：全交給檢察官決定",
       "summary": [
         "ETtoday：不排除約談黃仁勳　美司法部長：全交給檢察官決定",
@@ -140,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "諾貝爾醫學獎得主談 AI：能為科學開啟新起點、解鎖重大發現",
       "summary": [
         "科技新報：諾貝爾醫學獎得主談 AI：能為科學開啟新起點、解鎖重大發現",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "高通收購臺灣新創見臻科技，深化眼動追蹤、XR 技術佈局",
       "summary": [
         "科技新報：高通收購臺灣新創見臻科技，深化眼動追蹤、XR 技術佈局",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "臺股零股交易新制今上路！9點開盤、8點半可下單5大重點一次看- 日報",
       "summary": [
         "工商時報：臺股零股交易新制今上路！9點開盤、8點半可下單5大重點一次看- 日報",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "比爾蓋茲呼籲新國會將AI列為最高優先事項，提出7項政策建議",
       "summary": [
         "iThome：比爾蓋茲呼籲新國會將AI列為最高優先事項，提出7項政策建議",
@@ -220,6 +199,27 @@
           "source": "科技新報",
           "title": "比爾蓋茲發公開信提 7 大建議，籲美新國會 100 天內立法管 AI",
           "url": "https://technews.tw/2026/12/07/bill-gates-urges-congress-to-make-ai-its-chief-priority/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中國銷售欲振乏力  Nike 再遭穆迪降評至「A3」",
+      "summary": [
+        "科技新報：中國銷售欲振乏力  Nike 再遭穆迪降評至「A3」",
+        "MoneyDJ理財網：中國銷售欲振乏力 Nike再遭穆迪降評至「A3」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "中國銷售欲振乏力  Nike 再遭穆迪降評至「A3」",
+          "url": "https://finance.technews.tw/2026/12/07/moodys-downgrades-nike-again-to-a3/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "中國銷售欲振乏力 Nike再遭穆迪降評至「A3」",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaVY2bXc4b240Y0lWTDhpR3BDcHozYXc4ZUM2VS1QelUwd3NJRnVGbGpLdjZfQVdKNDRLWmZUbkVoVldMQzlITlUzY2c5dTdXZGxfeHAzU2dxVjd5MktXb2NGMFc2NC0xOXRseWNlLVRDTFd3T1EtdnZrd1F1UXd3SFd6Mk9GMndFVHVmQ2l6bmpRUQ?oc=5"
         }
       ]
     }
