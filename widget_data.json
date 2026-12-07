@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 05:27",
+  "updated_at": "2026-12-08 05:56",
   "taiwan": [
     {
       "rank": 1,
@@ -83,27 +83,6 @@
     },
     {
       "rank": 4,
-      "title": "融程電前11月營收創新高 明年營運續拚高成長",
-      "summary": [
-        "自由時報：融程電前11月營收創新高 明年營運續拚高成長",
-        "MoneyDJ理財網：融程電11月營收轉雙增；明年迎新一輪成長商機- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "融程電前11月營收創新高 明年營運續拚高成長",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5665713"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "融程電11月營收轉雙增；明年迎新一輪成長商機- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0dtN1UweE5hRXI4OUFoSDRRUElxeDVUX3E2c0ZaVS0zbTFWelZvSTVldUZsNmx0dEl2UG1RaUhNQkJFa0NyM2t2QkJCRWpueEY0U2stY2JNYVdhcVJCN3hmWjJDTEJHbEJLdl92OFNHTUZ3eC1xNDFPMW9sZnBZVWtRT0Y3Qi1VMi1qaHo2Q0UxQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "中國若參與，Anthropic 執行長支援全球暫停 AI 發展",
       "summary": [
         "科技新報：中國若參與，Anthropic 執行長支援全球暫停 AI 發展",
@@ -124,7 +103,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "日相高市擬降消費稅　首提外匯特會賸餘金當財源",
       "summary": [
         "經濟日報：日相高市擬降消費稅　首提外匯特會賸餘金當財源",
@@ -145,7 +124,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "韓國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口",
       "summary": [
         "經濟日報：韓國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口",
@@ -166,7 +145,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "2028藍白合要繼續？黃國昌喊用這事決定正副手 立委選舉願景曝光",
       "summary": [
         "財訊：2028藍白合要繼續？黃國昌喊用這事決定正副手 立委選舉願景曝光",
@@ -187,7 +166,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "又偷臭？阿扁疑沈伯洋「脆粉絲破百萬、瀏覽破億」：為什麼還贏不了？",
       "summary": [
         "中時新聞：又偷臭？阿扁疑沈伯洋「脆粉絲破百萬、瀏覽破億」：為什麼還贏不了？",
@@ -208,7 +187,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "以色列新總理熱門人選艾森科特所屬政黨：他不排斥攻擊伊朗",
       "summary": [
         "經濟日報：以色列新總理熱門人選艾森科特所屬政黨：他不排斥攻擊伊朗",
@@ -225,6 +204,27 @@
           "source": "自由時報",
           "title": "以色列新總理熱門人選艾森科特所屬政黨：他不排斥攻擊伊朗",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5665877"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "奈及利亞42天無新增病例　宣佈伊波拉疫情結束",
+      "summary": [
+        "經濟日報：奈及利亞42天無新增病例　宣佈伊波拉疫情結束",
+        "自由時報：奈及利亞42天無新增病例 宣佈伊波拉疫情結束"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "奈及利亞42天無新增病例　宣佈伊波拉疫情結束",
+          "url": "https://money.udn.com/money/story/5599/9925763"
+        },
+        {
+          "source": "自由時報",
+          "title": "奈及利亞42天無新增病例 宣佈伊波拉疫情結束",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665887"
         }
       ]
     }
@@ -269,6 +269,43 @@
     },
     {
       "rank": 2,
+      "title": "特斯拉和 SpaceX 放棄大型合併",
+      "summary": [
+        "The Verge：特斯拉和 SpaceX 放棄大型合併",
+        "Ars Technica：SpaceX 和特斯拉放棄合併，無法就特斯拉價值達成一致",
+        "Yahoo Finance：特斯拉與 SpaceX 合併失敗的贏家與輸家"
+      ],
+      "media_count": 5,
+      "links": [
+        {
+          "source": "The Verge",
+          "title": "特斯拉和 SpaceX 放棄大型合併",
+          "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger"
+        },
+        {
+          "source": "Ars Technica",
+          "title": "SpaceX 和特斯拉放棄合併，無法就特斯拉價值達成一致",
+          "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "特斯拉與 SpaceX 合併失敗的贏家與輸家",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmo2ZXhnSFpMb2dsMjJfTlZmVUwtaE03WXQ1bkUzamNzekNpX19QYmFLb0w5bU1vNTYyd1VjRkhYckUzQjFmVThIOHRrVUlVVGFld1BFbDBnYTg1TFRpTXpfTTlPdkZZY21zdlFsR01COHd4VFlJbjZHOWdjNHlXSXlpLXVQc0hVenJHaktoSlZjNWtzWVU1c0UzTzRFQlc0dnFLVDJHaF9hU3AwdEZYRnpR?oc=5"
+        },
+        {
+          "source": "Investing.com",
+          "title": "馬斯克的 SpaceX 合併計畫失敗，特斯拉股價暴跌",
+          "url": "https://www.investing.com/news/stock-market-news/tesla-tumbles-as-musks-spacex-merger-plan-falls-apart-5070662"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "特斯拉與 SpaceX 合併失敗讓投資人處於十字路口",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-spacex-partnerships-survive-merger-collapse-video"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "副總理張國清接替落馬的陳吉寧，兼任上海市委書記",
       "summary": [
         "法廣RFI：副總理張國清接替落馬的陳吉寧，兼任上海市委書記",
@@ -300,7 +337,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "《紐約時報》斥資 3.3 億美元收購 Letterboxd",
       "summary": [
         "The Verge：《紐約時報》斥資 3.3 億美元收購 Letterboxd",
@@ -328,33 +365,6 @@
           "source": "Washington Post",
           "title": "《紐約時報》將以 3.3 億美元收購電影網站 Letterboxd",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWERVNHV1UzJpU2xzWmJXU2dKRy1SWFhNNEVTc1BSQkt3Z0w1U05RX1o2RDVxRUtxLTFNYUN5Z0FDOFYtX1BZZXpOTUstN29oYWFuU3BBdTVBUGZYTE9VNkZBUTFaUUlzenRKaXMtY3VTQXdscjRsQ1RCb0xDMTRKNWo1R3JEOUV3VXQ3UW5WSmRWc3p5UFJhSEYwa25Ya3hFSG42Sm81UmZvdG1oQV9jSg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "特斯拉與 SpaceX 合併失敗的贏家與輸家",
-      "summary": [
-        "Yahoo Finance：特斯拉與 SpaceX 合併失敗的贏家與輸家",
-        "Investing.com：馬斯克的 SpaceX 合併計畫失敗，特斯拉股價暴跌",
-        "Bloomberg Tech：特斯拉與 SpaceX 合併失敗讓投資人處於十字路口"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "特斯拉與 SpaceX 合併失敗的贏家與輸家",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmo2ZXhnSFpMb2dsMjJfTlZmVUwtaE03WXQ1bkUzamNzekNpX19QYmFLb0w5bU1vNTYyd1VjRkhYckUzQjFmVThIOHRrVUlVVGFld1BFbDBnYTg1TFRpTXpfTTlPdkZZY21zdlFsR01COHd4VFlJbjZHOWdjNHlXSXlpLXVQc0hVenJHaktoSlZjNWtzWVU1c0UzTzRFQlc0dnFLVDJHaF9hU3AwdEZYRnpR?oc=5"
-        },
-        {
-          "source": "Investing.com",
-          "title": "馬斯克的 SpaceX 合併計畫失敗，特斯拉股價暴跌",
-          "url": "https://www.investing.com/news/stock-market-news/tesla-tumbles-as-musks-spacex-merger-plan-falls-apart-5070662"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "特斯拉與 SpaceX 合併失敗讓投資人處於十字路口",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-spacex-partnerships-survive-merger-collapse-video"
         }
       ]
     },
