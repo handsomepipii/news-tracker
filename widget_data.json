@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 14:26",
+  "updated_at": "2026-12-07 14:56",
   "taiwan": [
     {
       "rank": 1,
@@ -299,27 +299,6 @@
     },
     {
       "rank": 3,
-      "title": "布蘭奇表示，司法部沒有證據顯示 Nvidia 或黃仁勳違法",
-      "summary": [
-        "Washington Post：布蘭奇表示，司法部沒有證據顯示 Nvidia 或黃仁勳違法",
-        "Bloomberg Tech：美國司法部表示沒有證據表明黃仁勳和 Nvidia 犯有犯罪行為"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "布蘭奇表示，司法部沒有證據顯示 Nvidia 或黃仁勳違法",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa25NaFd2TDlFdGk4akpBbjRfRDFXeTIzZGwxT0lhQnA0VVFRb004OVA2TElocklVVUlWNy1vQlNTcXRlRERvZ29tckd3alhUdWMzajdURkhaLTFVeVYxeFBjTW01aWxQY09xbmYtbm5sT1Z2UUdDbVlhY3RlTTM2dmljTWl3M1NtUmZUaFg1ejJPOEtlVVRrS29pVm5yaktSMEVmalEycDEwaVYzdHk3WHpjVW1Tc3Q1ZW0zZS0zNA?oc=5"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "美國司法部表示沒有證據表明黃仁勳和 Nvidia 犯有犯罪行為",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-07/doj-says-no-evidence-huang-nvidia-committed-crime-video"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "甘比亞總統在激烈的選舉中贏得第三個任期",
       "summary": [
         "BBC World：甘比亞總統在激烈的選舉中贏得第三個任期",
@@ -340,7 +319,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "胡塞武裝無人機攻擊利雅德中央商務區的法沙利亞大廈",
       "summary": [
         "Financial Times：胡塞武裝無人機攻擊利雅德中央商務區的法沙利亞大廈",
@@ -361,7 +340,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "艾森科特稱他已成功組成以色列政府推翻內塔尼亞胡",
       "summary": [
         "Financial Times：艾森科特稱他已成功組成以色列政府推翻內塔尼亞胡",
@@ -382,7 +361,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "美軍F-16在伊朗附近被擊落 涉及友軍誤傷事件",
       "summary": [
         "Financial Times：美軍F-16在伊朗附近被擊落 涉及友軍誤傷事件",
@@ -403,7 +382,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
       "summary": [
         "Bloomberg Markets：亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
@@ -424,7 +403,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "艾森科特表示他已準備好組成以色列政府",
       "summary": [
         "BBC World：艾森科特表示他已準備好組成以色列政府",
@@ -445,7 +424,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "官員們利用 3 億美元的 TikTok 和解協議來支付川普的拱門費用",
       "summary": [
         "Washington Post：官員們利用 3 億美元的 TikTok 和解協議來支付川普的拱門費用",
@@ -462,6 +441,27 @@
           "source": "CNBC",
           "title": "根據《紐約時報》報道，TikTok 的 3 億美元和解金據稱用於川普華盛頓特區的改造",
           "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "隨著醜聞加深，英偉達黃仁勳將面臨更多問題",
+      "summary": [
+        "Bloomberg Tech：隨著醜聞加深，英偉達黃仁勳將面臨更多問題",
+        "Bloomberg Markets：隨著英偉達醜聞加深，黃仁勳將面臨更多問題"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "隨著醜聞加深，英偉達黃仁勳將面臨更多問題",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "隨著英偉達醜聞加深，黃仁勳將面臨更多問題",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/the-asia-trade-12-7-2026-video"
         }
       ]
     }
