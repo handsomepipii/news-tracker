@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 15:25",
+  "updated_at": "2026-12-07 15:55",
   "taiwan": [
     {
       "rank": 1,
@@ -299,22 +299,28 @@
     },
     {
       "rank": 3,
-      "title": "胡塞武裝無人機攻擊利雅德中央商務區的法沙利亞大廈",
+      "title": "華爾街開始23小時交易",
       "summary": [
-        "Financial Times：胡塞武裝無人機攻擊利雅德中央商務區的法沙利亞大廈",
-        "法廣RFI：利雅得市中心地標摩天樓遭無人機襲擊"
+        "Financial Times：華爾街開始23小時交易",
+        "Yahoo Finance：美股開啟23小時交易 華爾街新時代",
+        "Bloomberg Tech：華爾街23小時交易日開始，科技股佔主導地位"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
           "source": "Financial Times",
-          "title": "胡塞武裝無人機攻擊利雅德中央商務區的法沙利亞大廈",
-          "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1"
+          "title": "華爾街開始23小時交易",
+          "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1"
         },
         {
-          "source": "法廣RFI",
-          "title": "利雅得市中心地標摩天樓遭無人機襲擊",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261206-%E5%88%A9%E9%9B%85%E5%BE%97%E5%B8%82%E4%B8%AD%E5%BF%83%E5%9C%B0%E6%A8%99%E6%91%A9%E5%A4%A9%E6%A8%93%E9%81%AD%E7%84%A1%E4%BA%BA%E6%A9%9F%E8%A5%B2%E6%93%8A"
+          "source": "Yahoo Finance",
+          "title": "美股開啟23小時交易 華爾街新時代",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVI2TGU1Nzk1dS1jejFWMDYyamNJYmt1eEZibUpwa3FvR1ZuajZJdlJSSHl0aGRaRDNJUkpEZjA0V2pOclNkQlhJVHFYVkdDV204OHhHcWpVanJSNWNZNDBLRWlyU24wenlGSDg1bGQxbnNLd25yd25pNXZHckFfYUtwWENEaTR1dmRsV0dQb2JlQQ?oc=5"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "華爾街23小時交易日開始，科技股佔主導地位",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-s-23-hour-day-begins-tech-stocks-dominate-video"
         }
       ]
     },
