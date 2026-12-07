@@ -1,21 +1,16 @@
 {
-  "updated_at": "2026-12-07 11:59",
+  "updated_at": "2026-12-07 12:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "快訊／桃園男「行刑式槍殺」福海宮主委　深夜羈押禁見",
+      "title": "楊岡儒觀點：檢方作秀之省思─ 邢泰釗與國王的新衣",
       "summary": [
-        "ETtoday：快訊／桃園男「行刑式槍殺」福海宮主委　深夜羈押禁見",
         "風傳媒：楊岡儒觀點：檢方作秀之省思─ 邢泰釗與國王的新衣",
-        "工商時報：亞馬遜晶片紅火世芯、臺積旺- 日報"
+        "工商時報：亞馬遜晶片紅火世芯、臺積旺- 日報",
+        "ETtoday：大谷翔平有望登大巨蛋？日韓媒關注臺日交流賽　蔡其昌發言引熱議"
       ],
       "media_count": 3,
       "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／桃園男「行刑式槍殺」福海宮主委　深夜羈押禁見",
-          "url": "https://www.ettoday.net/news/20261206/3284367.htm"
-        },
         {
           "source": "風傳媒",
           "title": "楊岡儒觀點：檢方作秀之省思─ 邢泰釗與國王的新衣",
@@ -25,6 +20,11 @@
           "source": "工商時報",
           "title": "亞馬遜晶片紅火世芯、臺積旺- 日報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04ZmE2QTVEc19JQm16VlhQT3RPUnlIbGpZTEtpSzlIUTB3bXBmMC1pNk5HMC1adkFhdktNZ3RmYTFlN2NON2daQTZuSEZDNUtJbE1reXpLRDVYc1hiZ2VN?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "大谷翔平有望登大巨蛋？日韓媒關注臺日交流賽　蔡其昌發言引熱議",
+          "url": "https://sports.ettoday.net/news/3284487"
         }
       ]
     },
@@ -207,27 +207,6 @@
     },
     {
       "rank": 9,
-      "title": "臺中唱票畫錯人、13投開票所同票數 江啟臣、何欣純發聲了",
-      "summary": [
-        "中時新聞：臺中唱票畫錯人、13投開票所同票數 江啟臣、何欣純發聲了",
-        "TVBS新聞：何欣純、江啟臣「13投開票所票數全相同」 臺中選委會回應了"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "臺中唱票畫錯人、13投開票所同票數 江啟臣、何欣純發聲了",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93R2pQSDRsa3A0Q2g2Nlp4Y1p0ZlhtWlhiLVBiVl9vMEVvT0N3RUY1S2FuY0puSXdJMUFMMWVzR2lWYVcyMlFNV3J2ZzhjemZpc21icTV2cC1zdzJWSWYxNk9BeWhiUnRoSDBTT2hn?oc=5"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "何欣純、江啟臣「13投開票所票數全相同」 臺中選委會回應了",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96bEx3Zk45cGZtNDlWTUp1V21GOVY2UDRfOXhYZWtSSFJhMDV4TzZrbHpTajUzeUtEazFBNFdzSUZGdjNvS1VPX09wQjlmcmZqSno4?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓-新聞內容-基金",
       "summary": [
         "MoneyDJ理財網：AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓-新聞內容-基金",
@@ -244,6 +223,27 @@
           "source": "科技新報",
           "title": "AI 旺、全球晶片裝置銷售額破紀錄；臺灣續超韓國",
           "url": "https://technews.tw/2026/12/07/seaj-reports-third-quarter-2026-worldwide-semiconductor-equipment-figures/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美司法部：目前無證據顯示輝達、黃仁勳犯罪",
+      "summary": [
+        "鉅亨網：美司法部：目前無證據顯示輝達、黃仁勳犯罪",
+        "ETtoday：美國司法部長替黃仁勳背書！受訪強調：目前無證據顯示他犯罪"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "鉅亨網",
+          "title": "美司法部：目前無證據顯示輝達、黃仁勳犯罪",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIR1ZIcXF3YkhVb3BRUkNnYkd2MjVYODNuMnd3RUpPYmI4Tm93TjNWX2c2QTJLR0M0bTB6Wnk2MzhiS3NVRElZaHpaUzl2a2s?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美國司法部長替黃仁勳背書！受訪強調：目前無證據顯示他犯罪",
+          "url": "https://finance.ettoday.net/news/3284447"
         }
       ]
     }
@@ -389,6 +389,48 @@
     },
     {
       "rank": 7,
+      "title": "艾森科特稱他已成功組成以色列政府推翻內塔尼亞胡",
+      "summary": [
+        "Financial Times：艾森科特稱他已成功組成以色列政府推翻內塔尼亞胡",
+        "Washington Post：以色列艾森科特表示，他有權推翻內塔尼亞胡並組成政府"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "艾森科特稱他已成功組成以色列政府推翻內塔尼亞胡",
+          "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6"
+        },
+        {
+          "source": "Washington Post",
+          "title": "以色列艾森科特表示，他有權推翻內塔尼亞胡並組成政府",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd1JNeHl2QnJQcS1qTjZhdHFsUWo0SkR3ZmM3QkhvUWNSSk1KTVFmQlFGQUc2UEJHaVRJWTgxdW5BcmlRMkd5Q2tnZnBXTzlnZUs0SXpwandYOEd0UGN6VmpzVDlQZXdaazhoVGNycHFxallYTlR2M1Z6Wm9BMGxlNFgwQXQySlViOEpXVWdwYVNvZERsanc5eTVveURycXE4YWd3RTFkTjBnMFgzRHV3cXhWYlFZbEZ2NnpiS0hR?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "美軍F-16在伊朗附近被擊落 涉及友軍誤傷事件",
+      "summary": [
+        "Financial Times：美軍F-16在伊朗附近被擊落 涉及友軍誤傷事件",
+        "Washington Post：軍方稱，在伊朗附近墜落的F-16是美國飛機錯誤瞄準的目標"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "美軍F-16在伊朗附近被擊落 涉及友軍誤傷事件",
+          "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Washington Post",
+          "title": "軍方稱，在伊朗附近墜落的F-16是美國飛機錯誤瞄準的目標",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSU9INVo2VUt1V0VELUcwdXlYakpCRU5OZ09VbmdwU21ZdjVVVnd5LVJaNkpra2hfXzlmVUlrTkJyNFpGcFRxd1o2TE5PcGJZMzd5MDZvMmVVT3d0OGhOTlZ1UGx1SnpwSzZhNlRfQ1JmSlJRQWJ2T0FMZTFLOHlqd3I0VDQ3NkxmOEhfbGcxNUpqbTZUTzJrMktSal9KWjlQcGdUQmlMUHpiS21KbUUyYk15UVpfUEpKQjFuVGhWUGYzSTBFa2pkY2lvT091S2NSV284aXpiSll1YTA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
       "summary": [
         "Bloomberg Markets：亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
@@ -409,7 +451,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "LG能源因網路攻擊而停止全球生產；股價下跌",
       "summary": [
         "Bloomberg Tech：LG能源因網路攻擊而停止全球生產；股價下跌",
@@ -426,48 +468,6 @@
           "source": "Investing.com",
           "title": "網路攻擊導致全球生產中斷後 LG 能源解決方案股價跌至兩週低點",
           "url": "https://www.investing.com/news/stock-market-news/lg-energy-solution-shares-hit-2week-low-after-cyberattack-halts-global-production-5069849"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
-      "summary": [
-        "Nikkei Asia：電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
-        "Bloomberg Tech：網路攻擊後 LG 暫停全球電池生產"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjVNUVZlcjJ6ZUR1WnVMTUhSelFWNFdTTHZ5aXBRei04TDhsa2hkNEp5ZnJCQmNkSFBNUGt0bHA4WVp5V19aeVN5RGJ6bU05cFVMSXpoNGE1UUlpZ29CTjdacHpoMTdiRmQ2MXVnXzlHX3F1N2VGeVo2ZUswY085THVXOTNVRWk4VVRNaGZZdlU0TnJuanZxYTJfZmJidi1Gai0tUzVYX1QxRnZnMDdCWEVnd0RCUnh6TTN6Y2tMa2o?oc=5"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "網路攻擊後 LG 暫停全球電池生產",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-07/lg-suspends-global-battery-output-after-cyberattack-video"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "馬航MH370搜尋重啟，家屬表示「仍抱希望」",
-      "summary": [
-        "BBC中文：馬航MH370搜尋重啟，家屬表示「仍抱希望」",
-        "BBC World：失蹤的 MH370 客機搜尋工作已恢復，家屬表示，他們“仍然充滿希望”"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "馬航MH370搜尋重啟，家屬表示「仍抱希望」",
-          "url": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "title": "失蹤的 MH370 客機搜尋工作已恢復，家屬表示，他們“仍然充滿希望”",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
