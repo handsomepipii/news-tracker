@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 23:27",
+  "updated_at": "2026-12-07 23:57",
   "taiwan": [
     {
       "rank": 1,
@@ -62,90 +62,33 @@
     },
     {
       "rank": 3,
-      "title": "快訊／高雄女警騎車被抓酒駕！恐遭記2大過免職超懊悔",
+      "title": "中國若參與　Anthropic執行長支援全球暫停AI發展",
       "summary": [
-        "ETtoday：快訊／高雄女警騎車被抓酒駕！恐遭記2大過免職超懊悔",
-        "自由時報：高雄首發花季登場  大寮捷運站出口繽紛花海滿開迎賓"
+        "經濟日報：中國若參與　Anthropic執行長支援全球暫停AI發展",
+        "科技新報：中國若參與，Anthropic 執行長支援全球暫停 AI 發展",
+        "自由時報：Anthropic執行長支援全球暫停先進AI開發 前提是中國也得跟進"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "快訊／高雄女警騎車被抓酒駕！恐遭記2大過免職超懊悔",
-          "url": "https://www.ettoday.net/news/20261207/3284623.htm"
+          "source": "經濟日報",
+          "title": "中國若參與　Anthropic執行長支援全球暫停AI發展",
+          "url": "https://money.udn.com/money/story/5599/9925308"
+        },
+        {
+          "source": "科技新報",
+          "title": "中國若參與，Anthropic 執行長支援全球暫停 AI 發展",
+          "url": "https://technews.tw/2026/12/07/anthropic-ceo-supports-global-ai-moratorium-china-participation/"
         },
         {
           "source": "自由時報",
-          "title": "高雄首發花季登場  大寮捷運站出口繽紛花海滿開迎賓",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5665438"
+          "title": "Anthropic執行長支援全球暫停先進AI開發 前提是中國也得跟進",
+          "url": "https://ai.ltn.com.tw/article/breakingnews/5665959"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "通膨降溫、AI 股回穩  資金迴流按讚全球股票基金",
-      "summary": [
-        "科技新報：通膨降溫、AI 股回穩  資金迴流按讚全球股票基金",
-        "MoneyDJ理財網：通膨降溫、AI股回穩資金迴流按讚全球股票基金- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "通膨降溫、AI 股回穩  資金迴流按讚全球股票基金",
-          "url": "https://finance.technews.tw/2026/12/07/funds-flow-back-into-global-equity-funds/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "通膨降溫、AI股回穩資金迴流按讚全球股票基金- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSUdfbUZzbnVGZE85dzFvVS1UVmpUNy1ROGlzZnBsbWhpeEZQX3VzTFJKMzJBTUZnRnlMR3ZKSkpKVThQTk5ZTnNRbUU2a1FjZUJYQzBCTDdGX2lxQjdWWC11VUE2RzBmcFp2XzhzaTBJZXRoMWc2WF9HMVlaeE9qYVpMZUVNOXlrRkRKYUtYYWdmUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "AI 自我改進衝支出？馬斯克：高速互連 GPU 租價飆",
-      "summary": [
-        "科技新報：AI 自我改進衝支出？馬斯克：高速互連 GPU 租價飆",
-        "MoneyDJ理財網：AI自我改進衝支出？馬斯克：高速互連GPU租價飆- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "AI 自我改進衝支出？馬斯克：高速互連 GPU 租價飆",
-          "url": "https://technews.tw/2026/12/07/ai-self-improvement-spending-musk-gpu-rental-prices-spike/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "AI自我改進衝支出？馬斯克：高速互連GPU租價飆- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZGtsOUI3M1BDN05SaDJkQm1pZXQtdzdJNjhVQVZPSjZJQ2NyVzh6cWZjd2VyS1Q5UmFfcFFOeFd0WXRCSWNCeEZRZFFNTWNMNUg5SVlNZXJuNGFRVWlkU0MyWDVETVBiS2lnSC13N0RibEdLcGZaUk4wc0lfQ0xla0NfZWpBRHpzUHRjaUZCUFFFUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "AI密碼學研究牽動國安　阿特曼稱美政府有意介入監管",
-      "summary": [
-        "經濟日報：AI密碼學研究牽動國安　阿特曼稱美政府有意介入監管",
-        "科技新報：AI 密碼學研究牽動國安，奧特曼稱美政府有意介入監管"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "AI密碼學研究牽動國安　阿特曼稱美政府有意介入監管",
-          "url": "https://money.udn.com/money/story/5599/9924598"
-        },
-        {
-          "source": "科技新報",
-          "title": "AI 密碼學研究牽動國安，奧特曼稱美政府有意介入監管",
-          "url": "https://infosecu.technews.tw/2026/12/07/ai-cryptography-research-national-security-altman-us-regulation/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "實質殖利率逼 3%  美銀：防 AI 泡沫破裂  看好軟著陸",
       "summary": [
         "科技新報：實質殖利率逼 3%  美銀：防 AI 泡沫破裂  看好軟著陸",
@@ -166,7 +109,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "位元組 Seed 不採蒸餾  擴大預訓練規模提升模型能力",
       "summary": [
         "科技新報：位元組 Seed 不採蒸餾  擴大預訓練規模提升模型能力",
@@ -187,7 +130,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "韓國LG能源解決方案遭網攻　全球生產停擺股價重挫",
       "summary": [
         "經濟日報：韓國LG能源解決方案遭網攻　全球生產停擺股價重挫",
@@ -208,7 +151,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "張忠謀愛店孫生媽也凍未條！大啖霸王餐被訴 庭上囂張嗆聲後認罪",
       "summary": [
         "自由時報：張忠謀愛店孫生媽也凍未條！大啖霸王餐被訴 庭上囂張嗆聲後認罪",
@@ -225,6 +168,69 @@
           "source": "ETtoday",
           "title": "孫生媽涉吃霸王餐　店家出庭無奈：第三次了...她罵：胡說八道",
           "url": "https://www.ettoday.net/news/20261207/3284710.htm"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "軍公教要調薪了！明年1/1起「通案增4%」 愈基層調越高",
+      "summary": [
+        "TVBS新聞：軍公教要調薪了！明年1/1起「通案增4%」 愈基層調越高",
+        "中時新聞：軍公教調薪來了！明年元旦起「通案增4％」 最高調幅破11％"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TVBS新聞",
+          "title": "軍公教要調薪了！明年1/1起「通案增4%」 愈基層調越高",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tVURPbTVaLXJrOUJhckdPVXNXTVhZVVJZMm5sUlFMdFprZThRVG95aEhidk1kZG9yZHRrS3phVEk3bXd3YThiVDE0MEU1Zw?oc=5"
+        },
+        {
+          "source": "中時新聞",
+          "title": "軍公教調薪來了！明年元旦起「通案增4％」 最高調幅破11％",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3eXNHTHJaY3pESmNhT0xaUmhnX2t3azFTX1ppZW1TY1pMOGFpa3I3a0FmaDFyNG1ndDVYQV9yRktRTFZWYmhZZEVnblVoVlRZbEttUUpiY3RsWE5WQzVEcUkxSkhqZTBCUlk4c0Jn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "駭客攻擊忙善後　日軟體商WHI取消首次公開募股",
+      "summary": [
+        "經濟日報：駭客攻擊忙善後　日軟體商WHI取消首次公開募股",
+        "科技新報：駭客攻擊忙善後，日軟體商 WHI 取消首次公開募股"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "駭客攻擊忙善後　日軟體商WHI取消首次公開募股",
+          "url": "https://money.udn.com/money/story/5599/9925043"
+        },
+        {
+          "source": "科技新報",
+          "title": "駭客攻擊忙善後，日軟體商 WHI 取消首次公開募股",
+          "url": "https://infosecu.technews.tw/2026/12/07/bain-backed-software-firm-whi-pulls-ipo-after-cyberattack/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "旺宏11月營收79.8億元 月減5％",
+      "summary": [
+        "自由時報：旺宏11月營收79.8億元 月減5％",
+        "科技新報：旺宏11月營收79.80 億元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "旺宏11月營收79.8億元 月減5％",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5665487"
+        },
+        {
+          "source": "科技新報",
+          "title": "旺宏11月營收79.80 億元",
+          "url": "https://finance.technews.tw/2026/12/07/macronix-2337-202611-financial-report/"
         }
       ]
     }
@@ -301,33 +307,6 @@
     },
     {
       "rank": 3,
-      "title": "華爾街開始23小時交易",
-      "summary": [
-        "Financial Times：華爾街開始23小時交易",
-        "Yahoo Finance：美股開啟23小時交易 華爾街新時代",
-        "Bloomberg Tech：華爾街23小時交易日開始，科技股佔主導地位"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "華爾街開始23小時交易",
-          "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "美股開啟23小時交易 華爾街新時代",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVI2TGU1Nzk1dS1jejFWMDYyamNJYmt1eEZibUpwa3FvR1ZuajZJdlJSSHl0aGRaRDNJUkpEZjA0V2pOclNkQlhJVHFYVkdDV204OHhHcWpVanJSNWNZNDBLRWlyU24wenlGSDg1bGQxbnNLd25yd25pNXZHckFfYUtwWENEaTR1dmRsV0dQb2JlQQ?oc=5"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "華爾街23小時交易日開始，科技股佔主導地位",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-s-23-hour-day-begins-tech-stocks-dominate-video"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "Anthropic執行長表示美國不應暫停人工智慧，除非中國加入",
       "summary": [
         "Bloomberg Tech：Anthropic執行長表示美國不應暫停人工智慧，除非中國加入",
@@ -354,7 +333,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "埃森哲因個人關係解僱美洲區執行長",
       "summary": [
         "Bloomberg Tech：埃森哲因個人關係解僱美洲區執行長",
@@ -377,6 +356,33 @@
           "source": "Investing.com",
           "title": "埃森哲因未公開的員工關係而解僱美洲區執行長",
           "url": "https://www.investing.com/news/stock-market-news/accenture-fires-americas-ceo-over-undisclosed-employee-relationship-5070786"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "荷蘭貿易部長將訪問美國以阻止 ASML 出口限制",
+      "summary": [
+        "Bloomberg Tech：荷蘭貿易部長將訪問美國以阻止 ASML 出口限制",
+        "Investing.com：荷蘭貿易部長前往華盛頓遊說反對美國針對 ASML 的法案",
+        "法廣RFI：荷蘭貿易部長將赴美遊說，力阻針對ASML的新限制措施"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "荷蘭貿易部長將訪問美國以阻止 ASML 出口限制",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/dutch-trade-minister-to-visit-us-to-stop-asml-export-curbs"
+        },
+        {
+          "source": "Investing.com",
+          "title": "荷蘭貿易部長前往華盛頓遊說反對美國針對 ASML 的法案",
+          "url": "https://www.investing.com/news/stock-market-news/dutch-trade-minister-heads-to-washington-to-lobby-against-us-bill-targeting-asml-5071097"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "荷蘭貿易部長將赴美遊說，力阻針對ASML的新限制措施",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261207-%E9%9F%93%E5%9C%8B%E7%A8%B1%E7%BE%8E%E5%9C%8B%E5%A4%A7%E5%B9%85%E6%94%BE%E5%AF%AC%E6%83%85%E5%A0%B1%E5%85%B1%E4%BA%AB%E9%99%90%E5%88%B6%EF%BC%8C%E5%90%A6%E8%AA%8D%E8%88%87%E5%AE%89%E5%85%A8%E5%9C%98%E9%9A%8A%E6%94%B9%E7%B5%84%E6%9C%89%E9%97%9C"
         }
       ]
     },
@@ -430,27 +436,6 @@
     },
     {
       "rank": 8,
-      "title": "新的每日 23 小時華爾街股票交易在亞洲啟動",
-      "summary": [
-        "BBC World：新的每日 23 小時華爾街股票交易在亞洲啟動",
-        "Bloomberg Markets：華爾街23小時交易日在亞洲開始"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "新的每日 23 小時華爾街股票交易在亞洲啟動",
-          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "華爾街23小時交易日在亞洲開始",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-07/the-china-show-12-7-2026-video"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "嚴重的加密風險促使人工智慧巨頭罕見地團結起來",
       "summary": [
         "Bloomberg Tech：嚴重的加密風險促使人工智慧巨頭罕見地團結起來",
@@ -471,7 +456,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "日本年度最大規模IPO因資料外洩而擱置",
       "summary": [
         "Bloomberg Tech：日本年度最大規模IPO因資料外洩而擱置",
@@ -488,6 +473,27 @@
           "source": "Financial Times",
           "title": "網路攻擊導致日本今年規模最大的首次公開募股 (IPO) 脫軌",
           "url": "https://www.ft.com/content/0e9a2473-a814-4c82-8099-1a7838484300?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美股開啟23小時交易 華爾街新時代",
+      "summary": [
+        "Yahoo Finance：美股開啟23小時交易 華爾街新時代",
+        "Bloomberg Tech：華爾街23小時交易日開始，科技股佔主導地位"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "美股開啟23小時交易 華爾街新時代",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVI2TGU1Nzk1dS1jejFWMDYyamNJYmt1eEZibUpwa3FvR1ZuajZJdlJSSHl0aGRaRDNJUkpEZjA0V2pOclNkQlhJVHFYVkdDV204OHhHcWpVanJSNWNZNDBLRWlyU24wenlGSDg1bGQxbnNLd25yd25pNXZHckFfYUtwWENEaTR1dmRsV0dQb2JlQQ?oc=5"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "華爾街23小時交易日開始，科技股佔主導地位",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-s-23-hour-day-begins-tech-stocks-dominate-video"
         }
       ]
     }
