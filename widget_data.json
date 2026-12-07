@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 18:26",
+  "updated_at": "2026-12-07 18:56",
   "taiwan": [
     {
       "rank": 1,
@@ -314,27 +314,6 @@
     },
     {
       "rank": 4,
-      "title": "亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
-      "summary": [
-        "Bloomberg Markets：亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
-        "Investing.com：亞洲股市因人工智慧擔憂和聯準會利率前景承壓而低迷"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap"
-        },
-        {
-          "source": "Investing.com",
-          "title": "亞洲股市因人工智慧擔憂和聯準會利率前景承壓而低迷",
-          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-subdued-as-ai-concerns-fed-rate-outlook-weigh-5069879"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "艾森科特表示他已準備好組成以色列政府",
       "summary": [
         "BBC World：艾森科特表示他已準備好組成以色列政府",
@@ -355,7 +334,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "官員們利用 3 億美元的 TikTok 和解協議來支付川普的拱門費用",
       "summary": [
         "Washington Post：官員們利用 3 億美元的 TikTok 和解協議來支付川普的拱門費用",
@@ -376,7 +355,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "隨著醜聞加深，英偉達黃仁勳將面臨更多問題",
       "summary": [
         "Bloomberg Tech：隨著醜聞加深，英偉達黃仁勳將面臨更多問題",
@@ -397,7 +376,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Nvidia 審查晶片出貨量 臺灣股市暴跌 5%",
       "summary": [
         "Bloomberg Markets：Nvidia 審查晶片出貨量 臺灣股市暴跌 5%",
@@ -418,7 +397,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "LG能源因網路攻擊而停止全球生產；股價下跌",
       "summary": [
         "Bloomberg Tech：LG能源因網路攻擊而停止全球生產；股價下跌",
@@ -439,7 +418,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "馬航MH370搜尋重啟，家屬表示「仍抱希望」",
       "summary": [
         "BBC中文：馬航MH370搜尋重啟，家屬表示「仍抱希望」",
@@ -456,6 +435,27 @@
           "source": "BBC World",
           "title": "失蹤的 MH370 客機搜尋工作已恢復，家屬表示，他們“仍然充滿希望”",
           "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "新的每日 23 小時華爾街股票交易在亞洲啟動",
+      "summary": [
+        "BBC World：新的每日 23 小時華爾街股票交易在亞洲啟動",
+        "Bloomberg Markets：華爾街23小時交易日在亞洲開始"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "新的每日 23 小時華爾街股票交易在亞洲啟動",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "華爾街23小時交易日在亞洲開始",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/the-china-show-12-7-2026-video"
         }
       ]
     }
