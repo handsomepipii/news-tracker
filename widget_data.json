@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-07 12:26",
+  "updated_at": "2026-12-07 12:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "楊岡儒觀點：檢方作秀之省思─ 邢泰釗與國王的新衣",
-      "summary": [
-        "風傳媒：楊岡儒觀點：檢方作秀之省思─ 邢泰釗與國王的新衣",
-        "工商時報：亞馬遜晶片紅火世芯、臺積旺- 日報",
-        "ETtoday：大谷翔平有望登大巨蛋？日韓媒關注臺日交流賽　蔡其昌發言引熱議"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "風傳媒",
-          "title": "楊岡儒觀點：檢方作秀之省思─ 邢泰釗與國王的新衣",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VN3lLSjAtdVhWSC1LQlNCWGtjSmxwSlVlNFAtV0FoaXh0RnBlekRJR0dtWjlYYVJoWUUzMlhmeEEtLTdFSWZEbVUyRGUwZw?oc=5"
-        },
-        {
-          "source": "工商時報",
-          "title": "亞馬遜晶片紅火世芯、臺積旺- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04ZmE2QTVEc19JQm16VlhQT3RPUnlIbGpZTEtpSzlIUTB3bXBmMC1pNk5HMC1adkFhdktNZ3RmYTFlN2NON2daQTZuSEZDNUtJbE1reXpLRDVYc1hiZ2VN?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "大谷翔平有望登大巨蛋？日韓媒關注臺日交流賽　蔡其昌發言引熱議",
-          "url": "https://sports.ettoday.net/news/3284487"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
       "summary": [
         "自由時報：諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "以色列政局重大轉折　艾森科特成功組閣尋求信任投票取代尼坦雅胡",
       "summary": [
         "自由時報：以色列政局重大轉折　艾森科特成功組閣尋求信任投票取代尼坦雅胡",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "F-16墜荷莫茲海峽附近　美國軍方：另一美軍飛機「錯誤鎖定」",
       "summary": [
         "經濟日報：F-16墜荷莫茲海峽附近　美國軍方：另一美軍飛機「錯誤鎖定」",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "美司法部長不排除約談黃仁勳　稱由檢察官決定",
       "summary": [
         "經濟日報：美司法部長不排除約談黃仁勳　稱由檢察官決定",
@@ -137,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "涉違反外國代理人法 傳美司法部對黃樂展開刑事調查",
       "summary": [
         "自由時報：涉違反外國代理人法 傳美司法部對黃樂展開刑事調查",
@@ -164,7 +137,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實- 新聞",
       "summary": [
         "MoneyDJ理財網：輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實- 新聞",
@@ -185,7 +158,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "怕AI找出加密漏洞 美NSA擬限制研究！專家：數學不可能被壟斷",
       "summary": [
         "經濟日報：怕AI找出加密漏洞 美NSA擬限制研究！專家：數學不可能被壟斷",
@@ -206,7 +179,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓-新聞內容-基金",
       "summary": [
         "MoneyDJ理財網：AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓-新聞內容-基金",
@@ -227,23 +200,44 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "美司法部：目前無證據顯示輝達、黃仁勳犯罪",
+      "rank": 9,
+      "title": "利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
       "summary": [
-        "鉅亨網：美司法部：目前無證據顯示輝達、黃仁勳犯罪",
-        "ETtoday：美國司法部長替黃仁勳背書！受訪強調：目前無證據顯示他犯罪"
+        "自由時報：利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
+        "經濟日報：利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665017"
+        },
+        {
+          "source": "經濟日報",
+          "title": "利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
+          "url": "https://money.udn.com/money/story/5599/9923998"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "「美國面臨的是通縮」 川普要求大幅降息：高利率致房市「死寂」 Fed難辭其咎",
+      "summary": [
+        "鉅亨網：「美國面臨的是通縮」 川普要求大幅降息：高利率致房市「死寂」 Fed難辭其咎",
+        "自由時報：Fed升息在即 川普施壓：應「大幅降息」"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "鉅亨網",
-          "title": "美司法部：目前無證據顯示輝達、黃仁勳犯罪",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIR1ZIcXF3YkhVb3BRUkNnYkd2MjVYODNuMnd3RUpPYmI4Tm93TjNWX2c2QTJLR0M0bTB6Wnk2MzhiS3NVRElZaHpaUzl2a2s?oc=5"
+          "title": "「美國面臨的是通縮」 川普要求大幅降息：高利率致房市「死寂」 Fed難辭其咎",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZYUNQVEszNU9rWTlQc0t6OExHd1hNNm9IMzRnQkRtbzdXRzlUSVlWVTBiOXJPcWVGQWFCUEZmb2VISWZYLV9LeVNKdE00RVU?oc=5"
         },
         {
-          "source": "ETtoday",
-          "title": "美國司法部長替黃仁勳背書！受訪強調：目前無證據顯示他犯罪",
-          "url": "https://finance.ettoday.net/news/3284447"
+          "source": "自由時報",
+          "title": "Fed升息在即 川普施壓：應「大幅降息」",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5665133"
         }
       ]
     }
@@ -305,27 +299,6 @@
     },
     {
       "rank": 3,
-      "title": "民主黨參議院領袖舒默不會在 2028 年尋求連任",
-      "summary": [
-        "BBC World：民主黨參議院領袖舒默不會在 2028 年尋求連任",
-        "CNBC：參議院民主黨領袖舒默不會在 2028 年尋求連任，以自己的方式結束長期競選"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "民主黨參議院領袖舒默不會在 2028 年尋求連任",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "CNBC",
-          "title": "參議院民主黨領袖舒默不會在 2028 年尋求連任，以自己的方式結束長期競選",
-          "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "伊朗稱女性可以騎摩托車——但前提是她們戴頭巾",
       "summary": [
         "BBC World：伊朗稱女性可以騎摩托車——但前提是她們戴頭巾",
@@ -346,7 +319,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "布蘭奇表示，司法部沒有證據顯示 Nvidia 或黃仁勳違法",
       "summary": [
         "Washington Post：布蘭奇表示，司法部沒有證據顯示 Nvidia 或黃仁勳違法",
@@ -367,7 +340,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "甘比亞總統在激烈的選舉中贏得第三個任期",
       "summary": [
         "BBC World：甘比亞總統在激烈的選舉中贏得第三個任期",
@@ -388,7 +361,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "艾森科特稱他已成功組成以色列政府推翻內塔尼亞胡",
       "summary": [
         "Financial Times：艾森科特稱他已成功組成以色列政府推翻內塔尼亞胡",
@@ -409,7 +382,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美軍F-16在伊朗附近被擊落 涉及友軍誤傷事件",
       "summary": [
         "Financial Times：美軍F-16在伊朗附近被擊落 涉及友軍誤傷事件",
@@ -430,7 +403,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
       "summary": [
         "Bloomberg Markets：亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
@@ -451,7 +424,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "LG能源因網路攻擊而停止全球生產；股價下跌",
       "summary": [
         "Bloomberg Tech：LG能源因網路攻擊而停止全球生產；股價下跌",
@@ -468,6 +441,27 @@
           "source": "Investing.com",
           "title": "網路攻擊導致全球生產中斷後 LG 能源解決方案股價跌至兩週低點",
           "url": "https://www.investing.com/news/stock-market-news/lg-energy-solution-shares-hit-2week-low-after-cyberattack-halts-global-production-5069849"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
+      "summary": [
+        "Nikkei Asia：電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
+        "Bloomberg Tech：網路攻擊後 LG 暫停全球電池生產"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjVNUVZlcjJ6ZUR1WnVMTUhSelFWNFdTTHZ5aXBRei04TDhsa2hkNEp5ZnJCQmNkSFBNUGt0bHA4WVp5V19aeVN5RGJ6bU05cFVMSXpoNGE1UUlpZ29CTjdacHpoMTdiRmQ2MXVnXzlHX3F1N2VGeVo2ZUswY085THVXOTNVRWk4VVRNaGZZdlU0TnJuanZxYTJfZmJidi1Gai0tUzVYX1QxRnZnMDdCWEVnd0RCUnh6TTN6Y2tMa2o?oc=5"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "網路攻擊後 LG 暫停全球電池生產",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/lg-suspends-global-battery-output-after-cyberattack-video"
         }
       ]
     }
