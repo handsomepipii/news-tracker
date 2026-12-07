@@ -1,40 +1,8 @@
 {
-  "updated_at": "2026-12-07 11:26",
+  "updated_at": "2026-12-07 11:59",
   "taiwan": [
     {
       "rank": 1,
-      "title": "美司法部長：無證據顯示輝達或黃仁勳涉及犯罪",
-      "summary": [
-        "自由時報：美司法部長：無證據顯示輝達或黃仁勳涉及犯罪",
-        "經濟日報：美司法部長：無證據顯示輝達或黃仁勳涉及犯罪",
-        "鉅亨網：美司法部：目前無證據顯示輝達、黃仁勳犯罪"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美司法部長：無證據顯示輝達或黃仁勳涉及犯罪",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5665003"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美司法部長：無證據顯示輝達或黃仁勳涉及犯罪",
-          "url": "https://money.udn.com/money/story/5599/9923913"
-        },
-        {
-          "source": "鉅亨網",
-          "title": "美司法部：目前無證據顯示輝達、黃仁勳犯罪",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIR1ZIcXF3YkhVb3BRUkNnYkd2MjVYODNuMnd3RUpPYmI4Tm93TjNWX2c2QTJLR0M0bTB6Wnk2MzhiS3NVRElZaHpaUzl2a2s?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美國司法部長替黃仁勳背書！受訪強調：目前無證據顯示他犯罪",
-          "url": "https://finance.ettoday.net/news/3284447"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "快訊／桃園男「行刑式槍殺」福海宮主委　深夜羈押禁見",
       "summary": [
         "ETtoday：快訊／桃園男「行刑式槍殺」福海宮主委　深夜羈押禁見",
@@ -61,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
       "summary": [
         "自由時報：諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
@@ -88,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "以色列政局重大轉折　艾森科特成功組閣尋求信任投票取代尼坦雅胡",
       "summary": [
         "自由時報：以色列政局重大轉折　艾森科特成功組閣尋求信任投票取代尼坦雅胡",
@@ -115,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "F-16墜荷莫茲海峽附近　美國軍方：另一美軍飛機「錯誤鎖定」",
       "summary": [
         "經濟日報：F-16墜荷莫茲海峽附近　美國軍方：另一美軍飛機「錯誤鎖定」",
@@ -142,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "美司法部長不排除約談黃仁勳　稱由檢察官決定",
       "summary": [
         "經濟日報：美司法部長不排除約談黃仁勳　稱由檢察官決定",
@@ -169,7 +137,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "涉違反外國代理人法 傳美司法部對黃樂展開刑事調查",
       "summary": [
         "自由時報：涉違反外國代理人法 傳美司法部對黃樂展開刑事調查",
@@ -196,7 +164,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實- 新聞",
       "summary": [
         "MoneyDJ理財網：輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實- 新聞",
@@ -217,7 +185,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "怕AI找出加密漏洞 美NSA擬限制研究！專家：數學不可能被壟斷",
       "summary": [
         "經濟日報：怕AI找出加密漏洞 美NSA擬限制研究！專家：數學不可能被壟斷",
@@ -238,7 +206,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "臺中唱票畫錯人、13投開票所同票數 江啟臣、何欣純發聲了",
       "summary": [
         "中時新聞：臺中唱票畫錯人、13投開票所同票數 江啟臣、何欣純發聲了",
@@ -257,11 +225,59 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96bEx3Zk45cGZtNDlWTUp1V21GOVY2UDRfOXhYZWtSSFJhMDV4TzZrbHpTajUzeUtEazFBNFdzSUZGdjNvS1VPX09wQjlmcmZqSno4?oc=5"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓-新聞內容-基金",
+      "summary": [
+        "MoneyDJ理財網：AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓-新聞內容-基金",
+        "科技新報：AI 旺、全球晶片裝置銷售額破紀錄；臺灣續超韓國"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "MoneyDJ理財網",
+          "title": "AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓-新聞內容-基金",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcy03d2JodkRMQTJXNVBJS0VBU2JOMGY5TzNEV3p6TWhOMGt3emhXa3JHenNaaXFqamZwNWdVVlB2R3RBYzBTcFJERm1yOGdObTdFYUd4elNZd1VDOU9SWDRiNlRhTTEyQXg4X2pPWlRsSFdnX0dTeWdDUlN4QUd4cTZoaGxQRU9hN0FicmNDNXk?oc=5"
+        },
+        {
+          "source": "科技新報",
+          "title": "AI 旺、全球晶片裝置銷售額破紀錄；臺灣續超韓國",
+          "url": "https://technews.tw/2026/12/07/seaj-reports-third-quarter-2026-worldwide-semiconductor-equipment-figures/"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
+      "title": "哥倫比亞廣播公司稱，司法部對愛麗絲·黃進行刑事調查",
+      "summary": [
+        "Bloomberg Tech：哥倫比亞廣播公司稱，司法部對愛麗絲·黃進行刑事調查",
+        "Investing.com：據哥倫比亞廣播公司報道，司法部正在調查愛麗絲·黃涉嫌與外國代理人的關係",
+        "CNBC：哥倫比亞廣播公司稱，司法部正在調查愛麗絲·黃潛在的外國代理人違規行為"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "哥倫比亞廣播公司稱，司法部對愛麗絲·黃進行刑事調查",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/doj-conducting-criminal-probe-against-alice-huang-cbs-says"
+        },
+        {
+          "source": "Investing.com",
+          "title": "據哥倫比亞廣播公司報道，司法部正在調查愛麗絲·黃涉嫌與外國代理人的關係",
+          "url": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808"
+        },
+        {
+          "source": "CNBC",
+          "title": "哥倫比亞廣播公司稱，司法部正在調查愛麗絲·黃潛在的外國代理人違規行為",
+          "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "利雅德費沙利亞塔在胡塞武裝攻擊中被無人機擊中",
       "summary": [
         "Investing.com：利雅德費沙利亞塔在胡塞武裝攻擊中被無人機擊中",
@@ -288,7 +304,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "民主黨參議院領袖舒默不會在 2028 年尋求連任",
       "summary": [
         "BBC World：民主黨參議院領袖舒默不會在 2028 年尋求連任",
@@ -309,7 +325,28 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "伊朗稱女性可以騎摩托車——但前提是她們戴頭巾",
+      "summary": [
+        "BBC World：伊朗稱女性可以騎摩托車——但前提是她們戴頭巾",
+        "BBC中文：伊朗宣佈女性可騎摩托車，但須戴頭巾"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "伊朗稱女性可以騎摩托車——但前提是她們戴頭巾",
+          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC中文",
+          "title": "伊朗宣佈女性可騎摩托車，但須戴頭巾",
+          "url": "https://www.bbc.com/zhongwen/articles/cwp9dv2p132jo/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "布蘭奇表示，司法部沒有證據顯示 Nvidia 或黃仁勳違法",
       "summary": [
         "Washington Post：布蘭奇表示，司法部沒有證據顯示 Nvidia 或黃仁勳違法",
@@ -330,7 +367,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "甘比亞總統在激烈的選舉中贏得第三個任期",
       "summary": [
         "BBC World：甘比亞總統在激烈的選舉中贏得第三個任期",
@@ -351,28 +388,28 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "哥倫比亞廣播公司稱，司法部對愛麗絲·黃進行刑事調查",
+      "rank": 7,
+      "title": "亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
       "summary": [
-        "Bloomberg Tech：哥倫比亞廣播公司稱，司法部對愛麗絲·黃進行刑事調查",
-        "Investing.com：據哥倫比亞廣播公司報道，司法部正在調查愛麗絲·黃涉嫌與外國代理人的關係"
+        "Bloomberg Markets：亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
+        "Investing.com：亞洲股市因人工智慧擔憂和聯準會利率前景承壓而低迷"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "哥倫比亞廣播公司稱，司法部對愛麗絲·黃進行刑事調查",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/doj-conducting-criminal-probe-against-alice-huang-cbs-says"
+          "source": "Bloomberg Markets",
+          "title": "亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap"
         },
         {
           "source": "Investing.com",
-          "title": "據哥倫比亞廣播公司報道，司法部正在調查愛麗絲·黃涉嫌與外國代理人的關係",
-          "url": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808"
+          "title": "亞洲股市因人工智慧擔憂和聯準會利率前景承壓而低迷",
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-subdued-as-ai-concerns-fed-rate-outlook-weigh-5069879"
         }
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "LG能源因網路攻擊而停止全球生產；股價下跌",
       "summary": [
         "Bloomberg Tech：LG能源因網路攻擊而停止全球生產；股價下跌",
@@ -393,62 +430,44 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "福岡腳踏車停車場持刀傷人案因涉嫌搶劫殺人罪再次被捕",
-      "summary": [
-        "NHK新聞：福岡腳踏車停車場持刀傷人案因涉嫌搶劫殺人罪再次被捕"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "福岡腳踏車停車場持刀傷人案因涉嫌搶劫殺人罪再次被捕",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261207de87406"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "華裔廚師在紐約地鐵被毆打致死：目前我們所知的- 紐約時報中文網",
-      "summary": [
-        "紐約時報中文：華裔廚師在紐約地鐵被毆打致死：目前我們所知的- 紐約時報中文網"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "紐約時報中文",
-          "title": "華裔廚師在紐約地鐵被毆打致死：目前我們所知的- 紐約時報中文網",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM3VVcEhMUHFDLWFieWdCTjcxaHg4cWVoLWlwM1RBUUZ6NHUwMlcyUHBudk1YbUljd3dZTDVweXV3bmhrdkxzbm1ZZFVXdlRXNC1kTUFoWjZwLVFCX2ZIakRDYmxCbjlCMlR6QWlCalZvaEswSUZjRHh6Q0h4OHU2OFZHUzJhZw?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 9,
-      "title": "德外長時隔一年再訪華：老問題 新挑戰？",
+      "title": "電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
       "summary": [
-        "德國之聲：德外長時隔一年再訪華：老問題 新挑戰？"
+        "Nikkei Asia：電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
+        "Bloomberg Tech：網路攻擊後 LG 暫停全球電池生產"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "德國之聲",
-          "title": "德外長時隔一年再訪華：老問題 新挑戰？",
-          "url": "https://www.dw.com/zh/德外长时隔一年再访华：老问题-新挑战？/a-80152778?maca=chi-rss-chi-all-1127-rdf"
+          "source": "Nikkei Asia",
+          "title": "電池製造商 LG Energy Solution 因網路攻擊暫停全球工廠",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjVNUVZlcjJ6ZUR1WnVMTUhSelFWNFdTTHZ5aXBRei04TDhsa2hkNEp5ZnJCQmNkSFBNUGt0bHA4WVp5V19aeVN5RGJ6bU05cFVMSXpoNGE1UUlpZ29CTjdacHpoMTdiRmQ2MXVnXzlHX3F1N2VGeVo2ZUswY085THVXOTNVRWk4VVRNaGZZdlU0TnJuanZxYTJfZmJidi1Gai0tUzVYX1QxRnZnMDdCWEVnd0RCUnh6TTN6Y2tMa2o?oc=5"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "網路攻擊後 LG 暫停全球電池生產",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/lg-suspends-global-battery-output-after-cyberattack-video"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "斯里蘭卡警方獲中方協助打擊電詐逮捕120名外國人",
+      "title": "馬航MH370搜尋重啟，家屬表示「仍抱希望」",
       "summary": [
-        "法廣RFI：斯里蘭卡警方獲中方協助打擊電詐逮捕120名外國人"
+        "BBC中文：馬航MH370搜尋重啟，家屬表示「仍抱希望」",
+        "BBC World：失蹤的 MH370 客機搜尋工作已恢復，家屬表示，他們“仍然充滿希望”"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "斯里蘭卡警方獲中方協助打擊電詐逮捕120名外國人",
-          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261206-%E6%96%AF%E9%87%8C%E8%98%AD%E5%8D%A1%E8%AD%A6%E6%96%B9%E7%8D%B2%E4%B8%AD%E6%96%B9%E5%8D%94%E5%8A%A9%E6%89%93%E6%93%8A%E9%9B%BB%E8%A9%90%E9%80%AE%E6%8D%95120%E5%90%8D%E5%A4%96%E5%9C%8B%E4%BA%BA"
+          "source": "BBC中文",
+          "title": "馬航MH370搜尋重啟，家屬表示「仍抱希望」",
+          "url": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "title": "失蹤的 MH370 客機搜尋工作已恢復，家屬表示，他們“仍然充滿希望”",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
