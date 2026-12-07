@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 14:56",
+  "updated_at": "2026-12-07 15:25",
   "taiwan": [
     {
       "rank": 1,
@@ -299,27 +299,6 @@
     },
     {
       "rank": 3,
-      "title": "甘比亞總統在激烈的選舉中贏得第三個任期",
-      "summary": [
-        "BBC World：甘比亞總統在激烈的選舉中贏得第三個任期",
-        "法廣RFI：甘比亞總統巴羅再贏得連任"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "甘比亞總統在激烈的選舉中贏得第三個任期",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "甘比亞總統巴羅再贏得連任",
-          "url": "https://www.rfi.fr/tw/%E9%9D%9E%E6%B4%B2/20261206-%E5%B2%A1%E6%AF%94%E4%BA%9E%E7%B8%BD%E7%B5%B1%E5%B7%B4%E7%BE%85%E5%86%8D%E8%B4%8F%E5%BE%97%E9%80%A3%E4%BB%BB"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "胡塞武裝無人機攻擊利雅德中央商務區的法沙利亞大廈",
       "summary": [
         "Financial Times：胡塞武裝無人機攻擊利雅德中央商務區的法沙利亞大廈",
@@ -340,7 +319,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "艾森科特稱他已成功組成以色列政府推翻內塔尼亞胡",
       "summary": [
         "Financial Times：艾森科特稱他已成功組成以色列政府推翻內塔尼亞胡",
@@ -361,7 +340,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "美軍F-16在伊朗附近被擊落 涉及友軍誤傷事件",
       "summary": [
         "Financial Times：美軍F-16在伊朗附近被擊落 涉及友軍誤傷事件",
@@ -382,7 +361,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
       "summary": [
         "Bloomberg Markets：亞洲股市可能因人工智慧擔憂而跟隨美國股市走低：市場總結",
@@ -403,7 +382,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "艾森科特表示他已準備好組成以色列政府",
       "summary": [
         "BBC World：艾森科特表示他已準備好組成以色列政府",
@@ -424,7 +403,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "官員們利用 3 億美元的 TikTok 和解協議來支付川普的拱門費用",
       "summary": [
         "Washington Post：官員們利用 3 億美元的 TikTok 和解協議來支付川普的拱門費用",
@@ -445,7 +424,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "隨著醜聞加深，英偉達黃仁勳將面臨更多問題",
       "summary": [
         "Bloomberg Tech：隨著醜聞加深，英偉達黃仁勳將面臨更多問題",
@@ -462,6 +441,27 @@
           "source": "Bloomberg Markets",
           "title": "隨著英偉達醜聞加深，黃仁勳將面臨更多問題",
           "url": "https://www.bloomberg.com/news/videos/2026-12-07/the-asia-trade-12-7-2026-video"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Nvidia 審查晶片出貨量 臺灣股市暴跌 5%",
+      "summary": [
+        "Bloomberg Markets：Nvidia 審查晶片出貨量 臺灣股市暴跌 5%",
+        "Yahoo Finance：Nvidia 審查晶片出貨量 臺灣股市暴跌 5%"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "Nvidia 審查晶片出貨量 臺灣股市暴跌 5%",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Nvidia 審查晶片出貨量 臺灣股市暴跌 5%",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2dkNXBLSU80Z2tnNFd5QTYzS3dxbVNjem5EVXlfenNHTHpwWm9MLV8zZXhTMEw4RkN3UGxIVmlpZ2JfTXZndEhtRUFUT1c4VkVDR1JzRTV4Nk5xeGZ3TzJMakhhb1JVeEh0ak9WbjV6aXQxbVdCRld5cWk4TWNQT25JYV9qMk5yMFZ4clVvTU8xZEpwLVFyWkJR?oc=5"
         }
       ]
     }
