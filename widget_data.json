@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 04:28",
+  "updated_at": "2026-12-08 04:57",
   "taiwan": [
     {
       "rank": 1,
@@ -35,33 +35,6 @@
     },
     {
       "rank": 2,
-      "title": "中國若參與　Anthropic執行長支援全球暫停AI發展",
-      "summary": [
-        "經濟日報：中國若參與　Anthropic執行長支援全球暫停AI發展",
-        "科技新報：中國若參與，Anthropic 執行長支援全球暫停 AI 發展",
-        "自由時報：Anthropic執行長支援全球暫停先進AI開發 前提是中國也得跟進"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "中國若參與　Anthropic執行長支援全球暫停AI發展",
-          "url": "https://money.udn.com/money/story/5599/9925308"
-        },
-        {
-          "source": "科技新報",
-          "title": "中國若參與，Anthropic 執行長支援全球暫停 AI 發展",
-          "url": "https://technews.tw/2026/12/07/anthropic-ceo-supports-global-ai-moratorium-china-participation/"
-        },
-        {
-          "source": "自由時報",
-          "title": "Anthropic執行長支援全球暫停先進AI開發 前提是中國也得跟進",
-          "url": "https://ai.ltn.com.tw/article/breakingnews/5665959"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "黃國昌拋2028總統比民調！錢怡君酸乾脆猜拳推人選 掀藍白粉互嗆！",
       "summary": [
         "自由時報：黃國昌拋2028總統比民調！錢怡君酸乾脆猜拳推人選 掀藍白粉互嗆！",
@@ -88,7 +61,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "中國移民廚師命案　紐約市長稱川普準發家屬簽證",
       "summary": [
         "經濟日報：中國移民廚師命案　紐約市長稱川普準發家屬簽證",
@@ -109,28 +82,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "臺灣人壽行動投保系統遭未授權查詢，已啟動資安鑑識",
-      "summary": [
-        "iThome：臺灣人壽行動投保系統遭未授權查詢，已啟動資安鑑識",
-        "公開資訊觀測站重訊：臺灣人壽行動投保系統遭未授權查詢，已啟動資安鑑識"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "iThome",
-          "title": "臺灣人壽行動投保系統遭未授權查詢，已啟動資安鑑識",
-          "url": "https://www.ithome.com.tw/news/181080"
-        },
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "臺灣人壽行動投保系統遭未授權查詢，已啟動資安鑑識",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uYmZVS18xSkJqcnRGNmk5QS1qUG5pT1RsZXNVSXRCWHVkSUw2LUpCYjRqdnQ1RzdOdjZxZ2NBVWs5S1FrLUVPU2tXV01Pdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "title": "NASA將公佈羅曼太空望遠鏡首批影像　揭探索宇宙全新視野",
       "summary": [
         "經濟日報：NASA將公佈羅曼太空望遠鏡首批影像　揭探索宇宙全新視野",
@@ -151,7 +103,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "融程電前11月營收創新高 明年營運續拚高成長",
       "summary": [
         "自由時報：融程電前11月營收創新高 明年營運續拚高成長",
@@ -172,7 +124,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "中國若參與，Anthropic 執行長支援全球暫停 AI 發展",
+      "summary": [
+        "科技新報：中國若參與，Anthropic 執行長支援全球暫停 AI 發展",
+        "自由時報：Anthropic執行長支援全球暫停先進AI開發 前提是中國也得跟進"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "中國若參與，Anthropic 執行長支援全球暫停 AI 發展",
+          "url": "https://technews.tw/2026/12/07/anthropic-ceo-supports-global-ai-moratorium-china-participation/"
+        },
+        {
+          "source": "自由時報",
+          "title": "Anthropic執行長支援全球暫停先進AI開發 前提是中國也得跟進",
+          "url": "https://ai.ltn.com.tw/article/breakingnews/5665959"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "日相高市擬降消費稅　首提外匯特會賸餘金當財源",
       "summary": [
         "經濟日報：日相高市擬降消費稅　首提外匯特會賸餘金當財源",
@@ -193,7 +166,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "韓國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口",
       "summary": [
         "經濟日報：韓國家AI資料中心遭駭　輝達GPU驅動程式漏洞疑成破口",
@@ -214,7 +187,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "2028藍白合要繼續？黃國昌喊用這事決定正副手 立委選舉願景曝光",
       "summary": [
         "財訊：2028藍白合要繼續？黃國昌喊用這事決定正副手 立委選舉願景曝光",
@@ -231,6 +204,27 @@
           "source": "風傳媒",
           "title": "陳世軒參選立委？黃國昌表態力挺「但有1前提」 鬆口2028藍白合佈局 | 蔣季容 | 新聞",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01TUhlSzZTVEktRVY2ZUY3WEczNHNxcW1UU0w5bmNUWUpDY2xYbUZNUjBXRFp6X3dPTnF5UUlyS1JFbnJiaFRocVRxc2JIdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "又偷臭？阿扁疑沈伯洋「脆粉絲破百萬、瀏覽破億」：為什麼還贏不了？",
+      "summary": [
+        "中時新聞：又偷臭？阿扁疑沈伯洋「脆粉絲破百萬、瀏覽破億」：為什麼還贏不了？",
+        "風傳媒：沈伯洋粉絲破百萬「為何贏不了」？陳水扁認了被考倒：誰能告訴阿扁答案 | 蔣季容 | 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "中時新聞",
+          "title": "又偷臭？阿扁疑沈伯洋「脆粉絲破百萬、瀏覽破億」：為什麼還贏不了？",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3dU05a1Y3cVFmRGFQZ0R3YVd5bklfVnlCWThreXF0elUwR1k3MFkwSkF4RUxoV1ZoaURZUWdNdERXZmthRWZpQWx4NTBhbUxnaDcxSXZRYUMtSWxBbU1BbFFWYVVQQWpBaXpOTXV3?oc=5"
+        },
+        {
+          "source": "風傳媒",
+          "title": "沈伯洋粉絲破百萬「為何贏不了」？陳水扁認了被考倒：誰能告訴阿扁答案 | 蔣季容 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYTGdTMnYySmN5a0Rib3hxQVhjVTZubGFDQ2NZYkd5cDhCUjlsTXZoMERad0o5Wk1LTU5VdFhINUowTnNaUVpMVm1ua25vUQ?oc=5"
         }
       ]
     }
@@ -366,33 +360,6 @@
     },
     {
       "rank": 5,
-      "title": "Anthropic執行長表示美國不應暫停人工智慧，除非中國加入",
-      "summary": [
-        "Bloomberg Tech：Anthropic執行長表示美國不應暫停人工智慧，除非中國加入",
-        "Investing.com：Anthropic執行長表示，只有中國也暫停人工智慧開發，美國才該暫停",
-        "法廣RFI：Anthropic掌門人：除非中國也參與，否則美國不應暫停AI發展"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Anthropic執行長表示美國不應暫停人工智慧，除非中國加入",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins"
-        },
-        {
-          "source": "Investing.com",
-          "title": "Anthropic執行長表示，只有中國也暫停人工智慧開發，美國才該暫停",
-          "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-says-us-should-only-pause-ai-developmentif-china-does-too-5070329"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "Anthropic掌門人：除非中國也參與，否則美國不應暫停AI發展",
-          "url": "https://www.rfi.fr/tw/anthropic%E6%8E%8C%E9%96%80%E4%BA%BA-%E9%99%A4%E9%9D%9E%E4%B8%AD%E5%9C%8B%E4%B9%9F%E5%8F%83%E8%88%87%EF%BC%8C%E5%90%A6%E5%89%87%E7%BE%8E%E5%9C%8B%E4%B8%8D%E6%87%89%E6%9A%AB%E5%81%9Cai%E7%99%BC%E5%B1%95"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "埃森哲因個人關係解僱美洲區執行長",
       "summary": [
         "Bloomberg Tech：埃森哲因個人關係解僱美洲區執行長",
@@ -419,7 +386,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "荷蘭貿易部長將訪問美國以阻止 ASML 出口限制",
       "summary": [
         "Bloomberg Tech：荷蘭貿易部長將訪問美國以阻止 ASML 出口限制",
@@ -446,7 +413,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Nvidia、OpenAI 和微軟聯手讓 AI 代理程式更有用",
       "summary": [
         "Bloomberg Tech：Nvidia、OpenAI 和微軟聯手讓 AI 代理程式更有用",
@@ -473,7 +440,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "合併談判結束後，特斯拉和 SpaceX 下一步將何去何從？",
       "summary": [
         "Bloomberg Tech：合併談判結束後，特斯拉和 SpaceX 下一步將何去何從？",
@@ -494,23 +461,44 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "中國呼籲加強黨紀維持2027年經濟穩定執行",
+      "rank": 9,
+      "title": "貝佐斯的藍色起源在完成第一輪外部融資後估值約為 1400 億美元",
       "summary": [
-        "Nikkei Asia：中國呼籲加強黨紀維持2027年經濟穩定執行",
-        "Financial Times：中國暗示2027年將實施寬鬆財政政策"
+        "CNBC：貝佐斯的藍色起源在完成第一輪外部融資後估值約為 1400 億美元",
+        "Investing.com：藍色起源表示首次外部融資突破 100 億美元，估值達 1,400 億美元"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Nikkei Asia",
-          "title": "中國呼籲加強黨紀維持2027年經濟穩定執行",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWUIxcVFGaC1MOHVhemRvdkw3UmZqRnMzbndvMlJyMzl3WlBZSVJ5UVhqVVFXSk1qaE1LWDJJbEFPZEZIb09ZS0pKUXFqODZ6Zk82STJmYlBGdV96bHNfQ1pNMEhLLXQzMHFpOVF5c1RJSzRNd1NwVUxqLTVjS1cwOGotZ1NhYUprYlB3UkJaZXNCT0tOR3lmbld5cw?oc=5"
+          "source": "CNBC",
+          "title": "貝佐斯的藍色起源在完成第一輪外部融資後估值約為 1400 億美元",
+          "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html"
         },
         {
-          "source": "Financial Times",
-          "title": "中國暗示2027年將實施寬鬆財政政策",
-          "url": "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4?syn-25a6b1a6=1"
+          "source": "Investing.com",
+          "title": "藍色起源表示首次外部融資突破 100 億美元，估值達 1,400 億美元",
+          "url": "https://www.investing.com/news/stock-market-news/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation-5070315"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普要求聯準會在預期升息前幾天大幅降息",
+      "summary": [
+        "Yahoo Finance：川普要求聯準會在預期升息前幾天大幅降息",
+        "Bloomberg Markets：川普希望聯準會沃什實施「大幅」降息"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "川普要求聯準會在預期升息前幾天大幅降息",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUZyNi1xLXZsMS05eE5zVEk4d3N2UFZPM0paczAwdDF3RzBrd3p4SlExa3o4MVFSZ2RZczBZbWQ2VWdkN3loaUY4Sno0RkJON1dXT2VpS19kaVBtSUI0aGNSWlo4Z1Q1N3hGQzBlMVRIT0Fma2lUVUxkSDNMVGdOYWlQY1I3aG5SeEFZUlFSWVk3S1VFbF8xdw?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "川普希望聯準會沃什實施「大幅」降息",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/trump-wants-warsh-to-deliver-giant-rate-cut-video"
         }
       ]
     }
