@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 09:26",
+  "updated_at": "2026-12-07 09:56",
   "taiwan": [
     {
       "rank": 1,
@@ -62,6 +62,33 @@
     },
     {
       "rank": 3,
+      "title": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
+      "summary": [
+        "自由時報：諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
+        "經濟日報：諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
+        "科技新報：諾貝爾醫學獎得主談 AI：能為科學開啟新起點、解鎖重大發現"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5665030"
+        },
+        {
+          "source": "經濟日報",
+          "title": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
+          "url": "https://money.udn.com/money/story/5599/9924028"
+        },
+        {
+          "source": "科技新報",
+          "title": "諾貝爾醫學獎得主談 AI：能為科學開啟新起點、解鎖重大發現",
+          "url": "https://technews.tw/2026/12/07/nobel-laureate-ai-scientific-discoveries/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "以色列政局重大轉折　艾森科特成功組閣尋求信任投票取代尼坦雅胡",
       "summary": [
         "自由時報：以色列政局重大轉折　艾森科特成功組閣尋求信任投票取代尼坦雅胡",
@@ -88,7 +115,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "F-16墜荷莫茲海峽附近　美國軍方：另一美軍飛機「錯誤鎖定」",
       "summary": [
         "經濟日報：F-16墜荷莫茲海峽附近　美國軍方：另一美軍飛機「錯誤鎖定」",
@@ -115,7 +142,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "怕AI找出加密漏洞 美NSA擬限制研究！專家：數學不可能被壟斷",
       "summary": [
         "經濟日報：怕AI找出加密漏洞 美NSA擬限制研究！專家：數學不可能被壟斷",
@@ -136,7 +163,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實- 新聞",
       "summary": [
         "MoneyDJ理財網：輝達要求公司暫停出貨搭載其先進晶片之AI伺服器？仁寶：並非事實- 新聞",
@@ -157,7 +184,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓-新聞內容-基金",
       "summary": [
         "MoneyDJ理財網：AI旺、全球晶片裝置銷售額破紀錄；臺灣續超南韓-新聞內容-基金",
@@ -178,7 +205,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視",
       "summary": [
         "經濟日報：傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視",
@@ -199,7 +226,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "伊朗首度準許女性考機車駕照　但上路仍得戴頭巾",
       "summary": [
         "經濟日報：伊朗首度準許女性考機車駕照　但上路仍得戴頭巾",
@@ -216,27 +243,6 @@
           "source": "自由時報",
           "title": "伊朗宣佈女性可考機車駕照 22日上路但須戴頭巾",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5664999"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
-      "summary": [
-        "自由時報：利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
-        "經濟日報：利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665017"
-        },
-        {
-          "source": "經濟日報",
-          "title": "利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
-          "url": "https://money.udn.com/money/story/5599/9923998"
         }
       ]
     }
@@ -397,46 +403,46 @@
     },
     {
       "rank": 8,
-      "title": "加拿大總理卡尼將獲查理曼獎，馮德萊恩稱其為“歐洲真正的朋友”",
+      "title": "莫札特：完整的管樂協奏曲專輯評論",
       "summary": [
-        "德國之聲：加拿大總理卡尼將獲查理曼獎，馮德萊恩稱其為“歐洲真正的朋友”"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "德國之聲",
-          "title": "加拿大總理卡尼將獲查理曼獎，馮德萊恩稱其為“歐洲真正的朋友”",
-          "url": "https://www.dw.com/zh/加拿大总理卡尼将获查理曼奖，冯德莱恩称其为-欧洲真正的朋友/a-80152925?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "韓國情報首長人選：推動中方為緩和半島緊張局勢發揮作用",
-      "summary": [
-        "韓聯社：韓國情報首長人選：推動中方為緩和半島緊張局勢發揮作用"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "韓聯社",
-          "title": "韓國情報首長人選：推動中方為緩和半島緊張局勢發揮作用",
-          "url": "https://cn.yna.co.kr/view/ACK20261204004800881"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "「完全沒有必要」：俄亥俄州城鎮接受 ICE 資金令居民感到沮喪",
-      "summary": [
-        "The Guardian：「完全沒有必要」：俄亥俄州城鎮接受 ICE 資金令居民感到沮喪"
+        "The Guardian：莫札特：完整的管樂協奏曲專輯評論"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "「完全沒有必要」：俄亥俄州城鎮接受 ICE 資金令居民感到沮喪",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkhEbzBXY1o2U0laczdteHMxM09Ua0x1eGpldUpsUHZ5dXJhbElmWTIzZHcxaWhlLXpCR0xCX25FVzNrUldUdGlFdEppM0FLbmEyU19jeEhxQlFjWFVETDctcV9rRUxlSjdReUQ2azdpNDJQamVBYzI4SnMwUFpLa2FfR3cyX09WOGxITw?oc=5"
+          "title": "莫札特：完整的管樂協奏曲專輯評論",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdFZiN043MFY3aGpMVWtUUFEzYVJtY0t2V0hJMHBsVzdieTZFNFB2MFJCSi1YcnpwQll6WnRxck9XM3B5N3kxTk5Ea2c5N3dKdXl3Rk0wdWN5RWVYcnJGbEtDbXBTYTN4UjhqZUwzeWNNZmthV2o1MDU1SWNlcWVPQzA2Vk5PTnJob2cwajY5SVJBTkh6OV95YjFILTRvbEJpV0w0Ui1LX09RN01lRWdXZndjbE9UV3FRMWlGa1ZGUHkzUkpGN1E?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "從License-in到共同開發：一家美國藥企眼中的中國創新藥",
+      "summary": [
+        "FT中文網：從License-in到共同開發：一家美國藥企眼中的中國創新藥"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "FT中文網",
+          "title": "從License-in到共同開發：一家美國藥企眼中的中國創新藥",
+          "url": "https://www.ftchinese.com/story/b3a56e35-be0e-47bd-bc30-5bb462eccad5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "海軍司令稱中國正在關注美國伊朗行動",
+      "summary": [
+        "Bloomberg Markets：海軍司令稱中國正在關注美國伊朗行動"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "海軍司令稱中國正在關注美國伊朗行動",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video"
         }
       ]
     }
