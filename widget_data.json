@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08 20:56",
+  "updated_at": "2026-12-08 21:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "SpaceX、特斯拉併購破局  分析：股東未必吃虧",
+      "title": "估值談不攏特斯拉、SpaceX合併破局- 日報",
       "summary": [
-        "科技新報：SpaceX、特斯拉併購破局  分析：股東未必吃虧",
         "工商時報：估值談不攏特斯拉、SpaceX合併破局- 日報",
+        "商業周刊：特斯拉、SpaceX史上最大合併案告吹！3大破局原因一次看",
         "MoneyDJ理財網：SpaceX、特斯拉併購破局分析：股東未必吃虧- 新聞"
       ],
       "media_count": 4,
       "links": [
         {
-          "source": "科技新報",
-          "title": "SpaceX、特斯拉併購破局  分析：股東未必吃虧",
-          "url": "https://finance.technews.tw/2026/12/08/spacex-tesla-merger-fails-shareholder-impact-analysis/"
-        },
-        {
           "source": "工商時報",
           "title": "估值談不攏特斯拉、SpaceX合併破局- 日報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42ZjRmV2lLOGtxTi10d3dlSGpSaWt5M09TNmxNVEI5YXdHRVN3ZnJKNF92VGQ2dEdMVzh0RW1ucjZqVmoxa1owTnFFNXJvWnNwdC03cTZiYjRtbUVpM29Z?oc=5"
+        },
+        {
+          "source": "商業周刊",
+          "title": "特斯拉、SpaceX史上最大合併案告吹！3大破局原因一次看",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fWUZESWtyN0hvZjlHWk9Mbm83Q2xrc2hxc3R3SkQzM05JT240UWFTZFRiMDNYU2hqbkVsYzM2SWs1Q2duc0F0YTdSRHVyelRULVlzcE1wUWMzZ0dOSmxjV2NGajU0UQ?oc=5"
         },
         {
           "source": "MoneyDJ理財網",
@@ -35,6 +35,33 @@
     },
     {
       "rank": 2,
+      "title": "北北基明年4/1起 計程車起跳價漲至100元",
+      "summary": [
+        "自由時報：北北基明年4/1起 計程車起跳價漲至100元",
+        "ETtoday：北北基計程車2027年4月起百元起跳　春節每趟加收50元",
+        "公視新聞：北北基計程車明年4/1起 起跳價漲至100元、夜間130元"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "北北基明年4/1起 計程車起跳價漲至100元",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5666339"
+        },
+        {
+          "source": "ETtoday",
+          "title": "北北基計程車2027年4月起百元起跳　春節每趟加收50元",
+          "url": "https://www.ettoday.net/news/20261208/3285274.htm"
+        },
+        {
+          "source": "公視新聞",
+          "title": "北北基計程車明年4/1起 起跳價漲至100元、夜間130元",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mcXZjbEtEblNYNjBEdVRON3FiRTZObFFsa2w3akNVaFNpY3RFclJReGRkM1RITFF5czFid2NLR0kzS1hHRVpFZTJIeEZIMkU?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "未成年犯罪頻傳！ 南韓推動刑事責任年齡下降至13歲",
       "summary": [
         "自由時報：未成年犯罪頻傳！ 南韓推動刑事責任年齡下降至13歲",
@@ -61,7 +88,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "美封堵東南亞走私路線　金融時報：中國改道歐洲轉運AI晶片",
       "summary": [
         "經濟日報：美封堵東南亞走私路線　金融時報：中國改道歐洲轉運AI晶片",
@@ -88,7 +115,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "日本擬打造大型潛艦　搭載垂直發射長程飛彈",
       "summary": [
         "經濟日報：日本擬打造大型潛艦　搭載垂直發射長程飛彈",
@@ -115,7 +142,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "紐時告馬斯克 SpaceXSI，未經授權用新聞內容訓練 AI",
       "summary": [
         "科技新報：紐時告馬斯克 SpaceXSI，未經授權用新聞內容訓練 AI",
@@ -142,7 +169,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "合聖科技*現增300萬股案，獲準調降發行價格為每股180元",
       "summary": [
         "公開資訊觀測站重訊：合聖科技*現增300萬股案，獲準調降發行價格為每股180元",
@@ -163,7 +190,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "日月光投控：日月光半導體製造11/4~12/8向帆宣取得廠務工程，計約4.61億元",
       "summary": [
         "公開資訊觀測站重訊：日月光投控：日月光半導體製造11/4~12/8向帆宣取得廠務工程，計約4.61億元",
@@ -184,49 +211,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "輝達法務長眾院作證逐字稿出爐，稱不知黃仁勳在想什麼",
-      "summary": [
-        "科技新報：輝達法務長眾院作證逐字稿出爐，稱不知黃仁勳在想什麼",
-        "工商時報：輝達法務長眾院作證逐字稿出爐稱不知黃仁勳在想什麼- 國際"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "輝達法務長眾院作證逐字稿出爐，稱不知黃仁勳在想什麼",
-          "url": "https://technews.tw/2026/12/08/i-do-not-know-what-jensen-was-thinking-nvidias-legal-counsel-tim-teters-testimony-reads/"
-        },
-        {
-          "source": "工商時報",
-          "title": "輝達法務長眾院作證逐字稿出爐稱不知黃仁勳在想什麼- 國際",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sMzllekVUdUpnaWRRZ2plckVKNllaLTJsV0Y5V0gzVGZOR0EzTXU4SXZtYVJCWW44VEZRUWJ0Y2x1ZVRSQzBnSjRCS3JtNVF1NXlYQV9oMGxCNjJCakpB?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 9,
-      "title": "SpaceX併購破局　特斯拉自駕計程車與機器人計畫面臨考驗",
-      "summary": [
-        "經濟日報：SpaceX併購破局　特斯拉自駕計程車與機器人計畫面臨考驗",
-        "科技新報：SpaceX 併購破局，特斯拉自駕計程車與機器人計畫面臨考驗"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "SpaceX併購破局　特斯拉自駕計程車與機器人計畫面臨考驗",
-          "url": "https://money.udn.com/money/story/123398/9926343"
-        },
-        {
-          "source": "科技新報",
-          "title": "SpaceX 併購破局，特斯拉自駕計程車與機器人計畫面臨考驗",
-          "url": "https://technews.tw/2026/12/08/spacex-merger-fails-tesla-robotaxi-robot-plans-face-challenges/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "範斯籲強化出口管制、輝達吐光黃仁勳復職漲幅",
       "summary": [
         "科技新報：範斯籲強化出口管制、輝達吐光黃仁勳復職漲幅",
@@ -243,6 +228,27 @@
           "source": "MoneyDJ理財網",
           "title": "範斯籲強化出口管制、輝達吐光黃仁勳復職漲幅- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzVBMEQ3YndSOVNfandaWXJ5SWpvUG1ZVVdIaWo0djZLYUZOOTJtWHJ0VnZvWlVtR0toQlQzWHE4NnhSRl92amZST2dNZWhKQS1sTlNiQzBaUGlrdHJWVzRpWGZzMVR6a0pIZTlVSVJPeHVqS0lsVXVzWG9UelQ4WDBQSmdPTkFWaEtYUzlPZmRfdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "徐巧芯喊2028國民黨恐剩不到20席！吳靜怡揭「策略性示弱」：只是政治煙霧彈",
+      "summary": [
+        "自由時報：徐巧芯喊2028國民黨恐剩不到20席！吳靜怡揭「策略性示弱」：只是政治煙霧彈",
+        "中時新聞：徐巧芯預言藍委恐不到20席！沈政男喊「不會的」曝2028觀察"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "徐巧芯喊2028國民黨恐剩不到20席！吳靜怡揭「策略性示弱」：只是政治煙霧彈",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666097"
+        },
+        {
+          "source": "中時新聞",
+          "title": "徐巧芯預言藍委恐不到20席！沈政男喊「不會的」曝2028觀察",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mdEx2V0FWUWQ3NW1FN1BoaDM2V2dhR3NYLWF5Ukw1N1ZERUxwbVl0ZEhscnBHeFN0NXNFZnFDZTVuTVNTbDNLeklsdnRMcTNyMWNUT1dqenpoWjFPOXQ3bEdUb3dIRUxSUVlxaHRR?oc=5"
         }
       ]
     }
