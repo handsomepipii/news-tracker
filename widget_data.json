@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 16:26",
+  "updated_at": "2026-12-08 16:56",
   "taiwan": [
     {
       "rank": 1,
@@ -124,7 +124,7 @@
       "title": "輝達微軟 OpenAI 結盟，推動 AI 代理資料互通",
       "summary": [
         "科技新報：輝達微軟 OpenAI 結盟，推動 AI 代理資料互通",
-        "INSIDE硬塞：NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺隨身走",
+        "INSIDE硬塞：NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺帶著走",
         "科技報橘：換AI代理有必要再從頭來過嗎？ OpenAI、微軟、NVIDIA加入Notion互通倡議"
       ],
       "media_count": 3,
@@ -136,7 +136,7 @@
         },
         {
           "source": "INSIDE硬塞",
-          "title": "NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺隨身走",
+          "title": "NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺帶著走",
           "url": "https://www.inside.com.tw/article/43117-nvidia-openai-microsoft-notion-interoperable-context-ai-agents"
         },
         {
@@ -175,22 +175,28 @@
     },
     {
       "rank": 7,
-      "title": "範斯：美方告訴黃仁勳他未受調查",
+      "title": "紐時告馬斯克 SpaceXSI，未經授權用新聞內容訓練 AI",
       "summary": [
-        "自由時報：範斯：美方告訴黃仁勳他未受調查",
-        "經濟日報：美國副總統範斯：政府告訴黃仁勳他未受調查"
+        "科技新報：紐時告馬斯克 SpaceXSI，未經授權用新聞內容訓練 AI",
+        "經濟日報：紐時告馬斯克SpaceXSI　未經授權用新聞內容訓練AI",
+        "自由時報：紐時告馬斯克SpaceXSI  未經授權用新聞內容訓練AI"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "自由時報",
-          "title": "範斯：美方告訴黃仁勳他未受調查",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665988"
+          "source": "科技新報",
+          "title": "紐時告馬斯克 SpaceXSI，未經授權用新聞內容訓練 AI",
+          "url": "https://technews.tw/2026/12/08/the-new-york-times-sues-spacexs-a-i-unit-for-copyright-infringement/"
         },
         {
           "source": "經濟日報",
-          "title": "美國副總統範斯：政府告訴黃仁勳他未受調查",
-          "url": "https://money.udn.com/money/story/5599/9926123"
+          "title": "紐時告馬斯克SpaceXSI　未經授權用新聞內容訓練AI",
+          "url": "https://money.udn.com/money/story/5599/9927500"
+        },
+        {
+          "source": "自由時報",
+          "title": "紐時告馬斯克SpaceXSI  未經授權用新聞內容訓練AI",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5666671"
         }
       ]
     },
@@ -335,48 +341,6 @@
     },
     {
       "rank": 4,
-      "title": "ZDAY ETF 專為這個安全時刻打造：Hougan",
-      "summary": [
-        "Bloomberg Markets：ZDAY ETF 專為這個安全時刻打造：Hougan",
-        "Bloomberg Tech：「ZDAY」ETF 專為這個安全時刻打造：Hougan"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "ZDAY ETF 專為這個安全時刻打造：Hougan",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-07/success-of-extended-hours-depends-on-liquidity-newton-video"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "「ZDAY」ETF 專為這個安全時刻打造：Hougan",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-07/zday-etf-built-for-this-security-moment-hougan-video"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "英偉達投資者起訴董事會，要求賠償重新聘用黃仁勳造成的損失",
-      "summary": [
-        "Investing.com：英偉達投資者起訴董事會，要求賠償重新聘用黃仁勳造成的損失",
-        "Yahoo Finance：英偉達董事會因在事件發生後重新聘用黃仁勳而被投資者起訴"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "英偉達投資者起訴董事會，要求賠償重新聘用黃仁勳造成的損失",
-          "url": "https://www.investing.com/news/stock-market-news/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang-5071700"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "英偉達董事會因在事件發生後重新聘用黃仁勳而被投資者起訴",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVRGdFlXQno0Z0JtRzQyYkhOcy13Z3dwQUpRMUlsRThlUl9FMDVhWTBVSmZxdF9ZSC1rZXRIa1BUM2hZU3JVeE9NbF9ESWQzN0lvSU03M3FIUzVwSlFIcXY3bVRWbXplemxIOEJDdzNMcXV0SXctRTVtZVliZDRVVkF4bTNyLXNiMDNIZFJzV1g2Y2xSTGQyblNTVFA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "SpaceX 與特斯拉的合併毫無意義",
       "summary": [
         "Bloomberg Tech：SpaceX 與特斯拉的合併毫無意義",
@@ -397,7 +361,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "特朗普威脅如果政府停擺將從歐亞撤軍並進一步削減對烏援助",
       "summary": [
         "法廣RFI：特朗普威脅如果政府停擺將從歐亞撤軍並進一步削減對烏援助",
@@ -418,7 +382,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "澳洲起訴與中國有關的稀土公司投資者",
       "summary": [
         "Bloomberg Markets：澳洲起訴與中國有關的稀土公司投資者",
@@ -439,7 +403,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "儘管進口激增，中國貿易順差仍接近創紀錄水平",
       "summary": [
         "Bloomberg Markets：儘管進口激增，中國貿易順差仍接近創紀錄水平",
@@ -460,7 +424,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "澳洲逮捕疑似中國間諜 涉主動蒐集香港活動人士情報",
       "summary": [
         "BBC中文：澳洲逮捕疑似中國間諜 涉主動蒐集香港活動人士情報",
@@ -477,6 +441,48 @@
           "source": "Financial Times",
           "title": "澳洲逮捕涉嫌為中國從事間諜活動的公民",
           "url": "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "《紐約時報》就 Grok 問題起訴 SpaceXSI，並因涉嫌侵犯版權而尋求數十億美元賠償",
+      "summary": [
+        "Investing.com：《紐約時報》就 Grok 問題起訴 SpaceXSI，並因涉嫌侵犯版權而尋求數十億美元賠償",
+        "Financial Times：《紐約時報》起訴 SpaceX 涉嫌侵犯 Grok 版權"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "《紐約時報》就 Grok 問題起訴 SpaceXSI，並因涉嫌侵犯版權而尋求數十億美元賠償",
+          "url": "https://www.investing.com/news/stock-market-news/nyt-sues-spacexsi-over-grok-seeks-billions-for-alleged-copyright-infringement-5072658"
+        },
+        {
+          "source": "Financial Times",
+          "title": "《紐約時報》起訴 SpaceX 涉嫌侵犯 Grok 版權",
+          "url": "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "微軟、亞馬遜雲端部門受到歐盟大型科技規則的打擊",
+      "summary": [
+        "Bloomberg Tech：微軟、亞馬遜雲端部門受到歐盟大型科技規則的打擊",
+        "Investing.com：亞馬遜和微軟被勒令遵守歐盟的大型科技看門人規則"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "微軟、亞馬遜雲端部門受到歐盟大型科技規則的打擊",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules"
+        },
+        {
+          "source": "Investing.com",
+          "title": "亞馬遜和微軟被勒令遵守歐盟的大型科技看門人規則",
+          "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750"
         }
       ]
     }
