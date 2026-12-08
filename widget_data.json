@@ -1,21 +1,16 @@
 {
-  "updated_at": "2026-12-08 08:27",
+  "updated_at": "2026-12-08 08:57",
   "taiwan": [
     {
       "rank": 1,
-      "title": "估值等條件談不攏　特斯拉、SpaceX合併談判告吹",
+      "title": "估值談不攏！特斯拉與SpaceX合併談判破局 特斯拉盤前重挫逾9％",
       "summary": [
-        "經濟日報：估值等條件談不攏　特斯拉、SpaceX合併談判告吹",
         "自由時報：估值談不攏！特斯拉與SpaceX合併談判破局 特斯拉盤前重挫逾9％",
-        "鉅亨網：合併SpaceX破局！特斯拉盤前重挫逾7% 交易條件談不攏"
+        "鉅亨網：合併SpaceX破局！特斯拉盤前重挫逾7% 交易條件談不攏",
+        "經濟日報：與SpaceX合併談判破局　特斯拉早盤股價重挫逾12%"
       ],
       "media_count": 5,
       "links": [
-        {
-          "source": "經濟日報",
-          "title": "估值等條件談不攏　特斯拉、SpaceX合併談判告吹",
-          "url": "https://money.udn.com/money/story/123398/9925733"
-        },
         {
           "source": "自由時報",
           "title": "估值談不攏！特斯拉與SpaceX合併談判破局 特斯拉盤前重挫逾9％",
@@ -25,6 +20,11 @@
           "source": "鉅亨網",
           "title": "合併SpaceX破局！特斯拉盤前重挫逾7% 交易條件談不攏",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oSTd2c2ctS0wtWktCY0Ryck85RU16ZHdvM0xZWm1fR0VPTm4wRzNZanlFQVR1TERNX09aOGh4ZWhFN1NhSUFKQm5Fd3pQTGc?oc=5"
+        },
+        {
+          "source": "經濟日報",
+          "title": "與SpaceX合併談判破局　特斯拉早盤股價重挫逾12%",
+          "url": "https://money.udn.com/money/story/123398/9925958"
         },
         {
           "source": "TVBS新聞",
@@ -88,48 +88,6 @@
     },
     {
       "rank": 4,
-      "title": "又偷臭？阿扁疑沈伯洋「脆粉絲破百萬、瀏覽破億」：為什麼還贏不了？",
-      "summary": [
-        "中時新聞：又偷臭？阿扁疑沈伯洋「脆粉絲破百萬、瀏覽破億」：為什麼還贏不了？",
-        "風傳媒：沈伯洋粉絲破百萬「為何贏不了」？陳水扁認了被考倒：誰能告訴阿扁答案 | 蔣季容 | 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "又偷臭？阿扁疑沈伯洋「脆粉絲破百萬、瀏覽破億」：為什麼還贏不了？",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3dU05a1Y3cVFmRGFQZ0R3YVd5bklfVnlCWThreXF0elUwR1k3MFkwSkF4RUxoV1ZoaURZUWdNdERXZmthRWZpQWx4NTBhbUxnaDcxSXZRYUMtSWxBbU1BbFFWYVVQQWpBaXpOTXV3?oc=5"
-        },
-        {
-          "source": "風傳媒",
-          "title": "沈伯洋粉絲破百萬「為何贏不了」？陳水扁認了被考倒：誰能告訴阿扁答案 | 蔣季容 | 新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYTGdTMnYySmN5a0Rib3hxQVhjVTZubGFDQ2NZYkd5cDhCUjlsTXZoMERad0o5Wk1LTU5VdFhINUowTnNaUVpMVm1ua25vUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "以色列新總理熱門人選艾森科特所屬政黨：他不排斥攻擊伊朗",
-      "summary": [
-        "經濟日報：以色列新總理熱門人選艾森科特所屬政黨：他不排斥攻擊伊朗",
-        "自由時報：以色列新總理熱門人選艾森科特所屬政黨：他不排斥攻擊伊朗"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "以色列新總理熱門人選艾森科特所屬政黨：他不排斥攻擊伊朗",
-          "url": "https://money.udn.com/money/story/5599/9925730"
-        },
-        {
-          "source": "自由時報",
-          "title": "以色列新總理熱門人選艾森科特所屬政黨：他不排斥攻擊伊朗",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665877"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "奈及利亞42天無新增病例　宣佈伊波拉疫情結束",
       "summary": [
         "經濟日報：奈及利亞42天無新增病例　宣佈伊波拉疫情結束",
@@ -150,7 +108,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "澤倫斯基稱俄軍戰場處境「數年來最弱」　籲華府施壓莫斯科",
       "summary": [
         "經濟日報：澤倫斯基稱俄軍戰場處境「數年來最弱」　籲華府施壓莫斯科",
@@ -171,7 +129,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "2028不只輸總統！徐巧芯驚曝藍委恐跌破20席：我準備好落選",
       "summary": [
         "自由時報：2028不只輸總統！徐巧芯驚曝藍委恐跌破20席：我準備好落選",
@@ -192,7 +150,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "2027日全食落埃及　歷史學家解析古埃及「選擇性沉默」",
       "summary": [
         "經濟日報：2027日全食落埃及　歷史學家解析古埃及「選擇性沉默」",
@@ -213,7 +171,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "給前輩的助攻 「籃球之神」喬丹捐逾6億協助退役球員",
       "summary": [
         "經濟日報：給前輩的助攻 「籃球之神」喬丹捐逾6億協助退役球員",
@@ -232,61 +190,61 @@
           "url": "https://sports.ltn.com.tw/news/breakingnews/5665973"
         }
       ]
+    },
+    {
+      "rank": 9,
+      "title": "明天的天氣/明起變天！氣溫暴跌「全臺降溫轉濕涼、大雨連下4天」， 雨最大時間曝",
+      "summary": [
+        "風傳媒：明天的天氣/明起變天！氣溫暴跌「全臺降溫轉濕涼、大雨連下4天」， 雨最大時間曝",
+        "ETtoday：鋒面要來了！　明「雨最大」一路下4天"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "風傳媒",
+          "title": "明天的天氣/明起變天！氣溫暴跌「全臺降溫轉濕涼、大雨連下4天」， 雨最大時間曝",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54dGhIT045UnpWdHVsSUhCczJNZ09sWVVZcW9vaWFFV2lQVklpQXVLcXZHTF9mYXZ4cm5JXzRXY2dBQ3E5T2hpSEdqOGRwR0FZ?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "鋒面要來了！　明「雨最大」一路下4天",
+          "url": "https://www.ettoday.net/news/20261208/3284999.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "破獲罕見精舍製毒案！幹員攻堅前獲觀音菩薩託夢 行動當天如有神助",
+      "summary": [
+        "自由時報：破獲罕見精舍製毒案！幹員攻堅前獲觀音菩薩託夢 行動當天如有神助",
+        "ETtoday：港籍AV女優繪麗奈睽違3年再回歸！新作主打「in臺灣」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "破獲罕見精舍製毒案！幹員攻堅前獲觀音菩薩託夢 行動當天如有神助",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5665961"
+        },
+        {
+          "source": "ETtoday",
+          "title": "港籍AV女優繪麗奈睽違3年再回歸！新作主打「in臺灣」",
+          "url": "https://www.ettoday.net/news/20261208/3284976.htm"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "特斯拉和 SpaceX 結束了轟動一時的合併談判",
+      "title": "SpaceX 和特斯拉放棄合併，無法就特斯拉價值達成一致",
       "summary": [
-        "Financial Times：特斯拉和 SpaceX 結束了轟動一時的合併談判",
-        "MarketWatch：SpaceX 合併談判取消，特斯拉股價下跌",
-        "Yahoo Finance：特斯拉和 SpaceX 取消合併談判"
-      ],
-      "media_count": 5,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "特斯拉和 SpaceX 結束了轟動一時的合併談判",
-          "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1"
-        },
-        {
-          "source": "MarketWatch",
-          "title": "SpaceX 合併談判取消，特斯拉股價下跌",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ05xaDJPLTk1bV9tdVhzUUoyaU5ZNVJKRUdfSUVSVWo1SlF1aTdCSGZpNkt5UWR2V3ZYMHZQOTc4QUNjZXhhSmNGODgxd0JfbDIzczdyMW1vWDlPZWhKWHQtQ3pTTklkcVpFMEFUaEVPX1d0dUpDYnJLNVVoSERfRmJSeXExbWdGemtSZE9oRGRPSDEwVkNrNHcxSkM1R2xIclE?oc=5"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "特斯拉和 SpaceX 取消合併談判",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQck5pT3RsQVN4Wmw0SjJJRFpnUnJfS2lvc01DSnJGMmJjaDBGa09SeENTekVfaHFuLUs5cF9xRXF6NDdXN1FwSUNlWUFKZGdGSlVtR2E2NjVCbWpJMldJNHZzTmRQRk9PMi1VaUxxaTdvbjhOb1FiNFljcy1ySkYySWluTndtaVZ0eGpvRHE0Wld4OGdLcmtta25pRlpWRFVMeTMxdg?oc=5"
-        },
-        {
-          "source": "Investing.com",
-          "title": "即時檢視：特斯拉和 SpaceX 結束合併談判",
-          "url": "https://www.investing.com/news/stock-market-news/instant-view-tesla-spacex-end-merger-talks-5070793"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "特斯拉和 SpaceX 終止合併討論",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-and-spacex-terminate-merger-discussions-video"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "特斯拉和 SpaceX 放棄大型合併",
-      "summary": [
-        "The Verge：特斯拉和 SpaceX 放棄大型合併",
         "Ars Technica：SpaceX 和特斯拉放棄合併，無法就特斯拉價值達成一致",
-        "Yahoo Finance：特斯拉與 SpaceX 合併失敗的贏家與輸家"
+        "Yahoo Finance：特斯拉與 SpaceX 合併失敗的贏家與輸家",
+        "Investing.com：馬斯克的 SpaceX 合併計畫失敗，特斯拉股價暴跌"
       ],
       "media_count": 5,
       "links": [
-        {
-          "source": "The Verge",
-          "title": "特斯拉和 SpaceX 放棄大型合併",
-          "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger"
-        },
         {
           "source": "Ars Technica",
           "title": "SpaceX 和特斯拉放棄合併，無法就特斯拉價值達成一致",
@@ -306,6 +264,48 @@
           "source": "Bloomberg Tech",
           "title": "特斯拉與 SpaceX 合併失敗讓投資人處於十字路口",
           "url": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-spacex-partnerships-survive-merger-collapse-video"
+        },
+        {
+          "source": "WSJ Markets",
+          "title": "SpaceX 與特斯拉合併未能啟動",
+          "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "特斯拉和 SpaceX 終止合併討論",
+      "summary": [
+        "Bloomberg Tech：特斯拉和 SpaceX 終止合併討論",
+        "TechCrunch：特斯拉與 SpaceX 因估值分歧而取消合併",
+        "Bloomberg Markets：SpaceX 和特斯拉取消了這次轟動一時的合併談判"
+      ],
+      "media_count": 5,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "特斯拉和 SpaceX 終止合併討論",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-and-spacex-terminate-merger-discussions-video"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "特斯拉與 SpaceX 因估值分歧而取消合併",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "SpaceX 和特斯拉取消了這次轟動一時的合併談判",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/spacex-tesla-call-off-talks-for-merger-video"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "特斯拉與 SpaceX 結束估值僵局的大型合併談判",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVhyZEtVQW12Ti1XeEY1RTc2N3QtMGRrVVU0a1JHSkdpeDZCVzJBck11SXEtYTg2eFg2amc3QV9QRHdCdVdvZC1UT3pmLUxtLVJxdl9oTnNvX05YUGZzdGZ4SHNOaE9vTVZaVnJtdlV3VXpBZm5McW9lR1d6VXk4bnZrb3pEMnRaMEtxcHBhVVZIQ2o1eW5TdWRzdzQzVFY1ZFZITVNFcHh6R3M?oc=5"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "SpaceX 和特斯拉結束業務整合談判，未能就條款達成協議",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261208de88069"
         }
       ]
     },
