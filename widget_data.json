@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-08 14:29",
+  "updated_at": "2026-12-08 14:57",
   "taiwan": [
     {
       "rank": 1,
+      "title": "馬斯克打造AI巨獸夢碎！　特斯拉、SpaceX合併破局",
+      "summary": [
+        "ETtoday：馬斯克打造AI巨獸夢碎！　特斯拉、SpaceX合併破局",
+        "工商時報：估值談不攏特斯拉、SpaceX合併破局- 日報",
+        "INSIDE硬塞：Tesla 與 SpaceX 合併破局！估值談不攏，TSLA 盤前重挫逾 9%"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "馬斯克打造AI巨獸夢碎！　特斯拉、SpaceX合併破局",
+          "url": "https://www.ettoday.net/news/20261208/3285008.htm"
+        },
+        {
+          "source": "工商時報",
+          "title": "估值談不攏特斯拉、SpaceX合併破局- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42ZjRmV2lLOGtxTi10d3dlSGpSaWt5M09TNmxNVEI5YXdHRVN3ZnJKNF92VGQ2dEdMVzh0RW1ucjZqVmoxa1owTnFFNXJvWnNwdC03cTZiYjRtbUVpM29Z?oc=5"
+        },
+        {
+          "source": "INSIDE硬塞",
+          "title": "Tesla 與 SpaceX 合併破局！估值談不攏，TSLA 盤前重挫逾 9%",
+          "url": "https://www.inside.com.tw/article/43119-tesla-spacex-terminate-merger-talks-valuation-special-committees-dissolved-tsla-premarket"
+        },
+        {
+          "source": "商業周刊",
+          "title": "特斯拉、SpaceX史上最大合併案告吹！3大破局原因一次看",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fWUZESWtyN0hvZjlHWk9Mbm83Q2xrc2hxc3R3SkQzM05JT240UWFTZFRiMDNYU2hqbkVsYzM2SWs1Q2duc0F0YTdSRHVyelRULVlzcE1wUWMzZ0dOSmxjV2NGajU0UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
       "summary": [
         "自由時報：川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
@@ -25,33 +57,6 @@
           "source": "ETtoday",
           "title": "川普警告美政府若停擺　恐被迫撤出亞洲、歐洲美軍",
           "url": "https://www.ettoday.net/news/20261208/3285013.htm"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "馬斯克打造AI巨獸夢碎！　特斯拉、SpaceX合併破局",
-      "summary": [
-        "ETtoday：馬斯克打造AI巨獸夢碎！　特斯拉、SpaceX合併破局",
-        "工商時報：估值談不攏特斯拉、SpaceX合併破局- 日報",
-        "商業周刊：特斯拉、SpaceX史上最大合併案告吹！3大破局原因一次看"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "馬斯克打造AI巨獸夢碎！　特斯拉、SpaceX合併破局",
-          "url": "https://www.ettoday.net/news/20261208/3285008.htm"
-        },
-        {
-          "source": "工商時報",
-          "title": "估值談不攏特斯拉、SpaceX合併破局- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42ZjRmV2lLOGtxTi10d3dlSGpSaWt5M09TNmxNVEI5YXdHRVN3ZnJKNF92VGQ2dEdMVzh0RW1ucjZqVmoxa1owTnFFNXJvWnNwdC03cTZiYjRtbUVpM29Z?oc=5"
-        },
-        {
-          "source": "商業周刊",
-          "title": "特斯拉、SpaceX史上最大合併案告吹！3大破局原因一次看",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fWUZESWtyN0hvZjlHWk9Mbm83Q2xrc2hxc3R3SkQzM05JT240UWFTZFRiMDNYU2hqbkVsYzM2SWs1Q2duc0F0YTdSRHVyelRULVlzcE1wUWMzZ0dOSmxjV2NGajU0UQ?oc=5"
         }
       ]
     },
@@ -114,7 +119,7 @@
       "title": "輝達微軟 OpenAI 結盟，推動 AI 代理資料互通",
       "summary": [
         "科技新報：輝達微軟 OpenAI 結盟，推動 AI 代理資料互通",
-        "INSIDE硬塞：NVIDIA、OpenAI、微軟與Notion群組AI Agent互通聯盟！技能、指令與知識庫要能跨平臺帶著走",
+        "INSIDE硬塞：NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺隨身走",
         "科技報橘：換AI代理有必要再從頭來過嗎？ OpenAI、微軟、NVIDIA加入Notion互通倡議"
       ],
       "media_count": 3,
@@ -126,7 +131,7 @@
         },
         {
           "source": "INSIDE硬塞",
-          "title": "NVIDIA、OpenAI、微軟與Notion群組AI Agent互通聯盟！技能、指令與知識庫要能跨平臺帶著走",
+          "title": "NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺隨身走",
           "url": "https://www.inside.com.tw/article/43117-nvidia-openai-microsoft-notion-interoperable-context-ai-agents"
         },
         {
@@ -165,85 +170,85 @@
     },
     {
       "rank": 7,
-      "title": "港籍AV女優繪麗奈睽違3年再回歸！新作主打「in臺灣」",
+      "title": "吃飯都成問題還要捐錢？北韓手機App辦「群眾募資」造軍艦 變相強迫愛國捐款",
       "summary": [
-        "ETtoday：港籍AV女優繪麗奈睽違3年再回歸！新作主打「in臺灣」",
-        "自由時報：前媳婦違約未付生活費又鎖主臥 新竹地院判吐出房地歸公同共有"
+        "自由時報：吃飯都成問題還要捐錢？北韓手機App辦「群眾募資」造軍艦 變相強迫愛國捐款",
+        "ETtoday：北韓手機App推愛國捐款　民眾被逼「捐錢造軍艦」"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "港籍AV女優繪麗奈睽違3年再回歸！新作主打「in臺灣」",
-          "url": "https://www.ettoday.net/news/20261208/3284976.htm"
+          "source": "自由時報",
+          "title": "吃飯都成問題還要捐錢？北韓手機App辦「群眾募資」造軍艦 變相強迫愛國捐款",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665972"
         },
         {
-          "source": "自由時報",
-          "title": "前媳婦違約未付生活費又鎖主臥 新竹地院判吐出房地歸公同共有",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5666220"
+          "source": "ETtoday",
+          "title": "北韓手機App推愛國捐款　民眾被逼「捐錢造軍艦」",
+          "url": "https://www.ettoday.net/news/20261208/3285007.htm"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "馬斯克 AI 巨獸合成失敗 SpaceX 併特斯拉破局",
+      "title": "中國移民廚師命案　紐約市長稱川普準發家屬簽證",
       "summary": [
-        "經濟日報：馬斯克 AI 巨獸合成失敗 SpaceX 併特斯拉破局",
-        "科技新報：SpaceX 併購破局，特斯拉自駕計程車與機器人計畫面臨考驗"
+        "自由時報：中國移民廚師命案　紐約市長稱川普準發家屬簽證",
+        "經濟日報：中國移民廚師命案　紐約市長稱川普準發家屬簽證"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "馬斯克 AI 巨獸合成失敗 SpaceX 併特斯拉破局",
-          "url": "https://money.udn.com/money/story/123398/9925985"
+          "source": "自由時報",
+          "title": "中國移民廚師命案　紐約市長稱川普準發家屬簽證",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665979"
         },
         {
-          "source": "科技新報",
-          "title": "SpaceX 併購破局，特斯拉自駕計程車與機器人計畫面臨考驗",
-          "url": "https://technews.tw/2026/12/08/spacex-merger-fails-tesla-robotaxi-robot-plans-face-challenges/"
+          "source": "經濟日報",
+          "title": "中國移民廚師命案　紐約市長稱川普準發家屬簽證",
+          "url": "https://money.udn.com/money/story/10511/9926088"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "與SpaceX合併談判宣告破局　特斯拉早盤股價重挫逾12%",
+      "title": "範斯：美方告訴黃仁勳他未受調查",
       "summary": [
-        "ETtoday：與SpaceX合併談判宣告破局　特斯拉早盤股價重挫逾12%",
-        "INSIDE硬塞：Tesla 與 SpaceX 合併破局！估值談不攏，TSLA 盤前重挫逾 9%"
+        "自由時報：範斯：美方告訴黃仁勳他未受調查",
+        "經濟日報：美國副總統範斯：政府告訴黃仁勳他未受調查"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "與SpaceX合併談判宣告破局　特斯拉早盤股價重挫逾12%",
-          "url": "https://finance.ettoday.net/news/3284983"
+          "source": "自由時報",
+          "title": "範斯：美方告訴黃仁勳他未受調查",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665988"
         },
         {
-          "source": "INSIDE硬塞",
-          "title": "Tesla 與 SpaceX 合併破局！估值談不攏，TSLA 盤前重挫逾 9%",
-          "url": "https://www.inside.com.tw/article/43119-tesla-spacex-terminate-merger-talks-valuation-special-committees-dissolved-tsla-premarket"
+          "source": "經濟日報",
+          "title": "美國副總統範斯：政府告訴黃仁勳他未受調查",
+          "url": "https://money.udn.com/money/story/5599/9926123"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "墨西哥2027年調漲最低工資10.5%　來到1萬588披索",
+      "title": "性侵30名未成年Coser！ 「色影師」賣機車湊錢和解4人減刑1年",
       "summary": [
-        "經濟日報：墨西哥2027年調漲最低工資10.5%　來到1萬588披索",
-        "自由時報：墨西哥2027年調漲最低工資10.5%　來到1萬588披索"
+        "自由時報：性侵30名未成年Coser！ 「色影師」賣機車湊錢和解4人減刑1年",
+        "中時新聞：性侵30名少女Coser！「攝淫師」拍6817不雅片重判 賣機車賠4人減1年"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "墨西哥2027年調漲最低工資10.5%　來到1萬588披索",
-          "url": "https://money.udn.com/money/story/5599/9926095"
+          "source": "自由時報",
+          "title": "性侵30名未成年Coser！ 「色影師」賣機車湊錢和解4人減刑1年",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5665984"
         },
         {
-          "source": "自由時報",
-          "title": "墨西哥2027年調漲最低工資10.5%　來到1萬588披索",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5665983"
+          "source": "中時新聞",
+          "title": "性侵30名少女Coser！「攝淫師」拍6817不雅片重判 賣機車賠4人減1年",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wUEYxR01fMGc4bElqMmJYWE5vLWRBVjlCMEkzcW5lOW5NdnRkQ0tHVVBWYzI3bGIyQnY0dDJ1TmItNUc1TjA4RXRvV2h6MXo0NTdka1ZaYmVvbzVpcE1KMnRqLUhIVzNOT1FrelNB?oc=5"
         }
       ]
     }
@@ -281,7 +286,7 @@
       "title": "特斯拉與 SpaceX 合併失敗讓投資人處於十字路口",
       "summary": [
         "Bloomberg Tech：特斯拉與 SpaceX 合併失敗讓投資人處於十字路口",
-        "Investing.com：SpaceX 交易失敗後，特斯拉麵臨證明 Cyber​​cab、Optimus 計畫的壓力"
+        "Investing.com：SpaceX交易失敗後，特斯拉麵臨證明Cyber​​cab、Optimus計畫的壓力"
       ],
       "media_count": 2,
       "links": [
@@ -292,7 +297,7 @@
         },
         {
           "source": "Investing.com",
-          "title": "SpaceX 交易失敗後，特斯拉麵臨證明 Cyber​​cab、Optimus 計畫的壓力",
+          "title": "SpaceX交易失敗後，特斯拉麵臨證明Cyber​​cab、Optimus計畫的壓力",
           "url": "https://www.investing.com/news/stock-market-news/tesla-faces-pressure-to-prove-cybercab-optimus-plans-after-spacex-deal-collapse-5071698"
         }
       ]
@@ -362,21 +367,21 @@
     },
     {
       "rank": 6,
-      "title": "TPG 正在洽談以 65 億美元收購 ParetoHealth",
+      "title": "TPG正在洽談以65億美元收購ParetoHealth",
       "summary": [
-        "Investing.com：TPG 正在洽談以 65 億美元收購 ParetoHealth",
-        "Bloomberg Markets：據稱 TPG 將以近 65 億美元收購 ParetoHealth"
+        "Investing.com：TPG正在洽談以65億美元收購ParetoHealth",
+        "Bloomberg Markets：宣佈 TPG 接近 65 億美元收購 ParetoHealth"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Investing.com",
-          "title": "TPG 正在洽談以 65 億美元收購 ParetoHealth",
+          "title": "TPG正在洽談以65億美元收購ParetoHealth",
           "url": "https://www.investing.com/news/stock-market-news/tpg-in-talks-to-buy-paretohealth-for-65-billion--bloomberg-93CH-5071657"
         },
         {
           "source": "Bloomberg Markets",
-          "title": "據稱 TPG 將以近 65 億美元收購 ParetoHealth",
+          "title": "宣佈 TPG 接近 65 億美元收購 ParetoHealth",
           "url": "https://www.bloomberg.com/news/articles/2026-12-07/tpg-said-to-near-6-5-billion-deal-for-paretohealth"
         }
       ]
