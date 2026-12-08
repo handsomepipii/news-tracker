@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 13:56",
+  "updated_at": "2026-12-08 14:29",
   "taiwan": [
     {
       "rank": 1,
@@ -114,7 +114,7 @@
       "title": "輝達微軟 OpenAI 結盟，推動 AI 代理資料互通",
       "summary": [
         "科技新報：輝達微軟 OpenAI 結盟，推動 AI 代理資料互通",
-        "INSIDE硬塞：NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺帶著走",
+        "INSIDE硬塞：NVIDIA、OpenAI、微軟與Notion群組AI Agent互通聯盟！技能、指令與知識庫要能跨平臺帶著走",
         "科技報橘：換AI代理有必要再從頭來過嗎？ OpenAI、微軟、NVIDIA加入Notion互通倡議"
       ],
       "media_count": 3,
@@ -126,7 +126,7 @@
         },
         {
           "source": "INSIDE硬塞",
-          "title": "NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺帶著走",
+          "title": "NVIDIA、OpenAI、微軟與Notion群組AI Agent互通聯盟！技能、指令與知識庫要能跨平臺帶著走",
           "url": "https://www.inside.com.tw/article/43117-nvidia-openai-microsoft-notion-interoperable-context-ai-agents"
         },
         {
@@ -165,27 +165,6 @@
     },
     {
       "rank": 7,
-      "title": "中國移民廚師命案　紐約市長稱川普準發家屬簽證",
-      "summary": [
-        "經濟日報：中國移民廚師命案　紐約市長稱川普準發家屬簽證",
-        "自由時報：中國移民廚師命案　紐約市長稱川普準發家屬簽證"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "中國移民廚師命案　紐約市長稱川普準發家屬簽證",
-          "url": "https://money.udn.com/money/story/5599/9926088"
-        },
-        {
-          "source": "自由時報",
-          "title": "中國移民廚師命案　紐約市長稱川普準發家屬簽證",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665979"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "港籍AV女優繪麗奈睽違3年再回歸！新作主打「in臺灣」",
       "summary": [
         "ETtoday：港籍AV女優繪麗奈睽違3年再回歸！新作主打「in臺灣」",
@@ -206,7 +185,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "馬斯克 AI 巨獸合成失敗 SpaceX 併特斯拉破局",
       "summary": [
         "經濟日報：馬斯克 AI 巨獸合成失敗 SpaceX 併特斯拉破局",
@@ -227,7 +206,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "與SpaceX合併談判宣告破局　特斯拉早盤股價重挫逾12%",
       "summary": [
         "ETtoday：與SpaceX合併談判宣告破局　特斯拉早盤股價重挫逾12%",
@@ -244,6 +223,27 @@
           "source": "INSIDE硬塞",
           "title": "Tesla 與 SpaceX 合併破局！估值談不攏，TSLA 盤前重挫逾 9%",
           "url": "https://www.inside.com.tw/article/43119-tesla-spacex-terminate-merger-talks-valuation-special-committees-dissolved-tsla-premarket"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "墨西哥2027年調漲最低工資10.5%　來到1萬588披索",
+      "summary": [
+        "經濟日報：墨西哥2027年調漲最低工資10.5%　來到1萬588披索",
+        "自由時報：墨西哥2027年調漲最低工資10.5%　來到1萬588披索"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "墨西哥2027年調漲最低工資10.5%　來到1萬588披索",
+          "url": "https://money.udn.com/money/story/5599/9926095"
+        },
+        {
+          "source": "自由時報",
+          "title": "墨西哥2027年調漲最低工資10.5%　來到1萬588披索",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5665983"
         }
       ]
     }
@@ -281,7 +281,7 @@
       "title": "特斯拉與 SpaceX 合併失敗讓投資人處於十字路口",
       "summary": [
         "Bloomberg Tech：特斯拉與 SpaceX 合併失敗讓投資人處於十字路口",
-        "Investing.com：SpaceX交易失敗後，特斯拉麵臨證明Cyber​​cab、Optimus計畫的壓力"
+        "Investing.com：SpaceX 交易失敗後，特斯拉麵臨證明 Cyber​​cab、Optimus 計畫的壓力"
       ],
       "media_count": 2,
       "links": [
@@ -292,7 +292,7 @@
         },
         {
           "source": "Investing.com",
-          "title": "SpaceX交易失敗後，特斯拉麵臨證明Cyber​​cab、Optimus計畫的壓力",
+          "title": "SpaceX 交易失敗後，特斯拉麵臨證明 Cyber​​cab、Optimus 計畫的壓力",
           "url": "https://www.investing.com/news/stock-market-news/tesla-faces-pressure-to-prove-cybercab-optimus-plans-after-spacex-deal-collapse-5071698"
         }
       ]
@@ -320,6 +320,27 @@
     },
     {
       "rank": 4,
+      "title": "紐約中國移民廚師梁傑財遇害案，目前已知的案情",
+      "summary": [
+        "BBC中文：紐約中國移民廚師梁傑財遇害案，目前已知的案情",
+        "紐約時報中文：華裔廚師被毆致死案：亞裔要求伸張正義，兇手被控謀殺- 紐約時報中文網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "紐約中國移民廚師梁傑財遇害案，目前已知的案情",
+          "url": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "紐約時報中文",
+          "title": "華裔廚師被毆致死案：亞裔要求伸張正義，兇手被控謀殺- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUVZzRjB5Y3pmeXJuc3I5Tjh3cVdBd3RpY19DV0FnLVhWbjRwYkc1aFRUQkRJNThWV0pwWVk3RlNzYnNFbG52YkZYTmdwa2g2YVptN3FBTHNLRmkyLVYxVE5pQWRkUDVEWTdsTlllVzRlVmdDUGpwenlNeXE3S1dPdjdyVmFLTFNxTm96cE1vUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "人工智慧的突破引發了新的加密擔憂",
       "summary": [
         "Bloomberg Tech：人工智慧的突破引發了新的加密擔憂",
@@ -340,28 +361,28 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "TPG正在洽談以65億美元收購ParetoHealth",
+      "rank": 6,
+      "title": "TPG 正在洽談以 65 億美元收購 ParetoHealth",
       "summary": [
-        "Investing.com：TPG正在洽談以65億美元收購ParetoHealth",
-        "Bloomberg Markets：宣佈 TPG 接近 65 億美元收購 ParetoHealth"
+        "Investing.com：TPG 正在洽談以 65 億美元收購 ParetoHealth",
+        "Bloomberg Markets：據稱 TPG 將以近 65 億美元收購 ParetoHealth"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Investing.com",
-          "title": "TPG正在洽談以65億美元收購ParetoHealth",
+          "title": "TPG 正在洽談以 65 億美元收購 ParetoHealth",
           "url": "https://www.investing.com/news/stock-market-news/tpg-in-talks-to-buy-paretohealth-for-65-billion--bloomberg-93CH-5071657"
         },
         {
           "source": "Bloomberg Markets",
-          "title": "宣佈 TPG 接近 65 億美元收購 ParetoHealth",
+          "title": "據稱 TPG 將以近 65 億美元收購 ParetoHealth",
           "url": "https://www.bloomberg.com/news/articles/2026-12-07/tpg-said-to-near-6-5-billion-deal-for-paretohealth"
         }
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "ZDAY ETF 專為這個安全時刻打造：Hougan",
       "summary": [
         "Bloomberg Markets：ZDAY ETF 專為這個安全時刻打造：Hougan",
@@ -382,7 +403,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "英偉達投資者起訴董事會，要求賠償重新聘用黃仁勳造成的損失",
       "summary": [
         "Investing.com：英偉達投資者起訴董事會，要求賠償重新聘用黃仁勳造成的損失",
@@ -403,7 +424,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "SpaceX 與特斯拉的合併毫無意義",
       "summary": [
         "Bloomberg Tech：SpaceX 與特斯拉的合併毫無意義",
@@ -424,7 +445,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "特朗普威脅如果政府停擺將從歐亞撤軍並進一步削減對烏援助",
       "summary": [
         "法廣RFI：特朗普威脅如果政府停擺將從歐亞撤軍並進一步削減對烏援助",
@@ -441,27 +462,6 @@
           "source": "Financial Times",
           "title": "川普威脅要削減對烏克蘭的軍事援助",
           "url": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "澳洲起訴與中國有關的稀土公司投資者",
-      "summary": [
-        "Bloomberg Markets：澳洲起訴與中國有關的稀土公司投資者",
-        "CNBC：澳洲指控一名涉嫌中國外國干涉的男子"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "澳洲起訴與中國有關的稀土公司投資者",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors"
-        },
-        {
-          "source": "CNBC",
-          "title": "澳洲指控一名涉嫌中國外國干涉的男子",
-          "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html"
         }
       ]
     }
