@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-09 03:58",
+  "updated_at": "2026-12-09 04:27",
   "taiwan": [
     {
       "rank": 1,
-      "title": "紐時告馬斯克 SpaceXSI，未經授權用新聞內容訓練 AI",
-      "summary": [
-        "科技新報：紐時告馬斯克 SpaceXSI，未經授權用新聞內容訓練 AI",
-        "經濟日報：紐時告馬斯克SpaceXSI　未經授權用新聞內容訓練AI",
-        "自由時報：紐時告馬斯克SpaceXSI  未經授權用新聞內容訓練AI"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "紐時告馬斯克 SpaceXSI，未經授權用新聞內容訓練 AI",
-          "url": "https://technews.tw/2026/12/08/the-new-york-times-sues-spacexs-a-i-unit-for-copyright-infringement/"
-        },
-        {
-          "source": "經濟日報",
-          "title": "紐時告馬斯克SpaceXSI　未經授權用新聞內容訓練AI",
-          "url": "https://money.udn.com/money/story/5599/9927500"
-        },
-        {
-          "source": "自由時報",
-          "title": "紐時告馬斯克SpaceXSI  未經授權用新聞內容訓練AI",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5666671"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "合聖科技*現增300萬股案，獲準調降發行價格為每股180元",
       "summary": [
         "公開資訊觀測站重訊：合聖科技*現增300萬股案，獲準調降發行價格為每股180元",
@@ -50,7 +23,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "日月光投控：臺灣福雷電子取得高雄仁武產業園區土地使用權資產，預計約6.52億元",
       "summary": [
         "公開資訊觀測站重訊：日月光投控：臺灣福雷電子取得高雄仁武產業園區土地使用權資產，預計約6.52億元",
@@ -71,7 +44,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "日月光投控：日月光半導體製造11/4~12/8向帆宣取得廠務工程，計約4.61億元",
       "summary": [
         "公開資訊觀測站重訊：日月光投控：日月光半導體製造11/4~12/8向帆宣取得廠務工程，計約4.61億元",
@@ -92,7 +65,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "子對母施暴加重其刑1/2  二審法官認「權威性孝道」聲請釋憲 憲法法庭不受理",
       "summary": [
         "自由時報：子對母施暴加重其刑1/2  二審法官認「權威性孝道」聲請釋憲 憲法法庭不受理",
@@ -113,7 +86,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "馬年房市死魚盤量縮創10年新低 北市房仲公會：羊年可望築底回穩",
       "summary": [
         "財訊：馬年房市死魚盤量縮創10年新低 北市房仲公會：羊年可望築底回穩",
@@ -134,7 +107,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "日本擬打造大型「垂發潛艦」！2031年度前開工 核動力也納研議",
       "summary": [
         "自由時報：日本擬打造大型「垂發潛艦」！2031年度前開工 核動力也納研議",
@@ -155,7 +128,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "國巨*11月營收創新高！股民嘆：再強營收也難撼動上方套牢冤魂",
       "summary": [
         "自由時報：國巨*11月營收創新高！股民嘆：再強營收也難撼動上方套牢冤魂",
@@ -176,7 +149,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "「觀光客必去」沖繩國際通驚傳大火！延燒近2小時未滅緊急管制",
       "summary": [
         "自由時報：「觀光客必去」沖繩國際通驚傳大火！延燒近2小時未滅緊急管制",
@@ -197,7 +170,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "鄭文燦涉貪案開庭！審判長兩度要律師「惦惦」 更斥前都發局長「胡說八道」",
       "summary": [
         "自由時報：鄭文燦涉貪案開庭！審判長兩度要律師「惦惦」 更斥前都發局長「胡說八道」",
@@ -214,6 +187,27 @@
           "source": "中時新聞",
           "title": "鄭文燦案開庭爆火氣！ 審判長2度喝斥律師「惦惦」",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xUERVeXEzbWdOa3ZKZEFPY1A5cFUtZlNVNUwtdVpERm1IN01nZXBzNjJrSjVvLVB1YmlWRGpRMENVY2lJQzRnMm1ZcVM1QTRUNXFyUGdHN0kyZVBsc2JhdEd2dVN1RHZIZ043WUdB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "關係跌谷底！五角大廈擬排除加拿大 參與部分美軍演、兵推",
+      "summary": [
+        "自由時報：關係跌谷底！五角大廈擬排除加拿大 參與部分美軍演、兵推",
+        "經濟日報：美加軍事關係疑生變　紐時：美擬排除加拿大參與部分軍演兵推"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "關係跌谷底！五角大廈擬排除加拿大 參與部分美軍演、兵推",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5666911"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美加軍事關係疑生變　紐時：美擬排除加拿大參與部分軍演兵推",
+          "url": "https://money.udn.com/money/story/5599/9928150"
         }
       ]
     }
@@ -360,27 +354,6 @@
     },
     {
       "rank": 6,
-      "title": "微軟、亞馬遜雲端部門受到歐盟大型科技規則的打擊",
-      "summary": [
-        "Bloomberg Tech：微軟、亞馬遜雲端部門受到歐盟大型科技規則的打擊",
-        "Investing.com：亞馬遜和微軟被勒令遵守歐盟的大型科技看門人規則"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "微軟、亞馬遜雲端部門受到歐盟大型科技規則的打擊",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules"
-        },
-        {
-          "source": "Investing.com",
-          "title": "亞馬遜和微軟被勒令遵守歐盟的大型科技看門人規則",
-          "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "航空燃油帳單創紀錄 2027 年航空公司利潤將下降",
       "summary": [
         "Bloomberg Markets：航空燃油帳單創紀錄 2027 年航空公司利潤將下降",
@@ -401,7 +374,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美國銀行的雷德勒表示，市場開始感受到人工智慧繁榮的頂峰",
       "summary": [
         "Bloomberg Tech：美國銀行的雷德勒表示，市場開始感受到人工智慧繁榮的頂峰",
@@ -422,7 +395,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Mamdani 尋求對華爾街和紐約富人增稅 80 億美元",
       "summary": [
         "Bloomberg Markets：Mamdani 尋求對華爾街和紐約富人增稅 80 億美元",
@@ -443,7 +416,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "微軟尋求對「最危險」人工智慧功能的法律限制",
       "summary": [
         "Bloomberg Tech：微軟尋求對「最危險」人工智慧功能的法律限制",
@@ -460,6 +433,27 @@
           "source": "Investing.com",
           "title": "微軟呼籲制定人工智慧安全法和人類控制措施",
           "url": "https://www.investing.com/news/stock-market-news/microsoft-calls-for-ai-safety-laws-and-human-control-measures-5073399"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "英偉達律師證詞反駁執行長黃的記憶故障",
+      "summary": [
+        "Bloomberg Tech：英偉達律師證詞反駁執行長黃的記憶故障",
+        "Bloomberg Markets：英偉達頂尖律師反駁黃仁勳在國會山莊的證詞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "英偉達律師證詞反駁執行長黃的記憶故障",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/nvidia-lawyer-testimony-counters-huang-s-memory-failures-video"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "英偉達頂尖律師反駁黃仁勳在國會山莊的證詞",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-surveillance-12-8-2026-video"
         }
       ]
     }
