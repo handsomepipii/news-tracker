@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-08 15:57",
+  "updated_at": "2026-12-08 16:26",
   "taiwan": [
     {
       "rank": 1,
       "title": "馬斯克打造AI巨獸夢碎！　特斯拉、SpaceX合併破局",
       "summary": [
         "ETtoday：馬斯克打造AI巨獸夢碎！　特斯拉、SpaceX合併破局",
-        "工商時報：估值談不攏特斯拉、SpaceX合併破局- 日報",
-        "INSIDE硬塞：Tesla 與 SpaceX 合併破局！估值談不攏，TSLA 盤前重挫逾 9%"
+        "科技新報：SpaceX、特斯拉併購破局  分析：股東未必吃虧",
+        "工商時報：估值談不攏特斯拉、SpaceX合併破局- 日報"
       ],
-      "media_count": 4,
+      "media_count": 5,
       "links": [
         {
           "source": "ETtoday",
@@ -17,19 +17,24 @@
           "url": "https://www.ettoday.net/news/20261208/3285008.htm"
         },
         {
+          "source": "科技新報",
+          "title": "SpaceX、特斯拉併購破局  分析：股東未必吃虧",
+          "url": "https://finance.technews.tw/2026/12/08/spacex-tesla-merger-fails-shareholder-impact-analysis/"
+        },
+        {
           "source": "工商時報",
           "title": "估值談不攏特斯拉、SpaceX合併破局- 日報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42ZjRmV2lLOGtxTi10d3dlSGpSaWt5M09TNmxNVEI5YXdHRVN3ZnJKNF92VGQ2dEdMVzh0RW1ucjZqVmoxa1owTnFFNXJvWnNwdC03cTZiYjRtbUVpM29Z?oc=5"
         },
         {
-          "source": "INSIDE硬塞",
-          "title": "Tesla 與 SpaceX 合併破局！估值談不攏，TSLA 盤前重挫逾 9%",
-          "url": "https://www.inside.com.tw/article/43119-tesla-spacex-terminate-merger-talks-valuation-special-committees-dissolved-tsla-premarket"
-        },
-        {
           "source": "商業周刊",
           "title": "特斯拉、SpaceX史上最大合併案告吹！3大破局原因一次看",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fWUZESWtyN0hvZjlHWk9Mbm83Q2xrc2hxc3R3SkQzM05JT240UWFTZFRiMDNYU2hqbkVsYzM2SWs1Q2duc0F0YTdSRHVyelRULVlzcE1wUWMzZ0dOSmxjV2NGajU0UQ?oc=5"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "SpaceX、特斯拉併購破局分析：股東未必吃虧- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYW9MQVRUQTk2WUdULUswMEJxZGJwS1B6ZFkyXzh1WlJETElGeWFJV01pTld4NWZZX1otSl9hS2xqQlI4empYSHRGVktUTm9udEZnejFtSENTWlhFeGlYOWY1OEJkeGwxZHJDQ3pnVjhjZ3ZwUjRJbUdpLUVibzJXclFSOUxZMEpsT3Z2eW52Y2xNQQ?oc=5"
         }
       ]
     },
@@ -119,7 +124,7 @@
       "title": "輝達微軟 OpenAI 結盟，推動 AI 代理資料互通",
       "summary": [
         "科技新報：輝達微軟 OpenAI 結盟，推動 AI 代理資料互通",
-        "INSIDE硬塞：NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺帶著走",
+        "INSIDE硬塞：NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺隨身走",
         "科技報橘：換AI代理有必要再從頭來過嗎？ OpenAI、微軟、NVIDIA加入Notion互通倡議"
       ],
       "media_count": 3,
@@ -131,7 +136,7 @@
         },
         {
           "source": "INSIDE硬塞",
-          "title": "NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺帶著走",
+          "title": "NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺隨身走",
           "url": "https://www.inside.com.tw/article/43117-nvidia-openai-microsoft-notion-interoperable-context-ai-agents"
         },
         {
@@ -288,27 +293,6 @@
     },
     {
       "rank": 2,
-      "title": "特斯拉與 SpaceX 合併失敗，英偉達危機加深",
-      "summary": [
-        "Bloomberg Tech：特斯拉與 SpaceX 合併失敗，英偉達危機加深",
-        "WSJ Markets：SpaceX 與特斯拉合併未能啟動"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "特斯拉與 SpaceX 合併失敗，英偉達危機加深",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-tech-12-07-2026-video"
-        },
-        {
-          "source": "WSJ Markets",
-          "title": "SpaceX 與特斯拉合併未能啟動",
-          "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "北方之星拒絕金礦區的甜蜜收購要約",
       "summary": [
         "Bloomberg Markets：北方之星拒絕金礦區的甜蜜收購要約",
@@ -329,7 +313,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "紐約中國移民廚師梁傑財遇害案，目前已知的案情",
       "summary": [
         "BBC中文：紐約中國移民廚師梁傑財遇害案，目前已知的案情",
@@ -350,7 +334,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "ZDAY ETF 專為這個安全時刻打造：Hougan",
       "summary": [
         "Bloomberg Markets：ZDAY ETF 專為這個安全時刻打造：Hougan",
@@ -371,7 +355,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "英偉達投資者起訴董事會，要求賠償重新聘用黃仁勳造成的損失",
       "summary": [
         "Investing.com：英偉達投資者起訴董事會，要求賠償重新聘用黃仁勳造成的損失",
@@ -388,6 +372,27 @@
           "source": "Yahoo Finance",
           "title": "英偉達董事會因在事件發生後重新聘用黃仁勳而被投資者起訴",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVRGdFlXQno0Z0JtRzQyYkhOcy13Z3dwQUpRMUlsRThlUl9FMDVhWTBVSmZxdF9ZSC1rZXRIa1BUM2hZU3JVeE9NbF9ESWQzN0lvSU03M3FIUzVwSlFIcXY3bVRWbXplemxIOEJDdzNMcXV0SXctRTVtZVliZDRVVkF4bTNyLXNiMDNIZFJzV1g2Y2xSTGQyblNTVFA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "SpaceX 與特斯拉的合併毫無意義",
+      "summary": [
+        "Bloomberg Tech：SpaceX 與特斯拉的合併毫無意義",
+        "WSJ Markets：SpaceX 與特斯拉合併未能啟動"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "SpaceX 與特斯拉的合併毫無意義",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/opinion-the-spacex-tesla-merger-never-made-sense-video"
+        },
+        {
+          "source": "WSJ Markets",
+          "title": "SpaceX 與特斯拉合併未能啟動",
+          "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main"
         }
       ]
     },
