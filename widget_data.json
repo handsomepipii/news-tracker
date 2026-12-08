@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 17:26",
+  "updated_at": "2026-12-08 17:56",
   "taiwan": [
     {
       "rank": 1,
@@ -40,28 +40,28 @@
     },
     {
       "rank": 2,
-      "title": "川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
+      "title": "川普警告美政府若停擺　恐被迫撤出亞洲、歐洲美軍",
       "summary": [
-        "自由時報：川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
-        "經濟日報：川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
-        "ETtoday：川普警告美政府若停擺　恐被迫撤出亞洲、歐洲美軍"
+        "ETtoday：川普警告美政府若停擺　恐被迫撤出亞洲、歐洲美軍",
+        "經濟日報：美國政府12日恐全面停擺！川普警告：可能撤走亞洲美軍、全面斷援",
+        "自由時報：美政府恐停擺！川普警告：將被迫從亞洲等地撤走美軍"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "自由時報",
-          "title": "川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5665989"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普稱美國政府若停擺　恐被迫從亞洲等地撤走美軍",
-          "url": "https://money.udn.com/money/story/5599/9926142"
-        },
-        {
           "source": "ETtoday",
           "title": "川普警告美政府若停擺　恐被迫撤出亞洲、歐洲美軍",
           "url": "https://www.ettoday.net/news/20261208/3285013.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美國政府12日恐全面停擺！川普警告：可能撤走亞洲美軍、全面斷援",
+          "url": "https://money.udn.com/money/story/5599/9926211"
+        },
+        {
+          "source": "自由時報",
+          "title": "美政府恐停擺！川普警告：將被迫從亞洲等地撤走美軍",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5666011"
         }
       ]
     },
@@ -175,6 +175,33 @@
     },
     {
       "rank": 7,
+      "title": "日本擬打造大型潛艦　搭載垂直發射長程飛彈",
+      "summary": [
+        "經濟日報：日本擬打造大型潛艦　搭載垂直發射長程飛彈",
+        "自由時報：日本擬打造大型「垂發潛艦」！2031年度前開工 核動力也納研議",
+        "科技新報：日本擬打造大型潛艦，搭載垂直發射長程飛彈"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "日本擬打造大型潛艦　搭載垂直發射長程飛彈",
+          "url": "https://money.udn.com/money/story/5599/9927485"
+        },
+        {
+          "source": "自由時報",
+          "title": "日本擬打造大型「垂發潛艦」！2031年度前開工 核動力也納研議",
+          "url": "https://news.ltn.com.tw/news/def/breakingnews/5666786"
+        },
+        {
+          "source": "科技新報",
+          "title": "日本擬打造大型潛艦，搭載垂直發射長程飛彈",
+          "url": "https://technews.tw/2026/12/08/japan-large-submarines-vertical-launch-missiles/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "紐時告馬斯克 SpaceXSI，未經授權用新聞內容訓練 AI",
       "summary": [
         "科技新報：紐時告馬斯克 SpaceXSI，未經授權用新聞內容訓練 AI",
@@ -201,7 +228,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "性侵30名未成年Coser！ 「色影師」賣機車湊錢和解4人減刑1年",
       "summary": [
         "自由時報：性侵30名未成年Coser！ 「色影師」賣機車湊錢和解4人減刑1年",
@@ -222,7 +249,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "美股收盤／四大指數收黑 費半挫跌4% 輝達與特斯拉雙殺拖累大盤",
       "summary": [
         "經濟日報：美股收盤／四大指數收黑 費半挫跌4% 輝達與特斯拉雙殺拖累大盤",
@@ -241,45 +268,19 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByR1pUSEhfNDJfNlRkalJoSTFFZUE3WlFqd2NfeFdLSFZ0Yi0xaDM5MWpjMy1nSjBJVmpGaEg2RTFrVHBiOFdjNTNoODBXWVVmQW9TMW5UNTgtZmVkcXdv?oc=5"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "系微現增200萬股案，認股基準日116/1/2",
-      "summary": [
-        "公開資訊觀測站重訊：系微現增200萬股案，認股基準日116/1/2",
-        "MoneyDJ理財網：系微現增200萬股案，認股基準日116/1/2"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "系微現增200萬股案，認股基準日116/1/2",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSVZzdFV3WUJGV1JhWWZtaTA2M2NtbzNOWXltbHlwVnVDQy1FMzkwQTVOdVFQUXBLbElVUDczVzJzS2ZqWkpsMXdGSjREUzBINmY3T2dVeldwT1NTeWt0X09WeVhiN2M4QTdWdW5pT0FHSjhHeG9zZmZtSWVjUmpYUEtYcGZQbjZQNVpDUTE4aXFyQQ?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "系微現增200萬股案，認股基準日116/1/2",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMGFRR29ZQTJ3LU1yMFlHaGd2ODN2MExxQzNPTkR4ZVlGM0d0VmptcURqTHF0TzRkdGRua2tVSlpBam8wOEwxWU05LXAwUlRDYTRjYjlWUFRfazFXTWVJYzlSd0JNS3I1enJ3aHQ0X2xRWXpfX0daVGRBZHkzaGdDV3NKTHA5NVkxYVFGR21fQUU3dw?oc=5"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "美國太空總署的第一張羅馬太空望遠鏡影象開創了天文學的新時代",
+      "title": "美國宇航局的新羅馬望遠鏡首次展示了令人印象深刻的宇宙影象",
       "summary": [
-        "Wired：美國太空總署的第一張羅馬太空望遠鏡影象開創了天文學的新時代",
         "Washington Post：美國宇航局的新羅馬望遠鏡首次展示了令人印象深刻的宇宙影象",
-        "The Verge：這是美國太空總署新羅馬太空望遠鏡的第一張照片"
+        "The Verge：這是美國太空總署新羅馬太空望遠鏡的第一張照片",
+        "BBC World：美國太空總署發布了新太空望遠鏡拍攝的首張宇宙影像"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "Wired",
-          "title": "美國太空總署的第一張羅馬太空望遠鏡影象開創了天文學的新時代",
-          "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/"
-        },
         {
           "source": "Washington Post",
           "title": "美國宇航局的新羅馬望遠鏡首次展示了令人印象深刻的宇宙影象",
@@ -326,27 +327,6 @@
     },
     {
       "rank": 3,
-      "title": "北方之星拒絕金礦區的甜蜜收購要約",
-      "summary": [
-        "Bloomberg Markets：北方之星拒絕金礦區的甜蜜收購要約",
-        "Investing.com：澳洲 Northern Star 拒絕修改後的 259 億美元金礦區收購要約"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "北方之星拒絕金礦區的甜蜜收購要約",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields"
-        },
-        {
-          "source": "Investing.com",
-          "title": "澳洲 Northern Star 拒絕修改後的 259 億美元金礦區收購要約",
-          "url": "https://www.investing.com/news/stock-market-news/australias-northern-star-rejects-revised-259-billion-gold-fields-takeover-bid-5071945"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "紐約中國移民廚師梁傑財遇害案，目前已知的案情",
       "summary": [
         "BBC中文：紐約中國移民廚師梁傑財遇害案，目前已知的案情",
@@ -367,32 +347,11 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "特朗普威脅如果政府停擺將從歐亞撤軍並進一步削減對烏援助",
-      "summary": [
-        "法廣RFI：特朗普威脅如果政府停擺將從歐亞撤軍並進一步削減對烏援助",
-        "Financial Times：川普威脅要削減對烏克蘭的軍事援助"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "特朗普威脅如果政府停擺將從歐亞撤軍並進一步削減對烏援助",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261207-%E7%89%B9%E6%9C%97%E6%99%AE%E5%A8%81%E8%84%85%E5%A6%82%E6%9E%9C%E6%94%BF%E5%BA%9C%E5%81%9C%E6%93%BA%E5%B0%87%E5%BE%9E%E6%AD%90%E4%BA%9E%E6%92%A4%E8%BB%8D%E4%B8%A6%E9%80%B2%E4%B8%80%E6%AD%A5%E5%89%8A%E6%B8%9B%E5%B0%8D%E7%83%8F%E6%8F%B4%E5%8A%A9"
-        },
-        {
-          "source": "Financial Times",
-          "title": "川普威脅要削減對烏克蘭的軍事援助",
-          "url": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "title": "澳洲起訴與中國有關的稀土公司投資者",
       "summary": [
         "Bloomberg Markets：澳洲起訴與中國有關的稀土公司投資者",
-        "CNBC：澳洲指控一名涉嫌中國外國干涉的男子"
+        "法廣RFI：澳大利亞起訴四名與中國有關的稀土投資者"
       ],
       "media_count": 2,
       "links": [
@@ -402,14 +361,14 @@
           "url": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors"
         },
         {
-          "source": "CNBC",
-          "title": "澳洲指控一名涉嫌中國外國干涉的男子",
-          "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html"
+          "source": "法廣RFI",
+          "title": "澳大利亞起訴四名與中國有關的稀土投資者",
+          "url": "https://www.rfi.fr/tw/%E7%B6%93%E8%B2%BF/20261208-%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9E%E8%B5%B7%E8%A8%B4%E5%9B%9B%E5%90%8D%E8%88%87%E4%B8%AD%E5%9C%8B%E6%9C%89%E9%97%9C%E7%9A%84%E7%A8%80%E5%9C%9F%E6%8A%95%E8%B3%87%E8%80%85"
         }
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "儘管進口激增，中國貿易順差仍接近創紀錄水平",
       "summary": [
         "Bloomberg Markets：儘管進口激增，中國貿易順差仍接近創紀錄水平",
@@ -430,7 +389,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "由於人工智慧貿易停滯，摩根大通將韓國 Kospi 目標下調 42%",
       "summary": [
         "Bloomberg Markets：由於人工智慧貿易停滯，摩根大通將韓國 Kospi 目標下調 42%",
@@ -451,7 +410,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "《紐約時報》就 Grok 問題起訴 SpaceXSI，並因涉嫌侵犯版權而尋求數十億美元賠償",
       "summary": [
         "Investing.com：《紐約時報》就 Grok 問題起訴 SpaceXSI，並因涉嫌侵犯版權而尋求數十億美元賠償",
@@ -472,7 +431,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "微軟、亞馬遜雲端部門受到歐盟大型科技規則的打擊",
       "summary": [
         "Bloomberg Tech：微軟、亞馬遜雲端部門受到歐盟大型科技規則的打擊",
@@ -489,6 +448,36 @@
           "source": "Investing.com",
           "title": "亞馬遜和微軟被勒令遵守歐盟的大型科技看門人規則",
           "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "為什麼託爾兄弟的股票今天會暴跌？",
+      "summary": [
+        "Investing.com：為什麼託爾兄弟的股票今天會暴跌？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼託爾兄弟的股票今天會暴跌？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-toll-brothers-stock-tumbling-today-93CH-5072073"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為什麼沃利股票今天上漲？",
+      "summary": [
+        "Investing.com：為什麼沃利股票今天上漲？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼沃利股票今天上漲？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-worley-stock-rising-today-93CH-5072340"
         }
       ]
     }
