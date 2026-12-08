@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 18:25",
+  "updated_at": "2026-12-08 18:56",
   "taiwan": [
     {
       "rank": 1,
@@ -35,33 +35,6 @@
     },
     {
       "rank": 2,
-      "title": "輝達法務長眾院作證逐字稿出爐　稱不知黃仁勳在想什麼",
-      "summary": [
-        "經濟日報：輝達法務長眾院作證逐字稿出爐　稱不知黃仁勳在想什麼",
-        "科技新報：輝達法務長眾院作證逐字稿出爐，稱不知黃仁勳在想什麼",
-        "工商時報：輝達法務長眾院作證逐字稿出爐稱不知黃仁勳在想什麼- 國際"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "輝達法務長眾院作證逐字稿出爐　稱不知黃仁勳在想什麼",
-          "url": "https://money.udn.com/money/story/5599/9926177"
-        },
-        {
-          "source": "科技新報",
-          "title": "輝達法務長眾院作證逐字稿出爐，稱不知黃仁勳在想什麼",
-          "url": "https://technews.tw/2026/12/08/i-do-not-know-what-jensen-was-thinking-nvidias-legal-counsel-tim-teters-testimony-reads/"
-        },
-        {
-          "source": "工商時報",
-          "title": "輝達法務長眾院作證逐字稿出爐稱不知黃仁勳在想什麼- 國際",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sMzllekVUdUpnaWRRZ2plckVKNllaLTJsV0Y5V0gzVGZOR0EzTXU4SXZtYVJCWW44VEZRUWJ0Y2x1ZVRSQzBnSjRCS3JtNVF1NXlYQV9oMGxCNjJCakpB?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "輝達法務長證詞逐字稿出爐！打臉黃仁勳 停止供貨 Megaspeed 當下即告知",
       "summary": [
         "經濟日報：輝達法務長證詞逐字稿出爐！打臉黃仁勳 停止供貨 Megaspeed 當下即告知",
@@ -88,11 +61,11 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "輝達微軟 OpenAI 結盟，推動 AI 代理資料互通",
       "summary": [
         "科技新報：輝達微軟 OpenAI 結盟，推動 AI 代理資料互通",
-        "INSIDE硬塞：NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺隨身走",
+        "INSIDE硬塞：NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺帶著走",
         "科技報橘：換AI代理有必要再從頭來過嗎？ OpenAI、微軟、NVIDIA加入Notion互通倡議"
       ],
       "media_count": 3,
@@ -104,7 +77,7 @@
         },
         {
           "source": "INSIDE硬塞",
-          "title": "NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺隨身走",
+          "title": "NVIDIA、OpenAI、微軟與Notion Group AI Agent互通聯盟！技能、指令與知識庫要能跨平臺帶著走",
           "url": "https://www.inside.com.tw/article/43117-nvidia-openai-microsoft-notion-interoperable-context-ai-agents"
         },
         {
@@ -115,7 +88,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "估值等條件談不攏，特斯拉、SpaceX 合併談判告吹",
       "summary": [
         "科技新報：估值等條件談不攏，特斯拉、SpaceX 合併談判告吹",
@@ -142,7 +115,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "未成年犯罪頻傳！ 南韓推動刑事責任年齡下降至13歲",
       "summary": [
         "自由時報：未成年犯罪頻傳！ 南韓推動刑事責任年齡下降至13歲",
@@ -165,6 +138,33 @@
           "source": "TVBS新聞",
           "title": "韓國拍板下修刑責年齡！13歲犯重罪也能判刑 李在明表態支援",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MU3FHTHBGU1dJVHFtZmFZNGNvUG1LcHFLUk85aVVBaVg3THZXblpZUW8tcUNrYm1IbEktUHQwRldJR1haelJfVlFfY016UGM?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "美封堵東南亞走私路線　金融時報：中國改道歐洲轉運AI晶片",
+      "summary": [
+        "經濟日報：美封堵東南亞走私路線　金融時報：中國改道歐洲轉運AI晶片",
+        "科技新報：美封堵東南亞走私路線，金融時報：中國改道歐洲轉運 AI 晶片",
+        "風傳媒：山不轉路可轉！FT：華府嚴查東南亞走私，中國業者改從歐洲採購輝達晶片 | 李靖棠 | 新聞"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美封堵東南亞走私路線　金融時報：中國改道歐洲轉運AI晶片",
+          "url": "https://money.udn.com/money/story/5599/9927371"
+        },
+        {
+          "source": "科技新報",
+          "title": "美封堵東南亞走私路線，金融時報：中國改道歐洲轉運 AI 晶片",
+          "url": "https://technews.tw/2026/12/08/china-reroutes-ai-chips-through-europe-for-transshipment/"
+        },
+        {
+          "source": "風傳媒",
+          "title": "山不轉路可轉！FT：華府嚴查東南亞走私，中國業者改從歐洲採購輝達晶片 | 李靖棠 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BYi13LThBTF90V1RRemM2VjdvZXNxNFdMWnJQMWJKQlU0YXl0UDctUi1manRRaVdXdjlnUUZGaEFaTzB5VTVxTjd1d3Ffdw?oc=5"
         }
       ]
     },
@@ -224,6 +224,27 @@
     },
     {
       "rank": 9,
+      "title": "合聖科技*現增300萬股案，獲準調降發行價格為每股180元",
+      "summary": [
+        "公開資訊觀測站重訊：合聖科技*現增300萬股案，獲準調降發行價格為每股180元",
+        "MoneyDJ理財網：合聖科技*擬現增300萬股、每股180元，認股基準日116/1/1"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "合聖科技*現增300萬股案，獲準調降發行價格為每股180元",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeko5Umtvc1pkejdDMDEtTDMzNk9xdl96NUJFXy1xMGM3UThzelJxZmoydzAxU1ZNQnZRaDdtR29qTnJWT1NBNmJmQ0FKb0pqNGUzTTBfQS1WRmU4b29VWUIxXzJiTGxQRlhNNkpLWU5wWmNxM3FkTUZDSjctOFJCZngwQ3VVb0oyY0hoa25jN3ZBUQ?oc=5"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "合聖科技*擬現增300萬股、每股180元，認股基準日116/1/1",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzBJNC1haDNVREZXcVRVWmpKcWwxR2lWUW9LZFUtMVZMYlJpd1ZfQ3FEM1k1SVVqRVF6VlVhR0ZjcWI5bzZyR1ZVSGlCaUVEd29Gam91NWZ2OWtwUEdKZlg0aXgtOGY4cWtaVDUxMFQwdi0yUUlJS2FWcFpzNnhPaXJlM2tEMHgtLVRrSm9QZ1Jjdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "美股收盤／四大指數收黑 費半挫跌4% 輝達與特斯拉雙殺拖累大盤",
       "summary": [
         "經濟日報：美股收盤／四大指數收黑 費半挫跌4% 輝達與特斯拉雙殺拖累大盤",
@@ -240,27 +261,6 @@
           "source": "工商時報",
           "title": "美股｜四大指數齊黑 輝達大跌近6％、特斯拉跳水10％、臺積電ADR挫4.91％",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByR1pUSEhfNDJfNlRkalJoSTFFZUE3WlFqd2NfeFdLSFZ0Yi0xaDM5MWpjMy1nSjBJVmpGaEg2RTFrVHBiOFdjNTNoODBXWVVmQW9TMW5UNTgtZmVkcXdv?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "系微現增200萬股案，認股基準日116/1/2",
-      "summary": [
-        "公開資訊觀測站重訊：系微現增200萬股案，認股基準日116/1/2",
-        "MoneyDJ理財網：系微現增200萬股案，認股基準日116/1/2"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "系微現增200萬股案，認股基準日116/1/2",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSVZzdFV3WUJGV1JhWWZtaTA2M2NtbzNOWXltbHlwVnVDQy1FMzkwQTVOdVFQUXBLbElVUDczVzJzS2ZqWkpsMXdGSjREUzBINmY3T2dVeldwT1NTeWt0X09WeVhiN2M4QTdWdW5pT0FHSjhHeG9zZmZtSWVjUmpYUEtYcGZQbjZQNVpDUTE4aXFyQQ?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "系微現增200萬股案，認股基準日116/1/2",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMGFRR29ZQTJ3LU1yMFlHaGd2ODN2MExxQzNPTkR4ZVlGM0d0VmptcURqTHF0TzRkdGRua2tVSlpBam8wOEwxWU05LXAwUlRDYTRjYjlWUFRfazFXTWVJYzlSd0JNS3I1enJ3aHQ0X2xRWXpfX0daVGRBZHkzaGdDV3NKTHA5NVkxYVFGR21fQUU3dw?oc=5"
         }
       ]
     }
@@ -448,6 +448,27 @@
     },
     {
       "rank": 9,
+      "title": "艾森科特成為以色列下一任總理還面臨哪些障礙？",
+      "summary": [
+        "BBC World：艾森科特成為以色列下一任總理還面臨哪些障礙？",
+        "德國之聲：加迪·艾森科特：從將軍到下一任以色列總理？"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "艾森科特成為以色列下一任總理還面臨哪些障礙？",
+          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "德國之聲",
+          "title": "加迪·艾森科特：從將軍到下一任以色列總理？",
+          "url": "https://www.dw.com/zh/加迪·艾森科特：从将军到下一任以色列总理？/a-80162033?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "微軟、亞馬遜雲端部門受到歐盟大型科技規則的打擊",
       "summary": [
         "Bloomberg Tech：微軟、亞馬遜雲端部門受到歐盟大型科技規則的打擊",
@@ -464,27 +485,6 @@
           "source": "Investing.com",
           "title": "亞馬遜和微軟被勒令遵守歐盟的大型科技看門人規則",
           "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "航空燃油帳單創紀錄 2027 年航空公司利潤將下降",
-      "summary": [
-        "Bloomberg Markets：航空燃油帳單創紀錄 2027 年航空公司利潤將下降",
-        "Investing.com：國際航協預計航空公司利潤將在 2026 年減半，並因燃油成本而在 2027 年進一步下降"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "航空燃油帳單創紀錄 2027 年航空公司利潤將下降",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/airline-profit-set-to-decline-in-2027-on-record-jet-fuel-bill"
-        },
-        {
-          "source": "Investing.com",
-          "title": "國際航協預計航空公司利潤將在 2026 年減半，並因燃油成本而在 2027 年進一步下降",
-          "url": "https://www.investing.com/news/stock-market-news/iata-sees-airline-profits-halving-in-2026-falling-further-in-2027-on-fuel-costs-5072897"
         }
       ]
     }
