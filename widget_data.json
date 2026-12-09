@@ -1,40 +1,8 @@
 {
-  "updated_at": "2026-12-09 16:57",
+  "updated_at": "2026-12-09 17:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "美國國安局稱與AI業者合作　防範外國間諜",
-      "summary": [
-        "自由時報：美國國安局稱與AI業者合作　防範外國間諜",
-        "經濟日報：美國國安局稱與AI業者合作　防範外國間諜",
-        "ETtoday：美國國安局與AI業者合作　防範外國間諜"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美國國安局稱與AI業者合作　防範外國間諜",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5667150"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美國國安局稱與AI業者合作　防範外國間諜",
-          "url": "https://money.udn.com/money/story/5599/9928513"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美國國安局與AI業者合作　防範外國間諜",
-          "url": "https://www.ettoday.net/news/20261209/3285665.htm"
-        },
-        {
-          "source": "科技新報",
-          "title": "美國國安局稱與 AI 業者合作，防範外國間諜",
-          "url": "https://infosecu.technews.tw/2026/12/09/nsa-partnering-ai-companies-prevent-foreign-spies/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "NONO性侵被害者目擊「赴中辦貸臺人」淪豬仔：臺灣不缺漢奸",
       "summary": [
         "ETtoday：NONO性侵被害者目擊「赴中辦貸臺人」淪豬仔：臺灣不缺漢奸",
@@ -61,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "三星豪擲145億美元收購Modexus　拚資料中心冷卻市場",
       "summary": [
         "經濟日報：三星豪擲145億美元收購Modexus　拚資料中心冷卻市場",
@@ -88,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用",
       "summary": [
         "iThome：微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用",
@@ -115,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
       "summary": [
         "iThome：Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
@@ -142,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "蘋果擬力爭明年推出機械臂版 HomeView 展示 AI 硬體進展",
       "summary": [
         "經濟日報：蘋果擬力爭明年推出機械臂版 HomeView 展示 AI 硬體進展",
@@ -163,7 +131,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Google推出Nano Banana 3！可拆分圖層、AI改圖不用整張重來",
       "summary": [
         "自由時報：Google推出Nano Banana 3！可拆分圖層、AI改圖不用整張重來",
@@ -180,6 +148,27 @@
           "source": "INSIDE硬塞",
           "title": "Google 推出 Nano Banana 3！ Gemini 支援圈選修圖、去背與自訂品牌風格",
           "url": "https://www.inside.com.tw/article/43124-google-gemini-nano-banana-3-image-editor"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "「廢除非核家園」核能公投透過！卓榮泰：核二、核三若確認可再運轉，將重新調整能源配比",
+      "summary": [
+        "今周刊：「廢除非核家園」核能公投透過！卓榮泰：核二、核三若確認可再運轉，將重新調整能源配比",
+        "自由時報：廢除非核家園公投案透過 侯友宜提2條件支援重啟核電"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "今周刊",
+          "title": "「廢除非核家園」核能公投透過！卓榮泰：核二、核三若確認可再運轉，將重新調整能源配比",
+          "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNbF84U3hyNUxnR2l5bG4wc05ydVQ5Rmt6SDIzQ1ppelJKX20xWUtCbllqSC1lX0tfemdYZnNmTFowMnNyX1BCQnN6d0RyeWhJSHlKNVNkZC1GSWsxcWtGcVowdUU0bmY1RVRRVnpEcnFGMFJuSkdrT09xN1NlMVMzOTJTNTZXc2ZQU1JpM1l0d0pVWWkyMUt2M0pyMkZlQTdRS0RYWHdZYkJfSUR4NS1vWkhwSlA0T1VVemVoV202NXJrM2duOElvakNKcmNqb2JuZWtseE1xcGUwcEFvZzF6b1dGcHBSZ3lLcUZ2ZWNFOFpybk85ejJTWDBteHZBUjFtemxwcDd4YTd4QllLaHhGZnQtUW53cU04OWVwQ0JYTzIyNDFscXJ6N21KbjYxU1VsUV96RFNkTDhFSTFrWThWckFSeUlvWTBuZy1LZ3RLSzZHUl9kdWxFNGxSLTFpVzJlbkVXTnhRbVhsUWN3eDRteDVIQm5DOVBZYm1RVFpOLWZIV0p4ZmQ0SjBSbkJrajJtM2kzOWFZckpqaWFsdTQwdEZaemxnZE5CQVJoZ01WOU9MNlg4R3NGQVJJMDF6TWJvM2M4bVZRbnpvbmxTSkM4Qm95OHRQNUllTWR1cnRFRDZ1My1pNG9nQUgwMkE4c3NuZFVkbVVUdjJmVGtzR0tBa0pYeS1XUzVCSEtpaktXZmp5TjJRamttOWNCblY4Z182ejU1MHp4VDVoVlUyUjFCU3RFM09aZ1hhenZVOElrQ21oN25aUlBkZFhoQ2g5U094ZG9FMjhGaWgwWmp0SDlyWVlOQl82eWZlOEF0VA?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "廢除非核家園公投案透過 侯友宜提2條件支援重啟核電",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5667334"
         }
       ]
     },
@@ -227,22 +216,22 @@
     },
     {
       "rank": 10,
-      "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
+      "title": "市場交投清淡抑制買盤　國際油價微幅收高",
       "summary": [
-        "自由時報：中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
-        "經濟日報：中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債"
+        "自由時報：市場交投清淡抑制買盤　國際油價微幅收高",
+        "經濟日報：市場交投清淡抑制買盤　國際油價微幅收高"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5667147"
+          "title": "市場交投清淡抑制買盤　國際油價微幅收高",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5667152"
         },
         {
           "source": "經濟日報",
-          "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
-          "url": "https://money.udn.com/money/story/5599/9928508"
+          "title": "市場交投清淡抑制買盤　國際油價微幅收高",
+          "url": "https://money.udn.com/money/story/5599/9928526"
         }
       ]
     }
