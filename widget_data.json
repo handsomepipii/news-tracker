@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 14:56",
+  "updated_at": "2026-12-09 15:26",
   "taiwan": [
     {
       "rank": 1,
@@ -121,6 +121,33 @@
     },
     {
       "rank": 5,
+      "title": "微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用",
+      "summary": [
+        "iThome：微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用",
+        "科技報橘：微軟提 AI 安全立法建議：政府可叫停危險前沿模型發布，雲端業者要查核客戶",
+        "INSIDE硬塞：微軟呼籲 AI 安全立法 5 大步驟，要政府有權暫停危險頂尖模型發布"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用",
+          "url": "https://www.ithome.com.tw/news/181142"
+        },
+        {
+          "source": "科技報橘",
+          "title": "微軟提 AI 安全立法建議：政府可叫停危險前沿模型發布，雲端業者要查核客戶",
+          "url": "https://techorange.com/2026/12/09/microsoft-ai-safety-cant-wait-congress/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        },
+        {
+          "source": "INSIDE硬塞",
+          "title": "微軟呼籲 AI 安全立法 5 大步驟，要政府有權暫停危險頂尖模型發布",
+          "url": "https://www.inside.com.tw/article/43125-microsoft-ai-safety-legislation-five-steps"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
       "summary": [
         "iThome：Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
@@ -147,7 +174,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "蘋果擬力爭明年推出機械臂版 HomeView 展示 AI 硬體進展",
       "summary": [
         "經濟日報：蘋果擬力爭明年推出機械臂版 HomeView 展示 AI 硬體進展",
@@ -168,7 +195,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Google推出Nano Banana 3！可拆分圖層、AI改圖不用整張重來",
       "summary": [
         "自由時報：Google推出Nano Banana 3！可拆分圖層、AI改圖不用整張重來",
@@ -189,7 +216,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖",
       "summary": [
         "公開資訊觀測站重訊：臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖",
@@ -206,27 +233,6 @@
           "source": "MoneyDJ理財網",
           "title": "臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYW9sSmp1UVdGRXB2ZmhyS0xudXNvMU4yZXlvdWtTUFhZUmJhWVppYW9EUnliM2Y0bGd3enhJMkZYSmUtTHF3U3lMV2c4WEtWNlgxS25PSEo1bjAxUWJJS2Rqb3ZHVkZuTTBzVDVJcnNvQWNScWp0NVFzaFFGaTdUdHI5UXN3aXFoOWtqY0RqbHpCQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
-      "summary": [
-        "自由時報：貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
-        "經濟日報：貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5667140"
-        },
-        {
-          "source": "經濟日報",
-          "title": "貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
-          "url": "https://money.udn.com/money/story/5599/9928478"
         }
       ]
     },
@@ -282,27 +288,6 @@
     },
     {
       "rank": 2,
-      "title": "司法部在英偉達晶片走私案中起訴中國高階主管",
-      "summary": [
-        "Yahoo Finance：司法部在英偉達晶片走私案中起訴中國高階主管",
-        "Washington Post：美國司法部指控中國執行長協助將英偉達技術走私到中國"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "司法部在英偉達晶片走私案中起訴中國高階主管",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRFpxc0RNbFNMcDZEdUpiMUUzX1FTbVlRZ0dzcFBzTGVWTFpZQ2lPZ044VUVmMy1iVGJuRURhbDRaRF9PVkhJUmJOaGxIcWxUQU55SEZYZ1RYejhiVHUxbEJrZ0xwbnY2VlVpN09XWEtQbzhGTnpkWWZIS2drZWpZUHlTWWlNNG9FNTQzaFpMTUQwMUN5ZTkxbncwbjlNS2lSbmotbTdTdEtlRXRjejZpY3A5TTExU0NSeWNDQzlmcGJiTUluUW02S081bEw4ajg?oc=5"
-        },
-        {
-          "source": "Washington Post",
-          "title": "美國司法部指控中國執行長協助將英偉達技術走私到中國",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHRPTFRxMVFQQ0E3bWRZWTJlZktBV2lyUDVIUzc3bUJ4NV9MbDRXS0tYS2NfZjFXcnB1STRIdjI0cngyYWpiM1E4aVJVT3VUX3U1dTRDQ1lVLVZVZEN6bDJsVDNnOXZnX3U0U2tIektYbEQwYlNGMGt5QThmSHBRUkNnMUVDdTVYbFppaFIzSlhFMzg0eThqM3RBQ3Rvam1Ga3Nsb3F4Nk1QaVItRmxNMFQzWGViaElaNGlkZ2ZnUEI?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "美國監管機構將花旗置於同意令之下，對扭虧為盈的努力造成打擊",
       "summary": [
         "Financial Times：美國監管機構將花旗置於同意令之下，對扭虧為盈的努力造成打擊",
@@ -323,7 +308,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "人工智慧將市場變成了一個巨大的動力點",
       "summary": [
         "Bloomberg Markets：人工智慧將市場變成了一個巨大的動力點",
@@ -344,7 +329,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "ClickHouse 正在與高盛領投的 250 億美元融資進行談判",
       "summary": [
         "Bloomberg Tech：ClickHouse 正在與高盛領投的 250 億美元融資進行談判",
@@ -365,7 +350,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "白宮通訊聯絡主任張史蒂文辭職",
       "summary": [
         "CNBC：白宮通訊聯絡主任張史蒂文辭職",
@@ -386,7 +371,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Anthropic 禁止使用 Claude 研究廣泛使用的加密技術中的漏洞",
       "summary": [
         "TechCrunch：Anthropic 禁止使用 Claude 研究廣泛使用的加密技術中的漏洞",
@@ -407,7 +392,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "男子遭毆打致死 紐約市地鐵增派100名警察巡邏",
       "summary": [
         "Washington Post：男子遭毆打致死 紐約市地鐵增派100名警察巡邏",
@@ -428,7 +413,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "富國銀行投資研究所認為獲利將推動 2027 年股市上漲",
       "summary": [
         "Bloomberg Markets：富國銀行投資研究所認為獲利將推動 2027 年股市上漲",
@@ -449,7 +434,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "加密賭場在審查中停止美國業務",
       "summary": [
         "Bloomberg Tech：加密賭場在審查中停止美國業務",
@@ -466,6 +451,27 @@
           "source": "Investing.com",
           "title": "隨著審查的加劇，加密遊戲巨頭 Stake 退出美國市場",
           "url": "https://www.investing.com/news/stock-market-news/crypto-gaming-giant-stake-retreats-from-us-market-as-scrutiny-mounts--bloomberg-5074591"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "根據彭博社報道，蘋果計劃於 2027 年發布機器人 HomeView",
+      "summary": [
+        "Investing.com：根據彭博社報道，蘋果計劃於 2027 年發布機器人 HomeView",
+        "The Verge：蘋果機器人 HomeView 或將於明年推出"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "根據彭博社報道，蘋果計劃於 2027 年發布機器人 HomeView",
+          "url": "https://www.investing.com/news/stock-market-news/apple-targets-2027-release-for-robotic-homeview-bloomberg-reports-5074541"
+        },
+        {
+          "source": "The Verge",
+          "title": "蘋果機器人 HomeView 或將於明年推出",
+          "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview"
         }
       ]
     }
