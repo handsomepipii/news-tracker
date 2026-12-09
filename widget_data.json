@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 01:27",
+  "updated_at": "2026-12-10 01:57",
   "taiwan": [
     {
       "rank": 1,
@@ -45,90 +45,6 @@
     },
     {
       "rank": 3,
-      "title": "記憶體超級週期出現裂痕 分析師：價格恐提前觸頂",
-      "summary": [
-        "自由時報：記憶體超級週期出現裂痕 分析師：價格恐提前觸頂",
-        "經濟日報：記憶體晶片超級週期顯現裂痕 分析師預期價格一年內將觸頂"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "記憶體超級週期出現裂痕 分析師：價格恐提前觸頂",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5667193"
-        },
-        {
-          "source": "經濟日報",
-          "title": "記憶體晶片超級週期顯現裂痕 分析師預期價格一年內將觸頂",
-          "url": "https://money.udn.com/money/story/5599/9930257"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "美歌手轟慘死華裔廚師「是吸毒的炒鍋奴隸」！　造謠文炎上惹火華人圈",
-      "summary": [
-        "ETtoday：美歌手轟慘死華裔廚師「是吸毒的炒鍋奴隸」！　造謠文炎上惹火華人圈",
-        "經濟日報：華裔廚師梁傑財遭圍毆致死！生前貼文曝光 最後心願令人鼻酸"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "美歌手轟慘死華裔廚師「是吸毒的炒鍋奴隸」！　造謠文炎上惹火華人圈",
-          "url": "https://star.ettoday.net/news/3285918"
-        },
-        {
-          "source": "經濟日報",
-          "title": "華裔廚師梁傑財遭圍毆致死！生前貼文曝光 最後心願令人鼻酸",
-          "url": "https://money.udn.com/money/story/5599/9929525"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "傳三星 Z Flip9 維持「祖傳 1,000 萬畫素自拍鏡頭」",
-      "summary": [
-        "科技新報：傳三星 Z Flip9 維持「祖傳 1,000 萬畫素自拍鏡頭」",
-        "MoneyDJ理財網：傳三星Z Flip9維持「祖傳1,000萬畫素自拍鏡頭」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "傳三星 Z Flip9 維持「祖傳 1,000 萬畫素自拍鏡頭」",
-          "url": "https://technews.tw/2026/12/09/samsung-z-flip-9-10mp-selfie-camera/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "傳三星Z Flip9維持「祖傳1,000萬畫素自拍鏡頭」",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNkV6M21qanI2QUdCVE4ySU1NQ2EwZlkyclpOYWpzNk1uU2FKWnJXYVQ5Zm9VS0lNUzI5dXdMdEZaaDltMzVMVHY0OEVOVElfTUVVQTZsX1N2UTBuaHY0VmNPWEo1WnUxdjJGcTRCYjZkcHA4M3B6NUFkdHVwbUtNVlpwaUgycHB5VjJZVXRQclVjZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "中國武力奪臺信心增強！美軍司令：難阻擴軍 但仍可嚇阻攻臺",
-      "summary": [
-        "經濟日報：中國武力奪臺信心增強！美軍司令：難阻擴軍 但仍可嚇阻攻臺",
-        "ETtoday：武力犯臺信心增強！美軍司令：難阻止中國擴軍「但可嚇阻攻臺」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "中國武力奪臺信心增強！美軍司令：難阻擴軍 但仍可嚇阻攻臺",
-          "url": "https://money.udn.com/money/story/5599/9929436"
-        },
-        {
-          "source": "ETtoday",
-          "title": "武力犯臺信心增強！美軍司令：難阻止中國擴軍「但可嚇阻攻臺」",
-          "url": "https://www.ettoday.net/news/20261209/3285953.htm"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "市況驟變、NAND Flash 現貨價跌 2 成；鎧俠摔",
       "summary": [
         "科技新報：市況驟變、NAND Flash 現貨價跌 2 成；鎧俠摔",
@@ -149,7 +65,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 4,
       "title": "2025 年全球通路 SSD 出貨量年減 19%，前十大模組廠囊括 95% 市場",
       "summary": [
         "科技新報：2025 年全球通路 SSD 出貨量年減 19%，前十大模組廠囊括 95% 市場",
@@ -170,7 +86,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 5,
       "title": "歐盟祭貿易防禦措施　為可能爆發對中貿易戰預作準備",
       "summary": [
         "經濟日報：歐盟祭貿易防禦措施　為可能爆發對中貿易戰預作準備",
@@ -191,7 +107,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 6,
       "title": "美擴大制裁伊朗石油  貝森特稱伊朗經濟加速崩潰",
       "summary": [
         "科技新報：美擴大制裁伊朗石油  貝森特稱伊朗經濟加速崩潰",
@@ -208,6 +124,90 @@
           "source": "MoneyDJ理財網",
           "title": "美擴大制裁伊朗石油貝森特稱伊朗經濟加速崩潰- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRnk1U2gwdVZ6dmhhQWw0cGNSZ1JDdHF5SkJnclpqVUVWODdROHJGbVpEVTlZODhiNXNxYXJvcDBzazRSNTM0Y3FQcXJXSllQRk9VTlF3bWtzNXZHYm9Kc2hOLS1VdGs5YmtBamZqVjY3a3h6SzZ0c0ZCSUJFMnhIdTJQVmU4d05Sa2Y1U1BTc29kdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "位元組跳動 CEO 梁汝波親自執掌 AI 部門 Seed",
+      "summary": [
+        "科技新報：位元組跳動 CEO 梁汝波親自執掌 AI 部門 Seed",
+        "MoneyDJ理財網：位元組跳動CEO梁汝波親自執掌AI部門Seed"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "位元組跳動 CEO 梁汝波親自執掌 AI 部門 Seed",
+          "url": "https://technews.tw/2026/12/09/bytedance-ceo-liang-rubo-takes-charge-ai-seed/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "位元組跳動CEO梁汝波親自執掌AI部門Seed",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclBXbVE2emRtTTdOS0FTZ2g4RW92RUVOdjh0a0Fsa1VrYk1DYlZiYlB0eTBWS1FsQmd3MkVxWFl1VVNoTWNuaE9QbTNqd0d1aE13bHVNcWJsaVRlQUtpVGRCNXJERmQ4bUkxcTN5bDM0YnJSUk11UFFTT2FfVm5KbUFrZ3Jmekx3c0dFZ2JjUUZJUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Supermicro公佈美國司法部追加起訴書宣告，稱並非調查物件且Megaspeed也非公司客戶",
+      "summary": [
+        "癮科技Cool3c：Supermicro公佈美國司法部追加起訴書宣告，稱並非調查物件且Megaspeed也非公司客戶",
+        "經濟日報：美超微針對美國司法部追加起訴書發布宣告 稱未與 Megaspeed 有生意往來"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "癮科技Cool3c",
+          "title": "Supermicro公佈美國司法部追加起訴書宣告，稱並非調查物件且Megaspeed也非公司客戶",
+          "url": "https://www.cool3c.com/article/254728"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美超微針對美國司法部追加起訴書發布宣告 稱未與 Megaspeed 有生意往來",
+          "url": "https://money.udn.com/money/story/5599/9930163"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "在會議召開前施壓 傳川普向Fed理事們傳送電子郵件呼籲降息",
+      "summary": [
+        "財訊：在會議召開前施壓 傳川普向Fed理事們傳送電子郵件呼籲降息",
+        "MoneyDJ理財網：川普趁Fed決策前高喊降息、傳助理罕見發信施壓- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "財訊",
+          "title": "在會議召開前施壓 傳川普向Fed理事們傳送電子郵件呼籲降息",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZanhXdTRab1JtX0VpWEs0SFBxel9jY1JQb2tBQ1pOVlUycWRqaEZ3d2tieThXeFVtem9ybmdvcDkzMnV2S2owVjJYd01MZzNOdzZvTU11TkxnN1BNSU94cW5Kekx3Sl84VjZ1SU1TTTlZNDlYdkNMdExJUQ?oc=5"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "川普趁Fed決策前高喊降息、傳助理罕見發信施壓- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTmxPMTBNdUp1dkNTbTFTRlZPZ0hsNGhsOGRoNkZQVTJoLVF0b29rcVQzOF9pQ1pXa1A4b0dlT292MXhuWVJWZzBYRDhDZ3EteHB2MnB0ek5DUU5ycVI1TnI1cDJfOWtqaGNtZnhHZlFjTC1wWEhlSVhwNkVOeG5UMlZqZXpyaXRENXIyaUhoMEJyZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "廚師梁傑財遭圍毆致死震驚華人！王力宏宣佈捐出紐約演唱會收益",
+      "summary": [
+        "中時新聞：廚師梁傑財遭圍毆致死震驚華人！王力宏宣佈捐出紐約演唱會收益",
+        "TVBS新聞：華裔廚師遭圍毆亡！王力宏深夜發聲捐紐約演唱會收益 王嘉爾、劉亦菲也出手"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "中時新聞",
+          "title": "廚師梁傑財遭圍毆致死震驚華人！王力宏宣佈捐出紐約演唱會收益",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CeTl3RTlDSEVmYUU3dnZBNzA1cWlnRk81SVk4UnZWWW1vQ1pRNjRLM1MyMVF3MzdLdGk4cV94aVhCUFhJT1dLejE5S3J6ck5scHVQR1FRQ3ZrR2EzRERrVTJQek1rVjYxRU50d1B3?oc=5"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "華裔廚師遭圍毆亡！王力宏深夜發聲捐紐約演唱會收益 王嘉爾、劉亦菲也出手",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IdUxhOUQxWTZzX1VpYmN0Rk5vVGdOeUNwQ3RwUGtOU1hlOWRlX0F2bC1ud2xIcGhLanJVV0JjdUdrcW51aFlpUWtfai13bGFhNjRxeXZyM0JBRVFRREJBUUF3?oc=5"
         }
       ]
     }
@@ -290,69 +290,6 @@
     },
     {
       "rank": 4,
-      "title": "銅礦襲擊後巴基斯坦和阿富汗相互襲擊",
-      "summary": [
-        "Financial Times：銅礦襲擊後巴基斯坦和阿富汗相互襲擊",
-        "Bloomberg Markets：致命地雷襲擊後，阿富汗和巴基斯坦進行貿易打擊"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "銅礦襲擊後巴基斯坦和阿富汗相互襲擊",
-          "url": "https://www.ft.com/content/6225a679-f7fe-4663-94a7-590cf7f396cc?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "致命地雷襲擊後，阿富汗和巴基斯坦進行貿易打擊",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/afghanistan-pakistan-trade-strikes-after-deadly-mine-attack"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "評級機構推動人工智慧熱潮",
-      "summary": [
-        "Financial Times：評級機構推動人工智慧熱潮",
-        "Bloomberg Tech：創投投資人工智慧熱潮"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "評級機構推動人工智慧熱潮",
-          "url": "https://www.ft.com/content/6b0fef7b-8d13-4424-932a-cb49d2072922?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "創投投資人工智慧熱潮",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-09/venture-capital-on-investing-in-the-ai-boom-video"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "胡塞武裝襲擊沙烏地阿拉伯王子阿爾瓦利德的標誌性塔樓，造成13人受傷",
-      "summary": [
-        "Bloomberg Markets：胡塞武裝襲擊沙烏地阿拉伯王子阿爾瓦利德的標誌性塔樓，造成13人受傷",
-        "BBC World：沙烏地官員稱胡塞武裝彈射擊中利雅德摩天大樓，造成至少13人受傷"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "胡塞武裝襲擊沙烏地阿拉伯王子阿爾瓦利德的標誌性塔樓，造成13人受傷",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13"
-        },
-        {
-          "source": "BBC World",
-          "title": "沙烏地官員稱胡塞武裝彈射擊中利雅德摩天大樓，造成至少13人受傷",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "伊朗因流感爆發和天然氣短缺宣佈關閉",
       "summary": [
         "BBC World：伊朗因流感爆發和天然氣短缺宣佈關閉",
@@ -373,7 +310,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "中國對中央情報局幫助美國人工智慧公司的報導“嚴重關切”",
       "summary": [
         "Bloomberg Tech：中國對中央情報局幫助美國人工智慧公司的報導“嚴重關切”",
@@ -394,7 +331,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "Spotify 評分 5%",
       "summary": [
         "Investing.com：Spotify 評分 5%",
@@ -415,7 +352,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
       "summary": [
         "BBC中文：陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
@@ -432,6 +369,69 @@
           "source": "德國之聲",
           "title": "張國清兼任上海市委書記 接替落馬的陳吉寧",
           "url": "https://www.dw.com/zh/张国清兼任上海市委书记-接替落马的陈吉宁/a-80159346?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Spotify 將重組至少 5% 的員工",
+      "summary": [
+        "Bloomberg Tech：Spotify 將重組至少 5% 的員工",
+        "The Verge：Spotify 將裁減 5% 的全球員工"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Spotify 將重組至少 5% 的員工",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization"
+        },
+        {
+          "source": "The Verge",
+          "title": "Spotify 將裁減 5% 的全球員工",
+          "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "TikTok 成為第一家因澳洲社群媒體禁令而被罰款的公司",
+      "summary": [
+        "BBC World：TikTok 成為第一家因澳洲社群媒體禁令而被罰款的公司",
+        "Investing.com：澳洲因社群媒體禁令對 TikTok 處以首筆罰款"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "TikTok 成為第一家因澳洲社群媒體禁令而被罰款的公司",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Investing.com",
+          "title": "澳洲因社群媒體禁令對 TikTok 處以首筆罰款",
+          "url": "https://www.investing.com/news/stock-market-news/australia-hits-tiktok-with-first-fine-over-social-media-ban-5076006"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Aware 超級執行長表示，網路威脅讓我徹夜難眠",
+      "summary": [
+        "Bloomberg Tech：Aware 超級執行長表示，網路威脅讓我徹夜難眠",
+        "Bloomberg Markets：Aware 超級執行長表示，網路安全風險讓我夜不能寐"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Aware 超級執行長表示，網路威脅讓我徹夜難眠",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/cyber-threats-keep-me-up-at-night-aware-super-ceo-says-video"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "Aware 超級執行長表示，網路安全風險讓我夜不能寐",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/cyber-security-risks-keep-me-up-at-night-aware-super-ceo-says"
         }
       ]
     }
