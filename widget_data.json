@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:57",
+  "updated_at": "2026-12-09 13:26",
   "taiwan": [
     {
       "rank": 1,
@@ -250,38 +250,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "與 Megaspeed 有關的高層被指控密謀將 Nvidia 晶片轉移到中國",
-      "summary": [
-        "BBC World：與 Megaspeed 有關的高層被指控密謀將 Nvidia 晶片轉移到中國",
-        "Investing.com：美國指控 Megaspeed 工作人員將 Nvidia 技術轉移到中國",
-        "MarketWatch：美國司法部指控代表 Megaspeed 工作的中國高管轉移 Nvidia 晶片，另外兩人也被指控"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "與 Megaspeed 有關的高層被指控密謀將 Nvidia 晶片轉移到中國",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美國指控 Megaspeed 工作人員將 Nvidia 技術轉移到中國",
-          "url": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274"
-        },
-        {
-          "source": "MarketWatch",
-          "title": "美國司法部指控代表 Megaspeed 工作的中國高管轉移 Nvidia 晶片，另外兩人也被指控",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcXZkUmUyTlFRczZvSGkwVEZPNEE4X1V4WWRfRnRDUkxpRk1DZUR2X2dCZVRHa0dIUUJxT0RlUEtMb3NfTVJtd1gwUU5WTXlSOFR0dHhrT3RVa2xwWWNlb1Z2dUdkdFBRY05YSV8tTTlWalNyeXE4d05QbFVrSWhuWkRPeHdlaFd0RlBfaFZxMDZFSGVCcnBhLUo4VHBTREh3S1VTQWE5OHZqYmt1bFlIWkxOTWs1eGJGbDNzWmVGYWdxdUJlRXN0QkpLcHQwVUctLUxsRWIzWS1CdEIybEtkMEQxc1c4X3RZVHBwOQ?oc=5"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "與 Megaspeed 相關的中國執行長將 Nvidia 人工智慧晶片轉移到中國：美國起訴",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWtYYVh5MnNRTEdpQ0xFaXZfelYzbTlVUnVLT0RVdWs3U2ZUSmZETHhtT25GZ1VuaEFSUEdfTm5MR2VNZ3ZkQzZjLWdhdmlxWXJwd2dtam9EME1Gb3J4MU9YZll6ZzE5NHlKdy03MmotcnU0OHc0SS1HajM4cHJwMlBsaEs3bW9keExic2hDNWd5dmtqY2FtQ3BSYy1xaGwxamFZYTJTS1cyOWZ4eWo1RzRfTmVuTHBmdHlHT2ZESElYQUsxcFRpQ3pn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "三星斥資 145 億美元收購 Modexus 進軍資料中心",
       "summary": [
         "Bloomberg Tech：三星斥資 145 億美元收購 Modexus 進軍資料中心",
@@ -308,55 +276,34 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "谷歌的新影象模型 Nano Banana 3 帶來了無損編輯和圖層支援",
+      "rank": 2,
+      "title": "美國指控 Megaspeed 工作人員將 Nvidia 技術轉移到中國",
       "summary": [
-        "TechCrunch：谷歌的新影象模型 Nano Banana 3 帶來了無損編輯和圖層支援",
-        "The Verge：Google Nano Banana 3 AI影像產生器可以搭配您的自訂風格",
-        "Ars Technica：Google 支援推出圖層和圖層的 Nano Banana 3 影像模型"
+        "Investing.com：美國指控 Megaspeed 工作人員將 Nvidia 技術轉移到中國",
+        "MarketWatch：美國司法部指控代表 Megaspeed 工作的中國高管轉移 Nvidia 晶片，另外兩人也被指控",
+        "Nikkei Asia：與 Megaspeed 相關的中國執行長將 Nvidia 人工智慧晶片轉移到中國：美國起訴"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "TechCrunch",
-          "title": "谷歌的新影象模型 Nano Banana 3 帶來了無損編輯和圖層支援",
-          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+          "source": "Investing.com",
+          "title": "美國指控 Megaspeed 工作人員將 Nvidia 技術轉移到中國",
+          "url": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274"
         },
         {
-          "source": "The Verge",
-          "title": "Google Nano Banana 3 AI影像產生器可以搭配您的自訂風格",
-          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+          "source": "MarketWatch",
+          "title": "美國司法部指控代表 Megaspeed 工作的中國高管轉移 Nvidia 晶片，另外兩人也被指控",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcXZkUmUyTlFRczZvSGkwVEZPNEE4X1V4WWRfRnRDUkxpRk1DZUR2X2dCZVRHa0dIUUJxT0RlUEtMb3NfTVJtd1gwUU5WTXlSOFR0dHhrT3RVa2xwWWNlb1Z2dUdkdFBRY05YSV8tTTlWalNyeXE4d05QbFVrSWhuWkRPeHdlaFd0RlBfaFZxMDZFSGVCcnBhLUo4VHBTREh3S1VTQWE5OHZqYmt1bFlIWkxOTWs1eGJGbDNzWmVGYWdxdUJlRXN0QkpLcHQwVUctLUxsRWIzWS1CdEIybEtkMEQxc1c4X3RZVHBwOQ?oc=5"
         },
         {
-          "source": "Ars Technica",
-          "title": "Google 支援推出圖層和圖層的 Nano Banana 3 影像模型",
-          "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+          "source": "Nikkei Asia",
+          "title": "與 Megaspeed 相關的中國執行長將 Nvidia 人工智慧晶片轉移到中國：美國起訴",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWtYYVh5MnNRTEdpQ0xFaXZfelYzbTlVUnVLT0RVdWs3U2ZUSmZETHhtT25GZ1VuaEFSUEdfTm5MR2VNZ3ZkQzZjLWdhdmlxWXJwd2dtam9EME1Gb3J4MU9YZll6ZzE5NHlKdy03MmotcnU0OHc0SS1HajM4cHJwMlBsaEs3bW9keExic2hDNWd5dmtqY2FtQ3BSYy1xaGwxamFZYTJTS1cyOWZ4eWo1RzRfTmVuTHBmdHlHT2ZESElYQUsxcFRpQ3pn?oc=5"
         }
       ]
     },
     {
-      "rank": 4,
-      "title": "《蝙蝠俠》和《夜魔俠》漫畫作者弗蘭克米勒去世，享年 69 歲",
-      "summary": [
-        "BBC World：《蝙蝠俠》和《夜魔俠》漫畫作者弗蘭克米勒去世，享年 69 歲",
-        "The Guardian：夜魔俠、蝙蝠俠和罪惡之城背後的漫畫傳奇人物弗蘭克米勒去世，享年 69 歲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "《蝙蝠俠》和《夜魔俠》漫畫作者弗蘭克米勒去世，享年 69 歲",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "The Guardian",
-          "title": "夜魔俠、蝙蝠俠和罪惡之城背後的漫畫傳奇人物弗蘭克米勒去世，享年 69 歲",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmZYWnBvVmNVM0V3azlUQVZ6NzlpRzh1VHEtQWhhendrLS13ZVRVanpibk9iemRKSjJjWmRxV0FKSl9odnVVM0xaMWVSRkR0b2p3WFJ1ZUQ1c0JHNzVIZWJxZzNqT0FrSUpIdzgyeXphc2pjV3VHeTVXTlU0clFwOG1ra1pjRlAyZXFNM2pZMzRzTFM1QjJldUpXOW9zNkdOZ3BtWXR3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "Canva 推出新的 AI 代理，以防禦 OpenAI 的業務",
       "summary": [
         "Bloomberg Tech：Canva 推出新的 AI 代理，以防禦 OpenAI 的業務",
@@ -377,7 +324,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "Uber 以 1.25 億美元的交易支援巴西最新的獨角獸 Mottu",
       "summary": [
         "TechCrunch：Uber 以 1.25 億美元的交易支援巴西最新的獨角獸 Mottu",
@@ -398,7 +345,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "Anthropic 禁止其 Claude AI 嘗試破解密碼學",
       "summary": [
         "Bloomberg Tech：Anthropic 禁止其 Claude AI 嘗試破解密碼學",
@@ -419,7 +366,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "司法部在英偉達晶片走私案中起訴中國高階主管",
       "summary": [
         "Yahoo Finance：司法部在英偉達晶片走私案中起訴中國高階主管",
@@ -440,7 +387,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "美國監管機構將花旗置於同意令之下，對扭虧為盈的努力造成打擊",
       "summary": [
         "Financial Times：美國監管機構將花旗置於同意令之下，對扭虧為盈的努力造成打擊",
@@ -461,7 +408,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "ClickHouse 正在與高盛領投的 250 億美元融資進行談判",
       "summary": [
         "Bloomberg Tech：ClickHouse 正在與高盛領投的 250 億美元融資進行談判",
@@ -478,6 +425,48 @@
           "source": "Investing.com",
           "title": "ClickHouse 正在就高盛領投的 250 億美元估值進行談判",
           "url": "https://www.investing.com/news/stock-market-news/clickhouse-in-talks-for-25b-valuation-in-goldmanled-round--bloomberg-93CH-5074571"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "白宮通訊聯絡主任張史蒂文辭職",
+      "summary": [
+        "CNBC：白宮通訊聯絡主任張史蒂文辭職",
+        "Investing.com：白宮通訊主管張史蒂夫將卸任"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "白宮通訊聯絡主任張史蒂文辭職",
+          "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "白宮通訊主管張史蒂夫將卸任",
+          "url": "https://www.investing.com/news/stock-market-news/white-house-communications-chief-steve-cheung-to-leave-role-5074523"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "男子遭毆打致死 紐約市地鐵增派100名警察巡邏",
+      "summary": [
+        "Washington Post：男子遭毆打致死 紐約市地鐵增派100名警察巡邏",
+        "The Guardian：廚師被殺後，紐約市警察局增派 100 名警察在城市地鐵巡邏"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "男子遭毆打致死 紐約市地鐵增派100名警察巡邏",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTFBIR1NETDBYWjdXdjBSMUlvMnItdm1WMlliYWdZYzJHUnB2OU1QdHRYRGlwWkJKUlE1LXpmTmNiOUJOcXlHT2JJTEN0SEtQWUUwMHVUa2ZEVVZuYkJqclZmREVhWGFLdUNhUlBsaER5ZUtBSl9TRFg0Z3JQTU1qaFRMSW5HX1k2V3FyRTUtMnlGcEdlVUJJQXlpaURiVlVDcEtsclpYcEphemF2UE1UV0h2dHc?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "title": "廚師被殺後，紐約市警察局增派 100 名警察在城市地鐵巡邏",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb3VYTXJSRmNWNUg1QUdLN1BGMHdVdE1GZ3ZuVUMzdlFBRE5nS3lleV9adG5uNzBIamgzdXFoTUlfV1BhUEJNbTY5YUdOVjcwOVF5MUFTeWEtMFU3aTNyNjRRSGR6UTRBQW0zbGFoaVhRdnpTb0twbkN3ZXFwSHFYZU1MVTJFanN2WGk4RlVtZEh5YzFXTERXXzBlSzJBTUV2?oc=5"
         }
       ]
     }
