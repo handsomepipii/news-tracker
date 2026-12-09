@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 03:27",
+  "updated_at": "2026-12-10 03:57",
   "taiwan": [
     {
       "rank": 1,
@@ -269,6 +269,33 @@
     },
     {
       "rank": 3,
+      "title": "Spotify 將重組至少 5% 的員工",
+      "summary": [
+        "Bloomberg Tech：Spotify 將重組至少 5% 的員工",
+        "The Verge：Spotify 將裁減 5% 的全球員工",
+        "CNBC：Spotify 將裁員 5%，預計 2027 年裁員幅度更大"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Spotify 將重組至少 5% 的員工",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization"
+        },
+        {
+          "source": "The Verge",
+          "title": "Spotify 將裁減 5% 的全球員工",
+          "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce"
+        },
+        {
+          "source": "CNBC",
+          "title": "Spotify 將裁員 5%，預計 2027 年裁員幅度更大",
+          "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "梅爾羅斯收到私募股權公司 88 億英鎊的出價",
       "summary": [
         "Financial Times：梅爾羅斯收到私募股權公司 88 億英鎊的出價",
@@ -289,70 +316,28 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "伊朗因流感爆發和天然氣短缺宣佈關閉",
-      "summary": [
-        "BBC World：伊朗因流感爆發和天然氣短缺宣佈關閉",
-        "CNBC：由於流感激增和燃料短缺，伊朗下令全國關閉"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "伊朗因流感爆發和天然氣短缺宣佈關閉",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "CNBC",
-          "title": "由於流感激增和燃料短缺，伊朗下令全國關閉",
-          "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "中國對中央情報局幫助美國人工智慧公司的報導“嚴重關切”",
+      "title": "聯準會預計升息，預示 2027 年升息",
       "summary": [
-        "Bloomberg Tech：中國對中央情報局幫助美國人工智慧公司的報導“嚴重關切”",
-        "法廣RFI：中情局可能與美國AI頭部企業分享情報，中國表示“嚴重關切”"
+        "Bloomberg Markets：聯準會預計升息，預示 2027 年升息",
+        "Financial Times：鷹派聯準會一致升息並預計2027年進一步升息"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "中國對中央情報局幫助美國人工智慧公司的報導“嚴重關切”",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms"
+          "source": "Bloomberg Markets",
+          "title": "聯準會預計升息，預示 2027 年升息",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-expected-to-raise-rates-signal-2027-hikes-video"
         },
         {
-          "source": "法廣RFI",
-          "title": "中情局可能與美國AI頭部企業分享情報，中國表示“嚴重關切”",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261209-%E4%B8%AD%E6%83%85%E5%B1%80%E5%8F%AF%E8%83%BD%E8%88%87%E7%BE%8E%E5%9C%8Bai%E9%A0%AD%E9%83%A8%E4%BC%81%E6%A5%AD%E5%88%86%E4%BA%AB%E6%83%85%E5%A0%B1%EF%BC%8C%E4%B8%AD%E5%9C%8B%E8%A1%A8%E7%A4%BA-%E5%9A%B4%E9%87%8D%E9%97%9C%E5%88%87"
+          "source": "Financial Times",
+          "title": "鷹派聯準會一致升息並預計2027年進一步升息",
+          "url": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Spotify 評分 5%",
-      "summary": [
-        "Investing.com：Spotify 評分 5%",
-        "CNBC：Spotify 將裁員 5%，預計 2027 年裁員幅度更大"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "Spotify 評分 5%",
-          "url": "https://www.investing.com/news/stock-market-news/spotify-cuts-5-of-its-jobs-5075513"
-        },
-        {
-          "source": "CNBC",
-          "title": "Spotify 將裁員 5%，預計 2027 年裁員幅度更大",
-          "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
       "summary": [
         "BBC中文：陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
@@ -373,28 +358,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "Spotify 將重組至少 5% 的員工",
-      "summary": [
-        "Bloomberg Tech：Spotify 將重組至少 5% 的員工",
-        "The Verge：Spotify 將裁減 5% 的全球員工"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Spotify 將重組至少 5% 的員工",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization"
-        },
-        {
-          "source": "The Verge",
-          "title": "Spotify 將裁減 5% 的全球員工",
-          "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "title": "TikTok 成為第一家因澳洲社群媒體禁令而被罰款的公司",
       "summary": [
         "BBC World：TikTok 成為第一家因澳洲社群媒體禁令而被罰款的公司",
@@ -415,7 +379,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "隨著聯邦禁令的臨近，美國新增 THC 的大麻飲料製造商陷入困境並遭受損失",
       "summary": [
         "Investing.com：隨著聯邦禁令的臨近，美國新增 THC 的大麻飲料製造商陷入困境並遭受損失",
@@ -432,6 +396,48 @@
           "source": "CNBC",
           "title": "聯邦大麻禁令使 THC 飲料、啤酒商和農民陷入困境",
           "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Aware 超級執行長表示，網路威脅讓我徹夜難眠",
+      "summary": [
+        "Bloomberg Tech：Aware 超級執行長表示，網路威脅讓我徹夜難眠",
+        "Bloomberg Markets：Aware 超級執行長表示，網路安全風險讓我夜不能寐"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Aware 超級執行長表示，網路威脅讓我徹夜難眠",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/cyber-threats-keep-me-up-at-night-aware-super-ceo-says-video"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "Aware 超級執行長表示，網路安全風險讓我夜不能寐",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/cyber-security-risks-keep-me-up-at-night-aware-super-ceo-says"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Spotify 裁員 400 人作為廣泛重組活動的一部分",
+      "summary": [
+        "TechCrunch：Spotify 裁員 400 人作為廣泛重組活動的一部分",
+        "Investing.com：Spotify 裁員 400 人，並警告 2027 年將再裁員 250 人"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "Spotify 裁員 400 人作為廣泛重組活動的一部分",
+          "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Spotify 裁員 400 人，並警告 2027 年將再裁員 250 人",
+          "url": "https://www.investing.com/news/stock-market-news/spotify-cuts-400-jobs-warns-of-250-more-in-2027-5076904"
         }
       ]
     }
