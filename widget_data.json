@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 16:26",
+  "updated_at": "2026-12-09 16:57",
   "taiwan": [
     {
       "rank": 1,
@@ -62,33 +62,6 @@
     },
     {
       "rank": 3,
-      "title": "涉與Megaspeed合作轉運輝達晶片　中國籍商人遭美起訴",
-      "summary": [
-        "經濟日報：涉與Megaspeed合作轉運輝達晶片　中國籍商人遭美起訴",
-        "科技新報：涉與 Megaspeed 合作轉運輝達晶片，中國籍商人遭美起訴",
-        "工商時報：Megaspeed涉嫌協助轉運輝達晶片美司法部追加起訴1中國商人- 國際"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "涉與Megaspeed合作轉運輝達晶片　中國籍商人遭美起訴",
-          "url": "https://money.udn.com/money/story/5599/9928500"
-        },
-        {
-          "source": "科技新報",
-          "title": "涉與 Megaspeed 合作轉運輝達晶片，中國籍商人遭美起訴",
-          "url": "https://technews.tw/2026/12/09/us-alleges-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-technology-to-china/"
-        },
-        {
-          "source": "工商時報",
-          "title": "Megaspeed涉嫌協助轉運輝達晶片美司法部追加起訴1中國商人- 國際",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rQ3ZheTlfalRGdFEtczNUeFhXTXpPb1hKMGV2SHlVVnhSdVo1UUsxQlA5ZDAyeWJ4SEJha2JZOERTNnEyMnBqMWxvV1hRdUxZdWpDaE9jM3dGWC1OVmFJ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "三星豪擲145億美元收購Modexus　拚資料中心冷卻市場",
       "summary": [
         "經濟日報：三星豪擲145億美元收購Modexus　拚資料中心冷卻市場",
@@ -115,7 +88,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用",
       "summary": [
         "iThome：微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用",
@@ -142,7 +115,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
       "summary": [
         "iThome：Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
@@ -169,7 +142,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "蘋果擬力爭明年推出機械臂版 HomeView 展示 AI 硬體進展",
       "summary": [
         "經濟日報：蘋果擬力爭明年推出機械臂版 HomeView 展示 AI 硬體進展",
@@ -190,7 +163,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Google推出Nano Banana 3！可拆分圖層、AI改圖不用整張重來",
       "summary": [
         "自由時報：Google推出Nano Banana 3！可拆分圖層、AI改圖不用整張重來",
@@ -211,7 +184,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "智邦11月營收465.99 億元",
       "summary": [
         "科技新報：智邦11月營收465.99 億元",
@@ -232,7 +205,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖",
       "summary": [
         "公開資訊觀測站重訊：臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖",
@@ -249,6 +222,27 @@
           "source": "MoneyDJ理財網",
           "title": "臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYW9sSmp1UVdGRXB2ZmhyS0xudXNvMU4yZXlvdWtTUFhZUmJhWVppYW9EUnliM2Y0bGd3enhJMkZYSmUtTHF3U3lMV2c4WEtWNlgxS25PSEo1bjAxUWJJS2Rqb3ZHVkZuTTBzVDVJcnNvQWNScWp0NVFzaFFGaTdUdHI5UXN3aXFoOWtqY0RqbHpCQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
+      "summary": [
+        "自由時報：中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
+        "經濟日報：中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5667147"
+        },
+        {
+          "source": "經濟日報",
+          "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
+          "url": "https://money.udn.com/money/story/5599/9928508"
         }
       ]
     }
@@ -283,90 +277,33 @@
     },
     {
       "rank": 2,
-      "title": "富國銀行投資研究所認為獲利將推動 2027 年股市上漲",
+      "title": "中國電子公司執行長因涉嫌與 Megaspeed 合作資助 Nvidia 晶片走私而被起訴",
       "summary": [
-        "Bloomberg Markets：富國銀行投資研究所認為獲利將推動 2027 年股市上漲",
-        "Financial Times：投資者押注 2029 年利率將上升"
+        "Tom's Hardware：中國電子公司執行長因涉嫌與 Megaspeed 合作資助 Nvidia 晶片走私而被起訴",
+        "Nikkei Asia：與 Megaspeed 相關的中國執行長將 Nvidia 人工智慧晶片轉移到中國：美國起訴",
+        "Wccftech：中國執行長與被美國指控的新 NVIDIA 晶片走私案中的中國有關聯，該案還涉及 Alice Huang 的 Megaspeed"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "富國銀行投資研究所認為獲利將推動 2027 年股市上漲",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains"
+          "source": "Tom's Hardware",
+          "title": "中國電子公司執行長因涉嫌與 Megaspeed 合作資助 Nvidia 晶片走私而被起訴",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging"
         },
         {
-          "source": "Financial Times",
-          "title": "投資者押注 2029 年利率將上升",
-          "url": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1"
+          "source": "Nikkei Asia",
+          "title": "與 Megaspeed 相關的中國執行長將 Nvidia 人工智慧晶片轉移到中國：美國起訴",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWtYYVh5MnNRTEdpQ0xFaXZfelYzbTlVUnVLT0RVdWs3U2ZUSmZETHhtT25GZ1VuaEFSUEdfTm5MR2VNZ3ZkQzZjLWdhdmlxWXJwd2dtam9EME1Gb3J4MU9YZll6ZzE5NHlKdy03MmotcnU0OHc0SS1HajM4cHJwMlBsaEs3bW9keExic2hDNWd5dmtqY2FtQ3BSYy1xaGwxamFZYTJTS1cyOWZ4eWo1RzRfTmVuTHBmdHlHT2ZESElYQUsxcFRpQ3pn?oc=5"
+        },
+        {
+          "source": "Wccftech",
+          "title": "中國執行長與被美國指控的新 NVIDIA 晶片走私案中的中國有關聯，該案還涉及 Alice Huang 的 Megaspeed",
+          "url": "https://wccftech.com/chinese-ceo-linked-with-chinese-military-charged-by-us-in-fresh-nvidia-chip-smuggling-case-that-also-involves-alice-huangs-megaspeed/"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "加密賭場在審查中停止美國業務",
-      "summary": [
-        "Bloomberg Tech：加密賭場在審查中停止美國業務",
-        "Investing.com：隨著審查的加劇，加密遊戲巨頭 Stake 退出美國市場"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "加密賭場在審查中停止美國業務",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny"
-        },
-        {
-          "source": "Investing.com",
-          "title": "隨著審查的加劇，加密遊戲巨頭 Stake 退出美國市場",
-          "url": "https://www.investing.com/news/stock-market-news/crypto-gaming-giant-stake-retreats-from-us-market-as-scrutiny-mounts--bloomberg-5074591"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "根據彭博社報道，蘋果計劃於 2027 年發布機器人 HomeView",
-      "summary": [
-        "Investing.com：根據彭博社報道，蘋果計劃於 2027 年發布機器人 HomeView",
-        "The Verge：蘋果機器人 HomeView 或將於明年推出"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "根據彭博社報道，蘋果計劃於 2027 年發布機器人 HomeView",
-          "url": "https://www.investing.com/news/stock-market-news/apple-targets-2027-release-for-robotic-homeview-bloomberg-reports-5074541"
-        },
-        {
-          "source": "The Verge",
-          "title": "蘋果機器人 HomeView 或將於明年推出",
-          "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "紐約青少年因中國廚師毆打致死被控謀殺",
-      "summary": [
-        "Nikkei Asia：紐約青少年因中國廚師毆打致死被控謀殺",
-        "法廣RFI：紐約華裔廚師梁傑財遭3青少年圍毆身亡　警方增派百人巡邏"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "紐約青少年因中國廚師毆打致死被控謀殺",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVVpbzZfZ1EwRTIwVFFrT3RlNVMzSDhHTnNUQ3J4Q1lhcFBhelYwT0VmQ1ZwazRISzE2NEZoNW1ZRzBnN3pjUXpsLUlFejZieXRHMmdNbFlMazBZZlp2SDBYWmZCZ3NmU3I5RnliTzRsUnlKMEk0N3I3bWZrRENxbzVSMlFXN0RNalRwRjhiQVhIcDE0aFJGQ0VyM2h1WVNNWWR5bWUtMWVQZHVqSGg5X0J3dw?oc=5"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "紐約華裔廚師梁傑財遭3青少年圍毆身亡　警方增派百人巡邏",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261208-%E7%B4%90%E7%B4%84%E8%8F%AF%E8%A3%94%E5%BB%9A%E5%B8%AB%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%AD3%E9%9D%92%E5%B0%91%E5%B9%B4%E5%9C%8D%E6%AF%86%E8%BA%AB%E4%BA%A1-%E8%AD%A6%E6%96%B9%E5%A2%9E%E6%B4%BE%E7%99%BE%E4%BA%BA%E5%B7%A1%E9%82%8F"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "美國起訴一名中國商人 指其涉嫌向中國走私英偉達晶片",
       "summary": [
         "法廣RFI：美國起訴一名中國商人 指其涉嫌向中國走私英偉達晶片",
@@ -387,7 +324,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
       "title": "Lululemon 表示將退出鞋類類別，報告銷售額下降",
       "summary": [
         "CNBC：Lululemon 表示將退出鞋類類別，報告銷售額下降",
@@ -408,28 +345,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "中國電子公司執行長因涉嫌與 Megaspeed 合作資助 Nvidia 晶片走私而被起訴",
-      "summary": [
-        "Tom's Hardware：中國電子公司執行長因涉嫌與 Megaspeed 合作資助 Nvidia 晶片走私而被起訴",
-        "Nikkei Asia：與 Megaspeed 相關的中國執行長將 Nvidia 人工智慧晶片轉移到中國：美國起訴"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Tom's Hardware",
-          "title": "中國電子公司執行長因涉嫌與 Megaspeed 合作資助 Nvidia 晶片走私而被起訴",
-          "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "與 Megaspeed 相關的中國執行長將 Nvidia 人工智慧晶片轉移到中國：美國起訴",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWtYYVh5MnNRTEdpQ0xFaXZfelYzbTlVUnVLT0RVdWs3U2ZUSmZETHhtT25GZ1VuaEFSUEdfTm5MR2VNZ3ZkQzZjLWdhdmlxWXJwd2dtam9EME1Gb3J4MU9YZll6ZzE5NHlKdy03MmotcnU0OHc0SS1HajM4cHJwMlBsaEs3bW9keExic2hDNWd5dmtqY2FtQ3BSYy1xaGwxamFZYTJTS1cyOWZ4eWo1RzRfTmVuTHBmdHlHT2ZESElYQUsxcFRpQ3pn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 5,
       "title": "人工智慧需求受到威脅後，記憶體超級週期出現裂痕",
       "summary": [
         "Bloomberg Tech：人工智慧需求受到威脅後，記憶體超級週期出現裂痕",
@@ -450,7 +366,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 6,
       "title": "由於對人工智慧的擔憂持續存在，股市在聯準會決定之前反彈",
       "summary": [
         "Bloomberg Tech：由於對人工智慧的擔憂持續存在，股市在聯準會決定之前反彈",
@@ -467,6 +383,90 @@
           "source": "WSJ Markets",
           "title": "人工智慧對股市的拖累比看起來更嚴重",
           "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "美國情報部門正在調查Megaspeed是否為中國政府的幌子",
+      "summary": [
+        "Yahoo Finance：美國情報部門正在調查Megaspeed是否為中國政府的幌子",
+        "CNBC：據報導，隨著美國提出晶片轉移指控，Megaspeed 高層與中國間諜機構有聯絡"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "美國情報部門正在調查Megaspeed是否為中國政府的幌子",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOckc1WnNiWnFkMXZlMHN6Yks1cmNWS3QzdEItcW9TQncwYnluYnlUbk5ac2dXV3NCcjd3c1NWZTBKZmZ3b2JCVzNIdGNxeElUMHI2aHdQR2hlWTdjbllWa2k3SG1uSVBGRkREbHJoUEF4NXFkaGFiT1pxUkFoSzhCSVQ1S05rNTdjMlVkSHZXS2JwRkhDSXNGY0ljdUV6WDdmZFlodl9pSWlqbW03VEF1SFFEU3Y4ZWlEX2paOUIxQkhDcV9xUGFiYTdZVFRHODV4MkVnanhNbE5TbWtL?oc=5"
+        },
+        {
+          "source": "CNBC",
+          "title": "據報導，隨著美國提出晶片轉移指控，Megaspeed 高層與中國間諜機構有聯絡",
+          "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "高瓴資本支援的 NOTA 股價在東京 IPO 1.6 億美元後下跌",
+      "summary": [
+        "Bloomberg Markets：高瓴資本支援的 NOTA 股價在東京 IPO 1.6 億美元後下跌",
+        "Investing.com：NOTA Inc. 首次公開募股 1.56 億美元後，股價在東京上市後下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "高瓴資本支援的 NOTA 股價在東京 IPO 1.6 億美元後下跌",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/hillhouse-backed-nota-shares-fall-after-160-million-tokyo-ipo"
+        },
+        {
+          "source": "Investing.com",
+          "title": "NOTA Inc. 首次公開募股 1.56 億美元後，股價在東京上市後下跌",
+          "url": "https://www.investing.com/news/stock-market-news/nota-inc-shares-fall-on-tokyo-debut-after-156m-ipo-93CH-5075381"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Gorilla 為 Nvidia 支援的印度人工智慧中心尋求 17 億美元貸款",
+      "summary": [
+        "Bloomberg Tech：Gorilla 為 Nvidia 支援的印度人工智慧中心尋求 17 億美元貸款",
+        "Investing.com：大猩猩科技為Nvidia支援的印度人工智慧中心尋求17億美元貸款"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Gorilla 為 Nvidia 支援的印度人工智慧中心尋求 17 億美元貸款",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/gorilla-seeks-1-7-billion-loan-for-nvidia-backed-india-ai-hub"
+        },
+        {
+          "source": "Investing.com",
+          "title": "大猩猩科技為Nvidia支援的印度人工智慧中心尋求17億美元貸款",
+          "url": "https://www.investing.com/news/stock-market-news/gorilla-technology-seeks-17-bln-loan-for-nvidiabacked-india-ai-hub-bloomberg-93CH-5075147"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Nvidia 急於提交 10-Q 報告，關鍵募款工具面臨風險",
+      "summary": [
+        "Bloomberg Markets：Nvidia 急於提交 10-Q 報告，關鍵募款工具面臨風險",
+        "Investing.com：Nvidia 10-Q 申報風險：延遲、揭露與治理問題"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "Nvidia 急於提交 10-Q 報告，關鍵募款工具面臨風險",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Nvidia 10-Q 申報風險：延遲、揭露與治理問題",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-10q-filing-risks-delay-disclosure-and-governance-concerns-93CH-5075328"
         }
       ]
     }
