@@ -1,82 +1,8 @@
 {
-  "updated_at": "2026-12-09 23:27",
+  "updated_at": "2026-12-09 23:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
-      "summary": [
-        "iThome：Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
-        "科技報橘：Anthropic 禁止用 Claude 研發密碼破解：修漏洞、做加密不在禁令內，數論研究恐遭誤擋",
-        "科技新報：Anthropic收緊Claude使用限制，嚴禁破解加密技術"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "iThome",
-          "title": "Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
-          "url": "https://www.ithome.com.tw/news/181148"
-        },
-        {
-          "source": "科技報橘",
-          "title": "Anthropic 禁止用 Claude 研發密碼破解：修漏洞、做加密不在禁令內，數論研究恐遭誤擋",
-          "url": "https://techorange.com/2026/12/09/anthropic-bans-claude-cryptanalysis-research/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        },
-        {
-          "source": "科技新報",
-          "title": "Anthropic收緊Claude使用限制，嚴禁破解加密技術",
-          "url": "https://infosecu.technews.tw/2026/12/09/anthropic-updates-claude-s-usage-policy-and-cyber-safeguards-for-cryptanalysis/"
-        },
-        {
-          "source": "INSIDE硬塞",
-          "title": "Anthropic 禁止用 Claude 研究破解廣泛使用的加密，資安驗證計畫使用者也不例外",
-          "url": "https://www.inside.com.tw/article/43129-anthropic-claude-cryptanalysis-safeguards-usage-policy"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "雙城論壇16日登場！上海副市長盧山來臺　臺辦正副主任首遭封殺",
-      "summary": [
-        "ETtoday：雙城論壇16日登場！上海副市長盧山來臺　臺辦正副主任首遭封殺",
-        "自由時報：雙城論壇禁上海臺辦正副主任來臺 楊植鬥：民進黨在怕什麼？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "雙城論壇16日登場！上海副市長盧山來臺　臺辦正副主任首遭封殺",
-          "url": "https://www.ettoday.net/news/20261209/3285843.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "雙城論壇禁上海臺辦正副主任來臺 楊植鬥：民進黨在怕什麼？",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5667487"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖",
-      "summary": [
-        "公開資訊觀測站重訊：臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖",
-        "MoneyDJ理財網：臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZXJVQTVId1Q2TVNxZFpuSHNKZmtKd0pGS2pGd3ZubjF0VlRTQ04yNVVnajBhcUp2MDA1TENWUlIwZWNzOUVuVjdmczVIY21QMnZVZWQ5bzhKNmlKWk45TVZRS3hOX0ZpTmNSSzVxUXpIN2xIVy1TMF9qcHZRSDRWdTVvcVM1X0didWpfZ2lNQkpEQQ?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYW9sSmp1UVdGRXB2ZmhyS0xudXNvMU4yZXlvdWtTUFhZUmJhWVppYW9EUnliM2Y0bGd3enhJMkZYSmUtTHF3U3lMV2c4WEtWNlgxS25PSEo1bjAxUWJJS2Rqb3ZHVkZuTTBzVDVJcnNvQWNScWp0NVFzaFFGaTdUdHI5UXN3aXFoOWtqY0RqbHpCQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "日本多座機場系統異常　日航、全日空安檢和登機受影響",
       "summary": [
         "經濟日報：日本多座機場系統異常　日航、全日空安檢和登機受影響",
@@ -97,7 +23,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 2,
       "title": "南亞科廠房興建相關工程，預計投入約7.72億元",
       "summary": [
         "公開資訊觀測站重訊：南亞科廠房興建相關工程，預計投入約7.72億元",
@@ -118,91 +44,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "花蓮搜救犬Wilson死因大逆轉 消防局長親上火線回應",
-      "summary": [
-        "自由時報：花蓮搜救犬Wilson死因大逆轉 消防局長親上火線回應",
-        "ETtoday：搜救犬Wilson死因恐逆轉！領犬員疑出手過重釀禍　消防局長回應了"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "花蓮搜救犬Wilson死因大逆轉 消防局長親上火線回應",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5667441"
-        },
-        {
-          "source": "ETtoday",
-          "title": "搜救犬Wilson死因恐逆轉！領犬員疑出手過重釀禍　消防局長回應了",
-          "url": "https://www.ettoday.net/news/20261209/3285905.htm"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "科技股前瞻本益比遠低於消費股  大摩：強烈買進",
-      "summary": [
-        "科技新報：科技股前瞻本益比遠低於消費股  大摩：強烈買進",
-        "MoneyDJ理財網：科技股前瞻本益比遠低於消費股大摩：強烈買進- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "科技股前瞻本益比遠低於消費股  大摩：強烈買進",
-          "url": "https://finance.technews.tw/2026/12/09/morgan-stanley-sees-strong-buy-signals-emerging-in-tech-stocks/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "科技股前瞻本益比遠低於消費股大摩：強烈買進- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2Ntdzg2VkVMdnkwbExWOWlOR3ExWEoxbmR0NmVlblFxT05yRXl1V2pXbjR0R00wREhLdXNIazltRjRKeFZmdUhfZ0sxc2RDeHAyR2V0a3k4eC1Da3hpMUFkQjRMNG1nX2tpUnJnSVk0ODhXNTg4UUx3LVFMb3NCWkZYbmtYbXMyYnl1dVJRRER4Zw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "日本拚 30 年匯入 35 萬臺 AI 機器人、國產晶片「15 兆」日圓",
-      "summary": [
-        "科技新報：日本拚 30 年匯入 35 萬臺 AI 機器人、國產晶片「15 兆」日圓",
-        "MoneyDJ理財網：日本拼30年匯入35萬臺AI機器人、國產晶片\"15兆\""
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "日本拚 30 年匯入 35 萬臺 AI 機器人、國產晶片「15 兆」日圓",
-          "url": "https://technews.tw/2026/12/09/japan-350k-ai-robots-15-trillion-yen-domestic-chips/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "日本拼30年匯入35萬臺AI機器人、國產晶片\"15兆\"",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWRyVEV4c2xiZmg4RmpsdlZuOVJ2dWEyMlFPZF9PSGpQNVk5clZOQTU5N1ZRTW5FTEtNV0dKcVVRTDVEOGY2cjVRMEdSbTVlX2tZNVdwckFhS01EbDRGZXAyR3dEZFA4TTdzenFJZVBhdGZBR2xoSlNFNnF4Vm9hVnZwSkxnTWNtWkhiTzByWmxRUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "微軟提 AI 安全立法建議：政府可叫停危險前沿模型發布，雲端業者要查核客戶",
-      "summary": [
-        "科技報橘：微軟提 AI 安全立法建議：政府可叫停危險前沿模型發布，雲端業者要查核客戶",
-        "INSIDE硬塞：微軟呼籲 AI 安全立法 5 大步驟，要政府有權暫停危險頂尖模型發布"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技報橘",
-          "title": "微軟提 AI 安全立法建議：政府可叫停危險前沿模型發布，雲端業者要查核客戶",
-          "url": "https://techorange.com/2026/12/09/microsoft-ai-safety-cant-wait-congress/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        },
-        {
-          "source": "INSIDE硬塞",
-          "title": "微軟呼籲 AI 安全立法 5 大步驟，要政府有權暫停危險頂尖模型發布",
-          "url": "https://www.inside.com.tw/article/43125-microsoft-ai-safety-legislation-five-steps"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 3,
       "title": "中國 11 月 CPI 年增 0.6%，專家：物價漲勢溫和偏弱",
       "summary": [
         "科技新報：中國 11 月 CPI 年增 0.6%，專家：物價漲勢溫和偏弱",
@@ -219,6 +61,153 @@
           "source": "ETtoday",
           "title": "中國11月CPI年增0.6%　專家：物價漲勢溫和偏弱",
           "url": "https://www.ettoday.net/news/20261209/3285925.htm"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "新思科技財報優  受惠 AI ASIC 需求、訂單創高",
+      "summary": [
+        "科技新報：新思科技財報優  受惠 AI ASIC 需求、訂單創高",
+        "MoneyDJ理財網：新思科技財報優 受惠AI ASIC需求、訂單創高"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "新思科技財報優  受惠 AI ASIC 需求、訂單創高",
+          "url": "https://finance.technews.tw/2026/12/09/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "新思科技財報優 受惠AI ASIC需求、訂單創高",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSnh2M2JBSmNiSXRIckRHbDY4a3FoUTQ2cU5sN0duOHcxNHpkVkpRdVRDSnhEZnpNQU9pcWJSVjZFb0duMnp6TENra3AwLUJQTWFmZnBXLWZoLXlaeGJLZXpmWXdxQzMwWWE3YTdXTUV4M21LVHVPb1lVdDNDX01Nb3lyQ3A5QnRQdGpwRDFRNTBwUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "GoogleNano Banana 3推出，主打版面及精準影像編輯",
+      "summary": [
+        "iThome：GoogleNano Banana 3推出，主打版面及精準影像編輯",
+        "癮科技Cool3c：Google全新影像產生技術Nano Banana 3登場，雙子座圖片創作同步升級"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "GoogleNano Banana 3推出，主打版面及精準影像編輯",
+          "url": "https://www.ithome.com.tw/news/181152"
+        },
+        {
+          "source": "癮科技Cool3c",
+          "title": "Google全新影像產生技術Nano Banana 3登場，雙子座圖片創作同步升級",
+          "url": "https://www.cool3c.com/article/254736"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "川普揚言對晶片課高關稅 韓國：赴美投資應由企業決定",
+      "summary": [
+        "經濟日報：川普揚言對晶片課高關稅 韓國：赴美投資應由企業決定",
+        "科技新報：川普揚言對晶片課高關稅，韓國：赴美投資應由企業決定"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普揚言對晶片課高關稅 韓國：赴美投資應由企業決定",
+          "url": "https://money.udn.com/money/story/5599/9929304"
+        },
+        {
+          "source": "科技新報",
+          "title": "川普揚言對晶片課高關稅，韓國：赴美投資應由企業決定",
+          "url": "https://technews.tw/2026/12/09/south-korean-trade-minister-says-us-chip-investment-decisions-should-be-left-to-firms/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "中國移民廚師地鐵遇害　楊紫瓊、王嘉爾等名人慷慨解囊助家屬",
+      "summary": [
+        "經濟日報：中國移民廚師地鐵遇害　楊紫瓊、王嘉爾等名人慷慨解囊助家屬",
+        "自由時報：中國移民廚師地鐵遇害 楊紫瓊、王嘉爾等名人慷慨解囊助家屬"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "中國移民廚師地鐵遇害　楊紫瓊、王嘉爾等名人慷慨解囊助家屬",
+          "url": "https://money.udn.com/money/story/5599/9929277"
+        },
+        {
+          "source": "自由時報",
+          "title": "中國移民廚師地鐵遇害 楊紫瓊、王嘉爾等名人慷慨解囊助家屬",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5667509"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "從70億美元開發案到臺式便當　直擊臺積電赴美投資效應",
+      "summary": [
+        "經濟日報：從70億美元開發案到臺式便當　直擊臺積電赴美投資效應",
+        "科技新報：從 70 億美元開發案到臺式便當，直擊臺積電赴美投資效應"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "從70億美元開發案到臺式便當　直擊臺積電赴美投資效應",
+          "url": "https://money.udn.com/money/story/5599/9929251"
+        },
+        {
+          "source": "科技新報",
+          "title": "從 70 億美元開發案到臺式便當，直擊臺積電赴美投資效應",
+          "url": "https://technews.tw/2026/12/09/tsmc-us-investment-impact-development-bento/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "川普幕僚致函聯準會理事要求降息　罕見直接施壓央行",
+      "summary": [
+        "經濟日報：川普幕僚致函聯準會理事要求降息　罕見直接施壓央行",
+        "科技新報：川普幕僚致函聯準會理事要求降息，罕見直接施壓央行"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普幕僚致函聯準會理事要求降息　罕見直接施壓央行",
+          "url": "https://money.udn.com/money/story/5599/9929248"
+        },
+        {
+          "source": "科技新報",
+          "title": "川普幕僚致函聯準會理事要求降息，罕見直接施壓央行",
+          "url": "https://finance.technews.tw/2026/12/09/trump-aide-natalie-harp-emailed-fed-board-members-to-demand-interest-rate-cuts/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Anthropic收緊Claude使用限制，嚴禁破解加密技術",
+      "summary": [
+        "科技新報：Anthropic收緊Claude使用限制，嚴禁破解加密技術",
+        "INSIDE硬塞：Anthropic 禁止用 Claude 研究破解廣泛使用的加密，資安驗證計畫使用者也不例外"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "Anthropic收緊Claude使用限制，嚴禁破解加密技術",
+          "url": "https://infosecu.technews.tw/2026/12/09/anthropic-updates-claude-s-usage-policy-and-cyber-safeguards-for-cryptanalysis/"
+        },
+        {
+          "source": "INSIDE硬塞",
+          "title": "Anthropic 禁止用 Claude 研究破解廣泛使用的加密，資安驗證計畫使用者也不例外",
+          "url": "https://www.inside.com.tw/article/43129-anthropic-claude-cryptanalysis-safeguards-usage-policy"
         }
       ]
     }
@@ -301,27 +290,6 @@
     },
     {
       "rank": 4,
-      "title": "據報導，隨著美國提出晶片轉移指控，Megaspeed 高層與中國間諜機構有聯絡",
-      "summary": [
-        "CNBC：據報導，隨著美國提出晶片轉移指控，Megaspeed 高層與中國間諜機構有聯絡",
-        "Tom's Hardware：報導稱，英偉達晶片走私醜聞的多名 Megaspeed 員工向中國情報部門報告"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "據報導，隨著美國提出晶片轉移指控，Megaspeed 高層與中國間諜機構有聯絡",
-          "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "報導稱，英偉達晶片走私醜聞的多名 Megaspeed 員工向中國情報部門報告",
-          "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "隨著人工智慧貿易擔憂加深，亞洲股市下滑",
       "summary": [
         "Bloomberg Tech：隨著人工智慧貿易擔憂加深，亞洲股市下滑",
@@ -342,7 +310,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "銅礦襲擊後巴基斯坦和阿富汗相互襲擊",
       "summary": [
         "Financial Times：銅礦襲擊後巴基斯坦和阿富汗相互襲擊",
@@ -363,7 +331,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "胡塞武裝襲擊沙烏地阿拉伯王子阿爾瓦利德的標誌性塔樓，造成13人受傷",
       "summary": [
         "Bloomberg Markets：胡塞武裝襲擊沙烏地阿拉伯王子阿爾瓦利德的標誌性塔樓，造成13人受傷",
@@ -384,7 +352,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "伊朗因流感爆發和天然氣短缺宣佈關閉",
       "summary": [
         "BBC World：伊朗因流感爆發和天然氣短缺宣佈關閉",
@@ -405,7 +373,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "中國對中央情報局幫助美國人工智慧公司的報導“嚴重關切”",
       "summary": [
         "Bloomberg Tech：中國對中央情報局幫助美國人工智慧公司的報導“嚴重關切”",
@@ -426,7 +394,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Spotify 評分 5%",
       "summary": [
         "Investing.com：Spotify 評分 5%",
@@ -443,6 +411,27 @@
           "source": "CNBC",
           "title": "Spotify 將裁員 5%，預計 2027 年裁員幅度更大",
           "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
+      "summary": [
+        "BBC中文：陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
+        "德國之聲：張國清兼任上海市委書記 接替落馬的陳吉寧"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
+          "url": "https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "德國之聲",
+          "title": "張國清兼任上海市委書記 接替落馬的陳吉寧",
+          "url": "https://www.dw.com/zh/张国清兼任上海市委书记-接替落马的陈吉宁/a-80159346?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     }
