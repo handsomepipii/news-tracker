@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 18:26",
+  "updated_at": "2026-12-09 18:56",
   "taiwan": [
     {
       "rank": 1,
@@ -277,22 +277,28 @@
     },
     {
       "rank": 2,
-      "title": "人工智慧需求受到威脅後，記憶體超級週期出現裂痕",
+      "title": "聯準會決定前，亞洲股市因科技股下跌而下跌；紐西蘭央行升息",
       "summary": [
-        "Bloomberg Tech：人工智慧需求受到威脅後，記憶體超級週期出現裂痕",
-        "Yahoo Finance：人工智慧需求受到威脅後，記憶體超級週期出現裂痕"
+        "Investing.com：聯準會決定前，亞洲股市因科技股下跌而下跌；紐西蘭央行升息",
+        "Yahoo Finance：由於英偉達和聯準會的不安情緒影響，亞洲股市因科技股下跌而下跌",
+        "Bloomberg Markets：亞洲股市在英偉達提交檔案和聯準會決定前下跌"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "人工智慧需求受到威脅後，記憶體超級週期出現裂痕",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand"
+          "source": "Investing.com",
+          "title": "聯準會決定前，亞洲股市因科技股下跌而下跌；紐西蘭央行升息",
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-slip-on-tech-losses-ahead-of-fed-decision-rbnz-raises-rates-5075272"
         },
         {
           "source": "Yahoo Finance",
-          "title": "人工智慧需求受到威脅後，記憶體超級週期出現裂痕",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPODJwX1JuWlVTV1hKY0FuVDh3Z3YxRkxvYUQzZHptdlQ0VDFfWmxBWG5CNXdybzltUEViTUVBenZDc3Q4Z29HdHkyV2gwYVRvNFZfb2NMUmdZbDRQTlBzYW9XeUpsVS01alNhT1hyMXhzcHJWczNKNW9SNXIwM3BzTXlYZ1BkOWJnZElteEF3bmtCRWVnTlQ1M3Q2eFNLT3lkOGxVMDVn?oc=5"
+          "title": "由於英偉達和聯準會的不安情緒影響，亞洲股市因科技股下跌而下跌",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "亞洲股市在英偉達提交檔案和聯準會決定前下跌",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/the-asia-trade-12-9-2026-video"
         }
       ]
     },
@@ -382,6 +388,27 @@
     },
     {
       "rank": 7,
+      "title": "聯準會升息美股期貨下跌，英偉達檔案成為焦點",
+      "summary": [
+        "Investing.com：聯準會升息美股期貨下跌，英偉達檔案成為焦點",
+        "Yahoo Finance：聯準會升息美股期貨下跌，英偉達檔案成為焦點"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "聯準會升息美股期貨下跌，英偉達檔案成為焦點",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "聯準會升息美股期貨下跌，英偉達檔案成為焦點",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "Nvidia 急於提交 10-Q 報告，關鍵募款工具面臨風險",
       "summary": [
         "Bloomberg Markets：Nvidia 急於提交 10-Q 報告，關鍵募款工具面臨風險",
@@ -402,7 +429,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "胡塞武裝襲擊沙烏地阿拉伯首都王國塔",
       "summary": [
         "Financial Times：胡塞武裝襲擊沙烏地阿拉伯首都王國塔",
@@ -419,27 +446,6 @@
           "source": "The Guardian",
           "title": "胡塞武裝在利雅德的最新襲擊中襲擊了沙烏地阿拉伯的地標王國塔",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcFRyUjRDQ2pIVTNMZFNweWM1N2NPN2l6V0hDXzFLaHlySXhXQ0hJY2RUVEozcUpXcnktblE2NHI0T1c1NWotSG9XTHViUU5YbnVmX1BnRmt6U1FhYnQ4d1g4ckw4ck41SzRtanBjSHF2MlBTX3ZDOE1VYlgzVmwyd2pRVzJweTI4bm15SlZieVN6TWgyYVpaMUxUVmRhM012Y1lVNGw1VWp5UkU?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "聯準會決定前，亞洲股市因科技股下跌而下跌；紐西蘭央行升息",
-      "summary": [
-        "Investing.com：聯準會決定前，亞洲股市因科技股下跌而下跌；紐西蘭央行升息",
-        "Yahoo Finance：由於英偉達和聯準會的不安情緒影響，亞洲股市因科技股下跌而下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "聯準會決定前，亞洲股市因科技股下跌而下跌；紐西蘭央行升息",
-          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-slip-on-tech-losses-ahead-of-fed-decision-rbnz-raises-rates-5075272"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "由於英偉達和聯準會的不安情緒影響，亞洲股市因科技股下跌而下跌",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5"
         }
       ]
     },
