@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 10:56",
+  "updated_at": "2026-12-09 11:26",
   "taiwan": [
     {
       "rank": 1,
@@ -89,27 +89,6 @@
     },
     {
       "rank": 4,
-      "title": "伊朗天然氣短缺且流感蔓延　宣佈明天為國定假日",
-      "summary": [
-        "經濟日報：伊朗天然氣短缺且流感蔓延　宣佈明天為國定假日",
-        "自由時報：天然氣短缺加上流感蔓延 伊朗宣佈明天為國定假日"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "伊朗天然氣短缺且流感蔓延　宣佈明天為國定假日",
-          "url": "https://money.udn.com/money/story/5599/9928216"
-        },
-        {
-          "source": "自由時報",
-          "title": "天然氣短缺加上流感蔓延 伊朗宣佈明天為國定假日",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5667084"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "美國聯準會召開決策會議　市場預期升息1碼",
       "summary": [
         "自由時報：美國聯準會召開決策會議　市場預期升息1碼",
@@ -130,7 +109,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "Fed真正難題在後頭！本週升息1碼幾成定局 美銀估明年再升2次、學者警告鑄大錯",
       "summary": [
         "鉅亨網：Fed真正難題在後頭！本週升息1碼幾成定局 美銀估明年再升2次、學者警告鑄大錯",
@@ -151,7 +130,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "AI疑慮環伺　歐股收低",
       "summary": [
         "自由時報：AI疑慮環伺　歐股收低",
@@ -172,7 +151,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
       "summary": [
         "自由時報：貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
@@ -193,7 +172,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
       "summary": [
         "自由時報：美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
@@ -214,7 +193,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
       "summary": [
         "自由時報：中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
@@ -233,45 +212,39 @@
           "url": "https://money.udn.com/money/story/5599/9928508"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "市場交投清淡抑制買盤　國際油價微幅收高",
+      "summary": [
+        "自由時報：市場交投清淡抑制買盤　國際油價微幅收高",
+        "經濟日報：市場交投清淡抑制買盤　國際油價微幅收高"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "市場交投清淡抑制買盤　國際油價微幅收高",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5667152"
+        },
+        {
+          "source": "經濟日報",
+          "title": "市場交投清淡抑制買盤　國際油價微幅收高",
+          "url": "https://money.udn.com/money/story/5599/9928526"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "多名Megaspeed高層與中國間諜機構有接觸",
-      "summary": [
-        "Investing.com：多名Megaspeed高層與中國間諜機構有接觸",
-        "Bloomberg Tech：Megaspeed 高層聯絡了中國間諜機構：紐約時報",
-        "紐約時報中文：情報顯示Megaspeed多名高管與中國國安部有聯絡- 紐約時報中文網"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "多名Megaspeed高層與中國間諜機構有接觸",
-          "url": "https://www.investing.com/news/stock-market-news/multiple-megaspeed-executives-had-contacts-with-chinese-spy-agency--nyt-5074075"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "Megaspeed 高層聯絡了中國間諜機構：紐約時報",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-08/megaspeed-executives-contacted-china-s-spy-agency-nyt-video"
-        },
-        {
-          "source": "紐約時報中文",
-          "title": "情報顯示Megaspeed多名高管與中國國安部有聯絡- 紐約時報中文網",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3hkZkxyaHB6UmFrbzdQN1JMVWZHNzdVdlM4eHQwbUxlZFRUQzZUNWhBcG1yS084SVFtSXhIRjl5S2xUVnhTYThINTJLZWFZRFV3em0taVh3VzlxUUZWb0phZkZwSTlYa3JBcFlpMWZNZk9vamNGNXBmaVB0alQ1eFAxUmllWXU4QkE?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "美國司法部指控 Megaspeed 員工將 Nvidia 人工智慧晶片轉移到中國",
       "summary": [
         "Investing.com：美國司法部指控 Megaspeed 員工將 Nvidia 人工智慧晶片轉移到中國",
         "BBC World：與 Megaspeed 有關的高層被指控密謀將 Nvidia 晶片轉移到中國",
         "MarketWatch：美國司法部指控代表 Megaspeed 工作的中國高管轉移 Nvidia 晶片，另外兩人也被指控"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "Investing.com",
@@ -287,11 +260,16 @@
           "source": "MarketWatch",
           "title": "美國司法部指控代表 Megaspeed 工作的中國高管轉移 Nvidia 晶片，另外兩人也被指控",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcXZkUmUyTlFRczZvSGkwVEZPNEE4X1V4WWRfRnRDUkxpRk1DZUR2X2dCZVRHa0dIUUJxT0RlUEtMb3NfTVJtd1gwUU5WTXlSOFR0dHhrT3RVa2xwWWNlb1Z2dUdkdFBRY05YSV8tTTlWalNyeXE4d05QbFVrSWhuWkRPeHdlaFd0RlBfaFZxMDZFSGVCcnBhLUo4VHBTREh3S1VTQWE5OHZqYmt1bFlIWkxOTWs1eGJGbDNzWmVGYWdxdUJlRXN0QkpLcHQwVUctLUxsRWIzWS1CdEIybEtkMEQxc1c4X3RZVHBwOQ?oc=5"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "與 Megaspeed 相關的中國執行長將 Nvidia 人工智慧晶片轉移到中國：美國起訴",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWtYYVh5MnNRTEdpQ0xFaXZfelYzbTlVUnVLT0RVdWs3U2ZUSmZETHhtT25GZ1VuaEFSUEdfTm5MR2VNZ3ZkQzZjLWdhdmlxWXJwd2dtam9EME1Gb3J4MU9YZll6ZzE5NHlKdy03MmotcnU0OHc0SS1HajM4cHJwMlBsaEs3bW9keExic2hDNWd5dmtqY2FtQ3BSYy1xaGwxamFZYTJTS1cyOWZ4eWo1RzRfTmVuTHBmdHlHT2ZESElYQUsxcFRpQ3pn?oc=5"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "三星斥資 145 億美元收購 Modexus 進軍資料中心",
       "summary": [
         "Bloomberg Tech：三星斥資 145 億美元收購 Modexus 進軍資料中心",
@@ -318,34 +296,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "《紐約時報》告 SpaceX 人工智慧部門侵犯版權",
-      "summary": [
-        "Bloomberg Tech：《紐約時報》告 SpaceX 人工智慧部門侵犯版權",
-        "TechCrunch：《紐約時報》起訴 SpaceXAI 涉嫌就其受版權保護的作品對 Grok 進行培訓",
-        "Washington Post：《紐約時報》起訴馬斯克旗下 SpaceX 的人工智慧部門涉嫌侵犯版權"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "《紐約時報》告 SpaceX 人工智慧部門侵犯版權",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/new-york-times-sues-spacex-s-ai-unit-for-copyright-infringement"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "《紐約時報》起訴 SpaceXAI 涉嫌就其受版權保護的作品對 Grok 進行培訓",
-          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
-        },
-        {
-          "source": "Washington Post",
-          "title": "《紐約時報》起訴馬斯克旗下 SpaceX 的人工智慧部門涉嫌侵犯版權",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFFVYkZYZmJDazBYNGVpdkI2X1FyWXREV09sanRDSHVyZ2V4MEowRDJFMmQ4Q01saXF1RDlWVmdDWjJaVzlMZjQwMmpvX2R2bXVoS25rREhtNWtHNnozWGRnZTQ3VW92WFl0aVRfUlZHZGxXM1RhY2s5WDF0RWpXck80SHZ4aGZ2ZlIyMVZNTXlqREVVVmstTjc4bWg5QjZZci1vSTFHaEtlZzhkbjBsVlVtaXhZLXg0S2JCTA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "谷歌的新影象模型 Nano Banana 3 帶來了無損編輯和圖層支援",
       "summary": [
         "TechCrunch：谷歌的新影象模型 Nano Banana 3 帶來了無損編輯和圖層支援",
@@ -372,28 +323,28 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "Geekbench上發現擁有28核心的Intel Core Ultra 9 4950K搭配MSI Z990主機板",
+      "rank": 4,
+      "title": "Megaspeed 高層聯絡了中國間諜機構：紐約時報",
       "summary": [
-        "Wccftech：Geekbench上發現擁有28核心的Intel Core Ultra 9 4950K搭配MSI Z990主機板",
-        "Tom's Hardware：Intel Core Ultra 9 4950K在Geekbench AI洩漏中展示其大型NPU"
+        "Bloomberg Tech：Megaspeed 高層聯絡了中國間諜機構：紐約時報",
+        "紐約時報中文：情報顯示Megaspeed多名高管與中國國安部有聯絡- 紐約時報中文網"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Wccftech",
-          "title": "Geekbench上發現擁有28核心的Intel Core Ultra 9 4950K搭配MSI Z990主機板",
-          "url": "https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench/"
+          "source": "Bloomberg Tech",
+          "title": "Megaspeed 高層聯絡了中國間諜機構：紐約時報",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/megaspeed-executives-contacted-china-s-spy-agency-nyt-video"
         },
         {
-          "source": "Tom's Hardware",
-          "title": "Intel Core Ultra 9 4950K在Geekbench AI洩漏中展示其大型NPU",
-          "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release"
+          "source": "紐約時報中文",
+          "title": "情報顯示Megaspeed多名高管與中國國安部有聯絡- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3hkZkxyaHB6UmFrbzdQN1JMVWZHNzdVdlM4eHQwbUxlZFRUQzZUNWhBcG1yS084SVFtSXhIRjl5S2xUVnhTYThINTJLZWFZRFV3em0taVh3VzlxUUZWb0phZkZwSTlYa3JBcFlpMWZNZk9vamNGNXBmaVB0alQ1eFAxUmllWXU4QkE?oc=5"
         }
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "美國證券交易委員會提議對經紀商進行調整以託管更多加密資產",
       "summary": [
         "Bloomberg Markets：美國證券交易委員會提議對經紀商進行調整以託管更多加密資產",
@@ -414,7 +365,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "美國國家安全域性表示正在與人工智慧公司合作抵禦外國間諜",
       "summary": [
         "Investing.com：美國國家安全域性表示正在與人工智慧公司合作抵禦外國間諜",
@@ -435,7 +386,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "澳大利亞逮捕涉嫌為中國情報機構效力的會計師",
       "summary": [
         "德國之聲：澳大利亞逮捕涉嫌為中國情報機構效力的會計師",
@@ -456,7 +407,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "中國執行長被指控密謀將英偉達技術轉移到中國",
       "summary": [
         "CNBC：中國執行長被指控密謀將英偉達技術轉移到中國",
@@ -473,6 +424,48 @@
           "source": "Washington Post",
           "title": "美國司法部指控中國執行長協助將英偉達技術走私到中國",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHRPTFRxMVFQQ0E3bWRZWTJlZktBV2lyUDVIUzc3bUJ4NV9MbDRXS0tYS2NfZjFXcnB1STRIdjI0cngyYWpiM1E4aVJVT3VUX3U1dTRDQ1lVLVZVZEN6bDJsVDNnOXZnX3U0U2tIektYbEQwYlNGMGt5QThmSHBRUkNnMUVDdTVYbFppaFIzSlhFMzg0eThqM3RBQ3Rvam1Ga3Nsb3F4Nk1QaVItRmxNMFQzWGViaElaNGlkZ2ZnUEI?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "《蝙蝠俠》和《夜魔俠》漫畫作者弗蘭克米勒去世，享年 69 歲",
+      "summary": [
+        "BBC World：《蝙蝠俠》和《夜魔俠》漫畫作者弗蘭克米勒去世，享年 69 歲",
+        "The Guardian：夜魔俠、蝙蝠俠和罪惡之城背後的漫畫傳奇人物弗蘭克米勒去世，享年 69 歲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "《蝙蝠俠》和《夜魔俠》漫畫作者弗蘭克米勒去世，享年 69 歲",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian",
+          "title": "夜魔俠、蝙蝠俠和罪惡之城背後的漫畫傳奇人物弗蘭克米勒去世，享年 69 歲",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmZYWnBvVmNVM0V3azlUQVZ6NzlpRzh1VHEtQWhhendrLS13ZVRVanpibk9iemRKSjJjWmRxV0FKSl9odnVVM0xaMWVSRkR0b2p3WFJ1ZUQ1c0JHNzVIZWJxZzNqT0FrSUpIdzgyeXphc2pjV3VHeTVXTlU0clFwOG1ra1pjRlAyZXFNM2pZMzRzTFM1QjJldUpXOW9zNkdOZ3BtWXR3?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Canva 推出新的 AI 代理，以防禦 OpenAI 的業務",
+      "summary": [
+        "Bloomberg Tech：Canva 推出新的 AI 代理，以防禦 OpenAI 的業務",
+        "The Verge：Canva 的新 AI 代理可以在整個平臺上設計"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Canva 推出新的 AI 代理，以防禦 OpenAI 的業務",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai"
+        },
+        {
+          "source": "The Verge",
+          "title": "Canva 的新 AI 代理可以在整個平臺上設計",
+          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
         }
       ]
     }
