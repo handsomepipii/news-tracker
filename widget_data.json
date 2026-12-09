@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 14:26",
+  "updated_at": "2026-12-09 14:56",
   "taiwan": [
     {
       "rank": 1,
@@ -282,48 +282,6 @@
     },
     {
       "rank": 2,
-      "title": "Anthropic 禁止其 Claude AI 嘗試破解密碼學",
-      "summary": [
-        "Bloomberg Tech：Anthropic 禁止其 Claude AI 嘗試破解密碼學",
-        "TechCrunch：Anthropic 禁止使用 Claude 研究廣泛使用的加密技術中的漏洞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Anthropic 禁止其 Claude AI 嘗試破解密碼學",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Anthropic 禁止使用 Claude 研究廣泛使用的加密技術中的漏洞",
-          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "美國稱中國CEO代表Megaspeed轉移人工智慧晶片",
-      "summary": [
-        "Bloomberg Tech：美國稱中國CEO代表Megaspeed轉移人工智慧晶片",
-        "Nikkei Asia：與 Megaspeed 相關的中國執行長將 Nvidia 人工智慧晶片轉移到中國：美國起訴"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "美國稱中國CEO代表Megaspeed轉移人工智慧晶片",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "與 Megaspeed 相關的中國執行長將 Nvidia 人工智慧晶片轉移到中國：美國起訴",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWtYYVh5MnNRTEdpQ0xFaXZfelYzbTlVUnVLT0RVdWs3U2ZUSmZETHhtT25GZ1VuaEFSUEdfTm5MR2VNZ3ZkQzZjLWdhdmlxWXJwd2dtam9EME1Gb3J4MU9YZll6ZzE5NHlKdy03MmotcnU0OHc0SS1HajM4cHJwMlBsaEs3bW9keExic2hDNWd5dmtqY2FtQ3BSYy1xaGwxamFZYTJTS1cyOWZ4eWo1RzRfTmVuTHBmdHlHT2ZESElYQUsxcFRpQ3pn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "司法部在英偉達晶片走私案中起訴中國高階主管",
       "summary": [
         "Yahoo Finance：司法部在英偉達晶片走私案中起訴中國高階主管",
@@ -344,7 +302,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "美國監管機構將花旗置於同意令之下，對扭虧為盈的努力造成打擊",
       "summary": [
         "Financial Times：美國監管機構將花旗置於同意令之下，對扭虧為盈的努力造成打擊",
@@ -365,7 +323,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "人工智慧將市場變成了一個巨大的動力點",
       "summary": [
         "Bloomberg Markets：人工智慧將市場變成了一個巨大的動力點",
@@ -386,7 +344,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "ClickHouse 正在與高盛領投的 250 億美元融資進行談判",
       "summary": [
         "Bloomberg Tech：ClickHouse 正在與高盛領投的 250 億美元融資進行談判",
@@ -407,7 +365,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "白宮通訊聯絡主任張史蒂文辭職",
       "summary": [
         "CNBC：白宮通訊聯絡主任張史蒂文辭職",
@@ -428,7 +386,28 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
+      "title": "Anthropic 禁止使用 Claude 研究廣泛使用的加密技術中的漏洞",
+      "summary": [
+        "TechCrunch：Anthropic 禁止使用 Claude 研究廣泛使用的加密技術中的漏洞",
+        "The Verge：Anthropic 阻止克勞德參與可能破解加密的網路安全研究"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "Anthropic 禁止使用 Claude 研究廣泛使用的加密技術中的漏洞",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Anthropic 阻止克勞德參與可能破解加密的網路安全研究",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "男子遭毆打致死 紐約市地鐵增派100名警察巡邏",
       "summary": [
         "Washington Post：男子遭毆打致死 紐約市地鐵增派100名警察巡邏",
@@ -449,7 +428,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "富國銀行投資研究所認為獲利將推動 2027 年股市上漲",
       "summary": [
         "Bloomberg Markets：富國銀行投資研究所認為獲利將推動 2027 年股市上漲",
@@ -466,6 +445,27 @@
           "source": "Financial Times",
           "title": "投資者押注 2029 年利率將上升",
           "url": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "加密賭場在審查中停止美國業務",
+      "summary": [
+        "Bloomberg Tech：加密賭場在審查中停止美國業務",
+        "Investing.com：隨著審查的加劇，加密遊戲巨頭 Stake 退出美國市場"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "加密賭場在審查中停止美國業務",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny"
+        },
+        {
+          "source": "Investing.com",
+          "title": "隨著審查的加劇，加密遊戲巨頭 Stake 退出美國市場",
+          "url": "https://www.investing.com/news/stock-market-news/crypto-gaming-giant-stake-retreats-from-us-market-as-scrutiny-mounts--bloomberg-5074591"
         }
       ]
     }
