@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 09:56",
+  "updated_at": "2026-12-09 10:27",
   "taiwan": [
     {
       "rank": 1,
@@ -110,27 +110,6 @@
     },
     {
       "rank": 5,
-      "title": "為緩和AI發展OpenAI、人類揭秘各計速指標",
-      "summary": [
-        "經濟日報：為緩和AI發展OpenAI、人類揭秘各計速指標",
-        "科技新報：為阻礙AI發展，OpenAI、Anthropic分別揭開計速指標"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "為緩和AI發展OpenAI、人類揭秘各計速指標",
-          "url": "https://money.udn.com/money/story/5599/9928200"
-        },
-        {
-          "source": "科技新報",
-          "title": "為阻礙AI發展，OpenAI、Anthropic分別揭開計速指標",
-          "url": "https://technews.tw/2026/12/09/openai-and-anthropic-unveil-ai-speedometers-but-no-brakes/"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "伊朗天然氣短缺且流感蔓延　宣佈明天為國定假日",
       "summary": [
         "經濟日報：伊朗天然氣短缺且流感蔓延　宣佈明天為國定假日",
@@ -151,7 +130,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "美國聯準會召開決策會議　市場預期升息1碼",
       "summary": [
         "自由時報：美國聯準會召開決策會議　市場預期升息1碼",
@@ -172,7 +151,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Fed真正難題在後頭！本週升息1碼幾成定局 美銀估明年再升2次、學者警告鑄大錯",
       "summary": [
         "鉅亨網：Fed真正難題在後頭！本週升息1碼幾成定局 美銀估明年再升2次、學者警告鑄大錯",
@@ -193,7 +172,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "AI疑慮環伺　歐股收低",
       "summary": [
         "自由時報：AI疑慮環伺　歐股收低",
@@ -214,7 +193,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
       "summary": [
         "自由時報：貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
@@ -233,6 +212,27 @@
           "url": "https://money.udn.com/money/story/5599/9928478"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
+      "summary": [
+        "自由時報：美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
+        "經濟日報：美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5667144"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
+          "url": "https://money.udn.com/money/story/5599/9928499"
+        }
+      ]
     }
   ],
   "global": [
@@ -242,7 +242,7 @@
       "summary": [
         "Investing.com：多名Megaspeed高層與中國間諜機構有接觸",
         "Bloomberg Tech：Megaspeed 高層聯絡了中國間諜機構：紐約時報",
-        "Yahoo Finance：美國情報部門正在調查Megaspeed是否為中國政府的幌子"
+        "紐約時報中文：情報顯示Megaspeed多名高管與中國國安部有聯絡- 紐約時報中文網"
       ],
       "media_count": 3,
       "links": [
@@ -257,9 +257,9 @@
           "url": "https://www.bloomberg.com/news/videos/2026-12-08/megaspeed-executives-contacted-china-s-spy-agency-nyt-video"
         },
         {
-          "source": "Yahoo Finance",
-          "title": "美國情報部門正在調查Megaspeed是否為中國政府的幌子",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOckc1WnNiWnFkMXZlMHN6Yks1cmNWS3QzdEItcW9TQncwYnluYnlUbk5ac2dXV3NCcjd3c1NWZTBKZmZ3b2JCVzNIdGNxeElUMHI2aHdQR2hlWTdjbllWa2k3SG1uSVBGRkREbHJoUEF4NXFkaGFiT1pxUkFoSzhCSVQ1S05rNTdjMlVkSHZXS2JwRkhDSXNGY0ljdUV6WDdmZFlodl9pSWlqbW03VEF1SFFEU3Y4ZWlEX2paOUIxQkhDcV9xUGFiYTdZVFRHODV4MkVnanhNbE5TbWtL?oc=5"
+          "source": "紐約時報中文",
+          "title": "情報顯示Megaspeed多名高管與中國國安部有聯絡- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3hkZkxyaHB6UmFrbzdQN1JMVWZHNzdVdlM4eHQwbUxlZFRUQzZUNWhBcG1yS084SVFtSXhIRjl5S2xUVnhTYThINTJLZWFZRFV3em0taVh3VzlxUUZWb0phZkZwSTlYa3JBcFlpMWZNZk9vamNGNXBmaVB0alQ1eFAxUmllWXU4QkE?oc=5"
         }
       ]
     },
@@ -373,69 +373,6 @@
     },
     {
       "rank": 6,
-      "title": "亞馬遜與內容創作者 Kai Cenat 簽署跨 Twitch 和 Prime Video 的多年協議",
-      "summary": [
-        "CNBC：亞馬遜與內容創作者 Kai Cenat 簽署跨 Twitch 和 Prime Video 的多年協議",
-        "The Verge：Kai Cenat 與亞馬遜簽署了 Twitch 和 Prime Video 的協議"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "亞馬遜與內容創作者 Kai Cenat 簽署跨 Twitch 和 Prime Video 的多年協議",
-          "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html"
-        },
-        {
-          "source": "The Verge",
-          "title": "Kai Cenat 與亞馬遜簽署了 Twitch 和 Prime Video 的協議",
-          "url": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Roblox 的人工智慧遊戲製作工具正在美國推出",
-      "summary": [
-        "The Verge：Roblox 的人工智慧遊戲製作工具正在美國推出",
-        "TechCrunch：Roblox 將其人工智慧遊戲創作工具 Build 引入美國"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Verge",
-          "title": "Roblox 的人工智慧遊戲製作工具正在美國推出",
-          "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Roblox 將其人工智慧遊戲創作工具 Build 引入美國",
-          "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "明年人工智慧資料中心將使新車成本平均增加 300 美元",
-      "summary": [
-        "Tom's Hardware：明年人工智慧資料中心將使新車成本平均增加 300 美元",
-        "Ars Technica：報告稱，到 2027 年，人工智慧驅動的晶片短缺將使新車價格增加 300 美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Tom's Hardware",
-          "title": "明年人工智慧資料中心將使新車成本平均增加 300 美元",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram"
-        },
-        {
-          "source": "Ars Technica",
-          "title": "報告稱，到 2027 年，人工智慧驅動的晶片短缺將使新車價格增加 300 美元",
-          "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "微軟尋求政府限制人工智慧模型開發",
       "summary": [
         "Bloomberg Tech：微軟尋求政府限制人工智慧模型開發",
@@ -456,7 +393,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "亞馬遜測試送貨機器人，將包裹運送到你家門口",
       "summary": [
         "The Verge：亞馬遜測試送貨機器人，將包裹運送到你家門口",
@@ -473,6 +410,69 @@
           "source": "CNBC",
           "title": "亞馬遜在奧斯汀測試四足送貨機器人",
           "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Geekbench上發現擁有28核心的Intel Core Ultra 9 4950K搭配MSI Z990主機板",
+      "summary": [
+        "Wccftech：Geekbench上發現擁有28核心的Intel Core Ultra 9 4950K搭配MSI Z990主機板",
+        "Tom's Hardware：Intel Core Ultra 9 4950K在Geekbench AI洩漏中展示其大型NPU"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Wccftech",
+          "title": "Geekbench上發現擁有28核心的Intel Core Ultra 9 4950K搭配MSI Z990主機板",
+          "url": "https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench/"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Intel Core Ultra 9 4950K在Geekbench AI洩漏中展示其大型NPU",
+          "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美國證券交易委員會提議對經紀商進行調整以託管更多加密資產",
+      "summary": [
+        "Bloomberg Markets：美國證券交易委員會提議對經紀商進行調整以託管更多加密資產",
+        "Investing.com：美國 SEC 提議修改加密資產經紀交易商規則"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "美國證券交易委員會提議對經紀商進行調整以託管更多加密資產",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets"
+        },
+        {
+          "source": "Investing.com",
+          "title": "美國 SEC 提議修改加密資產經紀交易商規則",
+          "url": "https://www.investing.com/news/stock-market-news/us-sec-proposes-changes-to-brokerdealer-rules-for-crypto-assets-5074233"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國國家安全域性表示正在與人工智慧公司合作抵禦外國間諜",
+      "summary": [
+        "Investing.com：美國國家安全域性表示正在與人工智慧公司合作抵禦外國間諜",
+        "Financial Times：美國國家安全域性稱外國行為者正在「積極瞄準」美國領先的人工智慧公司"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "美國國家安全域性表示正在與人工智慧公司合作抵禦外國間諜",
+          "url": "https://www.investing.com/news/stock-market-news/us-national-security-agency-says-it-is-collaborating-with-ai-companies-to-defend-against-foreign-spies-5074203"
+        },
+        {
+          "source": "Financial Times",
+          "title": "美國國家安全域性稱外國行為者正在「積極瞄準」美國領先的人工智慧公司",
+          "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1"
         }
       ]
     }
