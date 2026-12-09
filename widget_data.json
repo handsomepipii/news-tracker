@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-10 05:27",
+  "updated_at": "2026-12-10 05:57",
   "taiwan": [
     {
       "rank": 1,
-      "title": "桃園特寵認養活動19日登場 鸚鵡王蛇蜜袋鼯開放認養",
+      "title": "臺北雙城論壇》禁上海臺辦正副主任來臺 陸委會：沒有卡關問題",
       "summary": [
-        "自由時報：桃園特寵認養活動19日登場 鸚鵡王蛇蜜袋鼯開放認養",
+        "自由時報：臺北雙城論壇》禁上海臺辦正副主任來臺 陸委會：沒有卡關問題",
         "工商時報：長榮基本面報佳音- 日報"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "桃園特寵認養活動19日登場 鸚鵡王蛇蜜袋鼯開放認養",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5667915"
+          "title": "臺北雙城論壇》禁上海臺辦正副主任來臺 陸委會：沒有卡關問題",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5668022"
         },
         {
           "source": "工商時報",
@@ -108,6 +108,27 @@
     },
     {
       "rank": 6,
+      "title": "美追加起訴中國商人邵樹偉 涉與美超微高層轉運輝達晶片",
+      "summary": [
+        "公視新聞：美追加起訴中國商人邵樹偉 涉與美超微高層轉運輝達晶片",
+        "自由時報：走私輝達晶片到中國 美追加起訴 一號業主 疑指黃仁勳偷腥的黃樂"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公視新聞",
+          "title": "美追加起訴中國商人邵樹偉 涉與美超微高層轉運輝達晶片",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RcEJRUDZIaGI4LTYzWUtSQUcycEtjSVFGUlJWWEpqWTFSUUVyVDg0MEl4ckszckRHUWhiQ0NkdHZtTXdZaFFTMmZQRURuTFU?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "走私輝達晶片到中國 美追加起訴 一號業主 疑指黃仁勳偷腥的黃樂",
+          "url": "https://ec.ltn.com.tw/article/paper/1781643"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "法國明年總統大選投票日惹議　馬克宏指示進行協商",
       "summary": [
         "經濟日報：法國明年總統大選投票日惹議　馬克宏指示進行協商",
@@ -128,7 +149,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "法新分析哥白尼計畫　有記錄最熱11月影響全球10億人",
       "summary": [
         "經濟日報：法新分析哥白尼計畫　有記錄最熱11月影響全球10億人",
@@ -149,7 +170,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
       "summary": [
         "自由時報：張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
@@ -170,7 +191,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "市場靜待聯準會決策　歐股收紅",
       "summary": [
         "自由時報：市場靜待聯準會決策　歐股收紅",
@@ -189,80 +210,18 @@
           "url": "https://money.udn.com/money/story/5599/9930928"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "華裔廚遭惡少打死捐款破2.9億！王嘉爾、劉亦菲等各界名人紛響應",
-      "summary": [
-        "TVBS新聞：華裔廚遭惡少打死捐款破2.9億！王嘉爾、劉亦菲等各界名人紛響應"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "TVBS新聞",
-          "title": "華裔廚遭惡少打死捐款破2.9億！王嘉爾、劉亦菲等各界名人紛響應",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zWDl5b090b0wwMHNJQXFwaFN0eVl2anFRcWlVSE56TFlvNDdzWXE0Y1NVOW5iZGVMZjhIQWJlelZYX01mUGc0OGJCV29qMFE?oc=5"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "Nscale 因現金緊縮加劇而終止了 16.5 億美元的 Anyscale 交易",
-      "summary": [
-        "Bloomberg Tech：Nscale 因現金緊縮加劇而終止了 16.5 億美元的 Anyscale 交易",
-        "Investing.com：Nscale 放棄 16.5 億美元的 Anyscale 交易，計劃推出聯合服務",
-        "Financial Times：Nscale 放棄 16.5 億美元收購以支撐財務"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Nscale 因現金緊縮加劇而終止了 16.5 億美元的 Anyscale 交易",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch"
-        },
-        {
-          "source": "Investing.com",
-          "title": "Nscale 放棄 16.5 億美元的 Anyscale 交易，計劃推出聯合服務",
-          "url": "https://www.investing.com/news/stock-market-news/nscale-drops-165-billion-anyscale-deal-plans-joint-service-launch-5076001"
-        },
-        {
-          "source": "Financial Times",
-          "title": "Nscale 放棄 16.5 億美元收購以支撐財務",
-          "url": "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "梅爾羅斯收到私募股權公司 88 億英鎊的出價",
-      "summary": [
-        "Financial Times：梅爾羅斯收到私募股權公司 88 億英鎊的出價",
-        "Investing.com：梅爾羅斯收到私募股權財團 8.79B 英鎊的收購提議"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "梅爾羅斯收到私募股權公司 88 億英鎊的出價",
-          "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a"
-        },
-        {
-          "source": "Investing.com",
-          "title": "梅爾羅斯收到私募股權財團 8.79B 英鎊的收購提議",
-          "url": "https://www.investing.com/news/stock-market-news/melrose-receives-879b-takeover-proposal-from-pe-consortium-93CH-5075735"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "聯準會預計升息，預示 2027 年升息",
       "summary": [
         "Bloomberg Markets：聯準會預計升息，預示 2027 年升息",
-        "Financial Times：鷹派聯準會一致升息並預計2027年進一步升息"
+        "Financial Times：鷹派聯準會一致升息並預計2027年進一步升息",
+        "BBC World：聯準會升息並暗示 2027 年可能進一步升息"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
           "source": "Bloomberg Markets",
@@ -273,11 +232,43 @@
           "source": "Financial Times",
           "title": "鷹派聯準會一致升息並預計2027年進一步升息",
           "url": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d"
+        },
+        {
+          "source": "BBC World",
+          "title": "聯準會升息並暗示 2027 年可能進一步升息",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 2,
+      "title": "Nscale 放棄 16.5 億美元的 Anyscale 交易，計劃推出聯合服務",
+      "summary": [
+        "Investing.com：Nscale 放棄 16.5 億美元的 Anyscale 交易，計劃推出聯合服務",
+        "Financial Times：Nscale 放棄 16.5 億美元收購以支撐財務",
+        "Bloomberg Tech：由於現金緊縮，Nscale 取消了 16.5 億美元的 Anyscale 交易"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "Nscale 放棄 16.5 億美元的 Anyscale 交易，計劃推出聯合服務",
+          "url": "https://www.investing.com/news/stock-market-news/nscale-drops-165-billion-anyscale-deal-plans-joint-service-launch-5076001"
+        },
+        {
+          "source": "Financial Times",
+          "title": "Nscale 放棄 16.5 億美元收購以支撐財務",
+          "url": "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "由於現金緊縮，Nscale 取消了 16.5 億美元的 Anyscale 交易",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch-video"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "TikTok 成為第一家因澳洲社群媒體禁令而被罰款的公司",
       "summary": [
         "BBC World：TikTok 成為第一家因澳洲社群媒體禁令而被罰款的公司",
@@ -298,7 +289,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "隨著聯邦禁令的臨近，美國新增 THC 的大麻飲料製造商陷入困境並遭受損失",
       "summary": [
         "Investing.com：隨著聯邦禁令的臨近，美國新增 THC 的大麻飲料製造商陷入困境並遭受損失",
@@ -319,7 +310,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "伊朗舉行公共假期以節省燃料",
       "summary": [
         "Financial Times：伊朗舉行公共假期以節省燃料",
@@ -340,7 +331,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "麻省理工學院將首次在大學託管Google量子計算機",
       "summary": [
         "Bloomberg Tech：麻省理工學院將首次在大學託管Google量子計算機",
@@ -361,7 +352,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Aware 超級執行長表示，網路威脅讓我徹夜難眠",
       "summary": [
         "Bloomberg Tech：Aware 超級執行長表示，網路威脅讓我徹夜難眠",
@@ -382,7 +373,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Spotify 裁員 400 人作為廣泛重組活動的一部分",
       "summary": [
         "TechCrunch：Spotify 裁員 400 人作為廣泛重組活動的一部分",
@@ -403,7 +394,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "賣家紛紛拋售庫存，NAND快閃現貨價格一週暴跌20%以上，為2027年更便宜的SSD帶來新希望",
       "summary": [
         "Wccftech：賣家紛紛拋售庫存，NAND快閃現貨價格一週暴跌20%以上，為2027年更便宜的SSD帶來新希望",
@@ -420,6 +411,27 @@
           "source": "Tom's Hardware",
           "title": "由於需求疲軟，現貨市場快閃記憶體價格暴跌超過 20%，SSD 價格可能會有所緩解",
           "url": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "PC Builder 忽略傳統的冷卻建議，在 M.2 SSD 上堆疊 14 個導熱墊，將負載溫度降低了 36°C，令人印象深刻，儘管看起來令人不快",
+      "summary": [
+        "Wccftech：PC Builder 忽略傳統的冷卻建議，在 M.2 SSD 上堆疊 14 個導熱墊，將負載溫度降低了 36°C，令人印象深刻，儘管看起來令人不快",
+        "Tom's Hardware：創意PC主堆疊14塊導熱墊成功解決SSD過熱，溫度下降36度"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Wccftech",
+          "title": "PC Builder 忽略傳統的冷卻建議，在 M.2 SSD 上堆疊 14 個導熱墊，將負載溫度降低了 36°C，令人印象深刻，儘管看起來令人不快",
+          "url": "https://wccftech.com/pc-builder-stacks-14-thermal-pads-on-rear-m2-ssd-drops-temps-by-36c/"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "創意PC主堆疊14塊導熱墊成功解決SSD過熱，溫度下降36度",
+          "url": "https://www.tomshardware.com/pc-components/thermal-paste/inventive-pc-owner-stacks-14-thermal-pads-to-successfully-solve-ssd-overheating-drops-temps-by-36-degrees-21mm-of-pads-provide-contact-to-cases-metal-chassis-dissipating-heat"
         }
       ]
     }
