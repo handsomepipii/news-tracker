@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-09 08:56",
+  "updated_at": "2026-12-09 09:26",
   "taiwan": [
     {
       "rank": 1,
+      "title": "美國國安局稱與AI業者合作　防範外國間諜",
+      "summary": [
+        "自由時報：美國國安局稱與AI業者合作　防範外國間諜",
+        "經濟日報：美國國安局稱與AI業者合作　防範外國間諜",
+        "ETtoday：美國國安局與AI業者合作　防範外國間諜"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美國國安局稱與AI業者合作　防範外國間諜",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5667150"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美國國安局稱與AI業者合作　防範外國間諜",
+          "url": "https://money.udn.com/money/story/5599/9928513"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美國國安局與AI業者合作　防範外國間諜",
+          "url": "https://www.ettoday.net/news/20261209/3285665.htm"
+        },
+        {
+          "source": "科技新報",
+          "title": "美國國安局稱與 AI 業者合作，防範外國間諜",
+          "url": "https://infosecu.technews.tw/2026/12/09/nsa-partnering-ai-companies-prevent-foreign-spies/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "涉與Megaspeed合作轉運輝達晶片　中國籍商人遭美起訴",
       "summary": [
         "自由時報：涉與Megaspeed合作轉運輝達晶片　中國籍商人遭美起訴",
@@ -29,55 +61,7 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "美國國安局稱與AI業者合作　防範外國間諜",
-      "summary": [
-        "自由時報：美國國安局稱與AI業者合作　防範外國間諜",
-        "經濟日報：美國國安局稱與AI業者合作　防範外國間諜",
-        "ETtoday：美國國安局與AI業者合作　防範外國間諜"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美國國安局稱與AI業者合作　防範外國間諜",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5667150"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美國國安局稱與AI業者合作　防範外國間諜",
-          "url": "https://money.udn.com/money/story/5599/9928513"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美國國安局與AI業者合作　防範外國間諜",
-          "url": "https://www.ettoday.net/news/20261209/3285665.htm"
-        }
-      ]
-    },
-    {
       "rank": 3,
-      "title": "沈伯洋選後首直播！還沒開始就湧10萬人線上等  又衝全球第1",
-      "summary": [
-        "自由時報：沈伯洋選後首直播！還沒開始就湧10萬人線上等  又衝全球第1",
-        "今周刊：鏡頭還沒對焦就湧10萬人！沈伯洋選後首直播破14萬觀看，抖內洗版衝全球第1名...談藍色天空、同志等謠言如何因應"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "沈伯洋選後首直播！還沒開始就湧10萬人線上等  又衝全球第1",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5667022"
-        },
-        {
-          "source": "今周刊",
-          "title": "鏡頭還沒對焦就湧10萬人！沈伯洋選後首直播破14萬觀看，抖內洗版衝全球第1名...談藍色天空、同志等謠言如何因應",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQmN2c1J2YURRRTVFY0k0akVWZmhWQ1huYldsREo3aUh5TnB3bURMUGlDaDBLNlo1VkQ3WjFGT29Na0p5LVp6YnlUSWxzTUVYMEZ6V29COHZjTHk2bE1rbGdySVljeTMwcGZLRkt2NzFkVDhQa21nRHZpZHluTDYwMA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "為緩和AI發展OpenAI、人類揭秘各計速指標",
       "summary": [
         "經濟日報：為緩和AI發展OpenAI、人類揭秘各計速指標",
@@ -98,7 +82,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "伊朗天然氣短缺且流感蔓延　宣佈明天為國定假日",
       "summary": [
         "經濟日報：伊朗天然氣短缺且流感蔓延　宣佈明天為國定假日",
@@ -119,7 +103,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "美國聯準會召開決策會議　市場預期升息1碼",
       "summary": [
         "自由時報：美國聯準會召開決策會議　市場預期升息1碼",
@@ -140,7 +124,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Fed真正難題在後頭！本週升息1碼幾成定局 美銀估明年再升2次、學者警告鑄大錯",
       "summary": [
         "鉅亨網：Fed真正難題在後頭！本週升息1碼幾成定局 美銀估明年再升2次、學者警告鑄大錯",
@@ -161,7 +145,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "AI疑慮環伺　歐股收低",
       "summary": [
         "自由時報：AI疑慮環伺　歐股收低",
@@ -182,7 +166,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
       "summary": [
         "自由時報：貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
@@ -203,7 +187,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
       "summary": [
         "自由時報：美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
@@ -220,6 +204,27 @@
           "source": "經濟日報",
           "title": "美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
           "url": "https://money.udn.com/money/story/5599/9928499"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
+      "summary": [
+        "自由時報：中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
+        "經濟日報：中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5667147"
+        },
+        {
+          "source": "經濟日報",
+          "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
+          "url": "https://money.udn.com/money/story/5599/9928508"
         }
       ]
     }
