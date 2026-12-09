@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 09:26",
+  "updated_at": "2026-12-09 09:56",
   "taiwan": [
     {
       "rank": 1,
@@ -62,6 +62,54 @@
     },
     {
       "rank": 3,
+      "title": "三星豪擲145億美元收購Modexus　拚資料中心冷卻市場",
+      "summary": [
+        "經濟日報：三星豪擲145億美元收購Modexus　拚資料中心冷卻市場",
+        "科技新報：三星豪擲 145 億美元收購 Modexus，拚資料中心冷卻市場",
+        "自由時報：三星砸145億美元收購冷卻裝置廠Modexus 進軍資料中心領域"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "三星豪擲145億美元收購Modexus　拚資料中心冷卻市場",
+          "url": "https://money.udn.com/money/story/5599/9928662"
+        },
+        {
+          "source": "科技新報",
+          "title": "三星豪擲 145 億美元收購 Modexus，拚資料中心冷卻市場",
+          "url": "https://finance.technews.tw/2026/12/09/samsung-electronics-to-acquire-modexus-solutions/"
+        },
+        {
+          "source": "自由時報",
+          "title": "三星砸145億美元收購冷卻裝置廠Modexus 進軍資料中心領域",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5667187"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Nano Banana 3登場！AI修圖精準度大升級　單一物件也能獨立修改",
+      "summary": [
+        "ETtoday：Nano Banana 3登場！AI修圖精準度大升級　單一物件也能獨立修改",
+        "自由時報：Google推出Nano Banana 3！可拆分圖層、AI改圖不用整張重來"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "Nano Banana 3登場！AI修圖精準度大升級　單一物件也能獨立修改",
+          "url": "https://ai.ettoday.net/news/3285692"
+        },
+        {
+          "source": "自由時報",
+          "title": "Google推出Nano Banana 3！可拆分圖層、AI改圖不用整張重來",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5667262"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "為緩和AI發展OpenAI、人類揭秘各計速指標",
       "summary": [
         "經濟日報：為緩和AI發展OpenAI、人類揭秘各計速指標",
@@ -82,7 +130,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "伊朗天然氣短缺且流感蔓延　宣佈明天為國定假日",
       "summary": [
         "經濟日報：伊朗天然氣短缺且流感蔓延　宣佈明天為國定假日",
@@ -103,7 +151,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "美國聯準會召開決策會議　市場預期升息1碼",
       "summary": [
         "自由時報：美國聯準會召開決策會議　市場預期升息1碼",
@@ -124,7 +172,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "Fed真正難題在後頭！本週升息1碼幾成定局 美銀估明年再升2次、學者警告鑄大錯",
       "summary": [
         "鉅亨網：Fed真正難題在後頭！本週升息1碼幾成定局 美銀估明年再升2次、學者警告鑄大錯",
@@ -145,7 +193,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "AI疑慮環伺　歐股收低",
       "summary": [
         "自由時報：AI疑慮環伺　歐股收低",
@@ -166,7 +214,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
       "summary": [
         "自由時報：貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
@@ -183,48 +231,6 @@
           "source": "經濟日報",
           "title": "貝森特：伊朗若攻擊美軍或盟友　將招致毀滅性回應",
           "url": "https://money.udn.com/money/story/5599/9928478"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
-      "summary": [
-        "自由時報：美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
-        "經濟日報：美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5667144"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美國特使：美歐預計未來數日就烏克蘭問題舉行軍事會談",
-          "url": "https://money.udn.com/money/story/5599/9928499"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
-      "summary": [
-        "自由時報：中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
-        "經濟日報：中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5667147"
-        },
-        {
-          "source": "經濟日報",
-          "title": "中國廚師紐約地鐵命案　親屬稱死者生前努力工作償債",
-          "url": "https://money.udn.com/money/story/5599/9928508"
         }
       ]
     }
