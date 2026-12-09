@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 22:27",
+  "updated_at": "2026-12-09 22:56",
   "taiwan": [
     {
       "rank": 1,
@@ -35,33 +35,6 @@
     },
     {
       "rank": 2,
-      "title": "影象生成 Nano Banana 3 重大升級：精準編輯物件、可拆分圖層",
-      "summary": [
-        "科技新報：影象生成 Nano Banana 3 重大升級：精準編輯物件、可拆分圖層",
-        "iThome：GoogleNano Banana 3推出，主打版面及精準影像編輯",
-        "癮科技Cool3c：Google全新影像產生技術Nano Banana 3登場，雙子座圖片創作同步升級"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "影象生成 Nano Banana 3 重大升級：精準編輯物件、可拆分圖層",
-          "url": "https://technews.tw/2026/12/09/google-introduces-nano-banana-3/"
-        },
-        {
-          "source": "iThome",
-          "title": "GoogleNano Banana 3推出，主打版面及精準影像編輯",
-          "url": "https://www.ithome.com.tw/news/181152"
-        },
-        {
-          "source": "癮科技Cool3c",
-          "title": "Google全新影像產生技術Nano Banana 3登場，雙子座圖片創作同步升級",
-          "url": "https://www.cool3c.com/article/254736"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用",
       "summary": [
         "iThome：微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用",
@@ -88,28 +61,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "股市多空雙巴！大新竹建案逆勢熱銷拿下區冠軍躋身北臺灣前3-房地產",
-      "summary": [
-        "商業周刊：股市多空雙巴！大新竹建案逆勢熱銷拿下區冠軍躋身北臺灣前3-房地產",
-        "自由時報：雙城論壇禁上海臺辦正副主任來臺 楊植鬥：民進黨在怕什麼？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "商業周刊",
-          "title": "股市多空雙巴！大新竹建案逆勢熱銷拿下區冠軍躋身北臺灣前3-房地產",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56XzlOaW9UdXlNdER3UktMWjZXRllNeVdnMzJrMk9yLVdONS1XUXBmT0N0ZEdjbWZNOFpRc0lLRkI3ZTNHOVFLOGZuaTNiY3VmakcyeDEya1JDaGJSZE13TzM0cThCM0ZqWHZXRFo1aXdqQUY4Znc?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "雙城論壇禁上海臺辦正副主任來臺 楊植鬥：民進黨在怕什麼？",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5667487"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖",
       "summary": [
         "公開資訊觀測站重訊：臻鼎-KY：鵬深科技（泰國）取得泰國不動產，計約1.35億泰銖",
@@ -130,7 +82,28 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "title": "日本多座機場系統異常　日航、全日空安檢和登機受影響",
+      "summary": [
+        "經濟日報：日本多座機場系統異常　日航、全日空安檢和登機受影響",
+        "科技新報：日本多座機場系統異常，日航、全日空安檢和登機受影響"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "日本多座機場系統異常　日航、全日空安檢和登機受影響",
+          "url": "https://money.udn.com/money/story/5599/9929881"
+        },
+        {
+          "source": "科技新報",
+          "title": "日本多座機場系統異常，日航、全日空安檢和登機受影響",
+          "url": "https://infosecu.technews.tw/2026/12/09/japan-airport-system-failure-jal-ana/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "南亞科廠房興建相關工程，預計投入約7.72億元",
       "summary": [
         "公開資訊觀測站重訊：南亞科廠房興建相關工程，預計投入約7.72億元",
@@ -151,86 +124,107 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "廢除非核家園公投案透過 侯友宜提2條件支援重啟核電",
+      "rank": 6,
+      "title": "加拿大槍手數秒突破ChatGPT防護　OpenAI遭控未報警",
       "summary": [
-        "自由時報：廢除非核家園公投案透過 侯友宜提2條件支援重啟核電",
-        "今周刊：「廢除非核家園」核能公投透過！卓榮泰：核二、核三若確認可再運轉，將重新調整能源配比"
+        "經濟日報：加拿大槍手數秒突破ChatGPT防護　OpenAI遭控未報警",
+        "科技新報：加拿大槍手犯案前短暫繞過 ChatGPT 防護，OpenAI 遭控助長犯罪計畫"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "廢除非核家園公投案透過 侯友宜提2條件支援重啟核電",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5667334"
+          "source": "經濟日報",
+          "title": "加拿大槍手數秒突破ChatGPT防護　OpenAI遭控未報警",
+          "url": "https://money.udn.com/money/story/5599/9929104"
         },
         {
-          "source": "今周刊",
-          "title": "「廢除非核家園」核能公投透過！卓榮泰：核二、核三若確認可再運轉，將重新調整能源配比",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2LUphNDRhRVVLTXlsbnM5SFFpQ1h3OTFwZmg0RE42ajlIcnNDZ0Npdzk3ZGFxbXhFX1FwOUtDOE9vYkpqRHhhR2x2aldaVTMwZmxHZ0V5S2lzbE5SeW1YXzNsSWdDamZkQ0laZWhhQTQ0TmQ3TzRKUVVFTkh5Qlk?oc=5"
+          "source": "科技新報",
+          "title": "加拿大槍手犯案前短暫繞過 ChatGPT 防護，OpenAI 遭控助長犯罪計畫",
+          "url": "https://technews.tw/2026/12/09/canadian-school-shooter-explored-violent-fantasies-with-chatgpt-and-got-little-pushback/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "巴西首發主權熊貓債　擬籌資50億元人民幣拓展融資來源",
+      "summary": [
+        "經濟日報：巴西首發主權熊貓債　擬籌資50億元人民幣拓展融資來源",
+        "科技新報：巴西首發主權熊貓債，擬籌資 50 億人民幣拓展融資來源"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "巴西首發主權熊貓債　擬籌資50億元人民幣拓展融資來源",
+          "url": "https://money.udn.com/money/story/5599/9928995"
+        },
+        {
+          "source": "科技新報",
+          "title": "巴西首發主權熊貓債，擬籌資 50 億人民幣拓展融資來源",
+          "url": "https://finance.technews.tw/2026/12/09/brazil-unveils-debut-panda-bond-as-lula-bolsters-china-ties/"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "無人機大廠 AeroVironment 獲利翻倍  盤後噴漲 15%",
+      "title": "花蓮搜救犬Wilson死因大逆轉 消防局長親上火線回應",
       "summary": [
-        "科技新報：無人機大廠 AeroVironment 獲利翻倍  盤後噴漲 15%",
-        "MoneyDJ理財網：無人機大廠AeroVironment獲利翻倍 盤後噴漲15%"
+        "自由時報：花蓮搜救犬Wilson死因大逆轉 消防局長親上火線回應",
+        "ETtoday：搜救犬Wilson死因恐逆轉！領犬員疑出手過重釀禍　消防局長回應了"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "科技新報",
-          "title": "無人機大廠 AeroVironment 獲利翻倍  盤後噴漲 15%",
-          "url": "https://finance.technews.tw/2026/12/09/aerovironment-doubles-profit-shares-surge-15-after-hours/"
+          "source": "自由時報",
+          "title": "花蓮搜救犬Wilson死因大逆轉 消防局長親上火線回應",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5667441"
         },
         {
-          "source": "MoneyDJ理財網",
-          "title": "無人機大廠AeroVironment獲利翻倍 盤後噴漲15%",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQnJkMnZhU2FjemhXcEpYVEtQZlBYbXpiN3VhdEVXWDRHYWY1UEhGUEpDMEgxbTFRMEs1TDV5ZTRVaDFGSTd2VFBOSjE3ZXFvRkZoUnd5WGdpX3Z6cTV2YTg1Rm94c3ViWGdJeWlNNFVxQXBHcm5GMnY1LXJWVVJnenAwLV93c2t5N2Fic0VtcDZuQQ?oc=5"
+          "source": "ETtoday",
+          "title": "搜救犬Wilson死因恐逆轉！領犬員疑出手過重釀禍　消防局長回應了",
+          "url": "https://www.ettoday.net/news/20261209/3285905.htm"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "智邦11月營收465.99 億元",
+      "title": "科技股前瞻本益比遠低於消費股  大摩：強烈買進",
       "summary": [
-        "科技新報：智邦11月營收465.99 億元",
-        "公開資訊觀測站重訊：智邦11月營收465.99億元年增106.6% 前11月累計達3776億元"
+        "科技新報：科技股前瞻本益比遠低於消費股  大摩：強烈買進",
+        "MoneyDJ理財網：科技股前瞻本益比遠低於消費股大摩：強烈買進- 新聞"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "科技新報",
-          "title": "智邦11月營收465.99 億元",
-          "url": "https://finance.technews.tw/2026/12/09/accton-2345-202611-financial-report/"
+          "title": "科技股前瞻本益比遠低於消費股  大摩：強烈買進",
+          "url": "https://finance.technews.tw/2026/12/09/morgan-stanley-sees-strong-buy-signals-emerging-in-tech-stocks/"
         },
         {
-          "source": "公開資訊觀測站重訊",
-          "title": "智邦11月營收465.99億元年增106.6% 前11月累計達3776億元",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QZFo1TEVNM3BncHNONDBOX2ZpTHVoQXk0VmxLY0RvNXlrT0llOGZQa2pQZzZvU2JjbkY2SU9wMWxfU3dEbm5RRmdON1A2VlhST1E?oc=5"
+          "source": "MoneyDJ理財網",
+          "title": "科技股前瞻本益比遠低於消費股大摩：強烈買進- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2Ntdzg2VkVMdnkwbExWOWlOR3ExWEoxbmR0NmVlblFxT05yRXl1V2pXbjR0R00wREhLdXNIazltRjRKeFZmdUhfZ0sxc2RDeHAyR2V0a3k4eC1Da3hpMUFkQjRMNG1nX2tpUnJnSVk0ODhXNTg4UUx3LVFMb3NCWkZYbmtYbXMyYnl1dVJRRER4Zw?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "歐洲車廠 Stellantis 陷泥淖  股價跌破 3 歐元創新低",
+      "title": "日本拚 30 年匯入 35 萬臺 AI 機器人、國產晶片「15 兆」日圓",
       "summary": [
-        "科技新報：歐洲車廠 Stellantis 陷泥淖  股價跌破 3 歐元創新低",
-        "MoneyDJ理財網：歐洲車廠Stellantis陷泥淖股價跌破3歐元創新低- 新聞"
+        "科技新報：日本拚 30 年匯入 35 萬臺 AI 機器人、國產晶片「15 兆」日圓",
+        "MoneyDJ理財網：日本拼30年匯入35萬臺AI機器人、國產晶片\"15兆\""
       ],
       "media_count": 2,
       "links": [
         {
           "source": "科技新報",
-          "title": "歐洲車廠 Stellantis 陷泥淖  股價跌破 3 歐元創新低",
-          "url": "https://finance.technews.tw/2026/12/09/stellantis-shares-fall-below-e3/"
+          "title": "日本拚 30 年匯入 35 萬臺 AI 機器人、國產晶片「15 兆」日圓",
+          "url": "https://technews.tw/2026/12/09/japan-350k-ai-robots-15-trillion-yen-domestic-chips/"
         },
         {
           "source": "MoneyDJ理財網",
-          "title": "歐洲車廠Stellantis陷泥淖股價跌破3歐元創新低- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2pLUXJGczc4QmN1UnptLThHUk5JTUNhdkMxX0hDTjhCUmJjYkFtMHhqWjljbWxzUHU4YUF2T0RyUXlTUWRMWU1zUGxSM2lLZXR6Q3F1cDBIM2xmV05DVjFCV05BQkl0eUd0SnozYUNYV2l3aXNlSzRqaThoS01IYmpzVWVob2RVRXNpNTgwUFhhdw?oc=5"
+          "title": "日本拼30年匯入35萬臺AI機器人、國產晶片\"15兆\"",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWRyVEV4c2xiZmg4RmpsdlZuOVJ2dWEyMlFPZF9PSGpQNVk5clZOQTU5N1ZRTW5FTEtNV0dKcVVRTDVEOGY2cjVRMEdSbTVlX2tZNVdwckFhS01EbDRGZXAyR3dEZFA4TTdzenFJZVBhdGZBR2xoSlNFNnF4Vm9hVnZwSkxnTWNtWkhiTzByWmxRUQ?oc=5"
         }
       ]
     }
@@ -340,22 +334,22 @@
     },
     {
       "rank": 5,
-      "title": "胡塞武裝襲擊沙烏地阿拉伯首都王國塔",
+      "title": "川普助手娜塔莉哈普向聯準會董事會成員傳送電子郵件要求降息",
       "summary": [
-        "Financial Times：胡塞武裝襲擊沙烏地阿拉伯首都王國塔",
-        "The Guardian：胡塞武裝在利雅德的最新襲擊中襲擊了沙烏地阿拉伯的地標王國塔"
+        "CNBC：川普助手娜塔莉哈普向聯準會董事會成員傳送電子郵件要求降息",
+        "Financial Times：川普助手娜塔莉哈普（Natalie Harp）向聯準會官員傳送電子郵件要求降息"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Financial Times",
-          "title": "胡塞武裝襲擊沙烏地阿拉伯首都王國塔",
-          "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1"
+          "source": "CNBC",
+          "title": "川普助手娜塔莉哈普向聯準會董事會成員傳送電子郵件要求降息",
+          "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
         },
         {
-          "source": "The Guardian",
-          "title": "胡塞武裝在利雅德的最新襲擊中襲擊了沙烏地阿拉伯的地標王國塔",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcFRyUjRDQ2pIVTNMZFNweWM1N2NPN2l6V0hDXzFLaHlySXhXQ0hJY2RUVEozcUpXcnktblE2NHI0T1c1NWotSG9XTHViUU5YbnVmX1BnRmt6U1FhYnQ4d1g4ckw4ck41SzRtanBjSHF2MlBTX3ZDOE1VYlgzVmwyd2pRVzJweTI4bm15SlZieVN6TWgyYVpaMUxUVmRhM012Y1lVNGw1VWp5UkU?oc=5"
+          "source": "Financial Times",
+          "title": "川普助手娜塔莉哈普（Natalie Harp）向聯準會官員傳送電子郵件要求降息",
+          "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1"
         }
       ]
     },
