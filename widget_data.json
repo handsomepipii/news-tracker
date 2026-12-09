@@ -1,29 +1,8 @@
 {
-  "updated_at": "2026-12-10 03:57",
+  "updated_at": "2026-12-10 04:27",
   "taiwan": [
     {
       "rank": 1,
-      "title": "日本多座機場系統異常　日航、全日空安檢和登機受影響",
-      "summary": [
-        "經濟日報：日本多座機場系統異常　日航、全日空安檢和登機受影響",
-        "科技新報：日本多座機場系統異常，日航、全日空安檢和登機受影響"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "日本多座機場系統異常　日航、全日空安檢和登機受影響",
-          "url": "https://money.udn.com/money/story/5599/9929881"
-        },
-        {
-          "source": "科技新報",
-          "title": "日本多座機場系統異常，日航、全日空安檢和登機受影響",
-          "url": "https://infosecu.technews.tw/2026/12/09/japan-airport-system-failure-jal-ana/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "桃園特寵認養活動19日登場 鸚鵡王蛇蜜袋鼯開放認養",
       "summary": [
         "自由時報：桃園特寵認養活動19日登場 鸚鵡王蛇蜜袋鼯開放認養",
@@ -44,7 +23,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "南亞科廠房興建相關工程，預計投入約7.72億元",
       "summary": [
         "公開資訊觀測站重訊：南亞科廠房興建相關工程，預計投入約7.72億元",
@@ -65,28 +44,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "廚師梁傑財遭圍毆致死震驚華人！王力宏宣佈捐出紐約演唱會收益",
-      "summary": [
-        "中時新聞：廚師梁傑財遭圍毆致死震驚華人！王力宏宣佈捐出紐約演唱會收益",
-        "TVBS新聞：華裔廚師遭圍毆亡！王力宏深夜發聲捐紐約演唱會收益 王嘉爾、劉亦菲也出手"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "廚師梁傑財遭圍毆致死震驚華人！王力宏宣佈捐出紐約演唱會收益",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CeTl3RTlDSEVmYUU3dnZBNzA1cWlnRk81SVk4UnZWWW1vQ1pRNjRLM1MyMVF3MzdLdGk4cV94aVhCUFhJT1dLejE5S3J6ck5scHVQR1FRQ3ZrR2EzRERrVTJQek1rVjYxRU50d1B3?oc=5"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "華裔廚師遭圍毆亡！王力宏深夜發聲捐紐約演唱會收益 王嘉爾、劉亦菲也出手",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IdUxhOUQxWTZzX1VpYmN0Rk5vVGdOeUNwQ3RwUGtOU1hlOWRlX0F2bC1ud2xIcGhLanJVV0JjdUdrcW51aFlpUWtfai13bGFhNjRxeXZyM0JBRVFRREJBUUF3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "全球AI網攻浪潮來襲　澳洲成為最新受害者",
       "summary": [
         "經濟日報：全球AI網攻浪潮來襲　澳洲成為最新受害者",
@@ -107,7 +65,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "萬海11月合併營收為231.31億元 年增113.09％",
       "summary": [
         "自由時報：萬海11月合併營收為231.31億元 年增113.09％",
@@ -128,7 +86,28 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "title": "日本多座機場系統異常，日航、全日空安檢和登機受影響",
+      "summary": [
+        "科技新報：日本多座機場系統異常，日航、全日空安檢和登機受影響",
+        "經濟日報：日本機場系統異常狀況解除 原因出在系統營運商調整出包"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "日本多座機場系統異常，日航、全日空安檢和登機受影響",
+          "url": "https://infosecu.technews.tw/2026/12/09/japan-airport-system-failure-jal-ana/"
+        },
+        {
+          "source": "經濟日報",
+          "title": "日本機場系統異常狀況解除 原因出在系統營運商調整出包",
+          "url": "https://money.udn.com/money/story/5599/9930704"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "大大寬頻初上市前現增600萬股案，每股承銷價格53.17元",
       "summary": [
         "公開資訊觀測站重訊：大大寬頻初上市前現增600萬股案，每股承銷價格53.17元",
@@ -145,6 +124,27 @@
           "source": "MoneyDJ理財網",
           "title": "大大寬頻初上市前現增600萬股案，每股承銷價格53.17元",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaUprQmhXdHJUYlVnYlZ6a292REhUbXR6ZUF0SWJBOTZIT3IzYlZHUFQ5aTJWMlJycW1XSU5uNWhfeXZ6cWlCM0E0VjF6Yjk0c0ctaXM5bmFlcjJBUmd1R3pDdXlGZjc3Z003LU52YzIyNzhVVTE3VkFjdDlacEV2VTlvekRudEtSWHp4eDg3RU4yUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "AI撐腰！光寶科11月營收220億元、年增54％",
+      "summary": [
+        "財訊：AI撐腰！光寶科11月營收220億元、年增54％",
+        "鉅亨網：光寶科11月營收220月年雙增創同期新高 AI電源出貨暢旺"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "財訊",
+          "title": "AI撐腰！光寶科11月營收220億元、年增54％",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fV1d6ME9QUHhPTVhFLUVydnNCWFVxNGFfdzQtQjVjb0YwYXdfXy0zRGtJcm5UWGp0RnM1SUVMU0otX2JGNHZpelJqQmNqVmJsTVNvM1RhYldiRFNXelpJbFpZZm03VEhxVVR3cGxWZDFqRzB0YjZmdVY0cw?oc=5"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "光寶科11月營收220月年雙增創同期新高 AI電源出貨暢旺",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UTThyeTRnMDdRSnJlSTQ5UHhFT3BEOVZBY1diZGQtTTdIZVNmVGxqRG9ja1ZHOTZhd29LNjNKeXJIRTk4cS03MXhDUnZVcDg?oc=5"
         }
       ]
     },
@@ -338,27 +338,6 @@
     },
     {
       "rank": 6,
-      "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
-      "summary": [
-        "BBC中文：陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
-        "德國之聲：張國清兼任上海市委書記 接替落馬的陳吉寧"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
-          "url": "https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "德國之聲",
-          "title": "張國清兼任上海市委書記 接替落馬的陳吉寧",
-          "url": "https://www.dw.com/zh/张国清兼任上海市委书记-接替落马的陈吉宁/a-80159346?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "TikTok 成為第一家因澳洲社群媒體禁令而被罰款的公司",
       "summary": [
         "BBC World：TikTok 成為第一家因澳洲社群媒體禁令而被罰款的公司",
@@ -379,7 +358,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "隨著聯邦禁令的臨近，美國新增 THC 的大麻飲料製造商陷入困境並遭受損失",
       "summary": [
         "Investing.com：隨著聯邦禁令的臨近，美國新增 THC 的大麻飲料製造商陷入困境並遭受損失",
@@ -400,7 +379,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Aware 超級執行長表示，網路威脅讓我徹夜難眠",
       "summary": [
         "Bloomberg Tech：Aware 超級執行長表示，網路威脅讓我徹夜難眠",
@@ -421,7 +400,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Spotify 裁員 400 人作為廣泛重組活動的一部分",
       "summary": [
         "TechCrunch：Spotify 裁員 400 人作為廣泛重組活動的一部分",
@@ -438,6 +417,27 @@
           "source": "Investing.com",
           "title": "Spotify 裁員 400 人，並警告 2027 年將再裁員 250 人",
           "url": "https://www.investing.com/news/stock-market-news/spotify-cuts-400-jobs-warns-of-250-more-in-2027-5076904"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "賣家紛紛拋售庫存，NAND快閃現貨價格一週暴跌20%以上，為2027年更便宜的SSD帶來新希望",
+      "summary": [
+        "Wccftech：賣家紛紛拋售庫存，NAND快閃現貨價格一週暴跌20%以上，為2027年更便宜的SSD帶來新希望",
+        "Tom's Hardware：由於需求疲軟，現貨市場快閃記憶體價格暴跌超過 20%，SSD 價格可能會有所緩解"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Wccftech",
+          "title": "賣家紛紛拋售庫存，NAND快閃現貨價格一週暴跌20%以上，為2027年更便宜的SSD帶來新希望",
+          "url": "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027/"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "由於需求疲軟，現貨市場快閃記憶體價格暴跌超過 20%，SSD 價格可能會有所緩解",
+          "url": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent"
         }
       ]
     }
