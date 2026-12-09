@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:56",
+  "updated_at": "2026-12-09 12:27",
   "taiwan": [
     {
       "rank": 1,
@@ -356,48 +356,6 @@
     },
     {
       "rank": 5,
-      "title": "美國證券交易委員會提議對經紀商進行調整以託管更多加密資產",
-      "summary": [
-        "Bloomberg Markets：美國證券交易委員會提議對經紀商進行調整以託管更多加密資產",
-        "Investing.com：美國 SEC 提議修改加密資產經紀交易商規則"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "美國證券交易委員會提議對經紀商進行調整以託管更多加密資產",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美國 SEC 提議修改加密資產經紀交易商規則",
-          "url": "https://www.investing.com/news/stock-market-news/us-sec-proposes-changes-to-brokerdealer-rules-for-crypto-assets-5074233"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "美國國家安全域性表示正在與人工智慧公司合作抵禦外國間諜",
-      "summary": [
-        "Investing.com：美國國家安全域性表示正在與人工智慧公司合作抵禦外國間諜",
-        "Financial Times：美國國家安全域性稱外國行為者正在「積極瞄準」美國領先的人工智慧公司"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "美國國家安全域性表示正在與人工智慧公司合作抵禦外國間諜",
-          "url": "https://www.investing.com/news/stock-market-news/us-national-security-agency-says-it-is-collaborating-with-ai-companies-to-defend-against-foreign-spies-5074203"
-        },
-        {
-          "source": "Financial Times",
-          "title": "美國國家安全域性稱外國行為者正在「積極瞄準」美國領先的人工智慧公司",
-          "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "澳大利亞逮捕涉嫌為中國情報機構效力的會計師",
       "summary": [
         "德國之聲：澳大利亞逮捕涉嫌為中國情報機構效力的會計師",
@@ -418,7 +376,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "中國執行長被指控密謀將英偉達技術轉移到中國",
       "summary": [
         "CNBC：中國執行長被指控密謀將英偉達技術轉移到中國",
@@ -439,7 +397,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "《蝙蝠俠》和《夜魔俠》漫畫作者弗蘭克米勒去世，享年 69 歲",
       "summary": [
         "BBC World：《蝙蝠俠》和《夜魔俠》漫畫作者弗蘭克米勒去世，享年 69 歲",
@@ -460,7 +418,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "Canva 推出新的 AI 代理，以防禦 OpenAI 的業務",
       "summary": [
         "Bloomberg Tech：Canva 推出新的 AI 代理，以防禦 OpenAI 的業務",
@@ -477,6 +435,48 @@
           "source": "The Verge",
           "title": "Canva 的新 AI 代理可以在整個平臺上設計",
           "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Uber 以 1.25 億美元的交易支援巴西最新的獨角獸 Mottu",
+      "summary": [
+        "TechCrunch：Uber 以 1.25 億美元的交易支援巴西最新的獨角獸 Mottu",
+        "Investing.com：Uber 支援的資金對 Mottu 的估值為 12 億美元，巴西迎來新的獨角獸"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "Uber 以 1.25 億美元的交易支援巴西最新的獨角獸 Mottu",
+          "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Uber 支援的資金對 Mottu 的估值為 12 億美元，巴西迎來新的獨角獸",
+          "url": "https://www.investing.com/news/stock-market-news/brazil-gains-new-unicorn-as-uberbacked-funding-values-mottu-at-12-billion-5074430"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Anthropic 禁止其 Claude AI 嘗試破解密碼學",
+      "summary": [
+        "Bloomberg Tech：Anthropic 禁止其 Claude AI 嘗試破解密碼學",
+        "TechCrunch：Anthropic 禁止使用 Claude 研究廣泛使用的加密技術中的漏洞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Anthropic 禁止其 Claude AI 嘗試破解密碼學",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Anthropic 禁止使用 Claude 研究廣泛使用的加密技術中的漏洞",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
         }
       ]
     }
