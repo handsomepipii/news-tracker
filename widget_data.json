@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 12:26",
+  "updated_at": "2026-12-10 12:56",
   "taiwan": [
     {
       "rank": 1,
@@ -159,27 +159,6 @@
     },
     {
       "rank": 7,
-      "title": "2縣市大雨特報！北臺灣整天溼涼 下週冷空氣再增強",
-      "summary": [
-        "自由時報：2縣市大雨特報！北臺灣整天溼涼 下週冷空氣再增強",
-        "TVBS新聞：天氣/ 冬天回來了?華南雲雨區接力今北臺灣防大雨下週再降溫｜氣象主播張蕙纖"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "2縣市大雨特報！北臺灣整天溼涼 下週冷空氣再增強",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5668379"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "天氣/ 冬天回來了?華南雲雨區接力今北臺灣防大雨下週再降溫｜氣象主播張蕙纖",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tN1RUVWN1YUdpVU5NZjBlUXh1TU9tWVMxNEp3ZTI5T1VPdTNlNkxab21Qazd6UlYyMnZ0V0xOM0toanRqRTJ3cVJNMlJJZ09YdFBpM2xn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "市場靜待聯準會決策　歐股收紅",
       "summary": [
         "自由時報：市場靜待聯準會決策　歐股收紅",
@@ -200,7 +179,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "黛安娜王妃「復仇洋裝」2.34億元成交　創服飾拍賣紀錄",
       "summary": [
         "自由時報：黛安娜王妃「復仇洋裝」2.34億元成交　創服飾拍賣紀錄",
@@ -221,7 +200,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "美通膨壓力未歇　聯準會升息1碼",
       "summary": [
         "自由時報：美通膨壓力未歇　聯準會升息1碼",
@@ -238,6 +217,27 @@
           "source": "經濟日報",
           "title": "美通膨壓力未歇　聯準會升息1碼",
           "url": "https://money.udn.com/money/story/5599/9930953"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "聯準會升息並預期明年續升　美國房市交易急凍",
+      "summary": [
+        "自由時報：聯準會升息並預期明年續升　美國房市交易急凍",
+        "經濟日報：聯準會升息並預期明年續升　美國房市交易急凍"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "聯準會升息並預期明年續升　美國房市交易急凍",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5668368"
+        },
+        {
+          "source": "經濟日報",
+          "title": "聯準會升息並預期明年續升　美國房市交易急凍",
+          "url": "https://money.udn.com/money/story/5599/9930972"
         }
       ]
     }
@@ -309,6 +309,33 @@
     },
     {
       "rank": 3,
+      "title": "戴安娜王妃的「復仇禮服」在紐約拍賣會上以創紀錄的 580 萬美元成交",
+      "summary": [
+        "The Guardian：戴安娜王妃的「復仇禮服」在紐約拍賣會上以創紀錄的 580 萬美元成交",
+        "BBC World：戴安娜王妃標誌性的「復仇禮服」在紐約拍賣會上以 580 萬美元的價格售出",
+        "CNBC：戴安娜王妃的「復仇禮服」拍出720萬美元，打破瑪麗蓮夢露禮服拍賣紀錄"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "戴安娜王妃的「復仇禮服」在紐約拍賣會上以創紀錄的 580 萬美元成交",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ09qcFZ3cC02LU5hZmFmSXZ6ei1mNlVmM0VWMEx1RGJEOUR2RHZVY3gxUkhhOXhseWV2Zkw4czdXZTVXYzdqZTdNZXF4NUxQOTZsNWVDRk1weHg1R2ozeERNYmhwUlhNaDVMYnBsS1ZZdXh0YzgxOWs1cHdoNFJ5bHcwZ2p1UFp0MHdyRA?oc=5"
+        },
+        {
+          "source": "BBC World",
+          "title": "戴安娜王妃標誌性的「復仇禮服」在紐約拍賣會上以 580 萬美元的價格售出",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "CNBC",
+          "title": "戴安娜王妃的「復仇禮服」拍出720萬美元，打破瑪麗蓮夢露禮服拍賣紀錄",
+          "url": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "加拿大央行連續第二次會議升息以遏制通膨",
       "summary": [
         "NHK新聞：加拿大央行連續第二次會議升息以遏制通膨",
@@ -325,27 +352,6 @@
           "source": "Bloomberg Markets",
           "title": "加拿大央行連續第二次會議升息",
           "url": "https://www.bloomberg.com/news/videos/2026-12-09/bank-of-canada-raises-rates-to-fight-inflation-video"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "戴安娜王妃的「復仇禮服」在紐約拍賣會上以創紀錄的 580 萬美元成交",
-      "summary": [
-        "The Guardian：戴安娜王妃的「復仇禮服」在紐約拍賣會上以創紀錄的 580 萬美元成交",
-        "BBC World：戴安娜王妃標誌性的「復仇禮服」在紐約拍賣會上以 580 萬美元的價格售出"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "戴安娜王妃的「復仇禮服」在紐約拍賣會上以創紀錄的 580 萬美元成交",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ09qcFZ3cC02LU5hZmFmSXZ6ei1mNlVmM0VWMEx1RGJEOUR2RHZVY3gxUkhhOXhseWV2Zkw4czdXZTVXYzdqZTdNZXF4NUxQOTZsNWVDRk1weHg1R2ozeERNYmhwUlhNaDVMYnBsS1ZZdXh0YzgxOWs1cHdoNFJ5bHcwZ2p1UFp0MHdyRA?oc=5"
-        },
-        {
-          "source": "BBC World",
-          "title": "戴安娜王妃標誌性的「復仇禮服」在紐約拍賣會上以 580 萬美元的價格售出",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
