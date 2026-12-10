@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 03:56",
+  "updated_at": "2026-12-11 04:28",
   "taiwan": [
     {
       "rank": 1,
@@ -62,27 +62,6 @@
     },
     {
       "rank": 3,
-      "title": "北韓發射不明飛行物　疑似連續兩天射彈",
-      "summary": [
-        "經濟日報：北韓發射不明飛行物　疑似連續兩天射彈",
-        "自由時報：北韓連兩日射不明飛行物 日韓關注是否為彈道飛彈"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "北韓發射不明飛行物　疑似連續兩天射彈",
-          "url": "https://money.udn.com/money/story/5599/9932424"
-        },
-        {
-          "source": "自由時報",
-          "title": "北韓連兩日射不明飛行物 日韓關注是否為彈道飛彈",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5669049"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "TVBS民調／選後政黨滿意度大洗牌！綠4成居冠、白小漲、藍跌到只剩29％",
       "summary": [
         "TVBS新聞：TVBS民調／選後政黨滿意度大洗牌！綠4成居冠、白小漲、藍跌到只剩29％",
@@ -99,6 +78,27 @@
           "source": "ETtoday",
           "title": "TVBS民調／政黨滿意度洗牌！綠4成居冠、白第二　國民黨剩29％墊底",
           "url": "https://www.ettoday.net/news/20261210/3286776.htm"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "北韓連兩日射不明飛行物 日韓關注是否為彈道飛彈",
+      "summary": [
+        "自由時報：北韓連兩日射不明飛行物 日韓關注是否為彈道飛彈",
+        "經濟日報：南韓軍方：北韓連續兩天發射多枚短程彈道飛彈"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "北韓連兩日射不明飛行物 日韓關注是否為彈道飛彈",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5669049"
+        },
+        {
+          "source": "經濟日報",
+          "title": "南韓軍方：北韓連續兩天發射多枚短程彈道飛彈",
+          "url": "https://money.udn.com/money/story/5599/9932798"
         }
       ]
     },
@@ -259,27 +259,6 @@
     },
     {
       "rank": 2,
-      "title": "本田任命 49 歲的軟體主管為執行長",
-      "summary": [
-        "Financial Times：本田任命 49 歲的軟體主管為執行長",
-        "Nikkei Asia：本田任命 49 歲的新任執行長來推動軟體發展，趕上中國的速度"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "本田任命 49 歲的軟體主管為執行長",
-          "url": "https://www.ft.com/content/dcfb7eab-1f5c-49ae-ad62-6594bf3906a8?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "本田任命 49 歲的新任執行長來推動軟體發展，趕上中國的速度",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3RnM2d3cGxlbm0tN1F2VFFQUm1oUDZvbEdJSkRSckRZME1xWXhRZDczY3dlMW1GNHRIckpYNEg0MWlvNW40QTlmWEp2SXozMnBJVGtUbE5xODVpNkxCSlVLdGlvRmdfRDE0NktPT2RTWkE3ZVJUSDlpNlVnMUdoZmNmQzhIN1h1VURPQWZqLW5tYTVybmVCZVNxVkw2SU9Lc0l2Q05lbnAtZFJ6d0NEUWg3c3RfVzQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "Meta 在與歐盟反壟斷監管機構的資料糾紛中輸掉法庭訴訟",
       "summary": [
         "Investing.com：Meta 在與歐盟反壟斷監管機構的資料糾紛中輸掉法庭訴訟",
@@ -300,7 +279,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Nscale暫停450億美元的Anthropic資料中心專案後，Aker股價下跌",
       "summary": [
         "Investing.com：Nscale暫停450億美元的Anthropic資料中心專案後，Aker股價下跌",
@@ -321,7 +300,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "NVIDIA Reflex 2 在發布近兩年後終於進入決賽，但尚不支援 DLSS 幀生成",
       "summary": [
         "Wccftech：NVIDIA Reflex 2 在發布近兩年後終於進入決賽，但尚不支援 DLSS 幀生成",
@@ -342,7 +321,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "摩根大通將為倫敦總部建造巨型玻璃金字塔",
       "summary": [
         "Financial Times：摩根大通將為倫敦總部建造巨型玻璃金字塔",
@@ -363,7 +342,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "亞馬遜計劃從 2027 年開始為 Alexa Agent“大量”行動裝置",
       "summary": [
         "Bloomberg Tech：亞馬遜計劃從 2027 年開始為 Alexa Agent“大量”行動裝置",
@@ -384,7 +363,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Rivian 瞄準特斯拉 FSD 推出全新「點對點」自動駕駛",
       "summary": [
         "Yahoo Finance：Rivian 瞄準特斯拉 FSD 推出全新「點對點」自動駕駛",
@@ -405,7 +384,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "加拿大計劃成立新的海外間諜機構",
       "summary": [
         "Financial Times：加拿大計劃成立新的海外間諜機構",
@@ -426,7 +405,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "人工智慧融資緊張、聯準會升息威脅導致股市下跌",
       "summary": [
         "Bloomberg Tech：人工智慧融資緊張、聯準會升息威脅導致股市下跌",
@@ -443,6 +422,21 @@
           "source": "Yahoo Finance",
           "title": "由於美國銀行因 2028 年人工智慧支出擔憂而下調價格目標，博通股價下跌",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV2UzZzdJNXZOdEx6U0sxMUFSa1J1dTlyWVFaYVBTNmhRVnAycl9Bb1hsejZDZHhmcG5mcEYxN3QtbnktZ2tETW5sMkZpRE5BU1JCNjloVUZGbzMwdWlkUEpZR09FODd3RDN5eWhRMnV2NXN2VFRVSi03M2JjTGpfcldzamVha2RSQ1d3bkJiLWtVUVg3bTYxLUtuLUFiYS1GbG5OTU9QcDJJdS1Pd1dyQ29HVDdROFBuek8yYmJkM1IwYzZOdWJxUkdfVFYtbEczUjRJcUJpUXM?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為什麼益百利股票今天會下跌？",
+      "summary": [
+        "Investing.com：為什麼益百利股票今天會下跌？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼益百利股票今天會下跌？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-experian-stock-sliding-today-93CH-5078466"
         }
       ]
     }
