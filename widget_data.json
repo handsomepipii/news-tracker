@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 13:56",
+  "updated_at": "2026-12-10 14:26",
   "taiwan": [
     {
       "rank": 1,
@@ -239,19 +239,14 @@
   "global": [
     {
       "rank": 1,
-      "title": "Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
+      "title": "NVIDIA CEO黃仁勳的年基本薪資降至1美元",
       "summary": [
-        "Investing.com：Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
         "NHK新聞：NVIDIA CEO黃仁勳的年基本薪資降至1美元",
-        "Bloomberg Tech：Nvidia 將黃仁勳的薪水削減至 1 美元"
+        "Bloomberg Tech：Nvidia 將黃仁勳的薪水削減至 1 美元",
+        "BBC中文：Nvidia將黃仁勳年薪降至1美元 涉中國間諜醜聞恐面臨巨額罰款"
       ],
-      "media_count": 5,
+      "media_count": 4,
       "links": [
-        {
-          "source": "Investing.com",
-          "title": "Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
-          "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
-        },
         {
           "source": "NHK新聞",
           "title": "NVIDIA CEO黃仁勳的年基本薪資降至1美元",
@@ -387,6 +382,27 @@
     },
     {
       "rank": 7,
+      "title": "Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
+      "summary": [
+        "Investing.com：Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
+        "Bloomberg Markets：Nvidia 推遲提交 10 季報告，將黃的薪水削減至 1 美元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "Nvidia 推遲提交 10 季報告，將黃的薪水削減至 1 美元",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/the-asia-trade-12-10-2026-video"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "美國眾議院透過禁止政府官員購買股票的禁令",
       "summary": [
         "Investing.com：美國眾議院透過禁止政府官員購買股票的禁令",
@@ -407,7 +423,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "眾議院透過限制政府高階官員股票交易的法案",
       "summary": [
         "The Guardian：眾議院透過限制政府高階官員股票交易的法案",
@@ -428,38 +444,23 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Nscale停止建造450億美元的Anthropic資料中心",
+      "rank": 10,
+      "title": "Nscale停止建造450億美元的人類資料中心",
       "summary": [
-        "Financial Times：Nscale停止建造450億美元的Anthropic資料中心",
+        "Financial Times：Nscale停止建造450億美元的人類資料中心",
         "Investing.com：Nscale暫時停止人類資料中心的建設"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Financial Times",
-          "title": "Nscale停止建造450億美元的Anthropic資料中心",
+          "title": "Nscale停止建造450億美元的人類資料中心",
           "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
         },
         {
           "source": "Investing.com",
           "title": "Nscale暫時停止人類資料中心的建設",
           "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-construction-of-anthropic-data-centre-5078012"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "聯準會升息四分之一個百分點，預計明年至少升息兩次",
-      "summary": [
-        "Yahoo Finance：聯準會升息四分之一個百分點，預計明年至少升息兩次"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "聯準會升息四分之一個百分點，預計明年至少升息兩次",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTXhGcG1ZWmptclYwU01ZYVhja3Y1UHFIRXZUSEd5Y2FVbDlPcFh2U2RFeENKRDZ6QXB5MmVfaGNGX2NESEZka0ZWNWFwZnNPQXkzbC15S1NydkRhVWdWeXNndEZTZmlxWVRiYklxcVh1Z0dBdnZhMHlGaFBJcndaWThTbFJLQVlqVGlhUlBFbzBWWXZxVXoxdXlKZGVOaHJpWWFQa0tuYXVKeW5lNmM2dFo5WE05ck5PRlZGczd3Mm94NFRsSG5aZC10WkNrMm1LX3hobE15QzJ4c09MY0U0VndlYjZ5VlBMWDlEeFN1R1NMQQ?oc=5"
         }
       ]
     }
