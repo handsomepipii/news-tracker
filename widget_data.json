@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-10 17:26",
+  "updated_at": "2026-12-10 17:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
-      "summary": [
-        "自由時報：馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
-        "ETtoday：馬斯克：進入「AI超越人類」的奇點時代　機器人幫助解決少子化",
-        "經濟日報：馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5668370"
-        },
-        {
-          "source": "ETtoday",
-          "title": "馬斯克：進入「AI超越人類」的奇點時代　機器人幫助解決少子化",
-          "url": "https://www.ettoday.net/news/20261210/3286280.htm"
-        },
-        {
-          "source": "經濟日報",
-          "title": "馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
-          "url": "https://money.udn.com/money/story/5599/9930992"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "美議員華倫：嚴管AI企業　觸法高層也得坐牢",
       "summary": [
         "經濟日報：美議員華倫：嚴管AI企業　觸法高層也得坐牢",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "美眾院一致透過禁中國車輸美至2042年　參院闖關仍有變數",
       "summary": [
         "經濟日報：美眾院一致透過禁中國車輸美至2042年　參院闖關仍有變數",
@@ -77,49 +50,28 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "馬斯克：進入「AI超越人類」的奇點時代　機器人幫助解決少子化",
+      "summary": [
+        "ETtoday：馬斯克：進入「AI超越人類」的奇點時代　機器人幫助解決少子化",
+        "經濟日報：馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "馬斯克：進入「AI超越人類」的奇點時代　機器人幫助解決少子化",
+          "url": "https://www.ettoday.net/news/20261210/3286280.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
+          "url": "https://money.udn.com/money/story/5599/9930992"
+        }
+      ]
+    },
+    {
       "rank": 4,
-      "title": "美石油庫存增緩解供應疑慮　國際油價持穩",
-      "summary": [
-        "自由時報：美石油庫存增緩解供應疑慮　國際油價持穩",
-        "經濟日報：美石油庫存增緩解供應疑慮　國際油價持穩"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美石油庫存增緩解供應疑慮　國際油價持穩",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5668372"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美石油庫存增緩解供應疑慮　國際油價持穩",
-          "url": "https://money.udn.com/money/story/5599/9930999"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "聯準會升息1碼　美股收盤互有漲跌",
-      "summary": [
-        "自由時報：聯準會升息1碼　美股收盤互有漲跌",
-        "經濟日報：聯準會升息1碼　美股收盤互有漲跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "聯準會升息1碼　美股收盤互有漲跌",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5668371"
-        },
-        {
-          "source": "經濟日報",
-          "title": "聯準會升息1碼　美股收盤互有漲跌",
-          "url": "https://money.udn.com/money/story/123398/9930998"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "Fed 決策／經濟快評：聯準會明年元月再度升息的機率升高",
       "summary": [
         "經濟日報：Fed 決策／經濟快評：聯準會明年元月再度升息的機率升高",
@@ -140,7 +92,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "聯準會升息1碼　華許：美通膨過高但經濟強勁",
       "summary": [
         "經濟日報：聯準會升息1碼　華許：美通膨過高但經濟強勁",
@@ -161,7 +113,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "輝達晶片流入中國　盧比歐：美國出口管制須落實",
       "summary": [
         "經濟日報：輝達晶片流入中國　盧比歐：美國出口管制須落實",
@@ -182,7 +134,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "物聯115年私募1200萬股案，每股38.31元、應募人Aditya Infotech",
       "summary": [
         "公開資訊觀測站重訊：物聯115年私募1200萬股案，每股38.31元、應募人Aditya Infotech",
@@ -203,7 +155,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "聯準會升息1碼　川普痛批扼殺美國「最偉大經濟」",
       "summary": [
         "經濟日報：聯準會升息1碼　川普痛批扼殺美國「最偉大經濟」",
@@ -220,6 +172,48 @@
           "source": "科技新報",
           "title": "聯準會升息 1 碼，川普痛批扼殺美國「最偉大經濟」",
           "url": "https://finance.technews.tw/2026/12/10/fed-rate-hike-trump-slams-greatest-economy/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "離捷運愈近房價就愈貴？永慶房屋：這兩站反而便宜超過17％",
+      "summary": [
+        "中時新聞：離捷運愈近房價就愈貴？永慶房屋：這兩站反而便宜超過17％",
+        "財訊：離捷運愈近房價更低？雙北10大站點出爐 500公尺內最多便宜超過17%"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "中時新聞",
+          "title": "離捷運愈近房價就愈貴？永慶房屋：這兩站反而便宜超過17％",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vczJ2V1Q5Z2UwTk4zZmgyd2hBd1U5ZGVMaWFrazBkeVo4MUtnallxLVE2UGtCQXlMdXV0NTdBeDVQM05lVG9VdDBNYXpJOFl6aUZqaE9waGRKZE4tY1FBOFd3clZuNDNHYTMyaEVB?oc=5"
+        },
+        {
+          "source": "財訊",
+          "title": "離捷運愈近房價更低？雙北10大站點出爐 500公尺內最多便宜超過17%",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sclF4cGpEV1N0UUF2NmxKbHZ0MzhsNXFLMGRUVVhxR0tVVC1KcWJCSlQ0YkdLOHRCRERrQS1RSnhacFFVUWpRTWQxVTBQUzNsVzR4eVJvVF9XZklHM29INw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "AI 客製化晶片進入高速成長階段，博通單季財報 AI 晶片營收暴增 245%",
+      "summary": [
+        "科技新報：AI 客製化晶片進入高速成長階段，博通單季財報 AI 晶片營收暴增 245%",
+        "經濟日報：AI晶片需求強勁 博通上調2027會計年度營收預測"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "AI 客製化晶片進入高速成長階段，博通單季財報 AI 晶片營收暴增 245%",
+          "url": "https://finance.technews.tw/2026/12/10/broadcom-quarterly-earnings-ai-chip-revenue-surges-245/"
+        },
+        {
+          "source": "經濟日報",
+          "title": "AI晶片需求強勁 博通上調2027會計年度營收預測",
+          "url": "https://money.udn.com/money/story/123398/9931396"
         }
       ]
     }
@@ -259,69 +253,6 @@
     },
     {
       "rank": 2,
-      "title": "聯準會升息並暗示 2027 年可能進一步升息",
-      "summary": [
-        "BBC World：聯準會升息並暗示 2027 年可能進一步升息",
-        "Financial Times：FirstFT：聯準會升息並暗示 2027 年將進一步升息"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "聯準會升息並暗示 2027 年可能進一步升息",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Financial Times",
-          "title": "FirstFT：聯準會升息並暗示 2027 年將進一步升息",
-          "url": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Nvidia 在 SEC 最終截止日期前提交最新季度報告",
-      "summary": [
-        "Bloomberg Markets：Nvidia 在 SEC 最終截止日期前提交最新季度報告",
-        "Bloomberg Tech：Nvidia 在 SEC 最終截止日期之前提交了延遲的 10 季報告"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "Nvidia 在 SEC 最終截止日期前提交最新季度報告",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "Nvidia 在 SEC 最終截止日期之前提交了延遲的 10 季報告",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-files-delayed-10-q-report-before-final-deadline-video"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "眾議院透過法案至少2042年禁止中國汽車在美國行駛",
-      "summary": [
-        "CNBC：眾議院透過法案至少2042年禁止中國汽車在美國行駛",
-        "Yahoo Finance：國會將於今天採取行動，禁止中國汽車至少持續到 2042 年"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "眾議院透過法案至少2042年禁止中國汽車在美國行駛",
-          "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "國會將於今天採取行動，禁止中國汽車至少持續到 2042 年",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc21ZT3M5clJJdFlvTk5kdjQ3cDdJNlRfWVdZbGYzeHNESUw4eXJ6WXg0aXhqUHFnRHlJbnJhcU5ZNm9pbEg2cTFVd1gzOG0wdm5taDB0a0VBSnVHdWpOMms4ZWlaRlAwc2c2UUpXaEw4NnAtM0FsUHlkbGNjWXVIRlFoSHY5azdRMHB1M21tVVAydzBpVDR2NEpKUjRPb082QVV5dTJPWUxINVhYOVhBMUhUR244TGM?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
       "summary": [
         "Investing.com：Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
@@ -342,7 +273,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 3,
       "title": "Nvidia 檔案延遲 10 個季度，比最終期限提前了 10 個季度，警告「重大」罰款",
       "summary": [
         "Bloomberg Tech：Nvidia 檔案延遲 10 個季度，比最終期限提前了 10 個季度，警告「重大」罰款",
@@ -363,7 +294,28 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
+      "title": "為什麼即使在聯準會警告進一步升息之後股市仍遲遲反彈",
+      "summary": [
+        "MarketWatch：為什麼即使在聯準會警告進一步升息之後股市仍遲遲反彈",
+        "Yahoo Finance：聯準會升息可能會壓垮股市：巴克萊警告通膨鬥爭可能會變得更加艱難"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "MarketWatch",
+          "title": "為什麼即使在聯準會警告進一步升息之後股市仍遲遲反彈",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdW13RG8zc21WTDJ2M0szaU45Q1ROVk9IQmw5blJ0am04ZG02THVYT2dUVEI4bWdpYmotR2R2WkZaazYxdWhDbnZpUlQ4b2RmX0NqalROWWtCZGMtd0l6aElEdXgwUWZlQXZUMEhpNG5zYWg0U2ZfWTBJc2xhQXFPMDk3NG9nc2Fxd1ZiT2wxX01fRTlYTUF6MTIwZUU3YUl5MWN4aldyb2FLZEl0MUZhN3FIRVB1dTZLRVhxRUJ3?oc=5"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "聯準會升息可能會壓垮股市：巴克萊警告通膨鬥爭可能會變得更加艱難",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYm9GVzlzRmdldVlvTVVDSDkxZU51Y3d5bEFKaE1rNFNFakFjLXhxRWY1R3ktMzBlYUZ2SmFaZlloVnBEcC0tcG1DNUF5cXhzVHg1c2U3akJLZGlnZTlYU21zV1EwY1AyMkRUcXBFU3RSa1VVbU1xbENYZzlUSjRUMHlCZ2JYWkszR0tTMXNrYjROSTE2eEI2eXYtdGlDaklfWjJVZHNvZXBEUUhoQ29KQTZyOGhsQlotRVRXMjFTeUZsTUdHR2kyNnByY2xULUgySWpqQnRPdlg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "美國眾議院透過禁止政府官員購買股票的禁令",
       "summary": [
         "Investing.com：美國眾議院透過禁止政府官員購買股票的禁令",
@@ -384,7 +336,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "眾議院透過限制政府高階官員股票交易的法案",
       "summary": [
         "The Guardian：眾議院透過限制政府高階官員股票交易的法案",
@@ -405,7 +357,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "Nscale停止建造450億美元的Anthropic資料中心",
       "summary": [
         "Financial Times：Nscale停止建造450億美元的Anthropic資料中心",
@@ -426,7 +378,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "美國眾議院透過法案，禁止中國汽車在美國銷售- 紐約時報中文網",
       "summary": [
         "紐約時報中文：美國眾議院透過法案，禁止中國汽車在美國銷售- 紐約時報中文網",
@@ -443,6 +395,48 @@
           "source": "法廣RFI",
           "title": "美國眾院透過禁止進口中國汽車法案，中國回應指該措施將損害美國消費者利益",
           "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261210-%E7%BE%8E%E5%9C%8B%E7%9C%BE%E9%99%A2%E9%80%9A%E9%81%8E%E7%A6%81%E6%AD%A2%E9%80%B2%E5%8F%A3%E4%B8%AD%E5%9C%8B%E6%B1%BD%E8%BB%8A%E6%B3%95%E6%A1%88%EF%BC%8C%E4%B8%AD%E5%9C%8B%E5%9B%9E%E6%87%89%E6%8C%87%E8%A9%B2%E6%8E%AA%E6%96%BD%E5%B0%87%E6%90%8D%E5%AE%B3%E7%BE%8E%E5%9C%8B%E6%B6%88%E8%B2%BB%E8%80%85%E5%88%A9%E7%9B%8A"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "AI需求強勁，臺積電營收大增64%",
+      "summary": [
+        "Bloomberg Tech：AI需求強勁，臺積電營收大增64%",
+        "Investing.com：AI需求推動臺積電11月營收年增63.5%"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "AI需求強勁，臺積電營收大增64%",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum"
+        },
+        {
+          "source": "Investing.com",
+          "title": "AI需求推動臺積電11月營收年增63.5%",
+          "url": "https://www.investing.com/news/stock-market-news/tsmcs-november-revenue-jumps-635-yy-on-ai-demand-5078208"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "本田任命 49 歲的軟體主管為執行長",
+      "summary": [
+        "Financial Times：本田任命 49 歲的軟體主管為執行長",
+        "Nikkei Asia：本田任命 49 歲的新任執行長來推動軟體發展，趕上中國的速度"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "本田任命 49 歲的軟體主管為執行長",
+          "url": "https://www.ft.com/content/dcfb7eab-1f5c-49ae-ad62-6594bf3906a8?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "本田任命 49 歲的新任執行長來推動軟體發展，趕上中國的速度",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3RnM2d3cGxlbm0tN1F2VFFQUm1oUDZvbEdJSkRSckRZME1xWXhRZDczY3dlMW1GNHRIckpYNEg0MWlvNW40QTlmWEp2SXozMnBJVGtUbE5xODVpNkxCSlVLdGlvRmdfRDE0NktPT2RTWkE3ZVJUSDlpNlVnMUdoZmNmQzhIN1h1VURPQWZqLW5tYTVybmVCZVNxVkw2SU9Lc0l2Q05lbnAtZFJ6d0NEUWg3c3RfVzQ?oc=5"
         }
       ]
     }
