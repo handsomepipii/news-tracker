@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-10 08:57",
+  "updated_at": "2026-12-10 09:26",
   "taiwan": [
     {
       "rank": 1,
+      "title": "聯準會升息1碼　華許：美通膨過高但經濟強勁",
+      "summary": [
+        "自由時報：聯準會升息1碼　華許：美通膨過高但經濟強勁",
+        "經濟日報：聯準會升息1碼　華許：美通膨過高但經濟強勁",
+        "科技新報：聯準會升息 1 碼，華許：美通膨過高但經濟強勁"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "聯準會升息1碼　華許：美通膨過高但經濟強勁",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5668369"
+        },
+        {
+          "source": "經濟日報",
+          "title": "聯準會升息1碼　華許：美通膨過高但經濟強勁",
+          "url": "https://money.udn.com/money/story/5599/9930976"
+        },
+        {
+          "source": "科技新報",
+          "title": "聯準會升息 1 碼，華許：美通膨過高但經濟強勁",
+          "url": "https://finance.technews.tw/2026/12/10/fed-rate-hike-warsh-inflation-strong-economy/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
       "summary": [
         "自由時報：馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
@@ -25,27 +52,6 @@
           "source": "經濟日報",
           "title": "馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
           "url": "https://money.udn.com/money/story/5599/9930992"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "見證臺灣登山史！臺史博串聯3場館「連峰縱走」 珍貴登山文物首公開",
-      "summary": [
-        "自由時報：見證臺灣登山史！臺史博串聯3場館「連峰縱走」 珍貴登山文物首公開",
-        "工商時報：長榮基本面報佳音- 日報"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "見證臺灣登山史！臺史博串聯3場館「連峰縱走」 珍貴登山文物首公開",
-          "url": "https://news.ltn.com.tw/news/art/breakingnews/5668188"
-        },
-        {
-          "source": "工商時報",
-          "title": "長榮基本面報佳音- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZnUtbzQxUExmLThEaTRjYk1VZmRLeFVJNGRCQkxKMjJWdGpZUmxSUE1yeUtlX2ZnUHREbjBQRG1Kekp2RXN1eWNGczNJdkkzelZCVjd2eWRoNUxuckJJ?oc=5"
         }
       ]
     },
