@@ -1,8 +1,62 @@
 {
-  "updated_at": "2026-12-10 09:56",
+  "updated_at": "2026-12-10 10:26",
   "taiwan": [
     {
       "rank": 1,
+      "title": "輝達晶片流入中國　盧比歐：美國出口管制須落實",
+      "summary": [
+        "自由時報：輝達晶片流入中國　盧比歐：美國出口管制須落實",
+        "經濟日報：輝達晶片流入中國　盧比歐：美國出口管制須落實",
+        "科技新報：美擬收緊晶片裝置出口管制，ASML：恐傷美歐互信、反讓中國受益"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "輝達晶片流入中國　盧比歐：美國出口管制須落實",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5668362"
+        },
+        {
+          "source": "經濟日報",
+          "title": "輝達晶片流入中國　盧比歐：美國出口管制須落實",
+          "url": "https://money.udn.com/money/story/5599/9930949"
+        },
+        {
+          "source": "科技新報",
+          "title": "美擬收緊晶片裝置出口管制，ASML：恐傷美歐互信、反讓中國受益",
+          "url": "https://technews.tw/2026/12/10/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
+      "summary": [
+        "自由時報：張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
+        "經濟日報：張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
+        "科技新報：張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5668349"
+        },
+        {
+          "source": "經濟日報",
+          "title": "張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
+          "url": "https://money.udn.com/money/story/5599/9930930"
+        },
+        {
+          "source": "科技新報",
+          "title": "張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
+          "url": "https://technews.tw/2026/12/10/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "聯準會升息1碼　華許：美通膨過高但經濟強勁",
       "summary": [
         "自由時報：聯準會升息1碼　華許：美通膨過高但經濟強勁",
@@ -29,7 +83,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 4,
       "title": "馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
       "summary": [
         "自由時報：馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
@@ -56,48 +110,6 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "輝達晶片流入中國　盧比歐：美國出口管制須落實",
-      "summary": [
-        "自由時報：輝達晶片流入中國　盧比歐：美國出口管制須落實",
-        "經濟日報：輝達晶片流入中國　盧比歐：美國出口管制須落實"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "輝達晶片流入中國　盧比歐：美國出口管制須落實",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5668362"
-        },
-        {
-          "source": "經濟日報",
-          "title": "輝達晶片流入中國　盧比歐：美國出口管制須落實",
-          "url": "https://money.udn.com/money/story/5599/9930949"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "法國明年總統大選投票日惹議　馬克宏指示進行協商",
-      "summary": [
-        "經濟日報：法國明年總統大選投票日惹議　馬克宏指示進行協商",
-        "自由時報：法國總統大選日竟有「這考量」 馬克宏下令研議改期"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "法國明年總統大選投票日惹議　馬克宏指示進行協商",
-          "url": "https://money.udn.com/money/story/5599/9930663"
-        },
-        {
-          "source": "自由時報",
-          "title": "法國總統大選日竟有「這考量」 馬克宏下令研議改期",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5668303"
-        }
-      ]
-    },
-    {
       "rank": 5,
       "title": "法新分析哥白尼計畫　有記錄最熱11月影響全球10億人",
       "summary": [
@@ -120,27 +132,6 @@
     },
     {
       "rank": 6,
-      "title": "張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
-      "summary": [
-        "自由時報：張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
-        "經濟日報：張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5668349"
-        },
-        {
-          "source": "經濟日報",
-          "title": "張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
-          "url": "https://money.udn.com/money/story/5599/9930930"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "市場靜待聯準會決策　歐股收紅",
       "summary": [
         "自由時報：市場靜待聯準會決策　歐股收紅",
@@ -157,6 +148,27 @@
           "source": "經濟日報",
           "title": "市場靜待聯準會決策　歐股收紅",
           "url": "https://money.udn.com/money/story/5599/9930928"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "黛安娜王妃「復仇洋裝」2.34億元成交　創服飾拍賣紀錄",
+      "summary": [
+        "自由時報：黛安娜王妃「復仇洋裝」2.34億元成交　創服飾拍賣紀錄",
+        "科技新報：黛安娜王妃「復仇洋裝」2.34 億元成交，創服飾拍賣紀錄"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "黛安娜王妃「復仇洋裝」2.34億元成交　創服飾拍賣紀錄",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5668361"
+        },
+        {
+          "source": "科技新報",
+          "title": "黛安娜王妃「復仇洋裝」2.34 億元成交，創服飾拍賣紀錄",
+          "url": "https://ccc.technews.tw/2026/12/10/dianas-revenge-dress-sells-for-record-7-2-mn-at-new-york-auction/"
         }
       ]
     },
@@ -254,22 +266,28 @@
     },
     {
       "rank": 2,
-      "title": "摩根大通建立人工智慧實驗室為市場培訓“基礎模型”",
+      "title": "Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
       "summary": [
-        "Bloomberg Tech：摩根大通建立人工智慧實驗室為市場培訓“基礎模型”",
-        "Investing.com：摩根大通建立人工智慧實驗室與頂級貿易公司競爭"
+        "Investing.com：Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
+        "NHK新聞：NVIDIA CEO黃仁勳的年基本薪資降至1美元",
+        "Bloomberg Tech：Nvidia 將黃仁勳的薪水削減至 1 美元"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "摩根大通建立人工智慧實驗室為市場培訓“基礎模型”",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets"
+          "source": "Investing.com",
+          "title": "Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
         },
         {
-          "source": "Investing.com",
-          "title": "摩根大通建立人工智慧實驗室與頂級貿易公司競爭",
-          "url": "https://www.investing.com/news/stock-market-news/jpmorgan-builds-ai-lab-to-compete-with-top-trading-firms-93CH-5077297"
+          "source": "NHK新聞",
+          "title": "NVIDIA CEO黃仁勳的年基本薪資降至1美元",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261210de89395"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "Nvidia 將黃仁勳的薪水削減至 1 美元",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-cuts-jensen-huang-s-salary-to-1-video"
         }
       ]
     },
@@ -422,22 +440,22 @@
     },
     {
       "rank": 10,
-      "title": "美國眾議院透過禁止政府官員購買股票的禁令",
+      "title": "眾議院透過限制政府高階官員股票交易的法案",
       "summary": [
-        "Investing.com：美國眾議院透過禁止政府官員購買股票的禁令",
-        "The Guardian：眾議院透過限制政府高階官員股票交易的法案"
+        "The Guardian：眾議院透過限制政府高階官員股票交易的法案",
+        "Yahoo Finance：眾議院透過限制華盛頓官員股票交易的法案。參議院採取行動的時間已經不多了。"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "美國眾議院透過禁止政府官員購買股票的禁令",
-          "url": "https://www.investing.com/news/stock-market-news/us-house-passes-ban-on-government-officials-buying-stocks-5077890"
-        },
-        {
           "source": "The Guardian",
           "title": "眾議院透過限制政府高階官員股票交易的法案",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGJWOGozelNnZnU1Z3I0N0RWall2TThCWkhwZlBicmVDVHJvcXNZa19idEhHSWM2T0FocE11Vzhfd2FtdlJUMURFc1h6bG1NaG13VFZBaXktU0pKZVdreG9XWmpEVVlFZVFITlR6cTI3NlZqblYwSG5MMEZmb3V2Umh0eUUtaGQwcXNDaXB3eHQwbXdkWk91WTd2Mlo3LURVNzAw?oc=5"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "眾議院透過限制華盛頓官員股票交易的法案。參議院採取行動的時間已經不多了。",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxON1NEclpaUk1RT2hsM25mQ05SaUxTQXJ6OGx5ajhCN0pBcVVFcU5sdzZYUVdOdXZwY0l6VnJZc1VncUlGN3ROZFUxQkFJdlE2ZFlfQnZwc3R4Ymo0OFI1eTRsQTFsVzlNVWZmNTdyR00wQU95U3dzaHpsRFNlWXJIdDUyNjZMU19LWGFIamg2aVhDNUE2XzRrN0tUV3U1NzZBeUFwTjB5UkdsbVdMQjdqSlp0ZlVBZktRdVNiT3pLcXZNN0Y3NlNZQXpWdWtlRXJEUHNWalJhZVgtVlFuUWRYSEFBWEU4YVNoTWtSSkRHTElIdw?oc=5"
         }
       ]
     }
