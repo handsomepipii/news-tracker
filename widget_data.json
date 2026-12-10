@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 18:56",
+  "updated_at": "2026-12-10 19:28",
   "taiwan": [
     {
       "rank": 1,
@@ -78,6 +78,27 @@
     },
     {
       "rank": 4,
+      "title": "北韓發射不明飛行物　疑似連續兩天射彈",
+      "summary": [
+        "經濟日報：北韓發射不明飛行物　疑似連續兩天射彈",
+        "自由時報：北韓連兩日射不明飛行物 日韓關注是否為彈道飛彈"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "北韓發射不明飛行物　疑似連續兩天射彈",
+          "url": "https://money.udn.com/money/story/5599/9932424"
+        },
+        {
+          "source": "自由時報",
+          "title": "北韓連兩日射不明飛行物 日韓關注是否為彈道飛彈",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5669049"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "TVBS民調／選後政黨滿意度大洗牌！綠4成居冠、白小漲、藍跌到只剩29％",
       "summary": [
         "TVBS新聞：TVBS民調／選後政黨滿意度大洗牌！綠4成居冠、白小漲、藍跌到只剩29％",
@@ -94,27 +115,6 @@
           "source": "ETtoday",
           "title": "TVBS民調／政黨滿意度洗牌！綠4成居冠、白第二　國民黨剩29％墊底",
           "url": "https://www.ettoday.net/news/20261210/3286776.htm"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "物聯115年私募1200萬股案，每股38.31元、應募人Aditya Infotech",
-      "summary": [
-        "公開資訊觀測站重訊：物聯115年私募1200萬股案，每股38.31元、應募人Aditya Infotech",
-        "MoneyDJ理財網：物聯115年私募1200萬股案，每股38.31元、應募人Aditya Infotech"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "物聯115年私募1200萬股案，每股38.31元、應募人Aditya Infotech",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUGc2UkJRTm5XTzJrbkQ2WTN1cE1GbE5sTkJKSWx0ekt0VWVfelRFS2Utem5TSHBYWWtQcFZ6ck1kZ0JUTVYtZC1NZk1Vd2wzUVJIZklvUC14MUpmeC1pU2ZiNS1hVWoyaVlJcGVFTnNnMk56Vm5qX1dVUm4teHJ6ZEZKdHVSS19xbk1GX3NCWVcwZw?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "物聯115年私募1200萬股案，每股38.31元、應募人Aditya Infotech",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZFVkOGxhcjZOTUlUVk1Ha0dNTzR4MTJRNVRmWGxsTGFNUHRNVWgxS3VQZ1pWZS1RRk5DTjZsbF9jVFdheUZKTHRYd0JMYUh0TE9EN1NkTklEUTFfNVVLclRrdTdrcUFQZkVKNkllUHdsakNPSWtTVjgtMlhxc21zaHhnN3VGUmN3S2owNWszZUpoUQ?oc=5"
         }
       ]
     },
@@ -322,16 +322,16 @@
     },
     {
       "rank": 5,
-      "title": "Nscale停止建造450億美元的人類資料中心",
+      "title": "Nscale停止建造450億美元的Anthropic資料中心",
       "summary": [
-        "Financial Times：Nscale停止建造450億美元的人類資料中心",
+        "Financial Times：Nscale停止建造450億美元的Anthropic資料中心",
         "Investing.com：Nscale暫時停止人類資料中心的建設"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Financial Times",
-          "title": "Nscale停止建造450億美元的人類資料中心",
+          "title": "Nscale停止建造450億美元的Anthropic資料中心",
           "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
         },
         {
