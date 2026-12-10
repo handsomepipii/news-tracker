@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-10 16:26",
+  "updated_at": "2026-12-10 16:57",
   "taiwan": [
     {
       "rank": 1,
-      "title": "聯準會升息1碼　華許：美通膨過高但經濟強勁",
-      "summary": [
-        "自由時報：聯準會升息1碼　華許：美通膨過高但經濟強勁",
-        "經濟日報：聯準會升息1碼　華許：美通膨過高但經濟強勁",
-        "科技新報：聯準會升息 1 碼，華許：美通膨過高但經濟強勁"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "聯準會升息1碼　華許：美通膨過高但經濟強勁",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5668369"
-        },
-        {
-          "source": "經濟日報",
-          "title": "聯準會升息1碼　華許：美通膨過高但經濟強勁",
-          "url": "https://money.udn.com/money/story/5599/9930976"
-        },
-        {
-          "source": "科技新報",
-          "title": "聯準會升息 1 碼，華許：美通膨過高但經濟強勁",
-          "url": "https://finance.technews.tw/2026/12/10/fed-rate-hike-warsh-inflation-strong-economy/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
       "summary": [
         "自由時報：馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "美議員華倫：嚴管AI企業　觸法高層也得坐牢",
       "summary": [
         "經濟日報：美議員華倫：嚴管AI企業　觸法高層也得坐牢",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "美眾院一致透過禁中國車輸美至2042年　參院闖關仍有變數",
       "summary": [
         "經濟日報：美眾院一致透過禁中國車輸美至2042年　參院闖關仍有變數",
@@ -104,28 +77,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "引退16年首露面！傳奇女優松島楓44歲近況超美網淚：我的青春- 娛樂",
-      "summary": [
-        "中時新聞：引退16年首露面！傳奇女優松島楓44歲近況超美網淚：我的青春- 娛樂",
-        "ETtoday：大家的青春！　44歲「傳奇女優」松島楓近況曝光"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "引退16年首露面！傳奇女優松島楓44歲近況超美網淚：我的青春- 娛樂",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LLWRiS1h4aDloUFItLXNjamJBZWxHZjc1MVZCb3JnRWk1VFJrT0s0dGpJSW9MRGxUMXRoLUlyamNqREpPRzl2MVQxVmFncGNXQXg0VmlTRzdQTGxOYWdlVDkzSEQxaDYtdzhaVzhB?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "大家的青春！　44歲「傳奇女優」松島楓近況曝光",
-          "url": "https://www.ettoday.net/news/20261210/3286277.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "title": "美石油庫存增緩解供應疑慮　國際油價持穩",
       "summary": [
         "自由時報：美石油庫存增緩解供應疑慮　國際油價持穩",
@@ -146,7 +98,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "聯準會升息1碼　美股收盤互有漲跌",
       "summary": [
         "自由時報：聯準會升息1碼　美股收盤互有漲跌",
@@ -167,7 +119,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "Fed 決策／經濟快評：聯準會明年元月再度升息的機率升高",
       "summary": [
         "經濟日報：Fed 決策／經濟快評：聯準會明年元月再度升息的機率升高",
@@ -188,7 +140,28 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
+      "title": "聯準會升息1碼　華許：美通膨過高但經濟強勁",
+      "summary": [
+        "經濟日報：聯準會升息1碼　華許：美通膨過高但經濟強勁",
+        "科技新報：聯準會升息 1 碼，華許：美通膨過高但經濟強勁"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "聯準會升息1碼　華許：美通膨過高但經濟強勁",
+          "url": "https://money.udn.com/money/story/5599/9930976"
+        },
+        {
+          "source": "科技新報",
+          "title": "聯準會升息 1 碼，華許：美通膨過高但經濟強勁",
+          "url": "https://finance.technews.tw/2026/12/10/fed-rate-hike-warsh-inflation-strong-economy/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "輝達晶片流入中國　盧比歐：美國出口管制須落實",
       "summary": [
         "經濟日報：輝達晶片流入中國　盧比歐：美國出口管制須落實",
@@ -209,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "物聯115年私募1200萬股案，每股38.31元、應募人Aditya Infotech",
       "summary": [
         "公開資訊觀測站重訊：物聯115年私募1200萬股案，每股38.31元、應募人Aditya Infotech",
@@ -226,6 +199,27 @@
           "source": "MoneyDJ理財網",
           "title": "物聯115年私募1200萬股案，每股38.31元、應募人Aditya Infotech",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZFVkOGxhcjZOTUlUVk1Ha0dNTzR4MTJRNVRmWGxsTGFNUHRNVWgxS3VQZ1pWZS1RRk5DTjZsbF9jVFdheUZKTHRYd0JMYUh0TE9EN1NkTklEUTFfNVVLclRrdTdrcUFQZkVKNkllUHdsakNPSWtTVjgtMlhxc21zaHhnN3VGUmN3S2owNWszZUpoUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "聯準會升息1碼　川普痛批扼殺美國「最偉大經濟」",
+      "summary": [
+        "經濟日報：聯準會升息1碼　川普痛批扼殺美國「最偉大經濟」",
+        "科技新報：聯準會升息 1 碼，川普痛批扼殺美國「最偉大經濟」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "聯準會升息1碼　川普痛批扼殺美國「最偉大經濟」",
+          "url": "https://money.udn.com/money/story/5599/9931063"
+        },
+        {
+          "source": "科技新報",
+          "title": "聯準會升息 1 碼，川普痛批扼殺美國「最偉大經濟」",
+          "url": "https://finance.technews.tw/2026/12/10/fed-rate-hike-trump-slams-greatest-economy/"
         }
       ]
     }
@@ -433,16 +427,16 @@
     },
     {
       "rank": 10,
-      "title": "Nscale停止建造450億美元的Anthropic資料中心",
+      "title": "Nscale停止建造450億美元的人類資料中心",
       "summary": [
-        "Financial Times：Nscale停止建造450億美元的Anthropic資料中心",
+        "Financial Times：Nscale停止建造450億美元的人類資料中心",
         "Investing.com：Nscale暫時停止人類資料中心的建設"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Financial Times",
-          "title": "Nscale停止建造450億美元的Anthropic資料中心",
+          "title": "Nscale停止建造450億美元的人類資料中心",
           "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
         },
         {
