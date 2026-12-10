@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 20:26",
+  "updated_at": "2026-12-10 20:56",
   "taiwan": [
     {
       "rank": 1,
@@ -51,27 +51,6 @@
     },
     {
       "rank": 3,
-      "title": "美眾院一致透過禁中國車輸美至2042年　參院闖關仍有變數",
-      "summary": [
-        "經濟日報：美眾院一致透過禁中國車輸美至2042年　參院闖關仍有變數",
-        "MoneyDJ理財網：美眾議院一致透過封殺令 禁售中國車至2042年"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美眾院一致透過禁中國車輸美至2042年　參院闖關仍有變數",
-          "url": "https://money.udn.com/money/story/5599/9931114"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "美眾議院一致透過封殺令 禁售中國車至2042年",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc1JVM0ZuTHpiUjBLTVRfR0Rnd0FmNDdkaDBNRGFmdUJyZGZhR01nUWxZUXRrdHVNWlVvT3FqN0xoZGYyZEFpa2pMZEpOU0xsMzB4VXpYckYtTGE4aEEzTEhiVGs4RFNGT0VXU2lieFdjUk52Nkd6XzVFNm9yV1JQOU54d3czZjRqOGRQTkhSNnFPdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "北韓發射不明飛行物　疑似連續兩天射彈",
       "summary": [
         "經濟日報：北韓發射不明飛行物　疑似連續兩天射彈",
@@ -92,7 +71,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "TVBS民調／選後政黨滿意度大洗牌！綠4成居冠、白小漲、藍跌到只剩29％",
       "summary": [
         "TVBS新聞：TVBS民調／選後政黨滿意度大洗牌！綠4成居冠、白小漲、藍跌到只剩29％",
@@ -113,107 +92,128 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "微軟 IIS 爆重大漏洞！未登入也可能遭攻擊 資安署籲儘速更新",
+      "rank": 5,
+      "title": "SK 海力士傳赴檳城設廠  分散中國封測產能",
       "summary": [
-        "自由時報：微軟 IIS 爆重大漏洞！未登入也可能遭攻擊 資安署籲儘速更新",
-        "科技報橘：微軟 IIS 重大漏洞 NemesIIS 修補公佈數小時即遭攻擊，預設網站也能被利用：企業怎麼修補、查入侵？"
+        "科技新報：SK 海力士傳赴檳城設廠  分散中國封測產能",
+        "MoneyDJ理財網：SK海力士傳赴檳城設廠分散中國封測產能- 新聞"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "微軟 IIS 爆重大漏洞！未登入也可能遭攻擊 資安署籲儘速更新",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5668316"
+          "source": "科技新報",
+          "title": "SK 海力士傳赴檳城設廠  分散中國封測產能",
+          "url": "https://technews.tw/2026/12/10/sk-hynix-to-build-major-back-end-facility-in-malaysia/"
         },
         {
-          "source": "科技報橘",
-          "title": "微軟 IIS 重大漏洞 NemesIIS 修補公佈數小時即遭攻擊，預設網站也能被利用：企業怎麼修補、查入侵？",
-          "url": "https://techorange.com/2026/12/10/microsoft-iis-aspnet-nemesiis-rce/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+          "source": "MoneyDJ理財網",
+          "title": "SK海力士傳赴檳城設廠分散中國封測產能- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZndObW93NmlDQkxJNlZIRGxrT1B1OFNBOFQ3U2pLa2hxQnk2X3ozQjJDUHRBSF9iaDJnd0RCeC1BQVFPMXZ5THVPd25RSlNCYnpaUXA4dTFhM2plT3hLQmRPOVdQRTdWZkswckl3ZzJyYnM2ekwwdDJGbXBWZGNMNTVmYVlpU3pTUDhTN0J5UFVJQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "AI 旺、全球晶片裝置銷售額將破紀錄  明後年續成長",
+      "summary": [
+        "科技新報：AI 旺、全球晶片裝置銷售額將破紀錄  明後年續成長",
+        "MoneyDJ理財網：AI旺、全球晶片裝置銷售額將破紀錄明後年續成長- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "AI 旺、全球晶片裝置銷售額將破紀錄  明後年續成長",
+          "url": "https://technews.tw/2026/12/10/ai-boom-global-chip-equipment-sales-record-growth/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "AI旺、全球晶片裝置銷售額將破紀錄明後年續成長- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWGttU3lkdmhvcEdHdXhia1Z1eEFOLWJIRlhMOHhMOFR2MHhXVWRSWjF2N3N3NkJ5bW5xQk1hc0FDeTkyMGJSaktpVlVYYTZkNUx3cjJQcXhnMnNTR0tLWXNrc0lmeGVvekZHWjE3OUMtV1puS0xEWlVrMzU0cUJXR3MtVzJwZzhLVzlRTjJBT0I5Zw?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Adobe 財測遜、市場憂設計軟體前景  盤後挫",
+      "title": "ChatGPT出手了！這類對話恐被強制喊停、帳號停權24小時",
       "summary": [
-        "科技新報：Adobe 財測遜、市場憂設計軟體前景  盤後挫",
-        "MoneyDJ理財網：Adobe財測遜、市場憂設計軟體前景盤後挫- 新聞"
+        "自由時報：ChatGPT出手了！這類對話恐被強制喊停、帳號停權24小時",
+        "INSIDE硬塞：ChatGPT 暴力對話可被強制結束、帳號停權 24 小時！Dots 同步測試替你打電話"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "科技新報",
-          "title": "Adobe 財測遜、市場憂設計軟體前景  盤後挫",
-          "url": "https://finance.technews.tw/2026/12/10/adobe-closes-fy26-with-record-revenue/"
+          "source": "自由時報",
+          "title": "ChatGPT出手了！這類對話恐被強制喊停、帳號停權24小時",
+          "url": "https://3c.ltn.com.tw/news/68605"
         },
         {
-          "source": "MoneyDJ理財網",
-          "title": "Adobe財測遜、市場憂設計軟體前景盤後挫- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcm9zWTNMbU12UnE0V1FaMUpCcXhoUjd3cVhldTREVk1iSWtseG93RURlaWlwNFJGak14cUFFaXR4WUFlZ0lfbmJOcldBa3E0T05EbVVEYUhVUHc0Sk16QnM4Y1NaNEwxVjg5M1M5R1JQWWQxZEx5VWVnYlFDbW9QTXp4dlFubHNzOFpadGpQYTNOZw?oc=5"
+          "source": "INSIDE硬塞",
+          "title": "ChatGPT 暴力對話可被強制結束、帳號停權 24 小時！Dots 同步測試替你打電話",
+          "url": "https://www.inside.com.tw/article/43137-openai-chatgpt-violence-interventions-dots-phone-calls"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "輝達：黃仁勳放棄 1.89 億美元股票，復職年薪 1 美元",
+      "title": "美光庫藏股解禁股價飆  分析師估兩年有望大漲8成",
       "summary": [
-        "科技新報：輝達：黃仁勳放棄 1.89 億美元股票，復職年薪 1 美元",
-        "經濟日報：輝達：黃仁勳放棄1.89億美元股票　復職年薪1美元"
+        "科技新報：美光庫藏股解禁股價飆  分析師估兩年有望大漲8成",
+        "MoneyDJ理財網：美光庫藏股解禁股價飆 分析師估兩年有望大漲8成"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "科技新報",
-          "title": "輝達：黃仁勳放棄 1.89 億美元股票，復職年薪 1 美元",
-          "url": "https://finance.technews.tw/2026/12/10/nvidia-has-reduced-ceo-jensen-huangs-salary-to-1/"
+          "title": "美光庫藏股解禁股價飆  分析師估兩年有望大漲8成",
+          "url": "https://finance.technews.tw/2026/12/10/micron-stock-is-soaring-but-the-buyback-party-has-not-even-begun/"
         },
         {
-          "source": "經濟日報",
-          "title": "輝達：黃仁勳放棄1.89億美元股票　復職年薪1美元",
-          "url": "https://money.udn.com/money/story/123398/9931113"
+          "source": "MoneyDJ理財網",
+          "title": "美光庫藏股解禁股價飆 分析師估兩年有望大漲8成",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHFkQzdIVWdaTFJJS3dWNF9hQTNROUdDSDlJWnBWaFhKZnhTSUdESm43NlBlZlJwMEJzMG1PVVpQT0NBR0loaGR1RlJKS1VqZ2tidzA1a2FGN05TdWxXaThvTTI2TWwwSVlFRTVXQTZZbmRQY0h1SmlRNV9VMGZ0eGtBaFc5WDhpOUNMNHU3TGFXQQ?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "臺灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理",
+      "title": "美眾議院透過法案！擬禁售中國汽車至2042年 不分生產地",
       "summary": [
-        "INSIDE硬塞：臺灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理",
-        "iThome：Meta Muse AI智慧助理在臺灣上線，整合到FB、Messenger"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "INSIDE硬塞",
-          "title": "臺灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理",
-          "url": "https://www.inside.com.tw/article/43131-meta-muse-taiwan-hands-on-free-cloud-computer-agent"
-        },
-        {
-          "source": "iThome",
-          "title": "Meta Muse AI智慧助理在臺灣上線，整合到FB、Messenger",
-          "url": "https://www.ithome.com.tw/news/181196"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "無視川普降息要求　聯準會升息1碼且明年恐持續緊縮",
-      "summary": [
-        "經濟日報：無視川普降息要求　聯準會升息1碼且明年恐持續緊縮",
-        "科技新報：無視川普降息要求，聯準會升息 1 碼且明年恐持續緊縮"
+        "經濟日報：美眾議院透過法案！擬禁售中國汽車至2042年 不分生產地",
+        "MoneyDJ理財網：美眾議院一致透過封殺令 禁售中國車至2042年"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "經濟日報",
-          "title": "無視川普降息要求　聯準會升息1碼且明年恐持續緊縮",
-          "url": "https://money.udn.com/money/story/5599/9931164"
+          "title": "美眾議院透過法案！擬禁售中國汽車至2042年 不分生產地",
+          "url": "https://money.udn.com/money/story/5599/9931228"
         },
         {
+          "source": "MoneyDJ理財網",
+          "title": "美眾議院一致透過封殺令 禁售中國車至2042年",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc1JVM0ZuTHpiUjBLTVRfR0Rnd0FmNDdkaDBNRGFmdUJyZGZhR01nUWxZUXRrdHVNWlVvT3FqN0xoZGYyZEFpa2pMZEpOU0xsMzB4VXpYckYtTGE4aEEzTEhiVGs4RFNGT0VXU2lieFdjUk52Nkd6XzVFNm9yV1JQOU54d3czZjRqOGRQTkhSNnFPdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美擬收緊晶片裝置出口管制，ASML：恐傷美歐互信、反讓中國受益",
+      "summary": [
+        "科技新報：美擬收緊晶片裝置出口管制，ASML：恐傷美歐互信、反讓中國受益",
+        "經濟日報：會擴大限制DUV？ASML急警告美新出口管制 恐白白養大中國競爭對手"
+      ],
+      "media_count": 2,
+      "links": [
+        {
           "source": "科技新報",
-          "title": "無視川普降息要求，聯準會升息 1 碼且明年恐持續緊縮",
-          "url": "https://finance.technews.tw/2026/12/10/fed-hikes-rates-ignores-trump-demands-signals-continued-tightening/"
+          "title": "美擬收緊晶片裝置出口管制，ASML：恐傷美歐互信、反讓中國受益",
+          "url": "https://technews.tw/2026/12/10/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls/"
+        },
+        {
+          "source": "經濟日報",
+          "title": "會擴大限制DUV？ASML急警告美新出口管制 恐白白養大中國競爭對手",
+          "url": "https://money.udn.com/money/story/5599/9932010"
         }
       ]
     }
@@ -253,48 +253,6 @@
     },
     {
       "rank": 2,
-      "title": "為什麼即使在聯準會警告進一步升息之後股市仍遲遲反彈",
-      "summary": [
-        "MarketWatch：為什麼即使在聯準會警告進一步升息之後股市仍遲遲反彈",
-        "Yahoo Finance：聯準會升息可能會壓垮股市：巴克萊警告通膨鬥爭可能會變得更加艱難"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "為什麼即使在聯準會警告進一步升息之後股市仍遲遲反彈",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdW13RG8zc21WTDJ2M0szaU45Q1ROVk9IQmw5blJ0am04ZG02THVYT2dUVEI4bWdpYmotR2R2WkZaazYxdWhDbnZpUlQ4b2RmX0NqalROWWtCZGMtd0l6aElEdXgwUWZlQXZUMEhpNG5zYWg0U2ZfWTBJc2xhQXFPMDk3NG9nc2Fxd1ZiT2wxX01fRTlYTUF6MTIwZUU3YUl5MWN4aldyb2FLZEl0MUZhN3FIRVB1dTZLRVhxRUJ3?oc=5"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "聯準會升息可能會壓垮股市：巴克萊警告通膨鬥爭可能會變得更加艱難",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYm9GVzlzRmdldVlvTVVDSDkxZU51Y3d5bEFKaE1rNFNFakFjLXhxRWY1R3ktMzBlYUZ2SmFaZlloVnBEcC0tcG1DNUF5cXhzVHg1c2U3akJLZGlnZTlYU21zV1EwY1AyMkRUcXBFU3RSa1VVbU1xbENYZzlUSjRUMHlCZ2JYWkszR0tTMXNrYjROSTE2eEI2eXYtdGlDaklfWjJVZHNvZXBEUUhoQ29KQTZyOGhsQlotRVRXMjFTeUZsTUdHR2kyNnByY2xULUgySWpqQnRPdlg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "美國眾議院透過禁止政府官員購買股票的禁令",
-      "summary": [
-        "Investing.com：美國眾議院透過禁止政府官員購買股票的禁令",
-        "Washington Post：眾議院投票禁止議員和聯邦高階官員在任期間購買股票"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "美國眾議院透過禁止政府官員購買股票的禁令",
-          "url": "https://www.investing.com/news/stock-market-news/us-house-passes-ban-on-government-officials-buying-stocks-5077890"
-        },
-        {
-          "source": "Washington Post",
-          "title": "眾議院投票禁止議員和聯邦高階官員在任期間購買股票",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTnhYbEM3UUowNHFPTG1wUzBKS2hha3FMRWVMMlUxZG1FTUxmb3V1clRraEU5cVBHTHRYdmpxMmhOQ1gyWWdpaHE4N3p4czdfdzN5bDUzOEhTTld3UVF4LTZRX1AtWEVhVXRaVVRfVEdKb1dLNHlZR2tPcDBvZHRYRmViU2NjMWF3MHRnenIxQmpiVzM0VDZHTWJnaFZXOVJmUzhKQTlIV1ZsUzlWYmIzT19pbTdSUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "眾議院透過限制政府高階官員股票交易的法案",
       "summary": [
         "The Guardian：眾議院透過限制政府高階官員股票交易的法案",
@@ -315,7 +273,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "Nscale停止建造450億美元的人類資料中心",
       "summary": [
         "Financial Times：Nscale停止建造450億美元的人類資料中心",
@@ -336,7 +294,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "黃仁勳復職後，英偉達將薪資削減至 1 美元",
       "summary": [
         "Nikkei Asia：黃仁勳復職後，英偉達將薪資削減至 1 美元",
@@ -357,7 +315,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "美國眾議院透過法案，禁止中國汽車在美國銷售- 紐約時報中文網",
       "summary": [
         "紐約時報中文：美國眾議院透過法案，禁止中國汽車在美國銷售- 紐約時報中文網",
@@ -378,7 +336,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "聯準會決定後美股將下跌",
       "summary": [
         "Financial Times：聯準會決定後美股將下跌",
@@ -399,7 +357,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "Nvidia 延遲 10-Q 標誌著臺灣可能面臨罰款",
       "summary": [
         "Bloomberg Tech：Nvidia 延遲 10-Q 標誌著臺灣可能面臨罰款",
@@ -420,7 +378,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "聯邦調查局局長卡什·帕特爾罕見地未經事先通知訪問俄羅斯",
       "summary": [
         "Washington Post：聯邦調查局局長卡什·帕特爾罕見地未經事先通知訪問俄羅斯",
@@ -437,6 +395,48 @@
           "source": "BBC World",
           "title": "美國證實聯邦調查局局長卡什·帕特爾未經宣佈訪問俄羅斯",
           "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "AI需求強勁，臺積電營收大增64%",
+      "summary": [
+        "Bloomberg Tech：AI需求強勁，臺積電營收大增64%",
+        "Investing.com：AI需求推動臺積電11月營收年增63.5%"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "AI需求強勁，臺積電營收大增64%",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum"
+        },
+        {
+          "source": "Investing.com",
+          "title": "AI需求推動臺積電11月營收年增63.5%",
+          "url": "https://www.investing.com/news/stock-market-news/tsmcs-november-revenue-jumps-635-yy-on-ai-demand-5078208"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "本田任命 49 歲的軟體主管為執行長",
+      "summary": [
+        "Financial Times：本田任命 49 歲的軟體主管為執行長",
+        "Nikkei Asia：本田任命 49 歲的新任執行長來推動軟體發展，趕上中國的速度"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "本田任命 49 歲的軟體主管為執行長",
+          "url": "https://www.ft.com/content/dcfb7eab-1f5c-49ae-ad62-6594bf3906a8?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "本田任命 49 歲的新任執行長來推動軟體發展，趕上中國的速度",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3RnM2d3cGxlbm0tN1F2VFFQUm1oUDZvbEdJSkRSckRZME1xWXhRZDczY3dlMW1GNHRIckpYNEg0MWlvNW40QTlmWEp2SXozMnBJVGtUbE5xODVpNkxCSlVLdGlvRmdfRDE0NktPT2RTWkE3ZVJUSDlpNlVnMUdoZmNmQzhIN1h1VURPQWZqLW5tYTVybmVCZVNxVkw2SU9Lc0l2Q05lbnAtZFJ6d0NEUWg3c3RfVzQ?oc=5"
         }
       ]
     }
