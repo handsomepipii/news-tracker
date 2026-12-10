@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 10:56",
+  "updated_at": "2026-12-10 11:26",
   "taiwan": [
     {
       "rank": 1,
@@ -239,6 +239,43 @@
   "global": [
     {
       "rank": 1,
+      "title": "Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
+      "summary": [
+        "Investing.com：Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
+        "NHK新聞：NVIDIA CEO黃仁勳的年基本薪資降至1美元",
+        "Bloomberg Tech：Nvidia 將黃仁勳的薪水削減至 1 美元"
+      ],
+      "media_count": 5,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "NVIDIA CEO黃仁勳的年基本薪資降至1美元",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261210de89395"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "Nvidia 將黃仁勳的薪水削減至 1 美元",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-cuts-jensen-huang-s-salary-to-1-video"
+        },
+        {
+          "source": "BBC中文",
+          "title": "Nvidia將黃仁勳年薪降至1美元 涉中國間諜醜聞恐面臨巨額罰款",
+          "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "CNBC",
+          "title": "Nvidia 黃仁勳辭職時被沒收高達 1.89 億美元，將領取 1 美元薪水",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "聯準會預計升息，預示 2027 年升息",
       "summary": [
         "Bloomberg Markets：聯準會預計升息，預示 2027 年升息",
@@ -261,33 +298,6 @@
           "source": "BBC World",
           "title": "聯準會升息並暗示 2027 年可能進一步升息",
           "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
-      "summary": [
-        "Investing.com：Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
-        "NHK新聞：NVIDIA CEO黃仁勳的年基本薪資降至1美元",
-        "Bloomberg Tech：Nvidia 將黃仁勳的薪水削減至 1 美元"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "Nvidia 檔案延後 10 季； CEO黃仁勳基本薪資降至1美元",
-          "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "NVIDIA CEO黃仁勳的年基本薪資降至1美元",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261210de89395"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "Nvidia 將黃仁勳的薪水削減至 1 美元",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-cuts-jensen-huang-s-salary-to-1-video"
         }
       ]
     },
