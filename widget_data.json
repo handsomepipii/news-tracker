@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-10 19:57",
+  "updated_at": "2026-12-10 20:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "美議員華倫：嚴管AI企業　觸法高層也得坐牢",
-      "summary": [
-        "經濟日報：美議員華倫：嚴管AI企業　觸法高層也得坐牢",
-        "科技新報：美議員華倫：嚴管 AI 企業，觸法高層也得坐牢",
-        "自由時報：黃仁勳成箭靶！美參議員提鐵腕監管：AI失控害人、CEO就該去坐牢"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美議員華倫：嚴管AI企業　觸法高層也得坐牢",
-          "url": "https://money.udn.com/money/story/5599/9931086"
-        },
-        {
-          "source": "科技新報",
-          "title": "美議員華倫：嚴管 AI 企業，觸法高層也得坐牢",
-          "url": "https://technews.tw/2026/12/10/senator-warren-strict-ai-regulation-prison-executives/"
-        },
-        {
-          "source": "自由時報",
-          "title": "黃仁勳成箭靶！美參議員提鐵腕監管：AI失控害人、CEO就該去坐牢",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5668553"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "臺積電11月營收5619億、年增63.5％  寫單月歷史次高",
       "summary": [
         "自由時報：臺積電11月營收5619億、年增63.5％  寫單月歷史次高",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "炎亞綸《終極一班》殺青日突接戀人死訊！告別式情緒潰堤　恍惚撥電話心碎",
       "summary": [
         "ETtoday：炎亞綸《終極一班》殺青日突接戀人死訊！告別式情緒潰堤　恍惚撥電話心碎",
@@ -77,7 +50,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "美眾院一致透過禁中國車輸美至2042年　參院闖關仍有變數",
       "summary": [
         "經濟日報：美眾院一致透過禁中國車輸美至2042年　參院闖關仍有變數",
@@ -98,7 +71,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "北韓發射不明飛行物　疑似連續兩天射彈",
       "summary": [
         "經濟日報：北韓發射不明飛行物　疑似連續兩天射彈",
@@ -119,7 +92,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "TVBS民調／選後政黨滿意度大洗牌！綠4成居冠、白小漲、藍跌到只剩29％",
       "summary": [
         "TVBS新聞：TVBS民調／選後政黨滿意度大洗牌！綠4成居冠、白小漲、藍跌到只剩29％",
@@ -140,86 +113,107 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "離捷運愈近房價就愈貴？永慶房屋：這兩站反而便宜超過17％",
+      "rank": 6,
+      "title": "微軟 IIS 爆重大漏洞！未登入也可能遭攻擊 資安署籲儘速更新",
       "summary": [
-        "中時新聞：離捷運愈近房價就愈貴？永慶房屋：這兩站反而便宜超過17％",
-        "財訊：離捷運愈近房價更低？雙北10大站點出爐 500公尺內最多便宜超過17%"
+        "自由時報：微軟 IIS 爆重大漏洞！未登入也可能遭攻擊 資安署籲儘速更新",
+        "科技報橘：微軟 IIS 重大漏洞 NemesIIS 修補公佈數小時即遭攻擊，預設網站也能被利用：企業怎麼修補、查入侵？"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "中時新聞",
-          "title": "離捷運愈近房價就愈貴？永慶房屋：這兩站反而便宜超過17％",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vczJ2V1Q5Z2UwTk4zZmgyd2hBd1U5ZGVMaWFrazBkeVo4MUtnallxLVE2UGtCQXlMdXV0NTdBeDVQM05lVG9VdDBNYXpJOFl6aUZqaE9waGRKZE4tY1FBOFd3clZuNDNHYTMyaEVB?oc=5"
+          "source": "自由時報",
+          "title": "微軟 IIS 爆重大漏洞！未登入也可能遭攻擊 資安署籲儘速更新",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5668316"
         },
         {
-          "source": "財訊",
-          "title": "離捷運愈近房價更低？雙北10大站點出爐 500公尺內最多便宜超過17%",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sclF4cGpEV1N0UUF2NmxKbHZ0MzhsNXFLMGRUVVhxR0tVVC1KcWJCSlQ0YkdLOHRCRERrQS1RSnhacFFVUWpRTWQxVTBQUzNsVzR4eVJvVF9XZklHM29INw?oc=5"
+          "source": "科技報橘",
+          "title": "微軟 IIS 重大漏洞 NemesIIS 修補公佈數小時即遭攻擊，預設網站也能被利用：企業怎麼修補、查入侵？",
+          "url": "https://techorange.com/2026/12/10/microsoft-iis-aspnet-nemesiis-rce/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Adobe 財測遜、市場憂設計軟體前景  盤後挫",
+      "summary": [
+        "科技新報：Adobe 財測遜、市場憂設計軟體前景  盤後挫",
+        "MoneyDJ理財網：Adobe財測遜、市場憂設計軟體前景盤後挫- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "Adobe 財測遜、市場憂設計軟體前景  盤後挫",
+          "url": "https://finance.technews.tw/2026/12/10/adobe-closes-fy26-with-record-revenue/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "Adobe財測遜、市場憂設計軟體前景盤後挫- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcm9zWTNMbU12UnE0V1FaMUpCcXhoUjd3cVhldTREVk1iSWtseG93RURlaWlwNFJGak14cUFFaXR4WUFlZ0lfbmJOcldBa3E0T05EbVVEYUhVUHc0Sk16QnM4Y1NaNEwxVjg5M1M5R1JQWWQxZEx5VWVnYlFDbW9QTXp4dlFubHNzOFpadGpQYTNOZw?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "AI 客製化晶片進入高速成長階段，博通單季財報 AI 晶片營收暴增 245%",
+      "title": "輝達：黃仁勳放棄 1.89 億美元股票，復職年薪 1 美元",
       "summary": [
-        "科技新報：AI 客製化晶片進入高速成長階段，博通單季財報 AI 晶片營收暴增 245%",
-        "經濟日報：AI晶片需求強勁 博通上調2027會計年度營收預測"
+        "科技新報：輝達：黃仁勳放棄 1.89 億美元股票，復職年薪 1 美元",
+        "經濟日報：輝達：黃仁勳放棄1.89億美元股票　復職年薪1美元"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "科技新報",
-          "title": "AI 客製化晶片進入高速成長階段，博通單季財報 AI 晶片營收暴增 245%",
-          "url": "https://finance.technews.tw/2026/12/10/broadcom-quarterly-earnings-ai-chip-revenue-surges-245/"
+          "title": "輝達：黃仁勳放棄 1.89 億美元股票，復職年薪 1 美元",
+          "url": "https://finance.technews.tw/2026/12/10/nvidia-has-reduced-ceo-jensen-huangs-salary-to-1/"
         },
         {
           "source": "經濟日報",
-          "title": "AI晶片需求強勁 博通上調2027會計年度營收預測",
-          "url": "https://money.udn.com/money/story/123398/9931396"
+          "title": "輝達：黃仁勳放棄1.89億美元股票　復職年薪1美元",
+          "url": "https://money.udn.com/money/story/123398/9931113"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "晶片走私案延燒臺灣　輝達恐挨重罰",
+      "title": "臺灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理",
       "summary": [
-        "經濟日報：晶片走私案延燒臺灣　輝達恐挨重罰",
-        "科技新報：晶片走私案延燒臺灣，輝達恐挨重罰"
+        "INSIDE硬塞：臺灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理",
+        "iThome：Meta Muse AI智慧助理在臺灣上線，整合到FB、Messenger"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "晶片走私案延燒臺灣　輝達恐挨重罰",
-          "url": "https://money.udn.com/money/story/5599/9931092"
+          "source": "INSIDE硬塞",
+          "title": "臺灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理",
+          "url": "https://www.inside.com.tw/article/43131-meta-muse-taiwan-hands-on-free-cloud-computer-agent"
         },
         {
-          "source": "科技新報",
-          "title": "晶片走私案延燒臺灣，輝達恐挨重罰",
-          "url": "https://technews.tw/2026/12/10/taiwan-chip-smuggling-nvidia-heavy-penalties/"
+          "source": "iThome",
+          "title": "Meta Muse AI智慧助理在臺灣上線，整合到FB、Messenger",
+          "url": "https://www.ithome.com.tw/news/181196"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "德國透過器官捐贈新制　2030年起未拒絕視為同意",
+      "title": "無視川普降息要求　聯準會升息1碼且明年恐持續緊縮",
       "summary": [
-        "經濟日報：德國透過器官捐贈新制　2030年起未拒絕視為同意",
-        "科技新報：德國透過器官捐贈新制，2030 年起未拒絕視為同意"
+        "經濟日報：無視川普降息要求　聯準會升息1碼且明年恐持續緊縮",
+        "科技新報：無視川普降息要求，聯準會升息 1 碼且明年恐持續緊縮"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "經濟日報",
-          "title": "德國透過器官捐贈新制　2030年起未拒絕視為同意",
-          "url": "https://money.udn.com/money/story/5599/9931087"
+          "title": "無視川普降息要求　聯準會升息1碼且明年恐持續緊縮",
+          "url": "https://money.udn.com/money/story/5599/9931164"
         },
         {
           "source": "科技新報",
-          "title": "德國透過器官捐贈新制，2030 年起未拒絕視為同意",
-          "url": "https://technews.tw/2026/12/10/germany-organ-donation-opt-out-2030/"
+          "title": "無視川普降息要求，聯準會升息 1 碼且明年恐持續緊縮",
+          "url": "https://finance.technews.tw/2026/12/10/fed-hikes-rates-ignores-trump-demands-signals-continued-tightening/"
         }
       ]
     }
@@ -385,6 +379,27 @@
     },
     {
       "rank": 8,
+      "title": "聯準會決定後美股將下跌",
+      "summary": [
+        "Financial Times：聯準會決定後美股將下跌",
+        "Investing.com：聯準會決定後金價下跌，多倫多證券交易所期貨下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "聯準會決定後美股將下跌",
+          "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Investing.com",
+          "title": "聯準會決定後金價下跌，多倫多證券交易所期貨下跌",
+          "url": "https://www.investing.com/news/stock-market-news/tsx-futures-drop-as-gold-slips-after-fed-decision-5079074"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Nvidia 延遲 10-Q 標誌著臺灣可能面臨罰款",
       "summary": [
         "Bloomberg Tech：Nvidia 延遲 10-Q 標誌著臺灣可能面臨罰款",
@@ -405,7 +420,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "聯邦調查局局長卡什·帕特爾罕見地未經事先通知訪問俄羅斯",
       "summary": [
         "Washington Post：聯邦調查局局長卡什·帕特爾罕見地未經事先通知訪問俄羅斯",
@@ -422,27 +437,6 @@
           "source": "BBC World",
           "title": "美國證實聯邦調查局局長卡什·帕特爾未經宣佈訪問俄羅斯",
           "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "AI需求強勁，臺積電營收大增64%",
-      "summary": [
-        "Bloomberg Tech：AI需求強勁，臺積電營收大增64%",
-        "Investing.com：AI需求推動臺積電11月營收年增63.5%"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "AI需求強勁，臺積電營收大增64%",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum"
-        },
-        {
-          "source": "Investing.com",
-          "title": "AI需求推動臺積電11月營收年增63.5%",
-          "url": "https://www.investing.com/news/stock-market-news/tsmcs-november-revenue-jumps-635-yy-on-ai-demand-5078208"
         }
       ]
     }
