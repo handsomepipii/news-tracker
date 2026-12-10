@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 13:26",
+  "updated_at": "2026-12-10 13:56",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
-      "summary": [
-        "自由時報：張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
-        "經濟日報：張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
-        "科技新報：張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5668349"
-        },
-        {
-          "source": "經濟日報",
-          "title": "張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
-          "url": "https://money.udn.com/money/story/5599/9930930"
-        },
-        {
-          "source": "科技新報",
-          "title": "張忠謀哈佛商業評論專訪：臺積電營運核心當然在臺灣",
-          "url": "https://technews.tw/2026/12/10/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "聯準會升息1碼　華許：美通膨過高但經濟強勁",
       "summary": [
         "自由時報：聯準會升息1碼　華許：美通膨過高但經濟強勁",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
       "summary": [
         "自由時報：馬斯克：人類邁入AI奇點時代　機器人助解少子化與國債",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "美議員華倫：嚴管AI企業　觸法高層也得坐牢",
       "summary": [
         "經濟日報：美議員華倫：嚴管AI企業　觸法高層也得坐牢",
@@ -137,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "《臺北時報》 出口創歷史新高",
       "summary": [
         "自由時報：《臺北時報》 出口創歷史新高",
@@ -158,28 +131,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "市場靜待聯準會決策　歐股收紅",
-      "summary": [
-        "自由時報：市場靜待聯準會決策　歐股收紅",
-        "經濟日報：市場靜待聯準會決策　歐股收紅"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "市場靜待聯準會決策　歐股收紅",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5668346"
-        },
-        {
-          "source": "經濟日報",
-          "title": "市場靜待聯準會決策　歐股收紅",
-          "url": "https://money.udn.com/money/story/5599/9930928"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "title": "黛安娜王妃「復仇洋裝」2.34億元成交　創服飾拍賣紀錄",
       "summary": [
         "自由時報：黛安娜王妃「復仇洋裝」2.34億元成交　創服飾拍賣紀錄",
@@ -200,7 +152,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "美通膨壓力未歇　聯準會升息1碼",
       "summary": [
         "自由時報：美通膨壓力未歇　聯準會升息1碼",
@@ -221,7 +173,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "聯準會升息並預期明年續升　美國房市交易急凍",
       "summary": [
         "自由時報：聯準會升息並預期明年續升　美國房市交易急凍",
@@ -238,6 +190,48 @@
           "source": "經濟日報",
           "title": "聯準會升息並預期明年續升　美國房市交易急凍",
           "url": "https://money.udn.com/money/story/5599/9930972"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "盧比歐：願赴國會作證　談輝達晶片銷中",
+      "summary": [
+        "自由時報：盧比歐：願赴國會作證　談輝達晶片銷中",
+        "經濟日報：盧比歐：願赴國會作證　談輝達晶片銷中"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "盧比歐：願赴國會作證　談輝達晶片銷中",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5668366"
+        },
+        {
+          "source": "經濟日報",
+          "title": "盧比歐：願赴國會作證　談輝達晶片銷中",
+          "url": "https://money.udn.com/money/story/5599/9930970"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "引退16年首露面！傳奇女優松島楓44歲近況超美網淚：我的青春- 娛樂",
+      "summary": [
+        "中時新聞：引退16年首露面！傳奇女優松島楓44歲近況超美網淚：我的青春- 娛樂",
+        "ETtoday：大家的青春！　44歲「傳奇女優」松島楓近況曝光"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "中時新聞",
+          "title": "引退16年首露面！傳奇女優松島楓44歲近況超美網淚：我的青春- 娛樂",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LLWRiS1h4aDloUFItLXNjamJBZWxHZjc1MVZCb3JnRWk1VFJrT0s0dGpJSW9MRGxUMXRoLUlyamNqREpPRzl2MVQxVmFncGNXQXg0VmlTRzdQTGxOYWdlVDkzSEQxaDYtdzhaVzhB?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "大家的青春！　44歲「傳奇女優」松島楓近況曝光",
+          "url": "https://www.ettoday.net/news/20261210/3286277.htm"
         }
       ]
     }
@@ -282,9 +276,9 @@
     },
     {
       "rank": 2,
-      "title": "聯準會預計升息，預示 2027 年升息",
+      "title": "聯準會升息，預計 2027 年升息兩次",
       "summary": [
-        "Bloomberg Markets：聯準會預計升息，預示 2027 年升息",
+        "Bloomberg Markets：聯準會升息，預計 2027 年升息兩次",
         "Financial Times：鷹派聯準會一致升息並預計2027年進一步升息",
         "BBC World：聯準會升息並暗示 2027 年可能進一步升息"
       ],
@@ -292,8 +286,8 @@
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "聯準會預計升息，預示 2027 年升息",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-expected-to-raise-rates-signal-2027-hikes-video"
+          "title": "聯準會升息，預計 2027 年升息兩次",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027"
         },
         {
           "source": "Financial Times",
@@ -309,19 +303,13 @@
     },
     {
       "rank": 3,
-      "title": "戴安娜王妃的「復仇禮服」在紐約拍賣會上以創紀錄的 580 萬美元成交",
+      "title": "戴安娜王妃標誌性的「復仇禮服」在紐約拍賣會上以 580 萬美元的價格售出",
       "summary": [
-        "The Guardian：戴安娜王妃的「復仇禮服」在紐約拍賣會上以創紀錄的 580 萬美元成交",
         "BBC World：戴安娜王妃標誌性的「復仇禮服」在紐約拍賣會上以 580 萬美元的價格售出",
         "CNBC：戴安娜王妃的「復仇禮服」拍出720萬美元，打破瑪麗蓮夢露禮服拍賣紀錄"
       ],
-      "media_count": 3,
+      "media_count": 2,
       "links": [
-        {
-          "source": "The Guardian",
-          "title": "戴安娜王妃的「復仇禮服」在紐約拍賣會上以創紀錄的 580 萬美元成交",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ09qcFZ3cC02LU5hZmFmSXZ6ei1mNlVmM0VWMEx1RGJEOUR2RHZVY3gxUkhhOXhseWV2Zkw4czdXZTVXYzdqZTdNZXF4NUxQOTZsNWVDRk1weHg1R2ozeERNYmhwUlhNaDVMYnBsS1ZZdXh0YzgxOWs1cHdoNFJ5bHcwZ2p1UFp0MHdyRA?oc=5"
-        },
         {
           "source": "BBC World",
           "title": "戴安娜王妃標誌性的「復仇禮服」在紐約拍賣會上以 580 萬美元的價格售出",
@@ -336,27 +324,6 @@
     },
     {
       "rank": 4,
-      "title": "加拿大央行連續第二次會議升息以遏制通膨",
-      "summary": [
-        "NHK新聞：加拿大央行連續第二次會議升息以遏制通膨",
-        "Bloomberg Markets：加拿大央行連續第二次會議升息"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "加拿大央行連續第二次會議升息以遏制通膨",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261210de89338"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "加拿大央行連續第二次會議升息",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-09/bank-of-canada-raises-rates-to-fight-inflation-video"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "博通的預測超乎預期，顯示人工智慧進一步發展",
       "summary": [
         "Bloomberg Tech：博通的預測超乎預期，顯示人工智慧進一步發展",
@@ -377,7 +344,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "Nvidia 在 SEC 最終截止日期前提交最新季度報告",
       "summary": [
         "Bloomberg Markets：Nvidia 在 SEC 最終截止日期前提交最新季度報告",
@@ -398,7 +365,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "眾議院透過法案至少2042年禁止中國汽車在美國行駛",
       "summary": [
         "CNBC：眾議院透過法案至少2042年禁止中國汽車在美國行駛",
@@ -419,7 +386,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美國眾議院透過禁止政府官員購買股票的禁令",
       "summary": [
         "Investing.com：美國眾議院透過禁止政府官員購買股票的禁令",
@@ -440,7 +407,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "眾議院透過限制政府高階官員股票交易的法案",
       "summary": [
         "The Guardian：眾議院透過限制政府高階官員股票交易的法案",
@@ -461,23 +428,38 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "Nscale停止建造450億美元的人類資料中心",
+      "rank": 9,
+      "title": "Nscale停止建造450億美元的Anthropic資料中心",
       "summary": [
-        "Financial Times：Nscale停止建造450億美元的人類資料中心",
+        "Financial Times：Nscale停止建造450億美元的Anthropic資料中心",
         "Investing.com：Nscale暫時停止人類資料中心的建設"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Financial Times",
-          "title": "Nscale停止建造450億美元的人類資料中心",
+          "title": "Nscale停止建造450億美元的Anthropic資料中心",
           "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
         },
         {
           "source": "Investing.com",
           "title": "Nscale暫時停止人類資料中心的建設",
           "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-construction-of-anthropic-data-centre-5078012"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "聯準會升息四分之一個百分點，預計明年至少升息兩次",
+      "summary": [
+        "Yahoo Finance：聯準會升息四分之一個百分點，預計明年至少升息兩次"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "聯準會升息四分之一個百分點，預計明年至少升息兩次",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTXhGcG1ZWmptclYwU01ZYVhja3Y1UHFIRXZUSEd5Y2FVbDlPcFh2U2RFeENKRDZ6QXB5MmVfaGNGX2NESEZka0ZWNWFwZnNPQXkzbC15S1NydkRhVWdWeXNndEZTZmlxWVRiYklxcVh1Z0dBdnZhMHlGaFBJcndaWThTbFJLQVlqVGlhUlBFbzBWWXZxVXoxdXlKZGVOaHJpWWFQa0tuYXVKeW5lNmM2dFo5WE05ck5PRlZGczd3Mm94NFRsSG5aZC10WkNrMm1LX3hobE15QzJ4c09MY0U0VndlYjZ5VlBMWDlEeFN1R1NMQQ?oc=5"
         }
       ]
     }
