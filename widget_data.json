@@ -1,40 +1,8 @@
 {
-  "updated_at": "2026-12-11 05:57",
+  "updated_at": "2026-12-11 06:27",
   "taiwan": [
     {
       "rank": 1,
-      "title": "快訊／新北男床頭燒炭取暖傳悲劇　高齡母驚見他陳屍床上",
-      "summary": [
-        "ETtoday：快訊／新北男床頭燒炭取暖傳悲劇　高齡母驚見他陳屍床上",
-        "自由時報：何欣純小內閣 傳眼科名醫吳欣席接衛生局長",
-        "公開資訊觀測站重訊：快訊／遭點名涉輝達晶片出口管制！技嘉突發重訊宣告"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／新北男床頭燒炭取暖傳悲劇　高齡母驚見他陳屍床上",
-          "url": "https://www.ettoday.net/news/20261210/3286761.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "何欣純小內閣 傳眼科名醫吳欣席接衛生局長",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669281"
-        },
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "快訊／遭點名涉輝達晶片出口管制！技嘉突發重訊宣告",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GMGJjN194ajhpeEhsMXRCbXMxTGI4Yks3WHQzeWIyY3otVl9qQUhPbkE0cnpSeEkwUTlYdUE3M3JFNzlyVzgtMGxmMG1BYmRjdHc?oc=5"
-        },
-        {
-          "source": "中時新聞",
-          "title": "《傳產》雙北兩樣情！北市房價逆勢漲、新北半數盤整",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kQklqaDVoZ3Z3V0xYaXBSclNRLURRNnFPYTZkeXgwcUNjellERDZsVHhSS25aWDNBMUdyaVVzMDRCMC1Rb3Nib0pxWmR6U2xQcTcwNF9NcEE4VkFDR1RoMFQxNzBBVGkyOVE1UWlR?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "吳克群出席中國文聯大會恐挨罰50萬  回應：罰再多我都願意",
       "summary": [
         "自由時報：吳克群出席中國文聯大會恐挨罰50萬  回應：罰再多我都願意",
@@ -61,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "中國移民廚師紐約遇害　川普稱曾與習近平談及此案",
       "summary": [
         "自由時報：中國移民廚師紐約遇害　川普稱曾與習近平談及此案",
@@ -82,7 +50,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "臺積電11月營收5619億元年增63.5% 前11月累計突破5兆元創同期新高",
       "summary": [
         "公開資訊觀測站重訊：臺積電11月營收5619億元年增63.5% 前11月累計突破5兆元創同期新高",
@@ -103,7 +71,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "瑞士央行連續第六次維持零利率不變 對通膨風險更加警惕",
       "summary": [
         "經濟日報：瑞士央行連續第六次維持零利率不變 對通膨風險更加警惕",
@@ -124,7 +92,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "日月光投控：矽品精密工業1/19~2/10向辛耘取得營業用機器裝置9批，計約12.7億元- 新聞",
       "summary": [
         "MoneyDJ理財網：日月光投控：矽品精密工業1/19~2/10向辛耘取得營業用機器裝置9批，計約12.7億元- 新聞",
@@ -145,7 +113,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "聯合國：緬甸罌粟種植面積創20年新高",
       "summary": [
         "自由時報：聯合國：緬甸罌粟種植面積創20年新高",
@@ -162,6 +130,27 @@
           "source": "經濟日報",
           "title": "聯合國：緬甸罌粟種植面積創20年新高",
           "url": "https://money.udn.com/money/story/5599/9932953"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "明天天氣／北部宜花雨勢加劇 中南部週五放晴",
+      "summary": [
+        "自由時報：明天天氣／北部宜花雨勢加劇 中南部週五放晴",
+        "TVBS新聞：天氣/中部以北陰雨 濕涼到週六 短袖先別收! 週日飆30度｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "明天天氣／北部宜花雨勢加劇 中南部週五放晴",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5669400"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "天氣/中部以北陰雨 濕涼到週六 短袖先別收! 週日飆30度｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DSkFtR0FSSnB2ZnUzSEs5SURPZ293aVlNc29FX0UwVldPSkltSEZLaVh0czZCSHl2ZlNpd25BUmRLRzZ2NDBraElZSTc3RzhEak1BMDFB?oc=5"
         }
       ]
     },
@@ -232,6 +221,33 @@
   "global": [
     {
       "rank": 1,
+      "title": "亞馬遜計劃從 2027 年開始為 Alexa Agent“大量”行動裝置",
+      "summary": [
+        "Bloomberg Tech：亞馬遜計劃從 2027 年開始為 Alexa Agent“大量”行動裝置",
+        "Ars Technica：亞馬遜將於 2027 年發布行動人工智慧小工具。帕奈表示，客戶「想要它」。",
+        "Yahoo Finance：亞馬遜計劃於 2027 年推出行動式 AI 小工具"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "亞馬遜計劃從 2027 年開始為 Alexa Agent“大量”行動裝置",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027"
+        },
+        {
+          "source": "Ars Technica",
+          "title": "亞馬遜將於 2027 年發布行動人工智慧小工具。帕奈表示，客戶「想要它」。",
+          "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "亞馬遜計劃於 2027 年推出行動式 AI 小工具",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZmhwUXlSMldpdzV4V1MwQmJCNm1PQnNrSUNoVUpiVGZIMHJhLU1IS3U2d1gwUV9KVkZaNTJmaVNRS0hpb2xCMjI0eUE0RlZIblVKQ0pzMkxCOVdsMXRWemZWcjhjc3g1MWl3X0FrZnRIcUdwTkhzcTEtLWd4TlNub2ZPZTdfZHJabFVBLUI5bVFrSjhhejFXXzEyZk4zcXg2ZlJCSnRjaUloNzl6Wk1v?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "隨著英偉達支援的 Nscale 暫停資料中心建設，與 Anthropic 達成的價值 446 億美元的人工智慧交易即將完成",
       "summary": [
         "MarketWatch：隨著英偉達支援的 Nscale 暫停資料中心建設，與 Anthropic 達成的價值 446 億美元的人工智慧交易即將完成",
@@ -258,14 +274,40 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
+      "summary": [
+        "Nikkei Asia：艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
+        "BBC World：加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
+        "Financial Times：FirstFT：加迪·艾森科特贏得信任投票，接替內塔尼亞胡出任以色列總理"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnk2SjlWZkU4Z1h2T3dhbFVQdUJBMk1WR1lydDg4OS1DRFlNTFUzdTR2TTh2ekNIN09GR2hmeVlpdkJZRVpfQWFuQXF6cVFTdHhBNnFFdGkycVg2U3lBVXJJZEtOM3dYcGk3Ql9nWDE3QzdneXVJVmVxdWsydExRVjdyc0RTdGxjRk50aXdMdjJxT0pLVnZOd0ZYVW5uam5I?oc=5"
+        },
+        {
+          "source": "BBC World",
+          "title": "加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Financial Times",
+          "title": "FirstFT：加迪·艾森科特贏得信任投票，接替內塔尼亞胡出任以色列總理",
+          "url": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "川普稱中美將延長貿易休戰期",
       "summary": [
         "Financial Times：川普稱中美將延長貿易休戰期",
-        "法廣RFI：G20特習會晤前夕，特朗普稱美中貿易休戰“將獲延長”",
-        "NHK新聞：川普總統打算延長與中國貿易緊張局勢的“休戰”"
+        "法廣RFI：G20特習會晤前夕，特朗普稱美中貿易休戰“將獲延長”"
       ],
-      "media_count": 3,
+      "media_count": 2,
       "links": [
         {
           "source": "Financial Times",
@@ -276,16 +318,11 @@
           "source": "法廣RFI",
           "title": "G20特習會晤前夕，特朗普稱美中貿易休戰“將獲延長”",
           "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261210-g20%E7%89%B9%E7%BF%92%E6%9C%83%E6%99%A4%E5%89%8D%E5%A4%95%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E7%BE%8E%E4%B8%AD%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0-%E5%B0%87%E7%8D%B2%E5%BB%B6%E9%95%B7"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "川普總統打算延長與中國貿易緊張局勢的“休戰”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261211de89918"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "人工智慧融資緊張、聯準會升息威脅導致股市下跌",
       "summary": [
         "Bloomberg Tech：人工智慧融資緊張、聯準會升息威脅導致股市下跌",
@@ -306,28 +343,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "NVIDIA Reflex 2 在發布近兩年後終於進入決賽，但尚不支援 DLSS 幀生成",
-      "summary": [
-        "Wccftech：NVIDIA Reflex 2 在發布近兩年後終於進入決賽，但尚不支援 DLSS 幀生成",
-        "Tom's Hardware：具有幀扭曲延遲減少技術的 Nvidia Reflex 2 終於在決賽中首次亮相"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Wccftech",
-          "title": "NVIDIA Reflex 2 在發布近兩年後終於進入決賽，但尚不支援 DLSS 幀生成",
-          "url": "https://wccftech.com/nvidia-reflex-2-arrives-the-finals-dlss-frame-generation/"
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "具有幀扭曲延遲減少技術的 Nvidia Reflex 2 終於在決賽中首次亮相",
-          "url": "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "title": "摩根大通將為倫敦總部建造巨型玻璃金字塔",
       "summary": [
         "Financial Times：摩根大通將為倫敦總部建造巨型玻璃金字塔",
@@ -344,27 +360,6 @@
           "source": "WSJ Markets",
           "title": "檢視摩根大通擬議的金字塔形倫敦摩天大樓",
           "url": "https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9?mod=rss_markets_main"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "亞馬遜計劃從 2027 年開始為 Alexa Agent“大量”行動裝置",
-      "summary": [
-        "Bloomberg Tech：亞馬遜計劃從 2027 年開始為 Alexa Agent“大量”行動裝置",
-        "Ars Technica：亞馬遜將於 2027 年發布行動人工智慧小工具。帕奈表示，客戶「想要它」。"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "亞馬遜計劃從 2027 年開始為 Alexa Agent“大量”行動裝置",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027"
-        },
-        {
-          "source": "Ars Technica",
-          "title": "亞馬遜將於 2027 年發布行動人工智慧小工具。帕奈表示，客戶「想要它」。",
-          "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
         }
       ]
     },
