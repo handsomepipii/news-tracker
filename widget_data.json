@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 15:27",
+  "updated_at": "2026-12-11 15:56",
   "taiwan": [
     {
       "rank": 1,
@@ -200,27 +200,6 @@
     },
     {
       "rank": 9,
-      "title": "IMF：伊朗經濟受戰爭重創　海運石油出口歸零",
-      "summary": [
-        "自由時報：IMF：伊朗經濟受戰爭重創　海運石油出口歸零",
-        "經濟日報：IMF：伊朗經濟受戰爭重創　海運石油出口歸零"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "IMF：伊朗經濟受戰爭重創　海運石油出口歸零",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5669548"
-        },
-        {
-          "source": "經濟日報",
-          "title": "IMF：伊朗經濟受戰爭重創　海運石油出口歸零",
-          "url": "https://money.udn.com/money/story/5599/9933415"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "黃仁勳再赴美國會　擬就出軌坦承判斷失當、提計畫防堵中國獲晶片",
       "summary": [
         "自由時報：黃仁勳再赴美國會　擬就出軌坦承判斷失當、提計畫防堵中國獲晶片",
@@ -237,6 +216,27 @@
           "source": "經濟日報",
           "title": "黃仁勳再赴美國會　擬就出軌坦承判斷失當、提計畫防堵中國獲晶片",
           "url": "https://money.udn.com/money/story/5599/9933421"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "以色列國會透過艾森科特內閣",
+      "summary": [
+        "自由時報：以色列國會透過艾森科特內閣",
+        "經濟日報：以色列國會透過艾森科特內閣"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "以色列國會透過艾森科特內閣",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5669550"
+        },
+        {
+          "source": "經濟日報",
+          "title": "以色列國會透過艾森科特內閣",
+          "url": "https://money.udn.com/money/story/5599/9933433"
         }
       ]
     }
@@ -313,48 +313,6 @@
     },
     {
       "rank": 4,
-      "title": "川普總統打算延長與中國貿易緊張局勢的“休戰”",
-      "summary": [
-        "NHK新聞：川普總統打算延長與中國貿易緊張局勢的“休戰”",
-        "Nikkei Asia：川普稱美國將在習近平會晤前延長對華貿易休戰"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "川普總統打算延長與中國貿易緊張局勢的“休戰”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261211de89918"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "川普稱美國將在習近平會晤前延長對華貿易休戰",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWkIwRmFiRy1Mdjc3M1gzWGM4UW1pN1daMDJ4blMtZk9STHh5dGpwYVlOSTItRm5PU2ItbTRlZDdXRy10eDc2cGZua044U25FUGQ2V1otS2NsemQteUI5Zmk2Wm9DWkVyRW5MSnVrUGNWMDFQVU4yeld2YzFval9PeldwMW9JRUpjTGkyYlNkTFJkcWJ5THUtTEE2akxaMkV1Y2ZkTExxWHU1Q2tacjBZVjhkRTBJQWI5OFNOa0lnaUl4MkVSRjZvUnpXQVhiblZnRnZocg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "亞馬遜將於 2027 年發布行動人工智慧小工具。帕奈表示，客戶「想要它」。",
-      "summary": [
-        "Ars Technica：亞馬遜將於 2027 年發布行動人工智慧小工具。帕奈表示，客戶「想要它」。",
-        "Yahoo Finance：亞馬遜計劃於 2027 年推出行動式 AI 小工具"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Ars Technica",
-          "title": "亞馬遜將於 2027 年發布行動人工智慧小工具。帕奈表示，客戶「想要它」。",
-          "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "亞馬遜計劃於 2027 年推出行動式 AI 小工具",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZmhwUXlSMldpdzV4V1MwQmJCNm1PQnNrSUNoVUpiVGZIMHJhLU1IS3U2d1gwUV9KVkZaNTJmaVNRS0hpb2xCMjI0eUE0RlZIblVKQ0pzMkxCOVdsMXRWemZWcjhjc3g1MWl3X0FrZnRIcUdwTkhzcTEtLWd4TlNub2ZPZTdfZHJabFVBLUI5bVFrSjhhejFXXzEyZk4zcXg2ZlJCSnRjaUloNzl6Wk1v?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "處於人工智慧崩盤中心的股票正在崩盤。選擇權交易者正在猛撲",
       "summary": [
         "CNBC：處於人工智慧崩盤中心的股票正在崩盤。選擇權交易者正在猛撲",
@@ -375,7 +333,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "衛星公司 Planet Labs 下調銷售前景後股價暴跌",
       "summary": [
         "Bloomberg Tech：衛星公司 Planet Labs 下調銷售前景後股價暴跌",
@@ -396,7 +354,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
       "summary": [
         "Nikkei Asia：艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
@@ -417,7 +375,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "聯準會升息是否太過分了？人工智慧債務的裂痕和風險較高的信貸說明瞭這一點。",
       "summary": [
         "MarketWatch：聯準會升息是否太過分了？人工智慧債務的裂痕和風險較高的信貸說明瞭這一點。",
@@ -438,7 +396,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "頑固的美國通膨助長加息押注，金價持續下跌",
       "summary": [
         "Bloomberg Markets：頑固的美國通膨助長加息押注，金價持續下跌",
@@ -455,6 +413,48 @@
           "source": "Investing.com",
           "title": "由於美國通膨加劇，聯準會升息押注金價擴大跌幅",
           "url": "https://www.investing.com/news/stock-market-news/gold-prices-extend-losses-as-sticky-us-inflation-strengthens-fed-hike-bets-5080807"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "中國宣佈明年經濟政策“擴大內需密切關注人工智慧對就業的影響”",
+      "summary": [
+        "NHK新聞：中國宣佈明年經濟政策“擴大內需密切關注人工智慧對就業的影響”",
+        "Bloomberg Tech：中國在2027年政策議程中提升就業和人工智慧風險"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "中國宣佈明年經濟政策“擴大內需密切關注人工智慧對就業的影響”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261211de89913"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "中國在2027年政策議程中提升就業和人工智慧風險",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/china-elevates-jobs-and-ai-risks-in-2027-policy-agenda-video"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "金融科技公司 Plaid 計劃明年期待已久的 IPO",
+      "summary": [
+        "WSJ Markets：金融科技公司 Plaid 計劃明年期待已久的 IPO",
+        "Investing.com：根據《華爾街日報》報道，Fintech Plaid 計劃於 2027 年初進行 IPO，估值為 150 億美元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "金融科技公司 Plaid 計劃明年期待已久的 IPO",
+          "url": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main"
+        },
+        {
+          "source": "Investing.com",
+          "title": "根據《華爾街日報》報道，Fintech Plaid 計劃於 2027 年初進行 IPO，估值為 150 億美元",
+          "url": "https://www.investing.com/news/stock-market-news/fintech-plaid-eyes-ipo-in-early-2027-at-15-bln-valuation-wsj-reports-5080944"
         }
       ]
     }
