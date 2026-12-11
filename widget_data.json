@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 10:26",
+  "updated_at": "2026-12-11 10:56",
   "taiwan": [
     {
       "rank": 1,
@@ -132,27 +132,6 @@
     },
     {
       "rank": 6,
-      "title": "時代雜誌2026風雲人物　Anthropic執行長阿莫戴獲選",
-      "summary": [
-        "經濟日報：時代雜誌2026風雲人物　Anthropic執行長阿莫戴獲選",
-        "科技新報：時代雜誌 2026 風雲人物，Anthropic 執行長阿莫迪獲選"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "時代雜誌2026風雲人物　Anthropic執行長阿莫戴獲選",
-          "url": "https://money.udn.com/money/story/5599/9933126"
-        },
-        {
-          "source": "科技新報",
-          "title": "時代雜誌 2026 風雲人物，Anthropic 執行長阿莫迪獲選",
-          "url": "https://technews.tw/2026/12/11/times-new-cover-dario-amodei/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "新加坡樟宜機場遭駭　170萬旅客護照資料外洩",
       "summary": [
         "經濟日報：新加坡樟宜機場遭駭　170萬旅客護照資料外洩",
@@ -169,6 +148,27 @@
           "source": "自由時報",
           "title": "新加坡樟宜機場遭駭！170萬旅客護照資料外洩",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5669510"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "AI投資疑慮、升息雙重夾擊！道瓊盤中狂瀉逾千點 臺指期夜盤急殺",
+      "summary": [
+        "自由時報：AI投資疑慮、升息雙重夾擊！道瓊盤中狂瀉逾千點 臺指期夜盤急殺",
+        "TVBS新聞：AI信心危機擴大! 臺股開盤重挫1700點｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "AI投資疑慮、升息雙重夾擊！道瓊盤中狂瀉逾千點 臺指期夜盤急殺",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5669520"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "AI信心危機擴大! 臺股開盤重挫1700點｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fVlNCcHZGcE9WTmdfRVVSSkFMdlVtdFFxQXllSGl6eTFuamxnWGpKU1kwc3ZiOWtmTmZCWGhjU3dwUnRJU3JoLVhvQzBqN0ltZ0hKYUhB?oc=5"
         }
       ]
     },
@@ -195,6 +195,27 @@
     },
     {
       "rank": 9,
+      "title": "《時代》2026年度風雲人物出爐！Anthropic執行長阿莫戴獨登封面",
+      "summary": [
+        "ETtoday：《時代》2026年度風雲人物出爐！Anthropic執行長阿莫戴獨登封面",
+        "科技新報：時代雜誌 2026 風雲人物，Anthropic 執行長阿莫迪獲選"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "《時代》2026年度風雲人物出爐！Anthropic執行長阿莫戴獨登封面",
+          "url": "https://www.ettoday.net/news/20261210/3286870.htm"
+        },
+        {
+          "source": "科技新報",
+          "title": "時代雜誌 2026 風雲人物，Anthropic 執行長阿莫迪獲選",
+          "url": "https://technews.tw/2026/12/11/times-new-cover-dario-amodei/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "美通膨資料強化聯準會再度升息預期　歐股收黑",
       "summary": [
         "自由時報：美通膨資料強化聯準會再度升息預期　歐股收黑",
@@ -213,53 +234,11 @@
           "url": "https://money.udn.com/money/story/5599/9933380"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "澤倫斯基示警：俄擬在飛地加里寧格勒部署逾4萬兵力",
-      "summary": [
-        "自由時報：澤倫斯基示警：俄擬在飛地加里寧格勒部署逾4萬兵力",
-        "經濟日報：澤倫斯基示警：俄擬在飛地加里寧格勒部署逾4萬兵力"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "澤倫斯基示警：俄擬在飛地加里寧格勒部署逾4萬兵力",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5669539"
-        },
-        {
-          "source": "經濟日報",
-          "title": "澤倫斯基示警：俄擬在飛地加里寧格勒部署逾4萬兵力",
-          "url": "https://money.udn.com/money/story/5599/9933379"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "川普稱中美將延長貿易休戰期",
-      "summary": [
-        "Financial Times：川普稱中美將延長貿易休戰期",
-        "法廣RFI：G20特習會晤前夕，特朗普稱美中貿易休戰“將獲延長”"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "川普稱中美將延長貿易休戰期",
-          "url": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "G20特習會晤前夕，特朗普稱美中貿易休戰“將獲延長”",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261210-g20%E7%89%B9%E7%BF%92%E6%9C%83%E6%99%A4%E5%89%8D%E5%A4%95%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E7%BE%8E%E4%B8%AD%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0-%E5%B0%87%E7%8D%B2%E5%BB%B6%E9%95%B7"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "人工智慧融資緊張、聯準會升息威脅導致股市下跌",
       "summary": [
         "Bloomberg Tech：人工智慧融資緊張、聯準會升息威脅導致股市下跌",
@@ -280,28 +259,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Anthropic 執行長 Dario Amodei 被《時代》雜誌評選為“年度人物”",
-      "summary": [
-        "Investing.com：Anthropic 執行長 Dario Amodei 被《時代》雜誌評選為“年度人物”",
-        "NHK新聞：Anthropic 執行長 Amodei 出現在《時代》雜誌「今年人物」中"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "Anthropic 執行長 Dario Amodei 被《時代》雜誌評選為“年度人物”",
-          "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-dario-amodei-named-times-person-of-the-year-5079669"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "Anthropic 執行長 Amodei 出現在《時代》雜誌「今年人物」中",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261211de89930"
-        }
-      ]
-    },
-    {
-      "rank": 4,
+      "rank": 2,
       "title": "加拿大計劃成立新的海外間諜機構",
       "summary": [
         "Financial Times：加拿大計劃成立新的海外間諜機構",
@@ -322,7 +280,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "由於美國銀行因 2028 年人工智慧支出擔憂而下調價格目標，博通股價下跌",
       "summary": [
         "Yahoo Finance：由於美國銀行因 2028 年人工智慧支出擔憂而下調價格目標，博通股價下跌",
@@ -343,7 +301,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "Nscale 暫停人類資料中心 再次引發對人工智慧交易的擔憂",
       "summary": [
         "Bloomberg Markets：Nscale 暫停人類資料中心 再次引發對人工智慧交易的擔憂",
@@ -364,7 +322,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "川普總統打算延長與中國貿易緊張局勢的“休戰”",
       "summary": [
         "NHK新聞：川普總統打算延長與中國貿易緊張局勢的“休戰”",
@@ -385,7 +343,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "亞馬遜將於 2027 年發布行動人工智慧小工具。帕奈表示，客戶「想要它」。",
       "summary": [
         "Ars Technica：亞馬遜將於 2027 年發布行動人工智慧小工具。帕奈表示，客戶「想要它」。",
@@ -406,7 +364,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "衛星公司 Planet Labs 下調銷售前景後股價暴跌",
       "summary": [
         "Bloomberg Tech：衛星公司 Planet Labs 下調銷售前景後股價暴跌",
@@ -427,7 +385,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
       "summary": [
         "Nikkei Asia：艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
@@ -444,6 +402,48 @@
           "source": "Financial Times",
           "title": "FirstFT：加迪·艾森科特贏得信任投票，接替內塔尼亞胡出任以色列總理",
           "url": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
+      "summary": [
+        "BBC World：加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
+        "Washington Post：由於立法者支援加迪·艾森科特，內塔尼亞胡被罷免以色列總理職務"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Washington Post",
+          "title": "由於立法者支援加迪·艾森科特，內塔尼亞胡被罷免以色列總理職務",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPalc0NGR1VmI4Z2x0a2xEYVRyZ2RMUjZwNXQ5ZDNUXzI2dl8yQVpkWGNzS19lSk1xenZpRnRQUGQ1b2JMamxPcENxcDQ5RExya05RZEF5WGw3VmdSSk5HcU4wRzRkZUZCT1lZMXBXcEZKQjdLZXo0Z0h5MGZuRjZHRzgzODJPWV9PREdONTZOT1BwTkRvWkxIeXpRcE1WallHNXNIcXo0X3FBbk4zTDJv?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
+      "summary": [
+        "Bloomberg Markets：亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
+        "Nikkei Asia：亞洲股市、貨幣因聯準會強硬態度和人工智慧擔憂而下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "亞洲股市、貨幣因聯準會強硬態度和人工智慧擔憂而下跌",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGZGM0dZdzZLT2hJZjF5NUF2d1E5NVZxMDRRMEpsOEV1Z0JnLU1fV2FhSWd0SDE5VUdPc0hiTU5aWjhLLWI4NWdJaUhyODBBRDh6WURkZ1VIX05UdUdyY0dpMWJqWlpSNzRnSnlZbUFQRFd2TkJwTlBsMVdoQnBYM3pzajZPbjZLaXhoTERJeE1ZeXVrbVJJSEV3QlJtYXVvYWN5Ug?oc=5"
         }
       ]
     }
