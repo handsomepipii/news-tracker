@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 05:57",
+  "updated_at": "2026-12-12 06:26",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人",
+      "summary": [
+        "自由時報：川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人",
+        "經濟日報：川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人",
+        "ETtoday：川普稱普丁同意新年假期停火！　俄烏最大規模換俘3404人"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5670514"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人",
+          "url": "https://money.udn.com/money/story/5599/9935502"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川普稱普丁同意新年假期停火！　俄烏最大規模換俘3404人",
+          "url": "https://www.ettoday.net/news/20261212/3287433.htm"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "快訊／全球心碎！日本萌猴Punch中午離世 搶救無效「玩偶陪最後一程」",
       "summary": [
         "TVBS新聞：快訊／全球心碎！日本萌猴Punch中午離世 搶救無效「玩偶陪最後一程」",
@@ -46,27 +73,6 @@
           "source": "轉角國際",
           "title": "日本小猴子 Punch 過世：抱著猩猩玩偶、勇敢堅強的成長物語",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KS0tSXzdHaFdZdEh5c1JwdGV2TG1xTjZSYmVVckM2TERZaWFwejA1WkNjRTQxSUhCZDRPa3RpdlNNdlVxRDlhdjhDdVpMZU00NXhmRlpVcVFVTEo0aUJ1dWdtVElZZ3FEV2tj0gFrQVVfeXFMT0pLS1JfN0doV1l0SHlzUnB0ZXZMbXFONlJiZVVyQzZMRFlpYXB6MDVaQ2NFNDFJSEJkNE9rdGl2U012VXFEOWF2OEN1WkxlTTQ1eGZGWlVxUVVMSjRpQnV1Z21USVlncURXa2M?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "美國海軍成立第9艦隊　統籌搭載核武潛艦部隊",
-      "summary": [
-        "經濟日報：美國海軍成立第9艦隊　統籌搭載核武潛艦部隊",
-        "自由時報：美國海軍成立「第9艦隊」 統籌搭載核武潛艦部隊"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美國海軍成立第9艦隊　統籌搭載核武潛艦部隊",
-          "url": "https://money.udn.com/money/story/5599/9934967"
-        },
-        {
-          "source": "自由時報",
-          "title": "美國海軍成立「第9艦隊」 統籌搭載核武潛艦部隊",
-          "url": "https://news.ltn.com.tw/news/def/breakingnews/5670286"
         }
       ]
     },
@@ -156,6 +162,27 @@
     },
     {
       "rank": 8,
+      "title": "美光桃園新廠傳停工！臺南74億設安南廠 新案站穩3字頭",
+      "summary": [
+        "自由時報：美光桃園新廠傳停工！臺南74億設安南廠 新案站穩3字頭",
+        "ETtoday：快訊／楊繡惠才報兄嫂平安！九天玄女虐死信徒...5人交保逆轉全收押"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美光桃園新廠傳停工！臺南74億設安南廠 新案站穩3字頭",
+          "url": "https://estate.ltn.com.tw/article/29643"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／楊繡惠才報兄嫂平安！九天玄女虐死信徒...5人交保逆轉全收押",
+          "url": "https://www.ettoday.net/news/20261211/3287357.htm"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "房市面臨三扭曲金融怪象 房仲全聯會籲換屋期限延至3年",
       "summary": [
         "中時新聞：房市面臨三扭曲金融怪象 房仲全聯會籲換屋期限延至3年",
@@ -176,7 +203,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "快訊／逆轉地主第2種子！林昀儒、鄭怡靜3比1闖進年終賽決賽",
       "summary": [
         "ETtoday：快訊／逆轉地主第2種子！林昀儒、鄭怡靜3比1闖進年終賽決賽",
@@ -195,59 +222,11 @@
           "url": "https://sports.ltn.com.tw/news/breakingnews/5670488"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "藍海饌老闆驚傳失聯！全體員工發公告停業　官網也停用了",
-      "summary": [
-        "ETtoday：藍海饌老闆驚傳失聯！全體員工發公告停業　官網也停用了",
-        "自由時報：藍海饌驚傳停止營運！老闆跑了、官網停用 員工發公告自救"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "藍海饌老闆驚傳失聯！全體員工發公告停業　官網也停用了",
-          "url": "https://www.ettoday.net/news/20261211/3287375.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "藍海饌驚傳停止營運！老闆跑了、官網停用 員工發公告自救",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5670449"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "日產汽車將投資 14 億美元在美國工廠生產新型混合動力 SUV 和卡車",
-      "summary": [
-        "CNBC：日產汽車將投資 14 億美元在美國工廠生產新型混合動力 SUV 和卡車",
-        "Investing.com：日產汽車將投資 14 億美元在美國建造三座工廠",
-        "Bloomberg Markets：日產汽車將投資 14 億美元建設美國工廠"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "日產汽車將投資 14 億美元在美國工廠生產新型混合動力 SUV 和卡車",
-          "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
-        },
-        {
-          "source": "Investing.com",
-          "title": "日產汽車將投資 14 億美元在美國建造三座工廠",
-          "url": "https://www.investing.com/news/stock-market-news/nissan-to-invest-14-billion-in-three-us-plants-5081450"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "日產汽車將投資 14 億美元建設美國工廠",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "觀看：艾森科特是以色列新總理，那麼內塔尼亞胡現在怎麼辦？",
       "summary": [
         "BBC World：觀看：艾森科特是以色列新總理，那麼內塔尼亞胡現在怎麼辦？",
@@ -274,7 +253,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "由於人工智慧，高盛可能會減少聘用初級銀行家",
       "summary": [
         "Bloomberg Tech：由於人工智慧，高盛可能會減少聘用初級銀行家",
@@ -301,7 +280,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
       "summary": [
         "The Verge：據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
@@ -328,7 +307,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "日本菸草將與萬寶路所有者競購帝國品牌",
       "summary": [
         "Nikkei Asia：日本菸草將與萬寶路所有者競購帝國品牌",
@@ -349,7 +328,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
       "summary": [
         "CNBC：在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
@@ -370,7 +349,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "盈餘前景加劇技術潰敗，布蘭特原油跌破 85 美元",
       "summary": [
         "Bloomberg Markets：盈餘前景加劇技術潰敗，布蘭特原油跌破 85 美元",
@@ -391,7 +370,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "汽車炸彈襲擊基輔市中心，明顯有針對性的襲擊造成四人死亡",
       "summary": [
         "BBC World：汽車炸彈襲擊基輔市中心，明顯有針對性的襲擊造成四人死亡",
@@ -412,7 +391,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "中東緊張局勢緩解，油價下滑，航空股上漲",
       "summary": [
         "Investing.com：中東緊張局勢緩解，油價下滑，航空股上漲",
@@ -433,7 +412,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "由於油價暴跌和央行緊縮擔憂，多倫多證券交易所期貨小幅下跌",
       "summary": [
         "Investing.com：由於油價暴跌和央行緊縮擔憂，多倫多證券交易所期貨小幅下跌",
@@ -450,6 +429,27 @@
           "source": "Bloomberg Markets",
           "title": "全球股市下跌，油價因成長擔憂而下跌",
           "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-brief-12-11-2026-video"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普稱普丁同意在烏克蘭戰爭中“假期停火”",
+      "summary": [
+        "CNBC：川普稱普丁同意在烏克蘭戰爭中“假期停火”",
+        "Financial Times：川普稱普丁同意烏克蘭假期停火"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "川普稱普丁同意在烏克蘭戰爭中“假期停火”",
+          "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
+        },
+        {
+          "source": "Financial Times",
+          "title": "川普稱普丁同意烏克蘭假期停火",
+          "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
         }
       ]
     }
