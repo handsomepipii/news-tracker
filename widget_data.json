@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 02:56",
+  "updated_at": "2026-12-12 03:27",
   "taiwan": [
     {
       "rank": 1,
@@ -328,6 +328,27 @@
     },
     {
       "rank": 5,
+      "title": "在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
+      "summary": [
+        "CNBC：在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
+        "Investing.com：OpenAIGPT-6.3 Astra，尋求與Anthropic保持同步"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "OpenAIGPT-6.3 Astra，尋求與Anthropic保持同步",
+          "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "美國派和文森特創作歌手唐麥克萊恩去世，享年 81 歲",
       "summary": [
         "The Guardian：美國派和文森特創作歌手唐麥克萊恩去世，享年 81 歲",
@@ -348,7 +369,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "日本在與莫斯科的緊張局勢加劇之際在俄羅斯附近部署遠端飛彈",
       "summary": [
         "The Guardian：日本在與莫斯科的緊張局勢加劇之際在俄羅斯附近部署遠端飛彈",
@@ -369,7 +390,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "奇怪的事：國家資本主義的徵用時代（播客）",
       "summary": [
         "Bloomberg Markets：奇怪的事：國家資本主義的徵用時代（播客）",
@@ -390,7 +411,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "股市下滑反映人工智慧成長恐慌：市場分析",
       "summary": [
         "Bloomberg Tech：股市下滑反映人工智慧成長恐慌：市場分析",
@@ -411,7 +432,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "日產汽車將投資 14 億美元在美國工廠生產新型混合動力 SUV 和卡車",
       "summary": [
         "CNBC：日產汽車將投資 14 億美元在美國工廠生產新型混合動力 SUV 和卡車",
@@ -428,27 +449,6 @@
           "source": "Investing.com",
           "title": "日產汽車將投資 14 億美元在美國建造三座工廠",
           "url": "https://www.investing.com/news/stock-market-news/nissan-to-invest-14-billion-in-three-us-plants-5081450"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "盈餘前景加劇技術潰敗，布蘭特原油跌破 85 美元",
-      "summary": [
-        "Bloomberg Markets：盈餘前景加劇技術潰敗，布蘭特原油跌破 85 美元",
-        "Bloomberg Tech：布蘭特原油價格跌破 85 美元，人工智慧的不安情緒持續存在"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "盈餘前景加劇技術潰敗，布蘭特原油跌破 85 美元",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/brent-oil-dives-below-85-as-surplus-outlook-compounds-tech-rout"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "布蘭特原油價格跌破 85 美元，人工智慧的不安情緒持續存在",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-open-interest-12-11-2026-video"
         }
       ]
     }
