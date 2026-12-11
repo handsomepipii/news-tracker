@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 16:26",
+  "updated_at": "2026-12-11 16:56",
   "taiwan": [
     {
       "rank": 1,
@@ -200,27 +200,6 @@
     },
     {
       "rank": 9,
-      "title": "以色列國會透過艾森科特內閣",
-      "summary": [
-        "自由時報：以色列國會透過艾森科特內閣",
-        "經濟日報：以色列國會透過艾森科特內閣"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "以色列國會透過艾森科特內閣",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5669550"
-        },
-        {
-          "source": "經濟日報",
-          "title": "以色列國會透過艾森科特內閣",
-          "url": "https://money.udn.com/money/story/5599/9933433"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "AI疑慮與升息預期夾擊　美股收盤盡墨道瓊跌逾1500點",
       "summary": [
         "自由時報：AI疑慮與升息預期夾擊　美股收盤盡墨道瓊跌逾1500點",
@@ -239,19 +218,45 @@
           "url": "https://money.udn.com/money/story/123398/9933451"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "Meta個人AI代理Muse在臺上線 跨平臺自動協助生活庶務 網購訂房排行程傳訊即辦",
+      "summary": [
+        "自由時報：Meta個人AI代理Muse在臺上線 跨平臺自動協助生活庶務 網購訂房排行程傳訊即辦",
+        "工商時報：Meta個人AI代理Muse登臺串接在地服務體驗陸續上線- 產業"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "Meta個人AI代理Muse在臺上線 跨平臺自動協助生活庶務 網購訂房排行程傳訊即辦",
+          "url": "https://3c.ltn.com.tw/news/68611"
+        },
+        {
+          "source": "工商時報",
+          "title": "Meta個人AI代理Muse登臺串接在地服務體驗陸續上線- 產業",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JYXFmdnUxcXctMEl2eldYNlA1RjJKVEptcFZ1V2FkV3lKWjg4eDdvc3RFN0swYzBTLU1wWUQxYVdoT1Z2R0NlN2Nud19NY3VXSTZQTnhpYm8tYUh3ZHVF?oc=5"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
+      "title": "人工智慧資料中心融資擔憂引發廣泛市場拋售，英偉達股價下滑結束鐘聲",
       "summary": [
+        "Bloomberg Tech：人工智慧資料中心融資擔憂引發廣泛市場拋售，英偉達股價下滑結束鐘聲",
         "Bloomberg Markets：亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
-        "Nikkei Asia：亞洲股市、貨幣因聯準會強硬態度和人工智慧擔憂而下跌",
-        "Investing.com：由於新的人工智慧擔憂加深技術拋售，亞洲晶片股暴跌"
+        "Nikkei Asia：亞洲股市、貨幣因聯準會強硬態度和人工智慧擔憂而下跌"
       ],
       "media_count": 3,
       "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "人工智慧資料中心融資擔憂引發廣泛市場拋售，英偉達股價下滑結束鐘聲",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-slides-on-ai-funding-fears-closing-bell-video"
+        },
         {
           "source": "Bloomberg Markets",
           "title": "亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
@@ -261,11 +266,6 @@
           "source": "Nikkei Asia",
           "title": "亞洲股市、貨幣因聯準會強硬態度和人工智慧擔憂而下跌",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGZGM0dZdzZLT2hJZjF5NUF2d1E5NVZxMDRRMEpsOEV1Z0JnLU1fV2FhSWd0SDE5VUdPc0hiTU5aWjhLLWI4NWdJaUhyODBBRDh6WURkZ1VIX05UdUdyY0dpMWJqWlpSNzRnSnlZbUFQRFd2TkJwTlBsMVdoQnBYM3pzajZPbjZLaXhoTERJeE1ZeXVrbVJJSEV3QlJtYXVvYWN5Ug?oc=5"
-        },
-        {
-          "source": "Investing.com",
-          "title": "由於新的人工智慧擔憂加深技術拋售，亞洲晶片股暴跌",
-          "url": "https://www.investing.com/news/stock-market-news/asian-chip-stocks-tumble-as-fresh-ai-fears-deepen-technology-selloff-5081052"
         }
       ]
     },
@@ -298,27 +298,6 @@
     },
     {
       "rank": 3,
-      "title": "處於人工智慧崩盤中心的股票正在崩盤。選擇權交易者正在猛撲",
-      "summary": [
-        "CNBC：處於人工智慧崩盤中心的股票正在崩盤。選擇權交易者正在猛撲",
-        "Bloomberg Tech：人工智慧資料中心融資擔憂引發廣泛市場拋售，英偉達股價下滑結束鐘聲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "處於人工智慧崩盤中心的股票正在崩盤。選擇權交易者正在猛撲",
-          "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "人工智慧資料中心融資擔憂引發廣泛市場拋售，英偉達股價下滑結束鐘聲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-slides-on-ai-funding-fears-closing-bell-video"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "衛星公司 Planet Labs 下調銷售前景後股價暴跌",
       "summary": [
         "Bloomberg Tech：衛星公司 Planet Labs 下調銷售前景後股價暴跌",
@@ -339,7 +318,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
       "summary": [
         "Nikkei Asia：艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
@@ -360,7 +339,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "聯準會升息是否太過分了？人工智慧債務的裂痕和風險較高的信貸說明瞭這一點。",
       "summary": [
         "MarketWatch：聯準會升息是否太過分了？人工智慧債務的裂痕和風險較高的信貸說明瞭這一點。",
@@ -381,7 +360,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "頑固的美國通膨助長加息押注，金價持續下跌",
       "summary": [
         "Bloomberg Markets：頑固的美國通膨助長加息押注，金價持續下跌",
@@ -402,7 +381,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "中國宣佈明年經濟政策“擴大內需密切關注人工智慧對就業的影響”",
       "summary": [
         "NHK新聞：中國宣佈明年經濟政策“擴大內需密切關注人工智慧對就業的影響”",
@@ -423,7 +402,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "金融科技公司 Plaid 計劃明年期待已久的 IPO",
       "summary": [
         "WSJ Markets：金融科技公司 Plaid 計劃明年期待已久的 IPO",
@@ -444,7 +423,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "隨著人工智慧的出現，美國股指期貨下跌，利率緊張情緒持續存在",
       "summary": [
         "Investing.com：隨著人工智慧的出現，美國股指期貨下跌，利率緊張情緒持續存在",
@@ -461,6 +440,27 @@
           "source": "Bloomberg Markets",
           "title": "新興市場股票、貨幣因人工智慧擔憂和美國利率上升而下跌",
           "url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "英偉達的股價完全回吐了黃漲的漲幅",
+      "summary": [
+        "TechCrunch：英偉達的股價完全回吐了黃漲的漲幅",
+        "Yahoo Finance：英偉達的股價完全回吐了黃漲的漲幅"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "英偉達的股價完全回吐了黃漲的漲幅",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "英偉達的股價完全回吐了黃漲的漲幅",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2lRN2JKX3N0a25OdlB2LXpSUWFtY2RNWlZqczZ3a3hHbXJuLWZ0ZkZHRDJvRWZXS3RPTWp0UTcwR2VWR3R6V0tpbllKUHRmTTJYTWcxVVktNmJxTjZDWDJhR3Y0V1k0a3gta2VZMkFUandvSzl4QXFxREhDVEZCMWFYWklsRDdHdVFmZS1hTThvYkE0LUxLR2tR?oc=5"
         }
       ]
     }
