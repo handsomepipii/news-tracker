@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-11 19:56",
+  "updated_at": "2026-12-11 20:27",
   "taiwan": [
     {
       "rank": 1,
+      "title": "快訊／富邦悍將官宣！曾峻嶽加盟大都會　中職入札旅美第一人",
+      "summary": [
+        "ETtoday：快訊／富邦悍將官宣！曾峻嶽加盟大都會　中職入札旅美第一人",
+        "工商時報：供不應求載板三雄2027續旺- 日報",
+        "自由時報：臺61線施工 連假「新竹-臺南」改走國3後龍交流道"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／富邦悍將官宣！曾峻嶽加盟大都會　中職入札旅美第一人",
+          "url": "https://sports.ettoday.net/news/3286952"
+        },
+        {
+          "source": "工商時報",
+          "title": "供不應求載板三雄2027續旺- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxY0IwNlc3U1hLTng3c0lXQkdXUUxLOWNEM0ZMejl6VHRDS08zWTdyOUVTTWIyT2ZHRmxBY29WeGxTTnotTnNsaE1xVGtsMVJmdXowZjZJMlpCV3NHY0hB?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "臺61線施工 連假「新竹-臺南」改走國3後龍交流道",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5670012"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "點名黃仁勳！Anthropic執行長示警：科技巨頭不懂AI本質",
       "summary": [
         "自由時報：點名黃仁勳！Anthropic執行長示警：科技巨頭不懂AI本質",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "花蓮驗票未能翻盤張峻將提選舉無效之訴 遊淑貞陣營：尊重但也應服從民主機制",
       "summary": [
         "自由時報：花蓮驗票未能翻盤張峻將提選舉無效之訴 遊淑貞陣營：尊重但也應服從民主機制",
@@ -56,49 +83,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "納坦雅胡下臺！以色列前參謀總長艾森科特接任總理",
-      "summary": [
-        "自由時報：納坦雅胡下臺！以色列前參謀總長艾森科特接任總理",
-        "經濟日報：以色列變天！艾森科特出任總理 內唐亞胡誓言天天鬥爭推翻新政府"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "納坦雅胡下臺！以色列前參謀總長艾森科特接任總理",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5669579"
-        },
-        {
-          "source": "經濟日報",
-          "title": "以色列變天！艾森科特出任總理 內唐亞胡誓言天天鬥爭推翻新政府",
-          "url": "https://money.udn.com/money/story/5599/9933551"
-        }
-      ]
-    },
-    {
       "rank": 4,
-      "title": "ASIC猛聯發科、世芯財報靚- 日報",
-      "summary": [
-        "工商時報：ASIC猛聯發科、世芯財報靚- 日報",
-        "自由時報：全美臺灣同鄉會返臺參訪團 林佳龍：攜手深化臺美關係"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "ASIC猛聯發科、世芯財報靚- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tQlhPWEtOUlZydEhNSlVlUl92V001VG1kMnZCcTRsS0FJc1VTWXpJQWhuNTlFVlh3eFl1Y3c3TktpSmZHa09WdnhTeTdDRFNpUXowdXBPcXhSUXMwTWRJ?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "全美臺灣同鄉會返臺參訪團 林佳龍：攜手深化臺美關係",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670190"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "芯測現增300萬股案，擬向金管會申請調整發行價為每股35元、發行股數為340萬股",
       "summary": [
         "公開資訊觀測站重訊：芯測現增300萬股案，擬向金管會申請調整發行價為每股35元、發行股數為340萬股",
@@ -119,7 +104,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "泰國國會不信任投票　總理阿努廷順利挺過",
       "summary": [
         "經濟日報：泰國國會不信任投票　總理阿努廷順利挺過",
@@ -140,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "日本爆紅小獼猴Panchi身亡  遺體旁放「紅猩猩玩偶」伴牠長眠",
       "summary": [
         "自由時報：日本爆紅小獼猴Panchi身亡  遺體旁放「紅猩猩玩偶」伴牠長眠",
@@ -161,49 +146,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "《馴龍高手2》預告來了！凱特布蘭琪回歸真人演出 製片曝會有全新驚喜",
-      "summary": [
-        "自由時報：《馴龍高手2》預告來了！凱特布蘭琪回歸真人演出 製片曝會有全新驚喜",
-        "TVBS新聞：奧斯卡影后回歸！凱特布蘭琪現身《馴龍高手2》扮小嗝嗝失散生母 預告首曝光"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "《馴龍高手2》預告來了！凱特布蘭琪回歸真人演出 製片曝會有全新驚喜",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5669537"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "奧斯卡影后回歸！凱特布蘭琪現身《馴龍高手2》扮小嗝嗝失散生母 預告首曝光",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94c0pXejdIWDNEOUVCVFpwVlotV3l5Mk12eTVhMGhrUWhtbFhkSjhKdnRwTUN6UnpNWUtFTVZvWUJUNmxGdFJhc1N4OXY3a3FmOHI5eTB2RjV1V0JvQ0RWcFVQdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "終結非核家園後不能只算核電佔比：借鏡美歐改革，AI時代國力決戰在電網",
-      "summary": [
-        "關鍵評論網：終結非核家園後不能只算核電佔比：借鏡美歐改革，AI時代國力決戰在電網",
-        "科技新報：非核家園修法後下一步？核能學會聚焦核電重啟與民間核電發展"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "關鍵評論網",
-          "title": "終結非核家園後不能只算核電佔比：借鏡美歐改革，AI時代國力決戰在電網",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkVndVRFpYaU53VEQ5ajNQSjJYcjFvRDlqaS1LSEFGeUNNT1ZXTmhPczI4andlUWwxZlBFV2FkM1p4Yl9CSVl4dDZuZUkxRGdlSVFqTA?oc=5"
-        },
-        {
-          "source": "科技新報",
-          "title": "非核家園修法後下一步？核能學會聚焦核電重啟與民間核電發展",
-          "url": "https://technews.tw/2026/12/11/nuclear-free-homeland-amendment-next-step-nuclear-restart-private-development/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 7,
       "title": "半年7位老師離世！主播古彩彥嘆「教師熱忱遭磨光」 親姊認真教學竟惹家長怨",
       "summary": [
         "自由時報：半年7位老師離世！主播古彩彥嘆「教師熱忱遭磨光」 親姊認真教學竟惹家長怨",
@@ -220,6 +163,69 @@
           "source": "ETtoday",
           "title": "古彩彥見「半年7老師離世」心酸！　親姊教書曾遭家長嫌：書太重",
           "url": "https://star.ettoday.net/news/3287113"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "AI 旺  太陽誘電擬在馬國蓋 MLCC 新廠、提前 2 年投產",
+      "summary": [
+        "科技新報：AI 旺  太陽誘電擬在馬國蓋 MLCC 新廠、提前 2 年投產",
+        "MoneyDJ理財網：AI旺太陽誘電擬在馬國蓋MLCC新廠、提前2年投產- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "AI 旺  太陽誘電擬在馬國蓋 MLCC 新廠、提前 2 年投產",
+          "url": "https://technews.tw/2026/12/11/ai-boom-taiyo-yuden-malaysia-mlcc-plant-early-production/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "AI旺太陽誘電擬在馬國蓋MLCC新廠、提前2年投產- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZS1XY01sa3RPQkVaOUQwR0o1cm9manNLWkhaanhXSk5tQzB0b3BLOHM4V1VEY3JaUWxGOE83WTlqc2Q5X05FT2RzVUJvdlhHV3RldUJsMGVRWlFtT21wUVZuQlR0QzBHd0tlMmNRMFNzcldvLUhJeFZ4QVFmY0hqamFiUmdlZmlBQjE4U01HajNSdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美眾院表決透過決議　要求川普停止對伊朗軍事行動",
+      "summary": [
+        "經濟日報：美眾院表決透過決議　要求川普停止對伊朗軍事行動",
+        "ETtoday：4共和黨人倒戈！美眾院透過決議　要求川普停止對伊朗戰爭"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美眾院表決透過決議　要求川普停止對伊朗軍事行動",
+          "url": "https://money.udn.com/money/story/5599/9933580"
+        },
+        {
+          "source": "ETtoday",
+          "title": "4共和黨人倒戈！美眾院透過決議　要求川普停止對伊朗戰爭",
+          "url": "https://www.ettoday.net/news/20261211/3287090.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "以色列新總理通話承諾加強合作　川普祝賀就任",
+      "summary": [
+        "經濟日報：以色列新總理通話承諾加強合作　川普祝賀就任",
+        "自由時報：以色列新總理通話承諾加強合作 川普祝賀就任"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "以色列新總理通話承諾加強合作　川普祝賀就任",
+          "url": "https://money.udn.com/money/story/5599/9933573"
+        },
+        {
+          "source": "自由時報",
+          "title": "以色列新總理通話承諾加強合作 川普祝賀就任",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5669621"
         }
       ]
     }
@@ -254,117 +260,6 @@
     },
     {
       "rank": 2,
-      "title": "由於立法者支援加迪·艾森科特，內塔尼亞胡被罷免以色列總理職務",
-      "summary": [
-        "Washington Post：由於立法者支援加迪·艾森科特，內塔尼亞胡被罷免以色列總理職務",
-        "Financial Times：以色列罷免內塔尼亞胡總理職務",
-        "The Guardian：加迪·艾森科特宣誓就任以色列總理，罷免班傑明·內塔尼亞胡"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "由於立法者支援加迪·艾森科特，內塔尼亞胡被罷免以色列總理職務",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPalc0NGR1VmI4Z2x0a2xEYVRyZ2RMUjZwNXQ5ZDNUXzI2dl8yQVpkWGNzS19lSk1xenZpRnRQUGQ1b2JMamxPcENxcDQ5RExya05RZEF5WGw3VmdSSk5HcU4wRzRkZUZCT1lZMXBXcEZKQjdLZXo0Z0h5MGZuRjZHRzgzODJPWV9PREdONTZOT1BwTkRvWkxIeXpRcE1WallHNXNIcXo0X3FBbk4zTDJv?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "以色列罷免內塔尼亞胡總理職務",
-          "url": "https://www.ft.com/content/29be39fd-ae4c-4854-a479-e29425bc1991?syn-25a6b1a6=1"
-        },
-        {
-          "source": "The Guardian",
-          "title": "加迪·艾森科特宣誓就任以色列總理，罷免班傑明·內塔尼亞胡",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlZKcC1LOEJuUjNHR1FYT3phVHYtNjF6dnlvMXVqTnF5aVVrY3pRNVJqRk9XdlN1YnhoQTRfNTlVak43SGdueTlob2JESzNhM0g2SUtadzBHWWxGMEVLYUViRFFXR2pnOWZOb2JXRWRBWkhTcTFBOWI0V2JKc19Ua0RuckpyQjNJb0w4OFAyZjFLOUs1UTJEcTJhZHNPMVZWNU53SkdCM0JBUTE0?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "中國宣佈明年經濟政策“擴大內需密切關注人工智慧對就業的影響”",
-      "summary": [
-        "NHK新聞：中國宣佈明年經濟政策“擴大內需密切關注人工智慧對就業的影響”",
-        "Bloomberg Tech：中國在2027年政策議程中提升就業和人工智慧風險"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "中國宣佈明年經濟政策“擴大內需密切關注人工智慧對就業的影響”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261211de89913"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "中國在2027年政策議程中提升就業和人工智慧風險",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/china-elevates-jobs-and-ai-risks-in-2027-policy-agenda-video"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "金融科技公司 Plaid 計劃明年期待已久的 IPO",
-      "summary": [
-        "WSJ Markets：金融科技公司 Plaid 計劃明年期待已久的 IPO",
-        "Investing.com：根據《華爾街日報》報道，Fintech Plaid 計劃於 2027 年初進行 IPO，估值為 150 億美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "WSJ Markets",
-          "title": "金融科技公司 Plaid 計劃明年期待已久的 IPO",
-          "url": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main"
-        },
-        {
-          "source": "Investing.com",
-          "title": "根據《華爾街日報》報道，Fintech Plaid 計劃於 2027 年初進行 IPO，估值為 150 億美元",
-          "url": "https://www.investing.com/news/stock-market-news/fintech-plaid-eyes-ipo-in-early-2027-at-15-bln-valuation-wsj-reports-5080944"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "隨著人工智慧的出現，美國股指期貨下跌，利率緊張情緒持續存在",
-      "summary": [
-        "Investing.com：隨著人工智慧的出現，美國股指期貨下跌，利率緊張情緒持續存在",
-        "Bloomberg Markets：新興市場股票、貨幣因人工智慧擔憂和美國利率上升而下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "隨著人工智慧的出現，美國股指期貨下跌，利率緊張情緒持續存在",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "新興市場股票、貨幣因人工智慧擔憂和美國利率上升而下跌",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "英偉達的股價完全回吐了黃漲的漲幅",
-      "summary": [
-        "TechCrunch：英偉達的股價完全回吐了黃漲的漲幅",
-        "Yahoo Finance：英偉達的股價完全回吐了黃漲的漲幅"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TechCrunch",
-          "title": "英偉達的股價完全回吐了黃漲的漲幅",
-          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "英偉達的股價完全回吐了黃漲的漲幅",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2lRN2JKX3N0a25OdlB2LXpSUWFtY2RNWlZqczZ3a3hHbXJuLWZ0ZkZHRDJvRWZXS3RPTWp0UTcwR2VWR3R6V0tpbllKUHRmTTJYTWcxVVktNmJxTjZDWDJhR3Y0V1k0a3gta2VZMkFUandvSzl4QXFxREhDVEZCMWFYWklsRDdHdVFmZS1hTThvYkE0LUxLR2tR?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "加迪·艾森科特 (Gadi Eisenkot) 成為以色列新總理 — — 他將如何改變這個國家？",
       "summary": [
         "BBC World：加迪·艾森科特 (Gadi Eisenkot) 成為以色列新總理 — — 他將如何改變這個國家？",
@@ -385,7 +280,49 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 3,
+      "title": "隨著人工智慧的出現，美國股指期貨下跌，利率緊張情緒持續存在",
+      "summary": [
+        "Investing.com：隨著人工智慧的出現，美國股指期貨下跌，利率緊張情緒持續存在",
+        "Bloomberg Markets：新興市場股票、貨幣因人工智慧擔憂和美國利率上升而下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "隨著人工智慧的出現，美國股指期貨下跌，利率緊張情緒持續存在",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "新興市場股票、貨幣因人工智慧擔憂和美國利率上升而下跌",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "英偉達的股價完全回吐了黃漲的漲幅",
+      "summary": [
+        "TechCrunch：英偉達的股價完全回吐了黃漲的漲幅",
+        "Yahoo Finance：英偉達的股價完全回吐了黃漲的漲幅"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "英偉達的股價完全回吐了黃漲的漲幅",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "英偉達的股價完全回吐了黃漲的漲幅",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2lRN2JKX3N0a25OdlB2LXpSUWFtY2RNWlZqczZ3a3hHbXJuLWZ0ZkZHRDJvRWZXS3RPTWp0UTcwR2VWR3R6V0tpbllKUHRmTTJYTWcxVVktNmJxTjZDWDJhR3Y0V1k0a3gta2VZMkFUandvSzl4QXFxREhDVEZCMWFYWklsRDdHdVFmZS1hTThvYkE0LUxLR2tR?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "「我們不需要懦弱的公眾人物」：敦促中國名人譴責紐約廚師被殺事件",
       "summary": [
         "BBC World：「我們不需要懦弱的公眾人物」：敦促中國名人譴責紐約廚師被殺事件",
@@ -406,7 +343,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "人工智慧融資擔憂重創晶片製造商，亞洲股市暴跌",
       "summary": [
         "Investing.com：人工智慧融資擔憂重創晶片製造商，亞洲股市暴跌",
@@ -427,7 +364,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "title": "以色列罷免內塔尼亞胡總理職務",
+      "summary": [
+        "Financial Times：以色列罷免內塔尼亞胡總理職務",
+        "The Guardian：加迪·艾森科特宣誓就任以色列總理，罷免班傑明·內塔尼亞胡"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "以色列罷免內塔尼亞胡總理職務",
+          "url": "https://www.ft.com/content/29be39fd-ae4c-4854-a479-e29425bc1991?syn-25a6b1a6=1"
+        },
+        {
+          "source": "The Guardian",
+          "title": "加迪·艾森科特宣誓就任以色列總理，罷免班傑明·內塔尼亞胡",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlZKcC1LOEJuUjNHR1FYT3phVHYtNjF6dnlvMXVqTnF5aVVrY3pRNVJqRk9XdlN1YnhoQTRfNTlVak43SGdueTlob2JESzNhM0g2SUtadzBHWWxGMEVLYUViRFFXR2pnOWZOb2JXRWRBWkhTcTFBOWI0V2JKc19Ua0RuckpyQjNJb0w4OFAyZjFLOUs1UTJEcTJhZHNPMVZWNU53SkdCM0JBUTE0?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "美國派和文森特創作歌手唐麥克萊恩去世，享年 81 歲",
       "summary": [
         "The Guardian：美國派和文森特創作歌手唐麥克萊恩去世，享年 81 歲",
@@ -444,6 +402,48 @@
           "source": "Washington Post",
           "title": "《美國派》創作歌手唐麥克萊恩去世，享年 81 歲",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWnpheFR1QU1JY1kwZGNQVDFPQ2VCeVdQOVh4LXpZTlVITlozNzRJWjdwOGthUjFKTFNZN0JfdXoyQlo3TUJfaHhpcUZOUVowWHFKdGVhb1I1anB2a3c4OUZtOU1vVnAyOW50TU5rMjZpUG5wUWNjLVppNTJPYTFJUkxocG9Oay04NDZpcGlsLTREWV8zQS1EOEhjbkRVc3RPWHYycV9B?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "人工智慧融資潰敗重創科技股，歐洲股市跌至兩週低點",
+      "summary": [
+        "Investing.com：人工智慧融資潰敗重創科技股，歐洲股市跌至兩週低點",
+        "Bloomberg Markets：由於人工智慧擔憂加劇，歐洲股市三週來跌幅最大"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "人工智慧融資潰敗重創科技股，歐洲股市跌至兩週低點",
+          "url": "https://www.investing.com/news/stock-market-news/european-shares-slide-to-2week-lows-as-ai-financing-rout-hammers-tech-5081126"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "由於人工智慧擔憂加劇，歐洲股市三週來跌幅最大",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "日本在與莫斯科的緊張局勢加劇之際在俄羅斯附近部署遠端飛彈",
+      "summary": [
+        "The Guardian：日本在與莫斯科的緊張局勢加劇之際在俄羅斯附近部署遠端飛彈",
+        "法廣RFI：日本在北海道部署遠端導彈  莫斯科抗議 北京“嚴重關切”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "日本在與莫斯科的緊張局勢加劇之際在俄羅斯附近部署遠端飛彈",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQczJkejl3Q0hjZTVrcGZHNmNDSGF3aGV6Tnk2ZlRDY1N0cnhCaldlSVhIbnVVQXpLM1E3RjNVUGZrZnowbTZQQm44RW9Cb3BUR05LWlpKUXhGWXBVaVM1YWJaTGNIV3lPYVRaaG5aNXFnNlppWEg2Q05HVEFHM1Y1V2EwdFpyczhmY1Uyb3BuR1Q1RW1JMU52d2JBd3JIQkNrSk5lanZmNEhJLXBZY2dIUjRxNWxBeEJJLXItWWdwVGs4Zw?oc=5"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "日本在北海道部署遠端導彈  莫斯科抗議 北京“嚴重關切”",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261211-%E6%97%A5%E6%9C%AC%E5%9C%A8%E5%8C%97%E6%B5%B7%E9%81%93%E9%83%A8%E7%BD%B2%E9%81%A0%E7%A8%8B%E5%B0%8E%E5%BD%88-%E8%8E%AB%E6%96%AF%E7%A7%91%E6%8A%97%E8%AD%B0-%E5%8C%97%E4%BA%AC-%E5%9A%B4%E9%87%8D%E9%97%9C%E5%88%87"
         }
       ]
     }
