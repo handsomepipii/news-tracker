@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-11 12:57",
+  "updated_at": "2026-12-11 13:27",
   "taiwan": [
     {
       "rank": 1,
+      "title": "點名黃仁勳！Anthropic執行長示警：科技巨頭不懂AI本質",
+      "summary": [
+        "自由時報：點名黃仁勳！Anthropic執行長示警：科技巨頭不懂AI本質",
+        "經濟日報：Anthropic示警自動化研發風險　批科技巨頭不懂AI本質",
+        "科技新報：Anthropic 示警自動化研發風險，批科技巨頭不懂 AI 本質"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "點名黃仁勳！Anthropic執行長示警：科技巨頭不懂AI本質",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5669696"
+        },
+        {
+          "source": "經濟日報",
+          "title": "Anthropic示警自動化研發風險　批科技巨頭不懂AI本質",
+          "url": "https://money.udn.com/money/story/123398/9934089"
+        },
+        {
+          "source": "科技新報",
+          "title": "Anthropic 示警自動化研發風險，批科技巨頭不懂 AI 本質",
+          "url": "https://technews.tw/2026/12/11/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticizes-tech-leaders/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "中國移民廚師紐約遇害　川普稱曾與習近平談及此案",
       "summary": [
         "自由時報：中國移民廚師紐約遇害　川普稱曾與習近平談及此案",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "中國廚師紐約遇害　川普下令尋求未成年暴行以成人身分起訴",
       "summary": [
         "自由時報：中國廚師紐約遇害　川普下令尋求未成年暴行以成人身分起訴",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "以色列變天！前參謀總長任總理　納坦雅胡時代終結",
       "summary": [
         "ETtoday：以色列變天！前參謀總長任總理　納坦雅胡時代終結",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Megaspeed切割中國商人！路透曝「7筆商業往來紀錄」：黃樂批准合作",
       "summary": [
         "自由時報：Megaspeed切割中國商人！路透曝「7筆商業往來紀錄」：黃樂批准合作",
@@ -106,33 +133,6 @@
           "source": "科技新報",
           "title": "Megaspeed 撇清與中國商人關係！路透揭七筆交易紀錄，雙方早有業務往來",
           "url": "https://technews.tw/2026/12/11/megaspeed-chinese-exec/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "點名黃仁勳！Anthropic執行長示警：科技巨頭不懂AI本質",
-      "summary": [
-        "自由時報：點名黃仁勳！Anthropic執行長示警：科技巨頭不懂AI本質",
-        "經濟日報：Anthropic示警自動化研發風險　批科技巨頭不懂AI本質",
-        "科技新報：Anthropic 示警自動化研發風險，批科技巨頭不懂 AI 本質"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "點名黃仁勳！Anthropic執行長示警：科技巨頭不懂AI本質",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5669696"
-        },
-        {
-          "source": "經濟日報",
-          "title": "Anthropic示警自動化研發風險　批科技巨頭不懂AI本質",
-          "url": "https://money.udn.com/money/story/123398/9934089"
-        },
-        {
-          "source": "科技新報",
-          "title": "Anthropic 示警自動化研發風險，批科技巨頭不懂 AI 本質",
-          "url": "https://technews.tw/2026/12/11/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticizes-tech-leaders/"
         }
       ]
     },
@@ -245,6 +245,33 @@
   "global": [
     {
       "rank": 1,
+      "title": "加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
+      "summary": [
+        "BBC World：加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
+        "Washington Post：由於立法者支援加迪·艾森科特，內塔尼亞胡被罷免以色列總理職務",
+        "Financial Times：以色列罷免內塔尼亞胡總理職務"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Washington Post",
+          "title": "由於立法者支援加迪·艾森科特，內塔尼亞胡被罷免以色列總理職務",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPalc0NGR1VmI4Z2x0a2xEYVRyZ2RMUjZwNXQ5ZDNUXzI2dl8yQVpkWGNzS19lSk1xenZpRnRQUGQ1b2JMamxPcENxcDQ5RExya05RZEF5WGw3VmdSSk5HcU4wRzRkZUZCT1lZMXBXcEZKQjdLZXo0Z0h5MGZuRjZHRzgzODJPWV9PREdONTZOT1BwTkRvWkxIeXpRcE1WallHNXNIcXo0X3FBbk4zTDJv?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "以色列罷免內塔尼亞胡總理職務",
+          "url": "https://www.ft.com/content/29be39fd-ae4c-4854-a479-e29425bc1991?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
       "summary": [
         "Bloomberg Markets：亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
@@ -265,7 +292,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Nscale 暫停人類資料中心 再次引發對人工智慧交易的擔憂",
       "summary": [
         "Bloomberg Markets：Nscale 暫停人類資料中心 再次引發對人工智慧交易的擔憂",
@@ -286,7 +313,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "川普總統打算延長與中國貿易緊張局勢的“休戰”",
       "summary": [
         "NHK新聞：川普總統打算延長與中國貿易緊張局勢的“休戰”",
@@ -307,7 +334,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "亞馬遜將於 2027 年發布行動人工智慧小工具。帕奈表示，客戶「想要它」。",
       "summary": [
         "Ars Technica：亞馬遜將於 2027 年發布行動人工智慧小工具。帕奈表示，客戶「想要它」。",
@@ -328,7 +355,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "處於人工智慧崩盤中心的股票正在崩盤。選擇權交易者正在猛撲",
       "summary": [
         "CNBC：處於人工智慧崩盤中心的股票正在崩盤。選擇權交易者正在猛撲",
@@ -349,7 +376,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "衛星公司 Planet Labs 下調銷售前景後股價暴跌",
       "summary": [
         "Bloomberg Tech：衛星公司 Planet Labs 下調銷售前景後股價暴跌",
@@ -370,7 +397,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
       "summary": [
         "Nikkei Asia：艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
@@ -387,27 +414,6 @@
           "source": "Financial Times",
           "title": "FirstFT：加迪·艾森科特贏得信任投票，接替內塔尼亞胡出任以色列總理",
           "url": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
-      "summary": [
-        "BBC World：加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
-        "Washington Post：由於立法者支援加迪·艾森科特，內塔尼亞胡被罷免以色列總理職務"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Washington Post",
-          "title": "由於立法者支援加迪·艾森科特，內塔尼亞胡被罷免以色列總理職務",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPalc0NGR1VmI4Z2x0a2xEYVRyZ2RMUjZwNXQ5ZDNUXzI2dl8yQVpkWGNzS19lSk1xenZpRnRQUGQ1b2JMamxPcENxcDQ5RExya05RZEF5WGw3VmdSSk5HcU4wRzRkZUZCT1lZMXBXcEZKQjdLZXo0Z0h5MGZuRjZHRzgzODJPWV9PREdONTZOT1BwTkRvWkxIeXpRcE1WallHNXNIcXo0X3FBbk4zTDJv?oc=5"
         }
       ]
     },
