@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 07:26",
+  "updated_at": "2026-12-12 07:57",
   "taiwan": [
     {
       "rank": 1,
@@ -254,64 +254,10 @@
     },
     {
       "rank": 2,
-      "title": "由於人工智慧，高盛可能會減少聘用初級銀行家",
-      "summary": [
-        "Bloomberg Tech：由於人工智慧，高盛可能會減少聘用初級銀行家",
-        "Yahoo Finance：隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
-        "Bloomberg Markets：隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "由於人工智慧，高盛可能會減少聘用初級銀行家",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-may-hire-fewer-junior-bankers-due-to-ai-video"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmhTQ1h6dXdia2FhUTVaSzhRbXJuRURUQk9RUVFKUmwyUHNYdDlRQXl1d1FjQml5U3g0Z1NwMlU3TV9hdHdRSnBWMHlfdUlOclNBbVp0V0x1cTVPVGJOakNpS0FnWndpQnFKbml6V2RQNmwtRl9YMlJDYzVhLU9aM3B6N2dvMW91b055cy1wQldqSWxRRk1sVnhzcGwzdw?oc=5"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-video"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
-      "summary": [
-        "The Verge：據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
-        "Financial Times：Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
-        "Bloomberg Markets：Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "The Verge",
-          "title": "據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
-          "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal"
-        },
-        {
-          "source": "Financial Times",
-          "title": "Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
-          "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
       "summary": [
         "CNBC：在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
-        "Investing.com：OpenAIGPT-6.3 Astra，尋求與Anthropic保持同步"
+        "Investing.com：OpenAI 推出 GPT-6.3 Astra，尋求與 Anthropic 保持同步"
       ],
       "media_count": 2,
       "links": [
@@ -322,13 +268,13 @@
         },
         {
           "source": "Investing.com",
-          "title": "OpenAIGPT-6.3 Astra，尋求與Anthropic保持同步",
+          "title": "OpenAI 推出 GPT-6.3 Astra，尋求與 Anthropic 保持同步",
           "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "汽車炸彈襲擊基輔市中心，明顯有針對性的襲擊造成四人死亡",
       "summary": [
         "BBC World：汽車炸彈襲擊基輔市中心，明顯有針對性的襲擊造成四人死亡",
@@ -349,7 +295,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "中東緊張局勢緩解，油價下滑，航空股上漲",
       "summary": [
         "Investing.com：中東緊張局勢緩解，油價下滑，航空股上漲",
@@ -370,7 +316,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "由於油價暴跌和央行緊縮擔憂，多倫多證券交易所期貨小幅下跌",
       "summary": [
         "Investing.com：由於油價暴跌和央行緊縮擔憂，多倫多證券交易所期貨小幅下跌",
@@ -391,7 +337,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "根據日經亞洲報道，奧馳亞和日本菸草計畫共同收購英國帝國品牌",
       "summary": [
         "Investing.com：根據日經亞洲報道，奧馳亞和日本菸草計畫共同收購英國帝國品牌",
@@ -412,7 +358,28 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
+      "title": "由於人工智慧，高盛可能會減少聘用初級銀行家",
+      "summary": [
+        "Bloomberg Tech：由於人工智慧，高盛可能會減少聘用初級銀行家",
+        "Yahoo Finance：隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "由於人工智慧，高盛可能會減少聘用初級銀行家",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-may-hire-fewer-junior-bankers-due-to-ai-video"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmhTQ1h6dXdia2FhUTVaSzhRbXJuRURUQk9RUVFKUmwyUHNYdDlRQXl1d1FjQml5U3g0Z1NwMlU3TV9hdHdRSnBWMHlfdUlOclNBbVp0V0x1cTVPVGJOakNpS0FnWndpQnFKbml6V2RQNmwtRl9YMlJDYzVhLU9aM3B6N2dvMW91b055cy1wQldqSWxRRk1sVnhzcGwzdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "高市將在五年內將日本國防開支提高至4,110億美元",
       "summary": [
         "Financial Times：高市將在五年內將日本國防開支提高至4,110億美元",
@@ -433,23 +400,44 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "川普稱普丁同意在烏克蘭戰爭中“假期停火”",
+      "rank": 9,
+      "title": "Netflix 擊敗福斯贏得 FIFA 男子世界盃轉播權",
       "summary": [
-        "CNBC：川普稱普丁同意在烏克蘭戰爭中“假期停火”",
-        "Financial Times：川普稱普丁同意烏克蘭假期停火"
+        "Bloomberg Tech：Netflix 擊敗福斯贏得 FIFA 男子世界盃轉播權",
+        "CNBC：Netflix 擊敗亞馬遜、Fox-Univision 競得美國 2030 年和 2034 年世界盃轉播權"
       ],
       "media_count": 2,
       "links": [
         {
+          "source": "Bloomberg Tech",
+          "title": "Netflix 擊敗福斯贏得 FIFA 男子世界盃轉播權",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-video"
+        },
+        {
           "source": "CNBC",
-          "title": "川普稱普丁同意在烏克蘭戰爭中“假期停火”",
-          "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
+          "title": "Netflix 擊敗亞馬遜、Fox-Univision 競得美國 2030 年和 2034 年世界盃轉播權",
+          "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
+      "summary": [
+        "The Verge：Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
+        "Financial Times：Netflix strikes deal worth at least $3.5bn to stream World Cup in US"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Verge",
+          "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
+          "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal"
         },
         {
           "source": "Financial Times",
-          "title": "川普稱普丁同意烏克蘭假期停火",
-          "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
+          "title": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
+          "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1"
         }
       ]
     }
