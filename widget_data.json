@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-11 21:56",
+  "updated_at": "2026-12-11 22:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "快訊／富邦悍將官宣！曾峻嶽加盟大都會　中職入札旅美第一人",
-      "summary": [
-        "ETtoday：快訊／富邦悍將官宣！曾峻嶽加盟大都會　中職入札旅美第一人",
-        "工商時報：供不應求載板三雄2027續旺- 日報",
-        "自由時報：臺61線施工 連假「新竹-臺南」改走國3後龍交流道"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／富邦悍將官宣！曾峻嶽加盟大都會　中職入札旅美第一人",
-          "url": "https://sports.ettoday.net/news/3286952"
-        },
-        {
-          "source": "工商時報",
-          "title": "供不應求載板三雄2027續旺- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxY0IwNlc3U1hLTng3c0lXQkdXUUxLOWNEM0ZMejl6VHRDS08zWTdyOUVTTWIyT2ZHRmxBY29WeGxTTnotTnNsaE1xVGtsMVJmdXowZjZJMlpCV3NHY0hB?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "臺61線施工 連假「新竹-臺南」改走國3後龍交流道",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5670012"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "點名黃仁勳！Anthropic執行長示警：科技巨頭不懂AI本質",
       "summary": [
         "自由時報：點名黃仁勳！Anthropic執行長示警：科技巨頭不懂AI本質",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "花蓮驗票未能翻盤張峻將提選舉無效之訴 遊淑貞陣營：尊重但也應服從民主機制",
       "summary": [
         "自由時報：花蓮驗票未能翻盤張峻將提選舉無效之訴 遊淑貞陣營：尊重但也應服從民主機制",
@@ -79,6 +52,27 @@
           "source": "風傳媒",
           "title": "花蓮縣長驗票完成！張峻律師稱「追近百票」 將提選舉無效之訴 | 社群中心 | 風生活",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIUVdBSHBzVHM5aTAzdUV1TTVVVzJPUlpMR0JFSk50ZHhRSHh6bzFIMHViUlhhdXJKbjd3c2JkTnRHT2YwajlxcTNyaWllcXRY?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "供不應求載板三雄2027續旺- 日報",
+      "summary": [
+        "工商時報：供不應求載板三雄2027續旺- 日報",
+        "自由時報：臺61線施工 連假「新竹-臺南」改走國3後龍交流道"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "供不應求載板三雄2027續旺- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxY0IwNlc3U1hLTng3c0lXQkdXUUxLOWNEM0ZMejl6VHRDS08zWTdyOUVTTWIyT2ZHRmxBY29WeGxTTnotTnNsaE1xVGtsMVJmdXowZjZJMlpCV3NHY0hB?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "臺61線施工 連假「新竹-臺南」改走國3後龍交流道",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5670012"
         }
       ]
     },
@@ -126,6 +120,27 @@
     },
     {
       "rank": 6,
+      "title": "金主愛頻曝光只是幌子？美媒：金正恩神秘兒子若存在 才是真繼承人",
+      "summary": [
+        "經濟日報：金主愛頻曝光只是幌子？美媒：金正恩神秘兒子若存在 才是真繼承人",
+        "自由時報：金主愛頻亮相只是預演？美媒：金正恩領導權可能由兒子繼承"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "金主愛頻曝光只是幌子？美媒：金正恩神秘兒子若存在 才是真繼承人",
+          "url": "https://money.udn.com/money/story/5599/9934104"
+        },
+        {
+          "source": "自由時報",
+          "title": "金主愛頻亮相只是預演？美媒：金正恩領導權可能由兒子繼承",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5670452"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "泰國國會不信任投票　總理阿努廷順利挺過",
       "summary": [
         "經濟日報：泰國國會不信任投票　總理阿努廷順利挺過",
@@ -146,7 +161,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "日本爆紅小獼猴Panchi身亡  遺體旁放「紅猩猩玩偶」伴牠長眠",
       "summary": [
         "自由時報：日本爆紅小獼猴Panchi身亡  遺體旁放「紅猩猩玩偶」伴牠長眠",
@@ -167,7 +182,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "快訊／全球心碎！日本萌猴Punch中午離世 搶救無效「玩偶陪最後一程」",
       "summary": [
         "TVBS新聞：快訊／全球心碎！日本萌猴Punch中午離世 搶救無效「玩偶陪最後一程」",
@@ -188,44 +203,23 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Megaspeed切割涉案中國高層　外媒曝：黃樂批准7筆交易",
+      "rank": 10,
+      "title": "國民黨政黨滿意度墊底 民進黨團：一定是倒行逆施",
       "summary": [
-        "ETtoday：Megaspeed切割涉案中國高層　外媒曝：黃樂批准7筆交易",
-        "科技新報：Megaspeed 撇清與中國商人關係！路透揭七筆交易紀錄，雙方早有業務往來"
+        "自由時報：國民黨政黨滿意度墊底 民進黨團：一定是倒行逆施",
+        "ETtoday：國民黨滿意度被民眾黨超車慘墊底　許宇甄：代表有哪些地方做錯了"
       ],
       "media_count": 2,
       "links": [
+        {
+          "source": "自由時報",
+          "title": "國民黨政黨滿意度墊底 民進黨團：一定是倒行逆施",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669738"
+        },
         {
           "source": "ETtoday",
-          "title": "Megaspeed切割涉案中國高層　外媒曝：黃樂批准7筆交易",
-          "url": "https://www.ettoday.net/news/20261211/3286945.htm"
-        },
-        {
-          "source": "科技新報",
-          "title": "Megaspeed 撇清與中國商人關係！路透揭七筆交易紀錄，雙方早有業務往來",
-          "url": "https://technews.tw/2026/12/11/megaspeed-chinese-exec/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "普丁提議美俄合作  將北極煤礦改建資料中心",
-      "summary": [
-        "科技新報：普丁提議美俄合作  將北極煤礦改建資料中心",
-        "MoneyDJ理財網：普丁提議美俄合作將北極煤礦改建資料中心- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "普丁提議美俄合作  將北極煤礦改建資料中心",
-          "url": "https://technews.tw/2026/12/11/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centres-with-us/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "普丁提議美俄合作將北極煤礦改建資料中心- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeDJFVngxWURkdE9HM0NRcUlnWFo5LWJRV3lkczdRbmNGUTNtbDNYTzdhSHhKdVlVVlctcHNtTWpkV0k0VGRvMFQtak1xcENPNW0zWkNSZUt6NEk1N2dNMFBlcl92Z3czZ0lJcmQtZkpacGhxRDNiYkp2allLOUd2MkNjN0hfNjBmeUVacG9xenFOdw?oc=5"
+          "title": "國民黨滿意度被民眾黨超車慘墊底　許宇甄：代表有哪些地方做錯了",
+          "url": "https://www.ettoday.net/news/20261211/3286995.htm"
         }
       ]
     }
@@ -233,23 +227,23 @@
   "global": [
     {
       "rank": 1,
-      "title": "亞洲股市、貨幣因聯準會強硬態度和人工智慧擔憂而下跌",
+      "title": "由於新的人工智慧擔憂加深技術拋售，亞洲晶片股暴跌",
       "summary": [
-        "Nikkei Asia：亞洲股市、貨幣因聯準會強硬態度和人工智慧擔憂而下跌",
-        "Bloomberg Markets：隨著人工智慧緊張情緒加深，臺灣和韓國股市引領亞洲科技股暴跌",
+        "Investing.com：由於新的人工智慧擔憂加深技術拋售，亞洲晶片股暴跌",
+        "Bloomberg Markets：人工智慧拋售導致亞洲股市暴跌",
         "Bloomberg Tech：隨著人工智慧擔憂加劇，股市下跌"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "Nikkei Asia",
-          "title": "亞洲股市、貨幣因聯準會強硬態度和人工智慧擔憂而下跌",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGZGM0dZdzZLT2hJZjF5NUF2d1E5NVZxMDRRMEpsOEV1Z0JnLU1fV2FhSWd0SDE5VUdPc0hiTU5aWjhLLWI4NWdJaUhyODBBRDh6WURkZ1VIX05UdUdyY0dpMWJqWlpSNzRnSnlZbUFQRFd2TkJwTlBsMVdoQnBYM3pzajZPbjZLaXhoTERJeE1ZeXVrbVJJSEV3QlJtYXVvYWN5Ug?oc=5"
+          "source": "Investing.com",
+          "title": "由於新的人工智慧擔憂加深技術拋售，亞洲晶片股暴跌",
+          "url": "https://www.investing.com/news/stock-market-news/asian-chip-stocks-tumble-as-fresh-ai-fears-deepen-technology-selloff-5081052"
         },
         {
           "source": "Bloomberg Markets",
-          "title": "隨著人工智慧緊張情緒加深，臺灣和韓國股市引領亞洲科技股暴跌",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen"
+          "title": "人工智慧拋售導致亞洲股市暴跌",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/ai-selloff-sends-asian-stocks-tumbling-video"
         },
         {
           "source": "Bloomberg Tech",
@@ -260,48 +254,33 @@
     },
     {
       "rank": 2,
-      "title": "加迪·艾森科特 (Gadi Eisenkot) 成為以色列新總理 — — 他將如何改變這個國家？",
+      "title": "艾森科特成為以色列新總理，將如何改變這個國家？",
       "summary": [
-        "BBC World：加迪·艾森科特 (Gadi Eisenkot) 成為以色列新總理 — — 他將如何改變這個國家？",
-        "BBC中文：艾森科特成為以色列新總理，將如何改變這個國家？"
+        "BBC中文：艾森科特成為以色列新總理，將如何改變這個國家？",
+        "BBC World：觀看：艾森科特是以色列新總理，那麼內塔尼亞胡現在怎麼辦？",
+        "法廣RFI：以色列迎來新總理 中東和平新局可期？"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
-        {
-          "source": "BBC World",
-          "title": "加迪·艾森科特 (Gadi Eisenkot) 成為以色列新總理 — — 他將如何改變這個國家？",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
-        },
         {
           "source": "BBC中文",
           "title": "艾森科特成為以色列新總理，將如何改變這個國家？",
           "url": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "title": "觀看：艾森科特是以色列新總理，那麼內塔尼亞胡現在怎麼辦？",
+          "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "以色列迎來新總理 中東和平新局可期？",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E8%A6%81%E8%81%9E%E8%A7%A3%E8%AA%AA/20261211-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%88%90%E7%82%BA%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E7%B8%BD%E7%90%86-%E5%9C%8B%E9%9A%9B%E7%A4%BE%E6%9C%83%E6%9C%9F%E5%BE%85%E4%B8%AD%E6%9D%B1%E8%BF%8E%E4%BE%86%E5%92%8C%E5%B9%B3%E6%96%B0%E5%B1%80"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "「我們不需要懦弱的公眾人物」：敦促中國名人譴責紐約廚師被殺事件",
-      "summary": [
-        "BBC World：「我們不需要懦弱的公眾人物」：敦促中國名人譴責紐約廚師被殺事件",
-        "BBC中文：紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "「我們不需要懦弱的公眾人物」：敦促中國名人譴責紐約廚師被殺事件",
-          "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC中文",
-          "title": "紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」",
-          "url": "https://www.bbc.com/zhongwen/articles/cqp8648kg4p2o/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "人工智慧融資擔憂重創晶片製造商，亞洲股市暴跌",
       "summary": [
         "Investing.com：人工智慧融資擔憂重創晶片製造商，亞洲股市暴跌",
@@ -322,7 +301,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "以色列罷免內塔尼亞胡總理職務",
       "summary": [
         "Financial Times：以色列罷免內塔尼亞胡總理職務",
@@ -343,7 +322,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "美國派和文森特創作歌手唐麥克萊恩去世，享年 81 歲",
       "summary": [
         "The Guardian：美國派和文森特創作歌手唐麥克萊恩去世，享年 81 歲",
@@ -364,7 +343,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "人工智慧融資潰敗重創科技股，歐洲股市跌至兩週低點",
       "summary": [
         "Investing.com：人工智慧融資潰敗重創科技股，歐洲股市跌至兩週低點",
@@ -385,7 +364,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "日本在與莫斯科的緊張局勢加劇之際在俄羅斯附近部署遠端飛彈",
       "summary": [
         "The Guardian：日本在與莫斯科的緊張局勢加劇之際在俄羅斯附近部署遠端飛彈",
@@ -406,7 +385,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "奇怪的事：國家資本主義的徵用時代（播客）",
       "summary": [
         "Bloomberg Markets：奇怪的事：國家資本主義的徵用時代（播客）",
@@ -427,7 +406,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "股市下滑反映人工智慧成長恐慌：市場分析",
       "summary": [
         "Bloomberg Tech：股市下滑反映人工智慧成長恐慌：市場分析",
@@ -444,6 +423,27 @@
           "source": "Yahoo Finance",
           "title": "人工智慧股票正在遭受重創。資料中心延誤和電網擔憂是原因",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMkwzSVY4bXBzSjNlcVY5VFc1VDR0bXBDamt2SWM2MDBWSlJIbWQxZmdHdDAyR2ZNMXVLY3JZeXZhRW9PVGhNSVpmbEFnRHVzeDdFajcwbzJlYnZCaTdFbjRSUWNBZUd5UlhHWEJseW5tYmt2c1FxUEFER2UzM3FFZmNvbGtfMzZHNkRVdEJjYk9HX3Z0dWhNUUNiQ3FmMG1iNm1RN2xaMjFva0Ric2FpWkZEMGlaQXRZSUpxeWNxYVhhNkpKa3NyZl91eFVab19ZWjZLSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "日產汽車將投資 14 億美元在美國工廠生產新型混合動力 SUV 和卡車",
+      "summary": [
+        "CNBC：日產汽車將投資 14 億美元在美國工廠生產新型混合動力 SUV 和卡車",
+        "Investing.com：日產汽車將投資 14 億美元在美國建造三座工廠"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "日產汽車將投資 14 億美元在美國工廠生產新型混合動力 SUV 和卡車",
+          "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "日產汽車將投資 14 億美元在美國建造三座工廠",
+          "url": "https://www.investing.com/news/stock-market-news/nissan-to-invest-14-billion-in-three-us-plants-5081450"
         }
       ]
     }
