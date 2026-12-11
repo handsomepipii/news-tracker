@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 15:56",
+  "updated_at": "2026-12-11 16:26",
   "taiwan": [
     {
       "rank": 1,
@@ -200,27 +200,6 @@
     },
     {
       "rank": 9,
-      "title": "黃仁勳再赴美國會　擬就出軌坦承判斷失當、提計畫防堵中國獲晶片",
-      "summary": [
-        "自由時報：黃仁勳再赴美國會　擬就出軌坦承判斷失當、提計畫防堵中國獲晶片",
-        "經濟日報：黃仁勳再赴美國會　擬就出軌坦承判斷失當、提計畫防堵中國獲晶片"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黃仁勳再赴美國會　擬就出軌坦承判斷失當、提計畫防堵中國獲晶片",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5669549"
-        },
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳再赴美國會　擬就出軌坦承判斷失當、提計畫防堵中國獲晶片",
-          "url": "https://money.udn.com/money/story/5599/9933421"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "以色列國會透過艾森科特內閣",
       "summary": [
         "自由時報：以色列國會透過艾森科特內閣",
@@ -239,11 +218,59 @@
           "url": "https://money.udn.com/money/story/5599/9933433"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "AI疑慮與升息預期夾擊　美股收盤盡墨道瓊跌逾1500點",
+      "summary": [
+        "自由時報：AI疑慮與升息預期夾擊　美股收盤盡墨道瓊跌逾1500點",
+        "經濟日報：AI疑慮與升息預期夾擊　美股收盤盡墨道瓊跌逾1500點"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "AI疑慮與升息預期夾擊　美股收盤盡墨道瓊跌逾1500點",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5669556"
+        },
+        {
+          "source": "經濟日報",
+          "title": "AI疑慮與升息預期夾擊　美股收盤盡墨道瓊跌逾1500點",
+          "url": "https://money.udn.com/money/story/123398/9933451"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
+      "title": "亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
+      "summary": [
+        "Bloomberg Markets：亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
+        "Nikkei Asia：亞洲股市、貨幣因聯準會強硬態度和人工智慧擔憂而下跌",
+        "Investing.com：由於新的人工智慧擔憂加深技術拋售，亞洲晶片股暴跌"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "亞洲股市、貨幣因聯準會強硬態度和人工智慧擔憂而下跌",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGZGM0dZdzZLT2hJZjF5NUF2d1E5NVZxMDRRMEpsOEV1Z0JnLU1fV2FhSWd0SDE5VUdPc0hiTU5aWjhLLWI4NWdJaUhyODBBRDh6WURkZ1VIX05UdUdyY0dpMWJqWlpSNzRnSnlZbUFQRFd2TkJwTlBsMVdoQnBYM3pzajZPbjZLaXhoTERJeE1ZeXVrbVJJSEV3QlJtYXVvYWN5Ug?oc=5"
+        },
+        {
+          "source": "Investing.com",
+          "title": "由於新的人工智慧擔憂加深技術拋售，亞洲晶片股暴跌",
+          "url": "https://www.investing.com/news/stock-market-news/asian-chip-stocks-tumble-as-fresh-ai-fears-deepen-technology-selloff-5081052"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
       "summary": [
         "BBC World：加迪·艾森科特贏得信任投票後，內塔尼亞胡被趕下以色列總理職務",
@@ -270,49 +297,7 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "人工智慧融資擔憂重創晶片製造商，亞洲股市暴跌",
-      "summary": [
-        "Investing.com：人工智慧融資擔憂重創晶片製造商，亞洲股市暴跌",
-        "Bloomberg Markets：人工智慧拋售導致亞洲股市暴跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "人工智慧融資擔憂重創晶片製造商，亞洲股市暴跌",
-          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-tumble-as-ai-funding-fears-hammer-chipmakers-5080955"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "人工智慧拋售導致亞洲股市暴跌",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/ai-selloff-sends-asian-stocks-tumbling-video"
-        }
-      ]
-    },
-    {
       "rank": 3,
-      "title": "亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
-      "summary": [
-        "Bloomberg Markets：亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
-        "Nikkei Asia：亞洲股市、貨幣因聯準會強硬態度和人工智慧擔憂而下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "亞洲股市、貨幣因聯準會強硬態度和人工智慧擔憂而下跌",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGZGM0dZdzZLT2hJZjF5NUF2d1E5NVZxMDRRMEpsOEV1Z0JnLU1fV2FhSWd0SDE5VUdPc0hiTU5aWjhLLWI4NWdJaUhyODBBRDh6WURkZ1VIX05UdUdyY0dpMWJqWlpSNzRnSnlZbUFQRFd2TkJwTlBsMVdoQnBYM3pzajZPbjZLaXhoTERJeE1ZeXVrbVJJSEV3QlJtYXVvYWN5Ug?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "處於人工智慧崩盤中心的股票正在崩盤。選擇權交易者正在猛撲",
       "summary": [
         "CNBC：處於人工智慧崩盤中心的股票正在崩盤。選擇權交易者正在猛撲",
@@ -333,7 +318,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "衛星公司 Planet Labs 下調銷售前景後股價暴跌",
       "summary": [
         "Bloomberg Tech：衛星公司 Planet Labs 下調銷售前景後股價暴跌",
@@ -354,7 +339,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
       "summary": [
         "Nikkei Asia：艾森科特贏得以色列總理選舉，取代內塔尼亞胡",
@@ -375,7 +360,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "聯準會升息是否太過分了？人工智慧債務的裂痕和風險較高的信貸說明瞭這一點。",
       "summary": [
         "MarketWatch：聯準會升息是否太過分了？人工智慧債務的裂痕和風險較高的信貸說明瞭這一點。",
@@ -396,7 +381,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "頑固的美國通膨助長加息押注，金價持續下跌",
       "summary": [
         "Bloomberg Markets：頑固的美國通膨助長加息押注，金價持續下跌",
@@ -417,7 +402,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "中國宣佈明年經濟政策“擴大內需密切關注人工智慧對就業的影響”",
       "summary": [
         "NHK新聞：中國宣佈明年經濟政策“擴大內需密切關注人工智慧對就業的影響”",
@@ -438,7 +423,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "金融科技公司 Plaid 計劃明年期待已久的 IPO",
       "summary": [
         "WSJ Markets：金融科技公司 Plaid 計劃明年期待已久的 IPO",
@@ -455,6 +440,27 @@
           "source": "Investing.com",
           "title": "根據《華爾街日報》報道，Fintech Plaid 計劃於 2027 年初進行 IPO，估值為 150 億美元",
           "url": "https://www.investing.com/news/stock-market-news/fintech-plaid-eyes-ipo-in-early-2027-at-15-bln-valuation-wsj-reports-5080944"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "隨著人工智慧的出現，美國股指期貨下跌，利率緊張情緒持續存在",
+      "summary": [
+        "Investing.com：隨著人工智慧的出現，美國股指期貨下跌，利率緊張情緒持續存在",
+        "Bloomberg Markets：新興市場股票、貨幣因人工智慧擔憂和美國利率上升而下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "隨著人工智慧的出現，美國股指期貨下跌，利率緊張情緒持續存在",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "新興市場股票、貨幣因人工智慧擔憂和美國利率上升而下跌",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates"
         }
       ]
     }
