@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 03:56",
+  "updated_at": "2026-12-12 04:26",
   "taiwan": [
     {
       "rank": 1,
@@ -259,33 +259,6 @@
     },
     {
       "rank": 2,
-      "title": "人工智慧融資潰敗重創科技股，歐洲股市跌至兩週低點",
-      "summary": [
-        "Investing.com：人工智慧融資潰敗重創科技股，歐洲股市跌至兩週低點",
-        "Bloomberg Tech：隨著人工智慧擔憂加劇，股市下跌",
-        "Bloomberg Markets：隨著人工智慧拋售延續至週五，美國股指期貨下跌"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "人工智慧融資潰敗重創科技股，歐洲股市跌至兩週低點",
-          "url": "https://www.investing.com/news/stock-market-news/european-shares-slide-to-2week-lows-as-ai-financing-rout-hammers-tech-5081126"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "隨著人工智慧擔憂加劇，股市下跌",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/stocks-fall-as-ai-concerns-mount-video"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "隨著人工智慧拋售延續至週五，美國股指期貨下跌",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "日產汽車將投資 14 億美元在美國工廠生產新型混合動力 SUV 和卡車",
       "summary": [
         "CNBC：日產汽車將投資 14 億美元在美國工廠生產新型混合動力 SUV 和卡車",
@@ -312,7 +285,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "由於人工智慧，高盛可能會減少聘用初級銀行家",
       "summary": [
         "Bloomberg Tech：由於人工智慧，高盛可能會減少聘用初級銀行家",
@@ -339,7 +312,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "日本菸草將與萬寶路所有者競購帝國品牌",
       "summary": [
         "Nikkei Asia：日本菸草將與萬寶路所有者競購帝國品牌",
@@ -360,7 +333,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
       "summary": [
         "CNBC：在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
@@ -381,28 +354,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "美國派和文森特創作歌手唐麥克萊恩去世，享年 81 歲",
-      "summary": [
-        "The Guardian：美國派和文森特創作歌手唐麥克萊恩去世，享年 81 歲",
-        "Washington Post：《美國派》創作歌手唐麥克萊恩去世，享年 81 歲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "美國派和文森特創作歌手唐麥克萊恩去世，享年 81 歲",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xdERRT0lQQmFjUF9hd3FieWdyODJ4R2ZxT01RaHB6YXRKc3RXMXJ3MFI0cFNScnVjTmt0RjQyV1NQb1QyZnVNYllsZXhURlQ3S1Y5cmRYX3VEeDlsZ0RXTlRnSVpjb05yeTRHTHVNNE11eEJYZGZ1LXFnMmRPRDA?oc=5"
-        },
-        {
-          "source": "Washington Post",
-          "title": "《美國派》創作歌手唐麥克萊恩去世，享年 81 歲",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWnpheFR1QU1JY1kwZGNQVDFPQ2VCeVdQOVh4LXpZTlVITlozNzRJWjdwOGthUjFKTFNZN0JfdXoyQlo3TUJfaHhpcUZOUVowWHFKdGVhb1I1anB2a3c4OUZtOU1vVnAyOW50TU5rMjZpUG5wUWNjLVppNTJPYTFJUkxocG9Oay04NDZpcGlsLTREWV8zQS1EOEhjbkRVc3RPWHYycV9B?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "title": "日本在與莫斯科的緊張局勢加劇之際在俄羅斯附近部署遠端飛彈",
       "summary": [
         "The Guardian：日本在與莫斯科的緊張局勢加劇之際在俄羅斯附近部署遠端飛彈",
@@ -423,7 +375,28 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
+      "title": "隨著人工智慧擔憂加劇，股市下跌",
+      "summary": [
+        "Bloomberg Tech：隨著人工智慧擔憂加劇，股市下跌",
+        "Bloomberg Markets：隨著人工智慧拋售延續至週五，美國股指期貨下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "隨著人工智慧擔憂加劇，股市下跌",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/stocks-fall-as-ai-concerns-mount-video"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "隨著人工智慧拋售延續至週五，美國股指期貨下跌",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "奇怪的事：國家資本主義的徵用時代（播客）",
       "summary": [
         "Bloomberg Markets：奇怪的事：國家資本主義的徵用時代（播客）",
@@ -444,7 +417,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "股市下滑反映人工智慧成長恐慌：市場分析",
       "summary": [
         "Bloomberg Tech：股市下滑反映人工智慧成長恐慌：市場分析",
@@ -461,6 +434,27 @@
           "source": "Yahoo Finance",
           "title": "人工智慧股票正在遭受重創。資料中心延誤和電網擔憂是原因",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMkwzSVY4bXBzSjNlcVY5VFc1VDR0bXBDamt2SWM2MDBWSlJIbWQxZmdHdDAyR2ZNMXVLY3JZeXZhRW9PVGhNSVpmbEFnRHVzeDdFajcwbzJlYnZCaTdFbjRSUWNBZUd5UlhHWEJseW5tYmt2c1FxUEFER2UzM3FFZmNvbGtfMzZHNkRVdEJjYk9HX3Z0dWhNUUNiQ3FmMG1iNm1RN2xaMjFva0Ric2FpWkZEMGlaQXRZSUpxeWNxYVhhNkpKa3NyZl91eFVab19ZWjZLSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "盈餘前景加劇技術潰敗，布蘭特原油跌破 85 美元",
+      "summary": [
+        "Bloomberg Markets：盈餘前景加劇技術潰敗，布蘭特原油跌破 85 美元",
+        "Bloomberg Tech：布蘭特原油價格跌破 85 美元，人工智慧的不安情緒持續存在"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "盈餘前景加劇技術潰敗，布蘭特原油跌破 85 美元",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/brent-oil-dives-below-85-as-surplus-outlook-compounds-tech-rout"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "布蘭特原油價格跌破 85 美元，人工智慧的不安情緒持續存在",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-open-interest-12-11-2026-video"
         }
       ]
     }
