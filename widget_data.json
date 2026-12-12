@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 16:55",
+  "updated_at": "2026-12-12 17:25",
   "taiwan": [
     {
       "rank": 1,
@@ -221,27 +221,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "印度莫迪抵達多倫多尋求加拿大貿易協議",
-      "summary": [
-        "Bloomberg Markets：印度莫迪抵達多倫多尋求加拿大貿易協議",
-        "Financial Times：印度和加拿大尋求貿易協議，莫迪在多倫多舉行集會"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "印度莫迪抵達多倫多尋求加拿大貿易協議",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video"
-        },
-        {
-          "source": "Financial Times",
-          "title": "印度和加拿大尋求貿易協議，莫迪在多倫多舉行集會",
-          "url": "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "股市下跌後穩",
       "summary": [
         "WSJ Markets：股市下跌後穩",
@@ -262,7 +241,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "參議院透過撥款法案以避免美國政府關門",
       "summary": [
         "BBC World：參議院透過撥款法案以避免美國政府關門",
@@ -283,107 +262,122 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "軍事問題，然後突然廢除，戰時限制制服穿著的命令",
+      "rank": 3,
+      "title": "由於網路攻擊影響美國各地政府網站，馬裡蘭州宣佈進入緊急狀態",
       "summary": [
-        "Washington Post：軍事問題，然後突然廢除，戰時限制制服穿著的命令"
+        "The Guardian：由於網路攻擊影響美國各地政府網站，馬裡蘭州宣佈進入緊急狀態"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "軍事問題，然後突然廢除，戰時限制制服穿著的命令",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRl9SOXBSM0FjQ3lMSjdyNTB3bWtRX0pvbmc5U0pEM3Yxb3MwS1BERDFIbDF1eGhIRlQwN3F3SnZFQXRCNm5wME5BeU1wcUtQS20tQzJOUmtiZEtvOC1IZWF6NXBhbkpUNUdOc0c0dTEyanlMWWNwYVlnWXQtVHNRdmk2a18ydUV1OFFDZEdLZVk5Uzg5RDlQR3BxMHEzVmNFaW01NWEtcG45YXlTZk9rZ2VOZmVldnNEWXNPX3ZCc1J3M1lTSkFBNUFkSS1GaXVUeUJPcg?oc=5"
+          "source": "The Guardian",
+          "title": "由於網路攻擊影響美國各地政府網站，馬裡蘭州宣佈進入緊急狀態",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUTRFTm42eC1NZUpXSURMY255QTM3ZVBZSXdsODRCQkxHdHV2VjBNczY4TFhDSkFyWDBtSXJNR1p6aERvOF9WZm5tRFFSanpTY3VKWHNPOXhORDB4RjE0UU5xbnRENGtOWTZjSkFFNkFPLWdSczRGVktJWnZZQ3VyRFNQQ1hyZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "衛報對擴充套件人類胚胎研究的看法：達成共識的可能性不大，但仍有前進的方向 |社論",
+      "summary": [
+        "The Guardian：衛報對擴充套件人類胚胎研究的看法：達成共識的可能性不大，但仍有前進的方向 |社論"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "衛報對擴充套件人類胚胎研究的看法：達成共識的可能性不大，但仍有前進的方向 |社論",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWlVWG15eGd2NXZFNE13R2R6V20yY3lQUUlMWEZSZEpJNFF6UzNZM1hCV0FBcjNjeDRfYmVXTW05YmcxMUNkYzVOMDVkSlhuWUxtRmRGOGVrZFhvSTNLSXRnNXd0NnIybU0xYkJhcFpnV2t5ajgzd1J4UDVWclVJVHR1SWY0SF9hbFVUMTlBNUxBYmRNYjBxRHpNR0Zfdm1PbmR0R3M1cl9vSjhlQzRTaFlPck9tRC1Ed2NrY3lYZ0VsUlpzRmVTMUMyRTlBU0I2ODg5RTVQN2Jxekdnbk04Tk5JcmI3cHZoV01n?oc=5"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "商界領袖警告伯納姆的十年計劃可能對投資者“有毒”",
+      "title": "CDC 將麻疹死亡人數提高至 17 人，解決了有關資料的爭議",
       "summary": [
-        "Financial Times：商界領袖警告伯納姆的十年計劃可能對投資者“有毒”"
+        "Washington Post：CDC 將麻疹死亡人數提高至 17 人，解決了有關資料的爭議"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Financial Times",
-          "title": "商界領袖警告伯納姆的十年計劃可能對投資者“有毒”",
-          "url": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1"
+          "source": "Washington Post",
+          "title": "CDC 將麻疹死亡人數提高至 17 人，解決了有關資料的爭議",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaTdDMUFzUEtCN2ltd1dEeXdELURkcjRHLS1YTVFMbXJETkZ2RUtmS1Y0QnpVYUlhWTFpc3FldFhUUUEtVkUyNk5mdk1ObW5NTzBRR2NSVjlnZWZBMm1ZLS1rTk5xQnp4blhnRmQxR3dCamtPbE1fVTN1NnN5b0lvYVNMUUdBN21mRkdKLUZKOXlZczB5NWI3WlpyWDRkUlg3eEFsUlc2T1Awb2p5WEtvTk1feU1VSWpMUHd0TlF3?oc=5"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "山姆：聯準會不能等待通膨自行修復",
+      "title": "Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲",
       "summary": [
-        "Bloomberg Markets：山姆：聯準會不能等待通膨自行修復"
+        "Bloomberg Markets：Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "山姆：聯準會不能等待通膨自行修復",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video"
+          "title": "Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "聯準會擰緊螺絲，華爾街偉大的賺錢機器崩潰了",
+      "title": "咖啡桌上必讀書籍",
       "summary": [
-        "Bloomberg Markets：聯準會擰緊螺絲，華爾街偉大的賺錢機器崩潰了"
+        "Bloomberg Markets：咖啡桌上必讀書籍"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "聯準會擰緊螺絲，華爾街偉大的賺錢機器崩潰了",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws"
+          "title": "咖啡桌上必讀書籍",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/must-read-coffee-table-books-video"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "查諾斯：特斯拉合併交易對 SpaceX 毫無意義",
+      "title": "最高法院將考慮川普在紐約和內華達州任命的檢察官的爭議",
       "summary": [
-        "Bloomberg Markets：查諾斯：特斯拉合併交易對 SpaceX 毫無意義"
+        "CNBC：最高法院將考慮川普在紐約和內華達州任命的檢察官的爭議"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "查諾斯：特斯拉合併交易對 SpaceX 毫無意義",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/tesla-merger-deal-made-no-sense-for-spacex-chanos-video"
+          "source": "CNBC",
+          "title": "最高法院將考慮川普在紐約和內華達州任命的檢察官的爭議",
+          "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "擁有委內瑞拉石油股份的金融科技公司正在與銀行進行首次公開發行談判",
+      "title": "隨著人工智慧需求推動成長，Snowflake 被 TD Cowen 評為 2027 年最佳軟體選擇",
       "summary": [
-        "Bloomberg Markets：擁有委內瑞拉石油股份的金融科技公司正在與銀行進行首次公開發行談判"
+        "Investing.com：隨著人工智慧需求推動成長，Snowflake 被 TD Cowen 評為 2027 年最佳軟體選擇"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "擁有委內瑞拉石油股份的金融科技公司正在與銀行進行首次公開發行談判",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks"
+          "source": "Investing.com",
+          "title": "隨著人工智慧需求推動成長，Snowflake 被 TD Cowen 評為 2027 年最佳軟體選擇",
+          "url": "https://www.investing.com/news/stock-market-news/snowflake-named-td-cowens-top-software-pick-for-2027-as-ai-demand-drives-growth-5082716"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "我做空很多私募股權公司：Jim Chanos",
+      "title": "墨西哥股市收盤走低； S&P/BMV IPC 下跌 0.54%",
       "summary": [
-        "Bloomberg Markets：我做空很多私募股權公司：Jim Chanos"
+        "Investing.com：墨西哥股市收盤走低； S&P/BMV IPC 下跌 0.54%"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "我做空很多私募股權公司：Jim Chanos",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/i-am-short-a-lot-of-pe-companies-jim-chanos-video"
+          "source": "Investing.com",
+          "title": "墨西哥股市收盤走低； S&P/BMV IPC 下跌 0.54%",
+          "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-054-5082701"
         }
       ]
     }
