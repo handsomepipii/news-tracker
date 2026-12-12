@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 15:55",
+  "updated_at": "2026-12-12 16:25",
   "taiwan": [
     {
       "rank": 1,
@@ -221,27 +221,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "馬裡蘭州在各州遭受網路安全攻擊後宣佈進入緊急狀態",
-      "summary": [
-        "Bloomberg Tech：馬裡蘭州在各州遭受網路安全攻擊後宣佈進入緊急狀態",
-        "The Guardian：由於網路攻擊影響美國各地政府網站，馬裡蘭州宣佈進入緊急狀態"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "馬裡蘭州在各州遭受網路安全攻擊後宣佈進入緊急狀態",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states"
-        },
-        {
-          "source": "The Guardian",
-          "title": "由於網路攻擊影響美國各地政府網站，馬裡蘭州宣佈進入緊急狀態",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUTRFTm42eC1NZUpXSURMY255QTM3ZVBZSXdsODRCQkxHdHV2VjBNczY4TFhDSkFyWDBtSXJNR1p6aERvOF9WZm5tRFFSanpTY3VKWHNPOXhORDB4RjE0UU5xbnRENGtOWTZjSkFFNkFPLWdSczRGVktJWnZZQ3VyRFNQQ1hyZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
       "summary": [
         "Financial Times：Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
@@ -262,7 +241,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "印度莫迪抵達多倫多尋求加拿大貿易協議",
       "summary": [
         "Bloomberg Markets：印度莫迪抵達多倫多尋求加拿大貿易協議",
@@ -283,7 +262,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "股市下跌後穩",
       "summary": [
         "WSJ Markets：股市下跌後穩",
@@ -304,7 +283,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "參議院透過撥款法案以避免美國政府關門",
       "summary": [
         "BBC World：參議院透過撥款法案以避免美國政府關門",
@@ -325,7 +304,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "三得利因網路攻擊暫停出貨，使用替代系統恢復出貨",
       "summary": [
         "NHK新聞：三得利因網路攻擊暫停出貨，使用替代系統恢復出貨"
@@ -340,62 +319,77 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "加迪艾森科特帶來了中東最稀有的商品：希望 |喬納森弗裡德蘭",
+      "rank": 6,
+      "title": "法國7名警察涉暴力案 檢方求處18個月緩刑",
       "summary": [
-        "The Guardian：加迪艾森科特帶來了中東最稀有的商品：希望 |喬納森弗裡德蘭"
+        "法廣RFI：法國7名警察涉暴力案 檢方求處18個月緩刑"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "加迪艾森科特帶來了中東最稀有的商品：希望 |喬納森弗裡德蘭",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdUFxZXJ3S0dubmJnbVNIOEtmR0pBVWFNME12RFNMMmU2cnhGNW12elJTTEJrSklDMVdUYm43bmVOclU4SzA4a05DSUhDMDFaR2pJamJRWkR6eUd2M293c085NHhPdWlMLXMwbGxZSjBRa2RZclVRZ3pwSDU1MDU3dlo0blJKN2RnTTFmMmtuclBLQnlTRDVJWk1BdS1lSTRIcnZvOVBTU0pVaW90cDgtMEZqLTlOYUVDbDQ0UFpBWEpYYnNVWnc?oc=5"
+          "source": "法廣RFI",
+          "title": "法國7名警察涉暴力案 檢方求處18個月緩刑",
+          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261211-%E6%B3%95%E5%9C%8B7%E5%90%8D%E8%AD%A6%E5%AF%9F%E6%B6%89%E6%9A%B4%E5%8A%9B%E6%A1%88-%E6%AA%A2%E6%96%B9%E6%B1%82%E8%99%9518%E5%80%8B%E6%9C%88%E7%B7%A9%E5%88%91"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "馬克龍宣佈加強打擊加勒比地區毒品走私",
+      "summary": [
+        "法廣RFI：馬克龍宣佈加強打擊加勒比地區毒品走私"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "馬克龍宣佈加強打擊加勒比地區毒品走私",
+          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261211-%E9%A6%AC%E5%85%8B%E9%BE%8D%E5%AE%A3%E5%B8%83%E5%8A%A0%E5%BC%B7%E6%89%93%E6%93%8A%E5%8A%A0%E5%8B%92%E6%AF%94%E5%9C%B0%E5%8D%80%E6%AF%92%E5%93%81%E8%B5%B0%E7%A7%81"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "厄爾尼諾現象將罕見的海洋生物帶到了加州的表面：“海洋正在自我重組”",
+      "title": "國防開支：5年66.3兆日圓；政府和執政黨急於考慮修改三份檔案",
       "summary": [
-        "The Guardian：厄爾尼諾現象將罕見的海洋生物帶到了加州的表面：“海洋正在自我重組”"
+        "NHK新聞：國防開支：5年66.3兆日圓；政府和執政黨急於考慮修改三份檔案"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "厄爾尼諾現象將罕見的海洋生物帶到了加州的表面：“海洋正在自我重組”",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQckl6b2NqdFU4MEJCNThlbnhDS01vdndUVS12TnhzMnQ0aFk2b0Uwb3NlV0JuemhKMWVFZzQ1VnNQeXhJUmRqdGc4T01rNVdiM1hzMHl6azhldDRRVjFRanpUVko0Y2VnUDQ3RXp2VjczeXNtVmRkOFc0bEFWZzV3NWtpS1lqcFFTRU04MUMzNVBuVXpSbWoyNg?oc=5"
+          "source": "NHK新聞",
+          "title": "國防開支：5年66.3兆日圓；政府和執政黨急於考慮修改三份檔案",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90493"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "2026 年 100 位最佳女足球員：我們從資料中學到了什麼",
+      "title": "焦點在於延長國會期限和消費稅減免法案的投票。",
       "summary": [
-        "The Guardian：2026 年 100 位最佳女足球員：我們從資料中學到了什麼"
+        "NHK新聞：焦點在於延長國會期限和消費稅減免法案的投票。"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "2026 年 100 位最佳女足球員：我們從資料中學到了什麼",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3NLaEVIVzhEeFg4NTBlaDk2RG5XSGFRV0ZkMDhtYU0zVjVGTXkyaDFzd1R5N2hJQXo0Q2syNjA2aEJES2NGMFVWWjNfdHBfMGhRZkpLaXdpWk9kWlBqXzRqZlNzUWtUMUQ4ZC13RktPUHFwTjVBalZPc05wNFpUX0lDQUt1bjREbFdOX3FsQ1FDbGc3NDFSNmN6bEtGRW9PLXJuMUtmY2NOaTVucGtXWDdobmg5UQ?oc=5"
+          "source": "NHK新聞",
+          "title": "焦點在於延長國會期限和消費稅減免法案的投票。",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90494"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "吉姆·查諾斯表示他做空「很多」私募股權公司",
+      "title": "樂天證券資訊外洩；管理體係不健全，管理團隊責任突出",
       "summary": [
-        "Bloomberg Markets：吉姆·查諾斯表示他做空「很多」私募股權公司"
+        "NHK新聞：樂天證券資訊外洩；管理體係不健全，管理團隊責任突出"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "吉姆·查諾斯表示他做空「很多」私募股權公司",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/jim-chanos-says-he-s-short-a-lot-of-private-equity-companies"
+          "source": "NHK新聞",
+          "title": "樂天證券資訊外洩；管理體係不健全，管理團隊責任突出",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261211de90483"
         }
       ]
     }
