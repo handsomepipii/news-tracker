@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 07:57",
+  "updated_at": "2026-12-12 08:27",
   "taiwan": [
     {
       "rank": 1,
@@ -57,48 +57,6 @@
     },
     {
       "rank": 3,
-      "title": "孫德榮、巴鈺隔空交鋒  八點檔女星發聲：是紅才有資格講話嗎？",
-      "summary": [
-        "自由時報：孫德榮、巴鈺隔空交鋒  八點檔女星發聲：是紅才有資格講話嗎？",
-        "ETtoday：八點檔女星疑聲援巴鈺戰孫德榮　遊詩璟：紅才有資格講話嗎？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "孫德榮、巴鈺隔空交鋒  八點檔女星發聲：是紅才有資格講話嗎？",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5670379"
-        },
-        {
-          "source": "ETtoday",
-          "title": "八點檔女星疑聲援巴鈺戰孫德榮　遊詩璟：紅才有資格講話嗎？",
-          "url": "https://star.ettoday.net/news/3287384"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "德國百年車站陷鴿患難題 鴿糞堆積半世紀壓彎天花板",
-      "summary": [
-        "經濟日報：德國百年車站陷鴿患難題 鴿糞堆積半世紀壓彎天花板",
-        "自由時報：鴿子屎彈轟炸德國百年車站 大便堆積半世紀壓彎天花板"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "德國百年車站陷鴿患難題 鴿糞堆積半世紀壓彎天花板",
-          "url": "https://money.udn.com/money/story/5599/9935064"
-        },
-        {
-          "source": "自由時報",
-          "title": "鴿子屎彈轟炸德國百年車站 大便堆積半世紀壓彎天花板",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5670371"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "美光桃園新廠傳停工！臺南74億設安南廠 新案站穩3字頭",
       "summary": [
         "自由時報：美光桃園新廠傳停工！臺南74億設安南廠 新案站穩3字頭",
@@ -119,7 +77,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "房市面臨三扭曲金融怪象 房仲全聯會籲換屋期限延至3年",
       "summary": [
         "中時新聞：房市面臨三扭曲金融怪象 房仲全聯會籲換屋期限延至3年",
@@ -140,7 +98,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "快訊／逆轉地主第2種子！林昀儒、鄭怡靜3比1闖進年終賽決賽",
       "summary": [
         "ETtoday：快訊／逆轉地主第2種子！林昀儒、鄭怡靜3比1闖進年終賽決賽",
@@ -161,7 +119,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "藍海饌老闆驚傳失聯！全體員工發公告停業　官網也停用了",
       "summary": [
         "ETtoday：藍海饌老闆驚傳失聯！全體員工發公告停業　官網也停用了",
@@ -182,7 +140,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "巴黎法院外掌摑法國億萬富豪 80歲鐵路專家稱毫不後悔",
       "summary": [
         "自由時報：巴黎法院外掌摑法國億萬富豪 80歲鐵路專家稱毫不後悔",
@@ -203,7 +161,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "聯合國：阿拉伯地區飢餓問題加劇　投資農業減少衝突",
       "summary": [
         "經濟日報：聯合國：阿拉伯地區飢餓問題加劇　投資農業減少衝突",
@@ -222,42 +180,111 @@
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5670445"
         }
       ]
+    },
+    {
+      "rank": 9,
+      "title": "金主愛頻亮相只是預演？美媒：金正恩領導權可能由兒子繼承",
+      "summary": [
+        "自由時報：金主愛頻亮相只是預演？美媒：金正恩領導權可能由兒子繼承",
+        "經濟日報：金主愛頻亮相　美媒：金正恩領導權可能由男性子嗣繼承"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "金主愛頻亮相只是預演？美媒：金正恩領導權可能由兒子繼承",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5670452"
+        },
+        {
+          "source": "經濟日報",
+          "title": "金主愛頻亮相　美媒：金正恩領導權可能由男性子嗣繼承",
+          "url": "https://money.udn.com/money/story/5599/9935209"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "英國經濟成長停滯　歐股承壓收黑",
+      "summary": [
+        "自由時報：英國經濟成長停滯　歐股承壓收黑",
+        "經濟日報：英國經濟成長停滯　歐股承壓收黑"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "英國經濟成長停滯　歐股承壓收黑",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5670506"
+        },
+        {
+          "source": "經濟日報",
+          "title": "英國經濟成長停滯　歐股承壓收黑",
+          "url": "https://money.udn.com/money/story/5599/9935481"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "觀看：艾森科特是以色列新總理，那麼內塔尼亞胡現在怎麼辦？",
+      "title": "由於人工智慧，高盛可能會減少聘用初級銀行家",
       "summary": [
-        "BBC World：觀看：艾森科特是以色列新總理，那麼內塔尼亞胡現在怎麼辦？",
-        "CNBC：以色列新任總理加迪·艾森科特是誰？",
-        "BBC中文：加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理"
+        "Bloomberg Tech：由於人工智慧，高盛可能會減少聘用初級銀行家",
+        "Yahoo Finance：隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
+        "Bloomberg Markets：隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "BBC World",
-          "title": "觀看：艾森科特是以色列新總理，那麼內塔尼亞胡現在怎麼辦？",
-          "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
+          "source": "Bloomberg Tech",
+          "title": "由於人工智慧，高盛可能會減少聘用初級銀行家",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-may-hire-fewer-junior-bankers-due-to-ai-video"
         },
         {
-          "source": "CNBC",
-          "title": "以色列新任總理加迪·艾森科特是誰？",
-          "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html"
+          "source": "Yahoo Finance",
+          "title": "隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmhTQ1h6dXdia2FhUTVaSzhRbXJuRURUQk9RUVFKUmwyUHNYdDlRQXl1d1FjQml5U3g0Z1NwMlU3TV9hdHdRSnBWMHlfdUlOclNBbVp0V0x1cTVPVGJOakNpS0FnWndpQnFKbml6V2RQNmwtRl9YMlJDYzVhLU9aM3B6N2dvMW91b055cy1wQldqSWxRRk1sVnhzcGwzdw?oc=5"
         },
         {
-          "source": "BBC中文",
-          "title": "加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理",
-          "url": "https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad?at_medium=RSS&at_campaign=rss"
+          "source": "Bloomberg Markets",
+          "title": "隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-video"
         }
       ]
     },
     {
       "rank": 2,
+      "title": "據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
+      "summary": [
+        "The Verge：據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
+        "Financial Times：Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
+        "Bloomberg Markets：Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "The Verge",
+          "title": "據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
+          "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal"
+        },
+        {
+          "source": "Financial Times",
+          "title": "Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
+          "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
       "summary": [
         "CNBC：在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
-        "Investing.com：OpenAI 推出 GPT-6.3 Astra，尋求與 Anthropic 保持同步"
+        "Investing.com：OpenAIGPT-6.3 Astra，尋求與Anthropic保持同步"
       ],
       "media_count": 2,
       "links": [
@@ -268,29 +295,8 @@
         },
         {
           "source": "Investing.com",
-          "title": "OpenAI 推出 GPT-6.3 Astra，尋求與 Anthropic 保持同步",
+          "title": "OpenAIGPT-6.3 Astra，尋求與Anthropic保持同步",
           "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "汽車炸彈襲擊基輔市中心，明顯有針對性的襲擊造成四人死亡",
-      "summary": [
-        "BBC World：汽車炸彈襲擊基輔市中心，明顯有針對性的襲擊造成四人死亡",
-        "NHK新聞：基輔市中心汽車爆炸造成四人死亡，當局正在將其作為恐怖攻擊進行調查"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "汽車炸彈襲擊基輔市中心，明顯有針對性的襲擊造成四人死亡",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "基輔市中心汽車爆炸造成四人死亡，當局正在將其作為恐怖攻擊進行調查",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261211de90454"
         }
       ]
     },
@@ -359,22 +365,22 @@
     },
     {
       "rank": 7,
-      "title": "由於人工智慧，高盛可能會減少聘用初級銀行家",
+      "title": "以色列新任總理加迪·艾森科特是誰？",
       "summary": [
-        "Bloomberg Tech：由於人工智慧，高盛可能會減少聘用初級銀行家",
-        "Yahoo Finance：隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘"
+        "CNBC：以色列新任總理加迪·艾森科特是誰？",
+        "BBC中文：加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "由於人工智慧，高盛可能會減少聘用初級銀行家",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-may-hire-fewer-junior-bankers-due-to-ai-video"
+          "source": "CNBC",
+          "title": "以色列新任總理加迪·艾森科特是誰？",
+          "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html"
         },
         {
-          "source": "Yahoo Finance",
-          "title": "隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmhTQ1h6dXdia2FhUTVaSzhRbXJuRURUQk9RUVFKUmwyUHNYdDlRQXl1d1FjQml5U3g0Z1NwMlU3TV9hdHdRSnBWMHlfdUlOclNBbVp0V0x1cTVPVGJOakNpS0FnWndpQnFKbml6V2RQNmwtRl9YMlJDYzVhLU9aM3B6N2dvMW91b055cy1wQldqSWxRRk1sVnhzcGwzdw?oc=5"
+          "source": "BBC中文",
+          "title": "加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理",
+          "url": "https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -401,43 +407,43 @@
     },
     {
       "rank": 9,
-      "title": "Netflix 擊敗福斯贏得 FIFA 男子世界盃轉播權",
+      "title": "川普稱普丁同意在烏克蘭戰爭中“假期停火”",
       "summary": [
-        "Bloomberg Tech：Netflix 擊敗福斯贏得 FIFA 男子世界盃轉播權",
-        "CNBC：Netflix 擊敗亞馬遜、Fox-Univision 競得美國 2030 年和 2034 年世界盃轉播權"
+        "CNBC：川普稱普丁同意在烏克蘭戰爭中“假期停火”",
+        "Financial Times：川普稱普丁同意烏克蘭假期停火"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "Netflix 擊敗福斯贏得 FIFA 男子世界盃轉播權",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-video"
+          "source": "CNBC",
+          "title": "川普稱普丁同意在烏克蘭戰爭中“假期停火”",
+          "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
         },
         {
-          "source": "CNBC",
-          "title": "Netflix 擊敗亞馬遜、Fox-Univision 競得美國 2030 年和 2034 年世界盃轉播權",
-          "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+          "source": "Financial Times",
+          "title": "川普稱普丁同意烏克蘭假期停火",
+          "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
+      "title": "Netflix 贏得 2030 年和 2034 年 FIFA 世界盃轉播權",
       "summary": [
-        "The Verge：Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
-        "Financial Times：Netflix strikes deal worth at least $3.5bn to stream World Cup in US"
+        "Investing.com：Netflix 贏得 2030 年和 2034 年 FIFA 世界盃轉播權",
+        "CNBC：Netflix擊敗亞馬遜、Fox-Univision競得美國2030年和2034年世界盃轉播權"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "The Verge",
-          "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
-          "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal"
+          "source": "Investing.com",
+          "title": "Netflix 贏得 2030 年和 2034 年 FIFA 世界盃轉播權",
+          "url": "https://www.investing.com/news/stock-market-news/netflix-wins-fifa-world-cup-rights-for-2030-and-2034-93CH-5082467"
         },
         {
-          "source": "Financial Times",
-          "title": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
-          "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1"
+          "source": "CNBC",
+          "title": "Netflix擊敗亞馬遜、Fox-Univision競得美國2030年和2034年世界盃轉播權",
+          "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
         }
       ]
     }
