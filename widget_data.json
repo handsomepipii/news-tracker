@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 18:56",
+  "updated_at": "2026-12-12 19:26",
   "taiwan": [
     {
       "rank": 1,
@@ -24,27 +24,6 @@
     },
     {
       "rank": 2,
-      "title": "雲林今晨14.8度！ 北東濕涼 3地防區域性大雨",
-      "summary": [
-        "自由時報：雲林今晨14.8度！ 北東濕涼 3地防區域性大雨",
-        "ETtoday：今2地雨較大　週一「低溫16度」北東濕涼"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "雲林今晨14.8度！ 北東濕涼 3地防區域性大雨",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5670522"
-        },
-        {
-          "source": "ETtoday",
-          "title": "今2地雨較大　週一「低溫16度」北東濕涼",
-          "url": "https://www.ettoday.net/news/20261212/3287546.htm"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "OpenAI GPT-6.3 Astra釋出: 用量增三倍、可理解影音、最長連續推理24小時",
       "summary": [
         "自由時報：OpenAI GPT-6.3 Astra釋出: 用量增三倍、可理解影音、最長連續推理24小時",
@@ -65,7 +44,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
       "summary": [
         "ETtoday：俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
@@ -86,7 +65,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "韓旅客好奇：高鐵椅背長「小蘑菇」？　釣出官方解答",
       "summary": [
         "ETtoday：韓旅客好奇：高鐵椅背長「小蘑菇」？　釣出官方解答",
@@ -107,7 +86,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "臺中婦倒垃圾被盯上！男假喊「錢掉了」扯斷金鍊 嗆打死你下場曝",
       "summary": [
         "自由時報：臺中婦倒垃圾被盯上！男假喊「錢掉了」扯斷金鍊 嗆打死你下場曝",
@@ -128,7 +107,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "拜託立院速審總預算　賴清德：讓國人能在農曆年前拿到普發1萬",
       "summary": [
         "ETtoday：拜託立院速審總預算　賴清德：讓國人能在農曆年前拿到普發1萬",
@@ -149,7 +128,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美參院透過臨時撥款　明年3/19前可免政府停擺",
       "summary": [
         "經濟日報：美參院透過臨時撥款　明年3/19前可免政府停擺",
@@ -170,7 +149,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "雨中開跑驚魂！宜蘭礁溪馬拉松6旬男終點前倒地 CPR急救恢復心跳",
       "summary": [
         "自由時報：雨中開跑驚魂！宜蘭礁溪馬拉松6旬男終點前倒地 CPR急救恢復心跳",
@@ -191,7 +170,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普自家高爾夫球場辦G20　白宮護航稱不會從中獲利",
       "summary": [
         "經濟日報：川普自家高爾夫球場辦G20　白宮護航稱不會從中獲利",
@@ -208,6 +187,27 @@
           "source": "自由時報",
           "title": "川普自家高爾夫球場辦G20 白宮護航稱不會從中獲利",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5670694"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "心虛露餡！通緝犯違規見警拔腿狂奔 警百米衝刺當街壓制",
+      "summary": [
+        "自由時報：心虛露餡！通緝犯違規見警拔腿狂奔 警百米衝刺當街壓制",
+        "TVBS新聞：見警方接近...男拔腿狂奔 警民逮「通緝犯」｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "心虛露餡！通緝犯違規見警拔腿狂奔 警百米衝刺當街壓制",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5670750"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "見警方接近...男拔腿狂奔 警民逮「通緝犯」｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GeG9nXzAtaXhfSlpqTGY2c2Z0SEczXzVCcW9QejNNQ1JvNHNmR0tWRkhCMm5VVkdnRnA2MXRrRWhsN0RJcTRpdWdscDVLLUI5NEQzWWNB?oc=5"
         }
       ]
     }
@@ -278,66 +278,6 @@
     },
     {
       "rank": 4,
-      "title": "一週韓娛：《可能的愛》北美狂攬三獎 NewJeans官宣二人組迴歸",
-      "summary": [
-        "韓聯社：一週韓娛：《可能的愛》北美狂攬三獎 NewJeans官宣二人組迴歸"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "韓聯社",
-          "title": "一週韓娛：《可能的愛》北美狂攬三獎 NewJeans官宣二人組迴歸",
-          "url": "https://cn.yna.co.kr/view/ACK20261211000400881"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "利蒂西亞詹姆斯 (Letitia James) 表示，由於民主黨為 AOC 掃清道路，她不會競選參議員",
-      "summary": [
-        "Washington Post：利蒂西亞詹姆斯 (Letitia James) 表示，由於民主黨為 AOC 掃清道路，她不會競選參議員"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "利蒂西亞詹姆斯 (Letitia James) 表示，由於民主黨為 AOC 掃清道路，她不會競選參議員",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYlN2SkNtZktoWVU4MF9aZnFYX1BmN2Vidm1sSkg3ZzNfWS01YUhRM2w1c0NhRm9CREpPNWx2Y2ZST2RuZlRrZkRTNWI0UUh4MlNOTHZVdEtqa0cxWkt4bGxERk1ZUGJpRUtINVU0RUxyOEp3aklTS3dRbndLZENrOFI5LW9iZ21vWERuNFVSeUtDenA3bG9RUUlnNHJDMG43RWdsZGtxeVVKSlA1RmlFbkRPZlU?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "主要中斷：數百萬客戶無法存取 401(k) 時需要了解什麼",
-      "summary": [
-        "CNBC：主要中斷：數百萬客戶無法存取 401(k) 時需要了解什麼"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "主要中斷：數百萬客戶無法存取 401(k) 時需要了解什麼",
-          "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Google 的 SynthID 目前正在檢查 C2PA 後設定資料",
-      "summary": [
-        "The Verge：Google 的 SynthID 目前正在檢查 C2PA 後設定資料"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "The Verge",
-          "title": "Google 的 SynthID 目前正在檢查 C2PA 後設定資料",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "WTI原油期貨跌至每桶75美元，創約4個月來最低水平",
       "summary": [
         "NHK新聞：WTI原油期貨跌至每桶75美元，創約4個月來最低水平"
@@ -352,7 +292,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 5,
       "title": "AI會怎樣改變商學院？",
       "summary": [
         "FT中文網：AI會怎樣改變商學院？"
@@ -367,7 +307,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 6,
       "title": "如何使董事會執行更有效？",
       "summary": [
         "FT中文網：如何使董事會執行更有效？"
@@ -378,6 +318,66 @@
           "source": "FT中文網",
           "title": "如何使董事會執行更有效？",
           "url": "https://www.ftchinese.com/story/f0083473-8078-4858-aea2-743f0805c4eb"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "第一代農民工已經老去，他們該如何退休？",
+      "summary": [
+        "FT中文網：第一代農民工已經老去，他們該如何退休？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "FT中文網",
+          "title": "第一代農民工已經老去，他們該如何退休？",
+          "url": "https://www.ftchinese.com/story/c01448e7-26b3-44dd-8184-fb22569fd8d5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "CMBS 債券持有人遭受前所未有的 100% 損失",
+      "summary": [
+        "Bloomberg Markets：CMBS 債券持有人遭受前所未有的 100% 損失"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "CMBS 債券持有人遭受前所未有的 100% 損失",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "德州調查確定了價值 1,670 億美元的現場電力專案",
+      "summary": [
+        "Bloomberg Tech：德州調查確定了價值 1,670 億美元的現場電力專案"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "德州調查確定了價值 1,670 億美元的現場電力專案",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/texas-survey-identifies-167-billion-of-on-site-power-projects"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "隨著油價回落，人工智慧股票反彈",
+      "summary": [
+        "Bloomberg Tech：隨著油價回落，人工智慧股票反彈"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "隨著油價回落，人工智慧股票反彈",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video"
         }
       ]
     }
