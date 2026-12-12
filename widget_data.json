@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 10:56",
+  "updated_at": "2026-12-12 11:26",
   "taiwan": [
     {
       "rank": 1,
@@ -221,33 +221,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "由於人工智慧，高盛可能會減少聘用初級銀行家",
-      "summary": [
-        "Bloomberg Tech：由於人工智慧，高盛可能會減少聘用初級銀行家",
-        "Yahoo Finance：隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
-        "Bloomberg Markets：隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "由於人工智慧，高盛可能會減少聘用初級銀行家",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-may-hire-fewer-junior-bankers-due-to-ai-video"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmhTQ1h6dXdia2FhUTVaSzhRbXJuRURUQk9RUVFKUmwyUHNYdDlRQXl1d1FjQml5U3g0Z1NwMlU3TV9hdHdRSnBWMHlfdUlOclNBbVp0V0x1cTVPVGJOakNpS0FnWndpQnFKbml6V2RQNmwtRl9YMlJDYzVhLU9aM3B6N2dvMW91b055cy1wQldqSWxRRk1sVnhzcGwzdw?oc=5"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-video"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
       "summary": [
         "The Verge：據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
@@ -274,7 +247,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
       "summary": [
         "CNBC：在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
@@ -291,6 +264,27 @@
           "source": "Investing.com",
           "title": "OpenAIGPT-6.3 Astra，尋求與Anthropic保持同步",
           "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
+      "summary": [
+        "Yahoo Finance：隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
+        "Bloomberg Markets：隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmhTQ1h6dXdia2FhUTVaSzhRbXJuRURUQk9RUVFKUmwyUHNYdDlRQXl1d1FjQml5U3g0Z1NwMlU3TV9hdHdRSnBWMHlfdUlOclNBbVp0V0x1cTVPVGJOakNpS0FnWndpQnFKbml6V2RQNmwtRl9YMlJDYzVhLU9aM3B6N2dvMW91b055cy1wQldqSWxRRk1sVnhzcGwzdw?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-video"
         }
       ]
     },
@@ -422,16 +416,16 @@
     },
     {
       "rank": 10,
-      "title": "為什麼Frontier股票今天飆漲？",
+      "title": "為什麼維京股票今天上漲？",
       "summary": [
-        "Investing.com：為什麼Frontier股票今天飆漲？"
+        "Investing.com：為什麼維京股票今天上漲？"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Investing.com",
-          "title": "為什麼Frontier股票今天飆漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-frontier-stock-surging-today-93CH-5082322"
+          "title": "為什麼維京股票今天上漲？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-viking-stock-rallying-today-93CH-5082383"
         }
       ]
     }
