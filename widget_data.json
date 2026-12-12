@@ -1,30 +1,24 @@
 {
-  "updated_at": "2026-12-12 17:25",
+  "updated_at": "2026-12-12 17:55",
   "taiwan": [
     {
       "rank": 1,
-      "title": "美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷",
+      "title": "雲林驗票完成！劉建國陣營統計仍勝173票 律師建議張嘉郡提「選舉無效」",
       "summary": [
-        "自由時報：美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷",
-        "經濟日報：美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷",
-        "ETtoday：快訊／美國威州伊斯蘭中心爆槍擊2死1傷　行兇畫面瘋傳"
+        "自由時報：雲林驗票完成！劉建國陣營統計仍勝173票 律師建議張嘉郡提「選舉無效」",
+        "ETtoday：雲林縣長驗票落幕！張嘉郡律師曝350張爭議票　將建議提選舉無效"
       ],
-      "media_count": 3,
+      "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5670519"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷",
-          "url": "https://money.udn.com/money/story/5599/9935548"
+          "title": "雲林驗票完成！劉建國陣營統計仍勝173票 律師建議張嘉郡提「選舉無效」",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670884"
         },
         {
           "source": "ETtoday",
-          "title": "快訊／美國威州伊斯蘭中心爆槍擊2死1傷　行兇畫面瘋傳",
-          "url": "https://www.ettoday.net/news/20261212/3287439.htm"
+          "title": "雲林縣長驗票落幕！張嘉郡律師曝350張爭議票　將建議提選舉無效",
+          "url": "https://www.ettoday.net/news/20261212/3287674.htm"
         }
       ]
     },
@@ -221,27 +215,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "股市下跌後穩",
-      "summary": [
-        "WSJ Markets：股市下跌後穩",
-        "Investing.com：美國股市收盤時漲跌互現；道瓊工業指數下跌 0.32%"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "WSJ Markets",
-          "title": "股市下跌後穩",
-          "url": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美國股市收盤時漲跌互現；道瓊工業指數下跌 0.32%",
-          "url": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-032-5082709"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "參議院透過撥款法案以避免美國政府關門",
       "summary": [
         "BBC World：參議院透過撥款法案以避免美國政府關門",
@@ -262,122 +235,137 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "由於網路攻擊影響美國各地政府網站，馬裡蘭州宣佈進入緊急狀態",
+      "rank": 2,
+      "title": "美國國會中國委員會列12名中國政治犯，籲納入G20及美中會談",
       "summary": [
-        "The Guardian：由於網路攻擊影響美國各地政府網站，馬裡蘭州宣佈進入緊急狀態"
+        "法廣RFI：美國國會中國委員會列12名中國政治犯，籲納入G20及美中會談"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "由於網路攻擊影響美國各地政府網站，馬裡蘭州宣佈進入緊急狀態",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUTRFTm42eC1NZUpXSURMY255QTM3ZVBZSXdsODRCQkxHdHV2VjBNczY4TFhDSkFyWDBtSXJNR1p6aERvOF9WZm5tRFFSanpTY3VKWHNPOXhORDB4RjE0UU5xbnRENGtOWTZjSkFFNkFPLWdSczRGVktJWnZZQ3VyRFNQQ1hyZw?oc=5"
+          "source": "法廣RFI",
+          "title": "美國國會中國委員會列12名中國政治犯，籲納入G20及美中會談",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261211-%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E4%B8%AD%E5%9C%8B%E5%A7%94%E5%93%A1%E6%9C%83%E5%88%9712%E5%90%8D%E4%B8%AD%E5%9C%8B%E6%94%BF%E6%B2%BB%E7%8A%AF%EF%BC%8C%E7%B1%B2%E7%B4%8D%E5%85%A5g20%E5%8F%8A%E7%BE%8E%E4%B8%AD%E6%9C%83%E8%AB%87"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "美俄領導人就烏克蘭臨時停火、新年假期等達成協議。",
+      "summary": [
+        "NHK新聞：美俄領導人就烏克蘭臨時停火、新年假期等達成協議。"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "美俄領導人就烏克蘭臨時停火、新年假期等達成協議。",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "衛報對擴充套件人類胚胎研究的看法：達成共識的可能性不大，但仍有前進的方向 |社論",
+      "title": "我們不能讓億萬富翁科技執行長制定規則 |伊麗莎白沃倫",
       "summary": [
-        "The Guardian：衛報對擴充套件人類胚胎研究的看法：達成共識的可能性不大，但仍有前進的方向 |社論"
+        "The Guardian：我們不能讓億萬富翁科技執行長制定規則 |伊麗莎白沃倫"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "衛報對擴充套件人類胚胎研究的看法：達成共識的可能性不大，但仍有前進的方向 |社論",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWlVWG15eGd2NXZFNE13R2R6V20yY3lQUUlMWEZSZEpJNFF6UzNZM1hCV0FBcjNjeDRfYmVXTW05YmcxMUNkYzVOMDVkSlhuWUxtRmRGOGVrZFhvSTNLSXRnNXd0NnIybU0xYkJhcFpnV2t5ajgzd1J4UDVWclVJVHR1SWY0SF9hbFVUMTlBNUxBYmRNYjBxRHpNR0Zfdm1PbmR0R3M1cl9vSjhlQzRTaFlPck9tRC1Ed2NrY3lYZ0VsUlpzRmVTMUMyRTlBU0I2ODg5RTVQN2Jxekdnbk04Tk5JcmI3cHZoV01n?oc=5"
+          "title": "我們不能讓億萬富翁科技執行長制定規則 |伊麗莎白沃倫",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVlZjOFl3d0JlOUU4RWo2N0NTeGZrYTlxTEZPZ3lYTUc3OGpuZlg0c3FjbzdBTnRvQ1d3b3VmZGdwZ3NkOFdCVlcwcmZGbGlZWGtVR0JwLWx6bGJmNmlzTnRKR0FsOWpzWk5hajhGVHlEcVpHZWx0Yk5selMtRjE5R0ZGYnMtUkFncGc2RExaSmYwbUR4?oc=5"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "CDC 將麻疹死亡人數提高至 17 人，解決了有關資料的爭議",
+      "title": "澳洲人已經厭倦了將資料交給不值得信任的公司。是時候加重處罰了",
       "summary": [
-        "Washington Post：CDC 將麻疹死亡人數提高至 17 人，解決了有關資料的爭議"
+        "The Guardian：澳洲人已經厭倦了將資料交給不值得信任的公司。是時候加重處罰了"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "CDC 將麻疹死亡人數提高至 17 人，解決了有關資料的爭議",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaTdDMUFzUEtCN2ltd1dEeXdELURkcjRHLS1YTVFMbXJETkZ2RUtmS1Y0QnpVYUlhWTFpc3FldFhUUUEtVkUyNk5mdk1ObW5NTzBRR2NSVjlnZWZBMm1ZLS1rTk5xQnp4blhnRmQxR3dCamtPbE1fVTN1NnN5b0lvYVNMUUdBN21mRkdKLUZKOXlZczB5NWI3WlpyWDRkUlg3eEFsUlc2T1Awb2p5WEtvTk1feU1VSWpMUHd0TlF3?oc=5"
+          "source": "The Guardian",
+          "title": "澳洲人已經厭倦了將資料交給不值得信任的公司。是時候加重處罰了",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLXpSQURtbGFaa1c0UnZNSlNYU3JvOGNBelBsVEV3UkUyZ0drM05zODJqSHZ6UzFrNHc5WTM2Yk9XLUhIUHI4dTlCblAxOGk4RlNTM0pPcVpMdFZXMTlibWw3RVppSnc0RS1mWjdCT3ZYMUFIT0lkbkp4R191bVBCWHc2NDJRcmF0WEpqY0NrX1RQRHFVRUNBT2p6VS1pazhYZzNHbW8wZzB1VFpzUTlmWExCYkdqLUtyZjBBWWZMOFFXNDhsZm9oa0ZpNk45bm41OGxtd0RsMFNEY21fdExRU2VaMndieUJ6bTctMElqWFo2Q2ZMb1VUZWgzRGIzZWw3TUd4UTNNNHk3QkU?oc=5"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲",
+      "title": "與卡里康納一起深入瞭解耐吉的籃球策略",
       "summary": [
-        "Bloomberg Markets：Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲"
+        "Bloomberg Markets：與卡里康納一起深入瞭解耐吉的籃球策略"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video"
+          "title": "與卡里康納一起深入瞭解耐吉的籃球策略",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-nike-s-basketball-strategy-with-karie-conner-video"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "咖啡桌上必讀書籍",
+      "title": "Covid-19 爆發時川普的白宮內部",
       "summary": [
-        "Bloomberg Markets：咖啡桌上必讀書籍"
+        "Bloomberg Markets：Covid-19 爆發時川普的白宮內部"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "咖啡桌上必讀書籍",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/must-read-coffee-table-books-video"
+          "title": "Covid-19 爆發時川普的白宮內部",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-trump-s-white-house-as-covid-19-took-hold-video"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "最高法院將考慮川普在紐約和內華達州任命的檢察官的爭議",
+      "title": "美國證券交易委員會 (SEC) 著手整頓賣空者和證券借貸報告",
       "summary": [
-        "CNBC：最高法院將考慮川普在紐約和內華達州任命的檢察官的爭議"
+        "Bloomberg Markets：美國證券交易委員會 (SEC) 著手整頓賣空者和證券借貸報告"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNBC",
-          "title": "最高法院將考慮川普在紐約和內華達州任命的檢察官的爭議",
-          "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+          "source": "Bloomberg Markets",
+          "title": "美國證券交易委員會 (SEC) 著手整頓賣空者和證券借貸報告",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "隨著人工智慧需求推動成長，Snowflake 被 TD Cowen 評為 2027 年最佳軟體選擇",
+      "title": "佳士得執行長布倫南 (Brennan) 預計 2026 年銷售額將達到 8.5B 美元",
       "summary": [
-        "Investing.com：隨著人工智慧需求推動成長，Snowflake 被 TD Cowen 評為 2027 年最佳軟體選擇"
+        "Bloomberg Tech：佳士得執行長布倫南 (Brennan) 預計 2026 年銷售額將達到 8.5B 美元"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "隨著人工智慧需求推動成長，Snowflake 被 TD Cowen 評為 2027 年最佳軟體選擇",
-          "url": "https://www.investing.com/news/stock-market-news/snowflake-named-td-cowens-top-software-pick-for-2027-as-ai-demand-drives-growth-5082716"
+          "source": "Bloomberg Tech",
+          "title": "佳士得執行長布倫南 (Brennan) 預計 2026 年銷售額將達到 8.5B 美元",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/christie-s-ceo-brennan-on-8-5b-haul-in-2026-video"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "墨西哥股市收盤走低； S&P/BMV IPC 下跌 0.54%",
+      "title": "對於德州資料中心來說，節約用水意味著使用更多電力",
       "summary": [
-        "Investing.com：墨西哥股市收盤走低； S&P/BMV IPC 下跌 0.54%"
+        "Bloomberg Tech：對於德州資料中心來說，節約用水意味著使用更多電力"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "墨西哥股市收盤走低； S&P/BMV IPC 下跌 0.54%",
-          "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-054-5082701"
+          "source": "Bloomberg Tech",
+          "title": "對於德州資料中心來說，節約用水意味著使用更多電力",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power"
         }
       ]
     }
