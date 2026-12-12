@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-12 14:56",
+  "updated_at": "2026-12-12 15:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人",
-      "summary": [
-        "自由時報：川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人",
-        "經濟日報：川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人",
-        "ETtoday：川普稱普丁同意新年假期停火！　俄烏最大規模換俘3404人"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5670514"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普稱普丁同意新年假期俄烏停火　敲定新一波換俘3404人",
-          "url": "https://money.udn.com/money/story/5599/9935502"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川普稱普丁同意新年假期停火！　俄烏最大規模換俘3404人",
-          "url": "https://www.ettoday.net/news/20261212/3287433.htm"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷",
       "summary": [
         "自由時報：美國密爾瓦基市伊斯蘭中心傳槍擊　媒體：1死1傷",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "AI恐威脅數位加密防線　OpenAI推新模型並強化安全性",
       "summary": [
         "自由時報：AI恐威脅數位加密防線　OpenAI推新模型並強化安全性",
@@ -77,28 +50,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "《臺北時報》 曹：核廢料需要共識",
-      "summary": [
-        "自由時報：《臺北時報》 曹：核廢料需要共識",
-        "中時新聞：核廢料有解認定「中央不同調」？卓榮泰：乾式貯存依法還不算"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "《臺北時報》 曹：核廢料需要共識",
-          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5670479"
-        },
-        {
-          "source": "中時新聞",
-          "title": "核廢料有解認定「中央不同調」？卓榮泰：乾式貯存依法還不算",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwcDQ4bFhjWmlpOUF2OEtmcTRKZW1mLThwXzV5WU14dVRpSTk0aDlkMEp0b1dsa3NCRVNqNzVTWGtBWE8tVlJZSVlpMU9oSGQ2alkxM0VKeG1yRnRlLVRnNGx6bEhOaDVfLWloS0Z3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "東北季風減弱「東雨西晴、北濕南乾」　3地區大雨",
       "summary": [
         "ETtoday：東北季風減弱「東雨西晴、北濕南乾」　3地區大雨",
@@ -119,7 +71,28 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "title": "OpenAI GPT-6.3 Astra釋出: 用量增三倍、可理解影音、最長連續推理24小時",
+      "summary": [
+        "自由時報：OpenAI GPT-6.3 Astra釋出: 用量增三倍、可理解影音、最長連續推理24小時",
+        "INSIDE硬塞：OpenAI 推出 GPT-6.3 Astra！首度原生理解影音，AI 代理可獨立工作逾 24 小時"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "OpenAI GPT-6.3 Astra釋出: 用量增三倍、可理解影音、最長連續推理24小時",
+          "url": "https://ai.ltn.com.tw/article/breakingnews/5670534"
+        },
+        {
+          "source": "INSIDE硬塞",
+          "title": "OpenAI 推出 GPT-6.3 Astra！首度原生理解影音，AI 代理可獨立工作逾 24 小時",
+          "url": "https://www.inside.com.tw/article/43154-openai-gpt-6-3-astra-native-video-audio"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
       "summary": [
         "ETtoday：俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
@@ -140,7 +113,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "驚悚！中和女子半夜任意攔車  橫躺路中央遭12車輾斃",
       "summary": [
         "自由時報：驚悚！中和女子半夜任意攔車  橫躺路中央遭12車輾斃",
@@ -161,7 +134,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "拜託立院速審總預算　賴清德：讓國人能在農曆年前拿到普發1萬",
       "summary": [
         "ETtoday：拜託立院速審總預算　賴清德：讓國人能在農曆年前拿到普發1萬",
@@ -182,7 +155,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "美參院透過臨時撥款　明年3/19前可免政府停擺",
       "summary": [
         "經濟日報：美參院透過臨時撥款　明年3/19前可免政府停擺",
@@ -203,7 +176,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "雨中開跑驚魂！宜蘭礁溪馬拉松6旬男終點前倒地 CPR急救恢復心跳",
       "summary": [
         "自由時報：雨中開跑驚魂！宜蘭礁溪馬拉松6旬男終點前倒地 CPR急救恢復心跳",
@@ -222,32 +195,32 @@
           "url": "https://www.ettoday.net/news/20261212/3287588.htm"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "川普自家高爾夫球場辦G20　白宮護航稱不會從中獲利",
+      "summary": [
+        "經濟日報：川普自家高爾夫球場辦G20　白宮護航稱不會從中獲利",
+        "自由時報：川普自家高爾夫球場辦G20 白宮護航稱不會從中獲利"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普自家高爾夫球場辦G20　白宮護航稱不會從中獲利",
+          "url": "https://money.udn.com/money/story/5599/9935983"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普自家高爾夫球場辦G20 白宮護航稱不會從中獲利",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5670694"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
-      "summary": [
-        "CNBC：在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
-        "Investing.com：OpenAIGPT-6.3 Astra，尋求與Anthropic保持同步"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
-          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
-        },
-        {
-          "source": "Investing.com",
-          "title": "OpenAIGPT-6.3 Astra，尋求與Anthropic保持同步",
-          "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "馬裡蘭州在各州遭受網路安全攻擊後宣佈進入緊急狀態",
       "summary": [
         "Bloomberg Tech：馬裡蘭州在各州遭受網路安全攻擊後宣佈進入緊急狀態",
@@ -268,7 +241,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
       "summary": [
         "Financial Times：Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
@@ -289,7 +262,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "印度莫迪抵達多倫多尋求加拿大貿易協議",
       "summary": [
         "Bloomberg Markets：印度莫迪抵達多倫多尋求加拿大貿易協議",
@@ -310,7 +283,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "股市下跌後穩",
       "summary": [
         "WSJ Markets：股市下跌後穩",
@@ -331,7 +304,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "參議院透過撥款法案以避免美國政府關門",
       "summary": [
         "BBC World：參議院透過撥款法案以避免美國政府關門",
@@ -352,22 +325,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Investing.com 本週精選股票",
-      "summary": [
-        "Investing.com：Investing.com 本週精選股票"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "Investing.com 本週精選股票",
-          "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-of-the-week-5082526"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "title": "三得利因網路攻擊暫停出貨，使用替代系統恢復出貨",
       "summary": [
         "NHK新聞：三得利因網路攻擊暫停出貨，使用替代系統恢復出貨"
@@ -382,32 +340,62 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "胡-鄧尼特？主要嫌疑人死亡後，貓頭鷹襲擊人群的謎團加深",
+      "rank": 7,
+      "title": "Palantir 的 NHS 資料合約成本增加兩倍，達到 5.7 億英鎊",
       "summary": [
-        "The Guardian：胡-鄧尼特？主要嫌疑人死亡後，貓頭鷹襲擊人群的謎團加深"
+        "The Guardian：Palantir 的 NHS 資料合約成本增加兩倍，達到 5.7 億英鎊"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "胡-鄧尼特？主要嫌疑人死亡後，貓頭鷹襲擊人群的謎團加深",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZlRuZGRLakV3WU9KaWN6WC1aamJnOW9TaTBiZEtHdjMwUUtCRXlYOTJfNFVkS0UxSUduVTZSSzFIdXA2X25YZGhRbURKUEhhUlJPYnBhTXF2TzNFNXR0dS1wNUJPejJvVlpNMzZtMGpmanNwUnYyQnVYQVRqWnBBenhyQWVfdWc?oc=5"
+          "title": "Palantir 的 NHS 資料合約成本增加兩倍，達到 5.7 億英鎊",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFdBa3Fuc1FtVGNfWXRXX0otQkFaODl3bXBSWjVlWDVnUGVPUlJibUd0OFNaMlFTcVNpTkxPWmQxXzRwUDJkNEhGakhpVk1ESmFZamNxQ3MxaWdJeEJiUnlNTk9PeWltcHFOdzRETzFQZXJ0cy1KT29ybEZEbEJIQVlVOFVsTFo5cmxIUm1HdElINUJHRUh3WEd4Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "布蒂吉格讀書講座要 885 美元？ 2028 年的競爭者可能在 12 個城市銷售一空。",
+      "summary": [
+        "Washington Post：布蒂吉格讀書講座要 885 美元？ 2028 年的競爭者可能在 12 個城市銷售一空。"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "布蒂吉格讀書講座要 885 美元？ 2028 年的競爭者可能在 12 個城市銷售一空。",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTVNBOTFJcWV4R0xaWXRVVEthMGxFSHQ3S0JqWjVhRUwzVmdkcnp4ZVFBNzdEUXZOdkFQbTJiU28zQXlKMGNtbnJFTGFSYm1CbEJHaGJseFpEdHV1X0k0eXlkQ2d0WGpRUmoycFFCa0RCTjRmMnJjQ1hxMWpxWUtONnR6LUFEUDFCVVVHc1ptQmFFcW5KdlhYUlFDcGNnd1lOM0pCcWd2dzRwQ0ZCNEQxS0sweVlhZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "聯準會沃勒稱他閱讀了川普的電子郵件，然後將其刪除",
+      "summary": [
+        "Bloomberg Markets：聯準會沃勒稱他閱讀了川普的電子郵件，然後將其刪除"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "聯準會沃勒稱他閱讀了川普的電子郵件，然後將其刪除",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-waller-says-he-read-trump-s-email-deleted-it"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "託馬斯·米尼在擔任編輯三年半後離開格蘭塔",
+      "title": "日產汽車將投資 14 億美元建設美國工廠",
       "summary": [
-        "The Guardian：託馬斯·米尼在擔任編輯三年半後離開格蘭塔"
+        "Bloomberg Markets：日產汽車將投資 14 億美元建設美國工廠"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "託馬斯·米尼在擔任編輯三年半後離開格蘭塔",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDB4Qno2WFlxQ1RPWldfTjVvX0x0WW5HdmRQakQ4ZGQ1d0VoZjAtbHRwUklGczl3MDhnWC1lazA5aTdCdkd1a09VMWtIblhRMlM0QW82STNVbExmaWt3dlA3TjFsR19NaGd2Y05KRjVaRWV0VXIyelhGNXV2WDN6Z3JabUhlZ0lIRjlLdHNlZERNR0hlWDV3Rk9ybXgtaEdDZjlpY2o0VVlpZTZtZkVUT2tR?oc=5"
+          "source": "Bloomberg Markets",
+          "title": "日產汽車將投資 14 億美元建設美國工廠",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video"
         }
       ]
     }
