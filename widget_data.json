@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 11:55",
+  "updated_at": "2026-12-12 12:25",
   "taiwan": [
     {
       "rank": 1,
@@ -380,6 +380,27 @@
     },
     {
       "rank": 8,
+      "title": "印度莫迪抵達多倫多尋求加拿大貿易協議",
+      "summary": [
+        "Bloomberg Markets：印度莫迪抵達多倫多尋求加拿大貿易協議",
+        "Financial Times：印度和加拿大尋求貿易協議，莫迪在多倫多舉行集會"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "印度莫迪抵達多倫多尋求加拿大貿易協議",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video"
+        },
+        {
+          "source": "Financial Times",
+          "title": "印度和加拿大尋求貿易協議，莫迪在多倫多舉行集會",
+          "url": "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "股市下跌後穩",
       "summary": [
         "WSJ Markets：股市下跌後穩",
@@ -400,32 +421,23 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "為什麼維京股票今天上漲？",
-      "summary": [
-        "Investing.com：為什麼維京股票今天上漲？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼維京股票今天上漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-viking-stock-rallying-today-93CH-5082383"
-        }
-      ]
-    },
-    {
       "rank": 10,
-      "title": "挪威股市收盤走低；奧斯陸 OBX 下跌 3.00%",
+      "title": "參議院透過撥款法案以避免美國政府關門",
       "summary": [
-        "Investing.com：挪威股市收盤走低；奧斯陸 OBX 下跌 3.00%"
+        "BBC World：參議院透過撥款法案以避免美國政府關門",
+        "Financial Times：美國參議院透過短期融資法案避免關門"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "挪威股市收盤走低；奧斯陸 OBX 下跌 3.00%",
-          "url": "https://www.investing.com/news/stock-market-news/norway-stocks-lower-at-close-of-trade-oslo-obx-down-300-5082379"
+          "source": "BBC World",
+          "title": "參議院透過撥款法案以避免美國政府關門",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Financial Times",
+          "title": "美國參議院透過短期融資法案避免關門",
+          "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1"
         }
       ]
     }
