@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 12:55",
+  "updated_at": "2026-12-12 13:26",
   "taiwan": [
     {
       "rank": 1,
@@ -275,27 +275,6 @@
     },
     {
       "rank": 3,
-      "title": "高市將在五年內將日本國防開支提高至4,110億美元",
-      "summary": [
-        "Financial Times：高市將在五年內將日本國防開支提高至4,110億美元",
-        "Nikkei Asia：日本在中美雙重壓力下將五年國防預算增至4,130億美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "高市將在五年內將日本國防開支提高至4,110億美元",
-          "url": "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "日本在中美雙重壓力下將五年國防預算增至4,130億美元",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSWZHaEtNelZ5SmowLU1rMkw1RzJ5dGJBNE0zcWFyUF94VEtXakZ4ZXBaZExteC1pSjk5ZHo5VDE0Yi1TUGExejAtU0dPbUJVTzBIZXN2b0EwX1ZJd3d0cUlrVlNDUGtubXYtSXJEV3dNMFdGUGozenNHZ2hnMFlibXZfNksyYmlXUzhmWVR5SXUzYlR3akY2TVBlYk1wYnZmeEVBVmNfd2R1WmRPZ2FjLWtR?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "川普稱普丁同意在烏克蘭戰爭中“假期停火”",
       "summary": [
         "CNBC：川普稱普丁同意在烏克蘭戰爭中“假期停火”",
@@ -316,7 +295,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Netflix 贏得 2030 年和 2034 年 FIFA 世界盃轉播權",
       "summary": [
         "Investing.com：Netflix 贏得 2030 年和 2034 年 FIFA 世界盃轉播權",
@@ -337,7 +316,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "Elon Musk 計劃在 Colossus AI 資料中心發電廠周圍建造 64 英尺高的圍牆，以減少噪音汙染",
       "summary": [
         "Tom's Hardware：Elon Musk 計劃在 Colossus AI 資料中心發電廠周圍建造 64 英尺高的圍牆，以減少噪音汙染",
@@ -358,7 +337,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "馬裡蘭州在各州遭受網路安全攻擊後宣佈進入緊急狀態",
       "summary": [
         "Bloomberg Tech：馬裡蘭州在各州遭受網路安全攻擊後宣佈進入緊急狀態",
@@ -379,7 +358,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "印度莫迪抵達多倫多尋求加拿大貿易協議",
       "summary": [
         "Bloomberg Markets：印度莫迪抵達多倫多尋求加拿大貿易協議",
@@ -400,7 +379,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "股市下跌後穩",
       "summary": [
         "WSJ Markets：股市下跌後穩",
@@ -421,7 +400,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "參議院透過撥款法案以避免美國政府關門",
       "summary": [
         "BBC World：參議院透過撥款法案以避免美國政府關門",
@@ -438,6 +417,21 @@
           "source": "Financial Times",
           "title": "美國參議院透過短期融資法案避免關門",
           "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Investing.com 本週精選股票",
+      "summary": [
+        "Investing.com：Investing.com 本週精選股票"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "Investing.com 本週精選股票",
+          "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-of-the-week-5082526"
         }
       ]
     }
