@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 10:26",
+  "updated_at": "2026-12-12 10:56",
   "taiwan": [
     {
       "rank": 1,
@@ -296,27 +296,6 @@
     },
     {
       "rank": 4,
-      "title": "以色列新任總理加迪·艾森科特是誰？",
-      "summary": [
-        "CNBC：以色列新任總理加迪·艾森科特是誰？",
-        "BBC中文：加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "以色列新任總理加迪·艾森科特是誰？",
-          "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html"
-        },
-        {
-          "source": "BBC中文",
-          "title": "加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理",
-          "url": "https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "高市將在五年內將日本國防開支提高至4,110億美元",
       "summary": [
         "Financial Times：高市將在五年內將日本國防開支提高至4,110億美元",
@@ -337,7 +316,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "川普稱普丁同意在烏克蘭戰爭中“假期停火”",
       "summary": [
         "CNBC：川普稱普丁同意在烏克蘭戰爭中“假期停火”",
@@ -358,7 +337,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Netflix 贏得 2030 年和 2034 年 FIFA 世界盃轉播權",
       "summary": [
         "Investing.com：Netflix 贏得 2030 年和 2034 年 FIFA 世界盃轉播權",
@@ -379,7 +358,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Elon Musk 計劃在 Colossus AI 資料中心發電廠周圍建造 64 英尺高的圍牆，以減少噪音汙染",
       "summary": [
         "Tom's Hardware：Elon Musk 計劃在 Colossus AI 資料中心發電廠周圍建造 64 英尺高的圍牆，以減少噪音汙染",
@@ -400,7 +379,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "馬裡蘭州在各州遭受網路安全攻擊後宣佈進入緊急狀態",
       "summary": [
         "Bloomberg Tech：馬裡蘭州在各州遭受網路安全攻擊後宣佈進入緊急狀態",
@@ -421,7 +400,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "股市下跌後穩",
       "summary": [
         "WSJ Markets：股市下跌後穩",
@@ -438,6 +417,21 @@
           "source": "Investing.com",
           "title": "美國股市收盤時漲跌互現；道瓊工業指數下跌 0.32%",
           "url": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-032-5082709"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為什麼Frontier股票今天飆漲？",
+      "summary": [
+        "Investing.com：為什麼Frontier股票今天飆漲？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼Frontier股票今天飆漲？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-frontier-stock-surging-today-93CH-5082322"
         }
       ]
     }
