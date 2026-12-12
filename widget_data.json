@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-13 06:55",
+  "updated_at": "2026-12-13 07:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "塞爾維亞炸藥廠爆炸案增至約700傷　救難人員通報數人喪生",
-      "summary": [
-        "經濟日報：塞爾維亞炸藥廠爆炸案增至約700傷　救難人員通報數人喪生",
-        "自由時報：塞爾維亞炸藥廠連環爆炸案 估增至11死逾1600傷",
-        "MoneyDJ理財網：塞爾維亞炸藥工廠爆炸至少11死、1600傷地方政府宣佈進入緊急狀態- 新聞"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "塞爾維亞炸藥廠爆炸案增至約700傷　救難人員通報數人喪生",
-          "url": "https://money.udn.com/money/story/5599/9936485"
-        },
-        {
-          "source": "自由時報",
-          "title": "塞爾維亞炸藥廠連環爆炸案 估增至11死逾1600傷",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671177"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "塞爾維亞炸藥工廠爆炸至少11死、1600傷地方政府宣佈進入緊急狀態- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSElQY2F1VWh6ZU5xRlp3SzRIU3JEWndUNXJmNWxubjU5YXVPSXFEbzBpVnRrUjhqaGhabEVQcnBUWE9kMFZWOERBcmdMTUp5TTgzN05feHdLRGRFOW5LY3dfNHZVM3JzN2steVVFUk9oRWI5ODd2SFZtSVhlNkpldWtzYUdxeXFLUnE3cXVab2VIUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "雲林縣長選舉驗票完成 張嘉郡：接受敗選、不提訴訟",
       "summary": [
         "公視新聞：雲林縣長選舉驗票完成 張嘉郡：接受敗選、不提訴訟",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "塞爾維亞炸藥廠爆炸　法國稱準備援助、保加利亞擬收治傷患",
       "summary": [
         "經濟日報：塞爾維亞炸藥廠爆炸　法國稱準備援助、保加利亞擬收治傷患",
@@ -79,6 +52,33 @@
           "source": "風傳媒",
           "title": "塞爾維亞炸藥廠爆炸釀逾1000人受傷、數人喪生！馬克宏「深感悲痛」：若有必要，法國已準備好提供援助| 中央社 | 新聞",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NbmJmaFlISVRqX19ucjA5QkROeWV0Y2FjVnJabGdlV2JVY1F0a0k3aUN3MldxenM0TDNHMkdXLTlmX3NhaG1TOHVyR1ZiQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "塞爾維亞炸藥廠連環爆炸案 估增至11死逾1600傷",
+      "summary": [
+        "自由時報：塞爾維亞炸藥廠連環爆炸案 估增至11死逾1600傷",
+        "經濟日報：塞爾維亞炸藥廠連環爆炸案　當局估增至11死逾1600傷",
+        "MoneyDJ理財網：塞爾維亞炸藥工廠爆炸至少11死、1600傷地方政府宣佈進入緊急狀態- 新聞"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "塞爾維亞炸藥廠連環爆炸案 估增至11死逾1600傷",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671177"
+        },
+        {
+          "source": "經濟日報",
+          "title": "塞爾維亞炸藥廠連環爆炸案　當局估增至11死逾1600傷",
+          "url": "https://money.udn.com/money/story/5599/9936649"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "塞爾維亞炸藥工廠爆炸至少11死、1600傷地方政府宣佈進入緊急狀態- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSElQY2F1VWh6ZU5xRlp3SzRIU3JEWndUNXJmNWxubjU5YXVPSXFEbzBpVnRrUjhqaGhabEVQcnBUWE9kMFZWOERBcmdMTUp5TTgzN05feHdLRGRFOW5LY3dfNHZVM3JzN2steVVFUk9oRWI5ODd2SFZtSVhlNkpldWtzYUdxeXFLUnE3cXVab2VIUQ?oc=5"
         }
       ]
     },
@@ -213,43 +213,43 @@
     },
     {
       "rank": 9,
-      "title": "評政院修法與黃士修之爭：核安三原則是廢話或底線？公投過關不等於核廢有解",
+      "title": "三班護病比正式入法 醫學中心明年5月先實施",
       "summary": [
-        "關鍵評論網：評政院修法與黃士修之爭：核安三原則是廢話或底線？公投過關不等於核廢有解",
-        "今周刊：核電公投透過，行政院提修法刪除「非核家園」條文、納入核安三原則，民團提出哪些質疑？"
+        "公視新聞：三班護病比正式入法 醫學中心明年5月先實施",
+        "自由時報：三班護病比 醫學中心明年5月上路"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "關鍵評論網",
-          "title": "評政院修法與黃士修之爭：核安三原則是廢話或底線？公投過關不等於核廢有解",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yRFBGN29ocmpObGRiV0NkWUpycWlmZ0t4T3RYZXNFX2plcmVzeTlGazdRNE1tQVZxT0pyUjdTZjByUVRQTUE5VS1DclpuazNOSmhZMg?oc=5"
+          "source": "公視新聞",
+          "title": "三班護病比正式入法 醫學中心明年5月先實施",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03NG1iR3BLOGRoMUNGM0FVenpCNTZibjlnRm8wd2dXS2NxU19acUdYR3RyMTN1OEE1RWE0dmplUUp1OS1taktGRkV1TGszaXM?oc=5"
         },
         {
-          "source": "今周刊",
-          "title": "核電公投透過，行政院提修法刪除「非核家園」條文、納入核安三原則，民團提出哪些質疑？",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PRXRfZEFnVTlMVThkOFV3YVJHdWVCSHczbVVNWmYtbWpaOVhXbDJ5WVVpQWU1WWVCWlNvdkxBTlNJc3Npb3FKYjBWV3ZyTXFEWHAyNWh5WmRkVVpIbmV6U1hIeHpOMGFDVnBQYnBwT2M1RjRFazFMTmpvNEI3b0U?oc=5"
+          "source": "自由時報",
+          "title": "三班護病比 醫學中心明年5月上路",
+          "url": "https://news.ltn.com.tw/news/life/paper/1782075"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "馬來西亞再遣返近1500名緬甸移民　回國安危引關注",
+      "title": "新北歡樂耶誕城開唱　FeniX跟歌迷私約　幻藍小熊火辣登場",
       "summary": [
-        "經濟日報：馬來西亞再遣返近1500名緬甸移民　回國安危引關注",
-        "自由時報：回國受難？近1500緬甸移民 再被馬來西亞遣返"
+        "ETtoday：新北歡樂耶誕城開唱　FeniX跟歌迷私約　幻藍小熊火辣登場",
+        "自由時報：新北萌幻巨星耶誕演唱會登場 婁峻碩、曾沛慈輪番登臺 盧廣仲壓軸獻唱"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "馬來西亞再遣返近1500名緬甸移民　回國安危引關注",
-          "url": "https://money.udn.com/money/story/5599/9936495"
+          "source": "ETtoday",
+          "title": "新北歡樂耶誕城開唱　FeniX跟歌迷私約　幻藍小熊火辣登場",
+          "url": "https://star.ettoday.net/news/3287758"
         },
         {
           "source": "自由時報",
-          "title": "回國受難？近1500緬甸移民 再被馬來西亞遣返",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671081"
+          "title": "新北萌幻巨星耶誕演唱會登場 婁峻碩、曾沛慈輪番登臺 盧廣仲壓軸獻唱",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5671204"
         }
       ]
     }
@@ -384,76 +384,76 @@
     },
     {
       "rank": 6,
-      "title": "手辦GP決賽：長岡森口組合首次參賽，獲得第五名",
+      "title": "高處不勝寒：習近平的用人困局",
       "summary": [
-        "NHK新聞：手辦GP決賽：長岡森口組合首次參賽，獲得第五名"
+        "德國之聲：高處不勝寒：習近平的用人困局"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "手辦GP決賽：長岡森口組合首次參賽，獲得第五名",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90681"
+          "source": "德國之聲",
+          "title": "高處不勝寒：習近平的用人困局",
+          "url": "https://www.dw.com/zh/高处不胜寒：习近平的用人困局/a-80207933?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "富裡還是約書亞？七位拳擊專家預測期待已久的比賽獲勝者",
+      "title": "特朗普稱普京同意節日停火　澤連斯基表示支援",
       "summary": [
-        "The Guardian：富裡還是約書亞？七位拳擊專家預測期待已久的比賽獲勝者"
+        "德國之聲：特朗普稱普京同意節日停火　澤連斯基表示支援"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "富裡還是約書亞？七位拳擊專家預測期待已久的比賽獲勝者",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVF0VjZHRHZzRHRGRTRCRC1rcS1ZbkQzVGtCLVpZazlzMW5xUkQ1MWR2MVdGWnVSMFdBcEZyTW5HcjloZVRUa3lBLVh2S2lyS0R1clAyRy1pMEFndFBpZjgtVmJ5bjNFMHZDVjA3V29peDh6QzJnOTB3R0w5eVNUdF82U0ZsaWI1dzVMN2k5TGowbzl5Z1FONEhKdllRdFZ4X0NrTXdCWk9qcjQ?oc=5"
+          "source": "德國之聲",
+          "title": "特朗普稱普京同意節日停火　澤連斯基表示支援",
+          "url": "https://www.dw.com/zh/特朗普称普京同意节日停火　泽连斯基表示支持/a-80207832?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "最高法院將審理有關川普選擇美國檢察官的案件",
+      "title": "美商務部對進口電池及衍生產品啟動國家安全調查",
       "summary": [
-        "Washington Post：最高法院將審理有關川普選擇美國檢察官的案件"
+        "法廣RFI：美商務部對進口電池及衍生產品啟動國家安全調查"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "最高法院將審理有關川普選擇美國檢察官的案件",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUswbzZUZWZNY0p3eV9PRW1RZ0NFTU9EcTIwTU9tYkxnUjNhdHdFdGZoRlNRMjNmWXNaTXY2RUI1alVWSmpnYW5nYVdkOVF6Z0hrZXdLMDhSUXZ4ZWIzUmpXMF9RelhUNnYxRjhTNUFIazE0SC03eGphc0cweVNTaHNITXRmU3NkamFCTVl2TDdhRnBGTmRiN2t0OWZSTGRsVUE?oc=5"
+          "source": "法廣RFI",
+          "title": "美商務部對進口電池及衍生產品啟動國家安全調查",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261212-%E7%BE%8E%E5%9C%8B%E5%B0%8D%E9%80%B2%E5%8F%A3%E9%9B%BB%E6%B1%A0%E5%8F%8A%E8%A1%8D%E7%94%9F%E7%94%A2%E5%93%81%E5%95%9F%E5%8B%95%E5%9C%8B%E5%AE%B6%E5%AE%89%E5%85%A8%E8%AA%BF%E6%9F%A5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "人工智慧拋售為鈾股創造機會",
+      "title": "「這是一場災難」：瞬間爆炸席捲了塞爾維亞炸藥工廠",
       "summary": [
-        "WSJ Markets：人工智慧拋售為鈾股創造機會"
+        "BBC World：「這是一場災難」：瞬間爆炸席捲了塞爾維亞炸藥工廠"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "WSJ Markets",
-          "title": "人工智慧拋售為鈾股創造機會",
-          "url": "https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main"
+          "source": "BBC World",
+          "title": "「這是一場災難」：瞬間爆炸席捲了塞爾維亞炸藥工廠",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "伊隆馬斯克警告說，隨著 Neoclouds 努力為資料中心建設提供資金，人工智慧債務危機“已經到來”：“如果是 Meta，誰擁有尼亞加拉大瀑布…”",
+      "title": "密爾瓦基清真寺發生“針對性襲擊”，造成一人死亡、一人受傷",
       "summary": [
-        "Yahoo Finance：伊隆馬斯克警告說，隨著 Neoclouds 努力為資料中心建設提供資金，人工智慧債務危機“已經到來”：“如果是 Meta，誰擁有尼亞加拉大瀑布…”"
+        "The Guardian：密爾瓦基清真寺發生“針對性襲擊”，造成一人死亡、一人受傷"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "伊隆馬斯克警告說，隨著 Neoclouds 努力為資料中心建設提供資金，人工智慧債務危機“已經到來”：“如果是 Meta，誰擁有尼亞加拉大瀑布…”",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZE40eVB4TnRRbm1FaGNjX05IWVVvS2stMzZNNUZmQkxmS2k3em5BZXpvLXVKRzBadVFXRFVWSjRYN0NMSVp3akwxZ2NmVmJhaTB1SV9pVE1RYkQ0Z05ESTJpVVdleTBTUS13QWM0WUcxOGtfeU53TC1aZ2lNbUlXcVBpSkREckFuVXRPQVAzWHc?oc=5"
+          "source": "The Guardian",
+          "title": "密爾瓦基清真寺發生“針對性襲擊”，造成一人死亡、一人受傷",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTkVFMDlZU1JiVXU1clltT2xQSnFaenBxVElhdFJTSlRsTnR6SkVjV01HUVl5T1lfOVh6UzlHY0NJNXZLeWJlNW0xczh4N000amNGaHQ2U2FZMXVPRmJnaUpFVnVoUWRWcXlyQXZNaDJZSTV6eDVGRGZYZWdKZGZZNERJSExqb01K?oc=5"
         }
       ]
     }
