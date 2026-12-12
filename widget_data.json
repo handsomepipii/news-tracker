@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 05:26",
+  "updated_at": "2026-12-13 05:55",
   "taiwan": [
     {
       "rank": 1,
@@ -62,6 +62,33 @@
     },
     {
       "rank": 3,
+      "title": "雲林縣長選舉驗票完成 張嘉郡：接受敗選、不提訴訟",
+      "summary": [
+        "公視新聞：雲林縣長選舉驗票完成 張嘉郡：接受敗選、不提訴訟",
+        "今周刊：雲林縣長驗票出爐，劉建國仍贏約173票！張嘉郡會提選舉無效訴訟？最新宣告：坦然接受結果",
+        "自由時報：雲林驗票結束》劉建國陣營：仍勝173票 張嘉郡：接受敗選"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "公視新聞",
+          "title": "雲林縣長選舉驗票完成 張嘉郡：接受敗選、不提訴訟",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pSks4YmVUV1R0NWx6X2hmSFhxR0cwZ2JoQTdSRWk3WnJ6ZTVZLThOWERvQ0tCSzNCUXRsanVLQl8zZkxOeUVWV2RKN1YyNjA?oc=5"
+        },
+        {
+          "source": "今周刊",
+          "title": "雲林縣長驗票出爐，劉建國仍贏約173票！張嘉郡會提選舉無效訴訟？最新宣告：坦然接受結果",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGVlTlk3OVFLNENEQ1NMOE4yenRacnlnbm1QMEM1U0p0RlI4Y0JhNW9IUUhtYi16akVsa3MzVHo1UGVBUjAtdEY3QkhxX05jVVRpemgtYlZsVTRIaUtGNE0wYUt2SUNjT2t0VTB0NnZmTzRsTV9XMnBuMmppR1E0Sg?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "雲林驗票結束》劉建國陣營：仍勝173票 張嘉郡：接受敗選",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1782082"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "塞爾維亞炸藥廠爆炸　法國稱準備援助、保加利亞擬收治傷患",
       "summary": [
         "經濟日報：塞爾維亞炸藥廠爆炸　法國稱準備援助、保加利亞擬收治傷患",
@@ -88,7 +115,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "塞爾維亞「炸藥廠大爆炸」釀11死千傷！倖存者：像布偶一樣被甩飛",
       "summary": [
         "ETtoday：塞爾維亞「炸藥廠大爆炸」釀11死千傷！倖存者：像布偶一樣被甩飛",
@@ -115,7 +142,61 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
+      "summary": [
+        "自由時報：北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
+        "經濟日報：北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
+        "ETtoday：北韓批日本擴大先制打擊能力　警告鎖定長程武器基地"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671218"
+        },
+        {
+          "source": "經濟日報",
+          "title": "北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
+          "url": "https://money.udn.com/money/story/5599/9936803"
+        },
+        {
+          "source": "ETtoday",
+          "title": "北韓批日本擴大先制打擊能力　警告鎖定長程武器基地",
+          "url": "https://www.ettoday.net/news/20261213/3287817.htm"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "川習G20雙邊會　美官員：盤點現有貿易協議不預期有重大宣佈",
+      "summary": [
+        "自由時報：川習G20雙邊會　美官員：盤點現有貿易協議不預期有重大宣佈",
+        "經濟日報：川習G20雙邊會　美官員：盤點現有貿易協議不預期有重大宣佈",
+        "ETtoday：川習G20雙邊會　美官員：盤點現有貿易協議不預期有重大宣佈"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川習G20雙邊會　美官員：盤點現有貿易協議不預期有重大宣佈",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671223"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川習G20雙邊會　美官員：盤點現有貿易協議不預期有重大宣佈",
+          "url": "https://money.udn.com/money/story/5599/9936814"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川習G20雙邊會　美官員：盤點現有貿易協議不預期有重大宣佈",
+          "url": "https://www.ettoday.net/news/20261213/3287816.htm"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "加泰隆尼亞獨派領袖流亡9年返抵西班牙　矢言續推獨立",
       "summary": [
         "經濟日報：加泰隆尼亞獨派領袖流亡9年返抵西班牙　矢言續推獨立",
@@ -136,7 +217,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "國4豐原段轎車突自燃「燒成火球剩鐵架」　警消急撲救",
       "summary": [
         "ETtoday：國4豐原段轎車突自燃「燒成火球剩鐵架」　警消急撲救",
@@ -157,7 +238,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "評政院修法與黃士修之爭：核安三原則是廢話或底線？公投過關不等於核廢有解",
       "summary": [
         "關鍵評論網：評政院修法與黃士修之爭：核安三原則是廢話或底線？公投過關不等於核廢有解",
@@ -174,69 +255,6 @@
           "source": "今周刊",
           "title": "核電公投透過，行政院提修法刪除「非核家園」條文、納入核安三原則，民團提出哪些質疑？",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PRXRfZEFnVTlMVThkOFV3YVJHdWVCSHczbVVNWmYtbWpaOVhXbDJ5WVVpQWU1WWVCWlNvdkxBTlNJc3Npb3FKYjBWV3ZyTXFEWHAyNWh5WmRkVVpIbmV6U1hIeHpOMGFDVnBQYnBwT2M1RjRFazFMTmpvNEI3b0U?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "馬來西亞再遣返近1500名緬甸移民　回國安危引關注",
-      "summary": [
-        "經濟日報：馬來西亞再遣返近1500名緬甸移民　回國安危引關注",
-        "自由時報：回國受難？近1500緬甸移民 再被馬來西亞遣返"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "馬來西亞再遣返近1500名緬甸移民　回國安危引關注",
-          "url": "https://money.udn.com/money/story/5599/9936495"
-        },
-        {
-          "source": "自由時報",
-          "title": "回國受難？近1500緬甸移民 再被馬來西亞遣返",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671081"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "雲林縣長選舉驗票完成 張嘉郡：接受敗選、不提訴訟",
-      "summary": [
-        "公視新聞：雲林縣長選舉驗票完成 張嘉郡：接受敗選、不提訴訟",
-        "今周刊：雲林縣長驗票出爐，劉建國仍贏約173票！張嘉郡會提選舉無效訴訟？最新宣告：坦然接受結果"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公視新聞",
-          "title": "雲林縣長選舉驗票完成 張嘉郡：接受敗選、不提訴訟",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pSks4YmVUV1R0NWx6X2hmSFhxR0cwZ2JoQTdSRWk3WnJ6ZTVZLThOWERvQ0tCSzNCUXRsanVLQl8zZkxOeUVWV2RKN1YyNjA?oc=5"
-        },
-        {
-          "source": "今周刊",
-          "title": "雲林縣長驗票出爐，劉建國仍贏約173票！張嘉郡會提選舉無效訴訟？最新宣告：坦然接受結果",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGVlTlk3OVFLNENEQ1NMOE4yenRacnlnbm1QMEM1U0p0RlI4Y0JhNW9IUUhtYi16akVsa3MzVHo1UGVBUjAtdEY3QkhxX05jVVRpemgtYlZsVTRIaUtGNE0wYUt2SUNjT2t0VTB0NnZmTzRsTV9XMnBuMmppR1E0Sg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "新北歡樂耶誕城開唱　FeniX跟歌迷私約　幻藍小熊火辣登場",
-      "summary": [
-        "ETtoday：新北歡樂耶誕城開唱　FeniX跟歌迷私約　幻藍小熊火辣登場",
-        "自由時報：新北萌幻巨星耶誕演唱會登場 婁峻碩、曾沛慈輪番登臺 盧廣仲壓軸獻唱"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "新北歡樂耶誕城開唱　FeniX跟歌迷私約　幻藍小熊火辣登場",
-          "url": "https://star.ettoday.net/news/3287758"
-        },
-        {
-          "source": "自由時報",
-          "title": "新北萌幻巨星耶誕演唱會登場 婁峻碩、曾沛慈輪番登臺 盧廣仲壓軸獻唱",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5671204"
         }
       ]
     }
@@ -392,61 +410,61 @@
     },
     {
       "rank": 7,
-      "title": "被綁架者家屬抱怨“情況異常且憤怒”",
+      "title": "「人類動物園」：種族歧視如何被包裝成娛樂與教育",
       "summary": [
-        "NHK新聞：被綁架者家屬抱怨“情況異常且憤怒”"
+        "BBC中文：「人類動物園」：種族歧視如何被包裝成娛樂與教育"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "被綁架者家屬抱怨“情況異常且憤怒”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90646"
+          "source": "BBC中文",
+          "title": "「人類動物園」：種族歧視如何被包裝成娛樂與教育",
+          "url": "https://www.bbc.com/zhongwen/articles/c6kg74r21pxpo/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "《慢動作車禍》：No 10 如何失去對 BBC 資金辯論的控制",
+      "title": "典子公主、芳子公主、久仁公主欣賞沖繩傳統表演藝術",
       "summary": [
-        "The Guardian：《慢動作車禍》：No 10 如何失去對 BBC 資金辯論的控制"
+        "NHK新聞：典子公主、芳子公主、久仁公主欣賞沖繩傳統表演藝術"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "《慢動作車禍》：No 10 如何失去對 BBC 資金辯論的控制",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdjhyWjlWeGViRURhRXRXc3NLSUU3eEZ4S2dqMXU3QUJJU3g3bHgwN0tKT1FCRVBFQU9aNzdPNllKVV94RUZ5RlVWYTl1RXFuTFJMODM1MktLQkpKczZWcWZWeVQ0OXY5elJuUkFua3J4aG9QZGw5NS0yVGlNMW5LOHMxdG5lNUhTYkl2elhJcllwQ0hMRlYwSU9wZi1zd1k?oc=5"
+          "source": "NHK新聞",
+          "title": "典子公主、芳子公主、久仁公主欣賞沖繩傳統表演藝術",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90668"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "「人們認為酷兒和伊朗人是矛盾的」——但這些藝術家正在證明事實並非如此",
+      "title": "油價跌至八月以來最低點 航空股飆漲",
       "summary": [
-        "The Guardian：「人們認為酷兒和伊朗人是矛盾的」——但這些藝術家正在證明事實並非如此"
+        "Yahoo Finance：油價跌至八月以來最低點 航空股飆漲"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "「人們認為酷兒和伊朗人是矛盾的」——但這些藝術家正在證明事實並非如此",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONXU0UjBBM1NOVVRQNkZjSFowWWtuVG5xSXlLUmt6ZW1TaG5rS3Y5eDNvZ2pMMXBFNHBNVXhob0JCUFdZT2tUNVZINzFGTlluRkNwSTNYM3pkMmZZV0pKbGxnZE1DbzRuRVI0eEFTcmd1M1BrSXhhSGJvaXJWckJZcmJLSWdraHpSUkhPWGdOSlBDejh1QU1TZ1BZN1NFbVJzOWw0a2VpenAzbTBubkJoM2FDZENsd25HcUgxSGVsNTViODUzMlhMcnhuMUg4LVlH?oc=5"
+          "source": "Yahoo Finance",
+          "title": "油價跌至八月以來最低點 航空股飆漲",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRaWVI2M1dEN0dqaFJFdXJFX1p4RDN5cFlTaUZ6bElYcFlkbmJ4LUZiMWVWcnV0UlY5Zmg4T05Kb0VHOWhPQmdsV3U0QzBRVXFuaHFTUXJuRThIcWhJdDBHM2RVWjJZN21pNzRZNHpIdlI0VHh5clEtSE8zM1Q4VDlpRnNSdUd2VllodDNNY3ZsMVRyclZCekZfbUdXTmFqWkJxWEZ2V2ZmUjVocHU1c2FaaURMSE90Qnl4N2s4ZmhjU25zR2ZlN0NWeWc?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "「你不能躡手躡腳地扮演這樣的角色」：安迪·伯納姆談野心、堅持性和做自己",
+      "title": "人工智慧熱潮讓日本獨角獸企業數量達到創紀錄的 19 家",
       "summary": [
-        "The Guardian：「你不能躡手躡腳地扮演這樣的角色」：安迪·伯納姆談野心、堅持性和做自己"
+        "Nikkei Asia：人工智慧熱潮讓日本獨角獸企業數量達到創紀錄的 19 家"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "「你不能躡手躡腳地扮演這樣的角色」：安迪·伯納姆談野心、堅持性和做自己",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1hyc3ZoM3pMcWdURXduUzhBbXVaTVprenE2aWc2TWY0YzJrREJLOUpxNTFZNkxwS3Vyc2ljaEppcU1zd296bnQ2Y292b19kcERhaG1HVTZVTHdrX25ERlNtX2Y5VW5KRHhFQjV2YjZlSTZnRW9BeVNGdXowS1o0QU9kT3lsd2FZU2hwako1ZFlxVTJ0SDRR?oc=5"
+          "source": "Nikkei Asia",
+          "title": "人工智慧熱潮讓日本獨角獸企業數量達到創紀錄的 19 家",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdmk1U005Z21uZ0t1dGU0LW1Lb3hRM2hlOEg0V055cjdDYWV2dDNDdkpEcTlkZ0VBQnJjX3FBRmc2WVpNSlFSUlIyMDhLaHYzX3IyS0lDM2o0NExtX2NLc3QtSy1ZSmdLWWNEc1l4Z1FnVEpnMVdSV2hGUl9qQnY2RnVYRHE3UmVTWEJZYkViZUQyY1hEZmtvRlJzLWUzVkYwWF81YnZqNFcyeHktY1ZDZ3ZQaU5zZmV0OGNFd2hjOWxEalktTmtTUg?oc=5"
         }
       ]
     }
