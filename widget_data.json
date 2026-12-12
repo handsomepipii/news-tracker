@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 16:25",
+  "updated_at": "2026-12-12 16:55",
   "taiwan": [
     {
       "rank": 1,
@@ -30,27 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "AI恐威脅數位加密防線　OpenAI推新模型並強化安全性",
-      "summary": [
-        "自由時報：AI恐威脅數位加密防線　OpenAI推新模型並強化安全性",
-        "經濟日報：AI恐威脅數位加密防線　OpenAI推新模型並強化安全性"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "AI恐威脅數位加密防線　OpenAI推新模型並強化安全性",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5670518"
-        },
-        {
-          "source": "經濟日報",
-          "title": "AI恐威脅數位加密防線　OpenAI推新模型並強化安全性",
-          "url": "https://money.udn.com/money/story/5599/9935530"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "東北季風減弱「東雨西晴、北濕南乾」　3地區大雨",
       "summary": [
         "ETtoday：東北季風減弱「東雨西晴、北濕南乾」　3地區大雨",
@@ -71,7 +50,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "OpenAI GPT-6.3 Astra釋出: 用量增三倍、可理解影音、最長連續推理24小時",
       "summary": [
         "自由時報：OpenAI GPT-6.3 Astra釋出: 用量增三倍、可理解影音、最長連續推理24小時",
@@ -92,7 +71,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
       "summary": [
         "ETtoday：俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
@@ -109,6 +88,27 @@
           "source": "自由時報",
           "title": "傳俄核設施驚爆釀5死！美派特殊飛機急飛上空偵測",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5670540"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "臺中婦倒垃圾被盯上！男假喊「錢掉了」扯斷金鍊 嗆打死你下場曝",
+      "summary": [
+        "自由時報：臺中婦倒垃圾被盯上！男假喊「錢掉了」扯斷金鍊 嗆打死你下場曝",
+        "ETtoday：討錢嗆兒「別讓我遇到」還拿球桿砸窗　惡子安全帽毆子下場曝"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺中婦倒垃圾被盯上！男假喊「錢掉了」扯斷金鍊 嗆打死你下場曝",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5670618"
+        },
+        {
+          "source": "ETtoday",
+          "title": "討錢嗆兒「別讓我遇到」還拿球桿砸窗　惡子安全帽毆子下場曝",
+          "url": "https://www.ettoday.net/news/20261212/3287682.htm"
         }
       ]
     },
@@ -221,27 +221,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
-      "summary": [
-        "Financial Times：Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
-        "Bloomberg Markets：Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
-          "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "印度莫迪抵達多倫多尋求加拿大貿易協議",
       "summary": [
         "Bloomberg Markets：印度莫迪抵達多倫多尋求加拿大貿易協議",
@@ -262,7 +241,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "股市下跌後穩",
       "summary": [
         "WSJ Markets：股市下跌後穩",
@@ -283,7 +262,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "參議院透過撥款法案以避免美國政府關門",
       "summary": [
         "BBC World：參議院透過撥款法案以避免美國政府關門",
@@ -304,92 +283,107 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "三得利因網路攻擊暫停出貨，使用替代系統恢復出貨",
+      "rank": 4,
+      "title": "軍事問題，然後突然廢除，戰時限制制服穿著的命令",
       "summary": [
-        "NHK新聞：三得利因網路攻擊暫停出貨，使用替代系統恢復出貨"
+        "Washington Post：軍事問題，然後突然廢除，戰時限制制服穿著的命令"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "三得利因網路攻擊暫停出貨，使用替代系統恢復出貨",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261211de90434"
+          "source": "Washington Post",
+          "title": "軍事問題，然後突然廢除，戰時限制制服穿著的命令",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRl9SOXBSM0FjQ3lMSjdyNTB3bWtRX0pvbmc5U0pEM3Yxb3MwS1BERDFIbDF1eGhIRlQwN3F3SnZFQXRCNm5wME5BeU1wcUtQS20tQzJOUmtiZEtvOC1IZWF6NXBhbkpUNUdOc0c0dTEyanlMWWNwYVlnWXQtVHNRdmk2a18ydUV1OFFDZEdLZVk5Uzg5RDlQR3BxMHEzVmNFaW01NWEtcG45YXlTZk9rZ2VOZmVldnNEWXNPX3ZCc1J3M1lTSkFBNUFkSS1GaXVUeUJPcg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "商界領袖警告伯納姆的十年計劃可能對投資者“有毒”",
+      "summary": [
+        "Financial Times：商界領袖警告伯納姆的十年計劃可能對投資者“有毒”"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "商界領袖警告伯納姆的十年計劃可能對投資者“有毒”",
+          "url": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "法國7名警察涉暴力案 檢方求處18個月緩刑",
+      "title": "山姆：聯準會不能等待通膨自行修復",
       "summary": [
-        "法廣RFI：法國7名警察涉暴力案 檢方求處18個月緩刑"
+        "Bloomberg Markets：山姆：聯準會不能等待通膨自行修復"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "法國7名警察涉暴力案 檢方求處18個月緩刑",
-          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261211-%E6%B3%95%E5%9C%8B7%E5%90%8D%E8%AD%A6%E5%AF%9F%E6%B6%89%E6%9A%B4%E5%8A%9B%E6%A1%88-%E6%AA%A2%E6%96%B9%E6%B1%82%E8%99%9518%E5%80%8B%E6%9C%88%E7%B7%A9%E5%88%91"
+          "source": "Bloomberg Markets",
+          "title": "山姆：聯準會不能等待通膨自行修復",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "馬克龍宣佈加強打擊加勒比地區毒品走私",
+      "title": "聯準會擰緊螺絲，華爾街偉大的賺錢機器崩潰了",
       "summary": [
-        "法廣RFI：馬克龍宣佈加強打擊加勒比地區毒品走私"
+        "Bloomberg Markets：聯準會擰緊螺絲，華爾街偉大的賺錢機器崩潰了"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "馬克龍宣佈加強打擊加勒比地區毒品走私",
-          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261211-%E9%A6%AC%E5%85%8B%E9%BE%8D%E5%AE%A3%E5%B8%83%E5%8A%A0%E5%BC%B7%E6%89%93%E6%93%8A%E5%8A%A0%E5%8B%92%E6%AF%94%E5%9C%B0%E5%8D%80%E6%AF%92%E5%93%81%E8%B5%B0%E7%A7%81"
+          "source": "Bloomberg Markets",
+          "title": "聯準會擰緊螺絲，華爾街偉大的賺錢機器崩潰了",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "國防開支：5年66.3兆日圓；政府和執政黨急於考慮修改三份檔案",
+      "title": "查諾斯：特斯拉合併交易對 SpaceX 毫無意義",
       "summary": [
-        "NHK新聞：國防開支：5年66.3兆日圓；政府和執政黨急於考慮修改三份檔案"
+        "Bloomberg Markets：查諾斯：特斯拉合併交易對 SpaceX 毫無意義"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "國防開支：5年66.3兆日圓；政府和執政黨急於考慮修改三份檔案",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90493"
+          "source": "Bloomberg Markets",
+          "title": "查諾斯：特斯拉合併交易對 SpaceX 毫無意義",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/tesla-merger-deal-made-no-sense-for-spacex-chanos-video"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "焦點在於延長國會期限和消費稅減免法案的投票。",
+      "title": "擁有委內瑞拉石油股份的金融科技公司正在與銀行進行首次公開發行談判",
       "summary": [
-        "NHK新聞：焦點在於延長國會期限和消費稅減免法案的投票。"
+        "Bloomberg Markets：擁有委內瑞拉石油股份的金融科技公司正在與銀行進行首次公開發行談判"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "焦點在於延長國會期限和消費稅減免法案的投票。",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90494"
+          "source": "Bloomberg Markets",
+          "title": "擁有委內瑞拉石油股份的金融科技公司正在與銀行進行首次公開發行談判",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "樂天證券資訊外洩；管理體係不健全，管理團隊責任突出",
+      "title": "我做空很多私募股權公司：Jim Chanos",
       "summary": [
-        "NHK新聞：樂天證券資訊外洩；管理體係不健全，管理團隊責任突出"
+        "Bloomberg Markets：我做空很多私募股權公司：Jim Chanos"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "樂天證券資訊外洩；管理體係不健全，管理團隊責任突出",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261211de90483"
+          "source": "Bloomberg Markets",
+          "title": "我做空很多私募股權公司：Jim Chanos",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/i-am-short-a-lot-of-pe-companies-jim-chanos-video"
         }
       ]
     }
