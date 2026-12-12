@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 22:56",
+  "updated_at": "2026-12-12 23:25",
   "taiwan": [
     {
       "rank": 1,
@@ -72,27 +72,6 @@
     },
     {
       "rank": 4,
-      "title": "美參院透過臨時撥款　明年3/19前可免政府停擺",
-      "summary": [
-        "經濟日報：美參院透過臨時撥款　明年3/19前可免政府停擺",
-        "自由時報：美參院透過臨時撥款 明年3/19前可免政府停擺"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美參院透過臨時撥款　明年3/19前可免政府停擺",
-          "url": "https://money.udn.com/money/story/5599/9935942"
-        },
-        {
-          "source": "自由時報",
-          "title": "美參院透過臨時撥款 明年3/19前可免政府停擺",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5670670"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "雨中開跑驚魂！宜蘭礁溪馬拉松6旬男終點前倒地 CPR急救恢復心跳",
       "summary": [
         "自由時報：雨中開跑驚魂！宜蘭礁溪馬拉松6旬男終點前倒地 CPR急救恢復心跳",
@@ -113,7 +92,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "川普介入黃仁勳復職　比爾蓋茲批不尋常",
       "summary": [
         "經濟日報：川普介入黃仁勳復職　比爾蓋茲批不尋常",
@@ -134,7 +113,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "川普自家高爾夫球場辦G20　白宮護航稱不會從中獲利",
       "summary": [
         "經濟日報：川普自家高爾夫球場辦G20　白宮護航稱不會從中獲利",
@@ -155,7 +134,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "心虛露餡！通緝犯違規見警拔腿狂奔 警百米衝刺當街壓制",
       "summary": [
         "自由時報：心虛露餡！通緝犯違規見警拔腿狂奔 警百米衝刺當街壓制",
@@ -176,7 +155,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "高雄男凌晨騎車失控...連撞路邊3車慘了　酒測值飆0.55",
       "summary": [
         "ETtoday：高雄男凌晨騎車失控...連撞路邊3車慘了　酒測值飆0.55",
@@ -197,7 +176,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "梁傑財紐約遇害案　美媒：13歲犯嫌稱「我很抱歉」",
       "summary": [
         "經濟日報：梁傑財紐約遇害案　美媒：13歲犯嫌稱「我很抱歉」",
@@ -216,6 +195,27 @@
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5670879"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "雲林爆2萬元買票疑雲！黃敬平揭雲林驗票關鍵：恐大勢已定- 政治",
+      "summary": [
+        "中時新聞：雲林爆2萬元買票疑雲！黃敬平揭雲林驗票關鍵：恐大勢已定- 政治",
+        "風傳媒：雲林驗票結果要出爐了！張嘉郡會提選舉無效嗎？他看2萬買票案：聽這口吻，有人大勢已去| 李瑋萱 | 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "中時新聞",
+          "title": "雲林爆2萬元買票疑雲！黃敬平揭雲林驗票關鍵：恐大勢已定- 政治",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yMEZZS3FEeXZaMVgxT2RsYlJqMUhpNmxFV1Y2dk1JeDY3ZGVlSFJDUXQtUzc2U2tYTFZ2eDB1YkdBUlA4RmN1cGlpcW13ZkpDaTNJc19qNmUwbEVVWHVtRTktWjlFcHZHWUtCV3hB?oc=5"
+        },
+        {
+          "source": "風傳媒",
+          "title": "雲林驗票結果要出爐了！張嘉郡會提選舉無效嗎？他看2萬買票案：聽這口吻，有人大勢已去| 李瑋萱 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGc04tMVBHOF8tNHlxb0tMQ0xtc1BYSGlLa3hPZnpHazRrY2M5RFJzTEVZeTZUc05tNnlVQjM1QVlvY2tvLTlUWkNRSDlHQQ?oc=5"
+        }
+      ]
     }
   ],
   "global": [
@@ -227,7 +227,7 @@
         "NHK新聞：塞爾維亞國防工業工廠發生大規模爆炸，造成多人死傷",
         "法廣RFI：塞爾維亞一炸藥工廠發生爆炸 已知造成約700人受傷"
       ],
-      "media_count": 4,
+      "media_count": 5,
       "links": [
         {
           "source": "Bloomberg Markets",
@@ -248,27 +248,32 @@
           "source": "Financial Times",
           "title": "塞爾維亞軍工廠爆炸 數百人受傷",
           "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1"
+        },
+        {
+          "source": "德國之聲",
+          "title": "塞爾維亞炸藥廠爆炸 至少11死 逾1600人傷",
+          "url": "https://www.dw.com/zh/塞尔维亚炸药厂爆炸-至少11死-逾1600人伤/a-80209004?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "參議院透過撥款法案以避免美國政府關門",
+      "title": "前加泰隆尼亞分離主義領導人結束自我流放返回西班牙",
       "summary": [
-        "BBC World：參議院透過撥款法案以避免美國政府關門",
-        "Financial Times：美國參議院透過短期融資法案避免關門"
+        "BBC World：前加泰隆尼亞分離主義領導人結束自我流放返回西班牙",
+        "The Guardian：加泰隆尼亞分離主義領導人流亡九年後返回西班牙"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "BBC World",
-          "title": "參議院透過撥款法案以避免美國政府關門",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+          "title": "前加泰隆尼亞分離主義領導人結束自我流放返回西班牙",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "Financial Times",
-          "title": "美國參議院透過短期融資法案避免關門",
-          "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1"
+          "source": "The Guardian",
+          "title": "加泰隆尼亞分離主義領導人流亡九年後返回西班牙",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaFFFTW1yM2NzSnFaeEZsdlJFMk5KWXNLMnJlU3BOVXFOMms2Xzd6UUdpb09QQzl0ZU1TT3VhUG55THhZV2F3eGtMeXpjUm1PcGRiQXdSTXVPSTBaSy1RamlXNktWdWFHaEpndG1fTUlMV3hiSlEwQ2pGUzVYRTVXM3U2a1NZX0tVY191bzQ2S214Rk1zbmJaeGhPZWlqaXNPWHZ2ZXpjWHFLdGRqNTFrQlZTUkI4dlh5T2NyU3p3YzNTRVdZS0lTcGpqamI?oc=5"
         }
       ]
     },
@@ -289,106 +294,106 @@
     },
     {
       "rank": 4,
-      "title": "宮城山發現兩具屍體 靜岡大學生智慧型手機找不到",
+      "title": "研究稱，使用固體燃料為房屋供暖的老年人肺功能下降得更快",
       "summary": [
-        "NHK新聞：宮城山發現兩具屍體 靜岡大學生智慧型手機找不到"
+        "The Guardian：研究稱，使用固體燃料為房屋供暖的老年人肺功能下降得更快"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "宮城山發現兩具屍體 靜岡大學生智慧型手機找不到",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90543"
+          "source": "The Guardian",
+          "title": "研究稱，使用固體燃料為房屋供暖的老年人肺功能下降得更快",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLWZURTJFeFJ2YnIyamhWUTlmUE9uOG1tSFdHWmxuQTAyblRfN2JvSDRJWlBCYkcyMjZISVctWG1TSWdMNFN6dTJyZnZ3MnZFc2VtdjF0NkhJX2prWFBiQWlBSEx1XzVqWjd5OUxQM1RuWFNwbDhqV0lIcXJXa2hFZWlnZlVER2FMY1lDMU53OV91N3FLdWIwY1p4NnR0ZHFIVG1MRXNVX2xqN1VBOWgwZ0pn?oc=5"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "千葉縣小獼猴「Punch」突然死亡，許多人哀悼",
+      "title": "中國命令國營企業支援房地產、推動改革",
       "summary": [
-        "NHK新聞：千葉縣小獼猴「Punch」突然死亡，許多人哀悼"
+        "Bloomberg Markets：中國命令國營企業支援房地產、推動改革"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "千葉縣小獼猴「Punch」突然死亡，許多人哀悼",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90532"
+          "source": "Bloomberg Markets",
+          "title": "中國命令國營企業支援房地產、推動改革",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "川普下令加速利用人工智慧防範網路攻擊",
+      "title": "世田谷家殺人案近26年後，警視廳呼籲提供資訊",
       "summary": [
-        "Washington Post：川普下令加速利用人工智慧防範網路攻擊"
+        "NHK新聞：世田谷家殺人案近26年後，警視廳呼籲提供資訊"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "川普下令加速利用人工智慧防範網路攻擊",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWFxY3FCZ0otTkx6SThpV1huc1g1Y0xQQWphb3NSWndQZFNEY08tbERIZlIxRFgyUWJoOEJoLXBmV05nNDJpd0NGLUUwVjNyWmtUYTRDV2VMUm9rM2cxc2ZvdWJfZ1R5b3E1SDRrTTA3NF9MYmZUNl95RGJja1N5ZUJxRWVHTEJZTGFXTG41S3lfRnFjNnhkSXpuNXRIRmdWQjJKVUN4aDV5NDRtX1pHVGg4d2t0dw?oc=5"
+          "source": "NHK新聞",
+          "title": "世田谷家殺人案近26年後，警視廳呼籲提供資訊",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90551"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "2027年女足世界盃抽籤 美國隊獲得復仇機會 對瑞典",
+      "title": "俄烏戰爭外溢與歐洲戰略自主",
       "summary": [
-        "Washington Post：2027年女足世界盃抽籤 美國隊獲得復仇機會 對瑞典"
+        "FT中文網：俄烏戰爭外溢與歐洲戰略自主"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "2027年女足世界盃抽籤 美國隊獲得復仇機會 對瑞典",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUFLaGVEUHNwLTZ0eVJIYVhJS0h2TzdhdE5qUFNsNzJPSWRxaF81d0pncnpTRG5GYWtJdC0wWDVXUFprRk5EZjVqNXRfZ3IyTHdQYzloTmFyU2pVYUVhemNhWkNuOHc5NjJjQnJjMTVCVXBHWUZ5Q1kxLVRlSG5mYTE5TmIyXzBRaXRvejFwS2Q4bFV4TmdrNXlYbzEtOXFQaTdEemZ2c2tGR0UzUUE?oc=5"
+          "source": "FT中文網",
+          "title": "俄烏戰爭外溢與歐洲戰略自主",
+          "url": "https://www.ftchinese.com/story/98d1bdd8-7a9d-4ac8-b8c0-0726ecc45cba"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "由於商店感受到網路攻擊的影響，Woolworths 貨架變少",
+      "title": "美國參議院透過短期融資法案避免關門",
       "summary": [
-        "Bloomberg Tech：由於商店感受到網路攻擊的影響，Woolworths 貨架變少"
+        "Financial Times：美國參議院透過短期融資法案避免關門"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "由於商店感受到網路攻擊的影響，Woolworths 貨架變少",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects"
+          "source": "Financial Times",
+          "title": "美國參議院透過短期融資法案避免關門",
+          "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Investing.com 未來一週值得關注的股票：2026 年 12 月 14 日至 18 日",
+      "title": "印度和加拿大尋求貿易協議，莫迪在多倫多舉行集會",
       "summary": [
-        "Investing.com：Investing.com 未來一週值得關注的股票：2026 年 12 月 14 日至 18 日"
+        "Financial Times：印度和加拿大尋求貿易協議，莫迪在多倫多舉行集會"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "Investing.com 未來一週值得關注的股票：2026 年 12 月 14 日至 18 日",
-          "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
+          "source": "Financial Times",
+          "title": "印度和加拿大尋求貿易協議，莫迪在多倫多舉行集會",
+          "url": "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "日本收緊對安全敏感土地購買的控制",
+      "title": "羅斯的這個「巨型後門」策略讓高收入者在 2027 年將 75,000 美元存入 401(k) 計畫中",
       "summary": [
-        "Nikkei Asia：日本收緊對安全敏感土地購買的控制"
+        "MarketWatch：羅斯的這個「巨型後門」策略讓高收入者在 2027 年將 75,000 美元存入 401(k) 計畫中"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Nikkei Asia",
-          "title": "日本收緊對安全敏感土地購買的控制",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEtJWVhPX0dLYVJrajlWQzBFc0ltQmxINS15MkdwOUFsVUpVeXRlS2JIS1lxWGRWUlQ2Z3NUcHdxbHBKaGIxWGRwcF9OTDd5dHg3Q0x1NHlIWldSNlFEQ0JLNmJqeEs1SHdIZ0hyNGg4a1ZqOWZHbzNiU2lfQmsyUzJYeGltTFBhME5CMGJRb2NjdDltNjJleTBRdmJXUXUzZ3Q2OHFrTQ?oc=5"
+          "source": "MarketWatch",
+          "title": "羅斯的這個「巨型後門」策略讓高收入者在 2027 年將 75,000 美元存入 401(k) 計畫中",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd1JQV3dqdUJHc19tZjhwRDR5Zm9aMXJHYm5SZFlKYkdRRzBhT0ZaWUs0NzRCWWZScnBZeVBTTUJtQlg5Uko5em5fdWlsUFp6Ml94Q0JBa1hyLWxhc2lDT0ZhM3N5VXhBUWdMTVB2VnYwM2l6bkVJUFJLUkE1NVdQSVYzdGl2ZmVydElXWlRrQmlUYXRUVVNNd1p2aVgzTG9pZm9wS2c0aTZjTm1iWkFnY0RJWS0yN2t4aWt3d2hxMEdhbjQ4eC1QRw?oc=5"
         }
       ]
     }
