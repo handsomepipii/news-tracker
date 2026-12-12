@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 19:55",
+  "updated_at": "2026-12-12 20:26",
   "taiwan": [
     {
       "rank": 1,
@@ -72,27 +72,6 @@
     },
     {
       "rank": 4,
-      "title": "俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
-      "summary": [
-        "ETtoday：俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
-        "自由時報：傳俄核設施驚爆釀5死！美派特殊飛機急飛上空偵測"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
-          "url": "https://www.ettoday.net/news/20261212/3287449.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "傳俄核設施驚爆釀5死！美派特殊飛機急飛上空偵測",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5670540"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "韓旅客好奇：高鐵椅背長「小蘑菇」？　釣出官方解答",
       "summary": [
         "ETtoday：韓旅客好奇：高鐵椅背長「小蘑菇」？　釣出官方解答",
@@ -113,7 +92,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "臺中婦倒垃圾被盯上！男假喊「錢掉了」扯斷金鍊 嗆打死你下場曝",
       "summary": [
         "自由時報：臺中婦倒垃圾被盯上！男假喊「錢掉了」扯斷金鍊 嗆打死你下場曝",
@@ -134,7 +113,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "拜託立院速審總預算　賴清德：讓國人能在農曆年前拿到普發1萬",
       "summary": [
         "ETtoday：拜託立院速審總預算　賴清德：讓國人能在農曆年前拿到普發1萬",
@@ -155,7 +134,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美參院透過臨時撥款　明年3/19前可免政府停擺",
       "summary": [
         "經濟日報：美參院透過臨時撥款　明年3/19前可免政府停擺",
@@ -176,7 +155,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "雨中開跑驚魂！宜蘭礁溪馬拉松6旬男終點前倒地 CPR急救恢復心跳",
       "summary": [
         "自由時報：雨中開跑驚魂！宜蘭礁溪馬拉松6旬男終點前倒地 CPR急救恢復心跳",
@@ -197,7 +176,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普自家高爾夫球場辦G20　白宮護航稱不會從中獲利",
       "summary": [
         "經濟日報：川普自家高爾夫球場辦G20　白宮護航稱不會從中獲利",
@@ -216,6 +195,27 @@
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5670694"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "心虛露餡！通緝犯違規見警拔腿狂奔 警百米衝刺當街壓制",
+      "summary": [
+        "自由時報：心虛露餡！通緝犯違規見警拔腿狂奔 警百米衝刺當街壓制",
+        "TVBS新聞：見警方接近...男拔腿狂奔 警民逮「通緝犯」｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "心虛露餡！通緝犯違規見警拔腿狂奔 警百米衝刺當街壓制",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5670750"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "見警方接近...男拔腿狂奔 警民逮「通緝犯」｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GeG9nXzAtaXhfSlpqTGY2c2Z0SEczXzVCcW9QejNNQ1JvNHNmR0tWRkhCMm5VVkdnRnA2MXRrRWhsN0RJcTRpdWdscDVLLUI5NEQzWWNB?oc=5"
+        }
+      ]
     }
   ],
   "global": [
@@ -227,7 +227,7 @@
         "NHK新聞：塞爾維亞國防工業工廠發生大規模爆炸，造成多人死傷",
         "法廣RFI：塞爾維亞一炸藥工廠發生爆炸 已知造成約700人受傷"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "Bloomberg Markets",
@@ -243,6 +243,11 @@
           "source": "法廣RFI",
           "title": "塞爾維亞一炸藥工廠發生爆炸 已知造成約700人受傷",
           "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261212-%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E4%B8%80%E7%82%B8%E8%97%A5%E5%B7%A5%E5%BB%A0%E7%99%BC%E7%94%9F%E7%88%86%E7%82%B8-%E7%B4%84700%E4%BA%BA%E5%8F%97%E5%82%B7%EF%BC%8C%E5%8F%A6%E6%9C%89%E5%A4%9A%E4%BA%BA%E6%AD%BB%E4%BA%A1"
+        },
+        {
+          "source": "Financial Times",
+          "title": "塞爾維亞軍工廠爆炸 數百人受傷",
+          "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1"
         }
       ]
     },
@@ -305,81 +310,6 @@
     },
     {
       "rank": 5,
-      "title": "邁阿密G20峰會：習特今年將第4次會晤，中美貿易休戰能否延長？習近平將替金正恩傳資訊？",
-      "summary": [
-        "法廣RFI：邁阿密G20峰會：習特今年將第4次會晤，中美貿易休戰能否延長？習近平將替金正恩傳資訊？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "邁阿密G20峰會：習特今年將第4次會晤，中美貿易休戰能否延長？習近平將替金正恩傳資訊？",
-          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E8%A6%81%E8%81%9E%E5%88%86%E6%9E%90/20261211-%E9%82%81%E9%98%BF%E5%AF%86g20%E5%B3%B0%E6%9C%83-%E7%BF%92%E7%89%B9%E4%BB%8A%E5%B9%B4%E5%B0%87%E7%AC%AC4%E6%AC%A1%E6%9C%83%E6%99%A4%EF%BC%8C%E4%B8%AD%E7%BE%8E%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E8%83%BD%E5%90%A6%E5%BB%B6%E9%95%B7-%E7%BF%92%E8%BF%91%E5%B9%B3%E5%B0%87%E6%9B%BF%E9%87%91%E6%AD%A3%E6%81%A9%E5%82%B3%E4%BF%A1%E6%81%AF"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Meo 成員宮川花子與漫才二人組“宮川大輔/花子”去世，享年 72 歲",
-      "summary": [
-        "NHK新聞：Meo 成員宮川花子與漫才二人組“宮川大輔/花子”去世，享年 72 歲"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "Meo 成員宮川花子與漫才二人組“宮川大輔/花子”去世，享年 72 歲",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90517"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "《華爾街日報》稱 OpenAI 未達到產品收入目標 42%",
-      "summary": [
-        "Bloomberg Tech：《華爾街日報》稱 OpenAI 未達到產品收入目標 42%"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "《華爾街日報》稱 OpenAI 未達到產品收入目標 42%",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "馬裡蘭州州長因失業保險系統遭受網路攻擊宣佈進入緊急狀態",
-      "summary": [
-        "Investing.com：馬裡蘭州州長因失業保險系統遭受網路攻擊宣佈進入緊急狀態"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "馬裡蘭州州長因失業保險系統遭受網路攻擊宣佈進入緊急狀態",
-          "url": "https://www.investing.com/news/stock-market-news/maryland-governor-declares-state-of-emergency-amid-cyberattacks-on-unemployment-insurance-system-5082933"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Zoox聯合創始人的最新專案是變形送貨機器人",
-      "summary": [
-        "TechCrunch：Zoox聯合創始人的最新專案是變形送貨機器人"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "TechCrunch",
-          "title": "Zoox聯合創始人的最新專案是變形送貨機器人",
-          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱",
       "summary": [
         "BBC中文：花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱"
@@ -390,6 +320,81 @@
           "source": "BBC中文",
           "title": "花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱",
           "url": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "華爾街週刊 |律師事務所為何失敗、牛肉經濟學、彈性假期支出",
+      "summary": [
+        "Bloomberg Markets：華爾街週刊 |律師事務所為何失敗、牛肉經濟學、彈性假期支出"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "華爾街週刊 |律師事務所為何失敗、牛肉經濟學、彈性假期支出",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Iconiq 為其下一個旗艦風險基金籌集 56.6 億美元",
+      "summary": [
+        "Bloomberg Tech：Iconiq 為其下一個旗艦風險基金籌集 56.6 億美元"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Iconiq 為其下一個旗艦風險基金籌集 56.6 億美元",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "這些是摩根大通 2027 年的最佳網路選擇",
+      "summary": [
+        "Yahoo Finance：這些是摩根大通 2027 年的最佳網路選擇"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "這些是摩根大通 2027 年的最佳網路選擇",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSHJvN0ZmdE4tZXZybThFLUVhbFJlaWUwT0I5WU9FczBtSjNVM0RLX3NfM09JdDN2WDROVVhwdzcwTDRCVVJlZWMwUWdtb0JZMGZ6bElpMTROck84eHJkX3hhQ0dOXzVVMXNyd0JKUnViVkJCekJSM1VZUUtMSFJ4YV94U1ZvM3YyemlmSk55b3JkRjBhTFRGSWpyUVJKdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "黃金儲備稱美國對委內瑞拉礦業交易提起 12 億美元訴訟",
+      "summary": [
+        "Investing.com：黃金儲備稱美國對委內瑞拉礦業交易提起 12 億美元訴訟"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "黃金儲備稱美國對委內瑞拉礦業交易提起 12 億美元訴訟",
+          "url": "https://www.investing.com/news/stock-market-news/gold-reserve-alleges-us-pressure-in-12-billion-suit-over-venezuela-mining-deal-5082981"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "警察局長稱，密爾瓦基伊斯蘭中心的「有針對性的襲擊」造成一人死亡",
+      "summary": [
+        "Washington Post：警察局長稱，密爾瓦基伊斯蘭中心的「有針對性的襲擊」造成一人死亡"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "警察局長稱，密爾瓦基伊斯蘭中心的「有針對性的襲擊」造成一人死亡",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEtteXoxZE9scG8zbnF0RmZReFNFVFNBQWxqS2hXUldfTWc4dDUtQVRrRmVnaHRVMWh1UjBodlNTUWpJLWtWY1Z5T3MwZS1iWUpvS3VCR0Z6RlZlQ0c0MEpIWXFKWF9zVUp2bVVtWWFJZldxenpiU0RNR1lWVXoyQ2tUOXMyUEJmUnFfYVhOcnJQWGRfNjhLSzQxNHFkOWppckZiQ3JB?oc=5"
         }
       ]
     }
