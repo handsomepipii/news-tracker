@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 13:26",
+  "updated_at": "2026-12-12 13:55",
   "taiwan": [
     {
       "rank": 1,
@@ -78,27 +78,6 @@
     },
     {
       "rank": 4,
-      "title": "英國經濟成長停滯　歐股承壓收黑",
-      "summary": [
-        "自由時報：英國經濟成長停滯　歐股承壓收黑",
-        "經濟日報：英國經濟成長停滯　歐股承壓收黑"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "英國經濟成長停滯　歐股承壓收黑",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5670506"
-        },
-        {
-          "source": "經濟日報",
-          "title": "英國經濟成長停滯　歐股承壓收黑",
-          "url": "https://money.udn.com/money/story/5599/9935481"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "美核輻射偵測機飛近俄北部軍事管制區　華府未說明原因",
       "summary": [
         "自由時報：美核輻射偵測機飛近俄北部軍事管制區　華府未說明原因",
@@ -119,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "《臺北時報》 曹：核廢料需要共識",
       "summary": [
         "自由時報：《臺北時報》 曹：核廢料需要共識",
@@ -140,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "東北季風減弱「東雨西晴、北濕南乾」　3地區大雨",
       "summary": [
         "ETtoday：東北季風減弱「東雨西晴、北濕南乾」　3地區大雨",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
       "summary": [
         "ETtoday：俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
@@ -178,6 +157,27 @@
           "source": "自由時報",
           "title": "傳俄核設施驚爆釀5死！美派特殊飛機急飛上空偵測",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5670540"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "驚悚！中和女子半夜任意攔車  橫躺路中央遭12車輾斃",
+      "summary": [
+        "自由時報：驚悚！中和女子半夜任意攔車  橫躺路中央遭12車輾斃",
+        "中時新聞：快訊》中和死亡車禍！女疑路中央攔車遭12車撞輾一地碎肉慘死- 社會"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "驚悚！中和女子半夜任意攔車  橫躺路中央遭12車輾斃",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5670576"
+        },
+        {
+          "source": "中時新聞",
+          "title": "快訊》中和死亡車禍！女疑路中央攔車遭12車撞輾一地碎肉慘死- 社會",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxeDJWX2xCUW16VlpQTjlVT3R0RlhmWldNQXJWZk5hdXlRaFBUVjhZTjVhNG9jQzB6MWpnSHkzQmhOTDY1WndlbkdwN0UxV0JGZjJxbVBIall3X0NXVzM2TTY3STdHNUZDTzBpWWZR?oc=5"
         }
       ]
     },
@@ -227,33 +227,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
-      "summary": [
-        "The Verge：據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
-        "Financial Times：Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
-        "Bloomberg Markets：Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "The Verge",
-          "title": "據報道，Netflix 將支付高達 40 億美元用於轉播未來兩屆世界盃",
-          "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal"
-        },
-        {
-          "source": "Financial Times",
-          "title": "Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
-          "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
       "summary": [
         "CNBC：在對其先前的模型反應冷淡後，OpenAI 宣佈推出 GPT-6.3 Astra",
@@ -274,70 +247,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "川普稱普丁同意在烏克蘭戰爭中“假期停火”",
-      "summary": [
-        "CNBC：川普稱普丁同意在烏克蘭戰爭中“假期停火”",
-        "Financial Times：川普稱普丁同意烏克蘭假期停火"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "川普稱普丁同意在烏克蘭戰爭中“假期停火”",
-          "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
-        },
-        {
-          "source": "Financial Times",
-          "title": "川普稱普丁同意烏克蘭假期停火",
-          "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Netflix 贏得 2030 年和 2034 年 FIFA 世界盃轉播權",
-      "summary": [
-        "Investing.com：Netflix 贏得 2030 年和 2034 年 FIFA 世界盃轉播權",
-        "CNBC：Netflix擊敗亞馬遜、Fox-Univision競得美國2030年和2034年世界盃轉播權"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "Netflix 贏得 2030 年和 2034 年 FIFA 世界盃轉播權",
-          "url": "https://www.investing.com/news/stock-market-news/netflix-wins-fifa-world-cup-rights-for-2030-and-2034-93CH-5082467"
-        },
-        {
-          "source": "CNBC",
-          "title": "Netflix擊敗亞馬遜、Fox-Univision競得美國2030年和2034年世界盃轉播權",
-          "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Elon Musk 計劃在 Colossus AI 資料中心發電廠周圍建造 64 英尺高的圍牆，以減少噪音汙染",
-      "summary": [
-        "Tom's Hardware：Elon Musk 計劃在 Colossus AI 資料中心發電廠周圍建造 64 英尺高的圍牆，以減少噪音汙染",
-        "The Guardian：馬斯克 (Elon Musk) 在收到噪音投訴後在資料中心園區周圍建造了 64 英尺的圍牆 – 報告"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Tom's Hardware",
-          "title": "Elon Musk 計劃在 Colossus AI 資料中心發電廠周圍建造 64 英尺高的圍牆，以減少噪音汙染",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china"
-        },
-        {
-          "source": "The Guardian",
-          "title": "馬斯克 (Elon Musk) 在收到噪音投訴後在資料中心園區周圍建造了 64 英尺的圍牆 – 報告",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM3dZLVJYRnV6WDlKVlpKMXZOSTZoU05tb0d4SksxX0I0OU5OLVdMaFduMlA3V0ZzTHpEb1I5eV9VZ0JDY05qTzhnNDBocVpCaUwtSUdiNFo5ZWstcUx5Qk80cVlhQ3IxM2JKd0p0YWhpUm1JcDQ2Y0Nzd3JoRzI1RGxCNFo2Wjc2WmVrLTdhZHdqTk5XaUZtaVBn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 2,
       "title": "馬裡蘭州在各州遭受網路安全攻擊後宣佈進入緊急狀態",
       "summary": [
         "Bloomberg Tech：馬裡蘭州在各州遭受網路安全攻擊後宣佈進入緊急狀態",
@@ -358,7 +268,28 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 3,
+      "title": "Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
+      "summary": [
+        "Financial Times：Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
+        "Bloomberg Markets：Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "Netflix 達成價值至少 35 億美元的協議，在美國轉播世界盃",
+          "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "印度莫迪抵達多倫多尋求加拿大貿易協議",
       "summary": [
         "Bloomberg Markets：印度莫迪抵達多倫多尋求加拿大貿易協議",
@@ -379,7 +310,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "股市下跌後穩",
       "summary": [
         "WSJ Markets：股市下跌後穩",
@@ -400,7 +331,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "參議院透過撥款法案以避免美國政府關門",
       "summary": [
         "BBC World：參議院透過撥款法案以避免美國政府關門",
@@ -421,7 +352,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "Investing.com 本週精選股票",
       "summary": [
         "Investing.com：Investing.com 本週精選股票"
@@ -432,6 +363,51 @@
           "source": "Investing.com",
           "title": "Investing.com 本週精選股票",
           "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-of-the-week-5082526"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "三得利因網路攻擊暫停出貨，使用替代系統恢復出貨",
+      "summary": [
+        "NHK新聞：三得利因網路攻擊暫停出貨，使用替代系統恢復出貨"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "三得利因網路攻擊暫停出貨，使用替代系統恢復出貨",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261211de90434"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "因抱玩偶走紅 日本小獼猴Punch離世",
+      "summary": [
+        "法廣RFI：因抱玩偶走紅 日本小獼猴Punch離世"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "因抱玩偶走紅 日本小獼猴Punch離世",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261211-%E5%9B%A0%E6%8A%B1%E7%8E%A9%E5%81%B6%E8%B5%B0%E7%B4%85-%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8D%BC%E7%8C%B4punch%E9%9B%A2%E4%B8%96"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "女足世界盃：日本迎戰墨西哥、荷蘭和阿爾及利亞",
+      "summary": [
+        "NHK新聞：女足世界盃：日本迎戰墨西哥、荷蘭和阿爾及利亞"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "女足世界盃：日本迎戰墨西哥、荷蘭和阿爾及利亞",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261211de90388"
         }
       ]
     }
