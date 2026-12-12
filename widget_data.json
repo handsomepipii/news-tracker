@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 09:26",
+  "updated_at": "2026-12-12 09:56",
   "taiwan": [
     {
       "rank": 1,
@@ -99,48 +99,6 @@
     },
     {
       "rank": 5,
-      "title": "巴黎法院外掌摑法國億萬富豪 80歲鐵路專家稱毫不後悔",
-      "summary": [
-        "自由時報：巴黎法院外掌摑法國億萬富豪 80歲鐵路專家稱毫不後悔",
-        "經濟日報：巴黎法院外掌摑法國億萬富豪　80歲鐵路專家稱毫不後悔"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "巴黎法院外掌摑法國億萬富豪 80歲鐵路專家稱毫不後悔",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5670442"
-        },
-        {
-          "source": "經濟日報",
-          "title": "巴黎法院外掌摑法國億萬富豪　80歲鐵路專家稱毫不後悔",
-          "url": "https://money.udn.com/money/story/5599/9935191"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "聯合國：阿拉伯地區飢餓問題加劇　投資農業減少衝突",
-      "summary": [
-        "經濟日報：聯合國：阿拉伯地區飢餓問題加劇　投資農業減少衝突",
-        "自由時報：聯合國：阿拉伯地區飢餓問題加劇  投資農業減少衝突"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "聯合國：阿拉伯地區飢餓問題加劇　投資農業減少衝突",
-          "url": "https://money.udn.com/money/story/5599/9935197"
-        },
-        {
-          "source": "自由時報",
-          "title": "聯合國：阿拉伯地區飢餓問題加劇  投資農業減少衝突",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5670445"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "金主愛頻亮相只是預演？美媒：金正恩領導權可能由兒子繼承",
       "summary": [
         "自由時報：金主愛頻亮相只是預演？美媒：金正恩領導權可能由兒子繼承",
@@ -161,7 +119,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "英國經濟成長停滯　歐股承壓收黑",
       "summary": [
         "自由時報：英國經濟成長停滯　歐股承壓收黑",
@@ -182,7 +140,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "美核輻射偵測機飛近俄北部軍事管制區　華府未說明原因",
       "summary": [
         "自由時報：美核輻射偵測機飛近俄北部軍事管制區　華府未說明原因",
@@ -203,7 +161,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "《臺北時報》 曹：核廢料需要共識",
       "summary": [
         "自由時報：《臺北時報》 曹：核廢料需要共識",
@@ -220,6 +178,48 @@
           "source": "中時新聞",
           "title": "核廢料有解認定「中央不同調」？卓榮泰：乾式貯存依法還不算",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwcDQ4bFhjWmlpOUF2OEtmcTRKZW1mLThwXzV5WU14dVRpSTk0aDlkMEp0b1dsa3NCRVNqNzVTWGtBWE8tVlJZSVlpMU9oSGQ2alkxM0VKeG1yRnRlLVRnNGx6bEhOaDVfLWloS0Z3?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "東北季風減弱「東雨西晴、北濕南乾」　3地區大雨",
+      "summary": [
+        "ETtoday：東北季風減弱「東雨西晴、北濕南乾」　3地區大雨",
+        "自由時報：雲林今晨14.8度！ 北東濕涼 3地防區域性大雨"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "東北季風減弱「東雨西晴、北濕南乾」　3地區大雨",
+          "url": "https://www.ettoday.net/news/20261212/3287429.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "雲林今晨14.8度！ 北東濕涼 3地防區域性大雨",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5670522"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
+      "summary": [
+        "ETtoday：俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
+        "自由時報：傳俄核設施驚爆釀5死！美派特殊飛機急飛上空偵測"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "俄核設施爆炸5死！　美軍急派「輻射偵測機」飛歐洲",
+          "url": "https://www.ettoday.net/news/20261212/3287449.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "傳俄核設施驚爆釀5死！美派特殊飛機急飛上空偵測",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5670540"
         }
       ]
     }
