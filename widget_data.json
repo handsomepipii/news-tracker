@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-13 12:55",
+  "updated_at": "2026-12-13 13:25",
   "taiwan": [
     {
       "rank": 1,
       "title": "塞爾維亞炸藥工廠爆炸至少11死、1600傷地方政府宣佈進入緊急狀態- 新聞",
       "summary": [
         "MoneyDJ理財網：塞爾維亞炸藥工廠爆炸至少11死、1600傷地方政府宣佈進入緊急狀態- 新聞",
-        "自由時報：塞爾維亞炸藥廠爆炸釀11死1700多傷  爆炸瞬間影片曝光",
-        "TVBS新聞：塞爾維亞火藥廠大爆炸 至少11死逾千人傷｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
+        "自由時報：塞爾維亞炸藥廠連環爆11死　居民：一切都毀了",
+        "經濟日報：塞爾維亞炸藥廠連環爆11死　居民：一切都毀了"
       ],
-      "media_count": 4,
+      "media_count": 5,
       "links": [
         {
           "source": "MoneyDJ理財網",
@@ -18,8 +18,13 @@
         },
         {
           "source": "自由時報",
-          "title": "塞爾維亞炸藥廠爆炸釀11死1700多傷  爆炸瞬間影片曝光",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671236"
+          "title": "塞爾維亞炸藥廠連環爆11死　居民：一切都毀了",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671226"
+        },
+        {
+          "source": "經濟日報",
+          "title": "塞爾維亞炸藥廠連環爆11死　居民：一切都毀了",
+          "url": "https://money.udn.com/money/story/5599/9936824"
         },
         {
           "source": "TVBS新聞",
@@ -35,33 +40,6 @@
     },
     {
       "rank": 2,
-      "title": "北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
-      "summary": [
-        "自由時報：北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
-        "經濟日報：北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
-        "ETtoday：北韓批日本擴大先制打擊能力　警告鎖定長程武器基地"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671218"
-        },
-        {
-          "source": "經濟日報",
-          "title": "北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
-          "url": "https://money.udn.com/money/story/5599/9936803"
-        },
-        {
-          "source": "ETtoday",
-          "title": "北韓批日本擴大先制打擊能力　警告鎖定長程武器基地",
-          "url": "https://www.ettoday.net/news/20261213/3287817.htm"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "川習G20雙邊會　美官員：盤點現有貿易協議不預期有重大宣佈",
       "summary": [
         "自由時報：川習G20雙邊會　美官員：盤點現有貿易協議不預期有重大宣佈",
@@ -88,7 +66,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "金融時報：川普施壓澤倫斯基　要求赴莫斯科談判",
       "summary": [
         "自由時報：金融時報：川普施壓澤倫斯基　要求赴莫斯科談判",
@@ -109,7 +87,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "加薩孕婦空襲中喪生　醫師緊急剖腹救出男嬰",
       "summary": [
         "自由時報：加薩孕婦空襲中喪生　醫師緊急剖腹救出男嬰",
@@ -126,6 +104,27 @@
           "source": "經濟日報",
           "title": "加薩孕婦空襲中喪生　醫師緊急剖腹救出男嬰",
           "url": "https://money.udn.com/money/story/5599/9936808"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
+      "summary": [
+        "經濟日報：北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
+        "ETtoday：北韓批日本擴大先制打擊能力　警告鎖定長程武器基地"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "北韓批日本擴大先制打擊能力　擬鎖定長程武器基地",
+          "url": "https://money.udn.com/money/story/5599/9936803"
+        },
+        {
+          "source": "ETtoday",
+          "title": "北韓批日本擴大先制打擊能力　警告鎖定長程武器基地",
+          "url": "https://www.ettoday.net/news/20261213/3287817.htm"
         }
       ]
     },
@@ -173,27 +172,6 @@
     },
     {
       "rank": 8,
-      "title": "塞爾維亞炸藥廠連環爆11死　居民：一切都毀了",
-      "summary": [
-        "自由時報：塞爾維亞炸藥廠連環爆11死　居民：一切都毀了",
-        "經濟日報：塞爾維亞炸藥廠連環爆11死　居民：一切都毀了"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "塞爾維亞炸藥廠連環爆11死　居民：一切都毀了",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671226"
-        },
-        {
-          "source": "經濟日報",
-          "title": "塞爾維亞炸藥廠連環爆11死　居民：一切都毀了",
-          "url": "https://money.udn.com/money/story/5599/9936824"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "中國移民廚師梁傑財紐約遇害　募款達3.9億元",
       "summary": [
         "自由時報：中國移民廚師梁傑財紐約遇害　募款達3.9億元",
@@ -214,7 +192,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "水庫光電板疑慮多 經濟部祭免雜照誘因改推立面光電",
       "summary": [
         "中時新聞：水庫光電板疑慮多 經濟部祭免雜照誘因改推立面光電",
@@ -231,6 +209,27 @@
           "source": "工商時報",
           "title": "水庫光電板疑慮多經濟部祭免雜照誘因改推立面光電- 產業",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PMDdFWG1hQmpmZFVIX0IwR2dIaEJyN1EzZVRwR0dObThrb1RTcnhkWVNJYXRqNmRSOGdGcDBheVlHR1FFd1hTR1d3NHlLUldtaVBuekpJalp6Rkxtc0VF?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "「國小數位診斷系統」癱瘓41天？　教育局澄清：預防性下架未停擺",
+      "summary": [
+        "ETtoday：「國小數位診斷系統」癱瘓41天？　教育局澄清：預防性下架未停擺",
+        "自由時報：北市國小數位診斷系統停擺41天遭酸「還在睡」 教育局：預防性下線"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "「國小數位診斷系統」癱瘓41天？　教育局澄清：預防性下架未停擺",
+          "url": "https://www.ettoday.net/news/20261213/3287774.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "北市國小數位診斷系統停擺41天遭酸「還在睡」 教育局：預防性下線",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5671314"
         }
       ]
     }
@@ -312,66 +311,6 @@
     },
     {
       "rank": 4,
-      "title": "塔可鐘的奶油雞 Chalupa 絕對是一道美味",
-      "summary": [
-        "Washington Post：塔可鐘的奶油雞 Chalupa 絕對是一道美味"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "塔可鐘的奶油雞 Chalupa 絕對是一道美味",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMnJsRXppTG01RUg0THRIVlpQY2VHQnVkUkpWbFN4d3I3VGxNV2p5WmRQckRYNnIzZEUtNWc4aXIyQzljeU5idlp0bVJxOXdpam5qeXNpV0RaZ1FCRVhFaE1ybndzd3RJYVBkNW01cHEyeGtCbjVXVFZMOWkyWVptaC1YYzVjaVZ6RGFhMm5McXdJcWxHdk9GT1QtT3dVNlRJNHk5UTlB?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "美國銀行稱 10 個熊市警訊中有 4 個呈紅色閃爍：每日圖表",
-      "summary": [
-        "Yahoo Finance：美國銀行稱 10 個熊市警訊中有 4 個呈紅色閃爍：每日圖表"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "美國銀行稱 10 個熊市警訊中有 4 個呈紅色閃爍：每日圖表",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPak1Fa3ZSM0h2V0N1V0l4cWF3MUctcC1qTUs2MV9DYlFwWGFqZ0Y4c2h3aDFNbjNmLUNrXzFGVm5kc0w0cjBnRFJpbEJHa0xabXZnbjNsVE9rRGlZUzRtV0RrQnVsWU5FSF96X3A1ZzZMWkpZLUsxOGJhVGNaLWh2NnNVUUEtV3lwMGRTWHZWZTRpQmRlNm94RjVHU1Zhb1RHYkZqTEhkRkJEMzRST2I0cV9zUXRvQ0M4WkxKaUNQUnB5MThOaGl5REthTGNocVk?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "北韓威脅瞄準日本新飛彈基地",
-      "summary": [
-        "Nikkei Asia：北韓威脅瞄準日本新飛彈基地"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "北韓威脅瞄準日本新飛彈基地",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcjJRSkpkaHE5eEVXcUxBYVpqeUZFRk80bk5fUGhuMlJPZ0d4VjhOdUUweGtQcF81MlVDYUNpVzlsRl9lWGVCRmhxVVdOSnJWY2JTOEFFbUx3ZUZGUnJ4QnRCU2tvS0xqbzNQZnZWQXQ2eGRmVHpiUTZwOHV2dlh5VEdwYmdvVTNNQ1VLOUc5RlBxMGZVNjZkakJuclNieHM4Y2dXUTBhb3pvVGEzaU81d2JR?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "GUNNIR 將英特爾的 Arc Pro B70 縮小為緊湊型 MXM 模組，但保留全部 32 個 Xe2 核心和 256 個 XMX 引擎",
-      "summary": [
-        "Wccftech：GUNNIR 將英特爾的 Arc Pro B70 縮小為緊湊型 MXM 模組，但保留全部 32 個 Xe2 核心和 256 個 XMX 引擎"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Wccftech",
-          "title": "GUNNIR 將英特爾的 Arc Pro B70 縮小為緊湊型 MXM 模組，但保留全部 32 個 Xe2 核心和 256 個 XMX 引擎",
-          "url": "https://wccftech.com/gunnir-prepares-arc-pro-b70-in-compact-mxm-form-factor/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "知情人士稱黃樂從Megaspeed離職後仍深度參與業務長達數月",
       "summary": [
         "法廣RFI：知情人士稱黃樂從Megaspeed離職後仍深度參與業務長達數月"
@@ -386,7 +325,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 5,
       "title": "法院駁回波士頓馬拉松爆炸案加害者要求追溯性地將兩名陪審員從案件中除名的請求",
       "summary": [
         "The Guardian：法院駁回波士頓馬拉松爆炸案加害者要求追溯性地將兩名陪審員從案件中除名的請求"
@@ -401,7 +340,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 6,
       "title": "極右翼：西班牙和德國的老年人發現過去的迴響不容忽視",
       "summary": [
         "The Guardian：極右翼：西班牙和德國的老年人發現過去的迴響不容忽視"
@@ -412,6 +351,66 @@
           "source": "The Guardian",
           "title": "極右翼：西班牙和德國的老年人發現過去的迴響不容忽視",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUkNFNlhhMWFkQ21GbVN2Tk91VjJSanpqQ1FYY2d3RVB4aEZDRlRqS3NsbGUyelI2NV9xOElVcDFyeTc3V0NzVHlyN19SUm5TRkdOT0lGQ0pFNGZTczdrS0tJRHpYMl9BX0NMNVRJRk1VUzhLMjc5NV9SQ3J3WWhxa0lmNmlBNW92d2paT2pnQW92ZkJmeHhfVzgzWmhyTDVwN3gyV3Awdms2b1VmNWc?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "邁阿密 20 國集團峰會，避免政府關門，盧特尼克作證",
+      "summary": [
+        "Bloomberg Markets：邁阿密 20 國集團峰會，避免政府關門，盧特尼克作證"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "邁阿密 20 國集團峰會，避免政府關門，盧特尼克作證",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-12/bloomberg-this-weekend-12-12-2026-video"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "據報道 OpenAI 收入大幅放緩",
+      "summary": [
+        "TechCrunch：據報道 OpenAI 收入大幅放緩"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "據報道 OpenAI 收入大幅放緩",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "OpenAI 的新水和電力資料缺乏大局觀",
+      "summary": [
+        "The Verge：OpenAI 的新水和電力資料缺乏大局觀"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Verge",
+          "title": "OpenAI 的新水和電力資料缺乏大局觀",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Ledger 告訴 Taproot 使用者增加資金",
+      "summary": [
+        "The Verge：Ledger 告訴 Taproot 使用者增加資金"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Verge",
+          "title": "Ledger 告訴 Taproot 使用者增加資金",
+          "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
         }
       ]
     }
