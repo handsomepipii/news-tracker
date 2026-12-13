@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 05:26",
+  "updated_at": "2026-12-14 05:56",
   "taiwan": [
     {
       "rank": 1,
@@ -248,27 +248,6 @@
     },
     {
       "rank": 2,
-      "title": "以色列反對新政府的抗議集會造成部分地區混亂",
-      "summary": [
-        "NHK新聞：以色列反對新政府的抗議集會造成部分地區混亂",
-        "Bloomberg Markets：以色列新政府面臨內塔尼亞胡抗議"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "以色列反對新政府的抗議集會造成部分地區混亂",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261213de90909"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "以色列新政府面臨內塔尼亞胡抗議",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "我們對塞爾維亞工廠致命爆炸的瞭解",
       "summary": [
         "BBC World：我們對塞爾維亞工廠致命爆炸的瞭解",
@@ -289,7 +268,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "德國外長訪華歸來，喊話中國：是時候向普京發出明確訊號了",
       "summary": [
         "德國之聲：德國外長訪華歸來，喊話中國：是時候向普京發出明確訊號了",
@@ -310,7 +289,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "法官阻止川普重新設計歷史悠久的公共高爾夫球場的嘗試",
       "summary": [
         "Financial Times：法官阻止川普重新設計歷史悠久的公共高爾夫球場的嘗試",
@@ -331,7 +310,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "美貿易代表披露協議細節：越南將把所有美國工業品關稅降至零",
       "summary": [
         "法廣RFI：美貿易代表披露協議細節：越南將把所有美國工業品關稅降至零",
@@ -352,7 +331,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "韓憲院14日將就最高院院長彈劾案召開法官會議",
       "summary": [
         "韓聯社：韓憲院14日將就最高院院長彈劾案召開法官會議"
@@ -367,7 +346,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美光今年可能超越英偉達，成為標準普爾 500 指數中利潤成長最快的公司。它的下一個重大考驗是在本週。",
       "summary": [
         "MarketWatch：美光今年可能超越英偉達，成為標準普爾 500 指數中利潤成長最快的公司。它的下一個重大考驗是在本週。"
@@ -382,32 +361,47 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
+      "rank": 8,
+      "title": "為何擁抱獨處有助改善心理健康",
       "summary": [
-        "BBC中文：「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間"
+        "BBC中文：為何擁抱獨處有助改善心理健康"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "BBC中文",
-          "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
-          "url": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&at_campaign=rss"
+          "title": "為何擁抱獨處有助改善心理健康",
+          "url": "https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "rank": 10,
-      "title": "G20峰會：白宮為“特習會”降低預期",
+      "rank": 9,
+      "title": "牆外文摘：騙臺灣為什麼比打臺灣更划算？",
       "summary": [
-        "德國之聲：G20峰會：白宮為“特習會”降低預期"
+        "德國之聲：牆外文摘：騙臺灣為什麼比打臺灣更划算？"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "德國之聲",
-          "title": "G20峰會：白宮為“特習會”降低預期",
-          "url": "https://www.dw.com/zh/g20峰会：白宫为-特习会-降低预期/a-80211674?maca=chi-rss-chi-all-1127-rdf"
+          "title": "牆外文摘：騙臺灣為什麼比打臺灣更划算？",
+          "url": "https://www.dw.com/zh/墙外文摘：骗台湾为什么比打台湾更划算？/a-80211789?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "澤連斯基與圖斯克通話：俄羅斯不得不聽中方意見",
+      "summary": [
+        "法廣RFI：澤連斯基與圖斯克通話：俄羅斯不得不聽中方意見"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "澤連斯基與圖斯克通話：俄羅斯不得不聽中方意見",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261213-%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E8%88%87%E5%9C%96%E6%96%AF%E5%85%8B%E9%80%9A%E8%A9%B1-%E4%BF%84%E7%BE%85%E6%96%AF%E4%B8%8D%E5%BE%97%E4%B8%8D%E8%81%BD%E4%B8%AD%E6%96%B9%E6%84%8F%E8%A6%8B"
         }
       ]
     }
