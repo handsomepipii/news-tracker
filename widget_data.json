@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 16:25",
+  "updated_at": "2026-12-13 16:55",
   "taiwan": [
     {
       "rank": 1,
@@ -146,6 +146,27 @@
     },
     {
       "rank": 7,
+      "title": "雪梨音樂節傳憾事　2人身體不適死亡、3人命危",
+      "summary": [
+        "經濟日報：雪梨音樂節傳憾事　2人身體不適死亡、3人命危",
+        "自由時報：雪梨音樂節傳憾事 2人身體不適死亡、3人命危"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "雪梨音樂節傳憾事　2人身體不適死亡、3人命危",
+          "url": "https://money.udn.com/money/story/5599/9936909"
+        },
+        {
+          "source": "自由時報",
+          "title": "雪梨音樂節傳憾事 2人身體不適死亡、3人命危",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671248"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "Fed升息嚇趴美股，川普怒批扼殺經濟！遊庭皓剖析「流動性枯竭」：頂多到明年3月 | 許恩祐 | 新聞",
       "summary": [
         "風傳媒：Fed升息嚇趴美股，川普怒批扼殺經濟！遊庭皓剖析「流動性枯竭」：頂多到明年3月 | 許恩祐 | 新聞",
@@ -166,7 +187,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "日本北海道部署新型飛彈！北韓嗆別無選擇：將鎖定日軍設施",
       "summary": [
         "經濟日報：日本北海道部署新型飛彈！北韓嗆別無選擇：將鎖定日軍設施",
@@ -187,7 +208,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "今晚變天！3波東北季風接力報到 吳德榮：這2天恐迎首波大陸冷氣團",
       "summary": [
         "自由時報：今晚變天！3波東北季風接力報到 吳德榮：這2天恐迎首波大陸冷氣團",
@@ -206,45 +227,19 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNREJaNGhYM1lqdk9LdERDRFdPR0kxNDRUb25oM1FMQ2RhLVpoVzlqWThZZjNvczgxaWJfOVVyc1FnTlNaZ0pzYm51REpFTTNGQVFQRzNwbEdON0FUandCYXBOdEhkb3pqajB1akRYNmdXTlN6T2lTV0EzM2k1NHVYNQ?oc=5"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "Punch死因有蹊蹺？日網友揭3大疑點灌爆動物園X：你們就是兇手- 生活",
-      "summary": [
-        "中時新聞：Punch死因有蹊蹺？日網友揭3大疑點灌爆動物園X：你們就是兇手- 生活",
-        "ETtoday：Punch死因不單純？日網揪出3疏失「怒轟園方是兇手」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "Punch死因有蹊蹺？日網友揭3大疑點灌爆動物園X：你們就是兇手- 生活",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WS1lVNHJxZkR1bFJfVXVVTVAtSlhoMEt1Mjc5c0x4bl9vOGdqY1BTTTAwWHpObExlYkRhVnV5ejZ4VVdWcENJN3Rxd0hEZ0VHMGRmOWdZcXlDWDRITG9IQURmM1RnMGZsaFhGX1dB?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "Punch死因不單純？日網揪出3疏失「怒轟園方是兇手」",
-          "url": "https://www.ettoday.net/news/20261213/3287853.htm"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "塞爾維亞國防工廠爆炸造成11人死亡、1700多人受傷",
+      "title": "塞爾維亞炸藥廠爆炸造成至少11人死亡、1700多人受傷",
       "summary": [
-        "NHK新聞：塞爾維亞國防工廠爆炸造成11人死亡、1700多人受傷",
         "Washington Post：塞爾維亞炸藥廠爆炸造成至少11人死亡、1700多人受傷",
-        "The Guardian：塞爾維亞炸藥廠發生巨大爆炸，造成至少11人死亡"
+        "The Guardian：塞爾維亞炸藥廠發生巨大爆炸，造成至少11人死亡",
+        "德國之聲：塞爾維亞炸藥廠爆炸 至少11死 逾1700人傷"
       ],
       "media_count": 3,
       "links": [
-        {
-          "source": "NHK新聞",
-          "title": "塞爾維亞國防工廠爆炸造成11人死亡、1700多人受傷",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735"
-        },
         {
           "source": "Washington Post",
           "title": "塞爾維亞炸藥廠爆炸造成至少11人死亡、1700多人受傷",
@@ -254,6 +249,11 @@
           "source": "The Guardian",
           "title": "塞爾維亞炸藥廠發生巨大爆炸，造成至少11人死亡",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV0VrVDdzWGtDcTNBZG5tQlBxczJUekpSU1EzY19zaTBkampfQU9ldHhnYXFnMmgyS205azdJbGt1UFR4ZVJwWnlqQWJXWnMtQ182N2FfWEtwZmlUZ2N3aVlEQW9BZlQtUDhBQmtKZUl6bVJISGgzOWlmdWN1Skg2ZS1uLUdUbFlyN2JRN1QtYlFXTjNyZElyMktPdlJfVTF1TUw3U0xDcEhGWFNhbTlyWk4xZzNCVjFfdmVXUFNHVHdXbERkRG9CTmpyYUQxN2dCcVE?oc=5"
+        },
+        {
+          "source": "德國之聲",
+          "title": "塞爾維亞炸藥廠爆炸 至少11死 逾1700人傷",
+          "url": "https://www.dw.com/zh/塞尔维亚炸药厂爆炸-至少11死-逾1700人伤/a-80209004?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
@@ -322,91 +322,91 @@
     },
     {
       "rank": 5,
-      "title": "法國多個政府部門遭駭客入侵",
+      "title": "「在生命最危險的冬季」烏克蘭能源設施遭受攻擊",
       "summary": [
-        "法廣RFI：法國多個政府部門遭駭客入侵"
+        "NHK新聞：「在生命最危險的冬季」烏克蘭能源設施遭受攻擊"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "法國多個政府部門遭駭客入侵",
-          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261212-%E6%B3%95%E5%9C%8B%E5%A4%9A%E5%80%8B%E6%94%BF%E5%BA%9C%E9%83%A8%E9%96%80%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5"
+          "source": "NHK新聞",
+          "title": "「在生命最危險的冬季」烏克蘭能源設施遭受攻擊",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261213de90731"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "全美爆發聲援紐約華裔廚師梁傑財遊行",
+      "title": "秘魯終止非正式礦工許可證一年寬限期",
       "summary": [
-        "法廣RFI：全美爆發聲援紐約華裔廚師梁傑財遊行"
+        "Bloomberg Markets：秘魯終止非正式礦工許可證一年寬限期"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "全美爆發聲援紐約華裔廚師梁傑財遊行",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261212-%E5%85%A8%E7%BE%8E%E7%88%86%E7%99%BC%E8%81%B2%E6%8F%B4%E7%B4%90%E7%B4%84%E8%8F%AF%E8%A3%94%E5%BB%9A%E5%B8%AB%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%8A%E8%A1%8C"
+          "source": "Bloomberg Markets",
+          "title": "秘魯終止非正式礦工許可證一年寬限期",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "硫磺島噴發後證實熔岩流；日本氣象廳向船舶發出警告",
+      "title": "「我們的擔憂是正確的」：聯準會主席警告人工智慧在最近的斷電後有能力「擾亂」金融體系",
       "summary": [
-        "NHK新聞：硫磺島噴發後證實熔岩流；日本氣象廳向船舶發出警告"
+        "Yahoo Finance：「我們的擔憂是正確的」：聯準會主席警告人工智慧在最近的斷電後有能力「擾亂」金融體系"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "硫磺島噴發後證實熔岩流；日本氣象廳向船舶發出警告",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90689"
+          "source": "Yahoo Finance",
+          "title": "「我們的擔憂是正確的」：聯準會主席警告人工智慧在最近的斷電後有能力「擾亂」金融體系",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEtQR3U5X2NDMnA2b0g2YlBkVnFxc214M3l0YzlKbndBWDNQOUozQWpmbmpnQ1ZnZDA2dVhrei0zZ0pSYVdMb2M4RDAza1Bia0lDd3czeXNJZm85UzRGUjNuaE9FU0dnQWNfb1BZY0V1LXhmSnVySzJDS1AyMmZmWVJHTXRsbEJBaEp3aFp3QkE3NW1GYTZ5SA?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "下個月註冊車將再次獲得電動車購買補貼，最終調整最高為78萬日元",
+      "title": "我 12 月最值得購買的人工智慧 (AI) 股票是這家極其便宜的基礎設施提供者（提示：它不是 Micron 或 Nvidia）",
       "summary": [
-        "NHK新聞：下個月註冊車將再次獲得電動車購買補貼，最終調整最高為78萬日元"
+        "Yahoo Finance：我 12 月最值得購買的人工智慧 (AI) 股票是這家極其便宜的基礎設施提供者（提示：它不是 Micron 或 Nvidia）"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "下個月註冊車將再次獲得電動車購買補貼，最終調整最高為78萬日元",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261212de90717"
+          "source": "Yahoo Finance",
+          "title": "我 12 月最值得購買的人工智慧 (AI) 股票是這家極其便宜的基礎設施提供者（提示：它不是 Micron 或 Nvidia）",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTi1Qc0c2MVJaVlJtM2hBTll0REdqbGZ5ZEF6RjBIbUVRdlhPaXpwQkctd0tGd3FDT2pFa01SZ1Jyb3NIb2tfbTl0X0hBaHVtRzJXS09OcDFEeThQWXRTck51VXluT2RPMjJxa0RWLTRoY2xQTERfdTVmTGtMWFpwVWlzYzZCdkctOWJKbmc0azJ3Q0lpajAyM0pLMGsyaU8wTnc?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "英國尋求川普支援貧窮國家的重大債務協議",
+      "title": "2027 年值得買的 2 檔人工智慧股票",
       "summary": [
-        "The Guardian：英國尋求川普支援貧窮國家的重大債務協議"
+        "Yahoo Finance：2027 年值得買的 2 檔人工智慧股票"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "英國尋求川普支援貧窮國家的重大債務協議",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMG13R2Fnam9fVmxtcHdQY3dLV1NFa3NiaEFlMzFwckNaRHVsVjUwc3doUmxvS29fTGdaM1F2Vzg3VzY3am5LVVNybGN0Ml8tdExkRmZWbkRBUVcwYWdON181Yi1MVUQyQ0JDQzIxcmZJbDVZZlBwQTdOYXZrdXpia2dEMUkwOWRzbmlKakhpdE5DRGhYNklQbm5PSzhENHdjUDQxYVo5cXF3bjBxZEE?oc=5"
+          "source": "Yahoo Finance",
+          "title": "2027 年值得買的 2 檔人工智慧股票",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcUMtcWtOLXV0Rm16OWdBN0s4d1lWRTAwYVRCcWVYem50UDFOWkpUaHdvRGROSHZrd3ZqUjF4eHZZYzlMZ210ZmhvTUs0MjZOQXBRV295dUNIbzR3aVJUU0lYNHh6ZUhMTDVXZm5TZXpBQVZ2U1Iwd0FWcEI1ZGl3anhqMkpXNEZ0VFVVb0NXZW4?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "符合慣例：伯納姆前往邁阿密討論 G20 的優先事項",
+      "title": "隨著房地產市場低迷，RH 轉向資產投資。是買入嗎？",
       "summary": [
-        "The Guardian：符合慣例：伯納姆前往邁阿密討論 G20 的優先事項"
+        "Yahoo Finance：隨著房地產市場低迷，RH 轉向資產投資。是買入嗎？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "符合慣例：伯納姆前往邁阿密討論 G20 的優先事項",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2VZUlBFMmFoYm5VcHFETDdUR1BQRHNLZXVTR1NJUG5KOE1oXzZCN0pfb2RvN25yUHp1cjhLcm4yblM5cEtXcGlkdlZIWTVpZTl2V0NtWWhpZDY0YWF5bTF2eGNaclZGVEYtbnJtbldnd1ZrUjZ3bjV1c1ZBUmRqR3NCV2FnUTFP?oc=5"
+          "source": "Yahoo Finance",
+          "title": "隨著房地產市場低迷，RH 轉向資產投資。是買入嗎？",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUmQwOGphd2FVNDM1ODR0TVdSQ2lOMDJwb3kzRW9RTGxnaTl1WUdiLUNIbS1mM3RiWXhWODVuMFlKdl9nUEdPN3p0WlVzU2MwcW9jVU5lQTRKQ1U4WEh0OGNicDktVHZhSGtjdEszQVgwb1M1VU1XdW1PV3BGcVl2aDNuRzJLUHlISlpjUnA3MVhUY25HYUE?oc=5"
         }
       ]
     }
