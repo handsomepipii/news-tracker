@@ -1,21 +1,15 @@
 {
-  "updated_at": "2026-12-13 20:55",
+  "updated_at": "2026-12-13 21:25",
   "taiwan": [
     {
       "rank": 1,
-      "title": "塞爾維亞火藥廠大爆炸 至少11死逾千人傷｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+      "title": "塞爾維亞炸藥廠連環爆 釀11死逾1700傷",
       "summary": [
-        "TVBS新聞：塞爾維亞火藥廠大爆炸 至少11死逾千人傷｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
         "公視新聞：塞爾維亞炸藥廠連環爆 釀11死逾1700傷",
         "MoneyDJ理財網：塞爾維亞國營炸藥廠連環爆！至少11死逾1700傷現場慘況曝光- 新聞"
       ],
-      "media_count": 3,
+      "media_count": 2,
       "links": [
-        {
-          "source": "TVBS新聞",
-          "title": "塞爾維亞火藥廠大爆炸 至少11死逾千人傷｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ1JHTFBUTXkySUtjX2pZaWVVOFlPd1QtUy1VU3pCTjVNeHI2X1RNbXZhR0Fkd3pFTHJsRVhTY2o2T01EbG5NVnI4SmZhY2pOMXZzbkZB?oc=5"
-        },
         {
           "source": "公視新聞",
           "title": "塞爾維亞炸藥廠連環爆 釀11死逾1700傷",
@@ -114,6 +108,27 @@
     },
     {
       "rank": 6,
+      "title": "比爾蓋茲警告：隨著AI普及 網路攻擊未來可能「每週都會發生」",
+      "summary": [
+        "自由時報：比爾蓋茲警告：隨著AI普及 網路攻擊未來可能「每週都會發生」",
+        "經濟日報：AI模型日新月異　比爾蓋茲警告未來1年恐週週有網攻"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "比爾蓋茲警告：隨著AI普及 網路攻擊未來可能「每週都會發生」",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5671288"
+        },
+        {
+          "source": "經濟日報",
+          "title": "AI模型日新月異　比爾蓋茲警告未來1年恐週週有網攻",
+          "url": "https://money.udn.com/money/story/5599/9937775"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "Punch死因有蹊蹺？日網友揭3大疑點灌爆動物園X：你們就是兇手- 生活",
       "summary": [
         "中時新聞：Punch死因有蹊蹺？日網友揭3大疑點灌爆動物園X：你們就是兇手- 生活",
@@ -134,7 +149,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "羽球》震撼彈！曾奪大馬首座世界冠軍 男雙名將蘇偉譯宣佈退休",
       "summary": [
         "自由時報：羽球》震撼彈！曾奪大馬首座世界冠軍 男雙名將蘇偉譯宣佈退休",
@@ -155,7 +170,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "黃健豪稱盧秀燕會表態選總統 柯文哲:民眾黨不替藍營決定人選",
       "summary": [
         "自由時報：黃健豪稱盧秀燕會表態選總統 柯文哲:民眾黨不替藍營決定人選",
@@ -176,7 +191,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "日人氣觀光列車由布院之森 將打造全新列車",
       "summary": [
         "經濟日報：日人氣觀光列車由布院之森 將打造全新列車",
@@ -193,27 +208,6 @@
           "source": "自由時報",
           "title": "觀光列車迷注意！ 超人氣「由布院之森」2030年全新打造",
           "url": "https://news.ltn.com.tw/news/life/breakingnews/5671418"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "噁！泰國壽司郎驚傳嚴重食安事件 生魚片上有活蛆蠕動",
-      "summary": [
-        "自由時報：噁！泰國壽司郎驚傳嚴重食安事件 生魚片上有活蛆蠕動",
-        "ETtoday：生魚片「活蛆蠕動」噁心一幕曝光　泰國壽司郎停用壽司迴轉臺"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "噁！泰國壽司郎驚傳嚴重食安事件 生魚片上有活蛆蠕動",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671355"
-        },
-        {
-          "source": "ETtoday",
-          "title": "生魚片「活蛆蠕動」噁心一幕曝光　泰國壽司郎停用壽司迴轉臺",
-          "url": "https://www.ettoday.net/news/20261213/3287931.htm"
         }
       ]
     }
@@ -251,121 +245,121 @@
     },
     {
       "rank": 3,
-      "title": "兵庫縣佐用町家禽養殖場發生火災，約2萬隻小雞被燒毀",
+      "title": "全日空航空會員服務因未經授權存取暫停，資訊外洩正在接受調查",
       "summary": [
-        "NHK新聞：兵庫縣佐用町家禽養殖場發生火災，約2萬隻小雞被燒毀"
+        "NHK新聞：全日空航空會員服務因未經授權存取暫停，資訊外洩正在接受調查"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "兵庫縣佐用町家禽養殖場發生火災，約2萬隻小雞被燒毀",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261213de90761"
+          "title": "全日空航空會員服務因未經授權存取暫停，資訊外洩正在接受調查",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261213de90770"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "李在明啟程赴美 將出席G20領導人峰會",
+      "title": "厄爾尼諾現象為東南亞資料中心的繁榮蒙上了一層陰影",
       "summary": [
-        "韓聯社：李在明啟程赴美 將出席G20領導人峰會"
+        "Financial Times：厄爾尼諾現象為東南亞資料中心的繁榮蒙上了一層陰影"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "韓聯社",
-          "title": "李在明啟程赴美 將出席G20領導人峰會",
-          "url": "https://cn.yna.co.kr/view/ACK20261213000200881"
+          "source": "Financial Times",
+          "title": "厄爾尼諾現象為東南亞資料中心的繁榮蒙上了一層陰影",
+          "url": "https://www.ft.com/content/f2ef0436-22c0-46f3-91f0-27896bc340cf?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "韓最高院長彈劾案審理下週啟動 一線法官會否表態引關注",
+      "title": "總統候選人的車隊在奈及利亞南部遭到攻擊",
       "summary": [
-        "韓聯社：韓最高院長彈劾案審理下週啟動 一線法官會否表態引關注"
+        "Financial Times：總統候選人的車隊在奈及利亞南部遭到攻擊"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "韓聯社",
-          "title": "韓最高院長彈劾案審理下週啟動 一線法官會否表態引關注",
-          "url": "https://cn.yna.co.kr/view/ACK20261213000100881"
+          "source": "Financial Times",
+          "title": "總統候選人的車隊在奈及利亞南部遭到攻擊",
+          "url": "https://www.ft.com/content/26fd3749-d068-4c38-be78-5c8fef95dcc6?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "近期動盪後市場正在消化銀行獲利",
+      "title": "大多數澳洲房屋連續第五週在拍賣會上未售出",
       "summary": [
-        "CNN World：近期動盪後市場正在消化銀行獲利"
+        "Bloomberg Markets：大多數澳洲房屋連續第五週在拍賣會上未售出"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNN World",
-          "title": "近期動盪後市場正在消化銀行獲利",
-          "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html"
+          "source": "Bloomberg Markets",
+          "title": "大多數澳洲房屋連續第五週在拍賣會上未售出",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "還沒報稅嗎？這是你需要知道的",
+      "title": "本週標普 500 指數下跌期間 19 隻股票上漲至少 5%",
       "summary": [
-        "CNN World：還沒報稅嗎？這是你需要知道的"
+        "MarketWatch：本週標普 500 指數下跌期間 19 隻股票上漲至少 5%"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNN World",
-          "title": "還沒報稅嗎？這是你需要知道的",
-          "url": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html"
+          "source": "MarketWatch",
+          "title": "本週標普 500 指數下跌期間 19 隻股票上漲至少 5%",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXVHdmhYcGRGUEtxNXY0NV9ZUzdRX251U091UWdqMTBZeF9nbXBMLTRpWHE4bnhkN0FTTUw4N2dLcWNyRlhiUm40ZlpkLWtaaXI0S0FNS2ZjUkU2aXRhNXN5MVF6SnFqSUxPaHdnSUNPM0JBa0hWMTBEaEZJcXE5TFFHS2MzNkJZS3ZkaHNtd2xGWGdlUzc3UkZpSjhKbnJOQXEzNzVxaWxfUQ?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "由於消費者減少，三月零售支出下降",
+      "title": "吉姆·克萊默大膽宣稱華倫·巴菲特最喜歡的人",
       "summary": [
-        "CNN World：由於消費者減少，三月零售支出下降"
+        "Yahoo Finance：吉姆·克萊默大膽宣稱華倫·巴菲特最喜歡的人"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNN World",
-          "title": "由於消費者減少，三月零售支出下降",
-          "url": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html"
+          "source": "Yahoo Finance",
+          "title": "吉姆·克萊默大膽宣稱華倫·巴菲特最喜歡的人",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb3JzdkJ5ZV9kM05LcjVzc1BUTU1XQm5pQ0NKSEE0MTVtNnhuY1cxTzh6NHc4dXBqOFhPeG1nc2ZhSWc5UHl0NWp0akJNc05ZZGFKam45dFZMaVVMRGY2d2tmVEZjRFdvNWNiNDNnOWkyWlpjRWtxdW1CY2FXeUlaR1JQTnhZWm5oVDNmelFiMnhFeV9rOHdF?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "分析：福克斯新聞即將進入真正的禁止旋轉區",
+      "title": "馬自達用捕獲的碳製成的玩具車宣傳氣候變遷",
       "summary": [
-        "CNN World：分析：福克斯新聞即將進入真正的禁止旋轉區"
+        "Nikkei Asia：馬自達用捕獲的碳製成的玩具車宣傳氣候變遷"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNN World",
-          "title": "分析：福克斯新聞即將進入真正的禁止旋轉區",
-          "url": "https://www.cnn.com/2023/04/14/media/fox-news-dominion-hnk-intl/index.html"
+          "source": "Nikkei Asia",
+          "title": "馬自達用捕獲的碳製成的玩具車宣傳氣候變遷",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOF9Pc0xUalVZcE82VW9KQjRHU2YzVnBILWVsWk1YYVZaTHNSSHhYR1V0REtlbnRtUS0zbHh2VElGS2NvS25MSzhOV0laQ05aTEhNSHN2WnBhak5fek02VkZjb1hKeUh5ejJLNG1uNDZsbDB4SW1JUnZtdzd5ekhCZEVmNGxwUHRvWHl4UGZXbi1ISFZ6VE1OWm1fQ01MdDJ2OHE2eHlFUWZuRGwz?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "矽谷銀行倒閉再次呼籲解決影響有色人種企業家的差異",
+      "title": "富山礪波 3人被車撞 2人昏迷",
       "summary": [
-        "CNN World：矽谷銀行倒閉再次呼籲解決影響有色人種企業家的差異"
+        "NHK新聞：富山礪波 3人被車撞 2人昏迷"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNN World",
-          "title": "矽谷銀行倒閉再次呼籲解決影響有色人種企業家的差異",
-          "url": "https://www.cnn.com/2023/04/13/business/silicon-valley-bank-entrepreneurs-of-color-reaj/index.html"
+          "source": "NHK新聞",
+          "title": "富山礪波 3人被車撞 2人昏迷",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261213de90766"
         }
       ]
     }
