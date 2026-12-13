@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 20:25",
+  "updated_at": "2026-12-13 20:55",
   "taiwan": [
     {
       "rank": 1,
@@ -221,18 +221,12 @@
   "global": [
     {
       "rank": 1,
-      "title": "塞爾維亞炸藥廠發生巨大爆炸，造成至少11人死亡",
+      "title": "塞爾維亞炸藥廠爆炸 至少11死 逾1700人傷",
       "summary": [
-        "The Guardian：塞爾維亞炸藥廠發生巨大爆炸，造成至少11人死亡",
         "德國之聲：塞爾維亞炸藥廠爆炸 至少11死 逾1700人傷"
       ],
-      "media_count": 2,
+      "media_count": 1,
       "links": [
-        {
-          "source": "The Guardian",
-          "title": "塞爾維亞炸藥廠發生巨大爆炸，造成至少11人死亡",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV0VrVDdzWGtDcTNBZG5tQlBxczJUekpSU1EzY19zaTBkampfQU9ldHhnYXFnMmgyS205azdJbGt1UFR4ZVJwWnlqQWJXWnMtQ182N2FfWEtwZmlUZ2N3aVlEQW9BZlQtUDhBQmtKZUl6bVJISGgzOWlmdWN1Skg2ZS1uLUdUbFlyN2JRN1QtYlFXTjNyZElyMktPdlJfVTF1TUw3U0xDcEhGWFNhbTlyWk4xZzNCVjFfdmVXUFNHVHdXbERkRG9CTmpyYUQxN2dCcVE?oc=5"
-        },
         {
           "source": "德國之聲",
           "title": "塞爾維亞炸藥廠爆炸 至少11死 逾1700人傷",
@@ -257,81 +251,6 @@
     },
     {
       "rank": 3,
-      "title": "從索羅門群島條約到針對港人間諜案 當前中澳關係的六大看點",
-      "summary": [
-        "BBC中文：從索羅門群島條約到針對港人間諜案 當前中澳關係的六大看點"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "從索羅門群島條約到針對港人間諜案 當前中澳關係的六大看點",
-          "url": "https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "根據東京農工大學等的飼養方式，雞的雞蛋味道特徵也不同。",
-      "summary": [
-        "NHK新聞：根據東京農工大學等的飼養方式，雞的雞蛋味道特徵也不同。"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "根據東京農工大學等的飼養方式，雞的雞蛋味道特徵也不同。",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261213de90751"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "900億英鎊水務公司債務可能被重新歸類為英國政府債務水工業",
-      "summary": [
-        "The Guardian：900億英鎊水務公司債務可能被重新歸類為英國政府債務水工業"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "900億英鎊水務公司債務可能被重新歸類為英國政府債務水工業",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMUtRakxXNmdnWFQyUk5aN3BxNmtrMjY1ZzJ2ZWlUTlVJZTJxc3RWUnBaQ1BLMkNNdDFVamljb0t2V3NXUnl1LUpmRFFpLUgwMm9Lb3VZQjBMSWV6cjMxREZRQ1k1RUhzbmxucTVxa1lELUxNcS1pMG11VWxETkZrU3VmdVNsd3hWUnpTclFzc2x2ai1mc2Jodm5XZmRkWHBWeXdVX1M1SjZRc1lvbnI0VkQxTVE?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "慢熱的品牌播客能為中國企業帶來什麼？",
-      "summary": [
-        "FT中文網：慢熱的品牌播客能為中國企業帶來什麼？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "FT中文網",
-          "title": "慢熱的品牌播客能為中國企業帶來什麼？",
-          "url": "https://www.ftchinese.com/story/af729c88-1a01-447a-81ff-b004f9ada543"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "曼谷河濱的歷史建築煥然一新",
-      "summary": [
-        "Nikkei Asia：曼谷河濱的歷史建築煥然一新"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "曼谷河濱的歷史建築煥然一新",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0NWWHMwSGw5NmFJR081WFdzdkstZ25CTzAtMXYtRTVJb19qU25uSldUdE4ydFJpXzh2OGxZTHVpSE5YNVhlWTVyNjRBMUpnNk1QeVh2dFNPazNhQnNZM0hUREdIbTFvbUhScmEtWDNxZzlDVDBJWU9keHI0VFFiUWdqdmpNMDZOcFJTdkp6Mjhfeml4SFhqZTM0blo?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "兵庫縣佐用町家禽養殖場發生火災，約2萬隻小雞被燒毀",
       "summary": [
         "NHK新聞：兵庫縣佐用町家禽養殖場發生火災，約2萬隻小雞被燒毀"
@@ -346,7 +265,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 4,
       "title": "李在明啟程赴美 將出席G20領導人峰會",
       "summary": [
         "韓聯社：李在明啟程赴美 將出席G20領導人峰會"
@@ -361,7 +280,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 5,
       "title": "韓最高院長彈劾案審理下週啟動 一線法官會否表態引關注",
       "summary": [
         "韓聯社：韓最高院長彈劾案審理下週啟動 一線法官會否表態引關注"
@@ -372,6 +291,81 @@
           "source": "韓聯社",
           "title": "韓最高院長彈劾案審理下週啟動 一線法官會否表態引關注",
           "url": "https://cn.yna.co.kr/view/ACK20261213000100881"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "近期動盪後市場正在消化銀行獲利",
+      "summary": [
+        "CNN World：近期動盪後市場正在消化銀行獲利"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "CNN World",
+          "title": "近期動盪後市場正在消化銀行獲利",
+          "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "還沒報稅嗎？這是你需要知道的",
+      "summary": [
+        "CNN World：還沒報稅嗎？這是你需要知道的"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "CNN World",
+          "title": "還沒報稅嗎？這是你需要知道的",
+          "url": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "由於消費者減少，三月零售支出下降",
+      "summary": [
+        "CNN World：由於消費者減少，三月零售支出下降"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "CNN World",
+          "title": "由於消費者減少，三月零售支出下降",
+          "url": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "分析：福克斯新聞即將進入真正的禁止旋轉區",
+      "summary": [
+        "CNN World：分析：福克斯新聞即將進入真正的禁止旋轉區"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "CNN World",
+          "title": "分析：福克斯新聞即將進入真正的禁止旋轉區",
+          "url": "https://www.cnn.com/2023/04/14/media/fox-news-dominion-hnk-intl/index.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "矽谷銀行倒閉再次呼籲解決影響有色人種企業家的差異",
+      "summary": [
+        "CNN World：矽谷銀行倒閉再次呼籲解決影響有色人種企業家的差異"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "CNN World",
+          "title": "矽谷銀行倒閉再次呼籲解決影響有色人種企業家的差異",
+          "url": "https://www.cnn.com/2023/04/13/business/silicon-valley-bank-entrepreneurs-of-color-reaj/index.html"
         }
       ]
     }
