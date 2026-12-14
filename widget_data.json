@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:56",
+  "updated_at": "2026-12-14 13:26",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "中國官媒：習近平抵達邁阿密　準備出席G20峰會",
-      "summary": [
-        "自由時報：中國官媒：習近平抵達邁阿密　準備出席G20峰會",
-        "經濟日報：中國官媒：習近平抵達邁阿密　準備出席G20峰會",
-        "ETtoday：快訊／習近平抵達邁阿密　將出席G20峰會"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "中國官媒：習近平抵達邁阿密　準備出席G20峰會",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671847"
-        },
-        {
-          "source": "經濟日報",
-          "title": "中國官媒：習近平抵達邁阿密　準備出席G20峰會",
-          "url": "https://money.udn.com/money/story/5599/9938070"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／習近平抵達邁阿密　將出席G20峰會",
-          "url": "https://www.ettoday.net/news/20261214/3288181.htm"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "遊戲帶旺Switch 2日本銷量飆增1.7倍、PS5翻倍- 新聞",
       "summary": [
         "MoneyDJ理財網：遊戲帶旺Switch 2日本銷量飆增1.7倍、PS5翻倍- 新聞",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "美聯準會官員卡西卡里：未見AI產業完全泡沫化跡象",
       "summary": [
         "經濟日報：美聯準會官員卡西卡里：未見AI產業完全泡沫化跡象",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "G20峰會後川習四會聚焦三大議題估不會宣佈重大訊息| 兩岸要聞| 兩岸",
       "summary": [
         "公開資訊觀測站重訊：G20峰會後川習四會聚焦三大議題估不會宣佈重大訊息| 兩岸要聞| 兩岸",
@@ -131,7 +104,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "加拿大前總理馬丁逝世　享壽88歲",
       "summary": [
         "經濟日報：加拿大前總理馬丁逝世　享壽88歲",
@@ -152,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "金融時報：川習G20會晤前夕　美中AI對話陷入停滯",
       "summary": [
         "自由時報：金融時報：川習G20會晤前夕　美中AI對話陷入停滯",
@@ -173,7 +146,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "華固建設董事長鍾榮昌穩中求進拚佳績- 日報",
       "summary": [
         "工商時報：華固建設董事長鍾榮昌穩中求進拚佳績- 日報",
@@ -194,7 +167,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "白宮：越南將取消多項美農工產品關稅　預計G20場邊簽協議",
       "summary": [
         "自由時報：白宮：越南將取消多項美農工產品關稅　預計G20場邊簽協議",
@@ -215,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "以色列新總理擬赴美會川普　外長宣佈與西班牙愛爾蘭修復關係",
       "summary": [
         "經濟日報：以色列新總理擬赴美會川普　外長宣佈與西班牙愛爾蘭修復關係",
@@ -232,6 +205,27 @@
           "source": "自由時報",
           "title": "以色列新總理擬赴美會川普 外長宣佈與西班牙愛爾蘭修復關係",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5671864"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "OpenAI 首款消費級 AI 硬體  傳延至 2027 年亮相",
+      "summary": [
+        "科技新報：OpenAI 首款消費級 AI 硬體  傳延至 2027 年亮相",
+        "MoneyDJ理財網：OpenAI首款消費級AI硬體傳延至2027年亮相- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "OpenAI 首款消費級 AI 硬體  傳延至 2027 年亮相",
+          "url": "https://ccc.technews.tw/2026/12/14/openai-first-consumer-ai-hardware-delayed-2027/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "OpenAI首款消費級AI硬體傳延至2027年亮相- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGR2VE9zelc4d1ItQVJheWJfZHRVakFsRVhVR2hKc0NhaElocDdHSmhPY2FsR0lkZVRsaDBQMjJ5SjZybldTWTNoeGp5X0NZWVJJT3lUUFFweHg4Q0VWQ01MLXpRak00b0wxS2VUZ2twd3ZtcFNvRzI4V3BOV0dQOXdFUElJb1gwTC1HMHNkdS1FQQ?oc=5"
         }
       ]
     }
@@ -350,6 +344,27 @@
     },
     {
       "rank": 6,
+      "title": "軟銀信貸風險飆升使其人工智慧押注受到審查",
+      "summary": [
+        "Nikkei Asia：軟銀信貸風險飆升使其人工智慧押注受到審查",
+        "Financial Times：軟銀將賭注押在人工智慧上。現在它的賭博受到了威脅"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "軟銀信貸風險飆升使其人工智慧押注受到審查",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX1ZZc1FKaFg0X3M0YzZFWGxNSm93YjJqYUpQSnlCVnJoaFNTdWs0eU1KdjFkLVByN09WR1lFcHliTi1zMENVYTZTU2ZobWU3VFNqT1JCNjJQQmNPUF80RTd2eVNkV2R2OURqMUkyTWZac0lEYUQzTnBoM1RqZUkxZURISTdZM2dWbUNmb0QxZW9CeGZvNGhHdEpIcjFsSmRtZ291SUVWaF85UmFySWwyQjRQWEViZw?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "軟銀將賭注押在人工智慧上。現在它的賭博受到了威脅",
+          "url": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "加拿大前總理保羅·馬丁去世 享年88歲",
       "summary": [
         "法廣RFI：加拿大前總理保羅·馬丁去世 享年88歲",
@@ -370,7 +385,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "澳洲考慮對私人信貸基金實施更嚴格的監管",
       "summary": [
         "Bloomberg Markets：澳洲考慮對私人信貸基金實施更嚴格的監管",
@@ -391,47 +406,44 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "Woolworths 銷售額因網路攻擊遭受近 1.2 億美元損失——更新",
-      "summary": [
-        "MarketWatch：Woolworths 銷售額因網路攻擊遭受近 1.2 億美元損失——更新"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "Woolworths 銷售額因網路攻擊遭受近 1.2 億美元損失——更新",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMVlYeVdhVEV1YUFwS3RpTFkwX2ExdFZRVnNZTkNpaTZqb2VLTEhmdFFMM0NsZExpbjBfMWNkXzhfdE03VDZGbmVrYzNqczRaVVF1U3A2VEozbWhUdmVsTWM4UXlCYTM3aWV2Q2YwekNTd1hZUk1HREVxNEtlREotdW5qbkxPOHZiVU9oU0kyQ1RUbnM5R2ticm9aalZJU0YzX2NjdFNpeVhCMnBJbFlrc0hFX3lkY0lLVFpBeg?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 9,
-      "title": "貝克休斯將以 35 億美元的價格將海底壓力系統業務出售給 Expro",
+      "title": "由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
       "summary": [
-        "Investing.com：貝克休斯將以 35 億美元的價格將海底壓力系統業務出售給 Expro"
+        "Investing.com：由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
+        "Yahoo Finance：由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
           "source": "Investing.com",
-          "title": "貝克休斯將以 35 億美元的價格將海底壓力系統業務出售給 Expro",
-          "url": "https://www.investing.com/news/stock-market-news/baker-hughes-to-sell-subsea-pressure-systems-business-to-expro-for-35-bln-5084168"
+          "title": "由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-as-wall-st-nurses-weekly-losses-on-ai-rate-jitters-5084169"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEV1dEZNclZtbnpRemVNNlJlZDBpWTZsa3pCWlhVckpSVWJnTU1TM0d6VXA2U3FPaTZLTG5GNkl4c1pBQXdkLW5wbUlTMFdSaE4zVDdhak5YMVRMV29ac2QybmV6VW9zVHdBZVR4bks1VkgyUTRSbTEyYldwYTRMZjFEOUZha3pPYnpybzY1NkVYQmdo?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "紐約市民為梁傑財舉行燭光悼念活動- 紐約時報中文網",
+      "title": "隨著晶片製造商反彈，亞洲股市上漲；人工智慧擔憂依然存在",
       "summary": [
-        "紐約時報中文：紐約市民為梁傑財舉行燭光悼念活動- 紐約時報中文網"
+        "Investing.com：隨著晶片製造商反彈，亞洲股市上漲；人工智慧擔憂依然存在",
+        "Bloomberg Markets：亞洲股市因科技反彈而上漲"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "紐約時報中文",
-          "title": "紐約市民為梁傑財舉行燭光悼念活動- 紐約時報中文網",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KLXpmemh0TWVmM0dwTXd4RGl2YS04bVNXUzRnV1hOaXNHd1lmYlpUei1CaGFraGlOUy13QzVCZl9EejlaWDk0R3NfSnNnQ3E0eFNaNHh4RzQ5aTFJb2JVbWlmRFpGUEEwbjg4c3VoR2RHUm00?oc=5"
+          "source": "Investing.com",
+          "title": "隨著晶片製造商反彈，亞洲股市上漲；人工智慧擔憂依然存在",
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-chipmakers-rebound-ai-concerns-remain-5084249"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "亞洲股市因科技反彈而上漲",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-asia-trade-12-14-2026-video"
         }
       ]
     }
