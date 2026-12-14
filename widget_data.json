@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-14 17:26",
+  "updated_at": "2026-12-14 17:56",
   "taiwan": [
     {
       "rank": 1,
       "title": "塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安",
       "summary": [
-        "自由時報：塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安",
         "經濟日報：塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安",
+        "自由時報：塞爾維亞炸藥廠爆炸增至14死！當局下令加強重要國防設施維安",
         "ETtoday：塞爾維亞炸藥廠爆炸增至14死、逾1700傷　不排除人為破壞"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "自由時報",
-          "title": "塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671862"
-        },
-        {
           "source": "經濟日報",
           "title": "塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安",
           "url": "https://money.udn.com/money/story/5599/9938117"
+        },
+        {
+          "source": "自由時報",
+          "title": "塞爾維亞炸藥廠爆炸增至14死！當局下令加強重要國防設施維安",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671880"
         },
         {
           "source": "ETtoday",
@@ -207,6 +207,27 @@
     },
     {
       "rank": 9,
+      "title": "臺中大遠百驚現偷拍狼！22歲日籍男躲試衣間偷拍被逮 遭檢方聲押",
+      "summary": [
+        "自由時報：臺中大遠百驚現偷拍狼！22歲日籍男躲試衣間偷拍被逮 遭檢方聲押",
+        "TVBS新聞：臺中大遠百更衣室偷拍！日男被壓制狂喊「NO」 下場遭聲押"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺中大遠百驚現偷拍狼！22歲日籍男躲試衣間偷拍被逮 遭檢方聲押",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5671890"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "臺中大遠百更衣室偷拍！日男被壓制狂喊「NO」 下場遭聲押",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KSTNyV0xvYnd1VDZqUjJrWnp5My00QXBYX01OOW1wVkJZRDRhcEVRdzJzVm0wSlFmQnNsX0RZTnFERnoyRDV2eVBtUWFxaDQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "OpenAI 首款消費級 AI 硬體  傳延至 2027 年亮相",
       "summary": [
         "科技新報：OpenAI 首款消費級 AI 硬體  傳延至 2027 年亮相",
@@ -223,27 +244,6 @@
           "source": "MoneyDJ理財網",
           "title": "OpenAI首款消費級AI硬體傳延至2027年亮相- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGR2VE9zelc4d1ItQVJheWJfZHRVakFsRVhVR2hKc0NhaElocDdHSmhPY2FsR0lkZVRsaDBQMjJ5SjZybldTWTNoeGp5X0NZWVJJT3lUUFFweHg4Q0VWQ01MLXpRak00b0wxS2VUZ2twd3ZtcFNvRzI4V3BOV0dQOXdFUElJb1gwTC1HMHNkdS1FQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "小摩：記憶體價格2027觸頂  NAND將率先走弱",
-      "summary": [
-        "自由時報：小摩：記憶體價格2027觸頂  NAND將率先走弱",
-        "鉅亨網：小摩預測記憶體價格2027年上半年見頂！NAND先跌23%、HBM獲利撐腰"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "小摩：記憶體價格2027觸頂  NAND將率先走弱",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5671898"
-        },
-        {
-          "source": "鉅亨網",
-          "title": "小摩預測記憶體價格2027年上半年見頂！NAND先跌23%、HBM獲利撐腰",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DZVVaVWtOcU80bkUtZk5yYVVwc0hoVUFQTWxGUFpqWGVSZU9KdVRpOVZqVmdrcUN5d18zUHJlQ2k2YXlza0tiWF9IWldaMDA?oc=5"
         }
       ]
     }
