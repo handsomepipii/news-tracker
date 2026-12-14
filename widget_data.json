@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 18:57",
+  "updated_at": "2026-12-14 19:27",
   "taiwan": [
     {
       "rank": 1,
@@ -201,6 +201,27 @@
     },
     {
       "rank": 9,
+      "title": "韓股暴跌逾4成是買點？李在明罕見喊話買股 直言現在是「最便宜時機」",
+      "summary": [
+        "自由時報：韓股暴跌逾4成是買點？李在明罕見喊話買股 直言現在是「最便宜時機」",
+        "經濟日報：韓股自歷史高點回跌逾4成　李在明：現在買最便宜"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "韓股暴跌逾4成是買點？李在明罕見喊話買股 直言現在是「最便宜時機」",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5671888"
+        },
+        {
+          "source": "經濟日報",
+          "title": "韓股自歷史高點回跌逾4成　李在明：現在買最便宜",
+          "url": "https://money.udn.com/money/story/5599/9939710"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "OpenAI 首款消費級 AI 硬體  傳延至 2027 年亮相",
       "summary": [
         "科技新報：OpenAI 首款消費級 AI 硬體  傳延至 2027 年亮相",
@@ -217,27 +238,6 @@
           "source": "MoneyDJ理財網",
           "title": "OpenAI首款消費級AI硬體傳延至2027年亮相- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGR2VE9zelc4d1ItQVJheWJfZHRVakFsRVhVR2hKc0NhaElocDdHSmhPY2FsR0lkZVRsaDBQMjJ5SjZybldTWTNoeGp5X0NZWVJJT3lUUFFweHg4Q0VWQ01MLXpRak00b0wxS2VUZ2twd3ZtcFNvRzI4V3BOV0dQOXdFUElJb1gwTC1HMHNkdS1FQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "小摩：記憶體價格2027觸頂  NAND將率先走弱",
-      "summary": [
-        "自由時報：小摩：記憶體價格2027觸頂  NAND將率先走弱",
-        "鉅亨網：小摩預測記憶體價格2027年上半年見頂！NAND先跌23%、HBM獲利撐腰"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "小摩：記憶體價格2027觸頂  NAND將率先走弱",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5671898"
-        },
-        {
-          "source": "鉅亨網",
-          "title": "小摩預測記憶體價格2027年上半年見頂！NAND先跌23%、HBM獲利撐腰",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DZVVaVWtOcU80bkUtZk5yYVVwc0hoVUFQTWxGUFpqWGVSZU9KdVRpOVZqVmdrcUN5d18zUHJlQ2k2YXlza0tiWF9IWldaMDA?oc=5"
         }
       ]
     }
@@ -272,6 +272,60 @@
     },
     {
       "rank": 2,
+      "title": "元中斷中斷了 Instagram、Facebook 和 WhatsApp",
+      "summary": [
+        "CNBC：元中斷中斷了 Instagram、Facebook 和 WhatsApp",
+        "Investing.com：Meta 的 Instagram、Facebook 和 WhatsApp 遭遇大規模宕機",
+        "BBC World：Meta 解決了 Instagram、Facebook 和 WhatsApp 宕機後的中斷問題"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "元中斷中斷了 Instagram、Facebook 和 WhatsApp",
+          "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Meta 的 Instagram、Facebook 和 WhatsApp 遭遇大規模宕機",
+          "url": "https://www.investing.com/news/stock-market-news/metas-instagram-facebook-and-whatsapp-hit-by-widespread-outage-5084505"
+        },
+        {
+          "source": "BBC World",
+          "title": "Meta 解決了 Instagram、Facebook 和 WhatsApp 宕機後的中斷問題",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "印度法院駁回大眾汽車在 12 億美元稅務案中的抗辯",
+      "summary": [
+        "Bloomberg Markets：印度法院駁回大眾汽車在 12 億美元稅務案中的抗辯",
+        "Financial Times：印度法院駁回大眾汽車對 12 億美元稅單的質疑",
+        "Investing.com：印度法院駁回 12 億美元稅務挑戰後大眾汽車股價上漲"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "印度法院駁回大眾汽車在 12 億美元稅務案中的抗辯",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-court-rejects-volkswagen-s-plea-in-1-2-billion-tax-case"
+        },
+        {
+          "source": "Financial Times",
+          "title": "印度法院駁回大眾汽車對 12 億美元稅單的質疑",
+          "url": "https://www.ft.com/content/28f8f878-cea1-496b-8c9a-0efcfd03852f?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Investing.com",
+          "title": "印度法院駁回 12 億美元稅務挑戰後大眾汽車股價上漲",
+          "url": "https://www.investing.com/news/stock-market-news/volkswagen-stock-gains-after-india-court-rejects-12-bln-tax-challenge-5084779"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "莉娜汗 (Lina Khan) 談監管人工智慧的正確方法",
       "summary": [
         "Bloomberg Markets：莉娜汗 (Lina Khan) 談監管人工智慧的正確方法",
@@ -292,7 +346,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "G20 ： 習近平等世界領導人陸續抵達佛羅裡達州， 俄烏衝突、人工智慧管控等議題受關注",
       "summary": [
         "法廣RFI：G20 ： 習近平等世界領導人陸續抵達佛羅裡達州， 俄烏衝突、人工智慧管控等議題受關注",
@@ -313,7 +367,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "BP將以高達36億美元的價格將北海業務出售給Serica Energy",
       "summary": [
         "Investing.com：BP將以高達36億美元的價格將北海業務出售給Serica Energy",
@@ -334,7 +388,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "以色列總理艾森科特將於本月在佛羅裡達州會見川普",
       "summary": [
         "Nikkei Asia：以色列總理艾森科特將於本月在佛羅裡達州會見川普",
@@ -355,7 +409,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "亞洲股市反彈，關注央行和英偉達",
       "summary": [
         "Investing.com：亞洲股市反彈，關注央行和英偉達",
@@ -376,7 +430,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
       "summary": [
         "Investing.com：由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
@@ -397,7 +451,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "中國電動車股因押注更多補助而上漲",
       "summary": [
         "Bloomberg Markets：中國電動車股因押注更多補助而上漲",
@@ -414,48 +468,6 @@
           "source": "Investing.com",
           "title": "由於希望獲得更多政府支援，中國電動車股票上漲",
           "url": "https://www.investing.com/news/stock-market-news/chinese-ev-stocks-rise-on-hopes-of-more-govt-support-5084326"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "微軟全球宕機導致印度最大航空公司取消數百個航班",
-      "summary": [
-        "CNBC：微軟全球宕機導致印度最大航空公司取消數百個航班",
-        "BBC World：微軟宕機後印度最大航空公司取消200多架航班"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "微軟全球宕機導致印度最大航空公司取消數百個航班",
-          "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
-        },
-        {
-          "source": "BBC World",
-          "title": "微軟宕機後印度最大航空公司取消200多架航班",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "在中國被拘留的藥廠員工刑滿後返回日本 日本大使館",
-      "summary": [
-        "NHK新聞：在中國被拘留的藥廠員工刑滿後返回日本 日本大使館",
-        "Nikkei Asia：日本商人在中國服刑後回國"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "在中國被拘留的藥廠員工刑滿後返回日本 日本大使館",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261214de91081"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "日本商人在中國服刑後回國",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZHc4cFNUYVllSmNwVFI1ZE5idmN2VUNDbnZlc3ZWeHZTVkZHYV9iSVFMUVk1RXhiVVRCcXFqQTd6bGdiNEF6bDVSUngwX2Y1OHhwelJzYWtuTGhpNXk5X29PU0RrckF4bF9YWEE4bElrU29YNmU0NjRxZDJwOWI4T3RUanBtZFNtSy1zaFZ4SlhlUExjaXVYTUdYVk52NGN2ZEZzeENhdVU3ZHVxMEFkTk1SSjFsckxhWnVCZjZ6VTZ3MmMtUllGS3lBUlRlMFZ5LTNuWURScElpSUlX?oc=5"
         }
       ]
     }
