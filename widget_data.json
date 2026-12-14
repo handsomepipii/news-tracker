@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:26",
+  "updated_at": "2026-12-14 12:56",
   "taiwan": [
     {
       "rank": 1,
@@ -239,6 +239,33 @@
   "global": [
     {
       "rank": 1,
+      "title": "中國官方媒體：甘肅發生地震 39人死亡",
+      "summary": [
+        "BBC中文：中國官方媒體：甘肅發生地震 39人死亡",
+        "NHK新聞：甘肅省地震已造成39人死亡",
+        "Nikkei Asia：中國西北地區強烈地震已造成至少39人死亡"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "中國官方媒體：甘肅發生地震 39人死亡",
+          "url": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "甘肅省地震已造成39人死亡",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261214de91148"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "中國西北地區強烈地震已造成至少39人死亡",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeHprcm42OWJUN2E3eFFQY2xXZ19Nc3BRQmNwZGd6WjRGc3NUc1M0QUZsRzc1OG11YW1SeVNGZVNSQ2kzbnYtYUFIeFotUC0zREpVbTFpOWRLeGlXSEszdUpqRnlvbkEtWHJjZUlXaVZWckFpNnE5elNBV0ZjenhFWUZyQXROZUIxZ3ktZ1puTUtSVl9YVm5SbDRLMFp3eG5iblp3LXdOMA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "法國總統選戰升溫：右翼候選人利斯納集會吸引約一萬多人",
       "summary": [
         "法廣RFI：法國總統選戰升溫：右翼候選人利斯納集會吸引約一萬多人",
@@ -259,7 +286,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "以色列總理艾森科特計劃下週前往海湖莊園拜訪川普",
       "summary": [
         "Bloomberg Markets：以色列總理艾森科特計劃下週前往海湖莊園拜訪川普",
@@ -280,7 +307,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "微軟總裁呼籲國會加快制定人工智慧規則",
       "summary": [
         "Bloomberg Tech：微軟總裁呼籲國會加快制定人工智慧規則",
@@ -301,7 +328,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "塞爾維亞工廠爆炸死亡人數上升至13人；超過1,700人受傷",
       "summary": [
         "Washington Post：塞爾維亞工廠爆炸死亡人數上升至13人；超過1,700人受傷",
@@ -322,7 +349,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "加拿大前總理保羅·馬丁去世 享年88歲",
       "summary": [
         "法廣RFI：加拿大前總理保羅·馬丁去世 享年88歲",
@@ -343,7 +370,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "澳洲考慮對私人信貸基金實施更嚴格的監管",
       "summary": [
         "Bloomberg Markets：澳洲考慮對私人信貸基金實施更嚴格的監管",
@@ -364,7 +391,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Woolworths 銷售額因網路攻擊遭受近 1.2 億美元損失——更新",
       "summary": [
         "MarketWatch：Woolworths 銷售額因網路攻擊遭受近 1.2 億美元損失——更新"
@@ -379,7 +406,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "貝克休斯將以 35 億美元的價格將海底壓力系統業務出售給 Expro",
       "summary": [
         "Investing.com：貝克休斯將以 35 億美元的價格將海底壓力系統業務出售給 Expro"
@@ -394,7 +421,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "紐約市民為梁傑財舉行燭光悼念活動- 紐約時報中文網",
       "summary": [
         "紐約時報中文：紐約市民為梁傑財舉行燭光悼念活動- 紐約時報中文網"
@@ -405,21 +432,6 @@
           "source": "紐約時報中文",
           "title": "紐約市民為梁傑財舉行燭光悼念活動- 紐約時報中文網",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KLXpmemh0TWVmM0dwTXd4RGl2YS04bVNXUzRnV1hOaXNHd1lmYlpUei1CaGFraGlOUy13QzVCZl9EejlaWDk0R3NfSnNnQ3E0eFNaNHh4RzQ5aTFJb2JVbWlmRFpGUEEwbjg4c3VoR2RHUm00?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "美議員指不排除透過傳票獲取魯比奧領導撰寫的黃仁勳機密備忘錄",
-      "summary": [
-        "法廣RFI：美議員指不排除透過傳票獲取魯比奧領導撰寫的黃仁勳機密備忘錄"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "美議員指不排除透過傳票獲取魯比奧領導撰寫的黃仁勳機密備忘錄",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261213-%E7%BE%8E%E8%AD%B0%E5%93%A1%E6%8C%87%E4%B8%8D%E6%8E%92%E9%99%A4%E9%80%9A%E9%81%8E%E5%82%B3%E7%A5%A8%E7%8D%B2%E5%8F%96%E9%AD%AF%E6%AF%94%E5%A5%A7%E9%A0%98%E5%B0%8E%E6%92%B0%E5%AF%AB%E7%9A%84%E9%BB%83%E4%BB%81%E5%8B%B3%E6%A9%9F%E5%AF%86%E5%82%99%E5%BF%98%E9%8C%84"
         }
       ]
     }
