@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 19:27",
+  "updated_at": "2026-12-14 19:56",
   "taiwan": [
     {
       "rank": 1,
@@ -159,6 +159,27 @@
     },
     {
       "rank": 7,
+      "title": "以色列新政府成立委員會 調查哈瑪斯襲擊事件",
+      "summary": [
+        "經濟日報：以色列新政府成立委員會 調查哈瑪斯襲擊事件",
+        "自由時報：以色列新政府成立調查委員會 追究10月7日恐攻責任"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "以色列新政府成立委員會 調查哈瑪斯襲擊事件",
+          "url": "https://money.udn.com/money/story/5599/9939660"
+        },
+        {
+          "source": "自由時報",
+          "title": "以色列新政府成立調查委員會 追究10月7日恐攻責任",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672444"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "臺中大遠百驚現偷拍狼！22歲日籍男躲試衣間偷拍被逮 遭檢方聲押",
       "summary": [
         "自由時報：臺中大遠百驚現偷拍狼！22歲日籍男躲試衣間偷拍被逮 遭檢方聲押",
@@ -179,7 +200,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "塞爾維亞炸藥廠爆炸增至14死！當局下令加強重要國防設施維安",
       "summary": [
         "自由時報：塞爾維亞炸藥廠爆炸增至14死！當局下令加強重要國防設施維安",
@@ -200,7 +221,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "韓股暴跌逾4成是買點？李在明罕見喊話買股 直言現在是「最便宜時機」",
       "summary": [
         "自由時報：韓股暴跌逾4成是買點？李在明罕見喊話買股 直言現在是「最便宜時機」",
@@ -217,27 +238,6 @@
           "source": "經濟日報",
           "title": "韓股自歷史高點回跌逾4成　李在明：現在買最便宜",
           "url": "https://money.udn.com/money/story/5599/9939710"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "OpenAI 首款消費級 AI 硬體  傳延至 2027 年亮相",
-      "summary": [
-        "科技新報：OpenAI 首款消費級 AI 硬體  傳延至 2027 年亮相",
-        "MoneyDJ理財網：OpenAI首款消費級AI硬體傳延至2027年亮相- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "OpenAI 首款消費級 AI 硬體  傳延至 2027 年亮相",
-          "url": "https://ccc.technews.tw/2026/12/14/openai-first-consumer-ai-hardware-delayed-2027/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "OpenAI首款消費級AI硬體傳延至2027年亮相- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGR2VE9zelc4d1ItQVJheWJfZHRVakFsRVhVR2hKc0NhaElocDdHSmhPY2FsR0lkZVRsaDBQMjJ5SjZybldTWTNoeGp5X0NZWVJJT3lUUFFweHg4Q0VWQ01MLXpRak00b0wxS2VUZ2twd3ZtcFNvRzI4V3BOV0dQOXdFUElJb1gwTC1HMHNkdS1FQQ?oc=5"
         }
       ]
     }
@@ -272,6 +272,33 @@
     },
     {
       "rank": 2,
+      "title": "隨著晶片製造商反彈，亞洲股市上漲；人工智慧擔憂依然存在",
+      "summary": [
+        "Investing.com：隨著晶片製造商反彈，亞洲股市上漲；人工智慧擔憂依然存在",
+        "Bloomberg Markets：亞洲股市因科技反彈而上漲",
+        "Yahoo Finance：隨著晶片製造商反彈，亞洲股市上漲；人工智慧擔憂依然存在"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "隨著晶片製造商反彈，亞洲股市上漲；人工智慧擔憂依然存在",
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-chipmakers-rebound-ai-concerns-remain-5084249"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "亞洲股市因科技反彈而上漲",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-asia-trade-12-14-2026-video"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "隨著晶片製造商反彈，亞洲股市上漲；人工智慧擔憂依然存在",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeG82V3RaOW1ndlNtQlpyWlhhNFExT0tTRnU2U1MxRE1YeXVoanVMMEdhMU1pYkQtQTZvMktMQWV6dm51UEZXaC1qSks3blRPY241UlZvSnY0cFVQLVdISm9hM2IzV0JBczZ4TzFocW5DM212b09xVVFMRVlQR2hfRVVoczlXcnpFYURvclpvdzBkYVNXdzQ2V2psUlItbjhmU0E?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "元中斷中斷了 Instagram、Facebook 和 WhatsApp",
       "summary": [
         "CNBC：元中斷中斷了 Instagram、Facebook 和 WhatsApp",
@@ -298,7 +325,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "印度法院駁回大眾汽車在 12 億美元稅務案中的抗辯",
       "summary": [
         "Bloomberg Markets：印度法院駁回大眾汽車在 12 億美元稅務案中的抗辯",
@@ -325,7 +352,28 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "title": "中國西北地區強烈地震造成至少61人死亡",
+      "summary": [
+        "Nikkei Asia：中國西北地區強烈地震造成至少61人死亡",
+        "紐約時報中文：甘肅地震致至少61人死亡- 紐約時報中文網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "中國西北地區強烈地震造成至少61人死亡",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRTFwZkMzcGg3RllxMDFSRmE3TFptMnZzNllQUEFpWFVSVDdOMmtTcndWN2xXdzVNOGs1NE5tR05QQXBBYmhOTFpEZ29BOFd2cW4tQjdjcGVBd2hFWTFpTFk5SkptUjlFWTgwVHFoZDVBcUVSSHVXcDlSdU4tRC04NlV1RWpkNklneWIxbkVaQ0dvOWdteUtIUFNSX0lobF9SdWgzcVpMVQ?oc=5"
+        },
+        {
+          "source": "紐約時報中文",
+          "title": "甘肅地震致至少61人死亡- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZcDdXZndMUGdMVEFEYnpaVnlPbkRvYmxhR3dDMFBLcElEWUhsbFBDWGVYN3FMWm1TTVNrSTcwT0M4Y0tDbUp4cDNNQjhRNnFPaWtxRUg4Vm9CeFg2TkVOOS1FOFVKRm1IZVNnOHEwTl9mUkNoSDl3Xw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "莉娜汗 (Lina Khan) 談監管人工智慧的正確方法",
       "summary": [
         "Bloomberg Markets：莉娜汗 (Lina Khan) 談監管人工智慧的正確方法",
@@ -346,28 +394,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "G20 ： 習近平等世界領導人陸續抵達佛羅裡達州， 俄烏衝突、人工智慧管控等議題受關注",
-      "summary": [
-        "法廣RFI：G20 ： 習近平等世界領導人陸續抵達佛羅裡達州， 俄烏衝突、人工智慧管控等議題受關注",
-        "Bloomberg Markets：習近平抵達佛羅裡達出席 G20 峰會，美中晶片緊張"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "G20 ： 習近平等世界領導人陸續抵達佛羅裡達州， 俄烏衝突、人工智慧管控等議題受關注",
-          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E8%A6%81%E8%81%9E%E5%88%86%E6%9E%90/20261213-g20-%E7%BF%92%E8%BF%91%E5%B9%B3%E7%AD%89%E4%B8%96%E7%95%8C%E9%A0%98%E5%B0%8E%E4%BA%BA%E9%99%B8%E7%BA%8C%E6%8A%B5%E9%81%94%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%EF%BC%8C-%E4%BF%84%E7%83%8F%E8%A1%9D%E7%AA%81-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%AE%A1%E6%8E%A7%E7%AD%89%E8%AD%B0%E9%A1%8C%E9%A6%96%E9%97%9C%E6%B3%A8"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "習近平抵達佛羅裡達出席 G20 峰會，美中晶片緊張",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-china-show-12-14-2026-video"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "title": "BP將以高達36億美元的價格將北海業務出售給Serica Energy",
       "summary": [
         "Investing.com：BP將以高達36億美元的價格將北海業務出售給Serica Energy",
@@ -388,7 +415,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "以色列總理艾森科特將於本月在佛羅裡達州會見川普",
       "summary": [
         "Nikkei Asia：以色列總理艾森科特將於本月在佛羅裡達州會見川普",
@@ -409,7 +436,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "亞洲股市反彈，關注央行和英偉達",
       "summary": [
         "Investing.com：亞洲股市反彈，關注央行和英偉達",
@@ -430,7 +457,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
       "summary": [
         "Investing.com：由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
@@ -447,27 +474,6 @@
           "source": "Yahoo Finance",
           "title": "由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEV1dEZNclZtbnpRemVNNlJlZDBpWTZsa3pCWlhVckpSVWJnTU1TM0d6VXA2U3FPaTZLTG5GNkl4c1pBQXdkLW5wbUlTMFdSaE4zVDdhak5YMVRMV29ac2QybmV6VW9zVHdBZVR4bks1VkgyUTRSbTEyYldwYTRMZjFEOUZha3pPYnpybzY1NkVYQmdo?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "中國電動車股因押注更多補助而上漲",
-      "summary": [
-        "Bloomberg Markets：中國電動車股因押注更多補助而上漲",
-        "Investing.com：由於希望獲得更多政府支援，中國電動車股票上漲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "中國電動車股因押注更多補助而上漲",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/chinese-electric-vehicle-stocks-rise-on-bets-for-more-subsidies"
-        },
-        {
-          "source": "Investing.com",
-          "title": "由於希望獲得更多政府支援，中國電動車股票上漲",
-          "url": "https://www.investing.com/news/stock-market-news/chinese-ev-stocks-rise-on-hopes-of-more-govt-support-5084326"
         }
       ]
     }
