@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 18:26",
+  "updated_at": "2026-12-14 18:57",
   "taiwan": [
     {
       "rank": 1,
@@ -138,27 +138,6 @@
     },
     {
       "rank": 6,
-      "title": "加拿大前總理馬丁逝世　享壽88歲",
-      "summary": [
-        "經濟日報：加拿大前總理馬丁逝世　享壽88歲",
-        "ETtoday：終結連年赤字！加拿大前總理馬丁辭世　享壽88歲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "加拿大前總理馬丁逝世　享壽88歲",
-          "url": "https://money.udn.com/money/story/5599/9938163"
-        },
-        {
-          "source": "ETtoday",
-          "title": "終結連年赤字！加拿大前總理馬丁辭世　享壽88歲",
-          "url": "https://www.ettoday.net/news/20261214/3288210.htm"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "柏南：英能源系統6月遭網攻　「幾乎確定」是俄所為",
       "summary": [
         "經濟日報：柏南：英能源系統6月遭網攻　「幾乎確定」是俄所為",
@@ -179,7 +158,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "臺中大遠百驚現偷拍狼！22歲日籍男躲試衣間偷拍被逮 遭檢方聲押",
       "summary": [
         "自由時報：臺中大遠百驚現偷拍狼！22歲日籍男躲試衣間偷拍被逮 遭檢方聲押",
@@ -200,7 +179,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "塞爾維亞炸藥廠爆炸增至14死！當局下令加強重要國防設施維安",
       "summary": [
         "自由時報：塞爾維亞炸藥廠爆炸增至14死！當局下令加強重要國防設施維安",
@@ -221,7 +200,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "OpenAI 首款消費級 AI 硬體  傳延至 2027 年亮相",
       "summary": [
         "科技新報：OpenAI 首款消費級 AI 硬體  傳延至 2027 年亮相",
@@ -238,6 +217,27 @@
           "source": "MoneyDJ理財網",
           "title": "OpenAI首款消費級AI硬體傳延至2027年亮相- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGR2VE9zelc4d1ItQVJheWJfZHRVakFsRVhVR2hKc0NhaElocDdHSmhPY2FsR0lkZVRsaDBQMjJ5SjZybldTWTNoeGp5X0NZWVJJT3lUUFFweHg4Q0VWQ01MLXpRak00b0wxS2VUZ2twd3ZtcFNvRzI4V3BOV0dQOXdFUElJb1gwTC1HMHNkdS1FQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "小摩：記憶體價格2027觸頂  NAND將率先走弱",
+      "summary": [
+        "自由時報：小摩：記憶體價格2027觸頂  NAND將率先走弱",
+        "鉅亨網：小摩預測記憶體價格2027年上半年見頂！NAND先跌23%、HBM獲利撐腰"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "小摩：記憶體價格2027觸頂  NAND將率先走弱",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5671898"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "小摩預測記憶體價格2027年上半年見頂！NAND先跌23%、HBM獲利撐腰",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DZVVaVWtOcU80bkUtZk5yYVVwc0hoVUFQTWxGUFpqWGVSZU9KdVRpOVZqVmdrcUN5d18zUHJlQ2k2YXlza0tiWF9IWldaMDA?oc=5"
         }
       ]
     }
@@ -293,48 +293,6 @@
     },
     {
       "rank": 3,
-      "title": "以色列新任領導人加迪艾森科特將於下週在海湖莊園會見川普",
-      "summary": [
-        "Washington Post：以色列新任領導人加迪艾森科特將於下週在海湖莊園會見川普",
-        "Nikkei Asia：以色列總理艾森科特將於本月在佛羅裡達州會見川普"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "以色列新任領導人加迪艾森科特將於下週在海湖莊園會見川普",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1FVY3A2ZDZLYkxrV3FUTW8tZGotSThWVWtXWE5BZ291MVRUemQtWm9sYzJqR0g0U2lDS1B6NmRkQnFFLU0tdFE2bnAzX0FiMEVDakE3Q3FjUTBIcmlVTUhCd2tsUGxVeHlDQi00TnFWb2lHaXUxWkpOZFhmdmFlT0paYmdFMHZ1WlFVeWNIUFdlQTNXNzB3M2ZhYnoxaG90S0o0QVphbDBVNWhqWFI3cVFMdnVvc2JX?oc=5"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "以色列總理艾森科特將於本月在佛羅裡達州會見川普",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWkhyd0d0UDdXME9ocjVnQ0RHd19WWW5DQl81RUt6OXpCNGVORDVmaF94MDdlQ0tKeUx6cFIwLUtiUTc3aTJNdGEwWUlSOXhCa1VUcTl6SmlYZUxWalFtUkZRQ2NwSVNhcnBMVzBuRXVYQkdMZ1p1R0JlMU9XekljOHJhSjMxa2hlbEZVOXFHSTZSazdPVmNvSExROWFmXzdrWTdBQWs4TDI4MVAtQWdUcFpsZ1dPQkk?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "澳洲考慮對私人信貸基金實施更嚴格的監管",
-      "summary": [
-        "Bloomberg Markets：澳洲考慮對私人信貸基金實施更嚴格的監管",
-        "Investing.com：澳洲企業監管機構提議對私人信貸基金實施更嚴格的規則"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "澳洲考慮對私人信貸基金實施更嚴格的監管",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-mulls-tighter-regulations-for-private-credit-funds"
-        },
-        {
-          "source": "Investing.com",
-          "title": "澳洲企業監管機構提議對私人信貸基金實施更嚴格的規則",
-          "url": "https://www.investing.com/news/stock-market-news/australias-corporate-regulator-proposes-tougher-rules-for-private-credit-funds-5084185"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "G20 ： 習近平等世界領導人陸續抵達佛羅裡達州， 俄烏衝突、人工智慧管控等議題受關注",
       "summary": [
         "法廣RFI：G20 ： 習近平等世界領導人陸續抵達佛羅裡達州， 俄烏衝突、人工智慧管控等議題受關注",
@@ -355,7 +313,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "BP將以高達36億美元的價格將北海業務出售給Serica Energy",
       "summary": [
         "Investing.com：BP將以高達36億美元的價格將北海業務出售給Serica Energy",
@@ -376,7 +334,28 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "title": "以色列總理艾森科特將於本月在佛羅裡達州會見川普",
+      "summary": [
+        "Nikkei Asia：以色列總理艾森科特將於本月在佛羅裡達州會見川普",
+        "BBC World：川普下週將在佛羅裡達州接待以色列新總理"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "以色列總理艾森科特將於本月在佛羅裡達州會見川普",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWkhyd0d0UDdXME9ocjVnQ0RHd19WWW5DQl81RUt6OXpCNGVORDVmaF94MDdlQ0tKeUx6cFIwLUtiUTc3aTJNdGEwWUlSOXhCa1VUcTl6SmlYZUxWalFtUkZRQ2NwSVNhcnBMVzBuRXVYQkdMZ1p1R0JlMU9XekljOHJhSjMxa2hlbEZVOXFHSTZSazdPVmNvSExROWFmXzdrWTdBQWs4TDI4MVAtQWdUcFpsZ1dPQkk?oc=5"
+        },
+        {
+          "source": "BBC World",
+          "title": "川普下週將在佛羅裡達州接待以色列新總理",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "亞洲股市反彈，關注央行和英偉達",
       "summary": [
         "Investing.com：亞洲股市反彈，關注央行和英偉達",
@@ -397,7 +376,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
       "summary": [
         "Investing.com：由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
@@ -418,7 +397,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "中國電動車股因押注更多補助而上漲",
       "summary": [
         "Bloomberg Markets：中國電動車股因押注更多補助而上漲",
@@ -439,7 +418,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "微軟全球宕機導致印度最大航空公司取消數百個航班",
       "summary": [
         "CNBC：微軟全球宕機導致印度最大航空公司取消數百個航班",
@@ -456,6 +435,27 @@
           "source": "BBC World",
           "title": "微軟宕機後印度最大航空公司取消200多架航班",
           "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "在中國被拘留的藥廠員工刑滿後返回日本 日本大使館",
+      "summary": [
+        "NHK新聞：在中國被拘留的藥廠員工刑滿後返回日本 日本大使館",
+        "Nikkei Asia：日本商人在中國服刑後回國"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "在中國被拘留的藥廠員工刑滿後返回日本 日本大使館",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261214de91081"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "日本商人在中國服刑後回國",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZHc4cFNUYVllSmNwVFI1ZE5idmN2VUNDbnZlc3ZWeHZTVkZHYV9iSVFMUVk1RXhiVVRCcXFqQTd6bGdiNEF6bDVSUngwX2Y1OHhwelJzYWtuTGhpNXk5X29PU0RrckF4bF9YWEE4bElrU29YNmU0NjRxZDJwOWI4T3RUanBtZFNtSy1zaFZ4SlhlUExjaXVYTUdYVk52NGN2ZEZzeENhdVU3ZHVxMEFkTk1SSjFsckxhWnVCZjZ6VTZ3MmMtUllGS3lBUlRlMFZ5LTNuWURScElpSUlX?oc=5"
         }
       ]
     }
