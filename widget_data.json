@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-14 19:56",
+  "updated_at": "2026-12-14 20:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "遊戲帶旺Switch 2日本銷量飆增1.7倍、PS5翻倍- 新聞",
-      "summary": [
-        "MoneyDJ理財網：遊戲帶旺Switch 2日本銷量飆增1.7倍、PS5翻倍- 新聞",
-        "科技新報：遊戲帶旺 Switch 2 日本銷量飆增 1.7 倍、PS5 翻倍",
-        "工商時報：遊戲帶旺Switch 2日本銷量飆增1.7倍、PS5翻倍- 國際"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "MoneyDJ理財網",
-          "title": "遊戲帶旺Switch 2日本銷量飆增1.7倍、PS5翻倍- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQU5xSk9yM2pGOTR5WHNDYk9CRlZHeTNuVVhrMzh1VzE0bTdxaGk2TF9FUWNvbHYzNnJaSnJxWFd2cFBfTE05MHg1Y2pUWGVja3VNQUl5V1FjNWNfNDZEX0xXTm9vbjI5RDFCV2dHNmxCTlE3cnhkM1ZlUTcySnE1YzJFcExZNEFaQTM1ekFBZTFEQQ?oc=5"
-        },
-        {
-          "source": "科技新報",
-          "title": "遊戲帶旺 Switch 2 日本銷量飆增 1.7 倍、PS5 翻倍",
-          "url": "https://ccc.technews.tw/2026/12/14/games-drive-switch-2-japan-sales-surge-ps5-doubles/"
-        },
-        {
-          "source": "工商時報",
-          "title": "遊戲帶旺Switch 2日本銷量飆增1.7倍、PS5翻倍- 國際",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QREJwN1FoS1phNl9NTC01bTg4ZUsxcF9BdzBKQ0xDOHFGMzZjOXk2blBSTG5RTkh0Wi04Qzhhb285SDNKdnRTekNqN255NkJOVy03MEhybUlnWWVsdVpz?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Fed 恐犯錯？升息後美長債殖利率反降、曲線趨平",
       "summary": [
         "科技新報：Fed 恐犯錯？升息後美長債殖利率反降、曲線趨平",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "美專家：人口結構影響中國作戰意願　臺海戰爭恐損失重大",
       "summary": [
         "經濟日報：美專家：人口結構影響中國作戰意願　臺海戰爭恐損失重大",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "美聯準會官員卡西卡里：未見AI產業完全泡沫化跡象",
       "summary": [
         "經濟日報：美聯準會官員卡西卡里：未見AI產業完全泡沫化跡象",
@@ -106,6 +79,33 @@
           "source": "鉅亨網",
           "title": "AI產業恐重演網路泡沫？明尼亞波利斯聯準銀行總裁：目前看不出全面泡沫跡象",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QYU4zTGlKX19OOVlmZjVsV0V3Y3JydzRBWVQ0eUFNQ1R2dlRWM2NVM0VEZWN2enZsZjN5cExNMTI3emp3YkNQX3ljcEl0RTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "伊朗開轟科威特基地！　稱摧毀美無人機通訊中心",
+      "summary": [
+        "ETtoday：伊朗開轟科威特基地！　稱摧毀美無人機通訊中心",
+        "經濟日報：伊朗攻擊科威特　鎖定當地美軍基地無人機通訊中心",
+        "自由時報：伊朗攻擊科威特 鎖定當地美軍基地無人機通訊中心"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "伊朗開轟科威特基地！　稱摧毀美無人機通訊中心",
+          "url": "https://www.ettoday.net/news/20261214/3288488.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "伊朗攻擊科威特　鎖定當地美軍基地無人機通訊中心",
+          "url": "https://money.udn.com/money/story/5599/9939312"
+        },
+        {
+          "source": "自由時報",
+          "title": "伊朗攻擊科威特 鎖定當地美軍基地無人機通訊中心",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672425"
         }
       ]
     },
@@ -138,6 +138,27 @@
     },
     {
       "rank": 6,
+      "title": "川普：國防授權法案若限制對伊朗動武　恐動用否決權",
+      "summary": [
+        "經濟日報：川普：國防授權法案若限制對伊朗動武　恐動用否決權",
+        "自由時報：川普：國防授權法案若限制對伊朗動武 恐動用否決權"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普：國防授權法案若限制對伊朗動武　恐動用否決權",
+          "url": "https://money.udn.com/money/story/5599/9938703"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普：國防授權法案若限制對伊朗動武 恐動用否決權",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672133"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "柏南：英能源系統6月遭網攻　「幾乎確定」是俄所為",
       "summary": [
         "經濟日報：柏南：英能源系統6月遭網攻　「幾乎確定」是俄所為",
@@ -158,7 +179,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "以色列新政府成立委員會 調查哈瑪斯襲擊事件",
       "summary": [
         "經濟日報：以色列新政府成立委員會 調查哈瑪斯襲擊事件",
@@ -179,65 +200,44 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "臺中大遠百驚現偷拍狼！22歲日籍男躲試衣間偷拍被逮 遭檢方聲押",
-      "summary": [
-        "自由時報：臺中大遠百驚現偷拍狼！22歲日籍男躲試衣間偷拍被逮 遭檢方聲押",
-        "TVBS新聞：臺中大遠百更衣室偷拍！日男被壓制狂喊「NO」 下場遭聲押"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "臺中大遠百驚現偷拍狼！22歲日籍男躲試衣間偷拍被逮 遭檢方聲押",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5671890"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "臺中大遠百更衣室偷拍！日男被壓制狂喊「NO」 下場遭聲押",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KSTNyV0xvYnd1VDZqUjJrWnp5My00QXBYX01OOW1wVkJZRDRhcEVRdzJzVm0wSlFmQnNsX0RZTnFERnoyRDV2eVBtUWFxaDQ?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 9,
-      "title": "塞爾維亞炸藥廠爆炸增至14死！當局下令加強重要國防設施維安",
+      "title": "小摩：記憶體價格2027觸頂  NAND將率先走弱",
       "summary": [
-        "自由時報：塞爾維亞炸藥廠爆炸增至14死！當局下令加強重要國防設施維安",
-        "ETtoday：塞爾維亞炸藥廠爆炸增至14死、逾1700傷　不排除人為破壞"
+        "自由時報：小摩：記憶體價格2027觸頂  NAND將率先走弱",
+        "鉅亨網：小摩預測記憶體價格2027年上半年見頂！NAND先跌23%、HBM獲利撐腰"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "塞爾維亞炸藥廠爆炸增至14死！當局下令加強重要國防設施維安",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671880"
+          "title": "小摩：記憶體價格2027觸頂  NAND將率先走弱",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5671898"
         },
         {
-          "source": "ETtoday",
-          "title": "塞爾維亞炸藥廠爆炸增至14死、逾1700傷　不排除人為破壞",
-          "url": "https://www.ettoday.net/news/20261214/3288209.htm"
+          "source": "鉅亨網",
+          "title": "小摩預測記憶體價格2027年上半年見頂！NAND先跌23%、HBM獲利撐腰",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DZVVaVWtOcU80bkUtZk5yYVVwc0hoVUFQTWxGUFpqWGVSZU9KdVRpOVZqVmdrcUN5d18zUHJlQ2k2YXlza0tiWF9IWldaMDA?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "韓股暴跌逾4成是買點？李在明罕見喊話買股 直言現在是「最便宜時機」",
+      "title": "臺股穩了！韓股漲逾2％ 日經飆逾1200點",
       "summary": [
-        "自由時報：韓股暴跌逾4成是買點？李在明罕見喊話買股 直言現在是「最便宜時機」",
-        "經濟日報：韓股自歷史高點回跌逾4成　李在明：現在買最便宜"
+        "自由時報：臺股穩了！韓股漲逾2％ 日經飆逾1200點",
+        "經濟日報：日韓股市開盤雙雙大漲逾2% 美股期指走揚 油價在85美元持穩"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "韓股暴跌逾4成是買點？李在明罕見喊話買股 直言現在是「最便宜時機」",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5671888"
+          "title": "臺股穩了！韓股漲逾2％ 日經飆逾1200點",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5671897"
         },
         {
           "source": "經濟日報",
-          "title": "韓股自歷史高點回跌逾4成　李在明：現在買最便宜",
-          "url": "https://money.udn.com/money/story/5599/9939710"
+          "title": "日韓股市開盤雙雙大漲逾2% 美股期指走揚 油價在85美元持穩",
+          "url": "https://money.udn.com/money/story/5599/9938239"
         }
       ]
     }
@@ -395,48 +395,6 @@
     },
     {
       "rank": 7,
-      "title": "BP將以高達36億美元的價格將北海業務出售給Serica Energy",
-      "summary": [
-        "Investing.com：BP將以高達36億美元的價格將北海業務出售給Serica Energy",
-        "Bloomberg Markets：BP以36億美元將北海業務出售給Serica"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "BP將以高達36億美元的價格將北海業務出售給Serica Energy",
-          "url": "https://www.investing.com/news/stock-market-news/bp-to-sell-north-sea-business-to-serica-energy-for-up-to-36-bln-5084141"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "BP以36億美元將北海業務出售給Serica",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-14/bp-sells-north-sea-business-to-serica-for-3-6-billion-video"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "以色列總理艾森科特將於本月在佛羅裡達州會見川普",
-      "summary": [
-        "Nikkei Asia：以色列總理艾森科特將於本月在佛羅裡達州會見川普",
-        "BBC World：川普下週將在佛羅裡達州接待以色列新總理"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "以色列總理艾森科特將於本月在佛羅裡達州會見川普",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWkhyd0d0UDdXME9ocjVnQ0RHd19WWW5DQl81RUt6OXpCNGVORDVmaF94MDdlQ0tKeUx6cFIwLUtiUTc3aTJNdGEwWUlSOXhCa1VUcTl6SmlYZUxWalFtUkZRQ2NwSVNhcnBMVzBuRXVYQkdMZ1p1R0JlMU9XekljOHJhSjMxa2hlbEZVOXFHSTZSazdPVmNvSExROWFmXzdrWTdBQWs4TDI4MVAtQWdUcFpsZ1dPQkk?oc=5"
-        },
-        {
-          "source": "BBC World",
-          "title": "川普下週將在佛羅裡達州接待以色列新總理",
-          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "亞洲股市反彈，關注央行和英偉達",
       "summary": [
         "Investing.com：亞洲股市反彈，關注央行和英偉達",
@@ -457,7 +415,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
       "summary": [
         "Investing.com：由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
@@ -474,6 +432,48 @@
           "source": "Yahoo Finance",
           "title": "由於華爾街因人工智慧而每週遭受損失，美國股指期貨上漲，利率緊張",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEV1dEZNclZtbnpRemVNNlJlZDBpWTZsa3pCWlhVckpSVWJnTU1TM0d6VXA2U3FPaTZLTG5GNkl4c1pBQXdkLW5wbUlTMFdSaE4zVDdhak5YMVRMV29ac2QybmV6VW9zVHdBZVR4bks1VkgyUTRSbTEyYldwYTRMZjFEOUZha3pPYnpybzY1NkVYQmdo?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "中國電動車股因押注更多補助而上漲",
+      "summary": [
+        "Bloomberg Markets：中國電動車股因押注更多補助而上漲",
+        "Investing.com：由於希望獲得更多政府支援，中國電動車股票上漲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "中國電動車股因押注更多補助而上漲",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/chinese-electric-vehicle-stocks-rise-on-bets-for-more-subsidies"
+        },
+        {
+          "source": "Investing.com",
+          "title": "由於希望獲得更多政府支援，中國電動車股票上漲",
+          "url": "https://www.investing.com/news/stock-market-news/chinese-ev-stocks-rise-on-hopes-of-more-govt-support-5084326"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "微軟全球宕機導致印度最大航空公司取消數百個航班",
+      "summary": [
+        "CNBC：微軟全球宕機導致印度最大航空公司取消數百個航班",
+        "BBC World：微軟宕機後印度最大航空公司取消200多架航班"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "微軟全球宕機導致印度最大航空公司取消數百個航班",
+          "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+        },
+        {
+          "source": "BBC World",
+          "title": "微軟宕機後印度最大航空公司取消200多架航班",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
