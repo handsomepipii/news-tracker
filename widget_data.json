@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-14 08:26",
+  "updated_at": "2026-12-14 08:56",
   "taiwan": [
     {
       "rank": 1,
+      "title": "死傷人數上升！塞爾維亞炸藥廠爆炸 至少13死、近1800傷",
+      "summary": [
+        "自由時報：死傷人數上升！塞爾維亞炸藥廠爆炸 至少13死、近1800傷",
+        "經濟日報：塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安",
+        "ETtoday：塞爾維亞炸藥廠爆炸增至14死、逾1700傷　不排除人為破壞"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "死傷人數上升！塞爾維亞炸藥廠爆炸 至少13死、近1800傷",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671824"
+        },
+        {
+          "source": "經濟日報",
+          "title": "塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安",
+          "url": "https://money.udn.com/money/story/5599/9938117"
+        },
+        {
+          "source": "ETtoday",
+          "title": "塞爾維亞炸藥廠爆炸增至14死、逾1700傷　不排除人為破壞",
+          "url": "https://www.ettoday.net/news/20261214/3288209.htm"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "中國官媒：習近平抵達邁阿密　準備出席G20峰會",
       "summary": [
         "自由時報：中國官媒：習近平抵達邁阿密　準備出席G20峰會",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "G20峰會後川習四會聚焦三大議題估不會宣佈重大訊息| 兩岸要聞| 兩岸",
       "summary": [
         "公開資訊觀測站重訊：G20峰會後川習四會聚焦三大議題估不會宣佈重大訊息| 兩岸要聞| 兩岸",
@@ -46,27 +73,6 @@
           "source": "經濟日報",
           "title": "G20 峰會後 川習四會聚焦三大議題 估不會宣佈重大訊息",
           "url": "https://money.udn.com/money/story/5599/9937959"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "死傷人數上升！塞爾維亞炸藥廠爆炸 至少13死、近1800傷",
-      "summary": [
-        "自由時報：死傷人數上升！塞爾維亞炸藥廠爆炸 至少13死、近1800傷",
-        "經濟日報：塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "死傷人數上升！塞爾維亞炸藥廠爆炸 至少13死、近1800傷",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5671824"
-        },
-        {
-          "source": "經濟日報",
-          "title": "塞爾維亞炸藥廠爆炸增至14死　當局加強國防設施維安",
-          "url": "https://money.udn.com/money/story/5599/9938117"
         }
       ]
     },
@@ -383,31 +389,31 @@
     },
     {
       "rank": 9,
-      "title": "全美各地集會：緬懷遇害華人 呼籲嚴懲兇手",
+      "title": "韓政府時隔半年下調成品油最高限價",
       "summary": [
-        "德國之聲：全美各地集會：緬懷遇害華人 呼籲嚴懲兇手"
+        "韓聯社：韓政府時隔半年下調成品油最高限價"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "德國之聲",
-          "title": "全美各地集會：緬懷遇害華人 呼籲嚴懲兇手",
-          "url": "https://www.dw.com/zh/全美各地集会：缅怀遇害华人-呼吁严惩凶手/a-80212318?maca=chi-rss-chi-all-1127-rdf"
+          "source": "韓聯社",
+          "title": "韓政府時隔半年下調成品油最高限價",
+          "url": "https://cn.yna.co.kr/view/ACK20261211003300881"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "印度海軍參謀長：對中國在印度洋基礎設施有所認知並納入考量",
+      "title": "專欄 |凍結孩子的信用可以防止身分盜竊。以下是具體操作方法。",
       "summary": [
-        "法廣RFI：印度海軍參謀長：對中國在印度洋基礎設施有所認知並納入考量"
+        "Washington Post：專欄 |凍結孩子的信用可以防止身分盜竊。以下是具體操作方法。"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "印度海軍參謀長：對中國在印度洋基礎設施有所認知並納入考量",
-          "url": "https://www.rfi.fr/tw/%E7%B6%93%E8%B2%BF/20261213-%E5%8D%B0%E5%BA%A6%E6%B5%B7%E8%BB%8D%E5%8F%83%E8%AC%80%E9%95%B7-%E5%B0%8D%E4%B8%AD%E5%9C%8B%E5%9C%A8%E5%8D%B0%E5%BA%A6%E6%B4%8B%E5%9F%BA%E7%A4%8E%E8%A8%AD%E6%96%BD%E6%9C%89%E6%89%80%E8%AA%8D%E7%9F%A5%E4%B8%A6%E7%B4%8D%E5%85%A5%E8%80%83%E9%87%8F"
+          "source": "Washington Post",
+          "title": "專欄 |凍結孩子的信用可以防止身分盜竊。以下是具體操作方法。",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOC1yQ2k1MnQyczBZeE9iNWhlVmRjYWxTV3A4SVQzSXJ3VWJZQ2FQODJzSWh3UTk3Ni1WUmJHLVRwd001Y0ZaUXVLZFhBNG45V0tUMzB2dEJhUVROUGZVbUdLOE91cGIxdzdvMVppRHRfREdaZDRfU3BJQm1JVkxyemM5bElRQWZiUVBBbFZCQXBlOVVxbUJfZU1PWjdvbzdpWUVXd3V5SG5aSnJVdm9IM0FVSlNPalBu?oc=5"
         }
       ]
     }
