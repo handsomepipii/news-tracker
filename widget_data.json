@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 07:26",
+  "updated_at": "2026-12-15 07:56",
   "taiwan": [
     {
       "rank": 1,
@@ -99,27 +99,6 @@
     },
     {
       "rank": 5,
-      "title": "凱基金前11月稅後獲利398億、EPS2.31元 保留盈餘創破千億新高",
-      "summary": [
-        "自由時報：凱基金前11月稅後獲利398億、EPS2.31元 保留盈餘創破千億新高",
-        "工商時報：凱基金前11月賺近400億元、EPS 2.31元 調整後EPS 5.97元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "凱基金前11月稅後獲利398億、EPS2.31元 保留盈餘創破千億新高",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5672671"
-        },
-        {
-          "source": "工商時報",
-          "title": "凱基金前11月賺近400億元、EPS 2.31元 調整後EPS 5.97元",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YN242UmJwRy02N2xkdFNjYnV6TmEteFpIQV9FN0ltaFdCYjlWWjBGWFdBV0ZkUFUwaXVLWVJ4LTRnVFhhSHhoNjIzY0dRRGFDTjM0YzNiRFVoeWRaNFhN?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "華郵：美參議員擬要求商務部長　撤銷輝達對中出口許可",
       "summary": [
         "經濟日報：華郵：美參議員擬要求商務部長　撤銷輝達對中出口許可",
@@ -140,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Anthropic 執行長：旗下沒有任何 AI 模型危險到不宜發布",
       "summary": [
         "經濟日報：Anthropic 執行長：旗下沒有任何 AI 模型危險到不宜發布",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "國防大學進修少校逾假失聯  家人報警尋獲倒臥座車亡",
       "summary": [
         "自由時報：國防大學進修少校逾假失聯  家人報警尋獲倒臥座車亡",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "荷姆茲海峽東部4油輪起火 伊朗稱水雷所致",
       "summary": [
         "自由時報：荷姆茲海峽東部4油輪起火 伊朗稱水雷所致",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "知本溫泉區傳意外！倒樹劈頭砸下險削耳  工人重傷送醫搶救",
       "summary": [
         "自由時報：知本溫泉區傳意外！倒樹劈頭砸下險削耳  工人重傷送醫搶救",
@@ -222,11 +201,59 @@
           "url": "https://www.ettoday.net/news/20261214/3288724.htm"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "菲律賓副總統彈劾案表決在即　防長重申軍隊不應幹預政治",
+      "summary": [
+        "經濟日報：菲律賓副總統彈劾案表決在即　防長重申軍隊不應幹預政治",
+        "自由時報：菲律賓副總統彈劾案表決在即 防長重申軍隊不應幹預政治"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "菲律賓副總統彈劾案表決在即　防長重申軍隊不應幹預政治",
+          "url": "https://money.udn.com/money/story/5599/9939886"
+        },
+        {
+          "source": "自由時報",
+          "title": "菲律賓副總統彈劾案表決在即 防長重申軍隊不應幹預政治",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672743"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
+      "title": "訊息人士稱，川普媒體股東批准聚變能源合併",
+      "summary": [
+        "Investing.com：訊息人士稱，川普媒體股東批准聚變能源合併",
+        "Bloomberg Tech：川普媒體股東批准與核融合公司合併",
+        "CNBC：川普媒體股東批准與現金短缺的核融合公司合併"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "訊息人士稱，川普媒體股東批准聚變能源合併",
+          "url": "https://www.investing.com/news/stock-market-news/trump-media-shareholders-approve-fusion-energy-merger-sources-say-5085743"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "川普媒體股東批准與核融合公司合併",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm"
+        },
+        {
+          "source": "CNBC",
+          "title": "川普媒體股東批准與現金短缺的核融合公司合併",
+          "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "蘋果無限期延後備受爭議的 Watch AI 聆聽功能",
       "summary": [
         "Bloomberg Tech：蘋果無限期延後備受爭議的 Watch AI 聆聽功能",
@@ -253,7 +280,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "OpenAI 的 Skydive 將讓使用者以人類的速度透過語音控制計算機",
       "summary": [
         "Bloomberg Tech：OpenAI 的 Skydive 將讓使用者以人類的速度透過語音控制計算機",
@@ -270,27 +297,6 @@
           "source": "TechCrunch",
           "title": "OpenAI 的 Skydive 提供高速語音控制電腦使用",
           "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "甘肅地震致至少61人死亡- 紐約時報中文網",
-      "summary": [
-        "紐約時報中文：甘肅地震致至少61人死亡- 紐約時報中文網",
-        "Washington Post：中國西北部地震已造成至少61人死亡"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "紐約時報中文",
-          "title": "甘肅地震致至少61人死亡- 紐約時報中文網",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wVXJXUlN4YkwtTU5famU4RTBNQlZoTnE5Mnh1Zm9USEdGX3BhTGplNnZITkRlRS02NkpCbXpPMFZsQTl4TElORWNNZGpYWWdyajV0SnFMRHVlb3JmVXFBZjhqbDRudTRWUWlFaG0wWEdyQno1MFc4?oc=5"
-        },
-        {
-          "source": "Washington Post",
-          "title": "中國西北部地震已造成至少61人死亡",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUXdheF9NMDFUMTZfX2licHVHRk1EZ2ZvREQwbEZwUkJMR1VWOGltWC14Uk1mZWpNU2NUTUZMWDhFd25wb3hKdmdTVWhNeENIdzBzOGdTSHBfMHJkSVVjMlR3N2E5WE9LTWtGZ2xVQmkwd1JmcU16MUdOSm5INFdKb1pha2NHQUNSeEExa1htWk1nZTJDNHBRNGRqdTRrQQ?oc=5"
         }
       ]
     },
@@ -401,6 +407,27 @@
     },
     {
       "rank": 9,
+      "title": "馬薩諸塞州最高法院禁止卡爾希允許在預測市場上進行體育投注",
+      "summary": [
+        "Investing.com：馬薩諸塞州最高法院禁止卡爾希允許在預測市場上進行體育投注",
+        "The Verge：各州提起訴訟，阻止允許在預測市場進行體育博彩的規則"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "馬薩諸塞州最高法院禁止卡爾希允許在預測市場上進行體育投注",
+          "url": "https://www.investing.com/news/stock-market-news/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-market-5085586"
+        },
+        {
+          "source": "The Verge",
+          "title": "各州提起訴訟，阻止允許在預測市場進行體育博彩的規則",
+          "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "特朗普：望就向中國輸送原油與中方達成交易",
       "summary": [
         "法廣RFI：特朗普：望就向中國輸送原油與中方達成交易",
@@ -417,27 +444,6 @@
           "source": "Bloomberg Markets",
           "title": "川普稱美國正在製定向中國輸送石油進行煉油的協議",
           "url": "https://www.bloomberg.com/news/videos/2026-12-14/trump-says-us-working-on-deal-to-refine-oil-in-china-video"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "迪士尼和 TikTok 將為 Disney+ 串流服務帶來短片創作者影片",
-      "summary": [
-        "Investing.com：迪士尼和 TikTok 將為 Disney+ 串流服務帶來短片創作者影片",
-        "TechCrunch：Disney+ 很快就會包含粉絲和創作者的 TikTok 影片"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "迪士尼和 TikTok 將為 Disney+ 串流服務帶來短片創作者影片",
-          "url": "https://www.investing.com/news/stock-market-news/disney-tiktok-to-bring-shortform-creator-videos-to-disney-streaming-service-5085713"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Disney+ 很快就會包含粉絲和創作者的 TikTok 影片",
-          "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/"
         }
       ]
     }
