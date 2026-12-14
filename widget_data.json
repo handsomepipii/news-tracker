@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 22:57",
+  "updated_at": "2026-12-14 23:26",
   "taiwan": [
     {
       "rank": 1,
@@ -350,48 +350,6 @@
     },
     {
       "rank": 6,
-      "title": "中國電動車股因押注更多補助而上漲",
-      "summary": [
-        "Bloomberg Markets：中國電動車股因押注更多補助而上漲",
-        "Investing.com：由於希望獲得更多政府支援，中國電動車股票上漲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "中國電動車股因押注更多補助而上漲",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/chinese-electric-vehicle-stocks-rise-on-bets-for-more-subsidies"
-        },
-        {
-          "source": "Investing.com",
-          "title": "由於希望獲得更多政府支援，中國電動車股票上漲",
-          "url": "https://www.investing.com/news/stock-market-news/chinese-ev-stocks-rise-on-hopes-of-more-govt-support-5084326"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "微軟全球宕機導致印度最大航空公司取消數百個航班",
-      "summary": [
-        "CNBC：微軟全球宕機導致印度最大航空公司取消數百個航班",
-        "BBC World：微軟宕機後印度最大航空公司取消200多架航班"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "微軟全球宕機導致印度最大航空公司取消數百個航班",
-          "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
-        },
-        {
-          "source": "BBC World",
-          "title": "微軟宕機後印度最大航空公司取消200多架航班",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "在中國被拘留的藥廠員工刑滿後返回日本 日本大使館",
       "summary": [
         "NHK新聞：在中國被拘留的藥廠員工刑滿後返回日本 日本大使館",
@@ -412,7 +370,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "甘肅省地震已造成39人死亡",
       "summary": [
         "NHK新聞：甘肅省地震已造成39人死亡",
@@ -433,7 +391,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "Nvidia：Evercore因neocloud融資風險上升而調整降價目標",
       "summary": [
         "Investing.com：Nvidia：Evercore因neocloud融資風險上升而調整降價目標",
@@ -450,6 +408,48 @@
           "source": "Yahoo Finance",
           "title": "Nvidia：Evercore因neocloud融資風險上升而調整降價目標",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDJHTnc1TjFMQ3NmMkZZaE01aFRSREdZOGVyMTRLZjV3QVVieW1PaXUtbWE1b1JqaTBxODg3MGhpd2N4ZlRoUHhoeUsteUp5TVg1TlNkQkprbUx1bklhTy1ZWWthdWNOdF9aVHQ5SndTLXlMNVZaMy1zRFhOQU9tUUo2MGYyVzJLZmxNOE5ubE1SdWpQQUhOTHZyTm1FNlU?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Anthropic股價因鎖倉緊張而下跌，新的OpenAI模型",
+      "summary": [
+        "Bloomberg Markets：Anthropic股價因鎖倉緊張而下跌，新的OpenAI模型",
+        "Yahoo Finance：隨著 OpenAI 縮小差距，Anthrotic 股票在鎖定釋放前下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "Anthropic股價因鎖倉緊張而下跌，新的OpenAI模型",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "隨著 OpenAI 縮小差距，Anthrotic 股票在鎖定釋放前下跌",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzU0MTB2bDJOS3RBb0ljb0FYYnRYMjRkRnpYUUdJX2NEVjl0d3VSUTNNN3A2SzF5S2Z0QzBRUmJPRERzdlVXOWlTZldJX0Vwd2VwOEF4eGRKT1BfS0xkUkpmZVVyU0hiTnp3TWlWazl6ckhKdmc3XzJzNlQybU9lZzZka3cxOGtEbGd6ZWp0cUFIQVdCMnNYTFJxRFl0dUZLTjY2OFhKZVBGdFc5TTFEd091WkpSTXJxV2tkOGV5LUtFX0QtZVJwdmpR?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "隨著研究限制的結束，Anthropic 獲得新一波購買評級",
+      "summary": [
+        "Bloomberg Tech：隨著研究限制的結束，Anthropic 獲得新一波購買評級",
+        "Yahoo Finance：隨著研究限制的結束，Anthropic 獲得新一波購買評級"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "隨著研究限制的結束，Anthropic 獲得新一波購買評級",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "隨著研究限制的結束，Anthropic 獲得新一波購買評級",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVRaQ0hhTzFHMXRXdzlMc00yUjY1QkM4ZUUxcG1aNjlNX0k1dm9NYzBkLW1ZNVVLZm5TMXdnQWlxc25uQ0hfV3l6LXBTV0hqX3NKdmlsblMzN3hTSFpGSEk2UUJjTGg1SUtxQnJtejUwdmNaeDI0ZFJfZ3JMQzd0bHJLZW90aDk2T2FrQ0I4d25MZkpPOTBXSDc1Zw?oc=5"
         }
       ]
     }
