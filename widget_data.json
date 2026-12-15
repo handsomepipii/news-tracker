@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 11:57",
+  "updated_at": "2026-12-15 12:26",
   "taiwan": [
     {
       "rank": 1,
@@ -313,27 +313,6 @@
     },
     {
       "rank": 4,
-      "title": "沙烏地阿拉伯與洛克希德公司簽署大規模 F-35 合約的最後一步",
-      "summary": [
-        "Bloomberg Markets：沙烏地阿拉伯與洛克希德公司簽署大規模 F-35 合約的最後一步",
-        "Investing.com：沙烏地阿拉伯邁出了價值 243 億美元的洛克希德 F-35 交易的最後一步"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "沙烏地阿拉伯與洛克希德公司簽署大規模 F-35 合約的最後一步",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-ink-final-step-toward-massive-f-35-contract-with-lockheed"
-        },
-        {
-          "source": "Investing.com",
-          "title": "沙烏地阿拉伯邁出了價值 243 億美元的洛克希德 F-35 交易的最後一步",
-          "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-takes-final-step-toward-243-billion-lockheed-f35-deal--bloomberg-5085676"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "馬薩諸塞州最高法院禁止卡爾希允許在預測市場上進行體育投注",
       "summary": [
         "Investing.com：馬薩諸塞州最高法院禁止卡爾希允許在預測市場上進行體育投注",
@@ -354,7 +333,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "特朗普：望就向中國輸送原油與中方達成交易",
       "summary": [
         "法廣RFI：特朗普：望就向中國輸送原油與中方達成交易",
@@ -375,7 +354,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "迪士尼和 TikTok 將為 Disney+ 串流服務帶來短片創作者影片",
       "summary": [
         "Investing.com：迪士尼和 TikTok 將為 Disney+ 串流服務帶來短片創作者影片",
@@ -396,7 +375,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "高市總理就甘肅省地震致函習近平主席、李強總理",
       "summary": [
         "NHK新聞：高市總理就甘肅省地震致函習近平主席、李強總理",
@@ -417,7 +396,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "蘋果推遲了 Siri Recap 和 Live Rewind 的發布",
       "summary": [
         "The Verge：蘋果推遲了 Siri Recap 和 Live Rewind 的發布",
@@ -438,7 +417,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "俄亥俄州宣佈該州自 1982 年以來首例麻疹死亡病例",
       "summary": [
         "The Guardian：俄亥俄州宣佈該州自 1982 年以來首例麻疹死亡病例",
@@ -455,6 +434,27 @@
           "source": "Washington Post",
           "title": "俄亥俄州報告四十多年來首次出現麻疹死亡病例",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTm9uWXJTeTlrWnhYUEt0T2g1Vmw3ZEF1eUVjY1JwRk9HSDYzNTJwVmUyam15OGtGWVJqV0U2cXZhZ2xReDRVcFJyUXA3ZUppQnlaeXlTS0V6QlBlU2FCTWIyMDNDWWxzZms0Z2QzMTB1YmlZbnJfUlR1OThpYkdQVnhZeW5objk4Tjg2V1dva1JOMkE1cGhZMGt0eU1MY2VxeURlSkppdl8?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "英國下令 Meta 允許 AI 接入 WhatsApp",
+      "summary": [
+        "Bloomberg Tech：英國下令 Meta 允許 AI 接入 WhatsApp",
+        "Investing.com：英國競爭監管機構命令 Meta 允許競爭對手的人工智慧代理商在 WhatsApp 上執行"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "英國下令 Meta 允許 AI 接入 WhatsApp",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk"
+        },
+        {
+          "source": "Investing.com",
+          "title": "英國競爭監管機構命令 Meta 允許競爭對手的人工智慧代理商在 WhatsApp 上執行",
+          "url": "https://www.investing.com/news/stock-market-news/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-5085768"
         }
       ]
     }
