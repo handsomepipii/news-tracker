@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 16:26",
+  "updated_at": "2026-12-15 16:56",
   "taiwan": [
     {
       "rank": 1,
@@ -40,33 +40,6 @@
     },
     {
       "rank": 2,
-      "title": "普丁G20否認俄羅斯侵略　烏克蘭抨擊謊話連篇",
-      "summary": [
-        "自由時報：普丁G20否認俄羅斯侵略　烏克蘭抨擊謊話連篇",
-        "經濟日報：普丁G20否認俄羅斯侵略　烏克蘭抨擊謊話連篇",
-        "ETtoday：普丁G20否認俄羅斯侵略　烏克蘭：謊話連篇"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "普丁G20否認俄羅斯侵略　烏克蘭抨擊謊話連篇",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672825"
-        },
-        {
-          "source": "經濟日報",
-          "title": "普丁G20否認俄羅斯侵略　烏克蘭抨擊謊話連篇",
-          "url": "https://money.udn.com/money/story/5599/9940251"
-        },
-        {
-          "source": "ETtoday",
-          "title": "普丁G20否認俄羅斯侵略　烏克蘭：謊話連篇",
-          "url": "https://www.ettoday.net/news/20261215/3288768.htm"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "AI 竊聽疑慮難消  Apple Watch 兩大新功能延後上線",
       "summary": [
         "科技新報：AI 竊聽疑慮難消  Apple Watch 兩大新功能延後上線",
@@ -93,7 +66,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "日中關係緊張之際　高市與習近平在G20峰會握手",
       "summary": [
         "經濟日報：日中關係緊張之際　高市與習近平在G20峰會握手",
@@ -114,7 +87,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "不捨高雄鳳鼻頭將走入歷史 鳳鳴國小退休主任臺語創作家鄉情",
       "summary": [
         "自由時報：不捨高雄鳳鼻頭將走入歷史 鳳鳴國小退休主任臺語創作家鄉情",
@@ -135,28 +108,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "高市早苗G20峰會致詞　不容許以武力單方面改變現狀",
-      "summary": [
-        "自由時報：高市早苗G20峰會致詞　不容許以武力單方面改變現狀",
-        "經濟日報：高市早苗G20峰會致詞　不容許以武力單方面改變現狀"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "高市早苗G20峰會致詞　不容許以武力單方面改變現狀",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672824"
-        },
-        {
-          "source": "經濟日報",
-          "title": "高市早苗G20峰會致詞　不容許以武力單方面改變現狀",
-          "url": "https://money.udn.com/money/story/5599/9940249"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "title": "川普G20演說力讚關稅政策　習近平稱處理貿易失衡應擴大合作",
       "summary": [
         "自由時報：川普G20演說力讚關稅政策　習近平稱處理貿易失衡應擴大合作",
@@ -177,7 +129,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "黃仁勳不會出席！據悉獲邀參加川普G20晚宴 但人將在這裡",
       "summary": [
         "經濟日報：黃仁勳不會出席！據悉獲邀參加川普G20晚宴 但人將在這裡",
@@ -198,7 +150,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "G20首日交鋒！川普點名魏哲家盛讚臺積電 反遭習近平當面嗆關稅",
       "summary": [
         "經濟日報：G20首日交鋒！川普點名魏哲家盛讚臺積電 反遭習近平當面嗆關稅",
@@ -219,7 +171,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "臺積電又被點名！川普G20峰會力挺關稅 大讚魏哲家是「了不起人物」",
       "summary": [
         "自由時報：臺積電又被點名！川普G20峰會力挺關稅 大讚魏哲家是「了不起人物」",
@@ -236,6 +188,48 @@
           "source": "ETtoday",
           "title": "川普G20再提臺積電！　大讚魏哲家「了不起人物」",
           "url": "https://www.ettoday.net/news/20261215/3288822.htm"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "挑戰Muse！新助理Gemini代理登場，Google生態系大力支援",
+      "summary": [
+        "科技新報：挑戰Muse！新助理Gemini代理登場，Google生態系大力支援",
+        "經濟日報：Google推出新版Gemini代理工具　強大生態系多點支援"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "挑戰Muse！新助理Gemini代理登場，Google生態系大力支援",
+          "url": "https://technews.tw/2026/12/15/google-introduces-the-new-gemini-agent/"
+        },
+        {
+          "source": "經濟日報",
+          "title": "Google推出新版Gemini代理工具　強大生態系多點支援",
+          "url": "https://money.udn.com/money/story/5599/9940490"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "ChatGPT 升級了！ OpenAI 推 Skydive 語音介面動口 可以操控電腦",
+      "summary": [
+        "經濟日報：ChatGPT 升級了！ OpenAI 推 Skydive 語音介面動口 可以操控電腦",
+        "數位時代：ChatGPT可以直接操作你的電腦了！ OpenAI推Skydive，動嘴可以讓AI幫你做簡報、修改圖"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "ChatGPT 升級了！ OpenAI 推 Skydive 語音介面動口 可以操控電腦",
+          "url": "https://money.udn.com/money/story/5599/9940384"
+        },
+        {
+          "source": "數位時代",
+          "title": "ChatGPT可以直接操作你的電腦了！ OpenAI推Skydive，動嘴可以讓AI幫你做簡報、修改圖",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZS3VTZUxDb05FWGVacmNmMFJ4aExpQmdrV0tWMENvNDlxQjYwc0hXRWl0djZYTXhackk3OEd2VzZQTnhaY2NweEhLX3JCb1czMnRYTlRVanpCNWN4RHExUk9wVTk0YzJKLUdTNXNaeE1qOWdmTDNCeGd2WU1temc?oc=5"
         }
       ]
     }
@@ -270,33 +264,6 @@
     },
     {
       "rank": 2,
-      "title": "法官駁回針對詹姆斯·科米的刑事洩密案",
-      "summary": [
-        "CNBC：法官駁回針對詹姆斯·科米的刑事洩密案",
-        "Financial Times：法官駁回針對詹姆斯·科米的第二起案件",
-        "BBC World：法官駁回針對前聯邦調查局局長詹姆斯·科米的機密洩密案"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "法官駁回針對詹姆斯·科米的刑事洩密案",
-          "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
-        },
-        {
-          "source": "Financial Times",
-          "title": "法官駁回針對詹姆斯·科米的第二起案件",
-          "url": "https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1"
-        },
-        {
-          "source": "BBC World",
-          "title": "法官駁回針對前聯邦調查局局長詹姆斯·科米的機密洩密案",
-          "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "美國在邁阿密G20峰會上與越南和印度簽署貿易協議",
       "summary": [
         "Nikkei Asia：美國在邁阿密G20峰會上與越南和印度簽署貿易協議",
@@ -313,6 +280,27 @@
           "source": "BBC World",
           "title": "美國在G20峰會上與越南和印度簽署貿易協議",
           "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "訊息人士稱，英偉達暫停向中國出口符合美國出口規定的人工智慧晶片",
+      "summary": [
+        "Investing.com：訊息人士稱，英偉達暫停向中國出口符合美國出口規定的人工智慧晶片",
+        "法廣RFI：英偉達暫停向中國客戶供應多款符合美國出口管制規定的AI晶片"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "訊息人士稱，英偉達暫停向中國出口符合美國出口規定的人工智慧晶片",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "英偉達暫停向中國客戶供應多款符合美國出口管制規定的AI晶片",
+          "url": "https://www.rfi.fr/tw/%E7%A7%91%E6%8A%80%E8%88%87%E6%96%87%E5%8C%96/20261215-%E8%8B%B1%E5%81%89%E9%81%94%E6%9A%AB%E5%81%9C%E5%90%91%E4%B8%AD%E5%9C%8B%E5%AE%A2%E6%88%B6%E4%BE%9B%E6%87%89%E5%A4%9A%E6%AC%BE%E7%AC%A6%E5%90%88%E7%BE%8E%E5%9C%8B%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E8%A6%8F%E5%AE%9A%E7%9A%84ai%E8%8A%AF%E7%89%87"
         }
       ]
     },
@@ -402,27 +390,6 @@
     },
     {
       "rank": 8,
-      "title": "人工智慧擔憂和聯準會升息令市場承壓，股市下跌",
-      "summary": [
-        "Bloomberg Tech：人工智慧擔憂和聯準會升息令市場承壓，股市下跌",
-        "Investing.com：歐洲股市因甲骨文財報帶來的新的人工智慧阻力而下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "人工智慧擔憂和聯準會升息令市場承壓，股市下跌",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video"
-        },
-        {
-          "source": "Investing.com",
-          "title": "歐洲股市因甲骨文財報帶來的新的人工智慧阻力而下跌",
-          "url": "https://www.investing.com/news/stock-market-news/european-shares-fall-on-fresh-ai-headwinds-from-oracle-earnings-5086587"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "普京影片參加G20峰會，歐洲領導人團結一致，將矛頭直指普京",
       "summary": [
         "法廣RFI：普京影片參加G20峰會，歐洲領導人團結一致，將矛頭直指普京",
@@ -443,7 +410,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "11月中國經濟持續疲軟，關鍵經濟指標令人失望",
       "summary": [
         "CNBC：11月中國經濟持續疲軟，關鍵經濟指標令人失望",
@@ -460,6 +427,27 @@
           "source": "Financial Times",
           "title": "中國11月經濟活動放緩",
           "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "道富銀行探索瑞銀業務交易",
+      "summary": [
+        "Financial Times：道富銀行探索瑞銀業務交易",
+        "Investing.com：根據英國《金融時報》報道，道富銀行正在探索瑞銀業務的交易"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "道富銀行探索瑞銀業務交易",
+          "url": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Investing.com",
+          "title": "根據英國《金融時報》報道，道富銀行正在探索瑞銀業務的交易",
+          "url": "https://www.investing.com/news/stock-market-news/state-street-explores-deals-for-ubs-businesses-ft-reports-5086445"
         }
       ]
     }
