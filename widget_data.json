@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 19:27",
+  "updated_at": "2026-12-15 19:56",
   "taiwan": [
     {
       "rank": 1,
@@ -135,27 +135,6 @@
     },
     {
       "rank": 6,
-      "title": "G20首日交鋒！川普點名魏哲家盛讚臺積電 反遭習近平當面嗆關稅",
-      "summary": [
-        "經濟日報：G20首日交鋒！川普點名魏哲家盛讚臺積電 反遭習近平當面嗆關稅",
-        "科技新報：川普 G20 演說捍衛關稅政策，點名臺積電盛讚魏哲家"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "G20首日交鋒！川普點名魏哲家盛讚臺積電 反遭習近平當面嗆關稅",
-          "url": "https://money.udn.com/money/story/5599/9940350"
-        },
-        {
-          "source": "科技新報",
-          "title": "川普 G20 演說捍衛關稅政策，點名臺積電盛讚魏哲家",
-          "url": "https://finance.technews.tw/2026/12/15/trump-g20-tariff-tsmc-cc-wei/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "臺積電又被點名！川普G20峰會力挺關稅 大讚魏哲家是「了不起人物」",
       "summary": [
         "自由時報：臺積電又被點名！川普G20峰會力挺關稅 大讚魏哲家是「了不起人物」",
@@ -176,7 +155,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "挑戰Muse！新助理Gemini代理登場，Google生態系大力支援",
       "summary": [
         "科技新報：挑戰Muse！新助理Gemini代理登場，Google生態系大力支援",
@@ -197,7 +176,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "ChatGPT 升級了！ OpenAI 推 Skydive 語音介面動口 可以操控電腦",
       "summary": [
         "經濟日報：ChatGPT 升級了！ OpenAI 推 Skydive 語音介面動口 可以操控電腦",
@@ -218,7 +197,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "印度煤礦爆炸2死逾50人困一氧化碳+甲烷救援難度高｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
       "summary": [
         "TVBS新聞：印度煤礦爆炸2死逾50人困一氧化碳+甲烷救援難度高｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
@@ -235,6 +214,27 @@
           "source": "自由時報",
           "title": "印度煤礦爆炸！50人受困地底生死未卜 搜救逾36小時仍失聯",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5673424"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "甲骨文財報報喜、未履約訂單卻減  美新規成變數",
+      "summary": [
+        "科技新報：甲骨文財報報喜、未履約訂單卻減  美新規成變數",
+        "MoneyDJ理財網：甲骨文財報報喜、未履約訂單卻減美新規成變數- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "甲骨文財報報喜、未履約訂單卻減  美新規成變數",
+          "url": "https://finance.technews.tw/2026/12/15/oracle-fr-27q2/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "甲骨文財報報喜、未履約訂單卻減美新規成變數- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdmVNc0NYUXhGbS1uMERKc2V5cUxJUVZjQ0FNTjRMN3R5ODFBcllkaEw3bEdDbzJmdG54MERqS1cwV2JyeHBRY0tPdC1sVjRkcW05UEZ1Z1hqVVNxZEt3cGxpcWZFU01YSDJTX2JxOEp4YlRqajFkWGpQMjY0S1JiZkJMN0h3dUtldGZDaktoZl9ZQQ?oc=5"
         }
       ]
     }
@@ -332,27 +332,6 @@
     },
     {
       "rank": 5,
-      "title": "川普媒體股東批准與現金短缺的核融合公司合併",
-      "summary": [
-        "CNBC：川普媒體股東批准與現金短缺的核融合公司合併",
-        "Yahoo Finance：川普媒體股東批准與核融合公司合併"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "川普媒體股東批准與現金短缺的核融合公司合併",
-          "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "川普媒體股東批准與核融合公司合併",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOckl3SU5WbWE0T29nR2RTeUs2aUFyeXFobUpzVi1RWERHeDZYR3kyUjJJejIzZTVhb1Jxend0QWxsV2JMd041di1SX1E1YnlZTmlDVWprODhZaFNTQzZwTGpwaGZNUlBlTkVzUTd5Zy1LbllhTUI1RjdHZnFWaV85Y2ljYWREeldoUEFGMDRFOG9lYTJaX2lqUk02VzdmMDk4b3NnLUpR?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "億萬富翁華倫巴菲特為長期員工留下了數百萬美元",
       "summary": [
         "BBC World：億萬富翁華倫巴菲特為長期員工留下了數百萬美元",
@@ -373,7 +352,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？",
       "summary": [
         "BBC中文：特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？",
@@ -394,7 +373,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "道富銀行探索瑞銀業務交易",
       "summary": [
         "Financial Times：道富銀行探索瑞銀業務交易",
@@ -415,7 +394,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "英偉達告訴亞馬遜，它可以將晶片付款推遲最多一年",
       "summary": [
         "Financial Times：英偉達告訴亞馬遜，它可以將晶片付款推遲最多一年",
@@ -436,7 +415,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "普丁在 G20 峰會上因烏克蘭問題遭到歐洲譴責",
       "summary": [
         "Bloomberg Markets：普丁在 G20 峰會上因烏克蘭問題遭到歐洲譴責",
@@ -453,6 +432,27 @@
           "source": "The Guardian",
           "title": "歐洲領導人在 G20 峰會上就烏克蘭問題與弗拉基米爾·普丁對峙",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbXdKcEZuN3BsSXl6aXVuQnRwMUs5dmFxaDdlaXFNMEFFcXJ3VWtUNEx1ZHI2dHpDVGN1dmxtNnMyYnFzT3hzV3pMX0lvdEdORHA4b0NOQmlnaG15M1Y0V3dGdnl5d05KT2tRUk80ZTdQY0F1dXhLQlc0a3hZVEtocDR6cW1ONENmWXdqNlUybjBYcGhMT1BndVZOTGRuMDBlU2ZHakJrT3BBR3J0cFhUSTZaSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "阿斯特捷利康將以高達 112 億美元收購美國生技公司 Rhythm",
+      "summary": [
+        "Bloomberg Markets：阿斯特捷利康將以高達 112 億美元收購美國生技公司 Rhythm",
+        "Investing.com：阿斯特捷利康同意以 112 億美元收購肥胖藥物製造商 Rhythm"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "阿斯特捷利康將以高達 112 億美元收購美國生技公司 Rhythm",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion"
+        },
+        {
+          "source": "Investing.com",
+          "title": "阿斯特捷利康同意以 112 億美元收購肥胖藥物製造商 Rhythm",
+          "url": "https://www.investing.com/news/stock-market-news/astrazeneca-agrees-to-acquire-obesity-drugmaker-rhythm-for-112-billion-5086581"
         }
       ]
     }
