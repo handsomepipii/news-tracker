@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-15 08:29",
+  "updated_at": "2026-12-15 08:57",
   "taiwan": [
     {
       "rank": 1,
-      "title": "中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
-      "summary": [
-        "自由時報：中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
-        "經濟日報：中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
-        "ETtoday：謀殺華裔梁傑財！　紐約17歲青少年不認罪"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672823"
-        },
-        {
-          "source": "經濟日報",
-          "title": "中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
-          "url": "https://money.udn.com/money/story/5599/9940238"
-        },
-        {
-          "source": "ETtoday",
-          "title": "謀殺華裔梁傑財！　紐約17歲青少年不認罪",
-          "url": "https://www.ettoday.net/news/20261215/3288770.htm"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "普丁G20否認俄羅斯侵略　烏克蘭抨擊謊話連篇",
       "summary": [
         "自由時報：普丁G20否認俄羅斯侵略　烏克蘭抨擊謊話連篇",
@@ -52,6 +25,33 @@
           "source": "ETtoday",
           "title": "普丁G20否認俄羅斯侵略　烏克蘭：謊話連篇",
           "url": "https://www.ettoday.net/news/20261215/3288768.htm"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
+      "summary": [
+        "自由時報：中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
+        "經濟日報：中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
+        "ETtoday：謀殺華裔梁傑財！　紐約17歲青少年不認罪"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672823"
+        },
+        {
+          "source": "經濟日報",
+          "title": "中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
+          "url": "https://money.udn.com/money/story/5599/9940238"
+        },
+        {
+          "source": "ETtoday",
+          "title": "謀殺華裔梁傑財！　紐約17歲青少年不認罪",
+          "url": "https://www.ettoday.net/news/20261215/3288770.htm"
         }
       ]
     },
@@ -99,27 +99,6 @@
     },
     {
       "rank": 5,
-      "title": "國防大學進修少校逾假失聯  家人報警尋獲倒臥座車亡",
-      "summary": [
-        "自由時報：國防大學進修少校逾假失聯  家人報警尋獲倒臥座車亡",
-        "ETtoday：國防大學進修少校陳屍車內！逾假未返校　住處附近被找到"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "國防大學進修少校逾假失聯  家人報警尋獲倒臥座車亡",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5672705"
-        },
-        {
-          "source": "ETtoday",
-          "title": "國防大學進修少校陳屍車內！逾假未返校　住處附近被找到",
-          "url": "https://www.ettoday.net/news/20261214/3288728.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "荷姆茲海峽東部4油輪起火 伊朗稱水雷所致",
       "summary": [
         "自由時報：荷姆茲海峽東部4油輪起火 伊朗稱水雷所致",
@@ -140,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "知本溫泉區傳意外！倒樹劈頭砸下險削耳  工人重傷送醫搶救",
       "summary": [
         "自由時報：知本溫泉區傳意外！倒樹劈頭砸下險削耳  工人重傷送醫搶救",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "菲律賓副總統彈劾案表決在即　防長重申軍隊不應幹預政治",
       "summary": [
         "經濟日報：菲律賓副總統彈劾案表決在即　防長重申軍隊不應幹預政治",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "梁傑財遇害事件美歌手發文涉種族歧視 紐約演唱會遭取消",
       "summary": [
         "自由時報：梁傑財遇害事件美歌手發文涉種族歧視 紐約演唱會遭取消",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "20261214 公視晚間新聞完整版（無網路版權內容除外）｜中國甘肅規模5.8強震已知61死、逾百人傷｜ 公視新聞PNN",
       "summary": [
         "公視新聞：20261214 公視晚間新聞完整版（無網路版權內容除外）｜中國甘肅規模5.8強震已知61死、逾百人傷｜ 公視新聞PNN",
@@ -220,6 +199,27 @@
           "source": "風傳媒",
           "title": "中國甘肅規模5.8強震奪61命！甘肅、寧夏均傳罹難，氣象臺估震央今起降雪恐結冰| 中央社 | 新聞",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NOENGN3ktMGFsSmtSVEh4RF9RZ0VWc3NleXhzX0l6dnBzRlQ3am5pbnFoNFJNZ3Rvdk5kMmdiS1JDZFJrTEprWWpWRXdEQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "俄媒：俄外長赴美G20峰會為避「不友善國家」　飛了21小時多",
+      "summary": [
+        "經濟日報：俄媒：俄外長赴美G20峰會為避「不友善國家」　飛了21小時多",
+        "自由時報：避「不友善國家」多花9小時 俄外長赴美G20飛21個小時"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "俄媒：俄外長赴美G20峰會為避「不友善國家」　飛了21小時多",
+          "url": "https://money.udn.com/money/story/5599/9939937"
+        },
+        {
+          "source": "自由時報",
+          "title": "避「不友善國家」多花9小時 俄外長赴美G20飛21個小時",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672768"
         }
       ]
     }
@@ -302,27 +302,6 @@
     },
     {
       "rank": 4,
-      "title": "「殭屍行星」似乎存在生命，但這可能是一種幻覺",
-      "summary": [
-        "Wired：「殭屍行星」似乎存在生命，但這可能是一種幻覺",
-        "Ars Technica：「殭屍行星」似乎孕育生命，但這可能是一種幻覺"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Wired",
-          "title": "「殭屍行星」似乎存在生命，但這可能是一種幻覺",
-          "url": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/"
-        },
-        {
-          "source": "Ars Technica",
-          "title": "「殭屍行星」似乎孕育生命，但這可能是一種幻覺",
-          "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "德州向馬斯克的公司提供了 19 億美元。民主黨人有疑問",
       "summary": [
         "Investing.com：德州向馬斯克的公司提供了 19 億美元。民主黨人有疑問",
@@ -343,7 +322,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "ClickHouse融資5億美元，聚焦2028年IPO",
       "summary": [
         "Bloomberg Tech：ClickHouse融資5億美元，聚焦2028年IPO",
@@ -364,7 +343,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Stellantis計劃閒置九家北美工廠以削減庫存和成本",
       "summary": [
         "CNBC：Stellantis計劃閒置九家北美工廠以削減庫存和成本",
@@ -385,7 +364,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "沙烏地阿拉伯與洛克希德公司簽署大規模 F-35 合約的最後一步",
       "summary": [
         "Bloomberg Markets：沙烏地阿拉伯與洛克希德公司簽署大規模 F-35 合約的最後一步",
@@ -406,7 +385,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "馬薩諸塞州最高法院禁止卡爾希允許在預測市場上進行體育投注",
       "summary": [
         "Investing.com：馬薩諸塞州最高法院禁止卡爾希允許在預測市場上進行體育投注",
@@ -427,7 +406,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "特朗普：望就向中國輸送原油與中方達成交易",
       "summary": [
         "法廣RFI：特朗普：望就向中國輸送原油與中方達成交易",
@@ -444,6 +423,27 @@
           "source": "Bloomberg Markets",
           "title": "川普稱美國正在製定向中國輸送石油進行煉油的協議",
           "url": "https://www.bloomberg.com/news/videos/2026-12-14/trump-says-us-working-on-deal-to-refine-oil-in-china-video"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "迪士尼和 TikTok 將為 Disney+ 串流服務帶來短片創作者影片",
+      "summary": [
+        "Investing.com：迪士尼和 TikTok 將為 Disney+ 串流服務帶來短片創作者影片",
+        "TechCrunch：Disney+ 很快就會包含粉絲和創作者的 TikTok 影片"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "迪士尼和 TikTok 將為 Disney+ 串流服務帶來短片創作者影片",
+          "url": "https://www.investing.com/news/stock-market-news/disney-tiktok-to-bring-shortform-creator-videos-to-disney-streaming-service-5085713"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Disney+ 很快就會包含粉絲和創作者的 TikTok 影片",
+          "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/"
         }
       ]
     }
