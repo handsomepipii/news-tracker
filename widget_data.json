@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 23:56",
+  "updated_at": "2026-12-16 00:27",
   "taiwan": [
     {
       "rank": 1,
@@ -111,27 +111,6 @@
     },
     {
       "rank": 5,
-      "title": "高市早苗G20再與習近平握手 並當面慰問甘肅地震",
-      "summary": [
-        "經濟日報：高市早苗G20再與習近平握手 並當面慰問甘肅地震",
-        "ETtoday：高市早苗G20主動找習近平握手！釋出對話善意　正式會談仍未定案"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "高市早苗G20再與習近平握手 並當面慰問甘肅地震",
-          "url": "https://money.udn.com/money/story/5599/9941004"
-        },
-        {
-          "source": "ETtoday",
-          "title": "高市早苗G20主動找習近平握手！釋出對話善意　正式會談仍未定案",
-          "url": "https://www.ettoday.net/news/20261215/3288865.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "男大生持美工刀抵近老師被起訴 臺中教育大學：尊重司法判決",
       "summary": [
         "自由時報：男大生持美工刀抵近老師被起訴 臺中教育大學：尊重司法判決",
@@ -152,7 +131,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "雙城論壇晚宴選單曝光「滿滿臺灣味」 蔣宋美齡生前最愛也入列",
       "summary": [
         "自由時報：雙城論壇晚宴選單曝光「滿滿臺灣味」 蔣宋美齡生前最愛也入列",
@@ -173,7 +152,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "欣興7/9~12/15取得機器裝置一批，計約21.5億元",
       "summary": [
         "公開資訊觀測站重訊：欣興7/9~12/15取得機器裝置一批，計約21.5億元",
@@ -194,44 +173,65 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "北美授權夥伴欠款  Puma 示警虧損擴大、股價崩",
+      "rank": 8,
+      "title": "DeepSeek 升級 V4.1，採用輝達／華為晶片聯合訓練",
       "summary": [
-        "科技新報：北美授權夥伴欠款  Puma 示警虧損擴大、股價崩",
-        "MoneyDJ理財網：北美授權夥伴欠款Puma示警虧損擴大、股價崩- 新聞"
+        "科技新報：DeepSeek 升級 V4.1，採用輝達／華為晶片聯合訓練",
+        "MoneyDJ理財網：DeepSeek升級V4.1，採用輝達/華為晶片聯合訓練- 新聞"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "科技新報",
-          "title": "北美授權夥伴欠款  Puma 示警虧損擴大、股價崩",
-          "url": "https://finance.technews.tw/2026/12/15/puma-losses-widen-as-licensing-partner-defaults-on-payments/"
+          "title": "DeepSeek 升級 V4.1，採用輝達／華為晶片聯合訓練",
+          "url": "https://technews.tw/2026/12/15/deepseek-adopts-nvidia-gpus-and-ascend-950dt/"
         },
         {
           "source": "MoneyDJ理財網",
-          "title": "北美授權夥伴欠款Puma示警虧損擴大、股價崩- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDAwVzJGZXpzQzdFSVplcHRkNWp0TlUxdGVQTFlFUjltU0NJMXhZaTJZTldDQlloc1haZFJmWFNMVkVHRDJSaFlrSkRfalhTUmxTY3c1Nzhtd3dJelJjSWQ1QmxXb0cxZ1c2RzhHVDNMYkY4QkpKTE93UDhrcVBKMnVnYkFyaXdJVmFxVDMyYS1uZw?oc=5"
+          "title": "DeepSeek升級V4.1，採用輝達/華為晶片聯合訓練- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUxISUZIWHZEdS0tVUpDZnc2bS15Z3VjU0NKRkwtSk9SUllKemN5N210NTg2TEFfZTRSbzlPRkhUYjBGSXNzYkZWeEstd3MweVBycUk2YnZNUEtjVkZlTmFBcE5FbVItLXk2b3lCTVdKeGRYYmpvczBLd003UFFRNlptZTBqY2RGVWxiaDFraEtRQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Anthropic開放使用者以Claude自製手機主畫面小工具",
+      "summary": [
+        "iThome：Anthropic開放使用者以Claude自製手機主畫面小工具",
+        "科技新報：Claude打造專屬小工具，支援iPhone、iPad及Android手機主畫面"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "Anthropic開放使用者以Claude自製手機主畫面小工具",
+          "url": "https://www.ithome.com.tw/news/181321"
+        },
+        {
+          "source": "科技新報",
+          "title": "Claude打造專屬小工具，支援iPhone、iPad及Android手機主畫面",
+          "url": "https://technews.tw/2026/12/15/make-your-own-home-screen-widgets-with-claude/"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "蘋果因隱私疑慮　無限期延後推出部分AI智慧手錶功能",
+      "title": "輝達晶片流向中國惹議　盧特尼克參院聽證會將面臨5大拷問",
       "summary": [
-        "經濟日報：蘋果因隱私疑慮　無限期延後推出部分AI智慧手錶功能",
-        "INSIDE硬塞：Apple Watch 兩大 AI 功能延後推出！當手錶開始聆聽周遭，誰來保障旁人的隱私？"
+        "經濟日報：輝達晶片流向中國惹議　盧特尼克參院聽證會將面臨5大拷問",
+        "科技新報：輝達晶片流向中國惹議，盧特尼克參院聽證會將面臨五大拷問"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "經濟日報",
-          "title": "蘋果因隱私疑慮　無限期延後推出部分AI智慧手錶功能",
-          "url": "https://money.udn.com/money/story/123398/9941009"
+          "title": "輝達晶片流向中國惹議　盧特尼克參院聽證會將面臨5大拷問",
+          "url": "https://money.udn.com/money/story/5599/9941079"
         },
         {
-          "source": "INSIDE硬塞",
-          "title": "Apple Watch 兩大 AI 功能延後推出！當手錶開始聆聽周遭，誰來保障旁人的隱私？",
-          "url": "https://www.inside.com.tw/article/43183-apple-watch-siri-recap-live-rewind-delay-privacy"
+          "source": "科技新報",
+          "title": "輝達晶片流向中國惹議，盧特尼克參院聽證會將面臨五大拷問",
+          "url": "https://finance.technews.tw/2026/12/15/nvidia-china-chips-controversy-lutnick-senate-hearing-five-questions/"
         }
       ]
     }
@@ -335,27 +335,6 @@
     },
     {
       "rank": 4,
-      "title": "美國在G20峰會上與越南和印度簽署貿易協議",
-      "summary": [
-        "BBC World：美國在G20峰會上與越南和印度簽署貿易協議",
-        "Nikkei Asia：美國在邁阿密G20峰會上與越南和印度簽署貿易協議"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "美國在G20峰會上與越南和印度簽署貿易協議",
-          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "美國在邁阿密G20峰會上與越南和印度簽署貿易協議",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd2ROT3czTTgydTZpZ0dKUHlGTGNscU5UN0ZNaV9yNXhKUU85SVJtaDcya1lGVUdoeWVLT0FtWHkzU05xVEdMR3lDQXJvWUVkbS1aY2MwYXg1RE1laUhhUG5hYjBZdTVudGk2M1BSZnktM3g2X0FQUm0xVkVVdlJaRVEzV25xU3c4OTEwRzF6aGVSY0l6ck5YZFdreEVGVTF6TTNOdFhPY0JmWXc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "塞爾維亞爆炸加劇歐洲彈藥短缺",
       "summary": [
         "Financial Times：塞爾維亞爆炸加劇歐洲彈藥短缺",
@@ -376,7 +355,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "道富銀行探索瑞銀業務交易",
       "summary": [
         "Financial Times：道富銀行探索瑞銀業務交易",
@@ -397,7 +376,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "英偉達告訴亞馬遜，它可以將晶片付款推遲最多一年",
       "summary": [
         "Financial Times：英偉達告訴亞馬遜，它可以將晶片付款推遲最多一年",
@@ -418,7 +397,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "G20 峰會上挑釁的普京",
       "summary": [
         "Financial Times：G20 峰會上挑釁的普京",
@@ -439,7 +418,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "普丁在 G20 峰會上因烏克蘭問題遭到歐洲譴責",
       "summary": [
         "Bloomberg Markets：普丁在 G20 峰會上因烏克蘭問題遭到歐洲譴責",
@@ -460,7 +439,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "阿斯特捷利康將以高達 112 億美元收購美國生技公司 Rhythm",
       "summary": [
         "Bloomberg Markets：阿斯特捷利康將以高達 112 億美元收購美國生技公司 Rhythm",
@@ -477,6 +456,27 @@
           "source": "Investing.com",
           "title": "阿斯特捷利康同意以 112 億美元收購肥胖藥物製造商 Rhythm",
           "url": "https://www.investing.com/news/stock-market-news/astrazeneca-agrees-to-acquire-obesity-drugmaker-rhythm-for-112-billion-5086581"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "XBOX 內部人士已經可以測試基於 Rust 的 XBOX PC 應用程式，啟動時間從 4.6 秒縮短至 1.7 秒，記憶體使用量下降 70%",
+      "summary": [
+        "Wccftech：XBOX 內部人士已經可以測試基於 Rust 的 XBOX PC 應用程式，啟動時間從 4.6 秒縮短至 1.7 秒，記憶體使用量下降 70%",
+        "Tom's Hardware：微軟用 Rust 重寫了 Xbox PC 應用程式，將啟動時間縮短至 1.7 秒，RAM 使用量減少高達 70%"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Wccftech",
+          "title": "XBOX 內部人士已經可以測試基於 Rust 的 XBOX PC 應用程式，啟動時間從 4.6 秒縮短至 1.7 秒，記憶體使用量下降 70%",
+          "url": "https://wccftech.com/xbox-pc-app-rust-xbox-insiders-faster-startup-70-less-memory/"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "微軟用 Rust 重寫了 Xbox PC 應用程式，將啟動時間縮短至 1.7 秒，RAM 使用量減少高達 70%",
+          "url": "https://www.tomshardware.com/software/windows/microsoft-rewrites-xbox-pc-app-in-rust-cutting-start-up-time-to-1-7-seconds-and-ram-usage-by-up-to-70-percent-experimental-preview-build-now-live-for-xbox-insiders-to-begin-testing"
         }
       ]
     }
