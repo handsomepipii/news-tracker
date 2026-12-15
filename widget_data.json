@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 17:56",
+  "updated_at": "2026-12-15 18:27",
   "taiwan": [
     {
       "rank": 1,
@@ -46,7 +46,7 @@
         "經濟日報：蘋果因隱私疑慮　無限期延後推出部分AI智慧手錶功能",
         "MoneyDJ理財網：AI竊聽疑慮難消Apple Watch兩大新功能延後上線- 新聞"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "科技新報",
@@ -62,6 +62,11 @@
           "source": "MoneyDJ理財網",
           "title": "AI竊聽疑慮難消Apple Watch兩大新功能延後上線- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa21MbnpiTjdkeXBwUURvLTZBY3lqaGx0bEhHdGJGNHFrTTdCLVI3NG5QaFZ0OXQtcktfRTRQUC1DMnhScjdwSnlEVmFMRzNJOHRSSjdPcmhubzVsLVRwVmU2Y2xtbURWbUNqQmduTFN4NzhiLVlrTW1MdjdWN2tfdTJ5VV9wQkJuZkQ2M0hTdTduUQ?oc=5"
+        },
+        {
+          "source": "INSIDE硬塞",
+          "title": "Apple Watch 兩大 AI 功能延後推出！當手錶開始聆聽周遭，誰來保障旁人的隱私？",
+          "url": "https://www.inside.com.tw/article/43183-apple-watch-siri-recap-live-rewind-delay-privacy"
         }
       ]
     },
@@ -130,6 +135,27 @@
     },
     {
       "rank": 6,
+      "title": "仲琦出售仲琦科技(越南)100%股權予光寶科，獲利估約2760萬美元",
+      "summary": [
+        "公開資訊觀測站重訊：仲琦出售仲琦科技(越南)100%股權予光寶科，獲利估約2760萬美元",
+        "工商時報：仲琦14億元出售越南子公司予光寶科聚焦品牌事業- 產業"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "仲琦出售仲琦科技(越南)100%股權予光寶科，獲利估約2760萬美元",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbkdraGd2dGVQeW1hSWdlNzF5eElVeEY0T29UbUV0Y2tzRnlka0lmOUdGNGExZzlzb0VENWpXc1lWYldBcEpZRVFtV3M3NjFLWldxVDhFQ050OXN4eEFyXy0zcDQ3cGJWemQwQ285Vkh6RmxkSHpMbXNkZFhoZEc2VnRNZEl5amdsck5aU0I3MUZpQQ?oc=5"
+        },
+        {
+          "source": "工商時報",
+          "title": "仲琦14億元出售越南子公司予光寶科聚焦品牌事業- 產業",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FS0dqYlhjVFpweWRTYmVCb1J5Z2VnYmhka0poTm42MUxlbHZYRThDUXo0TDFIUll0dFllZlZXalk4emVPdjMySjhSc0JRdENXanh0d1pGVG1BNFp6WGc0?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "黃仁勳不會出席！據悉獲邀參加川普G20晚宴 但人將在這裡",
       "summary": [
         "經濟日報：黃仁勳不會出席！據悉獲邀參加川普G20晚宴 但人將在這裡",
@@ -150,7 +176,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "G20首日交鋒！川普點名魏哲家盛讚臺積電 反遭習近平當面嗆關稅",
       "summary": [
         "經濟日報：G20首日交鋒！川普點名魏哲家盛讚臺積電 反遭習近平當面嗆關稅",
@@ -171,7 +197,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "臺積電又被點名！川普G20峰會力挺關稅 大讚魏哲家是「了不起人物」",
       "summary": [
         "自由時報：臺積電又被點名！川普G20峰會力挺關稅 大讚魏哲家是「了不起人物」",
@@ -192,7 +218,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "挑戰Muse！新助理Gemini代理登場，Google生態系大力支援",
       "summary": [
         "科技新報：挑戰Muse！新助理Gemini代理登場，Google生態系大力支援",
@@ -209,27 +235,6 @@
           "source": "經濟日報",
           "title": "Google推出新版Gemini代理工具　強大生態系多點支援",
           "url": "https://money.udn.com/money/story/5599/9940490"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "ChatGPT 升級了！ OpenAI 推 Skydive 語音介面動口 可以操控電腦",
-      "summary": [
-        "經濟日報：ChatGPT 升級了！ OpenAI 推 Skydive 語音介面動口 可以操控電腦",
-        "數位時代：ChatGPT可以直接操作你的電腦了！ OpenAI推Skydive，動嘴可以讓AI幫你做簡報、修改圖"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "ChatGPT 升級了！ OpenAI 推 Skydive 語音介面動口 可以操控電腦",
-          "url": "https://money.udn.com/money/story/5599/9940384"
-        },
-        {
-          "source": "數位時代",
-          "title": "ChatGPT可以直接操作你的電腦了！ OpenAI推Skydive，動嘴可以讓AI幫你做簡報、修改圖",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZS3VTZUxDb05FWGVacmNmMFJ4aExpQmdrV0tWMENvNDlxQjYwc0hXRWl0djZYTXhackk3OEd2VzZQTnhaY2NweEhLX3JCb1czMnRYTlRVanpCNWN4RHExUk9wVTk0YzJKLUdTNXNaeE1qOWdmTDNCeGd2WU1temc?oc=5"
         }
       ]
     }
@@ -264,6 +269,27 @@
     },
     {
       "rank": 2,
+      "title": "普京影片參加G20峰會，歐洲領導人團結一致，將矛頭直指普京",
+      "summary": [
+        "法廣RFI：普京影片參加G20峰會，歐洲領導人團結一致，將矛頭直指普京",
+        "Financial Times：G20 峰會上挑釁的普京"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "普京影片參加G20峰會，歐洲領導人團結一致，將矛頭直指普京",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E4%B8%96%E7%95%8C%E5%A0%B1/20261215-%E6%99%AE%E4%BA%AC%E8%A6%96%E9%A0%BB%E5%8F%83%E5%8A%A0g20%E5%B3%B0%E6%9C%83%EF%BC%8C%E6%AD%90%E6%B4%B2%E9%A0%98%E5%B0%8E%E4%BA%BA%E5%9C%98%E7%B5%90%E4%B8%80%E8%87%B4%EF%BC%8C%E5%B0%87%E7%9F%9B%E9%A0%AD%E7%9B%B4%E6%8C%87%E6%99%AE%E4%BA%AC"
+        },
+        {
+          "source": "Financial Times",
+          "title": "G20 峰會上挑釁的普京",
+          "url": "https://www.ft.com/content/3df5e0d2-81d3-478e-aeb1-39a2697661de?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "美國在邁阿密G20峰會上與越南和印度簽署貿易協議",
       "summary": [
         "Nikkei Asia：美國在邁阿密G20峰會上與越南和印度簽署貿易協議",
@@ -284,7 +310,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "訊息人士稱，英偉達暫停向中國出口符合美國出口規定的人工智慧晶片",
       "summary": [
         "Investing.com：訊息人士稱，英偉達暫停向中國出口符合美國出口規定的人工智慧晶片",
@@ -305,49 +331,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "華倫·巴菲特給長期員工留下了數百萬美元",
-      "summary": [
-        "Yahoo Finance：華倫·巴菲特給長期員工留下了數百萬美元",
-        "BBC World：億萬富翁華倫巴菲特為長期員工留下了數百萬美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "華倫·巴菲特給長期員工留下了數百萬美元",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOTN1YTk2QWtCZjlLaUczbmI5cG1CdWFwWFBNM1JCRXJqb0JZSFhmRnJLaFYyX3NLVDBhUGowa1Q3TWhDWUFkR3dpZGVnM3NDRFVQSFR0cFUtZjZRV2hEcldXa3hhc1FMMXdnUkt2Qi1zYVAyUzkyQXdYa3p1bTJVazFhc1lhOVBzUnVUZEdRQ2dKTFlxdWlIQzZSYnhpV0xhWDVuajNuOTlfdw?oc=5"
-        },
-        {
-          "source": "BBC World",
-          "title": "億萬富翁華倫巴菲特為長期員工留下了數百萬美元",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "據美聯社報道，沃倫·巴菲特為家人和伯克希爾總部的長期員工留下了錢",
-      "summary": [
-        "Investing.com：據美聯社報道，沃倫·巴菲特為家人和伯克希爾總部的長期員工留下了錢",
-        "Yahoo Finance：億萬富翁沃倫·巴菲特為他的家人和總部的所有長期員工留下了錢"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "據美聯社報道，沃倫·巴菲特為家人和伯克希爾總部的長期員工留下了錢",
-          "url": "https://www.investing.com/news/stock-market-news/warren-buffett-leaves-money-for-family-longtime-berkshire-employees-at-hq-ap-reports-5086038"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "億萬富翁沃倫·巴菲特為他的家人和總部的所有長期員工留下了錢",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODhIbGRFSlJMSFpNVUw2VjUzbV9zaVdmV2lqckNWak9aNXhGbHdHd3Z5WkZpa0tNa09HekFmM3FJblhWWkpZUnNuUlhESGZrZzkwUzBZZGx4Vno0S0JNbGR3Rnlsc3dYbEQ4UHBlR0h1QUN6V20xVl9jX0x1ajJiSVg0MWduSTRrdVBpV0NnWDF2SHFoVmJqU05pNlZaMUdYWVlPX25B?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "川普媒體股東批准與現金短缺的核融合公司合併",
       "summary": [
         "CNBC：川普媒體股東批准與現金短缺的核融合公司合併",
@@ -368,23 +352,44 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "普京影片參加G20峰會，歐洲領導人團結一致，將矛頭直指普京",
+      "rank": 6,
+      "title": "億萬富翁華倫巴菲特為長期員工留下了數百萬美元",
       "summary": [
-        "法廣RFI：普京影片參加G20峰會，歐洲領導人團結一致，將矛頭直指普京",
-        "Financial Times：G20 峰會上挑釁的普京"
+        "BBC World：億萬富翁華倫巴菲特為長期員工留下了數百萬美元",
+        "Yahoo Finance：億萬富翁沃倫·巴菲特為他的家人和總部的所有長期員工留下了錢"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "普京影片參加G20峰會，歐洲領導人團結一致，將矛頭直指普京",
-          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E4%B8%96%E7%95%8C%E5%A0%B1/20261215-%E6%99%AE%E4%BA%AC%E8%A6%96%E9%A0%BB%E5%8F%83%E5%8A%A0g20%E5%B3%B0%E6%9C%83%EF%BC%8C%E6%AD%90%E6%B4%B2%E9%A0%98%E5%B0%8E%E4%BA%BA%E5%9C%98%E7%B5%90%E4%B8%80%E8%87%B4%EF%BC%8C%E5%B0%87%E7%9F%9B%E9%A0%AD%E7%9B%B4%E6%8C%87%E6%99%AE%E4%BA%AC"
+          "source": "BBC World",
+          "title": "億萬富翁華倫巴菲特為長期員工留下了數百萬美元",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "Financial Times",
-          "title": "G20 峰會上挑釁的普京",
-          "url": "https://www.ft.com/content/3df5e0d2-81d3-478e-aeb1-39a2697661de?syn-25a6b1a6=1"
+          "source": "Yahoo Finance",
+          "title": "億萬富翁沃倫·巴菲特為他的家人和總部的所有長期員工留下了錢",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODhIbGRFSlJMSFpNVUw2VjUzbV9zaVdmV2lqckNWak9aNXhGbHdHd3Z5WkZpa0tNa09HekFmM3FJblhWWkpZUnNuUlhESGZrZzkwUzBZZGx4Vno0S0JNbGR3Rnlsc3dYbEQ4UHBlR0h1QUN6V20xVl9jX0x1ajJiSVg0MWduSTRrdVBpV0NnWDF2SHFoVmJqU05pNlZaMUdYWVlPX25B?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？",
+      "summary": [
+        "BBC中文：特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？",
+        "BBC World：川普和習近平今年第四次會面有何利害關係？"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？",
+          "url": "https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "title": "川普和習近平今年第四次會面有何利害關係？",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
