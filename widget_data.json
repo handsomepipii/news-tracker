@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 01:56",
+  "updated_at": "2026-12-16 02:25",
   "taiwan": [
     {
       "rank": 1,
@@ -99,69 +99,6 @@
     },
     {
       "rank": 5,
-      "title": "耶誕好應景！ 屏東寶建醫院3千顆膽結石拼成「聖膽樹」爆紅",
-      "summary": [
-        "自由時報：耶誕好應景！ 屏東寶建醫院3千顆膽結石拼成「聖膽樹」爆紅",
-        "ETtoday：屏東寶建醫院「聖膽樹」爆紅！3千顆膽結石打造　網笑：特級咒物"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "耶誕好應景！ 屏東寶建醫院3千顆膽結石拼成「聖膽樹」爆紅",
-          "url": "https://health.ltn.com.tw/article/breakingnews/5673316"
-        },
-        {
-          "source": "ETtoday",
-          "title": "屏東寶建醫院「聖膽樹」爆紅！3千顆膽結石打造　網笑：特級咒物",
-          "url": "https://www.ettoday.net/news/20261215/3289339.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "艾克曼不買輝達：低本益比恐是警訊  木頭姊續賣",
-      "summary": [
-        "科技新報：艾克曼不買輝達：低本益比恐是警訊  木頭姊續賣",
-        "MoneyDJ理財網：艾克曼不買輝達：低本益比恐是警訊木頭姊續賣- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "艾克曼不買輝達：低本益比恐是警訊  木頭姊續賣",
-          "url": "https://finance.technews.tw/2026/12/15/ackman-avoids-nvidia-despite-its-low-pe-ratio/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "艾克曼不買輝達：低本益比恐是警訊木頭姊續賣- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY0dCdndnZm94LXRCa2xOaEJWcm5rUmRWMmhxMFdIYmMwdFYzUTNrWWtGSzhqM1J1OFRrRDNIWWRoUG1VaWNRNWJnSmhRZjg0RG9pRld0aHRyMXU3amllMUlLUkl4TmVsWkl3VFZJTXJaenpSOHExaVNPU1g3Ymx3MU9kbTBhVlI1VGloNlBsZXRHUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "英特爾舊款CPU退場，金麗科瞄準工控商機- 新聞",
-      "summary": [
-        "MoneyDJ理財網：英特爾舊款CPU退場，金麗科瞄準工控商機- 新聞",
-        "科技新報：英特爾舊款 CPU 退場，金麗科瞄準工控商機"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "MoneyDJ理財網",
-          "title": "英特爾舊款CPU退場，金麗科瞄準工控商機- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQW5DOExRdmJLdzM5UUZsTGdBNVFYSGVpVTRiT2QtU1JQOFIxSGpOVTFaMko4dm5feHY0NnNkcTJGUXA2U0xmc29ESDk3Ql9vd3VOV1BERUI4dmNYTmRCZTNmYVlkclJiUmktRTF2a1A4cktjeURWZ1NJY0lHT0Q3M1dZVHlPdzBuNkktR2FrWEVmZw?oc=5"
-        },
-        {
-          "source": "科技新報",
-          "title": "英特爾舊款 CPU 退場，金麗科瞄準工控商機",
-          "url": "https://technews.tw/2026/12/15/rdc-targets-industrial-control-cpu-market/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "川普媒體股東壓倒性支援合併案  轉戰核融合產業",
       "summary": [
         "科技新報：川普媒體股東壓倒性支援合併案  轉戰核融合產業",
@@ -182,7 +119,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "傳輝達對中銷售策略急轉彎　多款合規AI晶片出貨喊卡",
       "summary": [
         "經濟日報：傳輝達對中銷售策略急轉彎　多款合規AI晶片出貨喊卡",
@@ -203,7 +140,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "輝達力保 AI 霸主地位 大客戶優惠曝光：亞馬遜付款期限達364天",
       "summary": [
         "經濟日報：輝達力保 AI 霸主地位 大客戶優惠曝光：亞馬遜付款期限達364天",
@@ -220,6 +157,69 @@
           "source": "科技新報",
           "title": "亞馬遜拿到「一年免付」特權！輝達放寬付款條件，助雲端巨頭分攤 AI 晶片成本",
           "url": "https://technews.tw/2026/12/15/nvidia-tells-amazon-it-can-delay-chip-payments-for-up-to-a-year/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "蘋果「健康」App 匯入 AI 分析與健康年齡評估，新增瘦瘦針族專屬訓練",
+      "summary": [
+        "科技新報：蘋果「健康」App 匯入 AI 分析與健康年齡評估，新增瘦瘦針族專屬訓練",
+        "INSIDE硬塞：Apple「健康」App大改版，可測量健康年齡、使用iPhone相機評估體能"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "蘋果「健康」App 匯入 AI 分析與健康年齡評估，新增瘦瘦針族專屬訓練",
+          "url": "https://technews.tw/2026/12/15/apple-health-app-glp-1/"
+        },
+        {
+          "source": "INSIDE硬塞",
+          "title": "Apple「健康」App大改版，可測量健康年齡、使用iPhone相機評估體能",
+          "url": "https://www.inside.com.tw/article/43182-apple-health-app-redesign-health-age-ios-27-3"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "輝達中國市場策略大翻轉 4款合規AI晶片停止出貨",
+      "summary": [
+        "自由時報：輝達中國市場策略大翻轉 4款合規AI晶片停止出貨",
+        "今周刊：輝達傳4款合規AI晶片暫停出貨中國！放棄位元組跳動、阿里巴巴、騰訊上兆元訂單？銷售策略急轉彎影響多大"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "輝達中國市場策略大翻轉 4款合規AI晶片停止出貨",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5673445"
+        },
+        {
+          "source": "今周刊",
+          "title": "輝達傳4款合規AI晶片暫停出貨中國！放棄位元組跳動、阿里巴巴、騰訊上兆元訂單？銷售策略急轉彎影響多大",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ1Q4bHc5MjlJdDRFRTdGUjBfYmc1aVRHQXRtTFZDSzdQc25LZEVPT2R1VnpqVWtSeklNLXEyZXpUbUVqaEVvWGtyVlB1anZsRE9zeDZmUDNKc2tkclBCTEVMWTlvNUlLS1ZzTERTQWlHa0NGdXZoOHRhc0tPS2ZXZA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "高中鋁聯》王浤州5局好投奪MVP！穀保更名前最後一屆奪隊史第5冠",
+      "summary": [
+        "自由時報：高中鋁聯》王浤州5局好投奪MVP！穀保更名前最後一屆奪隊史第5冠",
+        "ETtoday：穀保擊退平鎮重返榮耀！王浤州勇奪雙獎　高中鋁棒聯賽隊史第5冠"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "高中鋁聯》王浤州5局好投奪MVP！穀保更名前最後一屆奪隊史第5冠",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5673443"
+        },
+        {
+          "source": "ETtoday",
+          "title": "穀保擊退平鎮重返榮耀！王浤州勇奪雙獎　高中鋁棒聯賽隊史第5冠",
+          "url": "https://sports.ettoday.net/news/3289318"
         }
       ]
     }
@@ -328,22 +328,22 @@
     },
     {
       "rank": 4,
-      "title": "根據英國《金融時報》報道，英偉達向亞馬遜提供一年的人工智慧晶片付款視窗",
+      "title": "根據英國《金融時報》報道，帝國品牌拒絕了奧馳亞和日本菸草的收購要約",
       "summary": [
-        "Investing.com：根據英國《金融時報》報道，英偉達向亞馬遜提供一年的人工智慧晶片付款視窗",
-        "MarketWatch：據報道，英偉達給了亞馬遜額外的時間來支付數十億美元的晶片費用——測試人工智慧的繁榮"
+        "Investing.com：根據英國《金融時報》報道，帝國品牌拒絕了奧馳亞和日本菸草的收購要約",
+        "Bloomberg Markets：帝國菸草公司拒絕日本菸草公司奧馳亞的初步收購要約：英國《金融時報》"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Investing.com",
-          "title": "根據英國《金融時報》報道，英偉達向亞馬遜提供一年的人工智慧晶片付款視窗",
-          "url": "https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-oneyear-payment-window-for-ai-chips-ft-reports-5086436"
+          "title": "根據英國《金融時報》報道，帝國品牌拒絕了奧馳亞和日本菸草的收購要約",
+          "url": "https://www.investing.com/news/stock-market-news/imperial-brands-rejects-takeover-bid-from-altria-and-japan-tobacco-ft-reports-5088018"
         },
         {
-          "source": "MarketWatch",
-          "title": "據報道，英偉達給了亞馬遜額外的時間來支付數十億美元的晶片費用——測試人工智慧的繁榮",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXFtR0ZMem1HdUx5d1NsbWpMVmFPQTJfcEJJTmFzb2tsdjdqYVU3TzNBVU5zcWtfd0xja19oUW16bmtMSjZuX2ZyNTFYTmNFZF9zNmpORmltOW9jLTk4aXhHaUMyR0hlNl90dmxlckRBbkJIdTJmQ1hza3NZWl9KaXlWQTdxN0piNHV2TnY5UThRM0l5YURRUUN5RGRrdUtKZFdFRVRPR0UtLVVrUUZMTDdzR3FRQnZEdHMxSjQ5X0d6N09DSWNFSEhJR01BUQ?oc=5"
+          "source": "Bloomberg Markets",
+          "title": "帝國菸草公司拒絕日本菸草公司奧馳亞的初步收購要約：英國《金融時報》",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/imperial-rejects-initial-bid-from-altria-japan-tobacco-ft"
         }
       ]
     },
