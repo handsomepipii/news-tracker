@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 14:27",
+  "updated_at": "2026-12-15 14:56",
   "taiwan": [
     {
       "rank": 1,
@@ -249,33 +249,28 @@
   "global": [
     {
       "rank": 1,
-      "title": "訊息人士稱，川普媒體股東批准聚變能源合併",
+      "title": "川普媒體股東批准與核融合公司合併",
       "summary": [
-        "Investing.com：訊息人士稱，川普媒體股東批准聚變能源合併",
         "Bloomberg Tech：川普媒體股東批准與核融合公司合併",
+        "Yahoo Finance：川普媒體股東批准與核融合公司 TAE 合併的提議",
         "CNBC：川普媒體股東批准與現金短缺的核融合公司合併"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "Investing.com",
-          "title": "訊息人士稱，川普媒體股東批准聚變能源合併",
-          "url": "https://www.investing.com/news/stock-market-news/trump-media-shareholders-approve-fusion-energy-merger-sources-say-5085743"
-        },
         {
           "source": "Bloomberg Tech",
           "title": "川普媒體股東批准與核融合公司合併",
           "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm"
         },
         {
+          "source": "Yahoo Finance",
+          "title": "川普媒體股東批准與核融合公司 TAE 合併的提議",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUXB2cXBlV0tNMmlkdzMyWVA5d0M4cmVzQy0wYk1DeU5EdmdmUURyNlFEOU12emN3Xy0wUXFycTNDNzJYdXMwdTZvTm5TM1BuYnFXNHk1aXhGNmR4N19TaVJuTlU5em1CTVhlbEpGRF9fZUFnZDVUdWN6aC1udlNKd1U3TkpPZDV1R3k1TW56ZExpTHBiUmxialgycHc1TUNlbGE2VTE1SXBEWTQ5elNjTUdwVzZoZDctZF9mSmYxUGdLQ3VZaXZpSjRQSUpyS3kxSUhVU1Vhc2p0dHQ2?oc=5"
+        },
+        {
           "source": "CNBC",
           "title": "川普媒體股東批准與現金短缺的核融合公司合併",
           "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "川普媒體股東批准與核融合公司合併",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOckl3SU5WbWE0T29nR2RTeUs2aUFyeXFobUpzVi1RWERHeDZYR3kyUjJJejIzZTVhb1Jxend0QWxsV2JMd041di1SX1E1YnlZTmlDVWprODhZaFNTQzZwTGpwaGZNUlBlTkVzUTd5Zy1LbllhTUI1RjdHZnFWaV85Y2ljYWREeldoUEFGMDRFOG9lYTJaX2lqUk02VzdmMDk4b3NnLUpR?oc=5"
         }
       ]
     },
@@ -308,6 +303,33 @@
     },
     {
       "rank": 3,
+      "title": "法官駁回針對詹姆斯·科米的刑事洩密案",
+      "summary": [
+        "CNBC：法官駁回針對詹姆斯·科米的刑事洩密案",
+        "Financial Times：法官駁回針對詹姆斯·科米的第二起案件",
+        "BBC World：法官駁回針對前聯邦調查局局長詹姆斯·科米的機密洩密案"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "法官駁回針對詹姆斯·科米的刑事洩密案",
+          "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+        },
+        {
+          "source": "Financial Times",
+          "title": "法官駁回針對詹姆斯·科米的第二起案件",
+          "url": "https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1"
+        },
+        {
+          "source": "BBC World",
+          "title": "法官駁回針對前聯邦調查局局長詹姆斯·科米的機密洩密案",
+          "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "OpenAI 的 Skydive 將讓使用者以人類的速度透過語音控制計算機",
       "summary": [
         "Bloomberg Tech：OpenAI 的 Skydive 將讓使用者以人類的速度透過語音控制計算機",
@@ -328,7 +350,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "美國在邁阿密G20峰會上與越南和印度簽署貿易協議",
       "summary": [
         "Nikkei Asia：美國在邁阿密G20峰會上與越南和印度簽署貿易協議",
@@ -349,49 +371,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "俄亥俄州宣佈該州自 1982 年以來首例麻疹死亡病例",
-      "summary": [
-        "The Guardian：俄亥俄州宣佈該州自 1982 年以來首例麻疹死亡病例",
-        "Washington Post：俄亥俄州報告四十多年來首次出現麻疹死亡病例"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "俄亥俄州宣佈該州自 1982 年以來首例麻疹死亡病例",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT09yUW1hSkYwejJqSHVMekRFam9BWVU4V3VocVpLa2V1Q2RMNGx0UFZhVkpteGUzdzA4am1LU2U3VGM3SFh4VjJLU2dWLTdZMkU2N3QtdWhHRF9rbnZEamdjejRiOWFNY2E2R1lnTFJBQV8wRHZwaFIxYzJBWFFMcVBva2I3SEJtSE5MZld6SmJiSnZKbnQyb21JUExuSE9UNkhOWA?oc=5"
-        },
-        {
-          "source": "Washington Post",
-          "title": "俄亥俄州報告四十多年來首次出現麻疹死亡病例",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTm9uWXJTeTlrWnhYUEt0T2g1Vmw3ZEF1eUVjY1JwRk9HSDYzNTJwVmUyam15OGtGWVJqV0U2cXZhZ2xReDRVcFJyUXA3ZUppQnlaeXlTS0V6QlBlU2FCTWIyMDNDWWxzZms0Z2QzMTB1YmlZbnJfUlR1OThpYkdQVnhZeW5objk4Tjg2V1dva1JOMkE1cGhZMGt0eU1MY2VxeURlSkppdl8?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "title": "G20 峰會匯聚世界領導人來到川普的佛羅裡達度假勝地",
-      "summary": [
-        "Bloomberg Markets：G20 峰會匯聚世界領導人來到川普的佛羅裡達度假勝地",
-        "Financial Times：普丁出席 G20 峰會將給川普邁阿密峰會蒙上陰影"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "G20 峰會匯聚世界領導人來到川普的佛羅裡達度假勝地",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-14/g20-summit-brings-world-leaders-to-trump-s-resort-video"
-        },
-        {
-          "source": "Financial Times",
-          "title": "普丁出席 G20 峰會將給川普邁阿密峰會蒙上陰影",
-          "url": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "英國下令 Meta 允許 AI 接入 WhatsApp",
       "summary": [
         "Bloomberg Tech：英國下令 Meta 允許 AI 接入 WhatsApp",
@@ -412,28 +392,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "法官駁回針對詹姆斯·科米的刑事洩密案",
-      "summary": [
-        "CNBC：法官駁回針對詹姆斯·科米的刑事洩密案",
-        "Financial Times：法官駁回針對詹姆斯·科米的第二起案件"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "法官駁回針對詹姆斯·科米的刑事洩密案",
-          "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
-        },
-        {
-          "source": "Financial Times",
-          "title": "法官駁回針對詹姆斯·科米的第二起案件",
-          "url": "https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "title": "中國西北部地震已造成至少61人死亡",
       "summary": [
         "Washington Post：中國西北部地震已造成至少61人死亡",
@@ -454,7 +413,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "Cloudflare 與主要 AI 實驗室簽署 86 億美元的運算協議",
       "summary": [
         "Bloomberg Tech：Cloudflare 與主要 AI 實驗室簽署 86 億美元的運算協議",
@@ -471,6 +430,48 @@
           "source": "Investing.com",
           "title": "Cloudflare 簽署 86 億美元人工智慧協議，上調收入預測",
           "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "華倫·巴菲特給長期員工留下了數百萬美元",
+      "summary": [
+        "Yahoo Finance：華倫·巴菲特給長期員工留下了數百萬美元",
+        "BBC World：億萬富翁華倫巴菲特為長期員工留下了數百萬美元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "華倫·巴菲特給長期員工留下了數百萬美元",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOTN1YTk2QWtCZjlLaUczbmI5cG1CdWFwWFBNM1JCRXJqb0JZSFhmRnJLaFYyX3NLVDBhUGowa1Q3TWhDWUFkR3dpZGVnM3NDRFVQSFR0cFUtZjZRV2hEcldXa3hhc1FMMXdnUkt2Qi1zYVAyUzkyQXdYa3p1bTJVazFhc1lhOVBzUnVUZEdRQ2dKTFlxdWlIQzZSYnhpV0xhWDVuajNuOTlfdw?oc=5"
+        },
+        {
+          "source": "BBC World",
+          "title": "億萬富翁華倫巴菲特為長期員工留下了數百萬美元",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "據美聯社報道，沃倫·巴菲特為家人和伯克希爾總部的長期員工留下了錢",
+      "summary": [
+        "Investing.com：據美聯社報道，沃倫·巴菲特為家人和伯克希爾總部的長期員工留下了錢",
+        "Yahoo Finance：億萬富翁沃倫·巴菲特為他的家人和總部的所有長期員工留下了錢"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "據美聯社報道，沃倫·巴菲特為家人和伯克希爾總部的長期員工留下了錢",
+          "url": "https://www.investing.com/news/stock-market-news/warren-buffett-leaves-money-for-family-longtime-berkshire-employees-at-hq-ap-reports-5086038"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "億萬富翁沃倫·巴菲特為他的家人和總部的所有長期員工留下了錢",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODhIbGRFSlJMSFpNVUw2VjUzbV9zaVdmV2lqckNWak9aNXhGbHdHd3Z5WkZpa0tNa09HekFmM3FJblhWWkpZUnNuUlhESGZrZzkwUzBZZGx4Vno0S0JNbGR3Rnlsc3dYbEQ4UHBlR0h1QUN6V20xVl9jX0x1ajJiSVg0MWduSTRrdVBpV0NnWDF2SHFoVmJqU05pNlZaMUdYWVlPX25B?oc=5"
         }
       ]
     }
