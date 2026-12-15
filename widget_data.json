@@ -1,40 +1,8 @@
 {
-  "updated_at": "2026-12-16 03:56",
+  "updated_at": "2026-12-16 04:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "屏東餃子王爭霸戰12/20登場 50組廚藝高手拚10強",
-      "summary": [
-        "自由時報：屏東餃子王爭霸戰12/20登場 50組廚藝高手拚10強",
-        "TVBS新聞：天氣/東北季風減弱「週三回溫.週日暴跌」 探12度↓｜氣象主播吳軒彤｜TVBS氣象站｜TVBS新聞20261215 @TVBSNEWS01 │ TVBS新聞網",
-        "公視新聞：雙城論壇明日登場 上海副市長盧山下午抵達臺灣"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "屏東餃子王爭霸戰12/20登場 50組廚藝高手拚10強",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5673476"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "天氣/東北季風減弱「週三回溫.週日暴跌」 探12度↓｜氣象主播吳軒彤｜TVBS氣象站｜TVBS新聞20261215 @TVBSNEWS01 │ TVBS新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ndDRwTUctMUt6bk01RjZzVlJiX2JFRlJUb0pfbS1FZ1NZS09qOG9OQk5QMTFIOXhjeW5QR3dtR0lNQlVFa3c5UTdDcWowZFpfR3ZLdWNB?oc=5"
-        },
-        {
-          "source": "公視新聞",
-          "title": "雙城論壇明日登場 上海副市長盧山下午抵達臺灣",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52RC12LTBmdU13ZjF1emRJNDRKanE3V0p1ZlpBNWQ5V2Y4RTJvNllGbU0xUURfXzM1TDFjVkYxZGVGclVzNDZKWE03OVhoeWs?oc=5"
-        },
-        {
-          "source": "工商時報",
-          "title": "臺光電產品價量齊揚- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OY05Xd3JvM0xFeE5WSkx2dXktWTR1SF9JcEVUU0FrZU9pT3RWSzFWQ2hqeWVoQV9fb2VYaHk1ZV9La0s4YUozREdla1JKMV9BeEtwWktlQWU2S2FWckdB?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "雙城論壇晚宴選單曝光「滿滿臺灣味」 蔣宋美齡生前最愛也入列",
       "summary": [
         "自由時報：雙城論壇晚宴選單曝光「滿滿臺灣味」 蔣宋美齡生前最愛也入列",
@@ -55,7 +23,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "欣興7/9~12/15取得機器裝置一批，計約21.5億元",
       "summary": [
         "公開資訊觀測站重訊：欣興7/9~12/15取得機器裝置一批，計約21.5億元",
@@ -76,70 +44,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "大多頭時放空慘賠  華爾街老將陷債務危機",
-      "summary": [
-        "科技新報：大多頭時放空慘賠  華爾街老將陷債務危機",
-        "MoneyDJ理財網：大多頭時放空慘賠華爾街老將陷債務危機- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "大多頭時放空慘賠  華爾街老將陷債務危機",
-          "url": "https://finance.technews.tw/2026/12/15/carl-icahn-suffers-heavy-short-selling-losses-amid-debt-crisis/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "大多頭時放空慘賠華爾街老將陷債務危機- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN2VlNFlTVFFPZVd0bGlKZnRFVnlLUXZNMlhKcVBGWmt1Sm9aN3hzT0dScGJ6VkRSYUhvWE1uUHhuZ1pmTWZNZ0tCdElDY1JqcnBIVlJhai12c0xwYkJfOEM3cmFJTEZUUldXRVppMlB2WHpqSTZxMFc0eHotd0ViRDlXX3ZWV09BeTFublg1RlJUQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "紐約市立法禁止 AI 個人化定價  新法明年底生效",
-      "summary": [
-        "科技新報：紐約市立法禁止 AI 個人化定價  新法明年底生效",
-        "MoneyDJ理財網：紐約市立法禁止AI個人化定價新法明年底生效- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "紐約市立法禁止 AI 個人化定價  新法明年底生效",
-          "url": "https://finance.technews.tw/2026/12/15/new-york-city-bans-ai-personalized-pricing/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "紐約市立法禁止AI個人化定價新法明年底生效- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSUJtZkhyQXdtdnNaQ1FFYTdoZi1LamhoWERKMENjN3N4cE1yZVRuVmZDd3p2UEtIb0pJM21SMXJQSW9OdnYyUlRvTXpYaWNKWVhIelFtWnFhMlRaRDg2bFNBZ2ItUVd6U2g0ejkxTklpQXA1RHBKeGVmVUFNc0JYa1J3Wlk0WFpSOGVGNXFRUTJZZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "美巨量三巫日撞上流動性惡化  散戶抄底、CTA 大賣",
-      "summary": [
-        "科技新報：美巨量三巫日撞上流動性惡化  散戶抄底、CTA 大賣",
-        "MoneyDJ理財網：美巨量三巫日撞上流動性惡化散戶抄底、CTA大賣- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "美巨量三巫日撞上流動性惡化  散戶抄底、CTA 大賣",
-          "url": "https://finance.technews.tw/2026/12/15/us-triple-witching-liquidity-deterioration-retail-buy-dip-cta-sell/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "美巨量三巫日撞上流動性惡化散戶抄底、CTA大賣- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNam5UankwMWJqSE9WSXo5Q3VOZ0l2X2NNdFFTbHVCMU9QTlRuVk43NXQwSW52dHIzU2hfeFl0WnNqcXNLaU8wQnVKZktWRUx2ak1hLUlMc0pWdExmV3F4T1FZbjVEamlDdWQ2RVRyWGV6ZnlydzdoZHBYZzlKWEV5N0Q3ZFZRem5tcTBDOU80bk1iUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 3,
       "title": "韓國考慮成立新聯合作戰司令部，韓美討論戰時指揮權移交",
       "summary": [
         "科技新報：韓國考慮成立新聯合作戰司令部，韓美討論戰時指揮權移交",
@@ -160,7 +65,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 4,
+      "title": "北市公告最新土地現值！臺北101連14年蟬聯地王、最貴地段信義區佔前四名",
+      "summary": [
+        "財訊：北市公告最新土地現值！臺北101連14年蟬聯地王、最貴地段信義區佔前四名",
+        "公視新聞：雙城論壇明日登場 上海副市長盧山下午抵達臺灣"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "財訊",
+          "title": "北市公告最新土地現值！臺北101連14年蟬聯地王、最貴地段信義區佔前四名",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OV2doR2RqbmZTYVV1LXdyNzF6UWE2dTRkRkdaRmhZRXd3c0RKUXNJSm42YkhMQWhlaWRkVnJzU1BQazhWb08zQXpBdWxWT18yZU9BY3R1Unczd1dIdWc4Xw?oc=5"
+        },
+        {
+          "source": "公視新聞",
+          "title": "雙城論壇明日登場 上海副市長盧山下午抵達臺灣",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52RC12LTBmdU13ZjF1emRJNDRKanE3V0p1ZlpBNWQ5V2Y4RTJvNllGbU0xUURfXzM1TDFjVkYxZGVGclVzNDZKWE03OVhoeWs?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "黃仁勳獲邀出席川普G20晚宴最後一刻取消赴宴- 國際",
       "summary": [
         "中時新聞：黃仁勳獲邀出席川普G20晚宴最後一刻取消赴宴- 國際",
@@ -181,7 +107,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "通緝犯經策動投案 竟偽造巡邏查獲...宜縣警員慘了",
       "summary": [
         "自由時報：通緝犯經策動投案 竟偽造巡邏查獲...宜縣警員慘了",
@@ -202,7 +128,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "賴清德細數軍公教10年調薪20％ 公務員明年產假增至72天",
       "summary": [
         "自由時報：賴清德細數軍公教10年調薪20％ 公務員明年產假增至72天",
@@ -219,6 +145,69 @@
           "source": "ETtoday",
           "title": "賴清德談照顧軍公教「10年調薪20％」　明年公務員產假增至72天",
           "url": "https://www.ettoday.net/news/20261216/3289379.htm"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "惠民實業資訊系統遭駭，部分主機與電腦受到病毒攻擊",
+      "summary": [
+        "iThome：惠民實業資訊系統遭駭，部分主機與電腦受到病毒攻擊",
+        "公開資訊觀測站重訊：惠民實業資訊系統遭駭客攻擊，影響部分主機與電腦系統"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "惠民實業資訊系統遭駭，部分主機與電腦受到病毒攻擊",
+          "url": "https://www.ithome.com.tw/news/181347"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "惠民實業資訊系統遭駭客攻擊，影響部分主機與電腦系統",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jZWtZT0k1Z3NxcWpwWmxnZHhNYmcyOGpyVUZXS1hJZkJ4Slo1U1h2OTF3aE9saHlhMlB3NDFoVU5SWjRtaGRSclNzZHRUUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "宏碁資訊代維運售票系統遭攻擊，駭客利用微軟漏洞試圖入侵",
+      "summary": [
+        "iThome：宏碁資訊代維運售票系統遭攻擊，駭客利用微軟漏洞試圖入侵",
+        "公開資訊觀測站重訊：宏碁資訊代維運售票系統遭攻擊，駭客利用微軟漏洞試圖入侵"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "宏碁資訊代維運售票系統遭攻擊，駭客利用微軟漏洞試圖入侵",
+          "url": "https://www.ithome.com.tw/news/181344"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "宏碁資訊代維運售票系統遭攻擊，駭客利用微軟漏洞試圖入侵",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53QUVqMkNGOVhVeGt6dXF2NEhQWmtObDRYM2I5N0NOdU42dExndjE1ZVVJVEZKR1hjNXU1UzRnTVNFUFA2Q1BPVUtLMW1lQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "涉共諜馬德更裁70萬交保  律師黃帝穎：張俊傑棄保潛逃殷鑑不遠",
+      "summary": [
+        "自由時報：涉共諜馬德更裁70萬交保  律師黃帝穎：張俊傑棄保潛逃殷鑑不遠",
+        "公視新聞：林宸佑涉共諜案更裁70萬交保 檢方再提抗告"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "涉共諜馬德更裁70萬交保  律師黃帝穎：張俊傑棄保潛逃殷鑑不遠",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673713"
+        },
+        {
+          "source": "公視新聞",
+          "title": "林宸佑涉共諜案更裁70萬交保 檢方再提抗告",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mM3IxQldMVkprdUptQXVBUVdUd2FnaExsa3RZeGxCYzltQnJKbGt0SGstVEdNVWVIdnFrTTZpQlVGaGVSOGl2V2UyeXdfZ0k?oc=5"
         }
       ]
     }
