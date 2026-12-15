@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 12:56",
+  "updated_at": "2026-12-15 13:29",
   "taiwan": [
     {
       "rank": 1,
@@ -116,27 +116,54 @@
     },
     {
       "rank": 5,
-      "title": "桃園市家長會長協會　桃園區第22屆總會長簡慧雯接棒",
+      "title": "AI 竊聽疑慮難消  Apple Watch 兩大新功能延後上線",
       "summary": [
-        "ETtoday：桃園市家長會長協會　桃園區第22屆總會長簡慧雯接棒",
-        "自由時報：不捨高雄鳳鼻頭將走入歷史 鳳鳴國小退休主任臺語創作家鄉情"
+        "科技新報：AI 竊聽疑慮難消  Apple Watch 兩大新功能延後上線",
+        "經濟日報：蘋果因隱私疑慮　無限期延後推出部分AI智慧手錶功能",
+        "MoneyDJ理財網：AI竊聽疑慮難消Apple Watch兩大新功能延後上線- 新聞"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "桃園市家長會長協會　桃園區第22屆總會長簡慧雯接棒",
-          "url": "https://www.ettoday.net/news/20261214/3288742.htm"
+          "source": "科技新報",
+          "title": "AI 竊聽疑慮難消  Apple Watch 兩大新功能延後上線",
+          "url": "https://technews.tw/2026/12/15/ai-eavesdropping-concerns-apple-watch-delays-new-features/"
         },
         {
-          "source": "自由時報",
-          "title": "不捨高雄鳳鼻頭將走入歷史 鳳鳴國小退休主任臺語創作家鄉情",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5672990"
+          "source": "經濟日報",
+          "title": "蘋果因隱私疑慮　無限期延後推出部分AI智慧手錶功能",
+          "url": "https://money.udn.com/money/story/123398/9941009"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "AI竊聽疑慮難消Apple Watch兩大新功能延後上線- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa21MbnpiTjdkeXBwUURvLTZBY3lqaGx0bEhHdGJGNHFrTTdCLVI3NG5QaFZ0OXQtcktfRTRQUC1DMnhScjdwSnlEVmFMRzNJOHRSSjdPcmhubzVsLVRwVmU2Y2xtbURWbUNqQmduTFN4NzhiLVlrTW1MdjdWN2tfdTJ5VV9wQkJuZkQ2M0hTdTduUQ?oc=5"
         }
       ]
     },
     {
       "rank": 6,
+      "title": "日中關係緊張之際　高市與習近平在G20峰會握手",
+      "summary": [
+        "經濟日報：日中關係緊張之際　高市與習近平在G20峰會握手",
+        "ETtoday：高市早苗G20主動找習近平握手！釋出對話善意　正式會談仍未定案"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "日中關係緊張之際　高市與習近平在G20峰會握手",
+          "url": "https://money.udn.com/money/story/5599/9940834"
+        },
+        {
+          "source": "ETtoday",
+          "title": "高市早苗G20主動找習近平握手！釋出對話善意　正式會談仍未定案",
+          "url": "https://www.ettoday.net/news/20261215/3288865.htm"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "市場靜待ECB利率決策和通膨資料　歐股收盤走勢分歧",
       "summary": [
         "自由時報：市場靜待ECB利率決策和通膨資料　歐股收盤走勢分歧",
@@ -157,7 +184,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "《臺北時報》前棒球強校學校即將停辦",
       "summary": [
         "自由時報：《臺北時報》前棒球強校學校即將停辦",
@@ -178,7 +205,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "川普稱G20將討論貿易、戰爭與和平　與習近平談AI",
       "summary": [
         "自由時報：川普稱G20將討論貿易、戰爭與和平　與習近平談AI",
@@ -199,7 +226,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "快訊／iOS 27.3正式上線！Siri AI「繁中版」終於登場",
       "summary": [
         "ETtoday：快訊／iOS 27.3正式上線！Siri AI「繁中版」終於登場",
@@ -216,27 +243,6 @@
           "source": "自由時報",
           "title": "蘋果iOS 27.3來了！ Siri AI終於支援繁體中文了這些iPhone才能用",
           "url": "https://3c.ltn.com.tw/news/68655"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "高市早苗G20峰會致詞　不容許以武力單方面改變現狀",
-      "summary": [
-        "自由時報：高市早苗G20峰會致詞　不容許以武力單方面改變現狀",
-        "經濟日報：高市早苗G20峰會致詞　不容許以武力單方面改變現狀"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "高市早苗G20峰會致詞　不容許以武力單方面改變現狀",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5672824"
-        },
-        {
-          "source": "經濟日報",
-          "title": "高市早苗G20峰會致詞　不容許以武力單方面改變現狀",
-          "url": "https://money.udn.com/money/story/5599/9940249"
         }
       ]
     }
@@ -276,37 +282,10 @@
     },
     {
       "rank": 2,
-      "title": "蘋果無限期延後備受爭議的 Watch AI 聆聽功能",
-      "summary": [
-        "Bloomberg Tech：蘋果無限期延後備受爭議的 Watch AI 聆聽功能",
-        "CNBC：蘋果推遲 Apple Watch 的人工智慧聆聽功能以“解決反饋問題”",
-        "Investing.com：根據彭博社報道，蘋果無限期推遲推出一些人工智慧驅動的智慧手錶功能"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "蘋果無限期延後備受爭議的 Watch AI 聆聽功能",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely"
-        },
-        {
-          "source": "CNBC",
-          "title": "蘋果推遲 Apple Watch 的人工智慧聆聽功能以“解決反饋問題”",
-          "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
-        },
-        {
-          "source": "Investing.com",
-          "title": "根據彭博社報道，蘋果無限期推遲推出一些人工智慧驅動的智慧手錶功能",
-          "url": "https://www.investing.com/news/stock-market-news/apple-indefinitely-delays-launch-of-some-aipowered-smartwatch-features-bloomberg-news-reports-5085877"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "OpenAI 的 Skydive 將讓使用者以人類的速度透過語音控制計算機",
       "summary": [
         "Bloomberg Tech：OpenAI 的 Skydive 將讓使用者以人類的速度透過語音控制計算機",
-        "TechCrunch：OpenAI 的 Skydive 提供高速語音控制電腦使用"
+        "TechCrunch：OpenAI’s Skydive offers high-speed voice-controlled computer use"
       ],
       "media_count": 2,
       "links": [
@@ -317,34 +296,13 @@
         },
         {
           "source": "TechCrunch",
-          "title": "OpenAI 的 Skydive 提供高速語音控制電腦使用",
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
           "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
         }
       ]
     },
     {
-      "rank": 4,
-      "title": "特朗普：望就向中國輸送原油與中方達成交易",
-      "summary": [
-        "法廣RFI：特朗普：望就向中國輸送原油與中方達成交易",
-        "Bloomberg Markets：川普稱美國正在製定向中國輸送石油進行煉油的協議"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "特朗普：望就向中國輸送原油與中方達成交易",
-          "url": "https://www.rfi.fr/tw/%E7%B6%93%E8%B2%BF/20261214-%E7%89%B9%E6%9C%97%E6%99%AE-%E6%9C%9B%E5%B0%B1%E5%90%91%E4%B8%AD%E5%9C%8B%E8%BC%B8%E9%80%81%E5%8E%9F%E6%B2%B9%E8%88%87%E4%B8%AD%E6%96%B9%E9%81%94%E6%88%90%E5%8D%94%E8%AD%B0"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "川普稱美國正在製定向中國輸送石油進行煉油的協議",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-14/trump-says-us-working-on-deal-to-refine-oil-in-china-video"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "迪士尼和 TikTok 將為 Disney+ 串流服務帶來短片創作者影片",
       "summary": [
         "Investing.com：迪士尼和 TikTok 將為 Disney+ 串流服務帶來短片創作者影片",
@@ -365,7 +323,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "高市總理就甘肅省地震致函習近平主席、李強總理",
       "summary": [
         "NHK新聞：高市總理就甘肅省地震致函習近平主席、李強總理",
@@ -386,11 +344,11 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "蘋果推遲了 Siri Recap 和 Live Rewind 的發布",
       "summary": [
         "The Verge：蘋果推遲了 Siri Recap 和 Live Rewind 的發布",
-        "TechCrunch：蘋果表示 Siri Recap 和 Live Rewind 不會隨其最新軟體更新一起提供"
+        "TechCrunch：Apple says Siri Recap and Live Rewind won’t ship with its latest software update"
       ],
       "media_count": 2,
       "links": [
@@ -401,55 +359,76 @@
         },
         {
           "source": "TechCrunch",
-          "title": "蘋果表示 Siri Recap 和 Live Rewind 不會隨其最新軟體更新一起提供",
+          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
           "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
         }
       ]
     },
     {
-      "rank": 8,
-      "title": "俄亥俄州宣佈該州自 1982 年以來首例麻疹死亡病例",
+      "rank": 6,
+      "title": "G20 峰會匯聚世界領導人來到川普的佛羅裡達度假勝地",
       "summary": [
-        "The Guardian：俄亥俄州宣佈該州自 1982 年以來首例麻疹死亡病例",
-        "Washington Post：俄亥俄州報告四十多年來首次出現麻疹死亡病例"
+        "Bloomberg Markets：G20 峰會匯聚世界領導人來到川普的佛羅裡達度假勝地",
+        "Financial Times：普丁出席 G20 峰會將給川普邁阿密峰會蒙上陰影"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "俄亥俄州宣佈該州自 1982 年以來首例麻疹死亡病例",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT09yUW1hSkYwejJqSHVMekRFam9BWVU4V3VocVpLa2V1Q2RMNGx0UFZhVkpteGUzdzA4am1LU2U3VGM3SFh4VjJLU2dWLTdZMkU2N3QtdWhHRF9rbnZEamdjejRiOWFNY2E2R1lnTFJBQV8wRHZwaFIxYzJBWFFMcVBva2I3SEJtSE5MZld6SmJiSnZKbnQyb21JUExuSE9UNkhOWA?oc=5"
+          "source": "Bloomberg Markets",
+          "title": "G20 峰會匯聚世界領導人來到川普的佛羅裡達度假勝地",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/g20-summit-brings-world-leaders-to-trump-s-resort-video"
         },
         {
-          "source": "Washington Post",
-          "title": "俄亥俄州報告四十多年來首次出現麻疹死亡病例",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTm9uWXJTeTlrWnhYUEt0T2g1Vmw3ZEF1eUVjY1JwRk9HSDYzNTJwVmUyam15OGtGWVJqV0U2cXZhZ2xReDRVcFJyUXA3ZUppQnlaeXlTS0V6QlBlU2FCTWIyMDNDWWxzZms0Z2QzMTB1YmlZbnJfUlR1OThpYkdQVnhZeW5objk4Tjg2V1dva1JOMkE1cGhZMGt0eU1MY2VxeURlSkppdl8?oc=5"
+          "source": "Financial Times",
+          "title": "普丁出席 G20 峰會將給川普邁阿密峰會蒙上陰影",
+          "url": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1"
         }
       ]
     },
     {
-      "rank": 9,
-      "title": "英國下令 Meta 允許 AI 接入 WhatsApp",
+      "rank": 7,
+      "title": "蘋果無限期延後備受爭議的 Watch AI 聆聽功能",
       "summary": [
-        "Bloomberg Tech：英國下令 Meta 允許 AI 接入 WhatsApp",
-        "Investing.com：英國競爭監管機構命令 Meta 允許競爭對手的人工智慧代理商在 WhatsApp 上執行"
+        "Bloomberg Tech：蘋果無限期延後備受爭議的 Watch AI 聆聽功能",
+        "CNBC：Apple delays AI listening features for Apple Watch to 'address feedback'"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Bloomberg Tech",
-          "title": "英國下令 Meta 允許 AI 接入 WhatsApp",
+          "title": "蘋果無限期延後備受爭議的 Watch AI 聆聽功能",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely"
+        },
+        {
+          "source": "CNBC",
+          "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+          "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Meta Ordered to Allow AI Rivals Access to WhatsApp by UK",
+      "summary": [
+        "Bloomberg Tech：Meta Ordered to Allow AI Rivals Access to WhatsApp by UK",
+        "Investing.com：UK’s competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Meta Ordered to Allow AI Rivals Access to WhatsApp by UK",
           "url": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk"
         },
         {
           "source": "Investing.com",
-          "title": "英國競爭監管機構命令 Meta 允許競爭對手的人工智慧代理商在 WhatsApp 上執行",
+          "title": "UK’s competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
           "url": "https://www.investing.com/news/stock-market-news/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-5085768"
         }
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "法官駁回針對詹姆斯·科米的刑事洩密案",
       "summary": [
         "CNBC：法官駁回針對詹姆斯·科米的刑事洩密案",
@@ -466,6 +445,27 @@
           "source": "Financial Times",
           "title": "法官駁回針對詹姆斯·科米的第二起案件",
           "url": "https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中國西北部地震已造成至少61人死亡",
+      "summary": [
+        "Washington Post：中國西北部地震已造成至少61人死亡",
+        "The Guardian：中國地震造成至少62人死亡，救援人員在零度以下的氣溫競相尋找倖存者"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "中國西北部地震已造成至少61人死亡",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUXdheF9NMDFUMTZfX2licHVHRk1EZ2ZvREQwbEZwUkJMR1VWOGltWC14Uk1mZWpNU2NUTUZMWDhFd25wb3hKdmdTVWhNeENIdzBzOGdTSHBfMHJkSVVjMlR3N2E5WE9LTWtGZ2xVQmkwd1JmcU16MUdOSm5INFdKb1pha2NHQUNSeEExa1htWk1nZTJDNHBRNGRqdTRrQQ?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "title": "中國地震造成至少62人死亡，救援人員在零度以下的氣溫競相尋找倖存者",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdmROYjVGLVp5NDg4QVhBTXVNeE42a0xDVjREVlJMSExvTlhmOHRzZTJZSC0tZno2SUpIUXRoVUR5cHJfUDZ2dVlzVXUxbzV1U29sQW15ZEt5N0ZaWXFDS3NPQlJRMUNKOHFSUWZNQmpVOVFBT1VLUUtGdmRyMWtUWFhLT0E2ODA0cHhfaGxlUVltelgxTzFiZV9ZN1NxOW5OQ2VfNktTdGF0LUpSUlAxLUptcnBCYUF0Y3J4UW1qTTk5OERWbElhQ1R5VQ?oc=5"
         }
       ]
     }
