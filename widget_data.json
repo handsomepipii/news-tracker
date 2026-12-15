@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 15:57",
+  "updated_at": "2026-12-15 16:26",
   "taiwan": [
     {
       "rank": 1,
@@ -115,22 +115,22 @@
     },
     {
       "rank": 5,
-      "title": "中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
+      "title": "不捨高雄鳳鼻頭將走入歷史 鳳鳴國小退休主任臺語創作家鄉情",
       "summary": [
-        "經濟日報：中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
-        "ETtoday：謀殺華裔梁傑財！　紐約17歲青少年不認罪"
+        "自由時報：不捨高雄鳳鼻頭將走入歷史 鳳鳴國小退休主任臺語創作家鄉情",
+        "ETtoday：新北U18／韓國小將牽制有一套！李鋼潭展絕技　首爾白6比4力退新竹市"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "中國移民梁傑財紐約遇害　17歲青少年被控謀殺不認罪",
-          "url": "https://money.udn.com/money/story/5599/9940238"
+          "source": "自由時報",
+          "title": "不捨高雄鳳鼻頭將走入歷史 鳳鳴國小退休主任臺語創作家鄉情",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5672990"
         },
         {
           "source": "ETtoday",
-          "title": "謀殺華裔梁傑財！　紐約17歲青少年不認罪",
-          "url": "https://www.ettoday.net/news/20261215/3288770.htm"
+          "title": "新北U18／韓國小將牽制有一套！李鋼潭展絕技　首爾白6比4力退新竹市",
+          "url": "https://sports.ettoday.net/news/3289068"
         }
       ]
     },
@@ -402,6 +402,27 @@
     },
     {
       "rank": 8,
+      "title": "人工智慧擔憂和聯準會升息令市場承壓，股市下跌",
+      "summary": [
+        "Bloomberg Tech：人工智慧擔憂和聯準會升息令市場承壓，股市下跌",
+        "Investing.com：歐洲股市因甲骨文財報帶來的新的人工智慧阻力而下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "人工智慧擔憂和聯準會升息令市場承壓，股市下跌",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video"
+        },
+        {
+          "source": "Investing.com",
+          "title": "歐洲股市因甲骨文財報帶來的新的人工智慧阻力而下跌",
+          "url": "https://www.investing.com/news/stock-market-news/european-shares-fall-on-fresh-ai-headwinds-from-oracle-earnings-5086587"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "普京影片參加G20峰會，歐洲領導人團結一致，將矛頭直指普京",
       "summary": [
         "法廣RFI：普京影片參加G20峰會，歐洲領導人團結一致，將矛頭直指普京",
@@ -422,7 +443,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "11月中國經濟持續疲軟，關鍵經濟指標令人失望",
       "summary": [
         "CNBC：11月中國經濟持續疲軟，關鍵經濟指標令人失望",
@@ -439,27 +460,6 @@
           "source": "Financial Times",
           "title": "中國11月經濟活動放緩",
           "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "道富銀行探索瑞銀業務交易",
-      "summary": [
-        "Financial Times：道富銀行探索瑞銀業務交易",
-        "Investing.com：根據英國《金融時報》報道，道富銀行正在探索瑞銀業務的交易"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "道富銀行探索瑞銀業務交易",
-          "url": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Investing.com",
-          "title": "根據英國《金融時報》報道，道富銀行正在探索瑞銀業務的交易",
-          "url": "https://www.investing.com/news/stock-market-news/state-street-explores-deals-for-ubs-businesses-ft-reports-5086445"
         }
       ]
     }
