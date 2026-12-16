@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 09:56",
+  "updated_at": "2026-12-16 10:26",
   "taiwan": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
         "科技新報：涉轉運輝達晶片遭美起訴，邵樹偉辭利通電子董座",
         "ETtoday：快訊／藝人赴中踩紅線！李遠盼體恤臺灣人感情、李洋說積極護尊嚴"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "自由時報",
@@ -25,6 +25,11 @@
           "source": "ETtoday",
           "title": "快訊／藝人赴中踩紅線！李遠盼體恤臺灣人感情、李洋說積極護尊嚴",
           "url": "https://sports.ettoday.net/news/3289502"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "涉轉運輝達晶片遭美起訴，邵樹偉辭利通電子董座- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkQwYzYybVo1OWdzX0tUbDFUbXlnbzVfdGFib3JJeXpDQkNweTJTVWVueTVzNkE4dGNGYWRjVkk4VC0zU1JvRko1dDVfb3FYbERfakZ1VFVJZG9iR3R4aHNRVW5DOFNHRE4xbnQ1R0tvd3pZTEc4dm51TEs3THNzSVBmSVQ5ZlhCQzJVOUVrbzFkUQ?oc=5"
         }
       ]
     },
@@ -72,27 +77,6 @@
     },
     {
       "rank": 4,
-      "title": "OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構",
-      "summary": [
-        "自由時報：OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構",
-        "科技新報：OpenAI 傳擬向華府提案，成立人工智慧聯邦專責機構"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5673860"
-        },
-        {
-          "source": "科技新報",
-          "title": "OpenAI 傳擬向華府提案，成立人工智慧聯邦專責機構",
-          "url": "https://infosecu.technews.tw/2026/12/16/openai-proposes-federal-ai-agency-washington/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "致伸擬以1.35：1換股比例取得美律約13.49%股權，成為策略合作夥伴",
       "summary": [
         "公開資訊觀測站重訊：致伸擬以1.35：1換股比例取得美律約13.49%股權，成為策略合作夥伴",
@@ -113,7 +97,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "致伸獨董賴飛羆等對審委會及董事會議決進行股份交換合作案表示反對意見",
       "summary": [
         "公開資訊觀測站重訊：致伸獨董賴飛羆等對審委會及董事會議決進行股份交換合作案表示反對意見",
@@ -134,7 +118,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "美律董事會透過辦理增資發行新股作為受讓致伸增資股對價，計38,778,833股",
       "summary": [
         "公開資訊觀測站重訊：美律董事會透過辦理增資發行新股作為受讓致伸增資股對價，計38,778,833股",
@@ -155,7 +139,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "因應新型詐騙中國信託強化非約定轉帳及調額驗證機制多重身分驗證搭配首推「手機搖一搖」 交易安全防護再升級",
       "summary": [
         "今周刊：因應新型詐騙中國信託強化非約定轉帳及調額驗證機制多重身分驗證搭配首推「手機搖一搖」 交易安全防護再升級",
@@ -176,7 +160,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "俄烏大規模換俘首日　雙方各釋500名戰俘",
       "summary": [
         "自由時報：俄烏大規模換俘首日　雙方各釋500名戰俘",
@@ -197,7 +181,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普G20峰會談AI稱拒絕全球監管　擬與習近平商議潛在護欄",
       "summary": [
         "自由時報：川普G20峰會談AI稱拒絕全球監管　擬與習近平商議潛在護欄",
@@ -214,6 +198,27 @@
           "source": "經濟日報",
           "title": "川普G20峰會談AI稱拒絕全球監管　擬與習近平商議潛在護欄",
           "url": "https://money.udn.com/money/story/5599/9942519"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "加拿大總理卡尼：不會與美國達成劣質協議",
+      "summary": [
+        "自由時報：加拿大總理卡尼：不會與美國達成劣質協議",
+        "經濟日報：加拿大總理卡尼：不會與美國達成劣質協議"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "加拿大總理卡尼：不會與美國達成劣質協議",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5673944"
+        },
+        {
+          "source": "經濟日報",
+          "title": "加拿大總理卡尼：不會與美國達成劣質協議",
+          "url": "https://money.udn.com/money/story/5599/9942527"
         }
       ]
     }
@@ -253,33 +258,6 @@
     },
     {
       "rank": 2,
-      "title": "特斯拉的自動駕駛系統獲準在整個歐盟使用",
-      "summary": [
-        "BBC World：特斯拉的自動駕駛系統獲準在整個歐盟使用",
-        "TechCrunch：特斯拉獲得歐盟銷售輔助駕駛軟體的許可",
-        "Wired：特斯拉駕駛員輔助系統在歐洲獲得批准——名稱更加誠實"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "特斯拉的自動駕駛系統獲準在整個歐盟使用",
-          "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "特斯拉獲得歐盟銷售輔助駕駛軟體的許可",
-          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
-        },
-        {
-          "source": "Wired",
-          "title": "特斯拉駕駛員輔助系統在歐洲獲得批准——名稱更加誠實",
-          "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "英偉達暫停向中國交付多款合規AI晶片",
       "summary": [
         "德國之聲：英偉達暫停向中國交付多款合規AI晶片",
@@ -306,7 +284,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "根據英國《金融時報》報道，帝國品牌拒絕了奧馳亞和日本菸草的收購要約",
       "summary": [
         "Investing.com：根據英國《金融時報》報道，帝國品牌拒絕了奧馳亞和日本菸草的收購要約",
@@ -327,7 +305,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "高市早苗與習近平在G20峰會場邊交談 時長約一分半",
       "summary": [
         "法廣RFI：高市早苗與習近平在G20峰會場邊交談 時長約一分半",
@@ -348,28 +326,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "甘迺迪機場兩架飛機相撞",
-      "summary": [
-        "Bloomberg Markets：甘迺迪機場兩架飛機相撞",
-        "Washington Post：紐約甘迺迪機場兩架客機在地面相撞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "甘迺迪機場兩架飛機相撞",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-15/two-planes-collide-at-jfk-airport-video"
-        },
-        {
-          "source": "Washington Post",
-          "title": "紐約甘迺迪機場兩架客機在地面相撞",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUk5kb09vVkxzUW1xRS1oZzdhb1BXUlRaaEhUckdaXzBHdl9ybmVqenhfRmFaMHRYSkRxbVBYMjk4ME9xYjJSaXBGQVQzam5TN0ZyTllvNkxIc0w4emRwZWhnd3VkR2JuMm1sQVdPdWhJU1JKQjZKWllRakRJSlNPeDk3NFNSdkhYNjRtMk1yU2RXdm9OY0pVU2VZcDRMQWlpMWQxUzk5LXpXYktnM2JheTE1YnVHenl6?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "title": "Spotify 宣佈推出新的 Audiobooks Plus 計劃，可提供額外 30 小時的短片時間",
       "summary": [
         "The Verge：Spotify 宣佈推出新的 Audiobooks Plus 計劃，可提供額外 30 小時的短片時間",
@@ -390,7 +347,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "次貸似曾相識？美國銀行認為 2008 年式的風險在人工智慧熱潮中正在累積。",
       "summary": [
         "MarketWatch：次貸似曾相識？美國銀行認為 2008 年式的風險在人工智慧熱潮中正在累積。",
@@ -411,7 +368,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "巴西、加拿大和墨西哥成立小組遏​​制川普影響力",
       "summary": [
         "Bloomberg Markets：巴西、加拿大和墨西哥成立小組遏​​制川普影響力",
@@ -432,7 +389,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "據報道，英偉達給了亞馬遜額外的時間來支付數十億美元的晶片費用——測試人工智慧的繁榮",
       "summary": [
         "MarketWatch：據報道，英偉達給了亞馬遜額外的時間來支付數十億美元的晶片費用——測試人工智慧的繁榮",
@@ -449,6 +406,48 @@
           "source": "Yahoo Finance",
           "title": "報告稱，英偉達給亞馬遜一年的時間來支付人工智慧晶片的費用",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSDdNY3BHeFhxekNhek5UbkpCNFdJblB1cHRSelhCaU90TExkcGlmeVZWQWRPM2x2cnRWU2NORUVqbnNYNm9FUDl6ek5EdGVrWnVmdDRPNk1qOHYxWWNDR3NMWnljTlEyZ1BaNTRIemwtZHJkdWd2cVhuM2plaWNUejdoZ0tfdW9OSkh5b3EwMFMwRlAy?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "《紐約時報》與Google簽署擴大人工智慧內容協議",
+      "summary": [
+        "Investing.com：《紐約時報》與Google簽署擴大人工智慧內容協議",
+        "The Verge：《紐約時報》與Google達成人工智慧授權協議"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "《紐約時報》與Google簽署擴大人工智慧內容協議",
+          "url": "https://www.investing.com/news/stock-market-news/new-york-times-signs-expanded-ai-content-deal-with-google-5087664"
+        },
+        {
+          "source": "The Verge",
+          "title": "《紐約時報》與Google達成人工智慧授權協議",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "維基媒體稱其硬體成本已“增加兩倍”，而人工智慧機器人流量也無濟於事",
+      "summary": [
+        "The Verge：維基媒體稱其硬體成本已“增加兩倍”，而人工智慧機器人流量也無濟於事",
+        "Ars Technica：隨著人工智慧資料中心價格上漲，維基百科出版商的硬體成本增加了兩倍"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Verge",
+          "title": "維基媒體稱其硬體成本已“增加兩倍”，而人工智慧機器人流量也無濟於事",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
+        },
+        {
+          "source": "Ars Technica",
+          "title": "隨著人工智慧資料中心價格上漲，維基百科出版商的硬體成本增加了兩倍",
+          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
         }
       ]
     }
