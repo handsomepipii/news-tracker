@@ -1,8 +1,62 @@
 {
-  "updated_at": "2026-12-17 05:56",
+  "updated_at": "2026-12-17 06:27",
   "taiwan": [
     {
       "rank": 1,
+      "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
+      "summary": [
+        "自由時報：美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
+        "經濟日報：美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
+        "ETtoday：美4州聯手提告AI巨頭！　OpenAI、Google及阿里巴巴列全列被告"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675137"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
+          "url": "https://money.udn.com/money/story/5599/9944971"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美4州聯手提告AI巨頭！　OpenAI、Google及阿里巴巴列全列被告",
+          "url": "https://www.ettoday.net/news/20261217/3290058.htm"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "美參議員追查輝達晶片是否流入中國　臺灣等10國列入調查",
+      "summary": [
+        "自由時報：美參議員追查輝達晶片是否流入中國　臺灣等10國列入調查",
+        "經濟日報：美參議員追查輝達晶片是否流入中國　臺灣等10國列入調查",
+        "ETtoday：美參議員追查輝達晶片流入中國軍方疑雲　臺灣等10國列入調查"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美參議員追查輝達晶片是否流入中國　臺灣等10國列入調查",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675145"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美參議員追查輝達晶片是否流入中國　臺灣等10國列入調查",
+          "url": "https://money.udn.com/money/story/5599/9944982"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美參議員追查輝達晶片流入中國軍方疑雲　臺灣等10國列入調查",
+          "url": "https://www.ettoday.net/news/20261217/3290057.htm"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "甲骨文資金無虞臺AI鏈沾光- 日報",
       "summary": [
         "工商時報：甲骨文資金無虞臺AI鏈沾光- 日報",
@@ -19,48 +73,6 @@
           "source": "自由時報",
           "title": "臺日經濟架構協議效應擴散 學者：臺灣民主同盟可期壯大",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5674900"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "臺日簽署經貿架構協議　聚焦經濟韌性、貿易便捷化等5大領域優先合作",
-      "summary": [
-        "ETtoday：臺日簽署經貿架構協議　聚焦經濟韌性、貿易便捷化等5大領域優先合作",
-        "公視新聞：臺日簽署經濟架構協議 列五大優先合作領域"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "臺日簽署經貿架構協議　聚焦經濟韌性、貿易便捷化等5大領域優先合作",
-          "url": "https://www.ettoday.net/news/20261216/3289930.htm"
-        },
-        {
-          "source": "公視新聞",
-          "title": "臺日簽署經濟架構協議 列五大優先合作領域",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmeUdjVEtyTkhjVEJWU3M4SlJwdkp5Y292YWZKVkR3YV85SmVGekF4UUQtcEp2WmMtQy04WHpYcVN4QmpPWVZLb09OUTZCYWM?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "三星裝置體驗部門首見虧損 600多名主管遭凍薪",
-      "summary": [
-        "經濟日報：三星裝置體驗部門首見虧損 600多名主管遭凍薪",
-        "自由時報：三星手機、家電部門連虧2季  600名高階主管慘遭凍薪"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "三星裝置體驗部門首見虧損 600多名主管遭凍薪",
-          "url": "https://money.udn.com/money/story/5599/9944345"
-        },
-        {
-          "source": "自由時報",
-          "title": "三星手機、家電部門連虧2季  600名高階主管慘遭凍薪",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675064"
         }
       ]
     },
@@ -192,22 +204,22 @@
     },
     {
       "rank": 10,
-      "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
+      "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
       "summary": [
-        "自由時報：美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
-        "經濟日報：美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告"
+        "自由時報：義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
+        "經濟日報：義大利加入各國行列禁兒少使用社媒　全球狀況一覽"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675137"
+          "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675141"
         },
         {
           "source": "經濟日報",
-          "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
-          "url": "https://money.udn.com/money/story/5599/9944971"
+          "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
+          "url": "https://money.udn.com/money/story/5599/9944977"
         }
       ]
     }
@@ -306,33 +318,6 @@
     },
     {
       "rank": 4,
-      "title": "臺灣稱已與日本簽署經濟框架協議",
-      "summary": [
-        "Investing.com：臺灣稱已與日本簽署經濟框架協議",
-        "法廣RFI：臺灣與日本簽署經濟協議，將加強半導體及AI領域合作",
-        "Nikkei Asia：中國緊張局勢中臺灣和日本簽署戰略經濟協議"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "臺灣稱已與日本簽署經濟框架協議",
-          "url": "https://www.investing.com/news/stock-market-news/taiwan-says-it-has-signed-economic-framework-agreement-with-japan-5089342"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "臺灣與日本簽署經濟協議，將加強半導體及AI領域合作",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261216-%E5%8F%B0%E7%81%A3%E8%88%87%E6%97%A5%E6%9C%AC%E7%B0%BD%E7%BD%B2%E7%B6%93%E6%BF%9F%E5%8D%94%E8%AD%B0%EF%BC%8C%E5%B0%87%E5%8A%A0%E5%BC%B7%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%8F%8Aai%E9%A0%98%E5%9F%9F%E5%90%88%E4%BD%9C"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "中國緊張局勢中臺灣和日本簽署戰略經濟協議",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDZpWEpsZ1NKQms1d2xNV1FfU1NUUGxKLXBTaHBoeV9Vak9WNEZITER4UHpWRkxpdXA0Q3NZV09UbHN2UUZuTXVyYXNWZmFUNXRfRU50OUpWNDhxNGlJeXpUM3RjZ2VXZGlqMlVOc0RHeW8yYVBNR0RPT2VZMnNjREthVW5RWi05ZWYzNGRlLUhWVFlaUVJjcEJsX2lHUzM3QlEzMzVR?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
       "summary": [
         "CNBC：最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
@@ -359,7 +344,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "獨家-谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
       "summary": [
         "Investing.com：獨家-谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
@@ -386,28 +371,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "朝鮮再次發射彈道導彈，分析人士稱趁G20峰會尋求關注",
-      "summary": [
-        "法廣RFI：朝鮮再次發射彈道導彈，分析人士稱趁G20峰會尋求關注",
-        "韓聯社：詳訊：朝鮮向西部海域發射近程彈道導彈"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "朝鮮再次發射彈道導彈，分析人士稱趁G20峰會尋求關注",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261216-%E6%9C%9D%E9%AE%AE%E5%86%8D%E6%AC%A1%E7%99%BC%E5%B0%84%E5%BD%88%E9%81%93%E5%B0%8E%E5%BD%88%EF%BC%8C%E5%88%86%E6%9E%90%E4%BA%BA%E5%A3%AB%E7%A8%B1%E8%B6%81g20%E5%B3%B0%E6%9C%83%E5%B0%8B%E6%B1%82%E9%97%9C%E6%B3%A8"
-        },
-        {
-          "source": "韓聯社",
-          "title": "詳訊：朝鮮向西部海域發射近程彈道導彈",
-          "url": "https://cn.yna.co.kr/view/ACK20261216003900881"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "title": "摩根大通金字塔的神秘意義",
       "summary": [
         "Financial Times：摩根大通金字塔的神秘意義",
@@ -428,7 +392,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "沙烏地阿拉伯 PIF 將聯合 EA 和 Savvy 建立電玩巨頭",
       "summary": [
         "Bloomberg Tech：沙烏地阿拉伯 PIF 將聯合 EA 和 Savvy 建立電玩巨頭",
@@ -449,7 +413,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "Coatue 領投的融資輪中 Ramp 估值達到 780 億美元",
       "summary": [
         "Bloomberg Tech：Coatue 領投的融資輪中 Ramp 估值達到 780 億美元",
@@ -466,6 +430,48 @@
           "source": "Investing.com",
           "title": "Ramp 在 Coatue 領投的 30 億美元融資中估值達到 780 億美元",
           "url": "https://www.investing.com/news/stock-market-news/ramp-hits-78-billion-valuation-in-3-billion-coatueled-funding-round--bloomberg-5090241"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "由於供應商面臨付款延遲，Stellantis 股價下跌",
+      "summary": [
+        "Investing.com：由於供應商面臨付款延遲，Stellantis 股價下跌",
+        "Yahoo Finance：由於供應商面臨付款延遲，Stellantis 股價下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "由於供應商面臨付款延遲，Stellantis 股價下跌",
+          "url": "https://www.investing.com/news/stock-market-news/stellantis-shares-fall-as-suppliers-face-payment-delays-5090369"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "由於供應商面臨付款延遲，Stellantis 股價下跌",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWZ3dVlfbkl2cV8xR3ZCYUVsZ0UxUGtqTk9reC0tbk1NNk9KU045NGVyQ2dpQTZodFozck9zTTBHaHhDLWlWNDVsUEdyVWM5WGIzZnRVOGxiMGdlMWxTSHpVSXFVMUZQaTFRX05YaHBOMEhtZC1jX1hjM2ZheDcwcnRQREhQWXhhN0dVWFZRSXJDUDhFNE9nTjlzS1N6Zk5VZC1uSA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中國稱唐納德·特朗普和習近平同意在晶片方面“合作”",
+      "summary": [
+        "Ars Technica：中國稱唐納德·特朗普和習近平同意在晶片方面“合作”",
+        "Yahoo Finance：中國稱川普發誓要在晶片領域「合作」後，半導體股上漲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Ars Technica",
+          "title": "中國稱唐納德·特朗普和習近平同意在晶片方面“合作”",
+          "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "中國稱川普發誓要在晶片領域「合作」後，半導體股上漲",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5"
         }
       ]
     }
