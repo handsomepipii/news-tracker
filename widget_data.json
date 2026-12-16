@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 00:56",
+  "updated_at": "2026-12-17 01:26",
   "taiwan": [
     {
       "rank": 1,
@@ -254,33 +254,6 @@
     },
     {
       "rank": 2,
-      "title": "新華社報道，川普表示美國願意向中國出口更多晶片",
-      "summary": [
-        "Investing.com：新華社報道，川普表示美國願意向中國出口更多晶片",
-        "CNBC：新華社稱，川普告訴習近平美國願意向中國出口更多晶片",
-        "法廣RFI：特朗普與習近平在G20峰會後共進晚餐，北京稱“美國願向中國出口更多晶片”"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "新華社報道，川普表示美國願意向中國出口更多晶片",
-          "url": "https://www.investing.com/news/stock-market-news/trump-says-us-willing-to-export-more-chips-to-china-xinhua-reports-5088905"
-        },
-        {
-          "source": "CNBC",
-          "title": "新華社稱，川普告訴習近平美國願意向中國出口更多晶片",
-          "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "特朗普與習近平在G20峰會後共進晚餐，北京稱“美國願向中國出口更多晶片”",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261216-%E7%89%B9%E6%9C%97%E6%99%AE%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E5%9C%A8g20%E5%B3%B0%E6%9C%83%E5%BE%8C%E5%85%B1%E9%80%B2%E6%99%9A%E9%A4%90%EF%BC%8C%E5%8C%97%E4%BA%AC%E7%A8%B1-%E7%BE%8E%E5%9C%8B%E9%A1%98%E5%90%91%E4%B8%AD%E5%9C%8B%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "中國稱川普和習近平同意在晶片方面“合作”",
       "summary": [
         "Financial Times：中國稱川普和習近平同意在晶片方面“合作”",
@@ -307,7 +280,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "臺灣稱已與日本簽署經濟框架協議",
       "summary": [
         "Investing.com：臺灣稱已與日本簽署經濟框架協議",
@@ -334,7 +307,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "美國五個州起訴美國和中國人工智慧巨頭，要求獨立安全監管",
       "summary": [
         "Investing.com：美國五個州起訴美國和中國人工智慧巨頭，要求獨立安全監管",
@@ -361,7 +334,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
       "summary": [
         "CNBC：最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
@@ -388,49 +361,28 @@
       ]
     },
     {
+      "rank": 6,
+      "title": "新華社稱，川普告訴習近平美國願意向中國出口更多晶片",
+      "summary": [
+        "CNBC：新華社稱，川普告訴習近平美國願意向中國出口更多晶片",
+        "法廣RFI：特朗普與習近平在G20峰會後共進晚餐，北京稱“美國願向中國出口更多晶片”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "新華社稱，川普告訴習近平美國願意向中國出口更多晶片",
+          "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "特朗普與習近平在G20峰會後共進晚餐，北京稱“美國願向中國出口更多晶片”",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261216-%E7%89%B9%E6%9C%97%E6%99%AE%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E5%9C%A8g20%E5%B3%B0%E6%9C%83%E5%BE%8C%E5%85%B1%E9%80%B2%E6%99%9A%E9%A4%90%EF%BC%8C%E5%8C%97%E4%BA%AC%E7%A8%B1-%E7%BE%8E%E5%9C%8B%E9%A1%98%E5%90%91%E4%B8%AD%E5%9C%8B%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87"
+        }
+      ]
+    },
+    {
       "rank": 7,
-      "title": "高一與習近平進行了 90 秒的交談",
-      "summary": [
-        "Bloomberg Markets：高一與習近平進行了 90 秒的交談",
-        "Nikkei Asia：日本高一在G20峰會上與習近平通話90秒"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "高一與習近平進行了 90 秒的交談",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-16/takaichi-gets-90-second-chat-with-xi-video"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "日本高一在G20峰會上與習近平通話90秒",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcjRNdDBKQUlUSnVWMjFwSFdNaER2TVhfLWtUekJNc1Iwc25RMWF2S0JXU2NfZjlpSWhmRlZjemRuU3FUcXlQeHFvWU90MDBzbGxNYkRveHBucy1fUl9hTHBwR0ctQWExNkhaRVhPWEZCU1lSY20zTG1QYV9hRllJQTlxS2ZUQ2ljYW9IUndPNjJwWHI3VjRFckxGUU5KZ29FZWJrZVo2VWVsRTFlNF9v?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "投資者尋找有望從 2027 年降息中受益的債券",
-      "summary": [
-        "Financial Times：投資者尋找有望從 2027 年降息中受益的債券",
-        "WSJ Markets：2027 年將是晶片支援債券年"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "投資者尋找有望從 2027 年降息中受益的債券",
-          "url": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1"
-        },
-        {
-          "source": "WSJ Markets",
-          "title": "2027 年將是晶片支援債券年",
-          "url": "https://www.wsj.com/finance/investing/2027-will-be-the-year-of-the-chip-backed-bond-4de4a291?mod=rss_markets_main"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "隨著客戶尋找優惠，人工智慧購物威脅零售忠誠度",
       "summary": [
         "Bloomberg Tech：隨著客戶尋找優惠，人工智慧購物威脅零售忠誠度",
@@ -451,7 +403,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "川普在 G20 峰會結束時會見習近平時表示，美國對人工智慧護欄的態度取決於中國",
       "summary": [
         "The Guardian：川普在 G20 峰會結束時會見習近平時表示，美國對人工智慧護欄的態度取決於中國",
@@ -468,6 +420,48 @@
           "source": "法廣RFI",
           "title": "特朗普：對人工智慧的全球監管應主要由美國和中國負責",
           "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261216-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%B0%8D%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9A%84%E5%85%A8%E7%90%83%E7%9B%A3%E7%AE%A1%E6%87%89%E4%B8%BB%E8%A6%81%E7%94%B1%E7%BE%8E%E5%9C%8B%E5%92%8C%E4%B8%AD%E5%9C%8B%E8%B2%A0%E8%B2%AC"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "摩根大通金字塔的神秘意義",
+      "summary": [
+        "Financial Times：摩根大通金字塔的神秘意義",
+        "WSJ Markets：檢視摩根大通擬議的金字塔形倫敦摩天大樓"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "摩根大通金字塔的神秘意義",
+          "url": "https://www.ft.com/content/d658d5f6-7f75-413c-9df8-98aeb9f67186?syn-25a6b1a6=1"
+        },
+        {
+          "source": "WSJ Markets",
+          "title": "檢視摩根大通擬議的金字塔形倫敦摩天大樓",
+          "url": "https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "沙烏地阿拉伯 PIF 將聯合 EA 和 Savvy 建立電玩巨頭",
+      "summary": [
+        "Bloomberg Tech：沙烏地阿拉伯 PIF 將聯合 EA 和 Savvy 建立電玩巨頭",
+        "Investing.com：沙烏地阿拉伯財富基金 PIF 聯合 EA 和 Savvy 建立電玩巨頭"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "沙烏地阿拉伯 PIF 將聯合 EA 和 Savvy 建立電玩巨頭",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-s-pif-to-unite-ea-and-savvy-to-create-video-game-giant"
+        },
+        {
+          "source": "Investing.com",
+          "title": "沙烏地阿拉伯財富基金 PIF 聯合 EA 和 Savvy 建立電玩巨頭",
+          "url": "https://www.investing.com/news/stock-market-news/saudi-wealth-fund-pif-combines-ea-savvy-to-create-video-game-giant-5090515"
         }
       ]
     }
