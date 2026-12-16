@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 22:55",
+  "updated_at": "2026-12-16 23:27",
   "taiwan": [
     {
       "rank": 1,
@@ -132,69 +132,6 @@
     },
     {
       "rank": 6,
-      "title": "川普G20盛情款待習近平 兩人互動熱絡卻缺實質進展",
-      "summary": [
-        "自由時報：川普G20盛情款待習近平 兩人互動熱絡卻缺實質進展",
-        "經濟日報：川普G20盛情款待習近平　兩人互動熱絡卻缺實質進展"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普G20盛情款待習近平 兩人互動熱絡卻缺實質進展",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5674207"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普G20盛情款待習近平　兩人互動熱絡卻缺實質進展",
-          "url": "https://money.udn.com/money/story/5599/9943109"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "NVIDIA推出開放式決策模式Nemotron 3.5 Decision，為AI代理自行預先定義選項做出決策",
-      "summary": [
-        "癮科技Cool3c：NVIDIA推出開放式決策模式Nemotron 3.5 Decision，為AI代理自行預先定義選項做出決策",
-        "科技報橘：NVIDIA觸發決策模型 Nemotron 3.5決策登場：快速、精準雙模式，AI代理小型決策更省"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "癮科技Cool3c",
-          "title": "NVIDIA推出開放式決策模式Nemotron 3.5 Decision，為AI代理自行預先定義選項做出決策",
-          "url": "https://www.cool3c.com/article/254907"
-        },
-        {
-          "source": "科技報橘",
-          "title": "NVIDIA觸發決策模型 Nemotron 3.5決策登場：快速、精準雙模式，AI代理小型決策更省",
-          "url": "https://techorange.com/2026/12/16/nvidia-nemotron-decision-model-for-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "期中選舉失利川普成跛腳鴨？英媒：駐美大使稱更像憤怒鳥",
-      "summary": [
-        "經濟日報：期中選舉失利川普成跛腳鴨？英媒：駐美大使稱更像憤怒鳥",
-        "自由時報：稱川普期中選後如「憤怒鳥」 英大使備忘錄外洩掀波"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "期中選舉失利川普成跛腳鴨？英媒：駐美大使稱更像憤怒鳥",
-          "url": "https://money.udn.com/money/story/5599/9943154"
-        },
-        {
-          "source": "自由時報",
-          "title": "稱川普期中選後如「憤怒鳥」 英大使備忘錄外洩掀波",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5674969"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "汪志冰犯罪手法出爐！ 找親友當人頭涉詐助理費 17年獲利1100萬",
       "summary": [
         "自由時報：汪志冰犯罪手法出爐！ 找親友當人頭涉詐助理費 17年獲利1100萬",
@@ -215,7 +152,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "臺船API網站遭駭客未經授權存取，緊急暫停對外連線",
       "summary": [
         "iThome：臺船API網站遭駭客未經授權存取，緊急暫停對外連線",
@@ -232,6 +169,69 @@
           "source": "公開資訊觀測站重訊",
           "title": "臺船API網站遭駭客未經授權存取，緊急暫停對外連線",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84YWtua0V4NnNyOHdISVE0SUZSeHF4eXhBcnY2VktZOFBNRV9FRWpMQnBOek1SUFV2U1pyUS1RVDlmNzlpQXhweWZGdlNHUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Anthropic揭露AI代理人規模已達員工人數8倍",
+      "summary": [
+        "iThome：Anthropic揭露AI代理人規模已達員工人數8倍",
+        "科技新報：Anthropic 公司 AI 代理量達員工八倍，卻出現代理自建官僚流程的「瞎忙」問題"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "Anthropic揭露AI代理人規模已達員工人數8倍",
+          "url": "https://www.ithome.com.tw/news/181366"
+        },
+        {
+          "source": "科技新報",
+          "title": "Anthropic 公司 AI 代理量達員工八倍，卻出現代理自建官僚流程的「瞎忙」問題",
+          "url": "https://technews.tw/2026/12/16/ai-agents-are-running-into-a-busywork-problem/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "澤倫斯基：若能終結俄烏戰爭願下臺並放棄連任- 國際",
+      "summary": [
+        "工商時報：澤倫斯基：若能終結俄烏戰爭願下臺並放棄連任- 國際",
+        "公視新聞：20261216 8點新世界 完整版｜回應蒲亭質疑執政合法性，澤倫斯基：若俄同意停戰，願辭職永不參選"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "澤倫斯基：若能終結俄烏戰爭願下臺並放棄連任- 國際",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kc2dybTdPTk1JbjE3ZGxJMGVGazMxdV9hUnc3YUJQT1puVEYwa1FtOWFIdGtPdEpFM09yUVRuZXh4TkRVNGZzdnh4MUtOYWFxektKT1hGREtNckx0TjQ0?oc=5"
+        },
+        {
+          "source": "公視新聞",
+          "title": "20261216 8點新世界 完整版｜回應蒲亭質疑執政合法性，澤倫斯基：若俄同意停戰，願辭職永不參選",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QWGljM00tbjQtVzBmNTNFdi1obTZzVlJSaWhaUWFHSU1QS0puLURFTDFRNGpuZjZTYnROY05FdjFvMm04a00taGZGOA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "慘！美佛州4個月大女嬰 托育中心遭浣熊襲擊致死",
+      "summary": [
+        "自由時報：慘！美佛州4個月大女嬰 托育中心遭浣熊襲擊致死",
+        "經濟日報：美4個月大女嬰遭寵物浣熊咬死！上月曾咬傷孩童 託兒所仍任牠亂走"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "慘！美佛州4個月大女嬰 托育中心遭浣熊襲擊致死",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5674245"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美4個月大女嬰遭寵物浣熊咬死！上月曾咬傷孩童 託兒所仍任牠亂走",
+          "url": "https://money.udn.com/money/story/5599/9943533"
         }
       ]
     }
@@ -266,27 +266,60 @@
     },
     {
       "rank": 2,
-      "title": "臺積電選擇德州布拉索斯縣投資 226 億美元建造晶片工廠",
+      "title": "中國稱川普和習近平同意在晶片方面“合作”",
       "summary": [
-        "Investing.com：臺積電選擇德州布拉索斯縣投資 226 億美元建造晶片工廠",
-        "Nikkei Asia：州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區"
+        "Financial Times：中國稱川普和習近平同意在晶片方面“合作”",
+        "Nikkei Asia：中國表示，川普和習近平承諾在今年最後一次峰會上進行晶片合作",
+        "Ars Technica：中國稱唐納德·特朗普和習近平同意在晶片方面“合作”"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "臺積電選擇德州布拉索斯縣投資 226 億美元建造晶片工廠",
-          "url": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-site-for-226-bln-chip-plant-in-brazos-county-93CH-5088790"
+          "source": "Financial Times",
+          "title": "中國稱川普和習近平同意在晶片方面“合作”",
+          "url": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1"
         },
         {
           "source": "Nikkei Asia",
-          "title": "州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQktCazFwVTBodWtTeENjT3JCVThYMUxOWW9PcHdpX245cEYzSTZOSk4tNFlKMkg2NFBqcHhuT1lIXzZ6cC16WDQtQzcwSU85Z0hpVllTNnZodkp0cFhyUHFnZmI1Y1gzM3Q1cDRCMVJhbmRBUkhFcWd3TVoxVWFDTWdJS2ZNMldwUG04WDRRUVVEbFFaei1Mb1I4WVVwUnB2N3Q3RFEtcDZwU01BSWo4?oc=5"
+          "title": "中國表示，川普和習近平承諾在今年最後一次峰會上進行晶片合作",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWGkyRXoxRlRGQk9mbUFMclI4MDBHX2tsamkwMVVIejVRb3lEVWtxTGhyLWpNaXdJRkhfTUJROTFpdE5DMlNyRGNUTXNqa3R3SG1KSkNRTTkxMG11am1vTW9CT3FLQkJLZUN1LWtpS2NyNVVVa3doa00xWHk5enFrT0lQOXhGbGUyQktwRGFfSEFRMFV2RERYSlFZQXNIVzBDZ2xsOHg3UHg5cjY5UmdfcGpXQzJMOUs3N25tU2Vn?oc=5"
+        },
+        {
+          "source": "Ars Technica",
+          "title": "中國稱唐納德·特朗普和習近平同意在晶片方面“合作”",
+          "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
         }
       ]
     },
     {
       "rank": 3,
+      "title": "最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
+      "summary": [
+        "CNBC：最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
+        "BBC World：最高法院同意審理川普對 E Jean Carroll 案的上訴",
+        "Washington Post：最高法院將審理川普推翻 E. Jean Carroll 案 8,300 萬美元判決的請求"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
+          "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html"
+        },
+        {
+          "source": "BBC World",
+          "title": "最高法院同意審理川普對 E Jean Carroll 案的上訴",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Washington Post",
+          "title": "最高法院將審理川普推翻 E. Jean Carroll 案 8,300 萬美元判決的請求",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHdqdFR4aTB6RGFSY255YnV4eHhITzNNWm9zYVRILUM2bjl4QXZad2hUdjc0eUVnSUVhZHBmMnFvUHV3OEd4MjhkZXJUV1BZRDhKRThURUR2dzhRUk9LVG5tZzNXaU9zeGZIMF9RaUJWcGtfblhpVmF0TFFROWI5ZldZZXlaVG5sdGZIWlZZYjhRRFhKelM4TnB2aS1EOWt5NkVJd2VWZno3U0FocE5IZDdyd1ZKM2k4RFVn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "高一與習近平進行了 90 秒的交談",
       "summary": [
         "Bloomberg Markets：高一與習近平進行了 90 秒的交談",
@@ -307,7 +340,28 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "title": "州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區",
+      "summary": [
+        "Investing.com：州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區",
+        "Nikkei Asia：州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區",
+          "url": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says-5088807"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQktCazFwVTBodWtTeENjT3JCVThYMUxOWW9PcHdpX245cEYzSTZOSk4tNFlKMkg2NFBqcHhuT1lIXzZ6cC16WDQtQzcwSU85Z0hpVllTNnZodkp0cFhyUHFnZmI1Y1gzM3Q1cDRCMVJhbmRBUkhFcWd3TVoxVWFDTWdJS2ZNMldwUG04WDRRUVVEbFFaei1Mb1I4WVVwUnB2N3Q3RFEtcDZwU01BSWo4?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "投資者尋找有望從 2027 年降息中受益的債券",
       "summary": [
         "Financial Times：投資者尋找有望從 2027 年降息中受益的債券",
@@ -328,28 +382,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "中國稱川普和習近平同意在晶片方面“合作”",
-      "summary": [
-        "Financial Times：中國稱川普和習近平同意在晶片方面“合作”",
-        "Nikkei Asia：中國表示，川普和習近平承諾在今年最後一次峰會上進行晶片合作"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "中國稱川普和習近平同意在晶片方面“合作”",
-          "url": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "中國表示，川普和習近平承諾在今年最後一次峰會上進行晶片合作",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWGkyRXoxRlRGQk9mbUFMclI4MDBHX2tsamkwMVVIejVRb3lEVWtxTGhyLWpNaXdJRkhfTUJROTFpdE5DMlNyRGNUTXNqa3R3SG1KSkNRTTkxMG11am1vTW9CT3FLQkJLZUN1LWtpS2NyNVVVa3doa00xWHk5enFrT0lQOXhGbGUyQktwRGFfSEFRMFV2RERYSlFZQXNIVzBDZ2xsOHg3UHg5cjY5UmdfcGpXQzJMOUs3N25tU2Vn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "title": "隨著客戶尋找優惠，人工智慧購物威脅零售忠誠度",
       "summary": [
         "Bloomberg Tech：隨著客戶尋找優惠，人工智慧購物威脅零售忠誠度",
@@ -370,7 +403,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "川普在 G20 峰會結束時會見習近平時表示，美國對人工智慧護欄的態度取決於中國",
       "summary": [
         "The Guardian：川普在 G20 峰會結束時會見習近平時表示，美國對人工智慧護欄的態度取決於中國",
@@ -391,7 +424,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "title": "臺灣稱已與日本簽署經濟框架協議",
+      "summary": [
+        "Investing.com：臺灣稱已與日本簽署經濟框架協議",
+        "法廣RFI：臺灣與日本簽署經濟協議，將加強半導體及AI領域合作"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "臺灣稱已與日本簽署經濟框架協議",
+          "url": "https://www.investing.com/news/stock-market-news/taiwan-says-it-has-signed-economic-framework-agreement-with-japan-5089342"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "臺灣與日本簽署經濟協議，將加強半導體及AI領域合作",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261216-%E5%8F%B0%E7%81%A3%E8%88%87%E6%97%A5%E6%9C%AC%E7%B0%BD%E7%BD%B2%E7%B6%93%E6%BF%9F%E5%8D%94%E8%AD%B0%EF%BC%8C%E5%B0%87%E5%8A%A0%E5%BC%B7%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%8F%8Aai%E9%A0%98%E5%9F%9F%E5%90%88%E4%BD%9C"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "Coatue 領投的融資輪中 Ramp 估值達到 780 億美元",
       "summary": [
         "Bloomberg Tech：Coatue 領投的融資輪中 Ramp 估值達到 780 億美元",
@@ -408,48 +462,6 @@
           "source": "Investing.com",
           "title": "Ramp 在 Coatue 領投的 30 億美元融資中估值達到 780 億美元",
           "url": "https://www.investing.com/news/stock-market-news/ramp-hits-78-billion-valuation-in-3-billion-coatueled-funding-round--bloomberg-5090241"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美國五個州起訴美國和中國人工智慧巨頭，要求獨立安全監管",
-      "summary": [
-        "Investing.com：美國五個州起訴美國和中國人工智慧巨頭，要求獨立安全監管",
-        "The Guardian：四個州起訴美國和中國人工智慧巨頭，要求安全監管"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "美國五個州起訴美國和中國人工智慧巨頭，要求獨立安全監管",
-          "url": "https://www.investing.com/news/stock-market-news/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-5089889"
-        },
-        {
-          "source": "The Guardian",
-          "title": "四個州起訴美國和中國人工智慧巨頭，要求安全監管",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQelBtdlN6WlhBNW43OWdiOHF1OFJoT0J5LWlkVUVkVzc0WTRFdm92T2REUmFobmJ1bFdKaWUwdnNmYXFYWG5KTGlickMwQTJWcVVEd2VvdGhZY3ItWnFEb3B4N01RcjZGQVRNTHpwT1NkSXdOWngzWGZ6bGdJaG1ZYm5hVXY?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "蘋果宣佈與美光達成 85 億美元的記憶體交易",
-      "summary": [
-        "CNBC：蘋果宣佈與美光達成 85 億美元的記憶體交易",
-        "Investing.com：美光與蘋果簽署價值 85 億美元的美國製造記憶體晶片協議"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "蘋果宣佈與美光達成 85 億美元的記憶體交易",
-          "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美光與蘋果簽署價值 85 億美元的美國製造記憶體晶片協議",
-          "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
         }
       ]
     }
