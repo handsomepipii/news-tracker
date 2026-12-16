@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 12:26",
+  "updated_at": "2026-12-16 12:56",
   "taiwan": [
     {
       "rank": 1,
@@ -299,6 +299,33 @@
     },
     {
       "rank": 2,
+      "title": "特斯拉獲得歐盟銷售輔助駕駛軟體的許可",
+      "summary": [
+        "TechCrunch：特斯拉獲得歐盟銷售輔助駕駛軟體的許可",
+        "Wired：特斯拉駕駛員輔助系統在歐洲獲得批准——名稱更加誠實",
+        "BBC中文：特斯拉自動駕駛系統獲準在歐盟全境使用"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "特斯拉獲得歐盟銷售輔助駕駛軟體的許可",
+          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+        },
+        {
+          "source": "Wired",
+          "title": "特斯拉駕駛員輔助系統在歐洲獲得批准——名稱更加誠實",
+          "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/"
+        },
+        {
+          "source": "BBC中文",
+          "title": "特斯拉自動駕駛系統獲準在歐盟全境使用",
+          "url": "https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "根據英國《金融時報》報道，帝國品牌拒絕了奧馳亞和日本菸草的收購要約",
       "summary": [
         "Investing.com：根據英國《金融時報》報道，帝國品牌拒絕了奧馳亞和日本菸草的收購要約",
@@ -319,7 +346,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "高市早苗與習近平在G20峰會場邊交談 時長約一分半",
       "summary": [
         "法廣RFI：高市早苗與習近平在G20峰會場邊交談 時長約一分半",
@@ -340,7 +367,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "雅培稱臺積電將斥資 226 億美元在德州建立晶片製造基地",
       "summary": [
         "Bloomberg Tech：雅培稱臺積電將斥資 226 億美元在德州建立晶片製造基地",
@@ -361,7 +388,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "據報道，英偉達給了亞馬遜額外的時間來支付數十億美元的晶片費用——測試人工智慧的繁榮",
       "summary": [
         "MarketWatch：據報道，英偉達給了亞馬遜額外的時間來支付數十億美元的晶片費用——測試人工智慧的繁榮",
@@ -382,7 +409,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "《紐約時報》與Google簽署擴大人工智慧內容協議",
       "summary": [
         "Investing.com：《紐約時報》與Google簽署擴大人工智慧內容協議",
@@ -403,7 +430,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "維基媒體稱其硬體成本已“增加兩倍”，而人工智慧機器人流量也無濟於事",
       "summary": [
         "The Verge：維基媒體稱其硬體成本已“增加兩倍”，而人工智慧機器人流量也無濟於事",
@@ -424,7 +451,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "伊隆馬斯克征服太空後希望成為你的手機運營商",
       "summary": [
         "Bloomberg Markets：伊隆馬斯克征服太空後希望成為你的手機運營商",
@@ -441,27 +468,6 @@
           "source": "Bloomberg Tech",
           "title": "伊隆馬斯克希望成為你的手機營運商",
           "url": "https://www.bloomberg.com/news/videos/2026-12-15/elon-musk-wants-to-be-your-phone-carrier-video"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "特斯拉獲得歐盟銷售輔助駕駛軟體的許可",
-      "summary": [
-        "TechCrunch：特斯拉獲得歐盟銷售輔助駕駛軟體的許可",
-        "Wired：特斯拉駕駛員輔助系統在歐洲獲得批准——名稱更加誠實"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TechCrunch",
-          "title": "特斯拉獲得歐盟銷售輔助駕駛軟體的許可",
-          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
-        },
-        {
-          "source": "Wired",
-          "title": "特斯拉駕駛員輔助系統在歐洲獲得批准——名稱更加誠實",
-          "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/"
         }
       ]
     },
