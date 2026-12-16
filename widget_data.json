@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:26",
+  "updated_at": "2026-12-16 16:56",
   "taiwan": [
     {
       "rank": 1,
@@ -289,27 +289,6 @@
     },
     {
       "rank": 2,
-      "title": "微軟 AI Copilot 每週活躍使用者數突破 8,000 萬",
-      "summary": [
-        "Bloomberg Tech：微軟 AI Copilot 每週活躍使用者數突破 8,000 萬",
-        "Investing.com：Microsoft Copilot 每週使用者數達到 8,000 萬，較去年同期成長一倍多"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "微軟 AI Copilot 每週活躍使用者數突破 8,000 萬",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users"
-        },
-        {
-          "source": "Investing.com",
-          "title": "Microsoft Copilot 每週使用者數達到 8,000 萬，較去年同期成長一倍多",
-          "url": "https://www.investing.com/news/stock-market-news/microsoft-copilot-hits-80m-weekly-users-more-than-doubling-yoy-5088187"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "G20閉幕，隨後舉行主席會議和中美峰會",
       "summary": [
         "NHK新聞：G20閉幕，隨後舉行主席會議和中美峰會",
@@ -330,7 +309,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "邊境巡邏人員被控在明尼阿波利斯槍擊亞歷克斯·普雷蒂謀殺案",
       "summary": [
         "Washington Post：邊境巡邏人員被控在明尼阿波利斯槍擊亞歷克斯·普雷蒂謀殺案",
@@ -351,7 +330,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Allstate 上個月遭受疑似人工智慧驅動的網路攻擊",
       "summary": [
         "Bloomberg Tech：Allstate 上個月遭受疑似人工智慧驅動的網路攻擊",
@@ -372,7 +351,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "川普稱他與中國國家主席習近平談及了英偉達的黃仁勳",
       "summary": [
         "Investing.com：川普稱他與中國國家主席習近平談及了英偉達的黃仁勳",
@@ -393,7 +372,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Anthropic 表示，人類已經無法跟上人工智慧的步伐了",
       "summary": [
         "BBC World：Anthropic 表示，人類已經無法跟上人工智慧的步伐了",
@@ -414,7 +393,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "11月貿易差額：逆差12,166億日元，連續7個月逆差",
       "summary": [
         "NHK新聞：11月貿易差額：逆差12,166億日元，連續7個月逆差",
@@ -435,7 +414,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "帝國拒絕最初收購要約後日本菸草股價下跌",
       "summary": [
         "Bloomberg Markets：帝國拒絕最初收購要約後日本菸草股價下跌",
@@ -456,7 +435,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "新華社報道，川普表示美國願意向中國出口更多晶片",
       "summary": [
         "Investing.com：新華社報道，川普表示美國願意向中國出口更多晶片",
@@ -473,6 +452,27 @@
           "source": "CNBC",
           "title": "新華社稱，川普告訴習近平美國願意向中國出口更多晶片",
           "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中國稱川普和習近平同意在晶片方面“合作”",
+      "summary": [
+        "Financial Times：中國稱川普和習近平同意在晶片方面“合作”",
+        "Nikkei Asia：中國表示，川普和習近平承諾在今年最後一次峰會上進行晶片合作"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "中國稱川普和習近平同意在晶片方面“合作”",
+          "url": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "中國表示，川普和習近平承諾在今年最後一次峰會上進行晶片合作",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWGkyRXoxRlRGQk9mbUFMclI4MDBHX2tsamkwMVVIejVRb3lEVWtxTGhyLWpNaXdJRkhfTUJROTFpdE5DMlNyRGNUTXNqa3R3SG1KSkNRTTkxMG11am1vTW9CT3FLQkJLZUN1LWtpS2NyNVVVa3doa00xWHk5enFrT0lQOXhGbGUyQktwRGFfSEFRMFV2RERYSlFZQXNIVzBDZ2xsOHg3UHg5cjY5UmdfcGpXQzJMOUs3N25tU2Vn?oc=5"
         }
       ]
     }
