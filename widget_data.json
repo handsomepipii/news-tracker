@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 13:57",
+  "updated_at": "2026-12-16 14:26",
   "taiwan": [
     {
       "rank": 1,
@@ -332,27 +332,6 @@
     },
     {
       "rank": 3,
-      "title": "帝國菸草公司拒絕日本菸草公司奧馳亞的初步收購要約：英國《金融時報》",
-      "summary": [
-        "Bloomberg Markets：帝國菸草公司拒絕日本菸草公司奧馳亞的初步收購要約：英國《金融時報》",
-        "Investing.com：帝國品牌拒絕收購要約的報導導致日本菸草股價下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "帝國菸草公司拒絕日本菸草公司奧馳亞的初步收購要約：英國《金融時報》",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-15/imperial-rejects-initial-bid-from-altria-japan-tobacco-ft"
-        },
-        {
-          "source": "Investing.com",
-          "title": "帝國品牌拒絕收購要約的報導導致日本菸草股價下跌",
-          "url": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-fall-on-report-of-imperial-brands-rejecting-takeover-bid-5088891"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "雅培稱臺積電將斥資 226 億美元在德州建立晶片製造基地",
       "summary": [
         "Bloomberg Tech：雅培稱臺積電將斥資 226 億美元在德州建立晶片製造基地",
@@ -373,7 +352,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "特斯拉駕駛員輔助系統在歐洲獲得批准——名稱更加誠實",
       "summary": [
         "Wired：特斯拉駕駛員輔助系統在歐洲獲得批准——名稱更加誠實",
@@ -394,7 +373,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "微軟 AI Copilot 每週活躍使用者數突破 8,000 萬",
       "summary": [
         "Bloomberg Tech：微軟 AI Copilot 每週活躍使用者數突破 8,000 萬",
@@ -415,7 +394,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "G20閉幕，隨後舉行主席會議和中美峰會",
       "summary": [
         "NHK新聞：G20閉幕，隨後舉行主席會議和中美峰會",
@@ -436,7 +415,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Allstate 上個月遭受疑似人工智慧驅動的網路攻擊",
       "summary": [
         "Bloomberg Tech：Allstate 上個月遭受疑似人工智慧驅動的網路攻擊",
@@ -457,7 +436,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "川普稱他與中國國家主席習近平談及了英偉達的黃仁勳",
       "summary": [
         "Investing.com：川普稱他與中國國家主席習近平談及了英偉達的黃仁勳",
@@ -478,7 +457,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Anthropic 表示，人類已經無法跟上人工智慧的步伐了",
       "summary": [
         "BBC World：Anthropic 表示，人類已經無法跟上人工智慧的步伐了",
@@ -495,6 +474,27 @@
           "source": "BBC中文",
           "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
           "url": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "11月貿易差額：逆差12,166億日元，連續7個月逆差",
+      "summary": [
+        "NHK新聞：11月貿易差額：逆差12,166億日元，連續7個月逆差",
+        "Nikkei Asia：日本11月連續7個月出現貿易逆差"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "11月貿易差額：逆差12,166億日元，連續7個月逆差",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261216de92212"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "日本11月連續7個月出現貿易逆差",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ1VRazdsZFhkYjdrdjJCWUZuMXpSalAyTGRsMC1ycXhSeFRsNjdQSzM1ZmZ2VlE5WkxBQXp2QjQtSktBX1BpaU5TUjNuMzctN0E0ZmplZ3RvTlA5TXJfMzNYVlVFVk9VQ1dMOFJSQTBBVXBaM2psZmNyMEN2MmFnd09uN3Rxc1JkWGE0anpMWHpBQjQtbDZ0UE5hbEZ4T3JnaGc?oc=5"
         }
       ]
     }
