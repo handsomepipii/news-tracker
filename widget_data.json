@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 20:27",
+  "updated_at": "2026-12-16 20:56",
   "taiwan": [
     {
       "rank": 1,
@@ -175,48 +175,6 @@
     },
     {
       "rank": 7,
-      "title": "蘋果剛推iOS 27.3更新就傳出現隱私防護漏洞！這功能可能洩露真實IP",
-      "summary": [
-        "自由時報：蘋果剛推iOS 27.3更新就傳出現隱私防護漏洞！這功能可能洩露真實IP",
-        "ETtoday：蘋果iOS 27.3傳重新觸發舊漏洞　iCloud私密轉送無法隱藏IP"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "蘋果剛推iOS 27.3更新就傳出現隱私防護漏洞！這功能可能洩露真實IP",
-          "url": "https://3c.ltn.com.tw/news/68664"
-        },
-        {
-          "source": "ETtoday",
-          "title": "蘋果iOS 27.3傳重新觸發舊漏洞　iCloud私密轉送無法隱藏IP",
-          "url": "https://www.ettoday.net/news/20261216/3289470.htm"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "假職缺真參軍　科技巨頭聯手揭露俄企濫用AI設招募陷阱",
-      "summary": [
-        "經濟日報：假職缺真參軍　科技巨頭聯手揭露俄企濫用AI設招募陷阱",
-        "科技新報：假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "假職缺真參軍　科技巨頭聯手揭露俄企濫用AI設招募陷阱",
-          "url": "https://money.udn.com/money/story/5599/9942679"
-        },
-        {
-          "source": "科技新報",
-          "title": "假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱",
-          "url": "https://infosecu.technews.tw/2026/12/16/tech-giants-expose-russian-ai-recruitment-traps/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "MLCC供不應求村田：\"1兆\"投資計畫有上修空間- 新聞",
       "summary": [
         "MoneyDJ理財網：MLCC供不應求村田：\"1兆\"投資計畫有上修空間- 新聞",
@@ -237,7 +195,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "Gemini電腦版大升級！ Mac付費功能變免費【Windows按2鍵出叫AI】",
       "summary": [
         "自由時報：Gemini電腦版大升級！ Mac付費功能變免費【Windows按2鍵出叫AI】",
@@ -254,6 +212,48 @@
           "source": "INSIDE硬塞",
           "title": "Mac版Gemini迎重大更新！免費開放電腦操作、整合Apple App",
           "url": "https://www.inside.com.tw/article/43185-google-gemini-mac-free-computer-use-apple-apps"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "涉中GEODNET定位站涵蓋70軍事營區 國安局聯手部會全面查緝",
+      "summary": [
+        "自由時報：涉中GEODNET定位站涵蓋70軍事營區 國安局聯手部會全面查緝",
+        "科技新報：境外業者導航基準站可涵蓋 70 座軍營，國安局掌握位置全面查緝"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "涉中GEODNET定位站涵蓋70軍事營區 國安局聯手部會全面查緝",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674075"
+        },
+        {
+          "source": "科技新報",
+          "title": "境外業者導航基準站可涵蓋 70 座軍營，國安局掌握位置全面查緝",
+          "url": "https://technews.tw/2026/12/16/foreign-navigation-stations-cover-military-camps-nsb-crackdown/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "首波冷氣團週末報到！1圖看氣溫大跳水逾10度 濕冷恐拖到週二",
+      "summary": [
+        "自由時報：首波冷氣團週末報到！1圖看氣溫大跳水逾10度 濕冷恐拖到週二",
+        "ETtoday：明天全臺濕答答「2地防大雨」　週末首波冷氣團探10度"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "首波冷氣團週末報到！1圖看氣溫大跳水逾10度 濕冷恐拖到週二",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5674066"
+        },
+        {
+          "source": "ETtoday",
+          "title": "明天全臺濕答答「2地防大雨」　週末首波冷氣團探10度",
+          "url": "https://www.ettoday.net/news/20261216/3289852.htm"
         }
       ]
     }
@@ -288,22 +288,22 @@
     },
     {
       "rank": 2,
-      "title": "臺積電在德州選址興建價值 226 億美元的晶片製造廠",
+      "title": "臺積電選擇德州布拉索斯縣投資 226 億美元建造晶片工廠",
       "summary": [
-        "Bloomberg Tech：臺積電在德州選址興建價值 226 億美元的晶片製造廠",
-        "Investing.com：臺積電選擇德州布拉索斯縣投資 226 億美元建造晶片工廠"
+        "Investing.com：臺積電選擇德州布拉索斯縣投資 226 億美元建造晶片工廠",
+        "Nikkei Asia：州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "臺積電在德州選址興建價值 226 億美元的晶片製造廠",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas"
-        },
-        {
           "source": "Investing.com",
           "title": "臺積電選擇德州布拉索斯縣投資 226 億美元建造晶片工廠",
           "url": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-site-for-226-bln-chip-plant-in-brazos-county-93CH-5088790"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQktCazFwVTBodWtTeENjT3JCVThYMUxOWW9PcHdpX245cEYzSTZOSk4tNFlKMkg2NFBqcHhuT1lIXzZ6cC16WDQtQzcwSU85Z0hpVllTNnZodkp0cFhyUHFnZmI1Y1gzM3Q1cDRCMVJhbmRBUkhFcWd3TVoxVWFDTWdJS2ZNMldwUG04WDRRUVVEbFFaei1Mb1I4WVVwUnB2N3Q3RFEtcDZwU01BSWo4?oc=5"
         }
       ]
     },
@@ -393,27 +393,6 @@
     },
     {
       "rank": 7,
-      "title": "州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區",
-      "summary": [
-        "Investing.com：州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區",
-        "Nikkei Asia：州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區",
-          "url": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says-5088807"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "州長表示，臺積電選擇德州建設價值 226 億美元的新晶片園區",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQktCazFwVTBodWtTeENjT3JCVThYMUxOWW9PcHdpX245cEYzSTZOSk4tNFlKMkg2NFBqcHhuT1lIXzZ6cC16WDQtQzcwSU85Z0hpVllTNnZodkp0cFhyUHFnZmI1Y1gzM3Q1cDRCMVJhbmRBUkhFcWd3TVoxVWFDTWdJS2ZNMldwUG04WDRRUVVEbFFaei1Mb1I4WVVwUnB2N3Q3RFEtcDZwU01BSWo4?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "投資者尋找有望從 2027 年降息中受益的債券",
       "summary": [
         "Financial Times：投資者尋找有望從 2027 年降息中受益的債券",
@@ -434,7 +413,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "中國稱川普和習近平同意在晶片方面“合作”",
       "summary": [
         "Financial Times：中國稱川普和習近平同意在晶片方面“合作”",
@@ -455,7 +434,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "隨著客戶尋找優惠，人工智慧購物威脅零售忠誠度",
       "summary": [
         "Bloomberg Tech：隨著客戶尋找優惠，人工智慧購物威脅零售忠誠度",
@@ -472,6 +451,27 @@
           "source": "The Verge",
           "title": "人工智慧購物有問題、混亂，但也許對商業很有好處",
           "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普在 G20 峰會結束時會見習近平時表示，美國對人工智慧護欄的態度取決於中國",
+      "summary": [
+        "The Guardian：川普在 G20 峰會結束時會見習近平時表示，美國對人工智慧護欄的態度取決於中國",
+        "法廣RFI：特朗普：對人工智慧的全球監管應主要由美國和中國負責"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "川普在 G20 峰會結束時會見習近平時表示，美國對人工智慧護欄的態度取決於中國",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM2ZqcGhsVUF2UEF0aGIyX3FNSlhmZFg3ODVwOEo2ekJrWFN6ZVZYNEc4ZzZsU0ttdmtRbU13eVNEN3hab1Zud2NmQUlqMTc0V1ZFUFNhMEhvaGxOSnZXNHlPb1ZEWDhkTDF3Unh3ZTVYQU1KLVhtTDJjMTRFTHFOVEVBQjEtRjBaeWZOczd4ZWVUaWhiU2c?oc=5"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "特朗普：對人工智慧的全球監管應主要由美國和中國負責",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261216-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%B0%8D%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9A%84%E5%85%A8%E7%90%83%E7%9B%A3%E7%AE%A1%E6%87%89%E4%B8%BB%E8%A6%81%E7%94%B1%E7%BE%8E%E5%9C%8B%E5%92%8C%E4%B8%AD%E5%9C%8B%E8%B2%A0%E8%B2%AC"
         }
       ]
     }
