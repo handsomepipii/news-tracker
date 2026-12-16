@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 22:26",
+  "updated_at": "2026-12-16 22:55",
   "taiwan": [
     {
       "rank": 1,
@@ -84,6 +84,33 @@
     },
     {
       "rank": 4,
+      "title": "臺日簽署經濟架構協議  行政院：5大優先領域展開合作",
+      "summary": [
+        "自由時報：臺日簽署經濟架構協議  行政院：5大優先領域展開合作",
+        "ETtoday：臺日簽署經貿架構協議　聚焦經濟韌性、貿易便捷化等5大領域優先合作",
+        "公視新聞：臺日簽署經濟架構協議 列五大優先合作領域"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺日簽署經濟架構協議  行政院：5大優先領域展開合作",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674811"
+        },
+        {
+          "source": "ETtoday",
+          "title": "臺日簽署經貿架構協議　聚焦經濟韌性、貿易便捷化等5大領域優先合作",
+          "url": "https://www.ettoday.net/news/20261216/3289930.htm"
+        },
+        {
+          "source": "公視新聞",
+          "title": "臺日簽署經濟架構協議 列五大優先合作領域",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmeUdjVEtyTkhjVEJWU3M4SlJwdkp5Y292YWZKVkR3YV85SmVGekF4UUQtcEp2WmMtQy04WHpYcVN4QmpPWVZLb09OUTZCYWM?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "臺灣農會百大精品 雲林虎霸王花生2口味入選",
       "summary": [
         "自由時報：臺灣農會百大精品 雲林虎霸王花生2口味入選",
@@ -104,112 +131,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "猥褻女法官判刑1年10月定讞！　資深法官「蔡董」近日將入獄",
-      "summary": [
-        "ETtoday：猥褻女法官判刑1年10月定讞！　資深法官「蔡董」近日將入獄",
-        "自由時報：法官蔡明宏強制猥褻女同事判1年10月確定 最快年底入監"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "猥褻女法官判刑1年10月定讞！　資深法官「蔡董」近日將入獄",
-          "url": "https://www.ettoday.net/news/20261216/3289542.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "法官蔡明宏強制猥褻女同事判1年10月確定 最快年底入監",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5674250"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "title": "明年起交通罰鍰100%挹注道安　估每年200億元",
-      "summary": [
-        "ETtoday：明年起交通罰鍰100%挹注道安　估每年200億元",
-        "自由時報：明年起實施交通罰鍰「100％用在道安」 交通部估每年挹注200億元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "明年起交通罰鍰100%挹注道安　估每年200億元",
-          "url": "https://www.ettoday.net/news/20261216/3289548.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "明年起實施交通罰鍰「100％用在道安」 交通部估每年挹注200億元",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5674215"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "開發口服諾羅病毒候選疫苗二期！高階疫苗與 Vaxart 達成區域獨家授權",
-      "summary": [
-        "科技新報：開發口服諾羅病毒候選疫苗二期！高階疫苗與 Vaxart 達成區域獨家授權",
-        "自由時報：高階疫苗攜手美國藥廠 推進口服諾羅病毒候選疫苗開發"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "開發口服諾羅病毒候選疫苗二期！高階疫苗與 Vaxart 達成區域獨家授權",
-          "url": "https://finance.technews.tw/2026/12/16/vaxart/"
-        },
-        {
-          "source": "自由時報",
-          "title": "高階疫苗攜手美國藥廠 推進口服諾羅病毒候選疫苗開發",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5674861"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "G20 場邊簽臨時貿易協定，印度輸美關稅優於對手、保護農乳業",
-      "summary": [
-        "科技新報：G20 場邊簽臨時貿易協定，印度輸美關稅優於對手、保護農乳業",
-        "關鍵評論網：G20印度與美國簽貿易協定：5000億美元採購換17%懲罰性關稅，反對黨痛批全盤讓步"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "G20 場邊簽臨時貿易協定，印度輸美關稅優於對手、保護農乳業",
-          "url": "https://finance.technews.tw/2026/12/16/g20-india-us-trade-agreement-tariffs-agriculture-dairy/"
-        },
-        {
-          "source": "關鍵評論網",
-          "title": "G20印度與美國簽貿易協定：5000億美元採購換17%懲罰性關稅，反對黨痛批全盤讓步",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YU2FSdmM1LTR5clYtUFNXMHpScnIzT0M2SWxHeFJ1a1hNLWxUMDJrM1JhZ1J2cGN1XzhOSDZvQWdlZktocS1NQ3Fhd0pkbHFWSmVSWA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美FDA首準抽血驗百種癌症 為何專家卻不建議做？",
-      "summary": [
-        "經濟日報：美FDA首準抽血驗百種癌症 為何專家卻不建議做？",
-        "關鍵評論網：走過Theranos監管漏洞！FDA批准多癌血液檢測Galleri，美抗癌權威為何拒測？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美FDA首準抽血驗百種癌症 為何專家卻不建議做？",
-          "url": "https://money.udn.com/money/story/5599/9942947"
-        },
-        {
-          "source": "關鍵評論網",
-          "title": "走過Theranos監管漏洞！FDA批准多癌血液檢測Galleri，美抗癌權威為何拒測？",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yVzdHTVZIUVV4eGk1dEd4cjNDM25OTWFERTFlcUpXdm9BTExtOXBsUEJUN3pnWDBSd1lhU0puc210VEtLdnZleXpsU3J2cWZ0dDFGbw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "川普G20盛情款待習近平 兩人互動熱絡卻缺實質進展",
       "summary": [
         "自由時報：川普G20盛情款待習近平 兩人互動熱絡卻缺實質進展",
@@ -226,6 +148,90 @@
           "source": "經濟日報",
           "title": "川普G20盛情款待習近平　兩人互動熱絡卻缺實質進展",
           "url": "https://money.udn.com/money/story/5599/9943109"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "NVIDIA推出開放式決策模式Nemotron 3.5 Decision，為AI代理自行預先定義選項做出決策",
+      "summary": [
+        "癮科技Cool3c：NVIDIA推出開放式決策模式Nemotron 3.5 Decision，為AI代理自行預先定義選項做出決策",
+        "科技報橘：NVIDIA觸發決策模型 Nemotron 3.5決策登場：快速、精準雙模式，AI代理小型決策更省"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "癮科技Cool3c",
+          "title": "NVIDIA推出開放式決策模式Nemotron 3.5 Decision，為AI代理自行預先定義選項做出決策",
+          "url": "https://www.cool3c.com/article/254907"
+        },
+        {
+          "source": "科技報橘",
+          "title": "NVIDIA觸發決策模型 Nemotron 3.5決策登場：快速、精準雙模式，AI代理小型決策更省",
+          "url": "https://techorange.com/2026/12/16/nvidia-nemotron-decision-model-for-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "期中選舉失利川普成跛腳鴨？英媒：駐美大使稱更像憤怒鳥",
+      "summary": [
+        "經濟日報：期中選舉失利川普成跛腳鴨？英媒：駐美大使稱更像憤怒鳥",
+        "自由時報：稱川普期中選後如「憤怒鳥」 英大使備忘錄外洩掀波"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "期中選舉失利川普成跛腳鴨？英媒：駐美大使稱更像憤怒鳥",
+          "url": "https://money.udn.com/money/story/5599/9943154"
+        },
+        {
+          "source": "自由時報",
+          "title": "稱川普期中選後如「憤怒鳥」 英大使備忘錄外洩掀波",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5674969"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "汪志冰犯罪手法出爐！ 找親友當人頭涉詐助理費 17年獲利1100萬",
+      "summary": [
+        "自由時報：汪志冰犯罪手法出爐！ 找親友當人頭涉詐助理費 17年獲利1100萬",
+        "ETtoday：汪志冰17年涉詐助理費1100萬　「非押不可」3大理由曝光"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "汪志冰犯罪手法出爐！ 找親友當人頭涉詐助理費 17年獲利1100萬",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674224"
+        },
+        {
+          "source": "ETtoday",
+          "title": "汪志冰17年涉詐助理費1100萬　「非押不可」3大理由曝光",
+          "url": "https://www.ettoday.net/news/20261216/3289911.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "臺船API網站遭駭客未經授權存取，緊急暫停對外連線",
+      "summary": [
+        "iThome：臺船API網站遭駭客未經授權存取，緊急暫停對外連線",
+        "公開資訊觀測站重訊：臺船API網站遭駭客未經授權存取，緊急暫停對外連線"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "臺船API網站遭駭客未經授權存取，緊急暫停對外連線",
+          "url": "https://www.ithome.com.tw/news/181369"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "臺船API網站遭駭客未經授權存取，緊急暫停對外連線",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84YWtua0V4NnNyOHdISVE0SUZSeHF4eXhBcnY2VktZOFBNRV9FRWpMQnBOek1SUFV2U1pyUS1RVDlmNzlpQXhweWZGdlNHUQ?oc=5"
         }
       ]
     }
@@ -428,16 +434,22 @@
     },
     {
       "rank": 10,
-      "title": "為什麼維斯塔斯風能股票今天飆漲？",
+      "title": "蘋果宣佈與美光達成 85 億美元的記憶體交易",
       "summary": [
-        "Investing.com：為什麼維斯塔斯風能股票今天飆漲？"
+        "CNBC：蘋果宣佈與美光達成 85 億美元的記憶體交易",
+        "Investing.com：美光與蘋果簽署價值 85 億美元的美國製造記憶體晶片協議"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
+          "source": "CNBC",
+          "title": "蘋果宣佈與美光達成 85 億美元的記憶體交易",
+          "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
+        },
+        {
           "source": "Investing.com",
-          "title": "為什麼維斯塔斯風能股票今天飆漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-vestas-wind-stock-surging-today-93CH-5089202"
+          "title": "美光與蘋果簽署價值 85 億美元的美國製造記憶體晶片協議",
+          "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
         }
       ]
     }
