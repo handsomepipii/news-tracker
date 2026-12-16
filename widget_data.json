@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-16 10:56",
+  "updated_at": "2026-12-16 11:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "桃園客家文化館12/19翻修新生 金曲歌手、人氣男團接力開唱",
+      "title": "臺光電產品價量齊揚- 日報",
       "summary": [
-        "自由時報：桃園客家文化館12/19翻修新生 金曲歌手、人氣男團接力開唱",
+        "工商時報：臺光電產品價量齊揚- 日報",
         "科技新報：涉轉運輝達晶片遭美起訴，邵樹偉辭利通電子董座",
         "ETtoday：快訊／藝人赴中踩紅線！李遠盼體恤臺灣人感情、李洋說積極護尊嚴"
       ],
       "media_count": 4,
       "links": [
         {
-          "source": "自由時報",
-          "title": "桃園客家文化館12/19翻修新生 金曲歌手、人氣男團接力開唱",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5673892"
+          "source": "工商時報",
+          "title": "臺光電產品價量齊揚- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OY05Xd3JvM0xFeE5WSkx2dXktWTR1SF9JcEVUU0FrZU9pT3RWSzFWQ2hqeWVoQV9fb2VYaHk1ZV9La0s4YUozREdla1JKMV9BeEtwWktlQWU2S2FWckdB?oc=5"
         },
         {
           "source": "科技新報",
@@ -89,6 +89,33 @@
     },
     {
       "rank": 4,
+      "title": "G20峰會落幕　川普：若中國設立AI護欄美國也會設",
+      "summary": [
+        "經濟日報：G20峰會落幕　川普：若中國設立AI護欄美國也會設",
+        "科技新報：G20 峰會落幕，川普：若中國設立 AI 護欄美國也會設",
+        "自由時報：G20峰會落幕 川普：若中國設立AI護欄美國也會設"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "G20峰會落幕　川普：若中國設立AI護欄美國也會設",
+          "url": "https://money.udn.com/money/story/5599/9942638"
+        },
+        {
+          "source": "科技新報",
+          "title": "G20 峰會落幕，川普：若中國設立 AI 護欄美國也會設",
+          "url": "https://technews.tw/2026/12/16/g20-summit-trump-ai-guardrails-china-us/"
+        },
+        {
+          "source": "自由時報",
+          "title": "G20峰會落幕 川普：若中國設立AI護欄美國也會設",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5673997"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "記憶體明年還要漲3成，後年就轉跌？Omdia預估DRAM價格2028年反轉",
       "summary": [
         "數位時代：記憶體明年還要漲3成，後年就轉跌？Omdia預估DRAM價格2028年反轉",
@@ -115,7 +142,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "土耳其移除俄防空系統　川普：很快將獲得F-35戰機",
       "summary": [
         "自由時報：土耳其移除俄防空系統　川普：很快將獲得F-35戰機",
@@ -136,7 +163,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "AI建設與利率不確定性籠罩市場　歐股收跌",
       "summary": [
         "自由時報：AI建設與利率不確定性籠罩市場　歐股收跌",
@@ -157,7 +184,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "致伸擬以1.35：1換股比例取得美律約13.49%股權，成為策略合作夥伴",
       "summary": [
         "公開資訊觀測站重訊：致伸擬以1.35：1換股比例取得美律約13.49%股權，成為策略合作夥伴",
@@ -178,7 +205,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "致伸獨董賴飛羆等對審委會及董事會議決進行股份交換合作案表示反對意見",
       "summary": [
         "公開資訊觀測站重訊：致伸獨董賴飛羆等對審委會及董事會議決進行股份交換合作案表示反對意見",
@@ -199,7 +226,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "美律董事會透過辦理增資發行新股作為受讓致伸增資股對價，計38,778,833股",
       "summary": [
         "公開資訊觀測站重訊：美律董事會透過辦理增資發行新股作為受讓致伸增資股對價，計38,778,833股",
@@ -216,27 +243,6 @@
           "source": "MoneyDJ理財網",
           "title": "致伸董事會透過辦理增資發行新股作為受讓美律增資股之對價，計52,351,425股",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQllJOWllVWF4di04bEJZYXBtTW4tQ2FYSW95RUJudXpVdVRKaWdpZlBoT0NudXZvckk2V3pRdFRGT1pZaW9WQ2JyT1hnZnFKc2FFaS1QUi1nZHJCajlvdkcyYnB2WU95RjY1NlItODBkemJqVzQ0M3dnMzhGMGx2RGJ1ekYzV0ZLbG1hbUpLb2pEUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "因應新型詐騙中國信託強化非約定轉帳及調額驗證機制多重身分驗證搭配首推「手機搖一搖」 交易安全防護再升級",
-      "summary": [
-        "今周刊：因應新型詐騙中國信託強化非約定轉帳及調額驗證機制多重身分驗證搭配首推「手機搖一搖」 交易安全防護再升級",
-        "商業周刊：因應新型詐騙，中國信託強化非約定轉帳及調額驗證機制多重身分驗證搭配首推「手機搖一搖」，交易安全防護再升級"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "今周刊",
-          "title": "因應新型詐騙中國信託強化非約定轉帳及調額驗證機制多重身分驗證搭配首推「手機搖一搖」 交易安全防護再升級",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb0l0eFdIVFJUZmdqNFp4N1lZQUYzSDI3Skg3Rm1BUmkyX1lVdi1aWVJGMUxWMTV6dC1KSHpZSFpEZGdqNktEYzhGNGsxd05IQXVEN3R5dzdHTkRLXzlxUTRHQzVjOHVXT2VyZXZXaVo0UTJMM005M2hhY05GNzktWA?oc=5"
-        },
-        {
-          "source": "商業周刊",
-          "title": "因應新型詐騙，中國信託強化非約定轉帳及調額驗證機制多重身分驗證搭配首推「手機搖一搖」，交易安全防護再升級",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yUzh2V3hubmtKbElYRmRkcnA0Y09idXJ3dVhYRXdOaEhlQkRidzdHaElsb3FwOVRpaV9MVkZucFhVTEF1N1BRVEd0bzhKY005YzNuRlo2ei14R19oQlhRck0zQkwxMmM?oc=5"
         }
       ]
     }
@@ -318,6 +324,27 @@
     },
     {
       "rank": 4,
+      "title": "雅培稱臺積電將斥資 226 億美元在德州建立晶片製造基地",
+      "summary": [
+        "Bloomberg Tech：雅培稱臺積電將斥資 226 億美元在德州建立晶片製造基地",
+        "Investing.com：臺積電選擇德州布拉索斯縣投資 226 億美元建造晶片工廠"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "雅培稱臺積電將斥資 226 億美元在德州建立晶片製造基地",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/abbott-says-tsmc-to-build-22-6-billion-chipmaking-site-in-texas"
+        },
+        {
+          "source": "Investing.com",
+          "title": "臺積電選擇德州布拉索斯縣投資 226 億美元建造晶片工廠",
+          "url": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-site-for-226-bln-chip-plant-in-brazos-county-93CH-5088790"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "次貸似曾相識？美國銀行認為 2008 年式的風險在人工智慧熱潮中正在累積。",
       "summary": [
         "MarketWatch：次貸似曾相識？美國銀行認為 2008 年式的風險在人工智慧熱潮中正在累積。",
@@ -338,7 +365,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "巴西、加拿大和墨西哥成立小組遏​​制川普影響力",
       "summary": [
         "Bloomberg Markets：巴西、加拿大和墨西哥成立小組遏​​制川普影響力",
@@ -359,7 +386,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "據報道，英偉達給了亞馬遜額外的時間來支付數十億美元的晶片費用——測試人工智慧的繁榮",
       "summary": [
         "MarketWatch：據報道，英偉達給了亞馬遜額外的時間來支付數十億美元的晶片費用——測試人工智慧的繁榮",
@@ -380,7 +407,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "《紐約時報》與Google簽署擴大人工智慧內容協議",
       "summary": [
         "Investing.com：《紐約時報》與Google簽署擴大人工智慧內容協議",
@@ -401,7 +428,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "維基媒體稱其硬體成本已“增加兩倍”，而人工智慧機器人流量也無濟於事",
       "summary": [
         "The Verge：維基媒體稱其硬體成本已“增加兩倍”，而人工智慧機器人流量也無濟於事",
@@ -422,7 +449,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "伊隆馬斯克征服太空後希望成為你的手機運營商",
       "summary": [
         "Bloomberg Markets：伊隆馬斯克征服太空後希望成為你的手機運營商",
@@ -439,27 +466,6 @@
           "source": "Bloomberg Tech",
           "title": "伊隆馬斯克希望成為你的手機營運商",
           "url": "https://www.bloomberg.com/news/videos/2026-12-15/elon-musk-wants-to-be-your-phone-carrier-video"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "特斯拉獲得歐盟銷售輔助駕駛軟體的許可",
-      "summary": [
-        "TechCrunch：特斯拉獲得歐盟銷售輔助駕駛軟體的許可",
-        "Wired：特斯拉駕駛員輔助系統在歐洲獲得批准——名稱更加誠實"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TechCrunch",
-          "title": "特斯拉獲得歐盟銷售輔助駕駛軟體的許可",
-          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
-        },
-        {
-          "source": "Wired",
-          "title": "特斯拉駕駛員輔助系統在歐洲獲得批准——名稱更加誠實",
-          "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/"
         }
       ]
     }
