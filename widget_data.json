@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 02:26",
+  "updated_at": "2026-12-17 02:58",
   "taiwan": [
     {
       "rank": 1,
@@ -30,27 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "黃仁勳婚外情、晶片走私疑雲延燒　傳紐約州跟進調查輝達",
-      "summary": [
-        "經濟日報：黃仁勳婚外情、晶片走私疑雲延燒　傳紐約州跟進調查輝達",
-        "科技新報：黃仁勳婚外情、晶片走私疑雲延燒，傳紐約州跟進調查輝達"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳婚外情、晶片走私疑雲延燒　傳紐約州跟進調查輝達",
-          "url": "https://money.udn.com/money/story/5599/9943803"
-        },
-        {
-          "source": "科技新報",
-          "title": "黃仁勳婚外情、晶片走私疑雲延燒，傳紐約州跟進調查輝達",
-          "url": "https://technews.tw/2026/12/16/jensen-huang-affair-chip-smuggling-new-york-investigates-nvidia/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "眾議員大轉彎  籲支援輝達、讚黃仁勳是貝比魯斯",
       "summary": [
         "科技新報：眾議員大轉彎  籲支援輝達、讚黃仁勳是貝比魯斯",
@@ -71,7 +50,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "印度東部煤礦爆炸　死亡人數增至18、數十人受困地下",
       "summary": [
         "經濟日報：印度東部煤礦爆炸　死亡人數增至18、數十人受困地下",
@@ -92,7 +71,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "菲律賓副總統彈劾案明表決  牽動菲2028大選與地緣政治",
       "summary": [
         "自由時報：菲律賓副總統彈劾案明表決  牽動菲2028大選與地緣政治",
@@ -113,7 +92,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "井柏然被cue「你老婆」大方認了！　秘戀超模劉雯6年再爆密婚",
       "summary": [
         "ETtoday：井柏然被cue「你老婆」大方認了！　秘戀超模劉雯6年再爆密婚",
@@ -134,7 +113,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "DRAM 價格「意外逆轉」 通用型飆漲、高於 HBM",
       "summary": [
         "科技新報：DRAM 價格「意外逆轉」 通用型飆漲、高於 HBM",
@@ -155,7 +134,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "聯電攜手Silicon Box開發面板級封裝方案，整合扇出型面板封裝與矽晶供電與互連鎖定AI晶片整合",
       "summary": [
         "癮科技Cool3c：聯電攜手Silicon Box開發面板級封裝方案，整合扇出型面板封裝與矽晶供電與互連鎖定AI晶片整合",
@@ -176,7 +155,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "吳克群赴中喊「罰再多都願意」！臺南手搖飲開第一槍：不再播他音樂",
       "summary": [
         "ETtoday：吳克群赴中喊「罰再多都願意」！臺南手搖飲開第一槍：不再播他音樂",
@@ -197,7 +176,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "【廣編】5G SA是什麼、跟現在差在哪？臺灣大推「5G+」上傳最高提升40%、手機更省電",
       "summary": [
         "ETtoday：【廣編】5G SA是什麼、跟現在差在哪？臺灣大推「5G+」上傳最高提升40%、手機更省電",
@@ -214,6 +193,27 @@
           "source": "癮科技Cool3c",
           "title": "5G SA 是什麼？跟現在的 5G 差在哪？三大電信佈局大不同",
           "url": "https://www.cool3c.com/article/254927"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "歷經23年籌建！金門33公尺文殊聖像揭幔　蟠龍山祈福大典圓滿",
+      "summary": [
+        "ETtoday：歷經23年籌建！金門33公尺文殊聖像揭幔　蟠龍山祈福大典圓滿",
+        "自由時報：金門新地標 大佛園區33公尺高「文殊菩薩聖像」揭幔"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "歷經23年籌建！金門33公尺文殊聖像揭幔　蟠龍山祈福大典圓滿",
+          "url": "https://www.ettoday.net/news/20261216/3289854.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "金門新地標 大佛園區33公尺高「文殊菩薩聖像」揭幔",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675095"
         }
       ]
     }
@@ -356,6 +356,33 @@
     },
     {
       "rank": 6,
+      "title": "獨家-谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
+      "summary": [
+        "Investing.com：獨家-谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
+        "Ars Technica：谷歌將支付 10 億美元 FTC 和解金，讓孩子們選擇在學校不使用人工智慧",
+        "Yahoo Finance：谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "獨家-谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivegoogle-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement-5090532"
+        },
+        {
+          "source": "Ars Technica",
+          "title": "谷歌將支付 10 億美元 FTC 和解金，讓孩子們選擇在學校不使用人工智慧",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWowZDEyLXlpcDJHUXhLdmFNUTViVUlxdmlodlBoR21ETTNmc0k5ZmVlRVVNY2E4M2hqMVpEcFpLU3NHbzdhR0luRDQ5V2JjaFhELUFvT19YTDZGQmM1N1g3WU9NbFZZNTdfa0xIWnA0Nmd5amlzd0ltdW1BdTFHbVNrcFF3Uzg4VzBJUzkwVHNKV1FmM2lRNFB3?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "新華社稱，川普告訴習近平美國願意向中國出口更多晶片",
       "summary": [
         "CNBC：新華社稱，川普告訴習近平美國願意向中國出口更多晶片",
@@ -376,7 +403,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "隨著客戶尋找優惠，人工智慧購物威脅零售忠誠度",
       "summary": [
         "Bloomberg Tech：隨著客戶尋找優惠，人工智慧購物威脅零售忠誠度",
@@ -397,7 +424,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "川普在 G20 峰會結束時會見習近平時表示，美國對人工智慧護欄的態度取決於中國",
       "summary": [
         "The Guardian：川普在 G20 峰會結束時會見習近平時表示，美國對人工智慧護欄的態度取決於中國",
@@ -418,7 +445,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "摩根大通金字塔的神秘意義",
       "summary": [
         "Financial Times：摩根大通金字塔的神秘意義",
@@ -435,27 +462,6 @@
           "source": "WSJ Markets",
           "title": "檢視摩根大通擬議的金字塔形倫敦摩天大樓",
           "url": "https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9?mod=rss_markets_main"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "沙烏地阿拉伯 PIF 將聯合 EA 和 Savvy 建立電玩巨頭",
-      "summary": [
-        "Bloomberg Tech：沙烏地阿拉伯 PIF 將聯合 EA 和 Savvy 建立電玩巨頭",
-        "Investing.com：沙烏地阿拉伯財富基金 PIF 聯合 EA 和 Savvy 建立電玩巨頭"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "沙烏地阿拉伯 PIF 將聯合 EA 和 Savvy 建立電玩巨頭",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-s-pif-to-unite-ea-and-savvy-to-create-video-game-giant"
-        },
-        {
-          "source": "Investing.com",
-          "title": "沙烏地阿拉伯財富基金 PIF 聯合 EA 和 Savvy 建立電玩巨頭",
-          "url": "https://www.investing.com/news/stock-market-news/saudi-wealth-fund-pif-combines-ea-savvy-to-create-video-game-giant-5090515"
         }
       ]
     }
