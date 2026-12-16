@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-17 05:26",
+  "updated_at": "2026-12-17 05:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "臺日簽署經濟架構協議  行政院：5大優先領域展開合作",
-      "summary": [
-        "自由時報：臺日簽署經濟架構協議  行政院：5大優先領域展開合作",
-        "ETtoday：臺日簽署經貿架構協議　聚焦經濟韌性、貿易便捷化等5大領域優先合作",
-        "公視新聞：臺日簽署經濟架構協議 列五大優先合作領域"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "臺日簽署經濟架構協議  行政院：5大優先領域展開合作",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674811"
-        },
-        {
-          "source": "ETtoday",
-          "title": "臺日簽署經貿架構協議　聚焦經濟韌性、貿易便捷化等5大領域優先合作",
-          "url": "https://www.ettoday.net/news/20261216/3289930.htm"
-        },
-        {
-          "source": "公視新聞",
-          "title": "臺日簽署經濟架構協議 列五大優先合作領域",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmeUdjVEtyTkhjVEJWU3M4SlJwdkp5Y292YWZKVkR3YV85SmVGekF4UUQtcEp2WmMtQy04WHpYcVN4QmpPWVZLb09OUTZCYWM?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "甲骨文資金無虞臺AI鏈沾光- 日報",
       "summary": [
         "工商時報：甲骨文資金無虞臺AI鏈沾光- 日報",
@@ -46,6 +19,27 @@
           "source": "自由時報",
           "title": "臺日經濟架構協議效應擴散 學者：臺灣民主同盟可期壯大",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5674900"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "臺日簽署經貿架構協議　聚焦經濟韌性、貿易便捷化等5大領域優先合作",
+      "summary": [
+        "ETtoday：臺日簽署經貿架構協議　聚焦經濟韌性、貿易便捷化等5大領域優先合作",
+        "公視新聞：臺日簽署經濟架構協議 列五大優先合作領域"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "臺日簽署經貿架構協議　聚焦經濟韌性、貿易便捷化等5大領域優先合作",
+          "url": "https://www.ettoday.net/news/20261216/3289930.htm"
+        },
+        {
+          "source": "公視新聞",
+          "title": "臺日簽署經濟架構協議 列五大優先合作領域",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmeUdjVEtyTkhjVEJWU3M4SlJwdkp5Y292YWZKVkR3YV85SmVGekF4UUQtcEp2WmMtQy04WHpYcVN4QmpPWVZLb09OUTZCYWM?oc=5"
         }
       ]
     },
@@ -156,6 +150,27 @@
     },
     {
       "rank": 8,
+      "title": "被藍委突襲！要求3月中完成總統提名　國民黨：制度不該因人而設",
+      "summary": [
+        "ETtoday：被藍委突襲！要求3月中完成總統提名　國民黨：制度不該因人而設",
+        "自由時報：不讓黨中央包攬全部選務》國民黨團攤牌：明年3月中旬前完成提名 總統候選人有組建團隊權力"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "被藍委突襲！要求3月中完成總統提名　國民黨：制度不該因人而設",
+          "url": "https://www.ettoday.net/news/20261216/3290007.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "不讓黨中央包攬全部選務》國民黨團攤牌：明年3月中旬前完成提名 總統候選人有組建團隊權力",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1782559"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "韓國晶片工程師據報遭中國判刑　涉間諜罪判8年",
       "summary": [
         "經濟日報：韓國晶片工程師據報遭中國判刑　涉間諜罪判8年",
@@ -176,7 +191,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
       "summary": [
         "自由時報：美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
@@ -195,32 +210,75 @@
           "url": "https://money.udn.com/money/story/5599/9944971"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
-      "summary": [
-        "自由時報：義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
-        "經濟日報：義大利加入各國行列禁兒少使用社媒　全球狀況一覽"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675141"
-        },
-        {
-          "source": "經濟日報",
-          "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
-          "url": "https://money.udn.com/money/story/5599/9944977"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
+      "title": "美國五個州起訴美國和中國人工智慧巨頭，要求獨立安全監管",
+      "summary": [
+        "Investing.com：美國五個州起訴美國和中國人工智慧巨頭，要求獨立安全監管",
+        "The Guardian：四個州起訴美國和中國人工智慧巨頭，要求安全監管",
+        "Nikkei Asia：美國4州起訴美國、中國人工智慧巨頭，要求獨立監管"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "美國五個州起訴美國和中國人工智慧巨頭，要求獨立安全監管",
+          "url": "https://www.investing.com/news/stock-market-news/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-5089889"
+        },
+        {
+          "source": "The Guardian",
+          "title": "四個州起訴美國和中國人工智慧巨頭，要求安全監管",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQelBtdlN6WlhBNW43OWdiOHF1OFJoT0J5LWlkVUVkVzc0WTRFdm92T2REUmFobmJ1bFdKaWUwdnNmYXFYWG5KTGlickMwQTJWcVVEd2VvdGhZY3ItWnFEb3B4N01RcjZGQVRNTHpwT1NkSXdOWngzWGZ6bGdJaG1ZYm5hVXY?oc=5"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "美國4州起訴美國、中國人工智慧巨頭，要求獨立監管",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbWJic19yYUpwYVB0clF3REZUNzZVSjJRNmhiUjlabEpvcDNsMy1MSTBMSHNVdTNNYXdaRlAzREQ4UF9MTXZEYkgwRnd5X2ZkVE9nYXBqTnc1czh4VnEyNS04a2dwN1Z1WXhIWlJKUF83bXEwSndWSDdRM21rUGlOTkVWTW4wbDhMRkxhZ0I0UUVKMDN6ODdHdFpDU1l0UVNPcjJ2RVM5MVJPbW1UcHY5UFpRRDl3NzJlc2hnbmhsSk1Kc1RZeG1FbWFnaDZyOFRQak52VUd3?oc=5"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "美國四州聯手起訴中美AI巨頭 要求實施獨立安全監管",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261216-%E7%BE%8E%E5%9C%8B%E5%9B%9B%E5%B7%9E%E8%81%AF%E6%89%8B%E8%B5%B7%E8%A8%B4%E4%B8%AD%E7%BE%8Eai%E5%B7%A8%E9%A0%AD-%E8%A6%81%E6%B1%82%E5%AF%A6%E6%96%BD%E7%8D%A8%E7%AB%8B%E5%AE%89%E5%85%A8%E7%9B%A3%E7%AE%A1"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "蘋果宣佈與美光達成 85 億美元的記憶體交易",
+      "summary": [
+        "CNBC：蘋果宣佈與美光達成 85 億美元的記憶體交易",
+        "Investing.com：美光與蘋果簽署價值 85 億美元的美國製造記憶體晶片協議",
+        "Bloomberg Markets：隨著晶片股上漲，美光科技與蘋果合作價值 85 億美元股價飆漲 8%結束鐘聲"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "蘋果宣佈與美光達成 85 億美元的記憶體交易",
+          "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "美光與蘋果簽署價值 85 億美元的美國製造記憶體晶片協議",
+          "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "隨著晶片股上漲，美光科技與蘋果合作價值 85 億美元股價飆漲 8%結束鐘聲",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-16/micron-jumps-on-8-5b-apple-deal-closing-bell-video"
+        },
+        {
+          "source": "MarketWatch",
+          "title": "美光科技宣佈與蘋果達成價值 85 億美元的晶片交易，該公司股價上漲",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnhZb1VYeXFQeUFRdjdnN3h5SEFSa3NuNU1hZGI3STZtY3hyc1ZvLVFmVm14SG53MmpyN2JEMDVuSzZLNFNkNVp0ZDA1WGJrLUpncVBfREh6dDd0V1ItSUNSQjVRSjFzcWM5QnBTUXhSOTJaM1lPUlBNUENWcE9lZnA4blAwWWNQS29YNU5DTXdxSWhkQy0tWXJtbVBsUDdZdlQyNHU2Smg3R2N0bXZ4cFJWNTB5MG41c1VNVDhHcFJ6Y2VCUmFV?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "三星將德州投資增加至1,330億美元，將再建三座晶片工廠",
       "summary": [
         "CNBC：三星將德州投資增加至1,330億美元，將再建三座晶片工廠",
@@ -247,7 +305,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 4,
       "title": "臺灣稱已與日本簽署經濟框架協議",
       "summary": [
         "Investing.com：臺灣稱已與日本簽署經濟框架協議",
@@ -274,34 +332,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "美國五個州起訴美國和中國人工智慧巨頭，要求獨立安全監管",
-      "summary": [
-        "Investing.com：美國五個州起訴美國和中國人工智慧巨頭，要求獨立安全監管",
-        "The Guardian：四個州起訴美國和中國人工智慧巨頭，要求安全監管",
-        "Nikkei Asia：美國4州起訴美國、中國人工智慧巨頭，要求獨立監管"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "美國五個州起訴美國和中國人工智慧巨頭，要求獨立安全監管",
-          "url": "https://www.investing.com/news/stock-market-news/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-5089889"
-        },
-        {
-          "source": "The Guardian",
-          "title": "四個州起訴美國和中國人工智慧巨頭，要求安全監管",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQelBtdlN6WlhBNW43OWdiOHF1OFJoT0J5LWlkVUVkVzc0WTRFdm92T2REUmFobmJ1bFdKaWUwdnNmYXFYWG5KTGlickMwQTJWcVVEd2VvdGhZY3ItWnFEb3B4N01RcjZGQVRNTHpwT1NkSXdOWngzWGZ6bGdJaG1ZYm5hVXY?oc=5"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "美國4州起訴美國、中國人工智慧巨頭，要求獨立監管",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbWJic19yYUpwYVB0clF3REZUNzZVSjJRNmhiUjlabEpvcDNsMy1MSTBMSHNVdTNNYXdaRlAzREQ4UF9MTXZEYkgwRnd5X2ZkVE9nYXBqTnc1czh4VnEyNS04a2dwN1Z1WXhIWlJKUF83bXEwSndWSDdRM21rUGlOTkVWTW4wbDhMRkxhZ0I0UUVKMDN6ODdHdFpDU1l0UVNPcjJ2RVM5MVJPbW1UcHY5UFpRRDl3NzJlc2hnbmhsSk1Kc1RZeG1FbWFnaDZyOFRQak52VUd3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "title": "最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
       "summary": [
         "CNBC：最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
@@ -328,7 +359,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "獨家-谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
       "summary": [
         "Investing.com：獨家-谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
@@ -355,7 +386,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "朝鮮再次發射彈道導彈，分析人士稱趁G20峰會尋求關注",
       "summary": [
         "法廣RFI：朝鮮再次發射彈道導彈，分析人士稱趁G20峰會尋求關注",
@@ -376,7 +407,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "摩根大通金字塔的神秘意義",
       "summary": [
         "Financial Times：摩根大通金字塔的神秘意義",
@@ -397,7 +428,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "沙烏地阿拉伯 PIF 將聯合 EA 和 Savvy 建立電玩巨頭",
       "summary": [
         "Bloomberg Tech：沙烏地阿拉伯 PIF 將聯合 EA 和 Savvy 建立電玩巨頭",
@@ -418,7 +449,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "Coatue 領投的融資輪中 Ramp 估值達到 780 億美元",
       "summary": [
         "Bloomberg Tech：Coatue 領投的融資輪中 Ramp 估值達到 780 億美元",
@@ -435,27 +466,6 @@
           "source": "Investing.com",
           "title": "Ramp 在 Coatue 領投的 30 億美元融資中估值達到 780 億美元",
           "url": "https://www.investing.com/news/stock-market-news/ramp-hits-78-billion-valuation-in-3-billion-coatueled-funding-round--bloomberg-5090241"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "蘋果宣佈與美光達成 85 億美元的記憶體交易",
-      "summary": [
-        "CNBC：蘋果宣佈與美光達成 85 億美元的記憶體交易",
-        "Investing.com：美光與蘋果簽署價值 85 億美元的美國製造記憶體晶片協議"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "蘋果宣佈與美光達成 85 億美元的記憶體交易",
-          "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美光與蘋果簽署價值 85 億美元的美國製造記憶體晶片協議",
-          "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
         }
       ]
     }
