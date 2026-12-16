@@ -1,21 +1,16 @@
 {
-  "updated_at": "2026-12-16 21:27",
+  "updated_at": "2026-12-16 21:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "快訊／藝人赴中踩紅線！李遠盼體恤臺灣人感情、李洋說積極護尊嚴",
+      "title": "涉轉運輝達晶片遭美起訴，邵樹偉辭利通電子董座- 新聞",
       "summary": [
-        "ETtoday：快訊／藝人赴中踩紅線！李遠盼體恤臺灣人感情、李洋說積極護尊嚴",
         "MoneyDJ理財網：涉轉運輝達晶片遭美起訴，邵樹偉辭利通電子董座- 新聞",
-        "自由時報：臺灣農會百大精品 雲林虎霸王花生2口味入選"
+        "自由時報：臺灣農會百大精品 雲林虎霸王花生2口味入選",
+        "ETtoday：快訊／7連霸18天淪階下囚！汪志冰涉貪千萬...與特助雙遭羈押禁見"
       ],
       "media_count": 4,
       "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／藝人赴中踩紅線！李遠盼體恤臺灣人感情、李洋說積極護尊嚴",
-          "url": "https://sports.ettoday.net/news/3289502"
-        },
         {
           "source": "MoneyDJ理財網",
           "title": "涉轉運輝達晶片遭美起訴，邵樹偉辭利通電子董座- 新聞",
@@ -25,6 +20,11 @@
           "source": "自由時報",
           "title": "臺灣農會百大精品 雲林虎霸王花生2口味入選",
           "url": "https://news.ltn.com.tw/news/life/breakingnews/5674293"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／7連霸18天淪階下囚！汪志冰涉貪千萬...與特助雙遭羈押禁見",
+          "url": "https://www.ettoday.net/news/20261216/3289680.htm"
         },
         {
           "source": "工商時報",
@@ -62,60 +62,6 @@
     },
     {
       "rank": 3,
-      "title": "NemesIIS 漏洞延燒，趨勢科技也遭駭",
-      "summary": [
-        "科技新報：NemesIIS 漏洞延燒，趨勢科技也遭駭",
-        "iThome：趨勢科技揭露遭遇利用NemesIIS漏洞的攻擊，合作夥伴入口網站帳密外洩",
-        "科技報橘：資安大廠也遭 NemesIIS 入侵：趨勢科技修補時發現合作夥伴入口網站帳密外洩"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "NemesIIS 漏洞延燒，趨勢科技也遭駭",
-          "url": "https://finance.technews.tw/2026/12/16/nemesiis/"
-        },
-        {
-          "source": "iThome",
-          "title": "趨勢科技揭露遭遇利用NemesIIS漏洞的攻擊，合作夥伴入口網站帳密外洩",
-          "url": "https://www.ithome.com.tw/news/181371"
-        },
-        {
-          "source": "科技報橘",
-          "title": "資安大廠也遭 NemesIIS 入侵：趨勢科技修補時發現合作夥伴入口網站帳密外洩",
-          "url": "https://techorange.com/2026/12/16/trend-micro-nemesiis-partner-portal-breach/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "記憶體明年還要漲3成，後年就轉跌？Omdia預估DRAM價格2028年反轉",
-      "summary": [
-        "數位時代：記憶體明年還要漲3成，後年就轉跌？Omdia預估DRAM價格2028年反轉",
-        "MoneyDJ理財網：記憶體價格漲勢倒數？Omdia估2028年反轉- 新聞",
-        "科技新報：記憶體價格漲勢倒數？Omdia 估 2028 年反轉"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "數位時代",
-          "title": "記憶體明年還要漲3成，後年就轉跌？Omdia預估DRAM價格2028年反轉",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45d3hMbFJOdzlTaUw1X3FzNUZtbGpnTF9FNzJjaVhmS3Z0MW9pNTNMSkdpcXFCQUhVaXV4U0twQkhtejJtem9HUkpQYWlFNFJSSzNSbkoweUpDZ1VBVXR1dkdXZ190TDdCaGlBeUl3eUpIa3dHOEhZ?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "記憶體價格漲勢倒數？Omdia估2028年反轉- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdUhqcktPaGxQT0dJeGRIRHdGcWFqalBoVzVFZ1JZZE1pSkdwY294N2l3blRteVRWZjU2UUVCcTdnMFBhMEFVSnEzT3lDdldkcGtCRDhKWXVNck5aZWduOTRDZENDeDNLSWx1MUZpUW9DV2lwLUNDMGhadF8yOVk2cHVZWG55ZEJnaGNlZVRCYmlXdw?oc=5"
-        },
-        {
-          "source": "科技新報",
-          "title": "記憶體價格漲勢倒數？Omdia 估 2028 年反轉",
-          "url": "https://technews.tw/2026/12/16/memory-price-rally-end-omdia-2028-reversal/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "臺大團隊發現最古老鹹水鱷化石來自臺南 將探討滅絕原因",
       "summary": [
         "自由時報：臺大團隊發現最古老鹹水鱷化石來自臺南 將探討滅絕原因",
@@ -142,7 +88,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "川習晚宴談出新變局？丟擲半導體合作震撼彈  川普稱將擴大對中國晶片出口",
       "summary": [
         "自由時報：川習晚宴談出新變局？丟擲半導體合作震撼彈  川普稱將擴大對中國晶片出口",
@@ -169,86 +115,128 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Gemini電腦版大升級！ Mac付費功能變免費【Windows按2鍵出叫AI】",
+      "rank": 5,
+      "title": "德國推帶薪轉職新制，企業助員工另謀出路降裁員成本",
       "summary": [
-        "自由時報：Gemini電腦版大升級！ Mac付費功能變免費【Windows按2鍵出叫AI】",
-        "INSIDE硬塞：Mac版Gemini迎重大更新！免費開放電腦操作、整合Apple App"
+        "科技新報：德國推帶薪轉職新制，企業助員工另謀出路降裁員成本",
+        "商業周刊：不用辭職就能去別家公司上班？德國推「帶薪轉職」新制，原公司照付薪水－中央社"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "Gemini電腦版大升級！ Mac付費功能變免費【Windows按2鍵出叫AI】",
-          "url": "https://3c.ltn.com.tw/news/68670"
+          "source": "科技新報",
+          "title": "德國推帶薪轉職新制，企業助員工另謀出路降裁員成本",
+          "url": "https://finance.technews.tw/2026/12/16/germany-paid-career-transition-system-reduces-layoff-costs/"
         },
         {
-          "source": "INSIDE硬塞",
-          "title": "Mac版Gemini迎重大更新！免費開放電腦操作、整合Apple App",
-          "url": "https://www.inside.com.tw/article/43185-google-gemini-mac-free-computer-use-apple-apps"
+          "source": "商業周刊",
+          "title": "不用辭職就能去別家公司上班？德國推「帶薪轉職」新制，原公司照付薪水－中央社",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jM05wVFJnWkdEeEpRQVkyMFMyVUlOWlpvT2duWjd6Wk1jY3NoVGVXcmFoQkZkcGc2NjF1MlgwVGNRaXVwRVBTekxEYzZLY2JrWmpVUU9Mem40c2tYejJEeXRSUnBhM1h2dUN4eQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "記憶體價格漲勢倒數？Omdia估2028年反轉- 新聞",
+      "summary": [
+        "MoneyDJ理財網：記憶體價格漲勢倒數？Omdia估2028年反轉- 新聞",
+        "科技新報：記憶體價格漲勢倒數？Omdia 估 2028 年反轉"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "MoneyDJ理財網",
+          "title": "記憶體價格漲勢倒數？Omdia估2028年反轉- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdUhqcktPaGxQT0dJeGRIRHdGcWFqalBoVzVFZ1JZZE1pSkdwY294N2l3blRteVRWZjU2UUVCcTdnMFBhMEFVSnEzT3lDdldkcGtCRDhKWXVNck5aZWduOTRDZENDeDNLSWx1MUZpUW9DV2lwLUNDMGhadF8yOVk2cHVZWG55ZEJnaGNlZVRCYmlXdw?oc=5"
+        },
+        {
+          "source": "科技新報",
+          "title": "記憶體價格漲勢倒數？Omdia 估 2028 年反轉",
+          "url": "https://technews.tw/2026/12/16/memory-price-rally-end-omdia-2028-reversal/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "猥褻女法官判刑1年10月定讞！　資深法官「蔡董」近日將入獄",
+      "summary": [
+        "ETtoday：猥褻女法官判刑1年10月定讞！　資深法官「蔡董」近日將入獄",
+        "自由時報：法官蔡明宏強制猥褻女同事判1年10月確定 最快年底入監"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "猥褻女法官判刑1年10月定讞！　資深法官「蔡董」近日將入獄",
+          "url": "https://www.ettoday.net/news/20261216/3289542.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "法官蔡明宏強制猥褻女同事判1年10月確定 最快年底入監",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5674250"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "涉中GEODNET定位站涵蓋70軍事營區 國安局聯手部會全面查緝",
+      "title": "明年起交通罰鍰100%挹注道安　估每年200億元",
       "summary": [
-        "自由時報：涉中GEODNET定位站涵蓋70軍事營區 國安局聯手部會全面查緝",
-        "科技新報：境外業者導航基準站可涵蓋 70 座軍營，國安局掌握位置全面查緝"
+        "ETtoday：明年起交通罰鍰100%挹注道安　估每年200億元",
+        "自由時報：明年起實施交通罰鍰「100％用在道安」 交通部估每年挹注200億元"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "涉中GEODNET定位站涵蓋70軍事營區 國安局聯手部會全面查緝",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674075"
+          "source": "ETtoday",
+          "title": "明年起交通罰鍰100%挹注道安　估每年200億元",
+          "url": "https://www.ettoday.net/news/20261216/3289548.htm"
         },
         {
-          "source": "科技新報",
-          "title": "境外業者導航基準站可涵蓋 70 座軍營，國安局掌握位置全面查緝",
-          "url": "https://technews.tw/2026/12/16/foreign-navigation-stations-cover-military-camps-nsb-crackdown/"
+          "source": "自由時報",
+          "title": "明年起實施交通罰鍰「100％用在道安」 交通部估每年挹注200億元",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5674215"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "首波冷氣團週末報到！1圖看氣溫大跳水逾10度 濕冷恐拖到週二",
+      "title": "開發口服諾羅病毒候選疫苗二期！高階疫苗與 Vaxart 達成區域獨家授權",
       "summary": [
-        "自由時報：首波冷氣團週末報到！1圖看氣溫大跳水逾10度 濕冷恐拖到週二",
-        "ETtoday：明天全臺濕答答「2地防大雨」　週末首波冷氣團探10度"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "首波冷氣團週末報到！1圖看氣溫大跳水逾10度 濕冷恐拖到週二",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5674066"
-        },
-        {
-          "source": "ETtoday",
-          "title": "明天全臺濕答答「2地防大雨」　週末首波冷氣團探10度",
-          "url": "https://www.ettoday.net/news/20261216/3289852.htm"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "輝瑞 2027 財測遜、面臨專利懸崖  股價挫",
-      "summary": [
-        "科技新報：輝瑞 2027 財測遜、面臨專利懸崖  股價挫",
-        "MoneyDJ理財網：輝瑞2027財測遜、面臨專利懸崖股價挫- 新聞"
+        "科技新報：開發口服諾羅病毒候選疫苗二期！高階疫苗與 Vaxart 達成區域獨家授權",
+        "自由時報：高階疫苗攜手美國藥廠 推進口服諾羅病毒候選疫苗開發"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "科技新報",
-          "title": "輝瑞 2027 財測遜、面臨專利懸崖  股價挫",
-          "url": "https://finance.technews.tw/2026/12/16/pfizer-2027-forecast-disappoints-patent-cliff-stock-drops/"
+          "title": "開發口服諾羅病毒候選疫苗二期！高階疫苗與 Vaxart 達成區域獨家授權",
+          "url": "https://finance.technews.tw/2026/12/16/vaxart/"
         },
         {
-          "source": "MoneyDJ理財網",
-          "title": "輝瑞2027財測遜、面臨專利懸崖股價挫- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTJXbWdUR0lIc0Vfd29qbnBDQ2ZjVkF4UEoxOWRqR2hIYm9JZ2pDaFU4UFZlTUF6aFc1clhBMEVLVFB2aWhmQnhSU0Z1QmpvVlBhcElRWmlyNTJyOGxOVWlFdi1LNlZ4OVplQ1c5R0x6b0tKMFBUUnV3cGpuWEdNbHc3N0xBOGljWENfTmZRNEh6QQ?oc=5"
+          "source": "自由時報",
+          "title": "高階疫苗攜手美國藥廠 推進口服諾羅病毒候選疫苗開發",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5674861"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "G20 場邊簽臨時貿易協定，印度輸美關稅優於對手、保護農乳業",
+      "summary": [
+        "科技新報：G20 場邊簽臨時貿易協定，印度輸美關稅優於對手、保護農乳業",
+        "關鍵評論網：G20印度與美國簽貿易協定：5000億美元採購換17%懲罰性關稅，反對黨痛批全盤讓步"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "G20 場邊簽臨時貿易協定，印度輸美關稅優於對手、保護農乳業",
+          "url": "https://finance.technews.tw/2026/12/16/g20-india-us-trade-agreement-tariffs-agriculture-dairy/"
+        },
+        {
+          "source": "關鍵評論網",
+          "title": "G20印度與美國簽貿易協定：5000億美元採購換17%懲罰性關稅，反對黨痛批全盤讓步",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YU2FSdmM1LTR5clYtUFNXMHpScnIzT0M2SWxHeFJ1a1hNLWxUMDJrM1JhZ1J2cGN1XzhOSDZvQWdlZktocS1NQ3Fhd0pkbHFWSmVSWA?oc=5"
         }
       ]
     }
