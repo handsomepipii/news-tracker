@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 15:56",
+  "updated_at": "2026-12-16 16:26",
   "taiwan": [
     {
       "rank": 1,
@@ -268,33 +268,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "邊境巡邏人員被控謀殺亞歷克斯·普雷蒂",
-      "summary": [
-        "Wired：邊境巡邏人員被控謀殺亞歷克斯·普雷蒂",
-        "Washington Post：邊境巡邏人員被控在明尼阿波利斯槍擊亞歷克斯·普雷蒂謀殺案",
-        "Financial Times：邊境巡邏人員因明尼阿波利斯槍擊案被控謀殺"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Wired",
-          "title": "邊境巡邏人員被控謀殺亞歷克斯·普雷蒂",
-          "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/"
-        },
-        {
-          "source": "Washington Post",
-          "title": "邊境巡邏人員被控在明尼阿波利斯槍擊亞歷克斯·普雷蒂謀殺案",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGhKN0paWGhWOUR1Y0dkdW9QT3h3SUpwMVdfbENTVmF2SzNYWm5GckhJQk5FeW5HekN0RklqN3hNR1FjdUVQeHlnN084WTc3OWhkb2tnZ0Y2cXlCYVVfUlNPc1ZBMndTREtSTXRSOTJydjlwSGJNVWJCajl4OTdtVW9idzA2NzE2X2UwdENud3dWcm9LdktiY0xVN1BrdUJ3ZFpWNS1uT2dmWU9vRHc5SHRDLUdadll4MnBDbm10WDB6T0ZybUpMYg?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "邊境巡邏人員因明尼阿波利斯槍擊案被控謀殺",
-          "url": "https://www.ft.com/content/601d7694-6e50-46d6-9169-c0555e30a5d2?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "雅培稱臺積電將斥資 226 億美元在德州建立晶片製造基地",
       "summary": [
         "Bloomberg Tech：雅培稱臺積電將斥資 226 億美元在德州建立晶片製造基地",
@@ -315,7 +288,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "微軟 AI Copilot 每週活躍使用者數突破 8,000 萬",
       "summary": [
         "Bloomberg Tech：微軟 AI Copilot 每週活躍使用者數突破 8,000 萬",
@@ -336,7 +309,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "G20閉幕，隨後舉行主席會議和中美峰會",
       "summary": [
         "NHK新聞：G20閉幕，隨後舉行主席會議和中美峰會",
@@ -353,6 +326,27 @@
           "source": "Bloomberg Markets",
           "title": "領導人結束 G20 峰會時川普會見習近平",
           "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-meets-with-xi-as-leaders-wrap-g20-summit-video"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "邊境巡邏人員被控在明尼阿波利斯槍擊亞歷克斯·普雷蒂謀殺案",
+      "summary": [
+        "Washington Post：邊境巡邏人員被控在明尼阿波利斯槍擊亞歷克斯·普雷蒂謀殺案",
+        "Financial Times：邊境巡邏人員因明尼阿波利斯槍擊案被控謀殺"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "邊境巡邏人員被控在明尼阿波利斯槍擊亞歷克斯·普雷蒂謀殺案",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGhKN0paWGhWOUR1Y0dkdW9QT3h3SUpwMVdfbENTVmF2SzNYWm5GckhJQk5FeW5HekN0RklqN3hNR1FjdUVQeHlnN084WTc3OWhkb2tnZ0Y2cXlCYVVfUlNPc1ZBMndTREtSTXRSOTJydjlwSGJNVWJCajl4OTdtVW9idzA2NzE2X2UwdENud3dWcm9LdktiY0xVN1BrdUJ3ZFpWNS1uT2dmWU9vRHc5SHRDLUdadll4MnBDbm10WDB6T0ZybUpMYg?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "邊境巡邏人員因明尼阿波利斯槍擊案被控謀殺",
+          "url": "https://www.ft.com/content/601d7694-6e50-46d6-9169-c0555e30a5d2?syn-25a6b1a6=1"
         }
       ]
     },
