@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 04:29",
+  "updated_at": "2026-12-18 04:57",
   "taiwan": [
     {
       "rank": 1,
@@ -251,14 +251,14 @@
           "url": "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157"
         },
         {
+          "source": "BBC World",
+          "title": "TikTok 被罰款 19 億歐元並被告知停止“令人上癮的功能”",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "source": "The Verge",
           "title": "TikTok 因「令人上癮」的設計被歐盟處以創紀錄的 16 億美元罰款",
           "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features"
-        },
-        {
-          "source": "Wired",
-          "title": "TikTok 因令人上癮的設計被處以創紀錄的 20 億美元罰款",
-          "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/"
         }
       ]
     },
@@ -291,54 +291,6 @@
     },
     {
       "rank": 3,
-      "title": "隨著與默克公司合作開發的癌症疫苗在膀胱癌方面顯示出「令人鼓舞」的結果，Moderna 的股價飆升",
-      "summary": [
-        "MarketWatch：隨著與默克公司合作開發的癌症疫苗在膀胱癌方面顯示出「令人鼓舞」的結果，Moderna 的股價飆升",
-        "Yahoo Finance：Moderna 股價因早期膀胱癌注射結果而飆升",
-        "Investing.com：Moderna 和默克表示中期膀胱癌疫苗試驗結果令人鼓舞，股價上漲"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "隨著與默克公司合作開發的癌症疫苗在膀胱癌方面顯示出「令人鼓舞」的結果，Moderna 的股價飆升",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdkVtNi1xT1JwTG9fdW15RElHQ1BJZlc5dDJTVjI1Q1U4STc4RWpDbEdHQVoxcGhlSmpDUlVxMEwyRHpqUU1JbjlvbUl0WV9aYVNPOTdDbkNFVFdsZ3VPT2Vpb1dYUGZicWo3TXhoR0kzbHN3ZFpPa0NHYnlCOWNocWtpVm5GU0IxMnZkUmNaZ0kwSDhFd25GUHZYeGxwZDN4ZVducm5RX280SjdIYkh6R3RpbXJSWUlMZ29CWGI4NG14a1VSNjFNMVYxNFpOOUtOYmFYLWFxNGxEMDcwMFQ1WGNzaw?oc=5"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "Moderna 股價因早期膀胱癌注射結果而飆升",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkdIazljeUVvZ0N0ZTZVR0JSOHQ2b0pneG9qbjdVTHVfNmR1STR6U192N2lXN2o5Vkg1UjZxbEFOUWdIQ29YVzhzRDNRMzJkcm9mTFZlVUM1TDJZT0hDaDdsZEIydy1xNW41ekNjZzJyNEdXbHphM2RudFNGN0QxTWUtbUZWRDg3LURacXFzb3pOVlRwYktPdGFRZmpiM2l3bGQ1YnJtbGo0U0REdnV4MUFvSzBwRDQ?oc=5"
-        },
-        {
-          "source": "Investing.com",
-          "title": "Moderna 和默克表示中期膀胱癌疫苗試驗結果令人鼓舞，股價上漲",
-          "url": "https://www.investing.com/news/stock-market-news/moderna-and-merck-say-midstage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump-5092688"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "人工智慧交易狂潮推動股市上漲",
-      "summary": [
-        "Bloomberg Markets：人工智慧交易狂潮推動股市上漲",
-        "Financial Times：那斯達克指數飆升，交易員在年末漲勢中重返人工智慧股"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "人工智慧交易狂潮推動股市上漲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-17/insight-with-haslinda-amin-12-17-2026-video"
-        },
-        {
-          "source": "Financial Times",
-          "title": "那斯達克指數飆升，交易員在年末漲勢中重返人工智慧股",
-          "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "主要計算買家目前在市場上看到了什麼",
       "summary": [
         "Bloomberg Markets：主要計算買家目前在市場上看到了什麼",
@@ -359,7 +311,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "美光科技將投資 250 億美元建造紐約先進晶片封裝工廠",
       "summary": [
         "Investing.com：美光科技將投資 250 億美元建造紐約先進晶片封裝工廠",
@@ -380,28 +332,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "紐西蘭市長在威脅殺死記者後接受衝突解決培訓",
-      "summary": [
-        "BBC World：紐西蘭市長在威脅殺死記者後接受衝突解決培訓",
-        "BBC中文：因涉華提問威脅殺掉記者 紐西蘭市長將接受衝突解決培訓"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "紐西蘭市長在威脅殺死記者後接受衝突解決培訓",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC中文",
-          "title": "因涉華提問威脅殺掉記者 紐西蘭市長將接受衝突解決培訓",
-          "url": "https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "title": "臺灣：已與中方就廈門新機場達成協議，確保飛行安全",
       "summary": [
         "法廣RFI：臺灣：已與中方就廈門新機場達成協議，確保飛行安全",
@@ -422,7 +353,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "中國商務部稱中美將進一步延長貿易休戰協議，但未透露具體期限",
       "summary": [
         "法廣RFI：中國商務部稱中美將進一步延長貿易休戰協議，但未透露具體期限",
@@ -443,23 +374,86 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "LG 新款 UltraGear 45GX950C OLED 顯示器峰值亮度達到 1,700 尼特，高於原 45GX950A 的 1,300 尼特",
+      "rank": 7,
+      "title": "默克公司的個人化癌症疫苗在膀胱癌試驗中顯示出有希望的跡象後，Moderna 股價上漲 40%",
       "summary": [
-        "Wccftech：LG 新款 UltraGear 45GX950C OLED 顯示器峰值亮度達到 1,700 尼特，高於原 45GX950A 的 1,300 尼特",
-        "Tom's Hardware：LG 45 吋 5K Tandem OLED 將峰值亮度提升至 1700 尼特"
+        "CNBC：默克公司的個人化癌症疫苗在膀胱癌試驗中顯示出有希望的跡象後，Moderna 股價上漲 40%",
+        "MarketWatch：隨著與默克公司合作開發的癌症疫苗在膀胱癌方面顯示出「令人鼓舞」的結果，Moderna 的股價飆升"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Wccftech",
-          "title": "LG 新款 UltraGear 45GX950C OLED 顯示器峰值亮度達到 1,700 尼特，高於原 45GX950A 的 1,300 尼特",
-          "url": "https://wccftech.com/lg-announces-the-brightest-ultragear-5k2k-oled-monitor/"
+          "source": "CNBC",
+          "title": "默克公司的個人化癌症疫苗在膀胱癌試驗中顯示出有希望的跡象後，Moderna 股價上漲 40%",
+          "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
         },
         {
-          "source": "Tom's Hardware",
-          "title": "LG 45 吋 5K Tandem OLED 將峰值亮度提升至 1700 尼特",
-          "url": "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant"
+          "source": "MarketWatch",
+          "title": "隨著與默克公司合作開發的癌症疫苗在膀胱癌方面顯示出「令人鼓舞」的結果，Moderna 的股價飆升",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdkVtNi1xT1JwTG9fdW15RElHQ1BJZlc5dDJTVjI1Q1U4STc4RWpDbEdHQVoxcGhlSmpDUlVxMEwyRHpqUU1JbjlvbUl0WV9aYVNPOTdDbkNFVFdsZ3VPT2Vpb1dYUGZicWo3TXhoR0kzbHN3ZFpPa0NHYnlCOWNocWtpVm5GU0IxMnZkUmNaZ0kwSDhFd25GUHZYeGxwZDN4ZVducm5RX280SjdIYkh6R3RpbXJSWUlMZ29CWGI4NG14a1VSNjFNMVYxNFpOOUtOYmFYLWFxNGxEMDcwMFQ1WGNzaw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "美國參議院獨家小組尋求英偉達董事會主席、董事、助理的證詞",
+      "summary": [
+        "Investing.com：美國參議院獨家小組尋求英偉達董事會主席、董事、助理的證詞",
+        "Bloomberg Tech：英偉達董事會和資深律師被美國參議員傳喚作證"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "美國參議院獨家小組尋求英偉達董事會主席、董事、助理的證詞",
+          "url": "https://www.investing.com/news/stock-market-news/exclusiveus-senate-panel-to-seek-testimony-from-nvidia-board-chair-directors-aide-says-5092209"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "英偉達董事會和資深律師被美國參議員傳喚作證",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Moderna 股價因早期膀胱癌注射結果而飆升",
+      "summary": [
+        "Yahoo Finance：Moderna 股價因早期膀胱癌注射結果而飆升",
+        "Investing.com：Moderna 和默克表示中期膀胱癌疫苗試驗結果令人鼓舞，股價上漲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "Moderna 股價因早期膀胱癌注射結果而飆升",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkdIazljeUVvZ0N0ZTZVR0JSOHQ2b0pneG9qbjdVTHVfNmR1STR6U192N2lXN2o5Vkg1UjZxbEFOUWdIQ29YVzhzRDNRMzJkcm9mTFZlVUM1TDJZT0hDaDdsZEIydy1xNW41ekNjZzJyNEdXbHphM2RudFNGN0QxTWUtbUZWRDg3LURacXFzb3pOVlRwYktPdGFRZmpiM2l3bGQ1YnJtbGo0U0REdnV4MUFvSzBwRDQ?oc=5"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Moderna 和默克表示中期膀胱癌疫苗試驗結果令人鼓舞，股價上漲",
+          "url": "https://www.investing.com/news/stock-market-news/moderna-and-merck-say-midstage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump-5092688"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "花旗將 2027 年零售前景上調至“買入”，將 Petco 下調至“賣出”",
+      "summary": [
+        "Investing.com：花旗將 2027 年零售前景上調至“買入”，將 Petco 下調至“賣出”",
+        "Yahoo Finance：花旗將 2027 年零售展望上調至“買入”，將 Petco 下調至“賣出”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "花旗將 2027 年零售前景上調至“買入”，將 Petco 下調至“賣出”",
+          "url": "https://www.investing.com/news/stock-market-news/citi-upgrades-dollar-general-to-buy-cuts-petco-to-sell-in-2027-retail-outlook-5092776"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "花旗將 2027 年零售展望上調至“買入”，將 Petco 下調至“賣出”",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFlGckJVLTRZcGhhQzNqTDRBeWNJMDNidkttd0RjZFZ3S3NTbGpYbHJNNzc0cUM3OUdBXzh4amlVVnBOM1FSaC0xVDh6ZEFaRW1kTzNjM2RLeXViUHpMTk5CRmRJd2pmZkl3ejlhX2JzMGpFUm9zX3pUWkRlWW1wZjFBX0VOY0JHN0JrSkU3cjV2TEhrNnRheHNrb2diUQ?oc=5"
         }
       ]
     }
