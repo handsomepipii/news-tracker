@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 13:27",
+  "updated_at": "2026-12-17 13:56",
   "taiwan": [
     {
       "rank": 1,
@@ -35,6 +35,33 @@
     },
     {
       "rank": 2,
+      "title": "馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由臺積電代工",
+      "summary": [
+        "經濟日報：馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由臺積電代工",
+        "科技新報：SpaceX 傳攜手博通自研 AI 晶片，馬斯克出面否認",
+        "自由時報：SpaceX傳聯手博通研發AI晶片！臺積電恐接代工 馬斯克回應了"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由臺積電代工",
+          "url": "https://money.udn.com/money/story/5599/9945113"
+        },
+        {
+          "source": "科技新報",
+          "title": "SpaceX 傳攜手博通自研 AI 晶片，馬斯克出面否認",
+          "url": "https://technews.tw/2026/12/17/spacex-broadcom-custom-ai-chips-musk-denies/"
+        },
+        {
+          "source": "自由時報",
+          "title": "SpaceX傳聯手博通研發AI晶片！臺積電恐接代工 馬斯克回應了",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675627"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "快訊／川普宣佈：亞馬遜、微軟加入「白宮超級智慧協議」",
       "summary": [
         "ETtoday：快訊／川普宣佈：亞馬遜、微軟加入「白宮超級智慧協議」",
@@ -61,7 +88,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
       "summary": [
         "自由時報：不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
@@ -88,7 +115,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
       "summary": [
         "自由時報：Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
@@ -111,27 +138,6 @@
           "source": "科技新報",
           "title": "Fed 高官示警 AI 融資風險，恐致市場崩跌及信貸緊縮",
           "url": "https://finance.technews.tw/2026/12/17/fed-official-warns-ai-financing-risks-market-crash-credit-crunch/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由臺積電代工",
-      "summary": [
-        "經濟日報：馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由臺積電代工",
-        "科技新報：SpaceX 傳攜手博通自研 AI 晶片，馬斯克出面否認"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由臺積電代工",
-          "url": "https://money.udn.com/money/story/5599/9945113"
-        },
-        {
-          "source": "科技新報",
-          "title": "SpaceX 傳攜手博通自研 AI 晶片，馬斯克出面否認",
-          "url": "https://technews.tw/2026/12/17/spacex-broadcom-custom-ai-chips-musk-denies/"
         }
       ]
     },
@@ -179,27 +185,6 @@
     },
     {
       "rank": 8,
-      "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
-      "summary": [
-        "自由時報：義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
-        "經濟日報：義大利加入各國行列禁兒少使用社媒　全球狀況一覽"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675141"
-        },
-        {
-          "source": "經濟日報",
-          "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
-          "url": "https://money.udn.com/money/story/5599/9944977"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "市場憂AI前景　歐股收跌",
       "summary": [
         "自由時報：市場憂AI前景　歐股收跌",
@@ -220,7 +205,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
       "summary": [
         "自由時報：美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
@@ -239,45 +224,39 @@
           "url": "https://money.udn.com/money/story/5599/9944997"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "國醫大攜強生、藥技中心打造先進製藥基地- 產業",
+      "summary": [
+        "工商時報：國醫大攜強生、藥技中心打造先進製藥基地- 產業",
+        "自由時報：國醫大攜手藥技中心與強生製藥 打造先進製藥雙基地 強化國家藥物韌性"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "國醫大攜強生、藥技中心打造先進製藥基地- 產業",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzYmdHcHRfSkh4TjBDUXIxX01sMk9zcjMzLVQwVEJKRzJrZHBMZEMtRXlMRzlibXdYWUJULWw4bGstWUNRS0tQNWxtZXM0Unl2b3dIZWE1Z09wWm1uRXVF?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "國醫大攜手藥技中心與強生製藥 打造先進製藥雙基地 強化國家藥物韌性",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675191"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "谷歌將支付 10 億美元 FTC 和解金，讓孩子們選擇在學校不使用人工智慧",
-      "summary": [
-        "Ars Technica：谷歌將支付 10 億美元 FTC 和解金，讓孩子們選擇在學校不使用人工智慧",
-        "Yahoo Finance：谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
-        "The Guardian：作為 FTC 交易的一部分，Google將支付 10 億美元並允許美國學校關閉人工智慧模式"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Ars Technica",
-          "title": "谷歌將支付 10 億美元 FTC 和解金，讓孩子們選擇在學校不使用人工智慧",
-          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWowZDEyLXlpcDJHUXhLdmFNUTViVUlxdmlodlBoR21ETTNmc0k5ZmVlRVVNY2E4M2hqMVpEcFpLU3NHbzdhR0luRDQ5V2JjaFhELUFvT19YTDZGQmM1N1g3WU9NbFZZNTdfa0xIWnA0Nmd5amlzd0ltdW1BdTFHbVNrcFF3Uzg4VzBJUzkwVHNKV1FmM2lRNFB3?oc=5"
-        },
-        {
-          "source": "The Guardian",
-          "title": "作為 FTC 交易的一部分，Google將支付 10 億美元並允許美國學校關閉人工智慧模式",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUFtWVppZV8wZG96QnFfM1J0QTdLYVFWOEtnNi1pLU5zektfMXJLNm5MYWo5OU1vanJtdjllNEhKWDJSUjNlUFZOVlJMQzNaNklHT3p0SEw1dFBBRVVSMGlSS1V5N0w1MEdnYTh0b2ZJZjRfVzQ2YV81X2IzRzM0dUtMNmJMdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
       "summary": [
         "Yahoo Finance：Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
         "Financial Times：Nvidia 即將在華爾街融資交易中向 Anthropic 出售價值 170 億美元的晶片",
         "Bloomberg Tech：Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "Yahoo Finance",
@@ -293,11 +272,16 @@
           "source": "Bloomberg Tech",
           "title": "Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源",
           "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Anthropic 正在洽談斥資 170 億美元購買 Nvidia 晶片",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-in-talks-to-buy-17-bln-nvidia-chips-bloomberg-5091645"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "川普表示將允許亞馬遜和微軟簽署白宮協議",
       "summary": [
         "Investing.com：川普表示將允許亞馬遜和微軟簽署白宮協議",
@@ -318,28 +302,28 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "歐萊雅與EssilorLuxottica同意購買阿瑪尼少數股權",
+      "rank": 3,
+      "title": "谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
       "summary": [
-        "Bloomberg Markets：歐萊雅與EssilorLuxottica同意購買阿瑪尼少數股權",
-        "Investing.com：歐萊雅和EssilorLuxottica將收購喬治阿瑪尼12%的股份"
+        "Yahoo Finance：谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
+        "The Guardian：作為 FTC 交易的一部分，Google將支付 10 億美元並允許美國學校關閉人工智慧模式"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "歐萊雅與EssilorLuxottica同意購買阿瑪尼少數股權",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/l-oreal-essilorluxottica-agree-to-buy-minority-stakes-in-armani"
+          "source": "Yahoo Finance",
+          "title": "谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWowZDEyLXlpcDJHUXhLdmFNUTViVUlxdmlodlBoR21ETTNmc0k5ZmVlRVVNY2E4M2hqMVpEcFpLU3NHbzdhR0luRDQ5V2JjaFhELUFvT19YTDZGQmM1N1g3WU9NbFZZNTdfa0xIWnA0Nmd5amlzd0ltdW1BdTFHbVNrcFF3Uzg4VzBJUzkwVHNKV1FmM2lRNFB3?oc=5"
         },
         {
-          "source": "Investing.com",
-          "title": "歐萊雅和EssilorLuxottica將收購喬治阿瑪尼12%的股份",
-          "url": "https://www.investing.com/news/stock-market-news/loreal-and-essilorluxottica-to-buy-12-stake-in-giorgio-armani-5090671"
+          "source": "The Guardian",
+          "title": "作為 FTC 交易的一部分，Google將支付 10 億美元並允許美國學校關閉人工智慧模式",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUFtWVppZV8wZG96QnFfM1J0QTdLYVFWOEtnNi1pLU5zektfMXJLNm5MYWo5OU1vanJtdjllNEhKWDJSUjNlUFZOVlJMQzNaNklHT3p0SEw1dFBBRVVSMGlSS1V5N0w1MEdnYTh0b2ZJZjRfVzQ2YV81X2IzRzM0dUtMNmJMdw?oc=5"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "現在你可以透過 Meta 的 AI 智慧眼鏡與 Muse 對話",
       "summary": [
         "The Verge：現在你可以透過 Meta 的 AI 智慧眼鏡與 Muse 對話",
@@ -360,7 +344,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "紐約總檢察長對英偉達展開調查",
       "summary": [
         "Washington Post：紐約總檢察長對英偉達展開調查",
@@ -381,7 +365,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "隨著晶片股上漲，美光科技與蘋果合作價值 85 億美元股價飆漲 8%結束鐘聲",
       "summary": [
         "Bloomberg Markets：隨著晶片股上漲，美光科技與蘋果合作價值 85 億美元股價飆漲 8%結束鐘聲",
@@ -402,7 +386,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "參議院透過法案至少2042年禁止中國汽車製造商進入美國",
       "summary": [
         "CNBC：參議院透過法案至少2042年禁止中國汽車製造商進入美國",
@@ -423,6 +407,27 @@
       ]
     },
     {
+      "rank": 8,
+      "title": "儘管缺乏審計師批准，日本電產的利潤前景仍上升",
+      "summary": [
+        "Bloomberg Markets：儘管缺乏審計師批准，日本電產的利潤前景仍上升",
+        "Investing.com：儘管缺乏審計師批准，日本電產股價仍因前景走強而攀升"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "儘管缺乏審計師批准，日本電產的利潤前景仍上升",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off"
+        },
+        {
+          "source": "Investing.com",
+          "title": "儘管缺乏審計師批准，日本電產股價仍因前景走強而攀升",
+          "url": "https://www.investing.com/news/stock-market-news/nidec-shares-climb-on-stronger-outlook-despite-lack-of-auditor-signoff-5091652"
+        }
+      ]
+    },
+    {
       "rank": 9,
       "title": "沃辛頓企業獲利分析：問題解答與下一步催化劑",
       "summary": [
@@ -439,16 +444,16 @@
     },
     {
       "rank": 10,
-      "title": "伊朗擴大油輪襲擊但石油流量保持強勁",
+      "title": "道明考恩 (TD Cowen) 報導看漲後，CareDx 股價上漲",
       "summary": [
-        "Bloomberg Markets：伊朗擴大油輪襲擊但石油流量保持強勁"
+        "Investing.com：道明考恩 (TD Cowen) 報導看漲後，CareDx 股價上漲"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "伊朗擴大油輪襲擊但石油流量保持強勁",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong"
+          "source": "Investing.com",
+          "title": "道明考恩 (TD Cowen) 報導看漲後，CareDx 股價上漲",
+          "url": "https://www.investing.com/news/stock-market-news/caredx-shares-jump-following-bullish-td-cowen-coverage-initiation-5090693"
         }
       ]
     }
