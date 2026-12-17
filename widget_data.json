@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 03:26",
+  "updated_at": "2026-12-18 03:56",
   "taiwan": [
     {
       "rank": 1,
@@ -264,19 +264,14 @@
     },
     {
       "rank": 2,
-      "title": "川普否決愛潑斯坦在午夜截止日期前提交法案，眾議院計劃推翻投票",
+      "title": "特朗普否決公開愛波斯坦案檔案新法案 國會將緊急投票推翻總統的否決",
       "summary": [
-        "CNBC：川普否決愛潑斯坦在午夜截止日期前提交法案，眾議院計劃推翻投票",
         "法廣RFI：特朗普否決公開愛波斯坦案檔案新法案 國會將緊急投票推翻總統的否決",
-        "Financial Times：眾議院投票推翻川普對愛潑斯坦法案的否決"
+        "Financial Times：眾議院投票推翻川普對愛潑斯坦法案的否決",
+        "The Guardian：美國眾議院投票推翻川普對愛潑斯坦法案的否決，力求在未經他批准的情況下使該法案成為法律"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "CNBC",
-          "title": "川普否決愛潑斯坦在午夜截止日期前提交法案，眾議院計劃推翻投票",
-          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
-        },
         {
           "source": "法廣RFI",
           "title": "特朗普否決公開愛波斯坦案檔案新法案 國會將緊急投票推翻總統的否決",
@@ -338,6 +333,27 @@
     },
     {
       "rank": 5,
+      "title": "美光科技將投資 250 億美元建造紐約先進晶片封裝工廠",
+      "summary": [
+        "Investing.com：美光科技將投資 250 億美元建造紐約先進晶片封裝工廠",
+        "Yahoo Finance：美光科技將在紐約馬西投資 250 億美元，興建美國首個高頻寬記憶體先進封裝基地"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "美光科技將投資 250 億美元建造紐約先進晶片封裝工廠",
+          "url": "https://www.investing.com/news/stock-market-news/micron-to-invest-25-billion-in-new-york-advanced-chip-packaging-facility-5092960"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "美光科技將在紐約馬西投資 250 億美元，興建美國首個高頻寬記憶體先進封裝基地",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHpLcWUxV2VoTGtkTURQVVlJMDcwTGt5YzRxUjFsbG11Q3RyTjdyVVpuR3ZuV1VkMFdYNGotaTRLVzI2RklNUDVHbzZBR3Fkckg2QmE1MWpTUnRZS25UQk1ZY2RtRk1nTFZKSDNEVk5rbmpjUUhJejdVMDdaWmg5UTJBVVdKbHFTNDQyX2ZpN0VLUDA4eVE?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "G20川習會延續貿易戰休兵 川普：幾乎沒談臺灣",
       "summary": [
         "德國之聲：G20川習會延續貿易戰休兵 川普：幾乎沒談臺灣",
@@ -358,7 +374,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "紐西蘭市長在威脅殺死記者後接受衝突解決培訓",
       "summary": [
         "BBC World：紐西蘭市長在威脅殺死記者後接受衝突解決培訓",
@@ -379,7 +395,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "臺灣：已與中方就廈門新機場達成協議，確保飛行安全",
       "summary": [
         "法廣RFI：臺灣：已與中方就廈門新機場達成協議，確保飛行安全",
@@ -400,7 +416,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "中國商務部稱中美將進一步延長貿易休戰協議，但未透露具體期限",
       "summary": [
         "法廣RFI：中國商務部稱中美將進一步延長貿易休戰協議，但未透露具體期限",
@@ -421,7 +437,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "默克公司的個人化癌症疫苗在膀胱癌試驗中顯示出有希望的跡象後，Moderna 股價上漲 40%",
       "summary": [
         "CNBC：默克公司的個人化癌症疫苗在膀胱癌試驗中顯示出有希望的跡象後，Moderna 股價上漲 40%",
@@ -438,27 +454,6 @@
           "source": "MarketWatch",
           "title": "隨著與默克公司合作開發的癌症疫苗在膀胱癌方面顯示出「令人鼓舞」的結果，Moderna 的股價飆升",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdkVtNi1xT1JwTG9fdW15RElHQ1BJZlc5dDJTVjI1Q1U4STc4RWpDbEdHQVoxcGhlSmpDUlVxMEwyRHpqUU1JbjlvbUl0WV9aYVNPOTdDbkNFVFdsZ3VPT2Vpb1dYUGZicWo3TXhoR0kzbHN3ZFpPa0NHYnlCOWNocWtpVm5GU0IxMnZkUmNaZ0kwSDhFd25GUHZYeGxwZDN4ZVducm5RX280SjdIYkh6R3RpbXJSWUlMZ29CWGI4NG14a1VSNjFNMVYxNFpOOUtOYmFYLWFxNGxEMDcwMFQ1WGNzaw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "美國參議院獨家小組尋求英偉達董事會主席、董事、助理的證詞",
-      "summary": [
-        "Investing.com：美國參議院獨家小組尋求英偉達董事會主席、董事、助理的證詞",
-        "Bloomberg Tech：英偉達董事會和資深律師被美國參議員傳喚作證"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "美國參議院獨家小組尋求英偉達董事會主席、董事、助理的證詞",
-          "url": "https://www.investing.com/news/stock-market-news/exclusiveus-senate-panel-to-seek-testimony-from-nvidia-board-chair-directors-aide-says-5092209"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "英偉達董事會和資深律師被美國參議員傳喚作證",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify"
         }
       ]
     }
