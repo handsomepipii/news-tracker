@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 08:27",
+  "updated_at": "2026-12-17 09:00",
   "taiwan": [
     {
       "rank": 1,
@@ -57,6 +57,27 @@
     },
     {
       "rank": 3,
+      "title": "澳洲超市巨頭伍爾沃斯遭駭　網購服務暫停至2027年",
+      "summary": [
+        "經濟日報：澳洲超市巨頭伍爾沃斯遭駭　網購服務暫停至2027年",
+        "科技新報：澳洲超市巨頭伍爾沃斯遭駭，網購服務暫停至 2027 年"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "澳洲超市巨頭伍爾沃斯遭駭　網購服務暫停至2027年",
+          "url": "https://money.udn.com/money/story/5599/9944637"
+        },
+        {
+          "source": "科技新報",
+          "title": "澳洲超市巨頭伍爾沃斯遭駭，網購服務暫停至 2027 年",
+          "url": "https://infosecu.technews.tw/2026/12/17/australias-woolworths-says-online-shopping-down-until-2027-after-hack/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "被藍委突襲！要求3月中完成總統提名　國民黨：制度不該因人而設",
       "summary": [
         "ETtoday：被藍委突襲！要求3月中完成總統提名　國民黨：制度不該因人而設",
@@ -77,7 +98,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "韓國晶片工程師據報遭中國判刑　涉間諜罪判8年",
       "summary": [
         "經濟日報：韓國晶片工程師據報遭中國判刑　涉間諜罪判8年",
@@ -98,7 +119,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
       "summary": [
         "自由時報：義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
@@ -119,7 +140,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "市場憂AI前景　歐股收跌",
       "summary": [
         "自由時報：市場憂AI前景　歐股收跌",
@@ -140,7 +161,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
       "summary": [
         "自由時報：Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
@@ -161,7 +182,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
       "summary": [
         "自由時報：美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
@@ -182,7 +203,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "國醫大攜強生、藥技中心打造先進製藥基地- 產業",
       "summary": [
         "工商時報：國醫大攜強生、藥技中心打造先進製藥基地- 產業",
@@ -199,27 +220,6 @@
           "source": "自由時報",
           "title": "國醫大攜手藥技中心與強生製藥 打造先進製藥雙基地 強化國家藥物韌性",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5675191"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
-      "summary": [
-        "自由時報：造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
-        "經濟日報：造林碳權提前交貨　巴西新創Mombak逆勢拓展客源"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675159"
-        },
-        {
-          "source": "經濟日報",
-          "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
-          "url": "https://money.udn.com/money/story/5599/9945002"
         }
       ]
     }
@@ -377,6 +377,33 @@
     },
     {
       "rank": 6,
+      "title": "Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
+      "summary": [
+        "Yahoo Finance：Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
+        "Financial Times：Nvidia 即將在華爾街融資交易中向 Anthropic 出售價值 170 億美元的晶片",
+        "Bloomberg Tech：Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "Nvidia 即將在華爾街融資交易中向 Anthropic 出售價值 170 億美元的晶片",
+          "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "摩根大通金字塔的神秘意義",
       "summary": [
         "Financial Times：摩根大通金字塔的神秘意義",
@@ -397,7 +424,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "沙烏地阿拉伯 PIF 將聯合 EA 和 Savvy 建立電玩巨頭",
       "summary": [
         "Bloomberg Tech：沙烏地阿拉伯 PIF 將聯合 EA 和 Savvy 建立電玩巨頭",
@@ -418,7 +445,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Coatue 領投的融資輪中 Ramp 估值達到 780 億美元",
       "summary": [
         "Bloomberg Tech：Coatue 領投的融資輪中 Ramp 估值達到 780 億美元",
@@ -439,7 +466,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "由於供應商面臨付款延遲，Stellantis 股價下跌",
       "summary": [
         "Investing.com：由於供應商面臨付款延遲，Stellantis 股價下跌",
@@ -456,27 +483,6 @@
           "source": "Yahoo Finance",
           "title": "由於供應商面臨付款延遲，Stellantis 股價下跌",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWZ3dVlfbkl2cV8xR3ZCYUVsZ0UxUGtqTk9reC0tbk1NNk9KU045NGVyQ2dpQTZodFozck9zTTBHaHhDLWlWNDVsUEdyVWM5WGIzZnRVOGxiMGdlMWxTSHpVSXFVMUZQaTFRX05YaHBOMEhtZC1jX1hjM2ZheDcwcnRQREhQWXhhN0dVWFZRSXJDUDhFNE9nTjlzS1N6Zk5VZC1uSA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "美國住宅建築商信心跌至 15 年來最低水平",
-      "summary": [
-        "Bloomberg Markets：美國住宅建築商信心跌至 15 年來最低水平",
-        "Yahoo Finance：房屋建築商信心再次下滑，創 15 年來新低"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "美國住宅建築商信心跌至 15 年來最低水平",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-homebuilders-sentiment-falls-to-match-lowest-in-15-years"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "房屋建築商信心再次下滑，創 15 年來新低",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVVBsOFRpWlZVSWdmbmNNR2hYTUNUU0VUc1FPVWhlSUlic19Nc2xESXZEMWRjZG5nVDh4RlZTel9BUl9aWVZCbi1oYjBLOFNGVUFvcm9lVUduT19UcDZXTjc1cnhXaEdBVHEydHBKdmJtZ3kxN1pxSHJhdTlkYWZNUmtyQzFWRjl6QXVldHBSNW02elBjOEdELUVaMkVCSWZzNHVaMms5Q01EWGstWVJYQQ?oc=5"
         }
       ]
     }
