@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 11:57",
+  "updated_at": "2026-12-17 12:26",
   "taiwan": [
     {
       "rank": 1,
@@ -94,6 +94,33 @@
     },
     {
       "rank": 4,
+      "title": "不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
+      "summary": [
+        "自由時報：不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
+        "經濟日報：川普：和習近平很少談到臺灣 願與中國合作的是非先進晶片",
+        "ETtoday：川普：與習近平「幾乎沒討論臺灣」"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675394"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普：和習近平很少談到臺灣 願與中國合作的是非先進晶片",
+          "url": "https://money.udn.com/money/story/5599/9945604"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川普：與習近平「幾乎沒討論臺灣」",
+          "url": "https://www.ettoday.net/news/20261217/3290279.htm"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
       "summary": [
         "自由時報：Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
@@ -120,49 +147,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "快訊／今晨2地大雨特報　週末急凍剩11度",
-      "summary": [
-        "ETtoday：快訊／今晨2地大雨特報　週末急凍剩11度",
-        "自由時報：2縣市大雨特報！中南部上看29度  冷氣團週末報到"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／今晨2地大雨特報　週末急凍剩11度",
-          "url": "https://www.ettoday.net/news/20261217/3290064.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "2縣市大雨特報！中南部上看29度  冷氣團週末報到",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675168"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "title": "今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
-      "summary": [
-        "經濟日報：今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
-        "科技新報：Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
-          "url": "https://money.udn.com/money/story/5599/9945114"
-        },
-        {
-          "source": "科技新報",
-          "title": "Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能",
-          "url": "https://technews.tw/2026/12/17/google-pays-1-billion-ftc-settlement/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由臺積電代工",
       "summary": [
         "經濟日報：馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由臺積電代工",
@@ -183,23 +168,44 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "三星：德州半導體投資規模 擬提高至最多1,330億美元",
+      "rank": 7,
+      "title": "快訊／今晨2地大雨特報　週末急凍剩11度",
       "summary": [
-        "經濟日報：三星：德州半導體投資規模 擬提高至最多1,330億美元",
-        "科技新報：三星德州再建 3 座晶圓廠  投資額增至 1,330 億美元"
+        "ETtoday：快訊／今晨2地大雨特報　週末急凍剩11度",
+        "自由時報：2縣市大雨特報！中南部上看29度  冷氣團週末報到"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／今晨2地大雨特報　週末急凍剩11度",
+          "url": "https://www.ettoday.net/news/20261217/3290064.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "2縣市大雨特報！中南部上看29度  冷氣團週末報到",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675168"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
+      "summary": [
+        "經濟日報：今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
+        "科技新報：Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "經濟日報",
-          "title": "三星：德州半導體投資規模 擬提高至最多1,330億美元",
-          "url": "https://money.udn.com/money/story/5599/9944949"
+          "title": "今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
+          "url": "https://money.udn.com/money/story/5599/9945114"
         },
         {
           "source": "科技新報",
-          "title": "三星德州再建 3 座晶圓廠  投資額增至 1,330 億美元",
-          "url": "https://technews.tw/2026/12/17/samsung-to-increase-chips-investment-in-texas-to-133-billion/"
+          "title": "Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能",
+          "url": "https://technews.tw/2026/12/17/google-pays-1-billion-ftc-settlement/"
         }
       ]
     },
@@ -249,19 +255,14 @@
   "global": [
     {
       "rank": 1,
-      "title": "獨家-谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
+      "title": "谷歌將支付 10 億美元 FTC 和解金，讓孩子們選擇在學校不使用人工智慧",
       "summary": [
-        "Investing.com：獨家-谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
         "Ars Technica：谷歌將支付 10 億美元 FTC 和解金，讓孩子們選擇在學校不使用人工智慧",
-        "Yahoo Finance：谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式"
+        "Yahoo Finance：谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
+        "The Guardian：作為 FTC 交易的一部分，Google將支付 10 億美元並允許美國學校關閉人工智慧模式"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "Investing.com",
-          "title": "獨家-谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
-          "url": "https://www.investing.com/news/stock-market-news/exclusivegoogle-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement-5090532"
-        },
         {
           "source": "Ars Technica",
           "title": "谷歌將支付 10 億美元 FTC 和解金，讓孩子們選擇在學校不使用人工智慧",
@@ -308,27 +309,6 @@
     },
     {
       "rank": 3,
-      "title": "三星將斥資 1,330 億美元擴大美國晶片製造業務",
-      "summary": [
-        "Bloomberg Tech：三星將斥資 1,330 億美元擴大美國晶片製造業務",
-        "Investing.com：三星將在德州的晶片投資增加至1,330億美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "三星將斥資 1,330 億美元擴大美國晶片製造業務",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations"
-        },
-        {
-          "source": "Investing.com",
-          "title": "三星將在德州的晶片投資增加至1,330億美元",
-          "url": "https://www.investing.com/news/stock-market-news/samsung-to-increase-chips-investment-in-texas-to-133-billion-5090564"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "川普表示將允許亞馬遜和微軟簽署白宮協議",
       "summary": [
         "Investing.com：川普表示將允許亞馬遜和微軟簽署白宮協議",
@@ -349,49 +329,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "谷歌推出最強大的網路人工智慧模型，競爭對手實驗室正在權衡駭客風險",
-      "summary": [
-        "CNBC：谷歌推出最強大的網路人工智慧模型，競爭對手實驗室正在權衡駭客風險",
-        "MarketWatch：谷歌推出新的人工智慧網路安全模型，稱其功能非常強大，以至於你無法使用它"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "谷歌推出最強大的網路人工智慧模型，競爭對手實驗室正在權衡駭客風險",
-          "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
-        },
-        {
-          "source": "MarketWatch",
-          "title": "谷歌推出新的人工智慧網路安全模型，稱其功能非常強大，以至於你無法使用它",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOODFfTkl4LW8tbEZkWGRuUmRNMzFydlRocXRuODVEWjFFcXYwUV9ReGlqZHhNWFpEODl6LUhQX09fNmdrcTJjRkhFMmxZX0dtYV9SV2pYQnM2aU9FMktoVm16SUh6Y0hSRHdzaWgyZ29XX3lZMm1pUzNlbkppeEFONE83OE5nRFJLeVNKRlJweUp2cU1FWnoza1hDWVNhRW9YSUtBLWFMcTh5RmpJTUpPSHc3UHByMlZvYlRydG9PWnFzOGp2anJ1Zk1OX1F1SWxfZkJDY2JQdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "在加州發現的兩輛被盜拖車內裝有價值 2 億美元的 Nvidia 晶片；警方稱調查正在進行中",
-      "summary": [
-        "Tom's Hardware：在加州發現的兩輛被盜拖車內裝有價值 2 億美元的 Nvidia 晶片；警方稱調查正在進行中",
-        "CNBC：在加州被盜的拖拉機拖車中發現價值 2 億美元的 Nvidia 晶片"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Tom's Hardware",
-          "title": "在加州發現的兩輛被盜拖車內裝有價值 2 億美元的 Nvidia 晶片；警方稱調查正在進行中",
-          "url": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over"
-        },
-        {
-          "source": "CNBC",
-          "title": "在加州被盜的拖拉機拖車中發現價值 2 億美元的 Nvidia 晶片",
-          "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 4,
       "title": "古特雷斯表示，兩名聯合國維和人員在敘利亞南部被以色列砲火打死",
       "summary": [
         "BBC World：古特雷斯表示，兩名聯合國維和人員在敘利亞南部被以色列砲火打死",
@@ -412,7 +350,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "美國4州起訴美國、中國人工智慧巨頭，要求獨立監管",
       "summary": [
         "Nikkei Asia：美國4州起訴美國、中國人工智慧巨頭，要求獨立監管",
@@ -433,7 +371,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "伊朗加大對霍爾木茲海峽附近油輪的攻擊力度，以擠壓石油貿易",
       "summary": [
         "Financial Times：伊朗加大對霍爾木茲海峽附近油輪的攻擊力度，以擠壓石油貿易",
@@ -454,7 +392,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "根據聯邦貿易委員會協議，谷歌將允許學校選擇退出人工智慧搜尋",
       "summary": [
         "Bloomberg Tech：根據聯邦貿易委員會協議，谷歌將允許學校選擇退出人工智慧搜尋",
@@ -471,6 +409,69 @@
           "source": "The Verge",
           "title": "谷歌放棄了強迫學校允許人工智慧摘要使用搜尋的計劃",
           "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "歐萊雅與EssilorLuxottica同意購買阿瑪尼少數股權",
+      "summary": [
+        "Bloomberg Markets：歐萊雅與EssilorLuxottica同意購買阿瑪尼少數股權",
+        "Investing.com：歐萊雅和EssilorLuxottica將收購喬治阿瑪尼12%的股份"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "歐萊雅與EssilorLuxottica同意購買阿瑪尼少數股權",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/l-oreal-essilorluxottica-agree-to-buy-minority-stakes-in-armani"
+        },
+        {
+          "source": "Investing.com",
+          "title": "歐萊雅和EssilorLuxottica將收購喬治阿瑪尼12%的股份",
+          "url": "https://www.investing.com/news/stock-market-news/loreal-and-essilorluxottica-to-buy-12-stake-in-giorgio-armani-5090671"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "現在你可以透過 Meta 的 AI 智慧眼鏡與 Muse 對話",
+      "summary": [
+        "The Verge：現在你可以透過 Meta 的 AI 智慧眼鏡與 Muse 對話",
+        "TechCrunch：Muse 登陸美國 Meta AI 眼鏡"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Verge",
+          "title": "現在你可以透過 Meta 的 AI 智慧眼鏡與 Muse 對話",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Muse 登陸美國 Meta AI 眼鏡",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "紐約總檢察長對英偉達展開調查",
+      "summary": [
+        "Washington Post：紐約總檢察長對英偉達展開調查",
+        "Investing.com：訊息人士稱，紐約總檢察長正在調查英偉達董事會對黃事件的瞭解"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "紐約總檢察長對英偉達展開調查",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTjREMlFNLXA4WTNjcGhTcnRlVXVvdWJMUGJrQlFlakFLaWEyRnpldWpIc3FzWFlTeXkxMk5FWndMeVVpclB1WFQyQ1VSMk81YXB2eldRS2g5NjNQNnlwa25DYlJPQVNBUGpkeHd2MFBpNlhWVUU2REY0aHB2MkhkQTFfUHowMTcyV1M1d0x5anpyYjNqSW96S1VVaWUtRmZiZThmSFFGdUo1SHNQbTBZ?oc=5"
+        },
+        {
+          "source": "Investing.com",
+          "title": "訊息人士稱，紐約總檢察長正在調查英偉達董事會對黃事件的瞭解",
+          "url": "https://www.investing.com/news/stock-market-news/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs-source-says-5090301"
         }
       ]
     }
