@@ -1,47 +1,15 @@
 {
-  "updated_at": "2026-12-17 13:56",
+  "updated_at": "2026-12-17 14:27",
   "taiwan": [
     {
       "rank": 1,
-      "title": "美參議員追查輝達晶片是否流入中國　臺灣等10國列入調查",
-      "summary": [
-        "自由時報：美參議員追查輝達晶片是否流入中國　臺灣等10國列入調查",
-        "經濟日報：美參議員追查輝達晶片是否流入中國　臺灣等10國列入調查",
-        "ETtoday：美參議員追查輝達晶片流入中國軍方疑雲　臺灣等10國列入調查"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美參議員追查輝達晶片是否流入中國　臺灣等10國列入調查",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675145"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美參議員追查輝達晶片是否流入中國　臺灣等10國列入調查",
-          "url": "https://money.udn.com/money/story/5599/9944982"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美參議員追查輝達晶片流入中國軍方疑雲　臺灣等10國列入調查",
-          "url": "https://www.ettoday.net/news/20261217/3290057.htm"
-        },
-        {
-          "source": "科技新報",
-          "title": "美參議員追查輝達晶片是否流入中國，臺灣等 10 國列入調查",
-          "url": "https://technews.tw/2026/12/17/us-senators-investigate-nvidia-chips-china-taiwan/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由臺積電代工",
       "summary": [
         "經濟日報：馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由臺積電代工",
         "科技新報：SpaceX 傳攜手博通自研 AI 晶片，馬斯克出面否認",
         "自由時報：SpaceX傳聯手博通研發AI晶片！臺積電恐接代工 馬斯克回應了"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "經濟日報",
@@ -57,18 +25,23 @@
           "source": "自由時報",
           "title": "SpaceX傳聯手博通研發AI晶片！臺積電恐接代工 馬斯克回應了",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5675627"
+        },
+        {
+          "source": "INSIDE硬塞",
+          "title": "馬斯克自研 AI 晶片再下一城！SpaceX 傳攜手博通、鎖定臺積電代工",
+          "url": "https://www.inside.com.tw/article/43203-spacex-broadcom-custom-ai-chip-tsmc"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "快訊／川普宣佈：亞馬遜、微軟加入「白宮超級智慧協議」",
       "summary": [
         "ETtoday：快訊／川普宣佈：亞馬遜、微軟加入「白宮超級智慧協議」",
         "經濟日報：白宮超級智慧協議擴大！川普宣佈亞馬遜、微軟獲準簽署",
         "自由時報：川普宣佈AI協議再添2大巨頭！亞馬遜、微軟獲準加入白宮超級智慧協議"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "ETtoday",
@@ -84,11 +57,16 @@
           "source": "自由時報",
           "title": "川普宣佈AI協議再添2大巨頭！亞馬遜、微軟獲準加入白宮超級智慧協議",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5675220"
+        },
+        {
+          "source": "科技新報",
+          "title": "川普擴大 AI 監管合作，亞馬遜、微軟將簽署白宮協議",
+          "url": "https://infosecu.technews.tw/2026/12/17/trump-expands-ai-regulation-amazon-microsoft-white-house-agreement/"
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
       "summary": [
         "自由時報：不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
@@ -115,7 +93,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
       "summary": [
         "自由時報：Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
@@ -138,6 +116,33 @@
           "source": "科技新報",
           "title": "Fed 高官示警 AI 融資風險，恐致市場崩跌及信貸緊縮",
           "url": "https://finance.technews.tw/2026/12/17/fed-official-warns-ai-financing-risks-market-crash-credit-crunch/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "美參議員追查輝達晶片流入中國軍方疑雲　臺灣等10國列入調查",
+      "summary": [
+        "ETtoday：美參議員追查輝達晶片流入中國軍方疑雲　臺灣等10國列入調查",
+        "自由時報：輝達晶片疑流入中國！美參議員喊調查臺灣、南韓等10國",
+        "科技新報：美參議員追查輝達晶片是否流入中國，臺灣等 10 國列入調查"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "美參議員追查輝達晶片流入中國軍方疑雲　臺灣等10國列入調查",
+          "url": "https://www.ettoday.net/news/20261217/3290057.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "輝達晶片疑流入中國！美參議員喊調查臺灣、南韓等10國",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675177"
+        },
+        {
+          "source": "科技新報",
+          "title": "美參議員追查輝達晶片是否流入中國，臺灣等 10 國列入調查",
+          "url": "https://technews.tw/2026/12/17/us-senators-investigate-nvidia-chips-china-taiwan/"
         }
       ]
     },
@@ -185,27 +190,6 @@
     },
     {
       "rank": 8,
-      "title": "市場憂AI前景　歐股收跌",
-      "summary": [
-        "自由時報：市場憂AI前景　歐股收跌",
-        "經濟日報：市場憂AI前景　歐股收跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "市場憂AI前景　歐股收跌",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675146"
-        },
-        {
-          "source": "經濟日報",
-          "title": "市場憂AI前景　歐股收跌",
-          "url": "https://money.udn.com/money/story/5599/9944989"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
       "summary": [
         "自由時報：美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
@@ -226,7 +210,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "國醫大攜強生、藥技中心打造先進製藥基地- 產業",
       "summary": [
         "工商時報：國醫大攜強生、藥技中心打造先進製藥基地- 產業",
@@ -245,24 +229,40 @@
           "url": "https://ec.ltn.com.tw/article/breakingnews/5675191"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
+      "summary": [
+        "自由時報：造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
+        "經濟日報：造林碳權提前交貨　巴西新創Mombak逆勢拓展客源"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675159"
+        },
+        {
+          "source": "經濟日報",
+          "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
+          "url": "https://money.udn.com/money/story/5599/9945002"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
+      "title": "Nvidia 即將在華爾街融資交易中向 Anthropic 出售價值 170 億美元的晶片",
       "summary": [
-        "Yahoo Finance：Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
         "Financial Times：Nvidia 即將在華爾街融資交易中向 Anthropic 出售價值 170 億美元的晶片",
-        "Bloomberg Tech：Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源"
+        "Bloomberg Tech：Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源",
+        "Investing.com：Anthropic 正在洽談斥資 170 億美元購買 Nvidia 晶片"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5"
-        },
         {
           "source": "Financial Times",
           "title": "Nvidia 即將在華爾街融資交易中向 Anthropic 出售價值 170 億美元的晶片",
