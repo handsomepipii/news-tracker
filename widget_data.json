@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 09:56",
+  "updated_at": "2026-12-17 10:26",
   "taiwan": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
         "經濟日報：美參議員追查輝達晶片是否流入中國　臺灣等10國列入調查",
         "ETtoday：美參議員追查輝達晶片流入中國軍方疑雲　臺灣等10國列入調查"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "自由時報",
@@ -25,6 +25,11 @@
           "source": "ETtoday",
           "title": "美參議員追查輝達晶片流入中國軍方疑雲　臺灣等10國列入調查",
           "url": "https://www.ettoday.net/news/20261217/3290057.htm"
+        },
+        {
+          "source": "科技新報",
+          "title": "美參議員追查輝達晶片是否流入中國，臺灣等 10 國列入調查",
+          "url": "https://technews.tw/2026/12/17/us-senators-investigate-nvidia-chips-china-taiwan/"
         }
       ]
     },
@@ -36,7 +41,7 @@
         "經濟日報：美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
         "ETtoday：美4州聯手提告AI巨頭！　OpenAI、Google及阿里巴巴列全列被告"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "自由時報",
@@ -52,38 +57,16 @@
           "source": "ETtoday",
           "title": "美4州聯手提告AI巨頭！　OpenAI、Google及阿里巴巴列全列被告",
           "url": "https://www.ettoday.net/news/20261217/3290058.htm"
+        },
+        {
+          "source": "科技新報",
+          "title": "美 4 州聯手告美中 AI 巨頭，OpenAI、阿里巴巴列被告",
+          "url": "https://technews.tw/2026/12/17/four-us-states-sue-ai-giants-openai-alibaba/"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
-      "summary": [
-        "自由時報：Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
-        "經濟日報：Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
-        "科技新報：Fed 高官示警 AI 融資風險，恐致市場崩跌及信貸緊縮"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675147"
-        },
-        {
-          "source": "經濟日報",
-          "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
-          "url": "https://money.udn.com/money/story/5599/9944990"
-        },
-        {
-          "source": "科技新報",
-          "title": "Fed 高官示警 AI 融資風險，恐致市場崩跌及信貸緊縮",
-          "url": "https://finance.technews.tw/2026/12/17/fed-official-warns-ai-financing-risks-market-crash-credit-crunch/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "快訊／川普宣佈：亞馬遜、微軟加入「白宮超級智慧協議」",
       "summary": [
         "ETtoday：快訊／川普宣佈：亞馬遜、微軟加入「白宮超級智慧協議」",
@@ -110,49 +93,34 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "被藍委突襲！要求3月中完成總統提名　國民黨：制度不該因人而設",
+      "rank": 4,
+      "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
       "summary": [
-        "ETtoday：被藍委突襲！要求3月中完成總統提名　國民黨：制度不該因人而設",
-        "自由時報：不讓黨中央包攬全部選務》國民黨團攤牌：明年3月中旬前完成提名 總統候選人有組建團隊權力"
+        "自由時報：Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
+        "經濟日報：Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
+        "科技新報：Fed 高官示警 AI 融資風險，恐致市場崩跌及信貸緊縮"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
-        {
-          "source": "ETtoday",
-          "title": "被藍委突襲！要求3月中完成總統提名　國民黨：制度不該因人而設",
-          "url": "https://www.ettoday.net/news/20261216/3290007.htm"
-        },
         {
           "source": "自由時報",
-          "title": "不讓黨中央包攬全部選務》國民黨團攤牌：明年3月中旬前完成提名 總統候選人有組建團隊權力",
-          "url": "https://news.ltn.com.tw/news/politics/paper/1782559"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "韓國晶片工程師據報遭中國判刑　涉間諜罪判8年",
-      "summary": [
-        "經濟日報：韓國晶片工程師據報遭中國判刑　涉間諜罪判8年",
-        "自由時報：南韓晶片工程師遭中國判刑！涉間諜罪判8年 女兒出面喊冤"
-      ],
-      "media_count": 2,
-      "links": [
+          "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675147"
+        },
         {
           "source": "經濟日報",
-          "title": "韓國晶片工程師據報遭中國判刑　涉間諜罪判8年",
-          "url": "https://money.udn.com/money/story/5599/9944701"
+          "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
+          "url": "https://money.udn.com/money/story/5599/9944990"
         },
         {
-          "source": "自由時報",
-          "title": "南韓晶片工程師遭中國判刑！涉間諜罪判8年 女兒出面喊冤",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675078"
+          "source": "科技新報",
+          "title": "Fed 高官示警 AI 融資風險，恐致市場崩跌及信貸緊縮",
+          "url": "https://finance.technews.tw/2026/12/17/fed-official-warns-ai-financing-risks-market-crash-credit-crunch/"
         }
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "三星：德州半導體投資規模 擬提高至最多1,330億美元",
       "summary": [
         "經濟日報：三星：德州半導體投資規模 擬提高至最多1,330億美元",
@@ -173,7 +141,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
       "summary": [
         "自由時報：義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
@@ -194,7 +162,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "市場憂AI前景　歐股收跌",
       "summary": [
         "自由時報：市場憂AI前景　歐股收跌",
@@ -215,7 +183,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
       "summary": [
         "自由時報：美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
@@ -232,6 +200,48 @@
           "source": "經濟日報",
           "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
           "url": "https://money.udn.com/money/story/5599/9944997"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "國醫大攜強生、藥技中心打造先進製藥基地- 產業",
+      "summary": [
+        "工商時報：國醫大攜強生、藥技中心打造先進製藥基地- 產業",
+        "自由時報：國醫大攜手藥技中心與強生製藥 打造先進製藥雙基地 強化國家藥物韌性"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "國醫大攜強生、藥技中心打造先進製藥基地- 產業",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzYmdHcHRfSkh4TjBDUXIxX01sMk9zcjMzLVQwVEJKRzJrZHBMZEMtRXlMRzlibXdYWUJULWw4bGstWUNRS0tQNWxtZXM0Unl2b3dIZWE1Z09wWm1uRXVF?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "國醫大攜手藥技中心與強生製藥 打造先進製藥雙基地 強化國家藥物韌性",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675191"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
+      "summary": [
+        "自由時報：造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
+        "經濟日報：造林碳權提前交貨　巴西新創Mombak逆勢拓展客源"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675159"
+        },
+        {
+          "source": "經濟日報",
+          "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
+          "url": "https://money.udn.com/money/story/5599/9945002"
         }
       ]
     }
@@ -330,33 +340,6 @@
     },
     {
       "rank": 4,
-      "title": "四個州起訴美國和中國人工智慧巨頭，要求安全監管",
-      "summary": [
-        "The Guardian：四個州起訴美國和中國人工智慧巨頭，要求安全監管",
-        "Nikkei Asia：美國4州起訴美國、中國人工智慧巨頭，要求獨立監管",
-        "法廣RFI：美國四州聯手起訴中美AI巨頭 要求實施獨立安全監管"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "四個州起訴美國和中國人工智慧巨頭，要求安全監管",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQelBtdlN6WlhBNW43OWdiOHF1OFJoT0J5LWlkVUVkVzc0WTRFdm92T2REUmFobmJ1bFdKaWUwdnNmYXFYWG5KTGlickMwQTJWcVVEd2VvdGhZY3ItWnFEb3B4N01RcjZGQVRNTHpwT1NkSXdOWngzWGZ6bGdJaG1ZYm5hVXY?oc=5"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "美國4州起訴美國、中國人工智慧巨頭，要求獨立監管",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbWJic19yYUpwYVB0clF3REZUNzZVSjJRNmhiUjlabEpvcDNsMy1MSTBMSHNVdTNNYXdaRlAzREQ4UF9MTXZEYkgwRnd5X2ZkVE9nYXBqTnc1czh4VnEyNS04a2dwN1Z1WXhIWlJKUF83bXEwSndWSDdRM21rUGlOTkVWTW4wbDhMRkxhZ0I0UUVKMDN6ODdHdFpDU1l0UVNPcjJ2RVM5MVJPbW1UcHY5UFpRRDl3NzJlc2hnbmhsSk1Kc1RZeG1FbWFnaDZyOFRQak52VUd3?oc=5"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "美國四州聯手起訴中美AI巨頭 要求實施獨立安全監管",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261216-%E7%BE%8E%E5%9C%8B%E5%9B%9B%E5%B7%9E%E8%81%AF%E6%89%8B%E8%B5%B7%E8%A8%B4%E4%B8%AD%E7%BE%8Eai%E5%B7%A8%E9%A0%AD-%E8%A6%81%E6%B1%82%E5%AF%A6%E6%96%BD%E7%8D%A8%E7%AB%8B%E5%AE%89%E5%85%A8%E7%9B%A3%E7%AE%A1"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
       "summary": [
         "CNBC：最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
@@ -383,7 +366,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
       "summary": [
         "Yahoo Finance：Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
@@ -410,7 +393,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "川普表示將允許亞馬遜和微軟簽署白宮協議",
       "summary": [
         "Investing.com：川普表示將允許亞馬遜和微軟簽署白宮協議",
@@ -431,7 +414,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "由於供應商面臨付款延遲，Stellantis 股價下跌",
       "summary": [
         "Investing.com：由於供應商面臨付款延遲，Stellantis 股價下跌",
@@ -452,7 +435,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "美國住宅建築商信心跌至 15 年來最低水平",
       "summary": [
         "Bloomberg Markets：美國住宅建築商信心跌至 15 年來最低水平",
@@ -473,7 +456,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "中國稱唐納德·特朗普和習近平同意在晶片方面“合作”",
       "summary": [
         "Ars Technica：中國稱唐納德·特朗普和習近平同意在晶片方面“合作”",
@@ -490,6 +473,27 @@
           "source": "Yahoo Finance",
           "title": "中國稱川普發誓要在晶片領域「合作」後，半導體股上漲",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "谷歌推出最強大的網路人工智慧模型，競爭對手實驗室正在權衡駭客風險",
+      "summary": [
+        "CNBC：谷歌推出最強大的網路人工智慧模型，競爭對手實驗室正在權衡駭客風險",
+        "MarketWatch：谷歌推出新的人工智慧網路安全模型，稱其功能非常強大，以至於你無法使用它"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "谷歌推出最強大的網路人工智慧模型，競爭對手實驗室正在權衡駭客風險",
+          "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+        },
+        {
+          "source": "MarketWatch",
+          "title": "谷歌推出新的人工智慧網路安全模型，稱其功能非常強大，以至於你無法使用它",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOODFfTkl4LW8tbEZkWGRuUmRNMzFydlRocXRuODVEWjFFcXYwUV9ReGlqZHhNWFpEODl6LUhQX09fNmdrcTJjRkhFMmxZX0dtYV9SV2pYQnM2aU9FMktoVm16SUh6Y0hSRHdzaWgyZ29XX3lZMm1pUzNlbkppeEFONE83OE5nRFJLeVNKRlJweUp2cU1FWnoza1hDWVNhRW9YSUtBLWFMcTh5RmpJTUpPSHc3UHByMlZvYlRydG9PWnFzOGp2anJ1Zk1OX1F1SWxfZkJDY2JQdw?oc=5"
         }
       ]
     }
