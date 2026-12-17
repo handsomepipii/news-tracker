@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 12:57",
+  "updated_at": "2026-12-17 13:27",
   "taiwan": [
     {
       "rank": 1,
@@ -35,38 +35,6 @@
     },
     {
       "rank": 2,
-      "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
-      "summary": [
-        "自由時報：美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
-        "經濟日報：美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
-        "ETtoday：美4州聯手提告AI巨頭！　OpenAI、Google及阿里巴巴列全列被告"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675137"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
-          "url": "https://money.udn.com/money/story/5599/9944971"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美4州聯手提告AI巨頭！　OpenAI、Google及阿里巴巴列全列被告",
-          "url": "https://www.ettoday.net/news/20261217/3290058.htm"
-        },
-        {
-          "source": "科技新報",
-          "title": "美 4 州聯手告美中 AI 巨頭，OpenAI、阿里巴巴列被告",
-          "url": "https://technews.tw/2026/12/17/four-us-states-sue-ai-giants-openai-alibaba/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "快訊／川普宣佈：亞馬遜、微軟加入「白宮超級智慧協議」",
       "summary": [
         "ETtoday：快訊／川普宣佈：亞馬遜、微軟加入「白宮超級智慧協議」",
@@ -93,7 +61,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
       "summary": [
         "自由時報：不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
@@ -120,7 +88,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
       "summary": [
         "自由時報：Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
@@ -147,7 +115,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由臺積電代工",
       "summary": [
         "經濟日報：馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由臺積電代工",
@@ -168,7 +136,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "快訊／今晨2地大雨特報　週末急凍剩11度",
       "summary": [
         "ETtoday：快訊／今晨2地大雨特報　週末急凍剩11度",
@@ -189,7 +157,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
       "summary": [
         "經濟日報：今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
@@ -210,7 +178,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
       "summary": [
         "自由時報：義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
@@ -231,7 +199,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "市場憂AI前景　歐股收跌",
       "summary": [
         "自由時報：市場憂AI前景　歐股收跌",
@@ -248,6 +216,27 @@
           "source": "經濟日報",
           "title": "市場憂AI前景　歐股收跌",
           "url": "https://money.udn.com/money/story/5599/9944989"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
+      "summary": [
+        "自由時報：美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
+        "經濟日報：美警方追捕遭竊曳引車　尋獲價值66億輝達晶片"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675153"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
+          "url": "https://money.udn.com/money/story/5599/9944997"
         }
       ]
     }
@@ -330,69 +319,6 @@
     },
     {
       "rank": 4,
-      "title": "伊朗加大對霍爾木茲海峽附近油輪的攻擊力度，以擠壓石油貿易",
-      "summary": [
-        "Financial Times：伊朗加大對霍爾木茲海峽附近油輪的攻擊力度，以擠壓石油貿易",
-        "Bloomberg Markets：伊朗擴大油輪襲擊但石油流量保持強勁"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "伊朗加大對霍爾木茲海峽附近油輪的攻擊力度，以擠壓石油貿易",
-          "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "伊朗擴大油輪襲擊但石油流量保持強勁",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "根據聯邦貿易委員會協議，谷歌將允許學校選擇退出人工智慧搜尋",
-      "summary": [
-        "Bloomberg Tech：根據聯邦貿易委員會協議，谷歌將允許學校選擇退出人工智慧搜尋",
-        "The Verge：谷歌放棄了強迫學校允許人工智慧摘要使用搜尋的計劃"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "根據聯邦貿易委員會協議，谷歌將允許學校選擇退出人工智慧搜尋",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal"
-        },
-        {
-          "source": "The Verge",
-          "title": "谷歌放棄了強迫學校允許人工智慧摘要使用搜尋的計劃",
-          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "在加州被盜的拖拉機拖車中發現價值 2 億美元的 Nvidia 晶片",
-      "summary": [
-        "CNBC：在加州被盜的拖拉機拖車中發現價值 2 億美元的 Nvidia 晶片",
-        "Investing.com：加州警方查獲價值超過 2 億美元的被盜 Nvidia 晶片"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "在加州被盜的拖拉機拖車中發現價值 2 億美元的 Nvidia 晶片",
-          "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
-        },
-        {
-          "source": "Investing.com",
-          "title": "加州警方查獲價值超過 2 億美元的被盜 Nvidia 晶片",
-          "url": "https://www.investing.com/news/stock-market-news/california-police-nab-more-than-200-million-in-stolen-nvidia-chips-5090985"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "歐萊雅與EssilorLuxottica同意購買阿瑪尼少數股權",
       "summary": [
         "Bloomberg Markets：歐萊雅與EssilorLuxottica同意購買阿瑪尼少數股權",
@@ -413,7 +339,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "現在你可以透過 Meta 的 AI 智慧眼鏡與 Muse 對話",
       "summary": [
         "The Verge：現在你可以透過 Meta 的 AI 智慧眼鏡與 Muse 對話",
@@ -434,7 +360,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "紐約總檢察長對英偉達展開調查",
       "summary": [
         "Washington Post：紐約總檢察長對英偉達展開調查",
@@ -455,7 +381,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "隨著晶片股上漲，美光科技與蘋果合作價值 85 億美元股價飆漲 8%結束鐘聲",
       "summary": [
         "Bloomberg Markets：隨著晶片股上漲，美光科技與蘋果合作價值 85 億美元股價飆漲 8%結束鐘聲",
@@ -472,6 +398,57 @@
           "source": "MarketWatch",
           "title": "美光科技宣佈與蘋果達成價值 85 億美元的晶片交易，該公司股價上漲",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnhZb1VYeXFQeUFRdjdnN3h5SEFSa3NuNU1hZGI3STZtY3hyc1ZvLVFmVm14SG53MmpyN2JEMDVuSzZLNFNkNVp0ZDA1WGJrLUpncVBfREh6dDd0V1ItSUNSQjVRSjFzcWM5QnBTUXhSOTJaM1lPUlBNUENWcE9lZnA4blAwWWNQS29YNU5DTXdxSWhkQy0tWXJtbVBsUDdZdlQyNHU2Smg3R2N0bXZ4cFJWNTB5MG41c1VNVDhHcFJ6Y2VCUmFV?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "參議院透過法案至少2042年禁止中國汽車製造商進入美國",
+      "summary": [
+        "CNBC：參議院透過法案至少2042年禁止中國汽車製造商進入美國",
+        "Investing.com：美國參議院透過至少到2042年的中國汽車禁令"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "參議院透過法案至少2042年禁止中國汽車製造商進入美國",
+          "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "美國參議院透過至少到2042年的中國汽車禁令",
+          "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-chinese-car-ban-through-at-least-2042-5091325"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "沃辛頓企業獲利分析：問題解答與下一步催化劑",
+      "summary": [
+        "Investing.com：沃辛頓企業獲利分析：問題解答與下一步催化劑"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "沃辛頓企業獲利分析：問題解答與下一步催化劑",
+          "url": "https://www.investing.com/news/stock-market-news/worthington-enterprises-earnings-analysis-questions-answered-and-next-catalysts-93CH-5090846"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "伊朗擴大油輪襲擊但石油流量保持強勁",
+      "summary": [
+        "Bloomberg Markets：伊朗擴大油輪襲擊但石油流量保持強勁"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "伊朗擴大油輪襲擊但石油流量保持強勁",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong"
         }
       ]
     }
