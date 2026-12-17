@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 16:26",
+  "updated_at": "2026-12-17 16:56",
   "taiwan": [
     {
       "rank": 1,
@@ -217,27 +217,6 @@
     },
     {
       "rank": 9,
-      "title": "法國重推未滿15歲社群禁令　擬最快明年4月實施",
-      "summary": [
-        "自由時報：法國重推未滿15歲社群禁令　擬最快明年4月實施",
-        "經濟日報：法國重推未滿15歲社群禁令　擬最快明年4月實施"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "法國重推未滿15歲社群禁令　擬最快明年4月實施",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675161"
-        },
-        {
-          "source": "經濟日報",
-          "title": "法國重推未滿15歲社群禁令　擬最快明年4月實施",
-          "url": "https://money.udn.com/money/story/5599/9945011"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "科技股領軍　美股反彈收紅",
       "summary": [
         "自由時報：科技股領軍　美股反彈收紅",
@@ -256,24 +235,40 @@
           "url": "https://money.udn.com/money/story/123398/9945035"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "美股收盤》科技股反攻！費半大漲近6％ 臺積電ADR漲逾5％",
+      "summary": [
+        "自由時報：美股收盤》科技股反攻！費半大漲近6％ 臺積電ADR漲逾5％",
+        "工商時報：美股｜晶片股回魂！費半強彈6％ 美光狂飆近8％ 臺積電ADR勁揚逾5％"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美股收盤》科技股反攻！費半大漲近6％ 臺積電ADR漲逾5％",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675164"
+        },
+        {
+          "source": "工商時報",
+          "title": "美股｜晶片股回魂！費半強彈6％ 美光狂飆近8％ 臺積電ADR勁揚逾5％",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85cEVkSVlsdUswMW5tRE4wQzFTalZzaDBYNzJrTW9PX2NTcHhiZTFybktDSzQtdUdMX1JEWTBwMUh6WFhGU1ExaGQtaGZhdi1ibXdCTXd2TVFVemtnVWRJ?oc=5"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "Nvidia 即將在華爾街融資交易中向 Anthropic 出售價值 170 億美元的晶片",
+      "title": "Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源",
       "summary": [
-        "Financial Times：Nvidia 即將在華爾街融資交易中向 Anthropic 出售價值 170 億美元的晶片",
         "Bloomberg Tech：Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源",
-        "Investing.com：Anthropic 正在洽談斥資 170 億美元購買 Nvidia 晶片"
+        "Investing.com：Anthropic 正在洽談斥資 170 億美元購買 Nvidia 晶片",
+        "Bloomberg Markets：Anthropic 為 Nvidia 晶片尋求 17B 美元融資"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "Financial Times",
-          "title": "Nvidia 即將在華爾街融資交易中向 Anthropic 出售價值 170 億美元的晶片",
-          "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1"
-        },
         {
           "source": "Bloomberg Tech",
           "title": "Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源",
