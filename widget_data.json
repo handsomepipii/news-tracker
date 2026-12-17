@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 18:56",
+  "updated_at": "2026-12-17 19:27",
   "taiwan": [
     {
       "rank": 1,
@@ -321,6 +321,33 @@
     },
     {
       "rank": 3,
+      "title": "歐洲因 TikTok 令人上癮的設計被處以創紀錄的 19 億歐元罰款",
+      "summary": [
+        "Bloomberg Tech：歐洲因 TikTok 令人上癮的設計被處以創紀錄的 19 億歐元罰款",
+        "CNBC：TikTok 因「有害」、令人上癮的應用程式設計被歐盟罰款 20 億美元",
+        "Investing.com：TikTok 因有害的令人上癮的設計被歐盟罰款 19.1 億歐元"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "歐洲因 TikTok 令人上癮的設計被處以創紀錄的 19 億歐元罰款",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design"
+        },
+        {
+          "source": "CNBC",
+          "title": "TikTok 因「有害」、令人上癮的應用程式設計被歐盟罰款 20 億美元",
+          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "TikTok 因有害的令人上癮的設計被歐盟罰款 19.1 億歐元",
+          "url": "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "川普表示將允許亞馬遜和微軟簽署白宮協議",
       "summary": [
         "Investing.com：川普表示將允許亞馬遜和微軟簽署白宮協議",
@@ -341,7 +368,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "主要計算買家目前在市場上看到了什麼",
       "summary": [
         "Bloomberg Markets：主要計算買家目前在市場上看到了什麼",
@@ -358,27 +385,6 @@
           "source": "Bloomberg Tech",
           "title": "主要計算買家目前在市場上看到了什麼",
           "url": "https://www.bloomberg.com/news/videos/2026-12-17/what-a-major-compute-buyer-is-seeing-in-the-market-video"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "儘管經濟成長疲軟且存在不確定性，菲律賓仍將升息以抑制通膨",
-      "summary": [
-        "Bloomberg Markets：儘管經濟成長疲軟且存在不確定性，菲律賓仍將升息以抑制通膨",
-        "Nikkei Asia：儘管經濟持續放緩，菲律賓仍升息"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "儘管經濟成長疲軟且存在不確定性，菲律賓仍將升息以抑制通膨",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/philippines-set-to-hike-rate-to-tame-inflation-despite-weak-growth-uncertainty"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "儘管經濟持續放緩，菲律賓仍升息",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0JuUXBqRWFHN0UyRVpHWnJodWU0R2tmaEIzRE9rZmFHWl9YRWhJMGQ3T3d0WWJBclhnYVNfTEozc1Z3RS1xUE8wdHRycHZiel9KaElTRUFBNE1GWDZIai1jR3owRTE1UE5GWTdHVVp3OFk0SGJSX1JWZHpGYURSRHd4TUlWT0w4T0gxMy1lSllpMjY2WlItRzZn?oc=5"
         }
       ]
     },
