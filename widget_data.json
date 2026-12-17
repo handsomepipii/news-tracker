@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:26",
+  "updated_at": "2026-12-17 10:56",
   "taiwan": [
     {
       "rank": 1,
@@ -121,6 +121,27 @@
     },
     {
       "rank": 5,
+      "title": "今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
+      "summary": [
+        "經濟日報：今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
+        "科技新報：Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
+          "url": "https://money.udn.com/money/story/5599/9945114"
+        },
+        {
+          "source": "科技新報",
+          "title": "Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能",
+          "url": "https://technews.tw/2026/12/17/google-pays-1-billion-ftc-settlement/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "三星：德州半導體投資規模 擬提高至最多1,330億美元",
       "summary": [
         "經濟日報：三星：德州半導體投資規模 擬提高至最多1,330億美元",
@@ -141,7 +162,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
       "summary": [
         "自由時報：義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
@@ -162,7 +183,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "市場憂AI前景　歐股收跌",
       "summary": [
         "自由時報：市場憂AI前景　歐股收跌",
@@ -183,7 +204,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
       "summary": [
         "自由時報：美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
@@ -204,7 +225,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "國醫大攜強生、藥技中心打造先進製藥基地- 產業",
       "summary": [
         "工商時報：國醫大攜強生、藥技中心打造先進製藥基地- 產業",
@@ -223,64 +244,11 @@
           "url": "https://ec.ltn.com.tw/article/breakingnews/5675191"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
-      "summary": [
-        "自由時報：造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
-        "經濟日報：造林碳權提前交貨　巴西新創Mombak逆勢拓展客源"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675159"
-        },
-        {
-          "source": "經濟日報",
-          "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
-          "url": "https://money.udn.com/money/story/5599/9945002"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "蘋果宣佈與美光達成 85 億美元的記憶體交易",
-      "summary": [
-        "CNBC：蘋果宣佈與美光達成 85 億美元的記憶體交易",
-        "Investing.com：美光與蘋果簽署價值 85 億美元的美國製造記憶體晶片協議",
-        "Bloomberg Markets：隨著晶片股上漲，美光科技與蘋果合作價值 85 億美元股價飆漲 8%結束鐘聲"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "蘋果宣佈與美光達成 85 億美元的記憶體交易",
-          "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美光與蘋果簽署價值 85 億美元的美國製造記憶體晶片協議",
-          "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "隨著晶片股上漲，美光科技與蘋果合作價值 85 億美元股價飆漲 8%結束鐘聲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-16/micron-jumps-on-8-5b-apple-deal-closing-bell-video"
-        },
-        {
-          "source": "MarketWatch",
-          "title": "美光科技宣佈與蘋果達成價值 85 億美元的晶片交易，該公司股價上漲",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnhZb1VYeXFQeUFRdjdnN3h5SEFSa3NuNU1hZGI3STZtY3hyc1ZvLVFmVm14SG53MmpyN2JEMDVuSzZLNFNkNVp0ZDA1WGJrLUpncVBfREh6dDd0V1ItSUNSQjVRSjFzcWM5QnBTUXhSOTJaM1lPUlBNUENWcE9lZnA4blAwWWNQS29YNU5DTXdxSWhkQy0tWXJtbVBsUDdZdlQyNHU2Smg3R2N0bXZ4cFJWNTB5MG41c1VNVDhHcFJ6Y2VCUmFV?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "獨家-谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
       "summary": [
         "Investing.com：獨家-谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
@@ -312,7 +280,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "三星將德州投資增加至1,330億美元，將再建三座晶片工廠",
       "summary": [
         "CNBC：三星將德州投資增加至1,330億美元，將再建三座晶片工廠",
@@ -339,34 +307,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
-      "summary": [
-        "CNBC：最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
-        "BBC World：最高法院同意審理川普對 E Jean Carroll 案的上訴",
-        "Washington Post：最高法院將審理川普推翻 E. Jean Carroll 案 8,300 萬美元判決的請求"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "最高法院將審理川普對 8,300 萬美元 E. Jean Carroll 案的上訴",
-          "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html"
-        },
-        {
-          "source": "BBC World",
-          "title": "最高法院同意審理川普對 E Jean Carroll 案的上訴",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Washington Post",
-          "title": "最高法院將審理川普推翻 E. Jean Carroll 案 8,300 萬美元判決的請求",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHdqdFR4aTB6RGFSY255YnV4eHhITzNNWm9zYVRILUM2bjl4QXZad2hUdjc0eUVnSUVhZHBmMnFvUHV3OEd4MjhkZXJUV1BZRDhKRThURUR2dzhRUk9LVG5tZzNXaU9zeGZIMF9RaUJWcGtfblhpVmF0TFFROWI5ZldZZXlaVG5sdGZIWlZZYjhRRFhKelM4TnB2aS1EOWt5NkVJd2VWZno3U0FocE5IZDdyd1ZKM2k4RFVn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
       "summary": [
         "Yahoo Finance：Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
@@ -393,7 +334,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "川普表示將允許亞馬遜和微軟簽署白宮協議",
       "summary": [
         "Investing.com：川普表示將允許亞馬遜和微軟簽署白宮協議",
@@ -414,28 +355,28 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "由於供應商面臨付款延遲，Stellantis 股價下跌",
+      "rank": 5,
+      "title": "最高法院同意審理川普對 E Jean Carroll 案的上訴",
       "summary": [
-        "Investing.com：由於供應商面臨付款延遲，Stellantis 股價下跌",
-        "Yahoo Finance：由於供應商面臨付款延遲，Stellantis 股價下跌"
+        "BBC World：最高法院同意審理川普對 E Jean Carroll 案的上訴",
+        "Washington Post：最高法院將審理川普推翻 E. Jean Carroll 案 8,300 萬美元判決的請求"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "由於供應商面臨付款延遲，Stellantis 股價下跌",
-          "url": "https://www.investing.com/news/stock-market-news/stellantis-shares-fall-as-suppliers-face-payment-delays-5090369"
+          "source": "BBC World",
+          "title": "最高法院同意審理川普對 E Jean Carroll 案的上訴",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "Yahoo Finance",
-          "title": "由於供應商面臨付款延遲，Stellantis 股價下跌",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWZ3dVlfbkl2cV8xR3ZCYUVsZ0UxUGtqTk9reC0tbk1NNk9KU045NGVyQ2dpQTZodFozck9zTTBHaHhDLWlWNDVsUEdyVWM5WGIzZnRVOGxiMGdlMWxTSHpVSXFVMUZQaTFRX05YaHBOMEhtZC1jX1hjM2ZheDcwcnRQREhQWXhhN0dVWFZRSXJDUDhFNE9nTjlzS1N6Zk5VZC1uSA?oc=5"
+          "source": "Washington Post",
+          "title": "最高法院將審理川普推翻 E. Jean Carroll 案 8,300 萬美元判決的請求",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHdqdFR4aTB6RGFSY255YnV4eHhITzNNWm9zYVRILUM2bjl4QXZad2hUdjc0eUVnSUVhZHBmMnFvUHV3OEd4MjhkZXJUV1BZRDhKRThURUR2dzhRUk9LVG5tZzNXaU9zeGZIMF9RaUJWcGtfblhpVmF0TFFROWI5ZldZZXlaVG5sdGZIWlZZYjhRRFhKelM4TnB2aS1EOWt5NkVJd2VWZno3U0FocE5IZDdyd1ZKM2k4RFVn?oc=5"
         }
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "美國住宅建築商信心跌至 15 年來最低水平",
       "summary": [
         "Bloomberg Markets：美國住宅建築商信心跌至 15 年來最低水平",
@@ -456,7 +397,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "中國稱唐納德·特朗普和習近平同意在晶片方面“合作”",
       "summary": [
         "Ars Technica：中國稱唐納德·特朗普和習近平同意在晶片方面“合作”",
@@ -477,7 +418,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "谷歌推出最強大的網路人工智慧模型，競爭對手實驗室正在權衡駭客風險",
       "summary": [
         "CNBC：谷歌推出最強大的網路人工智慧模型，競爭對手實驗室正在權衡駭客風險",
@@ -494,6 +435,48 @@
           "source": "MarketWatch",
           "title": "谷歌推出新的人工智慧網路安全模型，稱其功能非常強大，以至於你無法使用它",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOODFfTkl4LW8tbEZkWGRuUmRNMzFydlRocXRuODVEWjFFcXYwUV9ReGlqZHhNWFpEODl6LUhQX09fNmdrcTJjRkhFMmxZX0dtYV9SV2pYQnM2aU9FMktoVm16SUh6Y0hSRHdzaWgyZ29XX3lZMm1pUzNlbkppeEFONE83OE5nRFJLeVNKRlJweUp2cU1FWnoza1hDWVNhRW9YSUtBLWFMcTh5RmpJTUpPSHc3UHByMlZvYlRydG9PWnFzOGp2anJ1Zk1OX1F1SWxfZkJDY2JQdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "在加州發現的兩輛被盜拖車內裝有價值 2 億美元的 Nvidia 晶片；警方稱調查正在進行中",
+      "summary": [
+        "Tom's Hardware：在加州發現的兩輛被盜拖車內裝有價值 2 億美元的 Nvidia 晶片；警方稱調查正在進行中",
+        "CNBC：在加州被盜的拖拉機拖車中發現價值 2 億美元的 Nvidia 晶片"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Tom's Hardware",
+          "title": "在加州發現的兩輛被盜拖車內裝有價值 2 億美元的 Nvidia 晶片；警方稱調查正在進行中",
+          "url": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over"
+        },
+        {
+          "source": "CNBC",
+          "title": "在加州被盜的拖拉機拖車中發現價值 2 億美元的 Nvidia 晶片",
+          "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "古特雷斯表示，兩名聯合國維和人員在敘利亞南部被以色列砲火打死",
+      "summary": [
+        "BBC World：古特雷斯表示，兩名聯合國維和人員在敘利亞南部被以色列砲火打死",
+        "Washington Post：以色列稱意外攻擊敘利亞聯合國設施 造成至少兩人死亡"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "古特雷斯表示，兩名聯合國維和人員在敘利亞南部被以色列砲火打死",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Washington Post",
+          "title": "以色列稱意外攻擊敘利亞聯合國設施 造成至少兩人死亡",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTk5b3VCeHFkdllZVXhLdkprVFVuNkhSbGN3QlFaakxiS3ByWTZEMng1NHBhbnJWSkFCSGdrbGFhYTIxVW9XSkRpbF9OT1ZyMzZCUVlfVHcyTXBxYm1GbDFQSl9PMlRTdGU3Qy02bEFQMlFucExyd2JILXd4TUZfZ2p3M212Qmd2NFBmNFUxcmpOZ09VRERQbGVZZE5aZlZpZzNlX2NxRWhNVjd5MXBwb1ln?oc=5"
         }
       ]
     }
