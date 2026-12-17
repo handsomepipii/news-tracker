@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 02:26",
+  "updated_at": "2026-12-18 02:59",
   "taiwan": [
     {
       "rank": 1,
@@ -141,27 +141,6 @@
     },
     {
       "rank": 7,
-      "title": "歐洲精品股摔至四年新低  2027 復甦前景不明",
-      "summary": [
-        "科技新報：歐洲精品股摔至四年新低  2027 復甦前景不明",
-        "MoneyDJ理財網：歐洲精品股摔至四年新低2027復甦前景不明- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "歐洲精品股摔至四年新低  2027 復甦前景不明",
-          "url": "https://finance.technews.tw/2026/12/17/european-luxury-stocks-face-uncertain-2027-recovery-outlook/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "歐洲精品股摔至四年新低2027復甦前景不明- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaGZ2Rk56VkJZVmF2eTROUzI5bGtfOG9fdFYtdEtHM1Q5QlZvUFdiZjdpZTIzcjlhWmpaOFlEZUhKRjZpaU90WDNJbS1iT0dSY2xRS0c5ZUExMDlTSjRfdHdnRFFKRV9NOFRsWnE4bmpPdmVON3A0SjZ6bXU4YVVJTjZkQTVBTERtaVZOeWcwZVFxZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "野放才3個月！石虎「達文西」遭路殺慘死　保育人士心碎",
       "summary": [
         "ETtoday：野放才3個月！石虎「達文西」遭路殺慘死　保育人士心碎",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Salesforce 遭降評  企業恐削減傳統軟體支出",
       "summary": [
         "科技新報：Salesforce 遭降評  企業恐削減傳統軟體支出",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "日本免稅新制上路　外國觀光客購物意願降低",
       "summary": [
         "經濟日報：日本免稅新制上路　外國觀光客購物意願降低",
@@ -220,6 +199,27 @@
           "source": "科技新報",
           "title": "日本免稅新制上路，外國觀光客購物意願降低",
           "url": "https://finance.technews.tw/2026/12/17/japan-tax-free-system-tourist-shopping-declines/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國晶片禁令擋不住？中國AI算力竟有另一條路「底牌」全曝光了",
+      "summary": [
+        "自由時報：美國晶片禁令擋不住？中國AI算力竟有另一條路「底牌」全曝光了",
+        "科技新報：中國企業新招規避美國 AI 算力管制，微信赫見有人兜售輝達晶片"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美國晶片禁令擋不住？中國AI算力竟有另一條路「底牌」全曝光了",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675846"
+        },
+        {
+          "source": "科技新報",
+          "title": "中國企業新招規避美國 AI 算力管制，微信赫見有人兜售輝達晶片",
+          "url": "https://technews.tw/2026/12/17/chinese-companies-evade-us-ai-controls-nvidia-chips-wechat/"
         }
       ]
     }
@@ -267,15 +267,20 @@
       "title": "川普否決愛潑斯坦在午夜截止日期前提交法案，眾議院計劃推翻投票",
       "summary": [
         "CNBC：川普否決愛潑斯坦在午夜截止日期前提交法案，眾議院計劃推翻投票",
-        "Financial Times：眾議院投票推翻川普對愛潑斯坦法案的否決",
-        "The Guardian：美國眾議院投票推翻川普對愛潑斯坦法案的否決，力求在未經他批准的情況下使該法案成為法律"
+        "法廣RFI：特朗普否決公開愛波斯坦案檔案新法案 國會將緊急投票推翻總統的否決",
+        "Financial Times：眾議院投票推翻川普對愛潑斯坦法案的否決"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "CNBC",
           "title": "川普否決愛潑斯坦在午夜截止日期前提交法案，眾議院計劃推翻投票",
           "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "特朗普否決公開愛波斯坦案檔案新法案 國會將緊急投票推翻總統的否決",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E6%B1%BA%E5%85%AC%E9%96%8B%E6%84%9B%E6%B3%A2%E6%96%AF%E5%9D%A6%E6%A1%88%E6%96%87%E4%BB%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E5%9C%8B%E6%9C%83%E5%B0%87%E7%B7%8A%E6%80%A5%E6%8A%95%E7%A5%A8%E6%8E%A8%E7%BF%BB%E7%B8%BD%E7%B5%B1%E7%9A%84%E5%90%A6%E6%B1%BA"
         },
         {
           "source": "Financial Times",
@@ -318,6 +323,27 @@
     },
     {
       "rank": 4,
+      "title": "人工智慧交易狂潮推動股市上漲",
+      "summary": [
+        "Bloomberg Markets：人工智慧交易狂潮推動股市上漲",
+        "Financial Times：那斯達克指數飆升，交易員在年末漲勢中重返人工智慧股"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "人工智慧交易狂潮推動股市上漲",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-17/insight-with-haslinda-amin-12-17-2026-video"
+        },
+        {
+          "source": "Financial Times",
+          "title": "那斯達克指數飆升，交易員在年末漲勢中重返人工智慧股",
+          "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "主要計算買家目前在市場上看到了什麼",
       "summary": [
         "Bloomberg Markets：主要計算買家目前在市場上看到了什麼",
@@ -334,27 +360,6 @@
           "source": "Bloomberg Tech",
           "title": "主要計算買家目前在市場上看到了什麼",
           "url": "https://www.bloomberg.com/news/videos/2026-12-17/what-a-major-compute-buyer-is-seeing-in-the-market-video"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "唐納德·川普否決了公佈更多愛潑斯坦檔案的法案",
-      "summary": [
-        "Financial Times：唐納德·川普否決了公佈更多愛潑斯坦檔案的法案",
-        "法廣RFI：特朗普否決公開愛波斯坦案檔案新法案 國會將緊急投票推翻總統的否決"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "唐納德·川普否決了公佈更多愛潑斯坦檔案的法案",
-          "url": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "特朗普否決公開愛波斯坦案檔案新法案 國會將緊急投票推翻總統的否決",
-          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E6%B1%BA%E5%85%AC%E9%96%8B%E6%84%9B%E6%B3%A2%E6%96%AF%E5%9D%A6%E6%A1%88%E6%96%87%E4%BB%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E5%9C%8B%E6%9C%83%E5%B0%87%E7%B7%8A%E6%80%A5%E6%8A%95%E7%A5%A8%E6%8E%A8%E7%BF%BB%E7%B8%BD%E7%B5%B1%E7%9A%84%E5%90%A6%E6%B1%BA"
         }
       ]
     },
@@ -402,27 +407,6 @@
     },
     {
       "rank": 8,
-      "title": "人工智慧交易狂潮推動股市上漲",
-      "summary": [
-        "Bloomberg Markets：人工智慧交易狂潮推動股市上漲",
-        "Financial Times：那斯達克指數飆升，交易員在年末漲勢中重返人工智慧股"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "人工智慧交易狂潮推動股市上漲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-17/insight-with-haslinda-amin-12-17-2026-video"
-        },
-        {
-          "source": "Financial Times",
-          "title": "那斯達克指數飆升，交易員在年末漲勢中重返人工智慧股",
-          "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "中國商務部稱中美將進一步延長貿易休戰協議，但未透露具體期限",
       "summary": [
         "法廣RFI：中國商務部稱中美將進一步延長貿易休戰協議，但未透露具體期限",
@@ -443,7 +427,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "默克公司的個人化癌症疫苗在膀胱癌試驗中顯示出有希望的跡象後，Moderna 股價上漲 40%",
       "summary": [
         "CNBC：默克公司的個人化癌症疫苗在膀胱癌試驗中顯示出有希望的跡象後，Moderna 股價上漲 40%",
@@ -460,6 +444,27 @@
           "source": "MarketWatch",
           "title": "隨著與默克公司合作開發的癌症疫苗在膀胱癌方面顯示出「令人鼓舞」的結果，Moderna 的股價飆升",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdkVtNi1xT1JwTG9fdW15RElHQ1BJZlc5dDJTVjI1Q1U4STc4RWpDbEdHQVoxcGhlSmpDUlVxMEwyRHpqUU1JbjlvbUl0WV9aYVNPOTdDbkNFVFdsZ3VPT2Vpb1dYUGZicWo3TXhoR0kzbHN3ZFpPa0NHYnlCOWNocWtpVm5GU0IxMnZkUmNaZ0kwSDhFd25GUHZYeGxwZDN4ZVducm5RX280SjdIYkh6R3RpbXJSWUlMZ29CWGI4NG14a1VSNjFNMVYxNFpOOUtOYmFYLWFxNGxEMDcwMFQ1WGNzaw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國參議院獨家小組尋求英偉達董事會主席、董事、助理的證詞",
+      "summary": [
+        "Investing.com：美國參議院獨家小組尋求英偉達董事會主席、董事、助理的證詞",
+        "Bloomberg Tech：英偉達董事會和資深律師被美國參議員傳喚作證"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "美國參議院獨家小組尋求英偉達董事會主席、董事、助理的證詞",
+          "url": "https://www.investing.com/news/stock-market-news/exclusiveus-senate-panel-to-seek-testimony-from-nvidia-board-chair-directors-aide-says-5092209"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "英偉達董事會和資深律師被美國參議員傳喚作證",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify"
         }
       ]
     }
