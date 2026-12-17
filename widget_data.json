@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 20:27",
+  "updated_at": "2026-12-17 20:57",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "白宮超級智慧協議擴大！川普宣佈亞馬遜、微軟獲準簽署",
-      "summary": [
-        "經濟日報：白宮超級智慧協議擴大！川普宣佈亞馬遜、微軟獲準簽署",
-        "自由時報：川普宣佈AI協議再添2大巨頭！亞馬遜、微軟獲準加入白宮超級智慧協議",
-        "科技新報：川普擴大 AI 監管合作，亞馬遜、微軟將簽署白宮協議"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "白宮超級智慧協議擴大！川普宣佈亞馬遜、微軟獲準簽署",
-          "url": "https://money.udn.com/money/story/5599/9945153"
-        },
-        {
-          "source": "自由時報",
-          "title": "川普宣佈AI協議再添2大巨頭！亞馬遜、微軟獲準加入白宮超級智慧協議",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675220"
-        },
-        {
-          "source": "科技新報",
-          "title": "川普擴大 AI 監管合作，亞馬遜、微軟將簽署白宮協議",
-          "url": "https://infosecu.technews.tw/2026/12/17/trump-expands-ai-regulation-amazon-microsoft-white-house-agreement/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
       "summary": [
         "自由時報：不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "賴總統赴國防大學演講 臺下2位海院學員竟嘻笑 賴點名上將校長處理",
       "summary": [
         "自由時報：賴總統赴國防大學演講 臺下2位海院學員竟嘻笑 賴點名上將校長處理",
@@ -110,61 +83,34 @@
       ]
     },
     {
+      "rank": 4,
+      "title": "川普宣佈AI協議再添2大巨頭！亞馬遜、微軟獲準加入白宮超級智慧協議",
+      "summary": [
+        "自由時報：川普宣佈AI協議再添2大巨頭！亞馬遜、微軟獲準加入白宮超級智慧協議",
+        "經濟日報：川普擴大AI監管合作　亞馬遜、微軟將簽署白宮協議",
+        "科技新報：川普擴大 AI 監管合作，亞馬遜、微軟將簽署白宮協議"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川普宣佈AI協議再添2大巨頭！亞馬遜、微軟獲準加入白宮超級智慧協議",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675220"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普擴大AI監管合作　亞馬遜、微軟將簽署白宮協議",
+          "url": "https://money.udn.com/money/story/5599/9945298"
+        },
+        {
+          "source": "科技新報",
+          "title": "川普擴大 AI 監管合作，亞馬遜、微軟將簽署白宮協議",
+          "url": "https://infosecu.technews.tw/2026/12/17/trump-expands-ai-regulation-amazon-microsoft-white-house-agreement/"
+        }
+      ]
+    },
+    {
       "rank": 5,
-      "title": "Google支付10億美元和解　學校可控制AI搜尋功能",
-      "summary": [
-        "經濟日報：Google支付10億美元和解　學校可控制AI搜尋功能",
-        "科技新報：Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能",
-        "鉅亨網：Google支付10億美元和解金 學校可關閉學生帳戶AI功能"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "Google支付10億美元和解　學校可控制AI搜尋功能",
-          "url": "https://money.udn.com/money/story/5599/9945175"
-        },
-        {
-          "source": "科技新報",
-          "title": "Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能",
-          "url": "https://technews.tw/2026/12/17/google-pays-1-billion-ftc-settlement/"
-        },
-        {
-          "source": "鉅亨網",
-          "title": "Google支付10億美元和解金 學校可關閉學生帳戶AI功能",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wZUdfSkJJaXJYdXVnamI4SC03LUVTR2F3QnBfdXA5QlYwLXphd3ZKNmRNdk1VX3BLUWl6MHhPdkhrUkw0RUppTEJhZmltY1U?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "川習會談AI護欄與晶片合作　川普：願售中國非頂級晶片",
-      "summary": [
-        "經濟日報：川習會談AI護欄與晶片合作　川普：願售中國非頂級晶片",
-        "科技新報：川習會談 AI 護欄與晶片合作，川普：願售中國非頂級晶片",
-        "MoneyDJ理財網：川普：願與中國展開非頂級晶片領域合作- 新聞"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "川習會談AI護欄與晶片合作　川普：願售中國非頂級晶片",
-          "url": "https://money.udn.com/money/story/5599/9945146"
-        },
-        {
-          "source": "科技新報",
-          "title": "川習會談 AI 護欄與晶片合作，川普：願售中國非頂級晶片",
-          "url": "https://technews.tw/2026/12/17/trump-xi-ai-guardrails-chip-cooperation-sales/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "川普：願與中國展開非頂級晶片領域合作- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcFRNbDJ5ZkJJSnRxVmtvSTFjTEFVbzZuY3BzbUFrZUR3Y1pXVVRPWWpva0pyaE5OYXlKSEhsdXNFRkVnaXdNOERneUpyUVdNd01nUTRuR1VhSHNqSTBMbVdkeWlfNjhqZUxKaDQ4aXRzb0l2SzR6Q3dIRVFpZ1A2Wnl5R2s5NGRmQnEwaEV4endwZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "美參院透過禁售中國車法案　擬封殺至2042年",
       "summary": [
         "經濟日報：美參院透過禁售中國車法案　擬封殺至2042年",
@@ -191,7 +137,34 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "利率連10凍止步！央行睽違3年首升半碼　放寬第2、3戶房貸成數",
+      "summary": [
+        "ETtoday：利率連10凍止步！央行睽違3年首升半碼　放寬第2、3戶房貸成數",
+        "財訊：終結連10凍！央行升息半碼 信用管制鬆綁超乎預期",
+        "中時新聞：央行利率終結連10凍！ 升息半碼、房市信用管制大鬆綁！"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "利率連10凍止步！央行睽違3年首升半碼　放寬第2、3戶房貸成數",
+          "url": "https://finance.ettoday.net/news/3290430"
+        },
+        {
+          "source": "財訊",
+          "title": "終結連10凍！央行升息半碼 信用管制鬆綁超乎預期",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkMlN3aVdGWGVvWjVxMm9CS0JmaDRoeXlQdWRrVThjd2k5OVBCVEZLaDFzOXhscjA1a3h1cl9lODNuQzRrbFBhZXhYOTF5UWhHMUdrREgydk1OckJZalZ5bw?oc=5"
+        },
+        {
+          "source": "中時新聞",
+          "title": "央行利率終結連10凍！ 升息半碼、房市信用管制大鬆綁！",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMNHBKTi1HU2pZOHJ5dDlmcTVxMGJzeFVfcUczV0RMNkNjZS1kYnZYNDdlT29HZkg1cG4tNHZRQ1lxVFVSellkUGhRbHk0TE1sUEk3YV9RYWtHY005QXlPMkZZODJwaWVxTU9PZV9R?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "「不是真的」！馬斯克否認SpaceX攜手博通開發AI晶片、找臺積電代工",
       "summary": [
         "經濟日報：「不是真的」！馬斯克否認SpaceX攜手博通開發AI晶片、找臺積電代工",
@@ -212,7 +185,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "日月光投控：矽品精密工業取得廠務工程，計約13.1億元",
       "summary": [
         "公開資訊觀測站重訊：日月光投控：矽品精密工業取得廠務工程，計約13.1億元",
@@ -233,23 +206,44 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "Google發表資安AI模型Gemini鈦金研究人員48小時揪出超過百個零日漏洞",
+      "rank": 9,
+      "title": "三星德州再建 3 座晶圓廠  投資額增至 1,330 億美元",
       "summary": [
-        "自由時報：Google發表資安AI模型Gemini鈦金研究人員48小時揪出超過百個零日漏洞",
-        "INSIDE硬塞：GoogleGemini推出鈦資安模型！助研人員48小時發現逾百個零時差漏洞"
+        "科技新報：三星德州再建 3 座晶圓廠  投資額增至 1,330 億美元",
+        "INSIDE硬塞：三星德州晶片投資擴大到最高 1,330 億美元，再蓋 3 座 2 奈米廠"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "Google發表資安AI模型Gemini鈦金研究人員48小時揪出超過百個零日漏洞",
-          "url": "https://ai.ltn.com.tw/article/breakingnews/5675230"
+          "source": "科技新報",
+          "title": "三星德州再建 3 座晶圓廠  投資額增至 1,330 億美元",
+          "url": "https://technews.tw/2026/12/17/samsung-to-increase-chips-investment-in-texas-to-133-billion/"
         },
         {
           "source": "INSIDE硬塞",
-          "title": "GoogleGemini推出鈦資安模型！助研人員48小時發現逾百個零時差漏洞",
-          "url": "https://www.inside.com.tw/article/43202-google-gemini-titanium-frontier-cyber-defense"
+          "title": "三星德州晶片投資擴大到最高 1,330 億美元，再蓋 3 座 2 奈米廠",
+          "url": "https://www.inside.com.tw/article/43201-samsung-texas-chip-investment-133-billion-three-more-fabs-2nm-taylor-2027-2030"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "生成式AI非人人買單，Adobe開放Photoshop、Lightroom 關閉",
+      "summary": [
+        "科技新報：生成式AI非人人買單，Adobe開放Photoshop、Lightroom 關閉",
+        "iThome：Adobe一鍵推出終止式AI功能，危機支援Photoshop及Lightroom"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "生成式AI非人人買單，Adobe開放Photoshop、Lightroom 關閉",
+          "url": "https://technews.tw/2026/12/17/genai-adobe-photoshop-lightroom/"
+        },
+        {
+          "source": "iThome",
+          "title": "Adobe一鍵推出終止式AI功能，危機支援Photoshop及Lightroom",
+          "url": "https://www.ithome.com.tw/news/181415"
         }
       ]
     }
@@ -289,33 +283,6 @@
     },
     {
       "rank": 2,
-      "title": "Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源",
-      "summary": [
-        "Bloomberg Tech：Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源",
-        "Investing.com：Anthropic 正在洽談斥資 170 億美元購買 Nvidia 晶片",
-        "Bloomberg Markets：Anthropic 為 Nvidia 晶片尋求 17B 美元融資"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video"
-        },
-        {
-          "source": "Investing.com",
-          "title": "Anthropic 正在洽談斥資 170 億美元購買 Nvidia 晶片",
-          "url": "https://www.investing.com/news/stock-market-news/anthropic-in-talks-to-buy-17-bln-nvidia-chips-bloomberg-5091645"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "Anthropic 為 Nvidia 晶片尋求 17B 美元融資",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-asia-trade-12-17-2026-video"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "川普否決了新的愛潑斯坦檔案措施，冒著被推翻的風險",
       "summary": [
         "Washington Post：川普否決了新的愛潑斯坦檔案措施，冒著被推翻的風險",
@@ -342,28 +309,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "川普表示將允許亞馬遜和微軟簽署白宮協議",
-      "summary": [
-        "Investing.com：川普表示將允許亞馬遜和微軟簽署白宮協議",
-        "CNBC：微軟和亞馬遜加入川普自願人工智慧安全協議"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "川普表示將允許亞馬遜和微軟簽署白宮協議",
-          "url": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367"
-        },
-        {
-          "source": "CNBC",
-          "title": "微軟和亞馬遜加入川普自願人工智慧安全協議",
-          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "主要計算買家目前在市場上看到了什麼",
       "summary": [
         "Bloomberg Markets：主要計算買家目前在市場上看到了什麼",
@@ -384,28 +330,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "儘管缺乏審計師批准，日本電產的利潤前景仍上升",
-      "summary": [
-        "Bloomberg Markets：儘管缺乏審計師批准，日本電產的利潤前景仍上升",
-        "Investing.com：儘管缺乏審計師批准，日本電產股價仍因前景走強而攀升"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "儘管缺乏審計師批准，日本電產的利潤前景仍上升",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off"
-        },
-        {
-          "source": "Investing.com",
-          "title": "儘管缺乏審計師批准，日本電產股價仍因前景走強而攀升",
-          "url": "https://www.investing.com/news/stock-market-news/nidec-shares-climb-on-stronger-outlook-despite-lack-of-auditor-signoff-5091652"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 4,
       "title": "檔案顯示，谷歌在為孩子們帶來人工智慧方面表現得很“硬核”",
       "summary": [
         "Bloomberg Tech：檔案顯示，谷歌在為孩子們帶來人工智慧方面表現得很“硬核”",
@@ -426,7 +351,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
+      "title": "川普表示微軟和亞馬遜將加入白宮人工智慧協議",
+      "summary": [
+        "Investing.com：川普表示微軟和亞馬遜將加入白宮人工智慧協議",
+        "CNBC：微軟和亞馬遜加入川普自願人工智慧安全協議"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "川普表示微軟和亞馬遜將加入白宮人工智慧協議",
+          "url": "https://www.investing.com/news/stock-market-news/trump-says-microsoft-amazon-to-join-white-house-ai-accord-5091393"
+        },
+        {
+          "source": "CNBC",
+          "title": "微軟和亞馬遜加入川普自願人工智慧安全協議",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "川普在截止日期前幾分鐘否決了愛潑斯坦提交的法案",
       "summary": [
         "BBC World：川普在截止日期前幾分鐘否決了愛潑斯坦提交的法案",
@@ -447,7 +393,28 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
+      "title": "Anthropic 正在洽談斥資 170 億美元購買 Nvidia 晶片",
+      "summary": [
+        "Investing.com：Anthropic 正在洽談斥資 170 億美元購買 Nvidia 晶片",
+        "Bloomberg Markets：Anthropic 為 Nvidia 晶片尋求 17B 美元融資"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "Anthropic 正在洽談斥資 170 億美元購買 Nvidia 晶片",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-in-talks-to-buy-17-bln-nvidia-chips-bloomberg-5091645"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "Anthropic 為 Nvidia 晶片尋求 17B 美元融資",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-asia-trade-12-17-2026-video"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "G20川習會延續貿易戰休兵 川普：幾乎沒談臺灣",
       "summary": [
         "德國之聲：G20川習會延續貿易戰休兵 川普：幾乎沒談臺灣",
@@ -468,7 +435,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "中國商務部稱中美將進一步延長貿易休戰協議，但未透露具體期限",
       "summary": [
         "法廣RFI：中國商務部稱中美將進一步延長貿易休戰協議，但未透露具體期限",
@@ -485,6 +452,21 @@
           "source": "Financial Times",
           "title": "中國暗示延長美國貿易戰休戰期",
           "url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "人工智慧交易提振市場情緒，美國股指期貨擴大漲幅",
+      "summary": [
+        "Bloomberg Markets：人工智慧交易提振市場情緒，美國股指期貨擴大漲幅"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "人工智慧交易提振市場情緒，美國股指期貨擴大漲幅",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment"
         }
       ]
     }
