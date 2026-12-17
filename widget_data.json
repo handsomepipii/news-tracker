@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 16:56",
+  "updated_at": "2026-12-17 17:26",
   "taiwan": [
     {
       "rank": 1,
@@ -94,6 +94,33 @@
     },
     {
       "rank": 4,
+      "title": "今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
+      "summary": [
+        "經濟日報：今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
+        "科技新報：Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能",
+        "鉅亨網：Google支付10億美元和解金 學校可關閉學生帳戶AI功能"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
+          "url": "https://money.udn.com/money/story/5599/9945114"
+        },
+        {
+          "source": "科技新報",
+          "title": "Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能",
+          "url": "https://technews.tw/2026/12/17/google-pays-1-billion-ftc-settlement/"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "Google支付10億美元和解金 學校可關閉學生帳戶AI功能",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wZUdfSkJJaXJYdXVnamI4SC03LUVTR2F3QnBfdXA5QlYwLXphd3ZKNmRNdk1VX3BLUWl6MHhPdkhrUkw0RUppTEJhZmltY1U?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
       "summary": [
         "自由時報：不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
@@ -120,7 +147,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "美參議員追查輝達晶片流入中國軍方疑雲　臺灣等10國列入調查",
       "summary": [
         "ETtoday：美參議員追查輝達晶片流入中國軍方疑雲　臺灣等10國列入調查",
@@ -147,7 +174,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "川習會談AI護欄與晶片合作　川普：願售中國非頂級晶片",
       "summary": [
         "經濟日報：川習會談AI護欄與晶片合作　川普：願售中國非頂級晶片",
@@ -174,7 +201,34 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "title": "美參院透過禁售中國車法案　擬封殺至2042年",
+      "summary": [
+        "經濟日報：美參院透過禁售中國車法案　擬封殺至2042年",
+        "自由時報：美國重拳封殺中國車！參院透過法案禁到2042年 進口、銷售、製造全面設限",
+        "ETtoday：美國擬封殺中國車到2042年！　眾院可望17日過關"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美參院透過禁售中國車法案　擬封殺至2042年",
+          "url": "https://money.udn.com/money/story/5599/9945543"
+        },
+        {
+          "source": "自由時報",
+          "title": "美國重拳封殺中國車！參院透過法案禁到2042年 進口、銷售、製造全面設限",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675205"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美國擬封殺中國車到2042年！　眾院可望17日過關",
+          "url": "https://www.ettoday.net/news/20261217/3290540.htm"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "快訊／今晨2地大雨特報　週末急凍剩11度",
       "summary": [
         "ETtoday：快訊／今晨2地大雨特報　週末急凍剩11度",
@@ -195,28 +249,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
-      "summary": [
-        "經濟日報：今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
-        "科技新報：Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
-          "url": "https://money.udn.com/money/story/5599/9945114"
-        },
-        {
-          "source": "科技新報",
-          "title": "Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能",
-          "url": "https://technews.tw/2026/12/17/google-pays-1-billion-ftc-settlement/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "title": "科技股領軍　美股反彈收紅",
       "summary": [
         "自由時報：科技股領軍　美股反彈收紅",
@@ -233,27 +266,6 @@
           "source": "經濟日報",
           "title": "科技股領軍　美股反彈收紅",
           "url": "https://money.udn.com/money/story/123398/9945035"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "美股收盤》科技股反攻！費半大漲近6％ 臺積電ADR漲逾5％",
-      "summary": [
-        "自由時報：美股收盤》科技股反攻！費半大漲近6％ 臺積電ADR漲逾5％",
-        "工商時報：美股｜晶片股回魂！費半強彈6％ 美光狂飆近8％ 臺積電ADR勁揚逾5％"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美股收盤》科技股反攻！費半大漲近6％ 臺積電ADR漲逾5％",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675164"
-        },
-        {
-          "source": "工商時報",
-          "title": "美股｜晶片股回魂！費半強彈6％ 美光狂飆近8％ 臺積電ADR勁揚逾5％",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85cEVkSVlsdUswMW5tRE4wQzFTalZzaDBYNzJrTW9PX2NTcHhiZTFybktDSzQtdUdMX1JEWTBwMUh6WFhGU1ExaGQtaGZhdi1ibXdCTXd2TVFVemtnVWRJ?oc=5"
         }
       ]
     }
