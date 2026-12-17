@@ -1,40 +1,8 @@
 {
-  "updated_at": "2026-12-17 19:58",
+  "updated_at": "2026-12-17 20:27",
   "taiwan": [
     {
       "rank": 1,
-      "title": "快訊／川普宣佈：亞馬遜、微軟加入「白宮超級智慧協議」",
-      "summary": [
-        "ETtoday：快訊／川普宣佈：亞馬遜、微軟加入「白宮超級智慧協議」",
-        "經濟日報：白宮超級智慧協議擴大！川普宣佈亞馬遜、微軟獲準簽署",
-        "自由時報：川普宣佈AI協議再添2大巨頭！亞馬遜、微軟獲準加入白宮超級智慧協議"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／川普宣佈：亞馬遜、微軟加入「白宮超級智慧協議」",
-          "url": "https://www.ettoday.net/news/20261217/3290107.htm"
-        },
-        {
-          "source": "經濟日報",
-          "title": "白宮超級智慧協議擴大！川普宣佈亞馬遜、微軟獲準簽署",
-          "url": "https://money.udn.com/money/story/5599/9945153"
-        },
-        {
-          "source": "自由時報",
-          "title": "川普宣佈AI協議再添2大巨頭！亞馬遜、微軟獲準加入白宮超級智慧協議",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675220"
-        },
-        {
-          "source": "科技新報",
-          "title": "川普擴大 AI 監管合作，亞馬遜、微軟將簽署白宮協議",
-          "url": "https://infosecu.technews.tw/2026/12/17/trump-expands-ai-regulation-amazon-microsoft-white-house-agreement/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "快訊／花蓮縣長驗票仍落敗！張峻控選舉作業違失　今提當選無效之訴",
       "summary": [
         "ETtoday：快訊／花蓮縣長驗票仍落敗！張峻控選舉作業違失　今提當選無效之訴",
@@ -57,6 +25,33 @@
           "source": "自由時報",
           "title": "中共治港邏輯延伸臺灣 學者示警：統一後實行「愛國者治臺」",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675375"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "白宮超級智慧協議擴大！川普宣佈亞馬遜、微軟獲準簽署",
+      "summary": [
+        "經濟日報：白宮超級智慧協議擴大！川普宣佈亞馬遜、微軟獲準簽署",
+        "自由時報：川普宣佈AI協議再添2大巨頭！亞馬遜、微軟獲準加入白宮超級智慧協議",
+        "科技新報：川普擴大 AI 監管合作，亞馬遜、微軟將簽署白宮協議"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "白宮超級智慧協議擴大！川普宣佈亞馬遜、微軟獲準簽署",
+          "url": "https://money.udn.com/money/story/5599/9945153"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普宣佈AI協議再添2大巨頭！亞馬遜、微軟獲準加入白宮超級智慧協議",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675220"
+        },
+        {
+          "source": "科技新報",
+          "title": "川普擴大 AI 監管合作，亞馬遜、微軟將簽署白宮協議",
+          "url": "https://infosecu.technews.tw/2026/12/17/trump-expands-ai-regulation-amazon-microsoft-white-house-agreement/"
         }
       ]
     },
@@ -239,22 +234,22 @@
     },
     {
       "rank": 10,
-      "title": "輝達晶片疑流入中國！美參議員喊調查臺灣、南韓等10國",
+      "title": "Google發表資安AI模型Gemini鈦金研究人員48小時揪出超過百個零日漏洞",
       "summary": [
-        "自由時報：輝達晶片疑流入中國！美參議員喊調查臺灣、南韓等10國",
-        "科技新報：美參議員追查輝達晶片是否流入中國，臺灣等 10 國列入調查"
+        "自由時報：Google發表資安AI模型Gemini鈦金研究人員48小時揪出超過百個零日漏洞",
+        "INSIDE硬塞：GoogleGemini推出鈦資安模型！助研人員48小時發現逾百個零時差漏洞"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "輝達晶片疑流入中國！美參議員喊調查臺灣、南韓等10國",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675177"
+          "title": "Google發表資安AI模型Gemini鈦金研究人員48小時揪出超過百個零日漏洞",
+          "url": "https://ai.ltn.com.tw/article/breakingnews/5675230"
         },
         {
-          "source": "科技新報",
-          "title": "美參議員追查輝達晶片是否流入中國，臺灣等 10 國列入調查",
-          "url": "https://technews.tw/2026/12/17/us-senators-investigate-nvidia-chips-china-taiwan/"
+          "source": "INSIDE硬塞",
+          "title": "GoogleGemini推出鈦資安模型！助研人員48小時發現逾百個零時差漏洞",
+          "url": "https://www.inside.com.tw/article/43202-google-gemini-titanium-frontier-cyber-defense"
         }
       ]
     }
@@ -262,6 +257,38 @@
   "global": [
     {
       "rank": 1,
+      "title": "歐洲因 TikTok 令人上癮的設計被處以創紀錄的 19 億歐元罰款",
+      "summary": [
+        "Bloomberg Tech：歐洲因 TikTok 令人上癮的設計被處以創紀錄的 19 億歐元罰款",
+        "CNBC：TikTok 因「有害」、令人上癮的應用程式設計被歐盟罰款 20 億美元",
+        "Investing.com：TikTok 因有害的令人上癮的設計被歐盟罰款 19.1 億歐元"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "歐洲因 TikTok 令人上癮的設計被處以創紀錄的 19 億歐元罰款",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design"
+        },
+        {
+          "source": "CNBC",
+          "title": "TikTok 因「有害」、令人上癮的應用程式設計被歐盟罰款 20 億美元",
+          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "TikTok 因有害的令人上癮的設計被歐盟罰款 19.1 億歐元",
+          "url": "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157"
+        },
+        {
+          "source": "BBC World",
+          "title": "TikTok 被罰款 19 億歐元並被告知停止“令人上癮的功能”",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源",
       "summary": [
         "Bloomberg Tech：Anthropic 尋求 170 億美元購買 Nvidia 晶片：訊息來源",
@@ -288,7 +315,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "川普否決了新的愛潑斯坦檔案措施，冒著被推翻的風險",
       "summary": [
         "Washington Post：川普否決了新的愛潑斯坦檔案措施，冒著被推翻的風險",
@@ -311,33 +338,6 @@
           "source": "法廣RFI",
           "title": "特朗普否決公開愛波斯坦案檔案新法案 國會將緊急投票推翻總統的否決",
           "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E6%B1%BA%E5%85%AC%E9%96%8B%E6%84%9B%E6%B3%A2%E6%96%AF%E5%9D%A6%E6%A1%88%E6%96%87%E4%BB%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E5%9C%8B%E6%9C%83%E5%B0%87%E7%B7%8A%E6%80%A5%E6%8A%95%E7%A5%A8%E6%8E%A8%E7%BF%BB%E7%B8%BD%E7%B5%B1%E7%9A%84%E5%90%A6%E6%B1%BA"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "歐洲因 TikTok 令人上癮的設計被處以創紀錄的 19 億歐元罰款",
-      "summary": [
-        "Bloomberg Tech：歐洲因 TikTok 令人上癮的設計被處以創紀錄的 19 億歐元罰款",
-        "CNBC：TikTok 因「有害」、令人上癮的應用程式設計被歐盟罰款 20 億美元",
-        "Investing.com：TikTok 因有害的令人上癮的設計被歐盟罰款 19.1 億歐元"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "歐洲因 TikTok 令人上癮的設計被處以創紀錄的 19 億歐元罰款",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design"
-        },
-        {
-          "source": "CNBC",
-          "title": "TikTok 因「有害」、令人上癮的應用程式設計被歐盟罰款 20 億美元",
-          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
-        },
-        {
-          "source": "Investing.com",
-          "title": "TikTok 因有害的令人上癮的設計被歐盟罰款 19.1 億歐元",
-          "url": "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157"
         }
       ]
     },
@@ -385,27 +385,6 @@
     },
     {
       "rank": 6,
-      "title": "參議院透過法案至少2042年禁止中國汽車製造商進入美國",
-      "summary": [
-        "CNBC：參議院透過法案至少2042年禁止中國汽車製造商進入美國",
-        "Investing.com：美國參議院透過至少到2042年的中國汽車禁令"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "參議院透過法案至少2042年禁止中國汽車製造商進入美國",
-          "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美國參議院透過至少到2042年的中國汽車禁令",
-          "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-chinese-car-ban-through-at-least-2042-5091325"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "儘管缺乏審計師批准，日本電產的利潤前景仍上升",
       "summary": [
         "Bloomberg Markets：儘管缺乏審計師批准，日本電產的利潤前景仍上升",
@@ -426,7 +405,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "檔案顯示，谷歌在為孩子們帶來人工智慧方面表現得很“硬核”",
       "summary": [
         "Bloomberg Tech：檔案顯示，谷歌在為孩子們帶來人工智慧方面表現得很“硬核”",
@@ -447,7 +426,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "川普在截止日期前幾分鐘否決了愛潑斯坦提交的法案",
       "summary": [
         "BBC World：川普在截止日期前幾分鐘否決了愛潑斯坦提交的法案",
@@ -468,7 +447,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "G20川習會延續貿易戰休兵 川普：幾乎沒談臺灣",
       "summary": [
         "德國之聲：G20川習會延續貿易戰休兵 川普：幾乎沒談臺灣",
@@ -485,6 +464,27 @@
           "source": "法廣RFI",
           "title": "“習特四會”未提貿易休戰 特朗普：向華供低階晶片官員稱對臺政策不變",
           "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261217-%E7%BF%92%E7%89%B9%E5%9B%9B%E6%9C%83-%E6%9C%AA%E6%8F%90%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%90%91%E8%8F%AF%E4%BE%9B%E4%BD%8E%E9%9A%8E%E6%99%B6%E7%89%87%E5%AE%98%E5%93%A1%E7%A8%B1%E5%B0%8D%E5%8F%B0%E6%94%BF%E7%AD%96%E4%B8%8D%E8%AE%8A"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中國商務部稱中美將進一步延長貿易休戰協議，但未透露具體期限",
+      "summary": [
+        "法廣RFI：中國商務部稱中美將進一步延長貿易休戰協議，但未透露具體期限",
+        "Financial Times：中國暗示延長美國貿易戰休戰期"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "中國商務部稱中美將進一步延長貿易休戰協議，但未透露具體期限",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261217-%E4%B8%AD%E5%9C%8B%E5%95%86%E5%8B%99%E9%83%A8-%E4%B8%AD%E7%BE%8E%E5%B0%87%E9%80%B2%E4%B8%80%E6%AD%A5%E5%BB%B6%E9%95%B7%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E5%8D%94%E8%AD%B0%EF%BC%8C%E4%BD%86%E6%9C%AA%E9%80%8F%E9%9C%B2%E5%85%B7%E9%AB%94%E6%9C%9F%E9%99%90"
+        },
+        {
+          "source": "Financial Times",
+          "title": "中國暗示延長美國貿易戰休戰期",
+          "url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1"
         }
       ]
     }
