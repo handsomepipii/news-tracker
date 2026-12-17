@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 03:56",
+  "updated_at": "2026-12-18 04:29",
   "taiwan": [
     {
       "rank": 1,
@@ -78,27 +78,6 @@
     },
     {
       "rank": 4,
-      "title": "川普否決「艾普斯坦」檔案透明法案  舒默：史上最令人不齒",
-      "summary": [
-        "自由時報：川普否決「艾普斯坦」檔案透明法案  舒默：史上最令人不齒",
-        "經濟日報：川普否決艾普斯坦檔案公開法案　遭美眾院壓倒性推翻"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普否決「艾普斯坦」檔案透明法案  舒默：史上最令人不齒",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675782"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普否決艾普斯坦檔案公開法案　遭美眾院壓倒性推翻",
-          "url": "https://money.udn.com/money/story/5599/9947465"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "菲律賓首例！副總統薩拉遭彈劾解職  2028總統路斷",
       "summary": [
         "自由時報：菲律賓首例！副總統薩拉遭彈劾解職  2028總統路斷",
@@ -119,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "跟進Fed！歐洲央行升息1碼  英格蘭銀行意外按兵不動",
       "summary": [
         "自由時報：跟進Fed！歐洲央行升息1碼  英格蘭銀行意外按兵不動",
@@ -140,28 +119,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "美國晶片禁令擋不住？中國AI算力竟有另一條路「底牌」全曝光了",
-      "summary": [
-        "自由時報：美國晶片禁令擋不住？中國AI算力竟有另一條路「底牌」全曝光了",
-        "科技新報：中國企業新招規避美國 AI 算力管制，微信赫見有人兜售輝達晶片"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美國晶片禁令擋不住？中國AI算力竟有另一條路「底牌」全曝光了",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675846"
-        },
-        {
-          "source": "科技新報",
-          "title": "中國企業新招規避美國 AI 算力管制，微信赫見有人兜售輝達晶片",
-          "url": "https://technews.tw/2026/12/17/chinese-companies-evade-us-ai-controls-nvidia-chips-wechat/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "title": "第2戶房貸天花板拆了！央行同步升息半碼、放寬成數 購屋族試算必看這2點",
       "summary": [
         "自由時報：第2戶房貸天花板拆了！央行同步升息半碼、放寬成數 購屋族試算必看這2點",
@@ -182,7 +140,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "裕日車總經理換將！李昌益升任  姚振祥完成階段性任務",
       "summary": [
         "自由時報：裕日車總經理換將！李昌益升任  姚振祥完成階段性任務",
@@ -203,7 +161,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "7個月大女兒驟逝  女星心碎目睹「極小棺木痛哭」 警方調查中",
       "summary": [
         "自由時報：7個月大女兒驟逝  女星心碎目睹「極小棺木痛哭」 警方調查中",
@@ -220,6 +178,48 @@
           "source": "TVBS新聞",
           "title": "女兒7個月大驟逝！日女星見「小小棺木」痛哭發聲 傳警介入調查",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmTFFpSmY2N0prcUE0SkMzVkd5eWR4OHZTR21yRXF0S3FHdmR1dXVlUVdXZmpxTTRSRGJNSnk4UXFadXhuWTkxQXZsSDF6eGlHVHVuaE4zTG5FV1NOZ3EzM05kRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "央行終止連 10 凍突襲升息半碼！試算千萬房貸一年多繳 7,716 元",
+      "summary": [
+        "科技新報：央行終止連 10 凍突襲升息半碼！試算千萬房貸一年多繳 7,716 元",
+        "數位時代：央行升息半碼，利率連10凍告終！為何部分新青安房貸族，半年內月繳恐多1,300元？"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "央行終止連 10 凍突襲升息半碼！試算千萬房貸一年多繳 7,716 元",
+          "url": "https://finance.technews.tw/2026/12/17/loan-to-value-ratio/"
+        },
+        {
+          "source": "數位時代",
+          "title": "央行升息半碼，利率連10凍告終！為何部分新青安房貸族，半年內月繳恐多1,300元？",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEEzU2pkb2NhaGRiY3FEUzMyQktpWEVCeFdTSHZTV3JDR1Q3S2FtTlZSMGIzbVRCdXdKQk5TNFo3M2cyWi1jRVB5YTEwTlc2SzZtR0t6eU1NZHZMalFSN21xUF9memJnRHE1U3lMYjB2UUdhMVVQTE5qMEF3Nzc2TDBTVXg2S0ZJY0lHMkc5bGVYUUFlc3V2Z3E0aw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "國防大學演講糾正2嬉笑學員  賴清德再發聲",
+      "summary": [
+        "自由時報：國防大學演講糾正2嬉笑學員  賴清德再發聲",
+        "ETtoday：賴清德演說遇2學員訕笑當場點名　國防大學：總統已指示免予處分"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "國防大學演講糾正2嬉笑學員  賴清德再發聲",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676052"
+        },
+        {
+          "source": "ETtoday",
+          "title": "賴清德演說遇2學員訕笑當場點名　國防大學：總統已指示免予處分",
+          "url": "https://www.ettoday.net/news/20261217/3290644.htm"
         }
       ]
     }
@@ -251,14 +251,14 @@
           "url": "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157"
         },
         {
-          "source": "BBC World",
-          "title": "TikTok 被罰款 19 億歐元並被告知停止“令人上癮的功能”",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "source": "The Verge",
           "title": "TikTok 因「令人上癮」的設計被歐盟處以創紀錄的 16 億美元罰款",
           "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features"
+        },
+        {
+          "source": "Wired",
+          "title": "TikTok 因令人上癮的設計被處以創紀錄的 20 億美元罰款",
+          "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/"
         }
       ]
     },
@@ -291,6 +291,33 @@
     },
     {
       "rank": 3,
+      "title": "隨著與默克公司合作開發的癌症疫苗在膀胱癌方面顯示出「令人鼓舞」的結果，Moderna 的股價飆升",
+      "summary": [
+        "MarketWatch：隨著與默克公司合作開發的癌症疫苗在膀胱癌方面顯示出「令人鼓舞」的結果，Moderna 的股價飆升",
+        "Yahoo Finance：Moderna 股價因早期膀胱癌注射結果而飆升",
+        "Investing.com：Moderna 和默克表示中期膀胱癌疫苗試驗結果令人鼓舞，股價上漲"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "MarketWatch",
+          "title": "隨著與默克公司合作開發的癌症疫苗在膀胱癌方面顯示出「令人鼓舞」的結果，Moderna 的股價飆升",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdkVtNi1xT1JwTG9fdW15RElHQ1BJZlc5dDJTVjI1Q1U4STc4RWpDbEdHQVoxcGhlSmpDUlVxMEwyRHpqUU1JbjlvbUl0WV9aYVNPOTdDbkNFVFdsZ3VPT2Vpb1dYUGZicWo3TXhoR0kzbHN3ZFpPa0NHYnlCOWNocWtpVm5GU0IxMnZkUmNaZ0kwSDhFd25GUHZYeGxwZDN4ZVducm5RX280SjdIYkh6R3RpbXJSWUlMZ29CWGI4NG14a1VSNjFNMVYxNFpOOUtOYmFYLWFxNGxEMDcwMFQ1WGNzaw?oc=5"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Moderna 股價因早期膀胱癌注射結果而飆升",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkdIazljeUVvZ0N0ZTZVR0JSOHQ2b0pneG9qbjdVTHVfNmR1STR6U192N2lXN2o5Vkg1UjZxbEFOUWdIQ29YVzhzRDNRMzJkcm9mTFZlVUM1TDJZT0hDaDdsZEIydy1xNW41ekNjZzJyNEdXbHphM2RudFNGN0QxTWUtbUZWRDg3LURacXFzb3pOVlRwYktPdGFRZmpiM2l3bGQ1YnJtbGo0U0REdnV4MUFvSzBwRDQ?oc=5"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Moderna 和默克表示中期膀胱癌疫苗試驗結果令人鼓舞，股價上漲",
+          "url": "https://www.investing.com/news/stock-market-news/moderna-and-merck-say-midstage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump-5092688"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "人工智慧交易狂潮推動股市上漲",
       "summary": [
         "Bloomberg Markets：人工智慧交易狂潮推動股市上漲",
@@ -311,7 +338,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "主要計算買家目前在市場上看到了什麼",
       "summary": [
         "Bloomberg Markets：主要計算買家目前在市場上看到了什麼",
@@ -332,7 +359,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "美光科技將投資 250 億美元建造紐約先進晶片封裝工廠",
       "summary": [
         "Investing.com：美光科技將投資 250 億美元建造紐約先進晶片封裝工廠",
@@ -349,27 +376,6 @@
           "source": "Yahoo Finance",
           "title": "美光科技將在紐約馬西投資 250 億美元，興建美國首個高頻寬記憶體先進封裝基地",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHpLcWUxV2VoTGtkTURQVVlJMDcwTGt5YzRxUjFsbG11Q3RyTjdyVVpuR3ZuV1VkMFdYNGotaTRLVzI2RklNUDVHbzZBR3Fkckg2QmE1MWpTUnRZS25UQk1ZY2RtRk1nTFZKSDNEVk5rbmpjUUhJejdVMDdaWmg5UTJBVVdKbHFTNDQyX2ZpN0VLUDA4eVE?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "G20川習會延續貿易戰休兵 川普：幾乎沒談臺灣",
-      "summary": [
-        "德國之聲：G20川習會延續貿易戰休兵 川普：幾乎沒談臺灣",
-        "法廣RFI：“習特四會”未提貿易休戰 特朗普：向華供低階晶片官員稱對臺政策不變"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "德國之聲",
-          "title": "G20川習會延續貿易戰休兵 川普：幾乎沒談臺灣",
-          "url": "https://www.dw.com/zh/g20川習會延續貿易戰休兵-川普：幾乎沒談台灣/a-80239357?maca=chi-rss-chi-all-1127-rdf"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "“習特四會”未提貿易休戰 特朗普：向華供低階晶片官員稱對臺政策不變",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261217-%E7%BF%92%E7%89%B9%E5%9B%9B%E6%9C%83-%E6%9C%AA%E6%8F%90%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%90%91%E8%8F%AF%E4%BE%9B%E4%BD%8E%E9%9A%8E%E6%99%B6%E7%89%87%E5%AE%98%E5%93%A1%E7%A8%B1%E5%B0%8D%E5%8F%B0%E6%94%BF%E7%AD%96%E4%B8%8D%E8%AE%8A"
         }
       ]
     },
@@ -438,22 +444,22 @@
     },
     {
       "rank": 10,
-      "title": "默克公司的個人化癌症疫苗在膀胱癌試驗中顯示出有希望的跡象後，Moderna 股價上漲 40%",
+      "title": "LG 新款 UltraGear 45GX950C OLED 顯示器峰值亮度達到 1,700 尼特，高於原 45GX950A 的 1,300 尼特",
       "summary": [
-        "CNBC：默克公司的個人化癌症疫苗在膀胱癌試驗中顯示出有希望的跡象後，Moderna 股價上漲 40%",
-        "MarketWatch：隨著與默克公司合作開發的癌症疫苗在膀胱癌方面顯示出「令人鼓舞」的結果，Moderna 的股價飆升"
+        "Wccftech：LG 新款 UltraGear 45GX950C OLED 顯示器峰值亮度達到 1,700 尼特，高於原 45GX950A 的 1,300 尼特",
+        "Tom's Hardware：LG 45 吋 5K Tandem OLED 將峰值亮度提升至 1700 尼特"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "CNBC",
-          "title": "默克公司的個人化癌症疫苗在膀胱癌試驗中顯示出有希望的跡象後，Moderna 股價上漲 40%",
-          "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
+          "source": "Wccftech",
+          "title": "LG 新款 UltraGear 45GX950C OLED 顯示器峰值亮度達到 1,700 尼特，高於原 45GX950A 的 1,300 尼特",
+          "url": "https://wccftech.com/lg-announces-the-brightest-ultragear-5k2k-oled-monitor/"
         },
         {
-          "source": "MarketWatch",
-          "title": "隨著與默克公司合作開發的癌症疫苗在膀胱癌方面顯示出「令人鼓舞」的結果，Moderna 的股價飆升",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdkVtNi1xT1JwTG9fdW15RElHQ1BJZlc5dDJTVjI1Q1U4STc4RWpDbEdHQVoxcGhlSmpDUlVxMEwyRHpqUU1JbjlvbUl0WV9aYVNPOTdDbkNFVFdsZ3VPT2Vpb1dYUGZicWo3TXhoR0kzbHN3ZFpPa0NHYnlCOWNocWtpVm5GU0IxMnZkUmNaZ0kwSDhFd25GUHZYeGxwZDN4ZVducm5RX280SjdIYkh6R3RpbXJSWUlMZ29CWGI4NG14a1VSNjFNMVYxNFpOOUtOYmFYLWFxNGxEMDcwMFQ1WGNzaw?oc=5"
+          "source": "Tom's Hardware",
+          "title": "LG 45 吋 5K Tandem OLED 將峰值亮度提升至 1700 尼特",
+          "url": "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant"
         }
       ]
     }
