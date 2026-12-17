@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:56",
+  "updated_at": "2026-12-17 11:26",
   "taiwan": [
     {
       "rank": 1,
@@ -121,6 +121,27 @@
     },
     {
       "rank": 5,
+      "title": "快訊／今晨2地大雨特報　週末急凍剩11度",
+      "summary": [
+        "ETtoday：快訊／今晨2地大雨特報　週末急凍剩11度",
+        "自由時報：2縣市大雨特報！中南部上看29度  冷氣團週末報到"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／今晨2地大雨特報　週末急凍剩11度",
+          "url": "https://www.ettoday.net/news/20261217/3290064.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "2縣市大雨特報！中南部上看29度  冷氣團週末報到",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5675168"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
       "summary": [
         "經濟日報：今晨國際頭條一次看／Google達成10億美元和解 同意限制兒童使用AI",
@@ -141,7 +162,28 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "title": "中國稱川普「不支援賴清德想法」 學者：為強化習近平2027連任正當性",
+      "summary": [
+        "自由時報：中國稱川普「不支援賴清德想法」 學者：為強化習近平2027連任正當性",
+        "經濟日報：中方稱川普不支援臺灣領導人想法與舉動 川普親自回應"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "中國稱川普「不支援賴清德想法」 學者：為強化習近平2027連任正當性",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675115"
+        },
+        {
+          "source": "經濟日報",
+          "title": "中方稱川普不支援臺灣領導人想法與舉動 川普親自回應",
+          "url": "https://money.udn.com/money/story/5599/9945605"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "三星：德州半導體投資規模 擬提高至最多1,330億美元",
       "summary": [
         "經濟日報：三星：德州半導體投資規模 擬提高至最多1,330億美元",
@@ -162,7 +204,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
       "summary": [
         "自由時報：義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
@@ -183,7 +225,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "市場憂AI前景　歐股收跌",
       "summary": [
         "自由時報：市場憂AI前景　歐股收跌",
@@ -200,48 +242,6 @@
           "source": "經濟日報",
           "title": "市場憂AI前景　歐股收跌",
           "url": "https://money.udn.com/money/story/5599/9944989"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
-      "summary": [
-        "自由時報：美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
-        "經濟日報：美警方追捕遭竊曳引車　尋獲價值66億輝達晶片"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675153"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
-          "url": "https://money.udn.com/money/story/5599/9944997"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "國醫大攜強生、藥技中心打造先進製藥基地- 產業",
-      "summary": [
-        "工商時報：國醫大攜強生、藥技中心打造先進製藥基地- 產業",
-        "自由時報：國醫大攜手藥技中心與強生製藥 打造先進製藥雙基地 強化國家藥物韌性"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "國醫大攜強生、藥技中心打造先進製藥基地- 產業",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzYmdHcHRfSkh4TjBDUXIxX01sMk9zcjMzLVQwVEJKRzJrZHBMZEMtRXlMRzlibXdYWUJULWw4bGstWUNRS0tQNWxtZXM0Unl2b3dIZWE1Z09wWm1uRXVF?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "國醫大攜手藥技中心與強生製藥 打造先進製藥雙基地 強化國家藥物韌性",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675191"
         }
       ]
     }
@@ -281,33 +281,6 @@
     },
     {
       "rank": 2,
-      "title": "三星將德州投資增加至1,330億美元，將再建三座晶片工廠",
-      "summary": [
-        "CNBC：三星將德州投資增加至1,330億美元，將再建三座晶片工廠",
-        "Bloomberg Tech：三星將斥資 1,330 億美元擴大美國晶片製造業務",
-        "Investing.com：三星將在德州的晶片投資增加至1,330億美元"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "三星將德州投資增加至1,330億美元，將再建三座晶片工廠",
-          "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "三星將斥資 1,330 億美元擴大美國晶片製造業務",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations"
-        },
-        {
-          "source": "Investing.com",
-          "title": "三星將在德州的晶片投資增加至1,330億美元",
-          "url": "https://www.investing.com/news/stock-market-news/samsung-to-increase-chips-investment-in-texas-to-133-billion-5090564"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
       "summary": [
         "Yahoo Finance：Anthropic 正在洽談購買 170 億美元的 Nvidia 晶片",
@@ -334,6 +307,27 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "三星將斥資 1,330 億美元擴大美國晶片製造業務",
+      "summary": [
+        "Bloomberg Tech：三星將斥資 1,330 億美元擴大美國晶片製造業務",
+        "Investing.com：三星將在德州的晶片投資增加至1,330億美元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "三星將斥資 1,330 億美元擴大美國晶片製造業務",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations"
+        },
+        {
+          "source": "Investing.com",
+          "title": "三星將在德州的晶片投資增加至1,330億美元",
+          "url": "https://www.investing.com/news/stock-market-news/samsung-to-increase-chips-investment-in-texas-to-133-billion-5090564"
+        }
+      ]
+    },
+    {
       "rank": 4,
       "title": "川普表示將允許亞馬遜和微軟簽署白宮協議",
       "summary": [
@@ -356,69 +350,6 @@
     },
     {
       "rank": 5,
-      "title": "最高法院同意審理川普對 E Jean Carroll 案的上訴",
-      "summary": [
-        "BBC World：最高法院同意審理川普對 E Jean Carroll 案的上訴",
-        "Washington Post：最高法院將審理川普推翻 E. Jean Carroll 案 8,300 萬美元判決的請求"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "最高法院同意審理川普對 E Jean Carroll 案的上訴",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Washington Post",
-          "title": "最高法院將審理川普推翻 E. Jean Carroll 案 8,300 萬美元判決的請求",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHdqdFR4aTB6RGFSY255YnV4eHhITzNNWm9zYVRILUM2bjl4QXZad2hUdjc0eUVnSUVhZHBmMnFvUHV3OEd4MjhkZXJUV1BZRDhKRThURUR2dzhRUk9LVG5tZzNXaU9zeGZIMF9RaUJWcGtfblhpVmF0TFFROWI5ZldZZXlaVG5sdGZIWlZZYjhRRFhKelM4TnB2aS1EOWt5NkVJd2VWZno3U0FocE5IZDdyd1ZKM2k4RFVn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "美國住宅建築商信心跌至 15 年來最低水平",
-      "summary": [
-        "Bloomberg Markets：美國住宅建築商信心跌至 15 年來最低水平",
-        "Yahoo Finance：房屋建築商信心再次下滑，創 15 年來新低"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "美國住宅建築商信心跌至 15 年來最低水平",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-homebuilders-sentiment-falls-to-match-lowest-in-15-years"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "房屋建築商信心再次下滑，創 15 年來新低",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVVBsOFRpWlZVSWdmbmNNR2hYTUNUU0VUc1FPVWhlSUlic19Nc2xESXZEMWRjZG5nVDh4RlZTel9BUl9aWVZCbi1oYjBLOFNGVUFvcm9lVUduT19UcDZXTjc1cnhXaEdBVHEydHBKdmJtZ3kxN1pxSHJhdTlkYWZNUmtyQzFWRjl6QXVldHBSNW02elBjOEdELUVaMkVCSWZzNHVaMms5Q01EWGstWVJYQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "中國稱唐納德·特朗普和習近平同意在晶片方面“合作”",
-      "summary": [
-        "Ars Technica：中國稱唐納德·特朗普和習近平同意在晶片方面“合作”",
-        "Yahoo Finance：中國稱川普發誓要在晶片領域「合作」後，半導體股上漲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Ars Technica",
-          "title": "中國稱唐納德·特朗普和習近平同意在晶片方面“合作”",
-          "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "中國稱川普發誓要在晶片領域「合作」後，半導體股上漲",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "谷歌推出最強大的網路人工智慧模型，競爭對手實驗室正在權衡駭客風險",
       "summary": [
         "CNBC：谷歌推出最強大的網路人工智慧模型，競爭對手實驗室正在權衡駭客風險",
@@ -439,7 +370,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "在加州發現的兩輛被盜拖車內裝有價值 2 億美元的 Nvidia 晶片；警方稱調查正在進行中",
       "summary": [
         "Tom's Hardware：在加州發現的兩輛被盜拖車內裝有價值 2 億美元的 Nvidia 晶片；警方稱調查正在進行中",
@@ -460,7 +391,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "古特雷斯表示，兩名聯合國維和人員在敘利亞南部被以色列砲火打死",
       "summary": [
         "BBC World：古特雷斯表示，兩名聯合國維和人員在敘利亞南部被以色列砲火打死",
@@ -477,6 +408,69 @@
           "source": "Washington Post",
           "title": "以色列稱意外攻擊敘利亞聯合國設施 造成至少兩人死亡",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTk5b3VCeHFkdllZVXhLdkprVFVuNkhSbGN3QlFaakxiS3ByWTZEMng1NHBhbnJWSkFCSGdrbGFhYTIxVW9XSkRpbF9OT1ZyMzZCUVlfVHcyTXBxYm1GbDFQSl9PMlRTdGU3Qy02bEFQMlFucExyd2JILXd4TUZfZ2p3M212Qmd2NFBmNFUxcmpOZ09VRERQbGVZZE5aZlZpZzNlX2NxRWhNVjd5MXBwb1ln?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "美國4州起訴美國、中國人工智慧巨頭，要求獨立監管",
+      "summary": [
+        "Nikkei Asia：美國4州起訴美國、中國人工智慧巨頭，要求獨立監管",
+        "法廣RFI：美國四州聯手起訴中美AI巨頭 要求實施獨立安全監管"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "美國4州起訴美國、中國人工智慧巨頭，要求獨立監管",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbWJic19yYUpwYVB0clF3REZUNzZVSjJRNmhiUjlabEpvcDNsMy1MSTBMSHNVdTNNYXdaRlAzREQ4UF9MTXZEYkgwRnd5X2ZkVE9nYXBqTnc1czh4VnEyNS04a2dwN1Z1WXhIWlJKUF83bXEwSndWSDdRM21rUGlOTkVWTW4wbDhMRkxhZ0I0UUVKMDN6ODdHdFpDU1l0UVNPcjJ2RVM5MVJPbW1UcHY5UFpRRDl3NzJlc2hnbmhsSk1Kc1RZeG1FbWFnaDZyOFRQak52VUd3?oc=5"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "美國四州聯手起訴中美AI巨頭 要求實施獨立安全監管",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261216-%E7%BE%8E%E5%9C%8B%E5%9B%9B%E5%B7%9E%E8%81%AF%E6%89%8B%E8%B5%B7%E8%A8%B4%E4%B8%AD%E7%BE%8Eai%E5%B7%A8%E9%A0%AD-%E8%A6%81%E6%B1%82%E5%AF%A6%E6%96%BD%E7%8D%A8%E7%AB%8B%E5%AE%89%E5%85%A8%E7%9B%A3%E7%AE%A1"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "伊朗加大對霍爾木茲海峽附近油輪的攻擊力度，以擠壓石油貿易",
+      "summary": [
+        "Financial Times：伊朗加大對霍爾木茲海峽附近油輪的攻擊力度，以擠壓石油貿易",
+        "Bloomberg Markets：伊朗擴大油輪襲擊但石油流量保持強勁"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "伊朗加大對霍爾木茲海峽附近油輪的攻擊力度，以擠壓石油貿易",
+          "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "伊朗擴大油輪襲擊但石油流量保持強勁",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "根據聯邦貿易委員會協議，谷歌將允許學校選擇退出人工智慧搜尋",
+      "summary": [
+        "Bloomberg Tech：根據聯邦貿易委員會協議，谷歌將允許學校選擇退出人工智慧搜尋",
+        "The Verge：谷歌放棄了強迫學校允許人工智慧摘要使用搜尋的計劃"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "根據聯邦貿易委員會協議，谷歌將允許學校選擇退出人工智慧搜尋",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal"
+        },
+        {
+          "source": "The Verge",
+          "title": "谷歌放棄了強迫學校允許人工智慧摘要使用搜尋的計劃",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
         }
       ]
     }
