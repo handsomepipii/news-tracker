@@ -1,20 +1,25 @@
 {
-  "updated_at": "2026-12-17 22:56",
+  "updated_at": "2026-12-17 23:28",
   "taiwan": [
     {
       "rank": 1,
-      "title": "中共治港邏輯延伸臺灣 學者示警：統一後實行「愛國者治臺」",
+      "title": "臺南市研考會主委 前總統之子陳致中出任",
       "summary": [
-        "自由時報：中共治港邏輯延伸臺灣 學者示警：統一後實行「愛國者治臺」",
-        "數位時代：裕隆日產也換總經理！前臺灣Mazda總經理李昌益元旦接棒，裕隆集團3家車廠同日交棒",
-        "TVBS新聞：藍委選後盼藍振作 邀蔣.韓發起光榮臺灣行動｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
+        "自由時報：臺南市研考會主委 前總統之子陳致中出任",
+        "ETtoday：快訊／陳致中入小內閣掌研考會！　陳亭妃公佈最新人事",
+        "數位時代：裕隆日產也換總經理！前臺灣Mazda總經理李昌益元旦接棒，裕隆集團3家車廠同日交棒"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "自由時報",
-          "title": "中共治港邏輯延伸臺灣 學者示警：統一後實行「愛國者治臺」",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675375"
+          "title": "臺南市研考會主委 前總統之子陳致中出任",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675521"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／陳致中入小內閣掌研考會！　陳亭妃公佈最新人事",
+          "url": "https://www.ettoday.net/news/20261217/3290373.htm"
         },
         {
           "source": "數位時代",
@@ -30,33 +35,6 @@
     },
     {
       "rank": 2,
-      "title": "不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
-      "summary": [
-        "自由時報：不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
-        "經濟日報：川普：和習近平很少談到臺灣 願與中國合作的是非先進晶片",
-        "ETtoday：川普：與習近平「幾乎沒討論臺灣」"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "不挺賴清德？川普打臉中國：川習四會幾乎沒談臺灣",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5675394"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普：和習近平很少談到臺灣 願與中國合作的是非先進晶片",
-          "url": "https://money.udn.com/money/story/5599/9945604"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川普：與習近平「幾乎沒討論臺灣」",
-          "url": "https://www.ettoday.net/news/20261217/3290279.htm"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "賴總統赴國防大學演講 臺下2位海院學員竟嘻笑 賴點名上將校長處理",
       "summary": [
         "自由時報：賴總統赴國防大學演講 臺下2位海院學員竟嘻笑 賴點名上將校長處理",
@@ -83,34 +61,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "美參院透過禁售中國車法案　擬封殺至2042年",
-      "summary": [
-        "經濟日報：美參院透過禁售中國車法案　擬封殺至2042年",
-        "自由時報：美國重拳封殺中國車！參院透過法案禁到2042年 進口、銷售、製造全面設限",
-        "ETtoday：美國擬封殺中國車到2042年！　眾院可望17日過關"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美參院透過禁售中國車法案　擬封殺至2042年",
-          "url": "https://money.udn.com/money/story/5599/9945543"
-        },
-        {
-          "source": "自由時報",
-          "title": "美國重拳封殺中國車！參院透過法案禁到2042年 進口、銷售、製造全面設限",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5675205"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美國擬封殺中國車到2042年！　眾院可望17日過關",
-          "url": "https://www.ettoday.net/news/20261217/3290540.htm"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "央行大幅鬆綁房市管制！取消第2戶貸款成數上限、放寬高價住宅門檻",
       "summary": [
         "自由時報：央行大幅鬆綁房市管制！取消第2戶貸款成數上限、放寬高價住宅門檻",
@@ -137,7 +88,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "利率連10凍止步！央行睽違3年首升半碼　放寬第2、3戶房貸成數",
       "summary": [
         "ETtoday：利率連10凍止步！央行睽違3年首升半碼　放寬第2、3戶房貸成數",
@@ -164,7 +115,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "日月光投控：矽品精密工業取得廠務工程，計約13.1億元",
       "summary": [
         "公開資訊觀測站重訊：日月光投控：矽品精密工業取得廠務工程，計約13.1億元",
@@ -185,28 +136,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "「不是真的」！馬斯克否認SpaceX攜手博通開發AI晶片、找臺積電代工",
-      "summary": [
-        "經濟日報：「不是真的」！馬斯克否認SpaceX攜手博通開發AI晶片、找臺積電代工",
-        "科技新報：SpaceX 傳攜手博通自研 AI 晶片，馬斯克出面否認"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "「不是真的」！馬斯克否認SpaceX攜手博通開發AI晶片、找臺積電代工",
-          "url": "https://money.udn.com/money/story/5599/9945545"
-        },
-        {
-          "source": "科技新報",
-          "title": "SpaceX 傳攜手博通自研 AI 晶片，馬斯克出面否認",
-          "url": "https://technews.tw/2026/12/17/spacex-broadcom-custom-ai-chips-musk-denies/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 6,
       "title": "川普最後一刻否決艾普斯坦檔案法案！共和黨眾議員估17日表決推翻",
       "summary": [
         "經濟日報：川普最後一刻否決艾普斯坦檔案法案！共和黨眾議員估17日表決推翻",
@@ -227,7 +157,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "菲律賓首例！副總統薩拉遭彈劾解職  2028總統路斷",
       "summary": [
         "自由時報：菲律賓首例！副總統薩拉遭彈劾解職  2028總統路斷",
@@ -244,6 +174,69 @@
           "source": "經濟日報",
           "title": "菲律賓副總統遭彈劾定罪　終身失去擔任公職資格",
           "url": "https://money.udn.com/money/story/5599/9946723"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "美國重拳封殺中國車！參院透過法案禁到2042年 進口、銷售、製造全面設限",
+      "summary": [
+        "自由時報：美國重拳封殺中國車！參院透過法案禁到2042年 進口、銷售、製造全面設限",
+        "ETtoday：美國擬封殺中國車到2042年！　眾院可望17日過關"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美國重拳封殺中國車！參院透過法案禁到2042年 進口、銷售、製造全面設限",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675205"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美國擬封殺中國車到2042年！　眾院可望17日過關",
+          "url": "https://www.ettoday.net/news/20261217/3290540.htm"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "SpaceX 傳攜手博通自研 AI 晶片，馬斯克出面否認",
+      "summary": [
+        "科技新報：SpaceX 傳攜手博通自研 AI 晶片，馬斯克出面否認",
+        "經濟日報：傳SpaceX聯手博通研發AI晶片　馬斯克否認"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "SpaceX 傳攜手博通自研 AI 晶片，馬斯克出面否認",
+          "url": "https://technews.tw/2026/12/17/spacex-broadcom-custom-ai-chips-musk-denies/"
+        },
+        {
+          "source": "經濟日報",
+          "title": "傳SpaceX聯手博通研發AI晶片　馬斯克否認",
+          "url": "https://money.udn.com/money/story/5599/9945737"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "快訊／新北永和民宅大火「火煙狂竄」！樓下是幼兒園　警消急灌救",
+      "summary": [
+        "ETtoday：快訊／新北永和民宅大火「火煙狂竄」！樓下是幼兒園　警消急灌救",
+        "TVBS新聞：新北永和公寓5樓竄濃煙 樓下幼稚園急撤 滅火中｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／新北永和民宅大火「火煙狂竄」！樓下是幼兒園　警消急灌救",
+          "url": "https://www.ettoday.net/news/20261217/3290312.htm"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "新北永和公寓5樓竄濃煙 樓下幼稚園急撤 滅火中｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NR2d1S1lnRWIyZWc5bUZCNGRxTVdPakhFZUtCOEozY2NoYnhGc0ZvdVZPWlU0c0dsdHhueF9nV1NndzJhTXlpNmN3NmcxOTNqQTBfZjl3?oc=5"
         }
       ]
     }
