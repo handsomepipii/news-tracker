@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 21:56",
+  "updated_at": "2026-12-18 22:28",
   "taiwan": [
     {
       "rank": 1,
@@ -33,7 +33,7 @@
       "title": "Anthropic 公開 Claude 代理提出的數百項生物學「猜想」，撥 1 億美元請科學家驗證",
       "summary": [
         "科技新報：Anthropic 公開 Claude 代理提出的數百項生物學「猜想」，撥 1 億美元請科學家驗證",
-        "科技報橘：Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助實驗室驗證！",
+        "科技報橘：Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助驗證實驗室！",
         "經濟日報：Anthropic提出AI生物學假說　砸1億美元邀科學家驗證"
       ],
       "media_count": 3,
@@ -45,7 +45,7 @@
         },
         {
           "source": "科技報橘",
-          "title": "Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助實驗室驗證！",
+          "title": "Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助驗證實驗室！",
           "url": "https://techorange.com/2026/12/18/anthropic-launches-claude-conjectures/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
         },
         {
@@ -84,6 +84,33 @@
     },
     {
       "rank": 4,
+      "title": "北海道外海規模7.2強震  最大震度5強  無海嘯之虞",
+      "summary": [
+        "自由時報：北海道外海規模7.2強震  最大震度5強  無海嘯之虞",
+        "經濟日報：日本北海道外海規模7.2地震 最大震度5強",
+        "ETtoday：快訊／日本北海道晚間8：55發生規模7.2強震　最大震度5強"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "北海道外海規模7.2強震  最大震度5強  無海嘯之虞",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5677375"
+        },
+        {
+          "source": "經濟日報",
+          "title": "日本北海道外海規模7.2地震 最大震度5強",
+          "url": "https://money.udn.com/money/story/5599/9949348"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／日本北海道晚間8：55發生規模7.2強震　最大震度5強",
+          "url": "https://www.ettoday.net/news/20261218/3291302.htm"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "菲律賓副總統遭彈劾解職　小馬可仕公開接替人選挑選標準",
       "summary": [
         "經濟日報：菲律賓副總統遭彈劾解職　小馬可仕公開接替人選挑選標準",
@@ -104,7 +131,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
       "summary": [
         "自由時報：8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
@@ -125,7 +152,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "印度煤礦場爆炸增至42死　外界憂失蹤工人可能更多",
       "summary": [
         "經濟日報：印度煤礦場爆炸增至42死　外界憂失蹤工人可能更多",
@@ -142,27 +169,6 @@
           "source": "公視新聞",
           "title": "印度煤礦爆炸釀33死 仍有20多人下落不明｜20261217 8點新世界",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iQXJYUnNpTHJDbnlfQ0M3RVlmYnVnR0tJcGJ6MkpGZnVDOHp5dkYwcnFjQllOZDhNdklyOTJicDNyWXBtaFlYZWNSOA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "大同、和泰、寬宏藝術、臺智雲揭露資安事故",
-      "summary": [
-        "iThome：大同、和泰、寬宏藝術、臺智雲揭露資安事故",
-        "公開資訊觀測站重訊：大同、和泰、寬宏藝術、臺智雲揭露資安事故"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "iThome",
-          "title": "大同、和泰、寬宏藝術、臺智雲揭露資安事故",
-          "url": "https://www.ithome.com.tw/news/181460"
-        },
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "大同、和泰、寬宏藝術、臺智雲揭露資安事故",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHRjlTdkNNa2ZFaDhzMjhJOXBYVWtrYldWaVpCeExVTk96eFhfT0xvY290TFd1MGJ5SlZZMDN1Z1drOU85Z1BSWmNMaTFuQQ?oc=5"
         }
       ]
     },
