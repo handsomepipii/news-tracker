@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-19 01:56",
+  "updated_at": "2026-12-19 02:29",
   "taiwan": [
     {
       "rank": 1,
-      "title": "1病逝、1涉賄不就職！ 南投2村長明年1/30重選",
-      "summary": [
-        "自由時報：1病逝、1涉賄不就職！ 南投2村長明年1/30重選",
-        "ETtoday：新北U18／新北白6比1逆轉臺東　挑戰首冠強碰9連霸「藍白內戰」",
-        "工商時報：美駐臺官員：臺灣涉晶片走私- 日報"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "1病逝、1涉賄不就職！ 南投2村長明年1/30重選",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676877"
-        },
-        {
-          "source": "ETtoday",
-          "title": "新北U18／新北白6比1逆轉臺東　挑戰首冠強碰9連霸「藍白內戰」",
-          "url": "https://sports.ettoday.net/news/3291227"
-        },
-        {
-          "source": "工商時報",
-          "title": "美駐臺官員：臺灣涉晶片走私- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00eERmVUhGUVpsaXF4R3pfT2lqVmNwaEhiUkN1eXRtVS0zQXJqcTV1RUN6Um1QTE94Z1Q0eEJUM1I4WVR6Q1NhUGhNU2MybWlIWVRhQWhBa05Vd24zUUlv?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "北海道外海規模7.2強震  最大震度5強  無海嘯之虞",
       "summary": [
         "自由時報：北海道外海規模7.2強震  最大震度5強  無海嘯之虞",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "法國透過修法 婚姻關係中配偶無行房義務",
       "summary": [
         "自由時報：法國透過修法 婚姻關係中配偶無行房義務",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "3Q26 全球前十大 IC 設計業者營收年增 81%，客製化業務助博通增長居冠",
       "summary": [
         "科技新報：3Q26 全球前十大 IC 設計業者營收年增 81%，客製化業務助博通增長居冠",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "菲律賓副總統遭彈劾出局　學者：經濟壓力仍可牽動對中政策",
       "summary": [
         "經濟日報：菲律賓副總統遭彈劾出局　學者：經濟壓力仍可牽動對中政策",
@@ -131,7 +104,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
       "summary": [
         "自由時報：8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
@@ -152,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "印度煤礦場爆炸增至42死　外界憂失蹤工人可能更多",
       "summary": [
         "經濟日報：印度煤礦場爆炸增至42死　外界憂失蹤工人可能更多",
@@ -173,28 +146,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "賓士猛撞臺74匝道分隔島！臺中25歲男脾臟破裂 車頭撞爛送醫搶救",
-      "summary": [
-        "自由時報：賓士猛撞臺74匝道分隔島！臺中25歲男脾臟破裂 車頭撞爛送醫搶救",
-        "ETtoday：臺74線賓士車猛撞匝道分隔島！駕駛脾臟破裂　車頭爛毀畫面曝"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "賓士猛撞臺74匝道分隔島！臺中25歲男脾臟破裂 車頭撞爛送醫搶救",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5676857"
-        },
-        {
-          "source": "ETtoday",
-          "title": "臺74線賓士車猛撞匝道分隔島！駕駛脾臟破裂　車頭爛毀畫面曝",
-          "url": "https://www.ettoday.net/news/20261218/3291102.htm"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "title": "美國國務院爆發潛在資安事件 部分系統緊急下線",
       "summary": [
         "自由時報：美國國務院爆發潛在資安事件 部分系統緊急下線",
@@ -215,7 +167,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "北市公車車尾突亮燈「SOSO幫報警」！ 公運處回應了",
       "summary": [
         "自由時報：北市公車車尾突亮燈「SOSO幫報警」！ 公運處回應了",
@@ -232,6 +184,48 @@
           "source": "ETtoday",
           "title": "北市公車突亮「SOS請協助報警」告示！路人被嚇到　業者回應了",
           "url": "https://www.ettoday.net/news/20261218/3291307.htm"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "黃循財重申續調查Megaspeed案　確保新加坡經商信譽",
+      "summary": [
+        "經濟日報：黃循財重申續調查Megaspeed案　確保新加坡經商信譽",
+        "科技新報：黃循財重申續調查 Megaspeed 案，確保新加坡經商信譽"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "黃循財重申續調查Megaspeed案　確保新加坡經商信譽",
+          "url": "https://money.udn.com/money/story/5599/9948667"
+        },
+        {
+          "source": "科技新報",
+          "title": "黃循財重申續調查 Megaspeed 案，確保新加坡經商信譽",
+          "url": "https://finance.technews.tw/2026/12/18/megaspeed-investigation-singapore-business-reputation/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "成癮設計踩紅線！ 歐盟重罰TikTok 19.1億歐元- 日報",
+      "summary": [
+        "工商時報：成癮設計踩紅線！ 歐盟重罰TikTok 19.1億歐元- 日報",
+        "自由時報：TikTok遭歐盟重罰19.1億歐元 全因「設計上有成癮性」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "成癮設計踩紅線！ 歐盟重罰TikTok 19.1億歐元- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Uc3hWSERyQndsazNQTTV1TlUzME13djlfWmUwcHYwU09ybVhrQVdKejJ2WTNYM2kwTG1SWktQQThMcHJDbTBuUG5Jb1FXSFgzNkFCX01xZnFxNnBHaFNV?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "TikTok遭歐盟重罰19.1億歐元 全因「設計上有成癮性」",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5676866"
         }
       ]
     }
@@ -386,16 +380,16 @@
     },
     {
       "rank": 8,
-      "title": "為什麼石藥集團今天股價上漲？",
+      "title": "為什麼耐吉森股票今天上漲？",
       "summary": [
-        "Investing.com：為什麼石藥集團今天股價上漲？"
+        "Investing.com：為什麼耐吉森股票今天上漲？"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Investing.com",
-          "title": "為什麼石藥集團今天股價上漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-cspc-pharmaceutical-stock-climbing-today-93CH-5094265"
+          "title": "為什麼耐吉森股票今天上漲？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-nexans-stock-rallying-today-93CH-5094469"
         }
       ]
     },
@@ -416,16 +410,16 @@
     },
     {
       "rank": 10,
-      "title": "還原梁傑財之死：短短六分鐘內究竟發生了什麼？",
+      "title": "【影片】天氣預報員解說：從週日晚上開始，東京23區會下雪嗎？",
       "summary": [
-        "紐約時報中文：還原梁傑財之死：短短六分鐘內究竟發生了什麼？"
+        "NHK新聞：【影片】天氣預報員解說：從週日晚上開始，東京23區會下雪嗎？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "紐約時報中文",
-          "title": "還原梁傑財之死：短短六分鐘內究竟發生了什麼？",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUnBjWmh2b2RsbkpqazEyaEVJeEJzOUxDUVFaRkZQTjNuWWphOVB2bnAwTkVWQWxGNTVIVTNNM0JlUzlqVVlLcmludGZFTnVlaFU5VURRVlpFdG1yWTV6ZWVnRkZwV09zMzFTLTM3U0IwVGdEalNILWhBSU5STU40SFZ4aEwzUQ?oc=5"
+          "source": "NHK新聞",
+          "title": "【影片】天氣預報員解說：從週日晚上開始，東京23區會下雪嗎？",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261218de93742"
         }
       ]
     }
