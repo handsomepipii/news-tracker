@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 22:28",
+  "updated_at": "2026-12-18 22:57",
   "taiwan": [
     {
       "rank": 1,
@@ -33,7 +33,7 @@
       "title": "Anthropic 公開 Claude 代理提出的數百項生物學「猜想」，撥 1 億美元請科學家驗證",
       "summary": [
         "科技新報：Anthropic 公開 Claude 代理提出的數百項生物學「猜想」，撥 1 億美元請科學家驗證",
-        "科技報橘：Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助驗證實驗室！",
+        "科技報橘：Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助實驗室驗證！",
         "經濟日報：Anthropic提出AI生物學假說　砸1億美元邀科學家驗證"
       ],
       "media_count": 3,
@@ -45,7 +45,7 @@
         },
         {
           "source": "科技報橘",
-          "title": "Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助驗證實驗室！",
+          "title": "Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助實驗室驗證！",
           "url": "https://techorange.com/2026/12/18/anthropic-launches-claude-conjectures/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
         },
         {
@@ -174,27 +174,6 @@
     },
     {
       "rank": 8,
-      "title": "美銀行面臨AI助長網攻　疑中國等國家級勢力情蒐",
-      "summary": [
-        "經濟日報：美銀行面臨AI助長網攻　疑中國等國家級勢力情蒐",
-        "科技新報：美銀行面臨 AI 助長網攻，疑中國等國家級勢力情蒐"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美銀行面臨AI助長網攻　疑中國等國家級勢力情蒐",
-          "url": "https://money.udn.com/money/story/5599/9947883"
-        },
-        {
-          "source": "科技新報",
-          "title": "美銀行面臨 AI 助長網攻，疑中國等國家級勢力情蒐",
-          "url": "https://infosecu.technews.tw/2026/12/18/us-banks-ai-cyberattacks-state-espionage-china/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "不滿醉男叫囂！臺中狠男拿刀猛刺奪命 判刑13年半定讞",
       "summary": [
         "自由時報：不滿醉男叫囂！臺中狠男拿刀猛刺奪命 判刑13年半定讞",
@@ -215,7 +194,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "強敵環伺  傳微軟 Copilot 新增訂戶季減逾六成",
       "summary": [
         "科技新報：強敵環伺  傳微軟 Copilot 新增訂戶季減逾六成",
@@ -232,6 +211,27 @@
           "source": "MoneyDJ理財網",
           "title": "強敵環伺傳微軟Copilot新增訂戶季減逾六成- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZGpyNkdRVzhMMDlTYWswb1FJcUtjVnVIYnYxOGExVkxQZDRBYkNWeWtBeTc2NXZGX0trdGR3eWJjUmQ2a3FOLVcxTzlqR0JISEhRUm9vYVpGLVFkOUF0TnU2RTFHX0lzYkdzUkstU2VsU1BZN2xPa05BVWtzUEljT055dFFCa1NGUXNMU3ZndDRfQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美光示警出口管制和中國需求疲弱　記憶體晶片市場承壓",
+      "summary": [
+        "經濟日報：美光示警出口管制和中國需求疲弱　記憶體晶片市場承壓",
+        "科技新報：美光示警出口管制和中國需求疲弱，記憶體晶片市場承壓"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美光示警出口管制和中國需求疲弱　記憶體晶片市場承壓",
+          "url": "https://money.udn.com/money/story/123398/9947940"
+        },
+        {
+          "source": "科技新報",
+          "title": "美光示警出口管制和中國需求疲弱，記憶體晶片市場承壓",
+          "url": "https://technews.tw/2026/12/18/micron-export-controls-weak-china-demand-memory-market-pressure/"
         }
       ]
     }
@@ -260,48 +260,6 @@
     },
     {
       "rank": 2,
-      "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
-      "summary": [
-        "BBC中文：梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
-        "BBC World：法官下令釋放在紐約地鐵致命襲擊事件中被捕的 15 歲女孩"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
-          "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "title": "法官下令釋放在紐約地鐵致命襲擊事件中被捕的 15 歲女孩",
-          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "薩拉杜特蒂 (Sara Duterte) 被解除菲律賓副總統職務",
-      "summary": [
-        "Bloomberg Markets：薩拉杜特蒂 (Sara Duterte) 被解除菲律賓副總統職務",
-        "BBC World：杜特蒂 (Sara Duterte) 表示，她接受罷免菲律賓副總統職務的判決"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "薩拉杜特蒂 (Sara Duterte) 被解除菲律賓副總統職務",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-18/sara-duterte-ousted-as-philippines-vp-video"
-        },
-        {
-          "source": "BBC World",
-          "title": "杜特蒂 (Sara Duterte) 表示，她接受罷免菲律賓副總統職務的判決",
-          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "日本央行決定升息至1.5%，這是泡沫時期以來首次一年升息3次",
       "summary": [
         "NHK新聞：日本央行決定升息至1.5%，這是泡沫時期以來首次一年升息3次",
@@ -322,7 +280,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "日本央行將利率上調至31年來新高",
       "summary": [
         "Financial Times：日本央行將利率上調至31年來新高",
@@ -343,7 +301,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "日本瑞薩電子將以 22.5 億美元收購美國軟體公司 Aras",
       "summary": [
         "Bloomberg Tech：日本瑞薩電子將以 22.5 億美元收購美國軟體公司 Aras",
@@ -364,7 +322,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "日本央行升息，2026 年為 1989 年以來最大幅度升息",
       "summary": [
         "Bloomberg Markets：日本央行升息，2026 年為 1989 年以來最大幅度升息",
@@ -385,7 +343,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "美方：中方發表的川普總統涉臺宣告不準確",
       "summary": [
         "NHK新聞：美方：中方發表的川普總統涉臺宣告不準確",
@@ -406,7 +364,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "德國各州考慮禁止極右翼選擇黨",
       "summary": [
         "Financial Times：德國各州考慮禁止極右翼選擇黨",
@@ -427,7 +385,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
       "summary": [
         "Bloomberg Markets：高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
@@ -444,6 +402,42 @@
           "source": "Bloomberg Tech",
           "title": "高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
           "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-hatzius-and-snider-on-the-2027-economy-video"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "隨著美光科技的前景冷卻人工智慧熱潮，美國股指期貨下跌",
+      "summary": [
+        "Bloomberg Markets：隨著美光科技的前景冷卻人工智慧熱潮，美國股指期貨下跌",
+        "MarketWatch：為什麼美光科技的股價在財報公佈後下跌，拖累更廣泛的人工智慧產業"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "隨著美光科技的前景冷卻人工智慧熱潮，美國股指期貨下跌",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm"
+        },
+        {
+          "source": "MarketWatch",
+          "title": "為什麼美光科技的股價在財報公佈後下跌，拖累更廣泛的人工智慧產業",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZW1qaWdxLWFDa2gyQ3FDZXpWeFVvMVFjUlJBY04wc1lVZEozSGJxYmJWd1BXeFF2SFh0d1p2Q0g4S1I0QzZVcjRaVWhNclVqLU5mWVQ0NVRZVWFCSVhMYUZBR19VRlNsX1pyeE9QekE4UHo5dWI2ZjBITjktS1d3MVJqaUdLUnlVZFdoTi12UTRxWWdqOS1pS1VTVmVEOXg5UXVXSTRqcTN4TUxFSTdTV3pyRUNEeURDUFpfNnZGTTF5VWdR?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為什麼石藥集團今天股價上漲？",
+      "summary": [
+        "Investing.com：為什麼石藥集團今天股價上漲？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼石藥集團今天股價上漲？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-cspc-pharmaceutical-stock-climbing-today-93CH-5094265"
         }
       ]
     }
