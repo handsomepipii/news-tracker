@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 20:27",
+  "updated_at": "2026-12-18 20:59",
   "taiwan": [
     {
       "rank": 1,
@@ -406,6 +406,27 @@
     },
     {
       "rank": 9,
+      "title": "德國各州考慮禁止極右翼選擇黨",
+      "summary": [
+        "Financial Times：德國各州考慮禁止極右翼選擇黨",
+        "BBC World：德國各州支援委員會評估可能的德國選擇黨禁令"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "德國各州考慮禁止極右翼選擇黨",
+          "url": "https://www.ft.com/content/dff0ff5b-b3d4-4e4a-8aaa-b961c20a4b65?syn-25a6b1a6=1"
+        },
+        {
+          "source": "BBC World",
+          "title": "德國各州支援委員會評估可能的德國選擇黨禁令",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
       "summary": [
         "Bloomberg Markets：高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
@@ -422,21 +443,6 @@
           "source": "Bloomberg Tech",
           "title": "高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
           "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-hatzius-and-snider-on-the-2027-economy-video"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "為什麼石藥集團今天股價上漲？",
-      "summary": [
-        "Investing.com：為什麼石藥集團今天股價上漲？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼石藥集團今天股價上漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-cspc-pharmaceutical-stock-climbing-today-93CH-5094265"
         }
       ]
     }
