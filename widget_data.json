@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 14:56",
+  "updated_at": "2026-12-18 15:26",
   "taiwan": [
     {
       "rank": 1,
@@ -89,22 +89,28 @@
     },
     {
       "rank": 4,
-      "title": "凱基聖誕．星光之夜22日登場- 日報",
+      "title": "法國透過修法 婚姻關係中配偶無行房義務",
       "summary": [
-        "工商時報：凱基聖誕．星光之夜22日登場- 日報",
-        "自由時報：龍崎空山祭週末登場  6大藝術裝置串聯6幕奇幻劇場"
+        "自由時報：法國透過修法 婚姻關係中配偶無行房義務",
+        "經濟日報：法國透過修法　婚姻關係中配偶無行房義務",
+        "ETtoday：婚姻關係「配偶無行房義務」　法國透過修法"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "工商時報",
-          "title": "凱基聖誕．星光之夜22日登場- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hbHhJT1hQTmZTeko2VTViNU9vZ1ZDc0NDVi1xR2hodHNBYi1uV2xUNHp3aGtGMjIzUFlsNGZTUm83Q2EteHlyZkFtSkxLVm5WOThiZlJFeEtVTy1MaTJJ?oc=5"
+          "source": "自由時報",
+          "title": "法國透過修法 婚姻關係中配偶無行房義務",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5676882"
         },
         {
-          "source": "自由時報",
-          "title": "龍崎空山祭週末登場  6大藝術裝置串聯6幕奇幻劇場",
-          "url": "https://news.ltn.com.tw/news/art/breakingnews/5676662"
+          "source": "經濟日報",
+          "title": "法國透過修法　婚姻關係中配偶無行房義務",
+          "url": "https://money.udn.com/money/story/5599/9948527"
+        },
+        {
+          "source": "ETtoday",
+          "title": "婚姻關係「配偶無行房義務」　法國透過修法",
+          "url": "https://www.ettoday.net/news/20261218/3291095.htm"
         }
       ]
     },
@@ -329,69 +335,6 @@
     },
     {
       "rank": 4,
-      "title": "隨著人工智慧樂觀情緒回歸和英偉達股價飆升，科技股飆升",
-      "summary": [
-        "Bloomberg Markets：隨著人工智慧樂觀情緒回歸和英偉達股價飆升，科技股飆升",
-        "WSJ Markets：隨著投資者重返人工智慧領域，科技股飆升"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "隨著人工智慧樂觀情緒回歸和英偉達股價飆升，科技股飆升",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum"
-        },
-        {
-          "source": "WSJ Markets",
-          "title": "隨著投資者重返人工智慧領域，科技股飆升",
-          "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "大眾汽車將在電動車新創公司 Scout Motors 的美國工廠生產新款奧迪汽車",
-      "summary": [
-        "CNBC：大眾汽車將在電動車新創公司 Scout Motors 的美國工廠生產新款奧迪汽車",
-        "TechCrunch：大眾汽車分拆公司 Scout Motors 將為美國市場生產越野奧迪"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "大眾汽車將在電動車新創公司 Scout Motors 的美國工廠生產新款奧迪汽車",
-          "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "大眾汽車分拆公司 Scout Motors 將為美國市場生產越野奧迪",
-          "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "國會悄悄禁止中國汽車在美國銷售至少15年",
-      "summary": [
-        "Wired：國會悄悄禁止中國汽車在美國銷售至少15年",
-        "法廣RFI：美國國會透過法案 禁止中國汽車進入美國市場至少至2042年"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Wired",
-          "title": "國會悄悄禁止中國汽車在美國銷售至少15年",
-          "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "美國國會透過法案 禁止中國汽車進入美國市場至少至2042年",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261217-%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E9%80%9A%E9%81%8E%E6%B3%95%E6%A1%88-%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9C%8B%E6%B1%BD%E8%BB%8A%E9%80%B2%E5%85%A5%E7%BE%8E%E5%9C%8B%E5%B8%82%E5%A0%B4%E8%87%B3%E5%B0%91%E8%87%B32042%E5%B9%B4"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "愛潑斯坦否決、盧特尼克聽證會顯示川普與共和黨之間存在分歧",
       "summary": [
         "Bloomberg Markets：愛潑斯坦否決、盧特尼克聽證會顯示川普與共和黨之間存在分歧",
@@ -412,7 +355,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "參議員調查「青睞」SpaceX 在寬頻計畫中的待遇",
       "summary": [
         "Bloomberg Markets：參議員調查「青睞」SpaceX 在寬頻計畫中的待遇",
@@ -433,7 +376,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
       "summary": [
         "法廣RFI：好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
@@ -454,7 +397,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "title": "隨著投資者重返人工智慧領域，科技股飆升",
+      "summary": [
+        "WSJ Markets：隨著投資者重返人工智慧領域，科技股飆升",
+        "Bloomberg Tech：隨著晶片股歷史性捲土重來，人工智慧漲勢加速"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "隨著投資者重返人工智慧領域，科技股飆升",
+          "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "隨著晶片股歷史性捲土重來，人工智慧漲勢加速",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "儘管季度創紀錄且前景強勁，美光股價仍下跌 5%",
       "summary": [
         "Investing.com：儘管季度創紀錄且前景強勁，美光股價仍下跌 5%",
@@ -471,6 +435,48 @@
           "source": "Yahoo Finance",
           "title": "儘管創紀錄的季度業績和 360 億美元的回購，美光科技股價仍下跌 5%",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWIzdTJJOGhtUmdVYzdINnM5RkFrbTNhV0VDODRRRTZwY1ZSVUhScU1MamNTTzJ5T3pEOF9XclFTdkZMYmNHMF9FZW1pd0QxalowQmlHTXdQbmpkOWhUZndxWEpKb3JUMXNpNkRZWC1EMTJpdGFWYWtBZHBMS25KXzZzemtqOW9EQlFXbnF4dEFRMnU3bzdVcg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "特斯拉 Cyber​​cab 在德克薩斯州發生事故，機器人計程車擴張",
+      "summary": [
+        "TechCrunch：特斯拉 Cyber​​cab 在德克薩斯州發生事故，機器人計程車擴張",
+        "Yahoo Finance：特斯拉在德州朗德羅克發生車禍，機器人計程車遭遇挫折"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "特斯拉 Cyber​​cab 在德克薩斯州發生事故，機器人計程車擴張",
+          "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "特斯拉在德州朗德羅克發生車禍，機器人計程車遭遇挫折",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajZjbmFOSHh3RDFsNFlNbEpCZ2ozQ0tvMUtGMVVNNzVYa29ZRjgtSXFwOGU3aGw4N3d1MXRyUm5rN3UtbEk4eXc2NWZGd2tBMjZpQ2VZeDY3ZlBKa0ZqM09ydWtRNHgyUlZSdHBURmhUSkEwMWFBWmtqU29mMTFmTEhGZVV3YmpNVGNuMFNaZzNsVWFLdllxbVJXYjM0d3I1d2I0b1QtRGFuYy1VdnNTNlYtTHUtVkptblkxME5zOWo?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+      "summary": [
+        "BBC中文：梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+        "BBC World：法官下令釋放在紐約地鐵致命襲擊事件中被捕的 15 歲女孩"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+          "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "title": "法官下令釋放在紐約地鐵致命襲擊事件中被捕的 15 歲女孩",
+          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
