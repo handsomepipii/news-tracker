@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 08:27",
+  "updated_at": "2026-12-18 08:58",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "黃仁勳婚外情涉安全風險　美商務部長：應對他進行調查",
+      "summary": [
+        "自由時報：黃仁勳婚外情涉安全風險　美商務部長：應對他進行調查",
+        "經濟日報：黃仁勳婚外情涉安全風險　美商務部長：應對他進行調查",
+        "科技新報：黃仁勳婚外情涉安全風險，美商務部長：應對他進行調查"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "黃仁勳婚外情涉安全風險　美商務部長：應對他進行調查",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5676380"
+        },
+        {
+          "source": "經濟日報",
+          "title": "黃仁勳婚外情涉安全風險　美商務部長：應對他進行調查",
+          "url": "https://money.udn.com/money/story/5599/9947485"
+        },
+        {
+          "source": "科技新報",
+          "title": "黃仁勳婚外情涉安全風險，美商務部長：應對他進行調查",
+          "url": "https://technews.tw/2026/12/18/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "跟進Fed！歐洲央行升息1碼  英格蘭銀行意外按兵不動",
       "summary": [
         "自由時報：跟進Fed！歐洲央行升息1碼  英格蘭銀行意外按兵不動",
@@ -50,7 +77,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "建舜電董事會決議辦理現增上限3千萬股案",
       "summary": [
         "公開資訊觀測站重訊：建舜電董事會決議辦理現增上限3千萬股案",
@@ -71,7 +98,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "美商務部長：將發布晶片追蹤新規定　防堵走私中國",
       "summary": [
         "自由時報：美商務部長：將發布晶片追蹤新規定　防堵走私中國",
@@ -88,27 +115,6 @@
           "source": "經濟日報",
           "title": "美商務部長：將發布晶片追蹤新規定　防堵走私中國",
           "url": "https://money.udn.com/money/story/5599/9947500"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "央行利率終結連10凍！ 升息半碼、房市信用管制大鬆綁！",
-      "summary": [
-        "中時新聞：央行利率終結連10凍！ 升息半碼、房市信用管制大鬆綁！",
-        "商業周刊：央行終結利率連10凍！新臺幣貶破33元、外食費連6個月漲逾3%，升半碼壓得住通膨？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "央行利率終結連10凍！ 升息半碼、房市信用管制大鬆綁！",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMNHBKTi1HU2pZOHJ5dDlmcTVxMGJzeFVfcUczV0RMNkNjZS1kYnZYNDdlT29HZkg1cG4tNHZRQ1lxVFVSellkUGhRbHk0TE1sUEk3YV9RYWtHY005QXlPMkZZODJwaWVxTU9PZV9R?oc=5"
-        },
-        {
-          "source": "商業周刊",
-          "title": "央行終結利率連10凍！新臺幣貶破33元、外食費連6個月漲逾3%，升半碼壓得住通膨？",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1Zmt2Z1dhRHFrQ3RELTJtRHRQN2JYNHdQQ3RRTUl5d0x1ZlM0bmJfNUxwOVQ0VjUyVkRweF9zV1VMYlZZNW5RejJpdE82N1lMV1RueEVMNXJPd295bWRTb3VB?oc=5"
         }
       ]
     },
