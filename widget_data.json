@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-18 14:26",
+  "updated_at": "2026-12-18 14:56",
   "taiwan": [
     {
       "rank": 1,
+      "title": "Anthropic公開數百項AI生物學猜想，提供最高1億美元研究補助",
+      "summary": [
+        "iThome：Anthropic公開數百項AI生物學猜想，提供最高1億美元研究補助",
+        "科技新報：Anthropic 公開 Claude 代理提出的數百項生物學「猜想」，撥 1 億美元請科學家驗證",
+        "科技報橘：Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助實驗室驗證！"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "Anthropic公開數百項AI生物學猜想，提供最高1億美元研究補助",
+          "url": "https://www.ithome.com.tw/news/181458"
+        },
+        {
+          "source": "科技新報",
+          "title": "Anthropic 公開 Claude 代理提出的數百項生物學「猜想」，撥 1 億美元請科學家驗證",
+          "url": "https://technews.tw/2026/12/18/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+        },
+        {
+          "source": "科技報橘",
+          "title": "Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助實驗室驗證！",
+          "url": "https://techorange.com/2026/12/18/anthropic-launches-claude-conjectures/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        },
+        {
+          "source": "經濟日報",
+          "title": "Anthropic提出AI生物學假說　砸1億美元邀科學家驗證",
+          "url": "https://money.udn.com/money/story/5599/9948560"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "黃仁勳婚外情涉安全風險　美商務部長：應對他進行調查",
       "summary": [
         "自由時報：黃仁勳婚外情涉安全風險　美商務部長：應對他進行調查",
@@ -29,7 +61,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "央行升息半碼 房市管制大幅鬆綁 自然人第2戶貸款成數上限取消 第3戶貸款放寬至4成",
       "summary": [
         "自由時報：央行升息半碼 房市管制大幅鬆綁 自然人第2戶貸款成數上限取消 第3戶貸款放寬至4成",
@@ -56,11 +88,11 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "凱基聖誕．星光之夜22日登場- 日報",
       "summary": [
         "工商時報：凱基聖誕．星光之夜22日登場- 日報",
-        "自由時報：1病逝、1涉賄不就職！ 南投2村長明年1/30重選"
+        "自由時報：龍崎空山祭週末登場  6大藝術裝置串聯6幕奇幻劇場"
       ],
       "media_count": 2,
       "links": [
@@ -71,13 +103,13 @@
         },
         {
           "source": "自由時報",
-          "title": "1病逝、1涉賄不就職！ 南投2村長明年1/30重選",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676877"
+          "title": "龍崎空山祭週末登場  6大藝術裝置串聯6幕奇幻劇場",
+          "url": "https://news.ltn.com.tw/news/art/breakingnews/5676662"
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "美商務部長：將發布晶片追蹤新規定　防堵走私中國",
       "summary": [
         "自由時報：美商務部長：將發布晶片追蹤新規定　防堵走私中國",
@@ -98,7 +130,28 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "菲律賓副總統 被彈劾解職",
+      "summary": [
+        "自由時報：菲律賓副總統 被彈劾解職",
+        "經濟日報：菲律賓副總統遭彈劾解職　小馬可仕公開接替人選挑選標準"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "菲律賓副總統 被彈劾解職",
+          "url": "https://news.ltn.com.tw/news/world/paper/1782662"
+        },
+        {
+          "source": "經濟日報",
+          "title": "菲律賓副總統遭彈劾解職　小馬可仕公開接替人選挑選標準",
+          "url": "https://money.udn.com/money/story/5599/9948230"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "川普否決艾普斯坦檔案透明法案　國會將表決推翻川普決定",
       "summary": [
         "ETtoday：川普否決艾普斯坦檔案透明法案　國會將表決推翻川普決定",
@@ -119,7 +172,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "美商務部長參院作證提臺灣　稱中國若攻臺就麻煩大了",
       "summary": [
         "自由時報：美商務部長參院作證提臺灣　稱中國若攻臺就麻煩大了",
@@ -140,7 +193,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "英相柏南提重塑國家10年計畫　上議院改革入列",
       "summary": [
         "自由時報：英相柏南提重塑國家10年計畫　上議院改革入列",
@@ -161,7 +214,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊",
       "summary": [
         "自由時報：長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊",
@@ -178,48 +231,6 @@
           "source": "經濟日報",
           "title": "長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊",
           "url": "https://money.udn.com/money/story/5599/9947495"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
-      "summary": [
-        "自由時報：中東油輪遇襲加劇供應疑慮　國際油價續漲",
-        "經濟日報：中東油輪遇襲加劇供應疑慮　國際油價續漲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5676384"
-        },
-        {
-          "source": "經濟日報",
-          "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
-          "url": "https://money.udn.com/money/story/5599/9947506"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%",
-      "summary": [
-        "自由時報：美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%",
-        "經濟日報：美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5676385"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%",
-          "url": "https://money.udn.com/money/story/123398/9947515"
         }
       ]
     }
