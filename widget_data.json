@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 00:28",
+  "updated_at": "2026-12-19 00:57",
   "taiwan": [
     {
       "rank": 1,
@@ -84,17 +84,65 @@
     },
     {
       "rank": 4,
-      "title": "菲律賓副總統遭彈劾解職　小馬可仕公開接替人選挑選標準",
+      "title": "3Q26 全球前十大 IC 設計業者營收年增 81%，客製化業務助博通增長居冠",
       "summary": [
-        "經濟日報：菲律賓副總統遭彈劾解職　小馬可仕公開接替人選挑選標準",
+        "科技新報：3Q26 全球前十大 IC 設計業者營收年增 81%，客製化業務助博通增長居冠",
+        "自由時報：Q3全球前十大IC設計業者營收年增81％  博通年增136％居冠",
+        "MoneyDJ理財網：研調：全球前十大IC設計業者Q3營收年增81%"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "3Q26 全球前十大 IC 設計業者營收年增 81%，客製化業務助博通增長居冠",
+          "url": "https://technews.tw/2026/12/18/3q26-top-10-ic-design-revenue-81-percent-growth-broadcom-leads/"
+        },
+        {
+          "source": "自由時報",
+          "title": "Q3全球前十大IC設計業者營收年增81％  博通年增136％居冠",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5676963"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "研調：全球前十大IC設計業者Q3營收年增81%",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYUcweTRReGc2VTVOeWljWXBDRXdCTTNZZ1htR0FiTHFIMFoxbGluSUYwdUhnelFkRk5NRU9tM29McTJsMDJnRzYtTWhhLXZhVnd5Z3dValNQNVVra1RIX1dDYXNwVUItRnRXTFZZVjFTeGp3SG1VeEhNOW1SYm8xV3VYMU5qVF9xQjc3SnZBbEdzdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "普發1萬先動支案今表決 民進黨團喊話：別丟包長照托育預算",
+      "summary": [
+        "自由時報：普發1萬先動支案今表決 民進黨團喊話：別丟包長照托育預算",
+        "風傳媒：為何普發1萬預算投反對？民眾黨曝原因：倒是喊最急的民進黨怎麼棄權了 | 張大任 | 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "普發1萬先動支案今表決 民進黨團喊話：別丟包長照托育預算",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676781"
+        },
+        {
+          "source": "風傳媒",
+          "title": "為何普發1萬預算投反對？民眾黨曝原因：倒是喊最急的民進黨怎麼棄權了 | 張大任 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQQUdNUmtEYVRpT3R4VzcxbFNvVjdualZLc3I1cXJ6bkstYTVESE1ocFBJVE9NdDZDZjNybldvZFJfRlcteG5TU2EyUTZ1Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "菲律賓副總統遭彈劾出局　學者：經濟壓力仍可牽動對中政策",
+      "summary": [
+        "經濟日報：菲律賓副總統遭彈劾出局　學者：經濟壓力仍可牽動對中政策",
         "公視新聞：菲律賓副總統彈劾案 參議院投票透過免職"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "經濟日報",
-          "title": "菲律賓副總統遭彈劾解職　小馬可仕公開接替人選挑選標準",
-          "url": "https://money.udn.com/money/story/5599/9948230"
+          "title": "菲律賓副總統遭彈劾出局　學者：經濟壓力仍可牽動對中政策",
+          "url": "https://money.udn.com/money/story/5599/9948563"
         },
         {
           "source": "公視新聞",
@@ -104,7 +152,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
       "summary": [
         "自由時報：8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
@@ -125,7 +173,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "印度煤礦場爆炸增至42死　外界憂失蹤工人可能更多",
       "summary": [
         "經濟日報：印度煤礦場爆炸增至42死　外界憂失蹤工人可能更多",
@@ -146,86 +194,44 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "臺人遭日餐廳拒接待「拿保溫瓶要熱水」惹議導遊：每團都有- 生活",
-      "summary": [
-        "中時新聞：臺人遭日餐廳拒接待「拿保溫瓶要熱水」惹議導遊：每團都有- 生活",
-        "ETtoday：臺人赴日玩「拿保溫瓶討熱水」惹怒餐廳！導遊：每團都遇過"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "臺人遭日餐廳拒接待「拿保溫瓶要熱水」惹議導遊：每團都有- 生活",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrcUtNQ2xxUy1MWlE5TTNjZTZsbTdJcEIwYVZMQlJDeHlvX0o4aGtMVmRWSmZGeGdMeVE3V3FrWmEyWFA4YXNxUkpyaDNtYUFvdUpuZ0FVUmZKNXFQWmx3d2RVOXJWcm9YNEk0dmZR?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "臺人赴日玩「拿保溫瓶討熱水」惹怒餐廳！導遊：每團都遇過",
-          "url": "https://www.ettoday.net/news/20261218/3291145.htm"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Wolfspeed 獲美光溢價入股攻碳化矽散熱  股價暴衝",
-      "summary": [
-        "科技新報：Wolfspeed 獲美光溢價入股攻碳化矽散熱  股價暴衝",
-        "MoneyDJ理財網：Wolfspeed獲美光溢價入股攻碳化矽散熱股價暴衝- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "Wolfspeed 獲美光溢價入股攻碳化矽散熱  股價暴衝",
-          "url": "https://finance.technews.tw/2026/12/18/why-wolfspeed-stock-is-getting-a-big-boost-from-micron/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "Wolfspeed獲美光溢價入股攻碳化矽散熱股價暴衝- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeGYtNnRFSW5zMC1zZ1FCMUlqM0FiRmNqTlpsLUNwYnduREg0OC1QdjdpTXB4QmQ4ZExRakhvOVVkRXo0NWxidno3TXlQTHNENkdvd0k3anRZRC1BY3ZSMTZ2dzFMeEFsVnZKWVRMbzhyWjg5Q0RBMWtzNlNTYmJBZzg3YngyMHhnVW4xak5BNjIyUQ?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 9,
-      "title": "日銀升息至1.5％創31年新高　37年來首見一年升息3次",
+      "title": "Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助實驗室驗證！",
       "summary": [
-        "經濟日報：日銀升息至1.5％創31年新高　37年來首見一年升息3次",
-        "科技新報：日銀升息至 1.5％ 創 31 年新高，37 年來首見 1 年升息 3 次"
+        "科技報橘：Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助實驗室驗證！",
+        "經濟日報：Anthropic提出AI生物學假說　砸1億美元邀科學家驗證"
       ],
       "media_count": 2,
       "links": [
+        {
+          "source": "科技報橘",
+          "title": "Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助實驗室驗證！",
+          "url": "https://techorange.com/2026/12/18/anthropic-launches-claude-conjectures/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        },
         {
           "source": "經濟日報",
-          "title": "日銀升息至1.5％創31年新高　37年來首見一年升息3次",
-          "url": "https://money.udn.com/money/story/5599/9948277"
-        },
-        {
-          "source": "科技新報",
-          "title": "日銀升息至 1.5％ 創 31 年新高，37 年來首見 1 年升息 3 次",
-          "url": "https://finance.technews.tw/2026/12/18/boj-raises-rate-1-5-percent-31-year-high/"
+          "title": "Anthropic提出AI生物學假說　砸1億美元邀科學家驗證",
+          "url": "https://money.udn.com/money/story/5599/9948560"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "美人口成長率創歷史新低　移民淨移入72年來首度轉負",
+      "title": "分析：「只租不賣」新模式　輝達變身AI算力守門人",
       "summary": [
-        "經濟日報：美人口成長率創歷史新低　移民淨移入72年來首度轉負",
-        "自由時報：美國人口成長率創新低  72年來首見淨移出"
+        "經濟日報：分析：「只租不賣」新模式　輝達變身AI算力守門人",
+        "科技新報：分析：輝達「只租不賣」新模式，變身 AI 算力守門人"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "經濟日報",
-          "title": "美人口成長率創歷史新低　移民淨移入72年來首度轉負",
-          "url": "https://money.udn.com/money/story/5599/9948207"
+          "title": "分析：「只租不賣」新模式　輝達變身AI算力守門人",
+          "url": "https://money.udn.com/money/story/123398/9948377"
         },
         {
-          "source": "自由時報",
-          "title": "美國人口成長率創新低  72年來首見淨移出",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5677229"
+          "source": "科技新報",
+          "title": "分析：輝達「只租不賣」新模式，變身 AI 算力守門人",
+          "url": "https://technews.tw/2026/12/18/nvidias-rental-only-model-turns-it-into-a-gatekeeper-for-ai-computing-power/"
         }
       ]
     }
@@ -254,27 +260,6 @@
     },
     {
       "rank": 2,
-      "title": "美方：中方發表的川普總統涉臺宣告不準確",
-      "summary": [
-        "NHK新聞：美方：中方發表的川普總統涉臺宣告不準確",
-        "法廣RFI：華盛頓稱中國有關特朗普涉臺言論的引用不準確"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "美方：中方發表的川普總統涉臺宣告不準確",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261218de93625"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "華盛頓稱中國有關特朗普涉臺言論的引用不準確",
-          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261218-%E8%8F%AF%E7%9B%9B%E9%A0%93%E7%A8%B1%E4%B8%AD%E5%9C%8B%E6%9C%89%E9%97%9C%E7%89%B9%E6%9C%97%E6%99%AE%E6%B6%89%E5%8F%B0%E8%A8%80%E8%AB%96%E7%9A%84%E5%BC%95%E7%94%A8%E4%B8%8D%E6%BA%96%E7%A2%BA"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "德國各州考慮禁止極右翼選擇黨",
       "summary": [
         "Financial Times：德國各州考慮禁止極右翼選擇黨",
@@ -295,7 +280,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
       "summary": [
         "Bloomberg Markets：高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
@@ -316,7 +301,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Anthropic 的英國員工平均薪資約 120 萬英鎊",
       "summary": [
         "Bloomberg Tech：Anthropic 的英國員工平均薪資約 120 萬英鎊",
@@ -333,6 +318,27 @@
           "source": "The Guardian",
           "title": "Anthropic去年平均向英國員工支付120萬英鎊",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0VMRms0VEI1RldsOXFNdkd1YVZHUkJHR3E0eThnTmpzWWxGVXlqMHFIc25nUER4LTBsMkM4SVJoZlRTU1NLR05rRUk4ZnF2UzJZajRmRDYySldJcW9hODZ4YTFueHpHMWsxR2NocWNKdGNaRFR4OTNxZF9JQm44c21yWDFha1dnNU4xN0xTcHZpREJTeE5wclp4ZXVaMzk1?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "TP-Link在美國更名為Arqorem",
+      "summary": [
+        "The Verge：TP-Link在美國更名為Arqorem",
+        "Tom's Hardware：TP-Link Systems名為更Arqorem，竭力規避美國路由器勞動力"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Verge",
+          "title": "TP-Link在美國更名為Arqorem",
+          "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "TP-Link Systems名為更Arqorem，竭力規避美國路由器勞動力",
+          "url": "https://www.tomshardware.com/networking/routers/tp-link-systems-changes-name-to-arqorem-in-desperate-effort-to-skirt-us-router-ban-parent-company-cites-confusion-over-chinese-ties-for-rebrand"
         }
       ]
     },
