@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 10:56",
+  "updated_at": "2026-12-18 11:27",
   "taiwan": [
     {
       "rank": 1,
@@ -99,27 +99,6 @@
     },
     {
       "rank": 5,
-      "title": "川習4會談臺灣 美國務院官員：中方引述不準確",
-      "summary": [
-        "自由時報：川習4會談臺灣 美國務院官員：中方引述不準確",
-        "ETtoday：川習4會談臺灣　美國務院官員：中方引述不準確"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川習4會談臺灣 美國務院官員：中方引述不準確",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5676337"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川習4會談臺灣　美國務院官員：中方引述不準確",
-          "url": "https://www.ettoday.net/news/20261218/3290714.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "北市驚傳母女命案！34歲母陳屍租屋處 4歲女兒送醫不治",
       "summary": [
         "自由時報：北市驚傳母女命案！34歲母陳屍租屋處 4歲女兒送醫不治",
@@ -136,6 +115,27 @@
           "source": "ETtoday",
           "title": "北市34歲女陳屍床上...4歲女兒送醫不治　家屬：她離家3年沒聯絡",
           "url": "https://www.ettoday.net/news/20261218/3290774.htm"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "臺北101官方LINE默默再換「賈永婕自拍」　粉專酸自戀101",
+      "summary": [
+        "ETtoday：臺北101官方LINE默默再換「賈永婕自拍」　粉專酸自戀101",
+        "工商時報：凱基聖誕．星光之夜22日登場- 日報"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "臺北101官方LINE默默再換「賈永婕自拍」　粉專酸自戀101",
+          "url": "https://finance.ettoday.net/news/3290720"
+        },
+        {
+          "source": "工商時報",
+          "title": "凱基聖誕．星光之夜22日登場- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hbHhJT1hQTmZTeko2VTViNU9vZ1ZDc0NDVi1xR2hodHNBYi1uV2xUNHp3aGtGMjIzUFlsNGZTUm83Q2EteHlyZkFtSkxLVm5WOThiZlJFeEtVTy1MaTJJ?oc=5"
         }
       ]
     },
@@ -227,43 +227,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "歐盟以「令人上癮的設計，對身心有害」為由對 TikTok 處以最大規模罰款",
-      "summary": [
-        "NHK新聞：歐盟以「令人上癮的設計，對身心有害」為由對 TikTok 處以最大規模罰款",
-        "TechCrunch：TikTok 因其「令人上癮的設計」造成有害影響而被歐盟罰款 20 億美元",
-        "The Guardian：TikTok 因「類似老虎機」應用程式的影響而被歐盟處以創紀錄的 19 億歐元罰款"
-      ],
-      "media_count": 5,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "歐盟以「令人上癮的設計，對身心有害」為由對 TikTok 處以最大規模罰款",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261217de93347"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "TikTok 因其「令人上癮的設計」造成有害影響而被歐盟罰款 20 億美元",
-          "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
-        },
-        {
-          "source": "The Guardian",
-          "title": "TikTok 因「類似老虎機」應用程式的影響而被歐盟處以創紀錄的 19 億歐元罰款",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmRYb3hHVUpKNDRzczI4di1uZ2JxNHdSTldpc0l3QUFmMmVHb2lZYndxcFJ6VktDNUZ5dzhPdkh3N1VoNVplajdMS2g3R0FZNHFpSElRSlNVMTdzcUZWVVRzZC12VkpGOEtWRGhtTGdKRmZtZWlDU1JhZXF2WkdQSm9UQnRWa05sM3oyVEZoNnB2UHYwR0piQm5nekR4NU92X1RoRnR4d1dEeVlfTmVFYndwZk9vZ2s?oc=5"
-        },
-        {
-          "source": "Ars Technica",
-          "title": "TikTok 被罰款 20 億美元，這是嚴格的歐盟科技法下迄今為止最大的罰款",
-          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261217-%E5%A5%BD%E6%AF%94%E8%80%81%E8%99%8E%E6%A9%9F%E8%AA%98%E4%BA%BA%E4%B8%8A%E7%99%AE-%E6%AD%90%E7%9B%9F%E5%B0%8Dtiktok%E9%96%8B%E5%87%BA%E5%B7%A8%E9%A1%8D%E7%BD%B0%E5%96%AE"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "眾議院投票推翻川普對愛潑斯坦法案的否決",
       "summary": [
         "Financial Times：眾議院投票推翻川普對愛潑斯坦法案的否決",
@@ -300,7 +263,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "紐約市將透過監管亞馬遜包裹遞送的安全法案",
       "summary": [
         "Investing.com：紐約市將透過監管亞馬遜包裹遞送的安全法案",
@@ -337,7 +300,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "國會透過禁止中國汽車進入美國的法案並傳送給川普",
       "summary": [
         "CNBC：國會透過禁止中國汽車進入美國的法案並傳送給川普",
@@ -365,6 +328,38 @@
           "source": "Nikkei Asia",
           "title": "美國眾議院以壓倒性多數透過中國汽車禁令",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVWN6V1RCVi1NTHlERURwUTloTXczdFBxRDdpb1BuSTlHYVEyUGYyWUU1WGN4R2lXcVVfV2JNSkVlZEx3Nld3cS01YWJYM2puVW9RMUxmdFI0VTZ5RnNHVFl0NV9laHY4SExCbkhSMTZNR09vbk5UckZnZktXYjVYdkZpaDlpV0FtdExZNEh0aFcxZjFJOFlpZkxfYUczS2NhT0dj?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "TikTok 因「類似老虎機」應用程式的影響而被歐盟處以創紀錄的 19 億歐元罰款",
+      "summary": [
+        "The Guardian：TikTok 因「類似老虎機」應用程式的影響而被歐盟處以創紀錄的 19 億歐元罰款",
+        "Ars Technica：TikTok 被罰款 20 億美元，這是嚴格的歐盟科技法下迄今為止最大的罰款",
+        "法廣RFI：好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "TikTok 因「類似老虎機」應用程式的影響而被歐盟處以創紀錄的 19 億歐元罰款",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmRYb3hHVUpKNDRzczI4di1uZ2JxNHdSTldpc0l3QUFmMmVHb2lZYndxcFJ6VktDNUZ5dzhPdkh3N1VoNVplajdMS2g3R0FZNHFpSElRSlNVMTdzcUZWVVRzZC12VkpGOEtWRGhtTGdKRmZtZWlDU1JhZXF2WkdQSm9UQnRWa05sM3oyVEZoNnB2UHYwR0piQm5nekR4NU92X1RoRnR4d1dEeVlfTmVFYndwZk9vZ2s?oc=5"
+        },
+        {
+          "source": "Ars Technica",
+          "title": "TikTok 被罰款 20 億美元，這是嚴格的歐盟科技法下迄今為止最大的罰款",
+          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261217-%E5%A5%BD%E6%AF%94%E8%80%81%E8%99%8E%E6%A9%9F%E8%AA%98%E4%BA%BA%E4%B8%8A%E7%99%AE-%E6%AD%90%E7%9B%9F%E5%B0%8Dtiktok%E9%96%8B%E5%87%BA%E5%B7%A8%E9%A1%8D%E7%BD%B0%E5%96%AE"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "TikTok 因「令人上癮」的設計被歐盟罰款數十億美元",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNnV4bmdmaDNXc2JnRlN5RWFkc01fY3J1SjJReGk2dmMtdlRTMDN1NlZvRFh3MGRSWTlWZm5SMDd1RW9mZzh6TTRjci1tVDVCZVNHVF9UZ0ptN0wzMGxLMjJNam9HSmFOVXc3b0tfVGN1ZDBObUpmY3RhcUpzbnhIOXpoZjNmREhwSFJpdHVMZS1IUkNsYTVXR0JxcGdJLTVsR0ZxVFR0ZC1xRG9hMWdn?oc=5"
         }
       ]
     },
