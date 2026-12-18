@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 02:56",
+  "updated_at": "2026-12-19 03:27",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "梁傑財紐約喪禮　民眾大排長龍送別、西裝遺照前獻白花",
+      "summary": [
+        "經濟日報：梁傑財紐約喪禮　民眾大排長龍送別、西裝遺照前獻白花",
+        "自由時報：梁傑財紐約喪禮 民眾大排長龍送別、西裝遺照前獻白花",
+        "ETtoday：梁傑財紐約喪禮現場曝光！民眾大排長龍　西裝遺照前獻花悼念"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "梁傑財紐約喪禮　民眾大排長龍送別、西裝遺照前獻白花",
+          "url": "https://money.udn.com/money/story/5599/9949485"
+        },
+        {
+          "source": "自由時報",
+          "title": "梁傑財紐約喪禮 民眾大排長龍送別、西裝遺照前獻白花",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5677437"
+        },
+        {
+          "source": "ETtoday",
+          "title": "梁傑財紐約喪禮現場曝光！民眾大排長龍　西裝遺照前獻花悼念",
+          "url": "https://www.ettoday.net/news/20261219/3291351.htm"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
       "summary": [
         "自由時報：8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
@@ -50,7 +77,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "印度煤礦場爆炸增至42死　外界憂失蹤工人可能更多",
       "summary": [
         "經濟日報：印度煤礦場爆炸增至42死　外界憂失蹤工人可能更多",
@@ -71,70 +98,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "黃循財重申續調查Megaspeed案　確保新加坡經商信譽",
-      "summary": [
-        "經濟日報：黃循財重申續調查Megaspeed案　確保新加坡經商信譽",
-        "科技新報：黃循財重申續調查 Megaspeed 案，確保新加坡經商信譽"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "黃循財重申續調查Megaspeed案　確保新加坡經商信譽",
-          "url": "https://money.udn.com/money/story/5599/9948667"
-        },
-        {
-          "source": "科技新報",
-          "title": "黃循財重申續調查 Megaspeed 案，確保新加坡經商信譽",
-          "url": "https://finance.technews.tw/2026/12/18/megaspeed-investigation-singapore-business-reputation/"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "成癮設計踩紅線！ 歐盟重罰TikTok 19.1億歐元- 日報",
-      "summary": [
-        "工商時報：成癮設計踩紅線！ 歐盟重罰TikTok 19.1億歐元- 日報",
-        "自由時報：TikTok遭歐盟重罰19.1億歐元 全因「設計上有成癮性」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "成癮設計踩紅線！ 歐盟重罰TikTok 19.1億歐元- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Uc3hWSERyQndsazNQTTV1TlUzME13djlfWmUwcHYwU09ybVhrQVdKejJ2WTNYM2kwTG1SWktQQThMcHJDbTBuUG5Jb1FXSFgzNkFCX01xZnFxNnBHaFNV?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "TikTok遭歐盟重罰19.1億歐元 全因「設計上有成癮性」",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5676866"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Nike Q2財報踢鐵板 大中華區營收暴跌29%",
-      "summary": [
-        "MoneyDJ理財網：Nike Q2財報踢鐵板 大中華區營收暴跌29%",
-        "經濟日報：Nike沒力 上季獲利大減31% 大中華區銷售下滑32%創紀錄"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "MoneyDJ理財網",
-          "title": "Nike Q2財報踢鐵板 大中華區營收暴跌29%",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZzNkUnQ0bXhzdC1kWVFlZTNPV0FLbEozV0w4YkpKZUhQNU5pdnJjMmJqMmdWdlZfejgxcml2Zl9ORlFzMmFpY19hNTRpTmFqN3lTQ004bGdPOHYwSk9seklVM2paUm1FNXR6a3FORXgtVzg0UnNqX2JIWVBjYWlqeThYMno0b1AxS2VoREJnRS0xZw?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "Nike沒力 上季獲利大減31% 大中華區銷售下滑32%創紀錄",
-          "url": "https://money.udn.com/money/story/123398/9949524"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "Q3全球前十大IC設計業者營收年增81％  博通年增136％居冠",
       "summary": [
         "自由時報：Q3全球前十大IC設計業者營收年增81％  博通年增136％居冠",
@@ -155,7 +119,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "強勁聖嬰現象發威　泰國暖冬高溫飆36度",
       "summary": [
         "經濟日報：強勁聖嬰現象發威　泰國暖冬高溫飆36度",
@@ -176,7 +140,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "菲律賓副總統遭彈劾後發聲　稱接受結果未向政客低頭",
       "summary": [
         "經濟日報：菲律賓副總統遭彈劾後發聲　稱接受結果未向政客低頭",
@@ -197,7 +161,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "大大寬頻今每股53.17元掛牌上市",
       "summary": [
         "自由時報：大大寬頻今每股53.17元掛牌上市",
@@ -214,6 +178,48 @@
           "source": "財訊",
           "title": "大大寬頻每股53.17元上市 搶攻AI高速寬頻商機",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HRTJjMXIxZnRxU2VFSDVkQUtVTV9CMDdZQkVYN2VlWDZNMDB5a2N1czBmajB4YWUya2d1Nm9mUzBXa0tsTE5lbU9wc0VXQ3RvR01FWHNFZ1hjakk1Q0RmV2VfWFR1aHUyelViZFpVRGEwWE5hWHR1RGJNSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "元利四季莊園」熱銷千戶　風水名家謝沅瑾讚：聚財布袋格局",
+      "summary": [
+        "ETtoday：元利四季莊園」熱銷千戶　風水名家謝沅瑾讚：聚財布袋格局",
+        "工商時報：美駐臺官員：臺灣涉晶片走私- 日報"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "元利四季莊園」熱銷千戶　風水名家謝沅瑾讚：聚財布袋格局",
+          "url": "https://house.ettoday.net/news/3282323"
+        },
+        {
+          "source": "工商時報",
+          "title": "美駐臺官員：臺灣涉晶片走私- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00eERmVUhGUVpsaXF4R3pfT2lqVmNwaEhiUkN1eXRtVS0zQXJqcTV1RUN6Um1QTE94Z1Q0eEJUM1I4WVR6Q1NhUGhNU2MybWlIWVRhQWhBa05Vd24zUUlv?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "快訊／國3行人誤闖竹崎交流道遭輾斃！　地上流悚人血痕",
+      "summary": [
+        "ETtoday：快訊／國3行人誤闖竹崎交流道遭輾斃！　地上流悚人血痕",
+        "自由時報：國3竹崎交流道7旬婦遭4車輾斃！ 國道警調查疑行人誤闖"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／國3行人誤闖竹崎交流道遭輾斃！　地上流悚人血痕",
+          "url": "https://www.ettoday.net/news/20261218/3291162.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "國3竹崎交流道7旬婦遭4車輾斃！ 國道警調查疑行人誤闖",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5677058"
         }
       ]
     }
