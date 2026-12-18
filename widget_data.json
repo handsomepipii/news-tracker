@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:26",
+  "updated_at": "2026-12-18 16:56",
   "taiwan": [
     {
       "rank": 1,
@@ -179,27 +179,6 @@
     },
     {
       "rank": 8,
-      "title": "長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊",
-      "summary": [
-        "自由時報：長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊",
-        "經濟日報：長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5676382"
-        },
-        {
-          "source": "經濟日報",
-          "title": "長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊",
-          "url": "https://money.udn.com/money/story/5599/9947495"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
       "summary": [
         "自由時報：中東油輪遇襲加劇供應疑慮　國際油價續漲",
@@ -220,7 +199,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%",
       "summary": [
         "自由時報：美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%",
@@ -237,6 +216,27 @@
           "source": "經濟日報",
           "title": "美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%",
           "url": "https://money.udn.com/money/story/123398/9947515"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "東北季風持續影響 北北基宜4縣市大雨特報",
+      "summary": [
+        "自由時報：東北季風持續影響 北北基宜4縣市大雨特報",
+        "公視新聞：20261218 公視午間新聞 完整版（無網路版權內容除外）｜北、東地區受季風影響轉濕涼 週日深夜鋒面透過再變天"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "東北季風持續影響 北北基宜4縣市大雨特報",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5676386"
+        },
+        {
+          "source": "公視新聞",
+          "title": "20261218 公視午間新聞 完整版（無網路版權內容除外）｜北、東地區受季風影響轉濕涼 週日深夜鋒面透過再變天",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kZi0wTEhsMHJmYzFZdm9jME82SnZHMXc1cVZVeDBNck1YRW9mRkN3ajlUam9mR29zVmlnNzdrUzBBOW1CYnBiYnQxZw?oc=5"
         }
       ]
     }
@@ -335,48 +335,6 @@
     },
     {
       "rank": 4,
-      "title": "愛潑斯坦否決、盧特尼克聽證會顯示川普與共和黨之間存在分歧",
-      "summary": [
-        "Bloomberg Markets：愛潑斯坦否決、盧特尼克聽證會顯示川普與共和黨之間存在分歧",
-        "BBC中文：美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "愛潑斯坦否決、盧特尼克聽證會顯示川普與共和黨之間存在分歧",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-17/epstein-veto-shows-rift-between-trump-gop-video"
-        },
-        {
-          "source": "BBC中文",
-          "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
-          "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "參議員調查「青睞」SpaceX 在寬頻計畫中的待遇",
-      "summary": [
-        "Bloomberg Markets：參議員調查「青睞」SpaceX 在寬頻計畫中的待遇",
-        "Investing.com：美國民主黨質疑 SpaceX 在 425 億美元寬頻基金的待遇"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "參議員調查「青睞」SpaceX 在寬頻計畫中的待遇",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/senators-probe-favored-spacex-treatment-in-broadband-program"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美國民主黨質疑 SpaceX 在 425 億美元寬頻基金的待遇",
-          "url": "https://www.investing.com/news/stock-market-news/us-democrats-question-spacex-treatment-in-425-bln-broadband-fund--reports-5093968"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "美國國會透過法案 禁止中國汽車進入美國市場至少至2042年",
       "summary": [
         "法廣RFI：美國國會透過法案 禁止中國汽車進入美國市場至少至2042年",
@@ -397,7 +355,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
       "summary": [
         "法廣RFI：好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
@@ -418,7 +376,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "隨著投資者重返人工智慧領域，科技股飆升",
       "summary": [
         "WSJ Markets：隨著投資者重返人工智慧領域，科技股飆升",
@@ -439,7 +397,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "儘管季度創紀錄且前景強勁，美光股價仍下跌 5%",
       "summary": [
         "Investing.com：儘管季度創紀錄且前景強勁，美光股價仍下跌 5%",
@@ -460,7 +418,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "特斯拉 Cyber​​cab 在德克薩斯州發生事故，機器人計程車擴張",
       "summary": [
         "TechCrunch：特斯拉 Cyber​​cab 在德克薩斯州發生事故，機器人計程車擴張",
@@ -477,6 +435,48 @@
           "source": "Yahoo Finance",
           "title": "特斯拉在德州朗德羅克發生車禍，機器人計程車遭遇挫折",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajZjbmFOSHh3RDFsNFlNbEpCZ2ozQ0tvMUtGMVVNNzVYa29ZRjgtSXFwOGU3aGw4N3d1MXRyUm5rN3UtbEk4eXc2NWZGd2tBMjZpQ2VZeDY3ZlBKa0ZqM09ydWtRNHgyUlZSdHBURmhUSkEwMWFBWmtqU29mMTFmTEhGZVV3YmpNVGNuMFNaZzNsVWFLdllxbVJXYjM0d3I1d2I0b1QtRGFuYy1VdnNTNlYtTHUtVkptblkxME5zOWo?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+      "summary": [
+        "BBC中文：梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+        "BBC World：法官下令釋放在紐約地鐵致命襲擊事件中被捕的 15 歲女孩"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+          "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "title": "法官下令釋放在紐約地鐵致命襲擊事件中被捕的 15 歲女孩",
+          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "薩拉杜特蒂 (Sara Duterte) 被解除菲律賓副總統職務",
+      "summary": [
+        "Bloomberg Markets：薩拉杜特蒂 (Sara Duterte) 被解除菲律賓副總統職務",
+        "BBC World：杜特蒂 (Sara Duterte) 表示，她接受罷免菲律賓副總統職務的判決"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "薩拉杜特蒂 (Sara Duterte) 被解除菲律賓副總統職務",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-18/sara-duterte-ousted-as-philippines-vp-video"
+        },
+        {
+          "source": "BBC World",
+          "title": "杜特蒂 (Sara Duterte) 表示，她接受罷免菲律賓副總統職務的判決",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
