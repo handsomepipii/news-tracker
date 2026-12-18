@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:56",
+  "updated_at": "2026-12-18 17:26",
   "taiwan": [
     {
       "rank": 1,
@@ -137,27 +137,6 @@
     },
     {
       "rank": 6,
-      "title": "美商務部長：將發布晶片追蹤新規定　防堵走私中國",
-      "summary": [
-        "自由時報：美商務部長：將發布晶片追蹤新規定　防堵走私中國",
-        "經濟日報：美商務部長：將發布晶片追蹤新規定　防堵走私中國"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美商務部長：將發布晶片追蹤新規定　防堵走私中國",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5676383"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美商務部長：將發布晶片追蹤新規定　防堵走私中國",
-          "url": "https://money.udn.com/money/story/5599/9947500"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "川普否決艾普斯坦檔案透明法案　國會將表決推翻川普決定",
       "summary": [
         "ETtoday：川普否決艾普斯坦檔案透明法案　國會將表決推翻川普決定",
@@ -178,28 +157,28 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
+      "rank": 7,
+      "title": "8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
       "summary": [
-        "自由時報：中東油輪遇襲加劇供應疑慮　國際油價續漲",
-        "經濟日報：中東油輪遇襲加劇供應疑慮　國際油價續漲"
+        "自由時報：8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
+        "ETtoday：立委補選投票日出爐　8選區明年3月13日再選新立委"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5676384"
+          "title": "8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676989"
         },
         {
-          "source": "經濟日報",
-          "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
-          "url": "https://money.udn.com/money/story/5599/9947506"
+          "source": "ETtoday",
+          "title": "立委補選投票日出爐　8選區明年3月13日再選新立委",
+          "url": "https://www.ettoday.net/news/20261218/3291152.htm"
         }
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%",
       "summary": [
         "自由時報：美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%",
@@ -220,7 +199,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "東北季風持續影響 北北基宜4縣市大雨特報",
       "summary": [
         "自由時報：東北季風持續影響 北北基宜4縣市大雨特報",
@@ -239,24 +218,40 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kZi0wTEhsMHJmYzFZdm9jME82SnZHMXc1cVZVeDBNck1YRW9mRkN3ajlUam9mR29zVmlnNzdrUzBBOW1CYnBiYnQxZw?oc=5"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "鴻佰爆內鬼走私輝達晶片到中國！謝金河：開始算臺灣的帳了",
+      "summary": [
+        "自由時報：鴻佰爆內鬼走私輝達晶片到中國！謝金河：開始算臺灣的帳了",
+        "風傳媒：陳世昌觀點：澤倫斯基悲歌，臺灣聽見了嗎？ | 陳世昌 | 評論"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "鴻佰爆內鬼走私輝達晶片到中國！謝金河：開始算臺灣的帳了",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5676389"
+        },
+        {
+          "source": "風傳媒",
+          "title": "陳世昌觀點：澤倫斯基悲歌，臺灣聽見了嗎？ | 陳世昌 | 評論",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Ja0lzeDQ2WVVYWm00Tl84SmJONzdzTXRPd3Q0YURVODJMNWRvNkJReEc3UFZKcGR0cTVRanc4ZlctWG5jMGFGb253NFN6Zw?oc=5"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "紐約市透過針對亞馬遜送貨模式的法案",
+      "title": "紐約透過針對亞馬遜送貨模式的法案",
       "summary": [
-        "Bloomberg Tech：紐約市透過針對亞馬遜送貨模式的法案",
         "Financial Times：紐約透過針對亞馬遜送貨模式的法案",
-        "Investing.com：隨著立法者透過馬姆達尼支援的法案，亞馬遜面臨新的紐約送貨限制"
+        "Investing.com：隨著立法者透過馬姆達尼支援的法案，亞馬遜面臨新的紐約送貨限制",
+        "The Verge：紐約市透過《送貨保護法》，限制亞馬遜的第三方送貨"
       ],
-      "media_count": 5,
+      "media_count": 4,
       "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "紐約市透過針對亞馬遜送貨模式的法案",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/new-york-city-passes-bill-targeting-amazon-s-delivery-model"
-        },
         {
           "source": "Financial Times",
           "title": "紐約透過針對亞馬遜送貨模式的法案",
@@ -356,27 +351,6 @@
     },
     {
       "rank": 5,
-      "title": "好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
-      "summary": [
-        "法廣RFI：好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
-        "Yahoo Finance：TikTok 因「令人上癮」的設計被歐盟罰款數十億美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261217-%E5%A5%BD%E6%AF%94%E8%80%81%E8%99%8E%E6%A9%9F%E8%AA%98%E4%BA%BA%E4%B8%8A%E7%99%AE-%E6%AD%90%E7%9B%9F%E5%B0%8Dtiktok%E9%96%8B%E5%87%BA%E5%B7%A8%E9%A1%8D%E7%BD%B0%E5%96%AE"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "TikTok 因「令人上癮」的設計被歐盟罰款數十億美元",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNnV4bmdmaDNXc2JnRlN5RWFkc01fY3J1SjJReGk2dmMtdlRTMDN1NlZvRFh3MGRSWTlWZm5SMDd1RW9mZzh6TTRjci1tVDVCZVNHVF9UZ0ptN0wzMGxLMjJNam9HSmFOVXc3b0tfVGN1ZDBObUpmY3RhcUpzbnhIOXpoZjNmREhwSFJpdHVMZS1IUkNsYTVXR0JxcGdJLTVsR0ZxVFR0ZC1xRG9hMWdn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "隨著投資者重返人工智慧領域，科技股飆升",
       "summary": [
         "WSJ Markets：隨著投資者重返人工智慧領域，科技股飆升",
@@ -397,7 +371,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "儘管季度創紀錄且前景強勁，美光股價仍下跌 5%",
       "summary": [
         "Investing.com：儘管季度創紀錄且前景強勁，美光股價仍下跌 5%",
@@ -418,7 +392,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "特斯拉 Cyber​​cab 在德克薩斯州發生事故，機器人計程車擴張",
       "summary": [
         "TechCrunch：特斯拉 Cyber​​cab 在德克薩斯州發生事故，機器人計程車擴張",
@@ -435,6 +409,27 @@
           "source": "Yahoo Finance",
           "title": "特斯拉在德州朗德羅克發生車禍，機器人計程車遭遇挫折",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajZjbmFOSHh3RDFsNFlNbEpCZ2ozQ0tvMUtGMVVNNzVYa29ZRjgtSXFwOGU3aGw4N3d1MXRyUm5rN3UtbEk4eXc2NWZGd2tBMjZpQ2VZeDY3ZlBKa0ZqM09ydWtRNHgyUlZSdHBURmhUSkEwMWFBWmtqU29mMTFmTEhGZVV3YmpNVGNuMFNaZzNsVWFLdllxbVJXYjM0d3I1d2I0b1QtRGFuYy1VdnNTNlYtTHUtVkptblkxME5zOWo?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "TikTok 因「令人上癮」的設計被歐盟罰款數十億美元",
+      "summary": [
+        "Yahoo Finance：TikTok 因「令人上癮」的設計被歐盟罰款數十億美元",
+        "Nikkei Asia：TikTok 因涉嫌有害和令人上癮的設計被歐盟罰款 20 億美元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "TikTok 因「令人上癮」的設計被歐盟罰款數十億美元",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNnV4bmdmaDNXc2JnRlN5RWFkc01fY3J1SjJReGk2dmMtdlRTMDN1NlZvRFh3MGRSWTlWZm5SMDd1RW9mZzh6TTRjci1tVDVCZVNHVF9UZ0ptN0wzMGxLMjJNam9HSmFOVXc3b0tfVGN1ZDBObUpmY3RhcUpzbnhIOXpoZjNmREhwSFJpdHVMZS1IUkNsYTVXR0JxcGdJLTVsR0ZxVFR0ZC1xRG9hMWdn?oc=5"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "TikTok 因涉嫌有害和令人上癮的設計被歐盟罰款 20 億美元",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0RsR0dPOVJmVGlZcG9HYjI2VzFVeEI4aVdUVXFhMWlFaXlRdUJ4bjEyNF9OS0RzbUFhSnNIUGtWQ1BPZldsR3M2ZGdSVUJSVVg0RFRqRHlhbmlKRFZ3aU1uSl9CZXQzT1l1VDQ5NThnTFF0M3ZyVEVpWTRDQ0M3YWV3RENIU0hDX0hTT09TcEd2bzI2ZmVYY1ZfTUpLQ1A3cWFkQjZ1WjlsZlg2Y0hiNA?oc=5"
         }
       ]
     },
