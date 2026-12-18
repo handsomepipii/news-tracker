@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 13:26",
+  "updated_at": "2026-12-18 13:56",
   "taiwan": [
     {
       "rank": 1,
@@ -105,48 +105,6 @@
     },
     {
       "rank": 5,
-      "title": "臺北101官方LINE默默再換「賈永婕自拍」　粉專酸自戀101",
-      "summary": [
-        "ETtoday：臺北101官方LINE默默再換「賈永婕自拍」　粉專酸自戀101",
-        "工商時報：凱基聖誕．星光之夜22日登場- 日報"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "臺北101官方LINE默默再換「賈永婕自拍」　粉專酸自戀101",
-          "url": "https://finance.ettoday.net/news/3290720"
-        },
-        {
-          "source": "工商時報",
-          "title": "凱基聖誕．星光之夜22日登場- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hbHhJT1hQTmZTeko2VTViNU9vZ1ZDc0NDVi1xR2hodHNBYi1uV2xUNHp3aGtGMjIzUFlsNGZTUm83Q2EteHlyZkFtSkxLVm5WOThiZlJFeEtVTy1MaTJJ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "周幼婷市集賣手作包　網驚呼：根本職人等級",
-      "summary": [
-        "ETtoday：周幼婷市集賣手作包　網驚呼：根本職人等級",
-        "自由時報：周幼婷離婚近況曝光！罕見現身市集賣手作包 網驚：根本職人等級"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "周幼婷市集賣手作包　網驚呼：根本職人等級",
-          "url": "https://star.ettoday.net/news/3290715"
-        },
-        {
-          "source": "自由時報",
-          "title": "周幼婷離婚近況曝光！罕見現身市集賣手作包 網驚：根本職人等級",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5676370"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "歐洲央行如預期升息、英國意外按兵不動　歐股收高",
       "summary": [
         "自由時報：歐洲央行如預期升息、英國意外按兵不動　歐股收高",
@@ -167,7 +125,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "廖啟宏 文章列表",
       "summary": [
         "轉角國際：廖啟宏 文章列表",
@@ -188,7 +146,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "美商務部長參院作證提臺灣　稱中國若攻臺就麻煩大了",
       "summary": [
         "自由時報：美商務部長參院作證提臺灣　稱中國若攻臺就麻煩大了",
@@ -209,7 +167,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "英相柏南提重塑國家10年計畫　上議院改革入列",
       "summary": [
         "自由時報：英相柏南提重塑國家10年計畫　上議院改革入列",
@@ -228,24 +186,61 @@
           "url": "https://money.udn.com/money/story/5599/9947486"
         }
       ]
+    },
+    {
+      "rank": 9,
+      "title": "長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊",
+      "summary": [
+        "自由時報：長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊",
+        "經濟日報：長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5676382"
+        },
+        {
+          "source": "經濟日報",
+          "title": "長鑫儲存、DeepSeek未列黑名單　美商務部長歸咎貿易團隊",
+          "url": "https://money.udn.com/money/story/5599/9947495"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
+      "summary": [
+        "自由時報：中東油輪遇襲加劇供應疑慮　國際油價續漲",
+        "經濟日報：中東油輪遇襲加劇供應疑慮　國際油價續漲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5676384"
+        },
+        {
+          "source": "經濟日報",
+          "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
+          "url": "https://money.udn.com/money/story/5599/9947506"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "紐約市將透過監管亞馬遜包裹遞送的安全法案",
+      "title": "紐約市透過針對亞馬遜送貨模式的法案",
       "summary": [
-        "Investing.com：紐約市將透過監管亞馬遜包裹遞送的安全法案",
         "Bloomberg Tech：紐約市透過針對亞馬遜送貨模式的法案",
-        "Financial Times：紐約透過針對亞馬遜送貨模式的法案"
+        "Financial Times：紐約透過針對亞馬遜送貨模式的法案",
+        "Investing.com：隨著立法者透過馬姆達尼支援的法案，亞馬遜面臨新的紐約送貨限制"
       ],
       "media_count": 5,
       "links": [
-        {
-          "source": "Investing.com",
-          "title": "紐約市將透過監管亞馬遜包裹遞送的安全法案",
-          "url": "https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218"
-        },
         {
           "source": "Bloomberg Tech",
           "title": "紐約市透過針對亞馬遜送貨模式的法案",
@@ -255,6 +250,11 @@
           "source": "Financial Times",
           "title": "紐約透過針對亞馬遜送貨模式的法案",
           "url": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Investing.com",
+          "title": "隨著立法者透過馬姆達尼支援的法案，亞馬遜面臨新的紐約送貨限制",
+          "url": "https://www.investing.com/news/stock-market-news/amazon-faces-new-nyc-delivery-curbs-as-lawmakers-pass-mamdanibacked-bill-5093859"
         },
         {
           "source": "The Verge",
@@ -270,38 +270,6 @@
     },
     {
       "rank": 2,
-      "title": "TikTok 因「類似老虎機」應用程式的影響而被歐盟處以創紀錄的 19 億歐元罰款",
-      "summary": [
-        "The Guardian：TikTok 因「類似老虎機」應用程式的影響而被歐盟處以創紀錄的 19 億歐元罰款",
-        "Ars Technica：TikTok 被罰款 20 億美元，這是嚴格的歐盟科技法下迄今為止最大的罰款",
-        "法廣RFI：好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "TikTok 因「類似老虎機」應用程式的影響而被歐盟處以創紀錄的 19 億歐元罰款",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmRYb3hHVUpKNDRzczI4di1uZ2JxNHdSTldpc0l3QUFmMmVHb2lZYndxcFJ6VktDNUZ5dzhPdkh3N1VoNVplajdMS2g3R0FZNHFpSElRSlNVMTdzcUZWVVRzZC12VkpGOEtWRGhtTGdKRmZtZWlDU1JhZXF2WkdQSm9UQnRWa05sM3oyVEZoNnB2UHYwR0piQm5nekR4NU92X1RoRnR4d1dEeVlfTmVFYndwZk9vZ2s?oc=5"
-        },
-        {
-          "source": "Ars Technica",
-          "title": "TikTok 被罰款 20 億美元，這是嚴格的歐盟科技法下迄今為止最大的罰款",
-          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261217-%E5%A5%BD%E6%AF%94%E8%80%81%E8%99%8E%E6%A9%9F%E8%AA%98%E4%BA%BA%E4%B8%8A%E7%99%AE-%E6%AD%90%E7%9B%9F%E5%B0%8Dtiktok%E9%96%8B%E5%87%BA%E5%B7%A8%E9%A1%8D%E7%BD%B0%E5%96%AE"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "TikTok 因「令人上癮」的設計被歐盟罰款數十億美元",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNnV4bmdmaDNXc2JnRlN5RWFkc01fY3J1SjJReGk2dmMtdlRTMDN1NlZvRFh3MGRSWTlWZm5SMDd1RW9mZzh6TTRjci1tVDVCZVNHVF9UZ0ptN0wzMGxLMjJNam9HSmFOVXc3b0tfVGN1ZDBObUpmY3RhcUpzbnhIOXpoZjNmREhwSFJpdHVMZS1IUkNsYTVXR0JxcGdJLTVsR0ZxVFR0ZC1xRG9hMWdn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "美國國會推翻特朗普對愛潑斯坦案檔案公開法案的否決 特朗普遭遇重大挫敗",
       "summary": [
         "法廣RFI：美國國會推翻特朗普對愛潑斯坦案檔案公開法案的否決 特朗普遭遇重大挫敗",
@@ -328,7 +296,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "國際足總確認 2030 年和 2034 年男子世界盃將在美國 Netflix 上播出",
       "summary": [
         "CNBC：國際足總確認 2030 年和 2034 年男子世界盃將在美國 Netflix 上播出",
@@ -355,28 +323,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "美國眾議院投票透過中國汽車禁令，並傳送給川普",
-      "summary": [
-        "Investing.com：美國眾議院投票透過中國汽車禁令，並傳送給川普",
-        "Nikkei Asia：美國眾議院以壓倒性多數透過中國汽車禁令"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "美國眾議院投票透過中國汽車禁令，並傳送給川普",
-          "url": "https://www.investing.com/news/stock-market-news/us-house-votes-overwhelmingly-to-approve-chinese-car-ban-5093220"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "美國眾議院以壓倒性多數透過中國汽車禁令",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVWN6V1RCVi1NTHlERURwUTloTXczdFBxRDdpb1BuSTlHYVEyUGYyWUU1WGN4R2lXcVVfV2JNSkVlZEx3Nld3cS01YWJYM2puVW9RMUxmdFI0VTZ5RnNHVFl0NV9laHY4SExCbkhSMTZNR09vbk5UckZnZktXYjVYdkZpaDlpV0FtdExZNEh0aFcxZjFJOFlpZkxfYUczS2NhT0dj?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "title": "隨著人工智慧樂觀情緒回歸和英偉達股價飆升，科技股飆升",
       "summary": [
         "Bloomberg Markets：隨著人工智慧樂觀情緒回歸和英偉達股價飆升，科技股飆升",
@@ -397,7 +344,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "大眾汽車將在電動車新創公司 Scout Motors 的美國工廠生產新款奧迪汽車",
       "summary": [
         "CNBC：大眾汽車將在電動車新創公司 Scout Motors 的美國工廠生產新款奧迪汽車",
@@ -418,7 +365,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "國會悄悄禁止中國汽車在美國銷售至少15年",
       "summary": [
         "Wired：國會悄悄禁止中國汽車在美國銷售至少15年",
@@ -439,7 +386,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "愛潑斯坦否決、盧特尼克聽證會顯示川普與共和黨之間存在分歧",
       "summary": [
         "Bloomberg Markets：愛潑斯坦否決、盧特尼克聽證會顯示川普與共和黨之間存在分歧",
@@ -460,7 +407,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "參議員調查「青睞」SpaceX 在寬頻計畫中的待遇",
       "summary": [
         "Bloomberg Markets：參議員調查「青睞」SpaceX 在寬頻計畫中的待遇",
@@ -477,6 +424,48 @@
           "source": "Investing.com",
           "title": "美國民主黨質疑 SpaceX 在 425 億美元寬頻基金的待遇",
           "url": "https://www.investing.com/news/stock-market-news/us-democrats-question-spacex-treatment-in-425-bln-broadband-fund--reports-5093968"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
+      "summary": [
+        "法廣RFI：好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
+        "Yahoo Finance：TikTok 因「令人上癮」的設計被歐盟罰款數十億美元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "好比老虎機誘人上癮 歐盟對TikTok開出巨額罰單",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261217-%E5%A5%BD%E6%AF%94%E8%80%81%E8%99%8E%E6%A9%9F%E8%AA%98%E4%BA%BA%E4%B8%8A%E7%99%AE-%E6%AD%90%E7%9B%9F%E5%B0%8Dtiktok%E9%96%8B%E5%87%BA%E5%B7%A8%E9%A1%8D%E7%BD%B0%E5%96%AE"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "TikTok 因「令人上癮」的設計被歐盟罰款數十億美元",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNnV4bmdmaDNXc2JnRlN5RWFkc01fY3J1SjJReGk2dmMtdlRTMDN1NlZvRFh3MGRSWTlWZm5SMDd1RW9mZzh6TTRjci1tVDVCZVNHVF9UZ0ptN0wzMGxLMjJNam9HSmFOVXc3b0tfVGN1ZDBObUpmY3RhcUpzbnhIOXpoZjNmREhwSFJpdHVMZS1IUkNsYTVXR0JxcGdJLTVsR0ZxVFR0ZC1xRG9hMWdn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "儘管季度創紀錄且前景強勁，美光股價仍下跌 5%",
+      "summary": [
+        "Investing.com：儘管季度創紀錄且前景強勁，美光股價仍下跌 5%",
+        "Yahoo Finance：儘管創紀錄的季度業績和 360 億美元的回購，美光科技股價仍下跌 5%"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "儘管季度創紀錄且前景強勁，美光股價仍下跌 5%",
+          "url": "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "儘管創紀錄的季度業績和 360 億美元的回購，美光科技股價仍下跌 5%",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWIzdTJJOGhtUmdVYzdINnM5RkFrbTNhV0VDODRRRTZwY1ZSVUhScU1MamNTTzJ5T3pEOF9XclFTdkZMYmNHMF9FZW1pd0QxalowQmlHTXdQbmpkOWhUZndxWEpKb3JUMXNpNkRZWC1EMTJpdGFWYWtBZHBMS25KXzZzemtqOW9EQlFXbnF4dEFRMnU3bzdVcg?oc=5"
         }
       ]
     }
