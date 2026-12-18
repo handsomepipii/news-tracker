@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 23:27",
+  "updated_at": "2026-12-18 23:57",
   "taiwan": [
     {
       "rank": 1,
@@ -260,48 +260,6 @@
     },
     {
       "rank": 2,
-      "title": "日本央行將利率上調至31年來新高",
-      "summary": [
-        "Financial Times：日本央行將利率上調至31年來新高",
-        "Bloomberg Markets：日本央行將利率上調至 30 年來的最高點"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "日本央行將利率上調至31年來新高",
-          "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "日本央行將利率上調至 30 年來的最高點",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-18/insight-with-haslinda-amin-12-18-2026-video"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "日本瑞薩電子將以 22.5 億美元收購美國軟體公司 Aras",
-      "summary": [
-        "Bloomberg Tech：日本瑞薩電子將以 22.5 億美元收購美國軟體公司 Aras",
-        "Investing.com：日本瑞薩電子斥資 23 億美元收購美國 Aras"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "日本瑞薩電子將以 22.5 億美元收購美國軟體公司 Aras",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/japan-s-renesas-to-buy-us-software-firm-aras-for-2-25-billion"
-        },
-        {
-          "source": "Investing.com",
-          "title": "日本瑞薩電子斥資 23 億美元收購美國 Aras",
-          "url": "https://www.investing.com/news/stock-market-news/japans-renesas-electronics-to-buy-usbased-aras-for-23-bln-5094235"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "日本央行升息，2026 年為 1989 年以來最大幅度升息",
       "summary": [
         "Bloomberg Markets：日本央行升息，2026 年為 1989 年以來最大幅度升息",
@@ -322,7 +280,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "美方：中方發表的川普總統涉臺宣告不準確",
       "summary": [
         "NHK新聞：美方：中方發表的川普總統涉臺宣告不準確",
@@ -343,7 +301,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "德國各州考慮禁止極右翼選擇黨",
       "summary": [
         "Financial Times：德國各州考慮禁止極右翼選擇黨",
@@ -364,7 +322,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
       "summary": [
         "Bloomberg Markets：高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
@@ -385,7 +343,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "Anthropic 的英國員工平均薪資約 120 萬英鎊",
+      "summary": [
+        "Bloomberg Tech：Anthropic 的英國員工平均薪資約 120 萬英鎊",
+        "The Guardian：Anthropic去年平均向英國員工支付120萬英鎊"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "Anthropic 的英國員工平均薪資約 120 萬英鎊",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Anthropic去年平均向英國員工支付120萬英鎊",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0VMRms0VEI1RldsOXFNdkd1YVZHUkJHR3E0eThnTmpzWWxGVXlqMHFIc25nUER4LTBsMkM4SVJoZlRTU1NLR05rRUk4ZnF2UzJZajRmRDYySldJcW9hODZ4YTFueHpHMWsxR2NocWNKdGNaRFR4OTNxZF9JQm44c21yWDFha1dnNU4xN0xTcHZpREJTeE5wclp4ZXVaMzk1?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "隨著美光科技的前景冷卻人工智慧熱潮，美國股指期貨下跌",
       "summary": [
         "Bloomberg Markets：隨著美光科技的前景冷卻人工智慧熱潮，美國股指期貨下跌",
@@ -406,7 +385,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "為什麼石藥集團今天股價上漲？",
       "summary": [
         "Investing.com：為什麼石藥集團今天股價上漲？"
@@ -421,7 +400,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "為什麼耐吉股價今天下跌？",
       "summary": [
         "Investing.com：為什麼耐吉股價今天下跌？"
@@ -432,6 +411,21 @@
           "source": "Investing.com",
           "title": "為什麼耐吉股價今天下跌？",
           "url": "https://www.investing.com/news/stock-market-news/why-is-nike-stock-sliding-today-93CH-5094495"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "今天快手科技股為何下跌？",
+      "summary": [
+        "Investing.com：今天快手科技股為何下跌？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "今天快手科技股為何下跌？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-kuaishou-technology-stock-falling-today-93CH-5094255"
         }
       ]
     }
