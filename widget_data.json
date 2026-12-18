@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 05:27",
+  "updated_at": "2026-12-19 05:57",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "李多慧有望成臺灣媳婦？  尹大滿揭：與臺灣男性緣分超強",
-      "summary": [
-        "自由時報：李多慧有望成臺灣媳婦？  尹大滿揭：與臺灣男性緣分超強",
-        "ETtoday：新北U18／新北白6比1逆轉臺東　挑戰首冠強碰9連霸「藍白內戰」",
-        "工商時報：美駐臺官員：臺灣涉晶片走私- 日報"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "李多慧有望成臺灣媳婦？  尹大滿揭：與臺灣男性緣分超強",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5677163"
-        },
-        {
-          "source": "ETtoday",
-          "title": "新北U18／新北白6比1逆轉臺東　挑戰首冠強碰9連霸「藍白內戰」",
-          "url": "https://sports.ettoday.net/news/3291227"
-        },
-        {
-          "source": "工商時報",
-          "title": "美駐臺官員：臺灣涉晶片走私- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00eERmVUhGUVpsaXF4R3pfT2lqVmNwaEhiUkN1eXRtVS0zQXJqcTV1RUN6Um1QTE94Z1Q0eEJUM1I4WVR6Q1NhUGhNU2MybWlIWVRhQWhBa05Vd24zUUlv?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "梁傑財紐約喪禮　民眾大排長龍送別、西裝遺照前獻白花",
       "summary": [
         "經濟日報：梁傑財紐約喪禮　民眾大排長龍送別、西裝遺照前獻白花",
@@ -79,6 +52,27 @@
           "source": "ETtoday",
           "title": "梁傑財紐約喪禮現場曝光！民眾大排長龍　西裝遺照前獻花悼念",
           "url": "https://www.ettoday.net/news/20261219/3291351.htm"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "新北U18／新北白6比1逆轉臺東　挑戰首冠強碰9連霸「藍白內戰」",
+      "summary": [
+        "ETtoday：新北U18／新北白6比1逆轉臺東　挑戰首冠強碰9連霸「藍白內戰」",
+        "工商時報：美駐臺官員：臺灣涉晶片走私- 日報"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "新北U18／新北白6比1逆轉臺東　挑戰首冠強碰9連霸「藍白內戰」",
+          "url": "https://sports.ettoday.net/news/3291227"
+        },
+        {
+          "source": "工商時報",
+          "title": "美駐臺官員：臺灣涉晶片走私- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00eERmVUhGUVpsaXF4R3pfT2lqVmNwaEhiUkN1eXRtVS0zQXJqcTV1RUN6Um1QTE94Z1Q0eEJUM1I4WVR6Q1NhUGhNU2MybWlIWVRhQWhBa05Vd24zUUlv?oc=5"
         }
       ]
     },
@@ -380,31 +374,31 @@
     },
     {
       "rank": 8,
-      "title": "為什麼攝氏控股公司的股票今天上漲？",
+      "title": "為什麼英特爾股價今天下跌？",
       "summary": [
-        "Investing.com：為什麼攝氏控股公司的股票今天上漲？"
+        "Investing.com：為什麼英特爾股價今天下跌？"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Investing.com",
-          "title": "為什麼攝氏控股公司的股票今天上漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-celsius-holdings-stock-gaining-today-93CH-5094602"
+          "title": "為什麼英特爾股價今天下跌？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-intel-stock-sliding-today-93CH-5094657"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "為什麼 DocMorris 股票今天會下跌？",
+      "title": "為什麼 Wayfair 股價今天上漲？",
       "summary": [
-        "Investing.com：為什麼 DocMorris 股票今天會下跌？"
+        "Investing.com：為什麼 Wayfair 股價今天上漲？"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Investing.com",
-          "title": "為什麼 DocMorris 股票今天會下跌？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-docmorris-stock-sliding-today-93CH-5094561"
+          "title": "為什麼 Wayfair 股價今天上漲？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-wayfair-stock-climbing-today-93CH-5094848"
         }
       ]
     },
