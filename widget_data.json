@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 19:26",
+  "updated_at": "2026-12-18 19:57",
   "taiwan": [
     {
       "rank": 1,
@@ -116,6 +116,27 @@
     },
     {
       "rank": 5,
+      "title": "菲律賓副總統遭彈劾解職　小馬可仕公開接替人選挑選標準",
+      "summary": [
+        "經濟日報：菲律賓副總統遭彈劾解職　小馬可仕公開接替人選挑選標準",
+        "公視新聞：菲律賓副總統彈劾案 參議院投票透過免職"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "菲律賓副總統遭彈劾解職　小馬可仕公開接替人選挑選標準",
+          "url": "https://money.udn.com/money/story/5599/9948230"
+        },
+        {
+          "source": "公視新聞",
+          "title": "菲律賓副總統彈劾案 參議院投票透過免職",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Ec3hMcUlxWkJxb3BWSWN1UE81RDljQmhCYVJqY005OWlQX3lRYzNxbjZhODdVbl9jaTB5T083ZHhIZDQ1cWVHM1BZblQ0TFU?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
       "summary": [
         "自由時報：8席區域立委補選時程出爐！中選會：1/4至1/8候選人登記、3/13投票",
@@ -136,7 +157,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "印度煤礦場爆炸增至42死　外界憂失蹤工人可能更多",
       "summary": [
         "經濟日報：印度煤礦場爆炸增至42死　外界憂失蹤工人可能更多",
@@ -157,49 +178,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "今回暖飆32度明變天 吳德榮：冷氣團急凍恐跌破8度",
-      "summary": [
-        "自由時報：今回暖飆32度明變天 吳德榮：冷氣團急凍恐跌破8度",
-        "ETtoday：明晚一路凍到冬至！　吳德榮：週末冷氣團「跌破8度」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "今回暖飆32度明變天 吳德榮：冷氣團急凍恐跌破8度",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5676398"
-        },
-        {
-          "source": "ETtoday",
-          "title": "明晚一路凍到冬至！　吳德榮：週末冷氣團「跌破8度」",
-          "url": "https://www.ettoday.net/news/20261218/3290747.htm"
-        }
-      ]
-    },
-    {
       "rank": 8,
-      "title": "MLB封館恐延續至明年2月！年度最後協商無重大進展",
-      "summary": [
-        "ETtoday：MLB封館恐延續至明年2月！年度最後協商無重大進展",
-        "自由時報：MLB》解除封館仍無望！大聯盟勞資二度協商零進展 恐延續至明年2月"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "MLB封館恐延續至明年2月！年度最後協商無重大進展",
-          "url": "https://sports.ettoday.net/news/3290753"
-        },
-        {
-          "source": "自由時報",
-          "title": "MLB》解除封館仍無望！大聯盟勞資二度協商零進展 恐延續至明年2月",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5676403"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "Google搜尋突設新限制！沒登入只能看前3頁　開無痕模式也沒用",
       "summary": [
         "自由時報：Google搜尋突設新限制！沒登入只能看前3頁　開無痕模式也沒用",
@@ -220,7 +199,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "陳致中加入陳亭妃小內閣！將出任臺南研考會主委：打造「臺南研究院」 | 張大任 | 新聞",
       "summary": [
         "風傳媒：陳致中加入陳亭妃小內閣！將出任臺南研考會主委：打造「臺南研究院」 | 張大任 | 新聞",
@@ -239,32 +218,32 @@
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676747"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "談挺國軍遭2少校訕笑！當場點名國防大學校長處置 賴清德回應了",
+      "summary": [
+        "TVBS新聞：談挺國軍遭2少校訕笑！當場點名國防大學校長處置 賴清德回應了",
+        "風傳媒：賴清德演講突開罵！國防大學2學員「做1事」遭點名起立，校長也被叫起來， 發言人曝原因"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TVBS新聞",
+          "title": "談挺國軍遭2少校訕笑！當場點名國防大學校長處置 賴清德回應了",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PSzNNT25EYW9UQllaRV9hUm45NVMzVlhuS2FqREZUSW9qZUs5eTNSSjl3VXFrSTdfNklwVGRid3JIWmpRckNZQ1lxY1Iwa001QkUw?oc=5"
+        },
+        {
+          "source": "風傳媒",
+          "title": "賴清德演講突開罵！國防大學2學員「做1事」遭點名起立，校長也被叫起來， 發言人曝原因",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oUURhODRuWE9wbXZGeEFFVS1aUktIZFJwaDRyemhMN1FCaXF5d0FmTUVyM003dFRBRWQ0QnZteE9vRkdCUTdlRGdMeUdMbDJn?oc=5"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "紐約市透過《送貨保護法》，限制亞馬遜的第三方送貨",
-      "summary": [
-        "The Verge：紐約市透過《送貨保護法》，限制亞馬遜的第三方送貨",
-        "Yahoo Finance：紐約市透過了馬姆達尼支援的法案，亞馬遜稱該法案將使其送貨業務遷出該市"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Verge",
-          "title": "紐約市透過《送貨保護法》，限制亞馬遜的第三方送貨",
-          "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "紐約市透過了馬姆達尼支援的法案，亞馬遜稱該法案將使其送貨業務遷出該市",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU2h6eXdZYVhXcUU3dHA3b0NPNF94NHpKdE5EbE5aWUpNRElvbjRDMUwtRFdGb0VIMElDRGU1UmVtNVBnQXlHQmxVUXA3QzVZY0tsck1LY2k2NktlcnYzWUZxa3BUdjdoNVpzVnpoOEIxbVB0WHpzU0M0LVMtS0Qwb3ZhWXBiLWhaWEd6Z08tbkNobnFYZEtZQ2ZJcFZyZG5FTmU4WGJPM0xySTFvZ1FtMEd1Q0JZS0psSWdvLWZkVVgzWEh4NjNyR2g5NlQ5R2hESnFzOGpRc3VVYTFINWROS0NCWENnaFF4RkY2Z0ZuaG1iWEk?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "TikTok 因「令人上癮」的設計被歐盟罰款數十億美元",
       "summary": [
         "Yahoo Finance：TikTok 因「令人上癮」的設計被歐盟罰款數十億美元",
@@ -285,7 +264,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "美光的擊敗和加註還不夠。是什麼影響了股票以及我們對此有何看法",
       "summary": [
         "CNBC：美光的擊敗和加註還不夠。是什麼影響了股票以及我們對此有何看法",
@@ -306,7 +285,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
       "summary": [
         "BBC中文：梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
@@ -327,7 +306,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "薩拉杜特蒂 (Sara Duterte) 被解除菲律賓副總統職務",
       "summary": [
         "Bloomberg Markets：薩拉杜特蒂 (Sara Duterte) 被解除菲律賓副總統職務",
@@ -348,7 +327,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "日本央行決定升息至1.5%，這是泡沫時期以來首次一年升息3次",
       "summary": [
         "NHK新聞：日本央行決定升息至1.5%，這是泡沫時期以來首次一年升息3次",
@@ -369,7 +348,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "日本央行將利率上調至31年來新高",
       "summary": [
         "Financial Times：日本央行將利率上調至31年來新高",
@@ -390,7 +369,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "日本瑞薩電子將以 22.5 億美元收購美國軟體公司 Aras",
       "summary": [
         "Bloomberg Tech：日本瑞薩電子將以 22.5 億美元收購美國軟體公司 Aras",
@@ -411,7 +390,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "日本央行升息，2026 年為 1989 年以來最大幅度升息",
       "summary": [
         "Bloomberg Markets：日本央行升息，2026 年為 1989 年以來最大幅度升息",
@@ -432,7 +411,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
       "summary": [
         "Bloomberg Markets：高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
@@ -449,6 +428,21 @@
           "source": "Bloomberg Tech",
           "title": "高盛的 Hatzius 和 Snider 談 2027 年股市與經濟走勢",
           "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-hatzius-and-snider-on-the-2027-economy-video"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為什麼光電系統公司的股票今天上漲？",
+      "summary": [
+        "Investing.com：為什麼光電系統公司的股票今天上漲？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼光電系統公司的股票今天上漲？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-electro-optic-systems-stock-gaining-today-93CH-5093922"
         }
       ]
     }
