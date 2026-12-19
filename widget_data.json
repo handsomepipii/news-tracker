@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 15:56",
+  "updated_at": "2026-12-19 16:25",
   "taiwan": [
     {
       "rank": 1,
@@ -93,48 +93,6 @@
     },
     {
       "rank": 5,
-      "title": "紐約政要出席梁傑財告別式　民眾追思要求修法",
-      "summary": [
-        "自由時報：紐約政要出席梁傑財告別式　民眾追思要求修法",
-        "經濟日報：紐約政要出席梁傑財告別式　民眾追思要求修法"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "紐約政要出席梁傑財告別式　民眾追思要求修法",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5677462"
-        },
-        {
-          "source": "經濟日報",
-          "title": "紐約政要出席梁傑財告別式　民眾追思要求修法",
-          "url": "https://money.udn.com/money/story/5599/9949682"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "輝達晶片走私風波擴大　Megaspeed印尼分支遭美列黑名單",
-      "summary": [
-        "經濟日報：輝達晶片走私風波擴大　Megaspeed印尼分支遭美列黑名單",
-        "自由時報：輝達晶片走私風波擴大　Megaspeed印尼分支遭美列黑名單"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "輝達晶片走私風波擴大　Megaspeed印尼分支遭美列黑名單",
-          "url": "https://money.udn.com/money/story/5599/9949687"
-        },
-        {
-          "source": "自由時報",
-          "title": "輝達晶片走私風波擴大　Megaspeed印尼分支遭美列黑名單",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5677463"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "Anthropic將納入那指100！股價飆近13%創新高　市值突破2兆美元",
       "summary": [
         "ETtoday：Anthropic將納入那指100！股價飆近13%創新高　市值突破2兆美元",
@@ -155,7 +113,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "川普預告：古巴將發生「戲劇性發展」",
       "summary": [
         "ETtoday：川普預告：古巴將發生「戲劇性發展」",
@@ -176,7 +134,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "iPhone Safari多1欄位讓人崩潰　女網友A片被看光",
       "summary": [
         "ETtoday：iPhone Safari多1欄位讓人崩潰　女網友A片被看光",
@@ -197,7 +155,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "北海道7.2強震！　日本氣象廳示警：未來1周恐有更大地震",
       "summary": [
         "ETtoday：北海道7.2強震！　日本氣象廳示警：未來1周恐有更大地震",
@@ -214,6 +172,48 @@
           "source": "TVBS新聞",
           "title": "規模7.4強震夜襲北海道示警「未來1週防大地震」｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnMHY5Tm1Td1E3RmI0bTY5VkNoemxya0lJcUMyMFNDYTNsTmRqYlJUdlhkMFdwVWk5Qm5GWnFEMEMzeHVoTnBCQU83d1dJb19qVUFCZjFn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "影／川普再被問及川習會涉臺談話 稱幾乎沒談臺灣、樂見兩岸和平",
+      "summary": [
+        "經濟日報：影／川普再被問及川習會涉臺談話 稱幾乎沒談臺灣、樂見兩岸和平",
+        "自由時報：川普：與習近平晚宴幾乎沒談臺灣 美國希望兩岸和平"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "影／川普再被問及川習會涉臺談話 稱幾乎沒談臺灣、樂見兩岸和平",
+          "url": "https://money.udn.com/money/story/5599/9949762"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普：與習近平晚宴幾乎沒談臺灣 美國希望兩岸和平",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5677536"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "婦人網購高麗菜遇詐！差點交出帳戶 彰警拆穿話術",
+      "summary": [
+        "自由時報：婦人網購高麗菜遇詐！差點交出帳戶 彰警拆穿話術",
+        "ETtoday：網購高麗菜也遇詐騙！物流要她瓣網銀交帳戶　警銀聯手擋下"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "婦人網購高麗菜遇詐！差點交出帳戶 彰警拆穿話術",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5677495"
+        },
+        {
+          "source": "ETtoday",
+          "title": "網購高麗菜也遇詐騙！物流要她瓣網銀交帳戶　警銀聯手擋下",
+          "url": "https://www.ettoday.net/news/20261219/3291427.htm"
         }
       ]
     }
@@ -248,27 +248,6 @@
     },
     {
       "rank": 2,
-      "title": "股市普遍上漲，但美光警告令準決賽承壓",
-      "summary": [
-        "Investing.com：股市普遍上漲，但美光警告令準決賽承壓",
-        "MarketWatch：本週股市的大幅上漲如期而至。這些策略師認為，這就是為什麼這種情況可能不會持續下去。"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "股市普遍上漲，但美光警告令準決賽承壓",
-          "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
-        },
-        {
-          "source": "MarketWatch",
-          "title": "本週股市的大幅上漲如期而至。這些策略師認為，這就是為什麼這種情況可能不會持續下去。",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOekwxQzFPSmJoc01mLTRoR1lEd2hrMTJCUnhMaU9YdnZjMGhBM2VzeTB3VDhJVXlsTk90NUh1N0t2dEFYOUNVZkxZLUJmMUxlOW5UblROdWVfMmJmV2F1U1ZmU0FnX0lDVWxjRGRRRWVMVWpzUGg5bG11SkFqeVZKZWxtVkRDN2RLcXpHVFdkbUhCS1R3c0l1Q3VWS09jcHlJRkFqTFRGdVRGMHlXZS02LWVpZ3UyNnVrU2QwQWx3Q0lDRE5RUnJyT1g2ekdpODBrR3RNY3dmX2UxZFRMQWlGQXVBSXBpLU1fd2ozX1EyN1Q?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "英偉達晶片轉運風波：美國將Megaspeed印尼子公司列入黑名單",
       "summary": [
         "法廣RFI：英偉達晶片轉運風波：美國將Megaspeed印尼子公司列入黑名單",
@@ -289,7 +268,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "士兵在馬杜羅投注案中被判犯有電匯詐欺罪",
       "summary": [
         "Bloomberg Markets：士兵在馬杜羅投注案中被判犯有電匯詐欺罪",
@@ -310,7 +289,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "隨著股票飆升至歷史新高，人為市值突破 2 兆美元",
       "summary": [
         "Yahoo Finance：隨著股票飆升至歷史新高，人為市值突破 2 兆美元",
@@ -331,7 +310,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "押注馬杜羅被捕的美國士兵在Polymarket交易案中被判有罪",
       "summary": [
         "Financial Times：押注馬杜羅被捕的美國士兵在Polymarket交易案中被判有罪",
@@ -348,6 +327,27 @@
           "source": "Wired",
           "title": "士兵在具有里程碑意義的 Polymarket 案件中被判無罪釋放內幕交易指控",
           "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "川普總統：“將於明年與金正恩會面”",
+      "summary": [
+        "NHK新聞：川普總統：“將於明年與金正恩會面”",
+        "Nikkei Asia：川普暗示明年可能與北韓金正恩會面"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "川普總統：“將於明年與金正恩會面”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261219de94165"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "川普暗示明年可能與北韓金正恩會面",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3BTTl94M0RjN2NTd1BDdkozRWg4Mzc5eXBQYnFvVEQ3NTVNLXpCLUVwZldSYTloeUZWcFVkNW5ESTRZM0MwTHBCM0wtelk3R0FzeTJUZjVpYVkxSGM1OEhoeWNDb0Q3ZjN3RDlUWF9wSDFqdVY4eHZaRENib2RYdmZfaThDcDBPbVozak1naWZ5VjhMbFV4REttWndhalBYQnpLdUU3d3o0NlltMWZyVFl2NDV2Y1lZazkzVU1R?oc=5"
         }
       ]
     },
