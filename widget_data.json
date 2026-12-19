@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 15:25",
+  "updated_at": "2026-12-19 15:56",
   "taiwan": [
     {
       "rank": 1,
@@ -72,6 +72,27 @@
     },
     {
       "rank": 4,
+      "title": "美國出口管制再擴大！臺灣新增 10 家企業遭列實體清單",
+      "summary": [
+        "科技新報：美國出口管制再擴大！臺灣新增 10 家企業遭列實體清單",
+        "公視新聞：20261219 公視午間新聞 完整版（無網路版權內容除外）｜美商務部公佈最新出口管制名單 臺灣12個實體入列"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "美國出口管制再擴大！臺灣新增 10 家企業遭列實體清單",
+          "url": "https://finance.technews.tw/2026/12/19/10-more-taiwanese-companies-added-to-entity-list/"
+        },
+        {
+          "source": "公視新聞",
+          "title": "20261219 公視午間新聞 完整版（無網路版權內容除外）｜美商務部公佈最新出口管制名單 臺灣12個實體入列",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TTGFkeWtTZ3FEZHRtMnI5WEh4LWFkWjVpSFNqcm1HdU42TzIxRXN5dHRKWVVVdWxuc1l2VnBuSnNxN0U3UXg2QkZvRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "紐約政要出席梁傑財告別式　民眾追思要求修法",
       "summary": [
         "自由時報：紐約政要出席梁傑財告別式　民眾追思要求修法",
@@ -92,7 +113,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "輝達晶片走私風波擴大　Megaspeed印尼分支遭美列黑名單",
       "summary": [
         "經濟日報：輝達晶片走私風波擴大　Megaspeed印尼分支遭美列黑名單",
@@ -113,7 +134,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Anthropic將納入那指100！股價飆近13%創新高　市值突破2兆美元",
       "summary": [
         "ETtoday：Anthropic將納入那指100！股價飆近13%創新高　市值突破2兆美元",
@@ -134,7 +155,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "川普預告：古巴將發生「戲劇性發展」",
       "summary": [
         "ETtoday：川普預告：古巴將發生「戲劇性發展」",
@@ -155,7 +176,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "iPhone Safari多1欄位讓人崩潰　女網友A片被看光",
       "summary": [
         "ETtoday：iPhone Safari多1欄位讓人崩潰　女網友A片被看光",
@@ -176,7 +197,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "北海道7.2強震！　日本氣象廳示警：未來1周恐有更大地震",
       "summary": [
         "ETtoday：北海道7.2強震！　日本氣象廳示警：未來1周恐有更大地震",
@@ -193,27 +214,6 @@
           "source": "TVBS新聞",
           "title": "規模7.4強震夜襲北海道示警「未來1週防大地震」｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnMHY5Tm1Td1E3RmI0bTY5VkNoemxya0lJcUMyMFNDYTNsTmRqYlJUdlhkMFdwVWk5Qm5GWnFEMEMzeHVoTnBCQU83d1dJb19qVUFCZjFn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "影／川普再被問及川習會涉臺談話 稱幾乎沒談臺灣、樂見兩岸和平",
-      "summary": [
-        "經濟日報：影／川普再被問及川習會涉臺談話 稱幾乎沒談臺灣、樂見兩岸和平",
-        "自由時報：川普：與習近平晚宴幾乎沒談臺灣 美國希望兩岸和平"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "影／川普再被問及川習會涉臺談話 稱幾乎沒談臺灣、樂見兩岸和平",
-          "url": "https://money.udn.com/money/story/5599/9949762"
-        },
-        {
-          "source": "自由時報",
-          "title": "川普：與習近平晚宴幾乎沒談臺灣 美國希望兩岸和平",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5677536"
         }
       ]
     }
@@ -404,16 +404,16 @@
     },
     {
       "rank": 10,
-      "title": "美國人預期壽命突破79歲 創紀錄",
+      "title": "五角大廈官員：日本防衛戰略改革“朝著正確方向邁出了一步”",
       "summary": [
-        "Washington Post：美國人預期壽命突破79歲 創紀錄"
+        "Nikkei Asia：五角大廈官員：日本防衛戰略改革“朝著正確方向邁出了一步”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "美國人預期壽命突破79歲 創紀錄",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaFh2eUJ5N0ZoNUlMSWExa0tmR3NicGJMMGxvUkdMSUtJRTRVajIzWHY5a3hTWDMwcVQ1WjBZTW5DNmRqYmZEenZuaWhiTTdRZ25BVmluTkNCd3M0OERfdXpvMnhtSEpHcElENGh3Q3Nnd2t3Vm1lQ3ltY3dNX2IxaE5kZ0stUGlDdWxHeE80b0ZMaXUzS1ZsNU1qY1RuaXk1MURCcw?oc=5"
+          "source": "Nikkei Asia",
+          "title": "五角大廈官員：日本防衛戰略改革“朝著正確方向邁出了一步”",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTVViNGJuUHRKemNEdDE4dUZ2aGUwaG5lcTl4bFVEMjM2TTI1VkZBeVM3dW4tbWlxeGppSU1BRXFlS0VFYTgxNW9tUHZ6UkxyTDROX00yYnB5aFUxZ0xmaThMMmNmM2tuNmx1Q3d0Z0VmZ2xLTU5jTEdoM1YwcWk3N2xWTjBKSllnMTM2QzEzdFJyY3E1Z2I4amktNE9qdW51WW8yaFZYMGlSY1k3NnNTS1F1bFMzR1lTWHh4WWhwWEthb3d3SFhoZTluSEZlWms?oc=5"
         }
       ]
     }
