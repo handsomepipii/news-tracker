@@ -1,21 +1,16 @@
 {
-  "updated_at": "2026-12-19 20:26",
+  "updated_at": "2026-12-19 20:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "川普把臺灣晶片稱為「中國製造」　彭博：暗貶臺灣地位",
+      "title": "川普說臺灣生產的晶片是「中國製造」！一句話引爆爭議",
       "summary": [
-        "ETtoday：川普把臺灣晶片稱為「中國製造」　彭博：暗貶臺灣地位",
         "自由時報：川普說臺灣生產的晶片是「中國製造」！一句話引爆爭議",
-        "經濟日報：晶片在臺灣製造 下一句又說是中國製造 彭博：川普此話有損臺灣地位"
+        "經濟日報：晶片在臺灣製造 下一句又說是中國製造 彭博：川普此話有損臺灣地位",
+        "ETtoday：川普連喊「晶片在中國製造」　美官員澄清：對臺、半導體政策不變"
       ],
       "media_count": 4,
       "links": [
-        {
-          "source": "ETtoday",
-          "title": "川普把臺灣晶片稱為「中國製造」　彭博：暗貶臺灣地位",
-          "url": "https://www.ettoday.net/news/20261219/3291384.htm"
-        },
         {
           "source": "自由時報",
           "title": "川普說臺灣生產的晶片是「中國製造」！一句話引爆爭議",
@@ -25,6 +20,11 @@
           "source": "經濟日報",
           "title": "晶片在臺灣製造 下一句又說是中國製造 彭博：川普此話有損臺灣地位",
           "url": "https://money.udn.com/money/story/5599/9949832"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川普連喊「晶片在中國製造」　美官員澄清：對臺、半導體政策不變",
+          "url": "https://www.ettoday.net/news/20261219/3291467.htm"
         },
         {
           "source": "今周刊",
@@ -67,33 +67,6 @@
     },
     {
       "rank": 3,
-      "title": "美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
-      "summary": [
-        "鉅亨網：美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
-        "公開資訊觀測站重訊：美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
-        "自由時報：美出口管制黑名單驚見智邦英文名 智邦發重訊4點說明"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "鉅亨網",
-          "title": "美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pXzdmd2YyU0dwLU5fcENYX21hd2ZhUUR5OVFOMzdTV000MFVqVjlCdkhaalgyYlNIcTZRUW1Ea0I2MjhTN1FyRWtlU3dNaUk?oc=5"
-        },
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEQk84YnVHWTU3V3ZkNzl5SHU5Z0NQcW41cFJCTFkxWGNLUVZxLXlsbkFTZW5laEJrZk9UcXhDVkIybUVBMlFyZmJhNGlSemFLU1Y3QTJsSE1rYi1tdVd0NlJTblg?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "美出口管制黑名單驚見智邦英文名 智邦發重訊4點說明",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5678072"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "美新增47實體出口管制黑名單　臺灣10企業2人入列",
       "summary": [
         "經濟日報：美新增47實體出口管制黑名單　臺灣10企業2人入列",
@@ -120,7 +93,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "紐時：川普政府繞過國會 推動約70億美元對以色列軍售",
       "summary": [
         "自由時報：紐時：川普政府繞過國會 推動約70億美元對以色列軍售",
@@ -143,6 +116,27 @@
           "source": "ETtoday",
           "title": "川普政府硬來！「繞過國會」推70億美元對以色列軍售　議員怒了",
           "url": "https://www.ettoday.net/news/20261219/3291624.htm"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
+      "summary": [
+        "公開資訊觀測站重訊：美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
+        "自由時報：美出口管制黑名單驚見智邦英文名 智邦發重訊4點說明"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEQk84YnVHWTU3V3ZkNzl5SHU5Z0NQcW41cFJCTFkxWGNLUVZxLXlsbkFTZW5laEJrZk9UcXhDVkIybUVBMlFyZmJhNGlSemFLU1Y3QTJsSE1rYi1tdVd0NlJTblg?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "美出口管制黑名單驚見智邦英文名 智邦發重訊4點說明",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5678072"
         }
       ]
     },
@@ -190,27 +184,6 @@
     },
     {
       "rank": 8,
-      "title": "婦人網購高麗菜遇詐！差點交出帳戶 彰警拆穿話術",
-      "summary": [
-        "自由時報：婦人網購高麗菜遇詐！差點交出帳戶 彰警拆穿話術",
-        "ETtoday：網購高麗菜也遇詐騙！物流要她瓣網銀交帳戶　警銀聯手擋下"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "婦人網購高麗菜遇詐！差點交出帳戶 彰警拆穿話術",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5677495"
-        },
-        {
-          "source": "ETtoday",
-          "title": "網購高麗菜也遇詐騙！物流要她瓣網銀交帳戶　警銀聯手擋下",
-          "url": "https://www.ettoday.net/news/20261219/3291427.htm"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "規模7.4強震夜襲北海道示警「未來1週防大地震」｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
       "summary": [
         "TVBS新聞：規模7.4強震夜襲北海道示警「未來1週防大地震」｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
@@ -231,7 +204,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "美國出口管制再擴大！臺灣新增 10 家企業遭列實體清單",
       "summary": [
         "科技新報：美國出口管制再擴大！臺灣新增 10 家企業遭列實體清單",
@@ -248,6 +221,27 @@
           "source": "公開資訊觀測站重訊",
           "title": "美國擴大晶片出口管制，臺灣10家企業、2人入列 智邦英文名出現在華運別名欄",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1TGZtQ1lnUm9qWERwYVQ2b0FjVGM5eEs1bnN6eHdCR1hKeDRfTWZYTG9VTXVmUl95enhnelR1OW5VR19VWHlvZUgxWml4dGtMX0E?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "棒球》手套疑似「抹油」遭趕出場 前塞揚強投鮑爾喊冤：太扯了！",
+      "summary": [
+        "自由時報：棒球》手套疑似「抹油」遭趕出場 前塞揚強投鮑爾喊冤：太扯了！",
+        "ETtoday：前賽揚鮑爾疑「手套抹油」遭趕出場　現場影片瘋傳：球竟黏在手上"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "棒球》手套疑似「抹油」遭趕出場 前塞揚強投鮑爾喊冤：太扯了！",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5677537"
+        },
+        {
+          "source": "ETtoday",
+          "title": "前賽揚鮑爾疑「手套抹油」遭趕出場　現場影片瘋傳：球竟黏在手上",
+          "url": "https://sports.ettoday.net/news/3291506"
         }
       ]
     }
@@ -339,21 +333,6 @@
     },
     {
       "rank": 5,
-      "title": "信中提出了有關英偉達董事會何時決定讓黃仁勳重新擔任執行長的問題",
-      "summary": [
-        "Yahoo Finance：信中提出了有關英偉達董事會何時決定讓黃仁勳重新擔任執行長的問題"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "信中提出了有關英偉達董事會何時決定讓黃仁勳重新擔任執行長的問題",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaVcxNWhnQzE3RzFWM3FVNlFQTERBZEM5MlZhZzZCUndvT3M3S0dHVmZPMDR2a2dLemVyVlI2QmVCLVVPYUNqODZybWJTeUlOYURnUTN6b0hzNnQ5QnZlUzhSQXcyaUJCSnBNeVp3NkVqUC16TzZ1QUdPUUd6bkFTLUZkWkdPSnQwMXpvbUNWQWl1N1B4cEdreHMtWDg4WGtCNlJ1Z1dBa21fRWtwSnpldjNuWWR2ZWxaTkFPSjFNU2VoRGEyTFRiMDctb3h5dHhMRXlKSFhNSHJJV0NhLXBGY2NXbw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "五角大廈官員：日本防衛戰略改革“朝著正確方向邁出了一步”",
       "summary": [
         "Nikkei Asia：五角大廈官員：日本防衛戰略改革“朝著正確方向邁出了一步”"
@@ -368,62 +347,77 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "韓美領導人在海湖莊園舉行會談",
+      "rank": 6,
+      "title": "「我們都是Jacky」：紐約人在悲痛與憤怒中送別梁傑財- 紐約時報中文網",
       "summary": [
-        "韓聯社：韓美領導人在海湖莊園舉行會談"
+        "紐約時報中文：「我們都是Jacky」：紐約人在悲痛與憤怒中送別梁傑財- 紐約時報中文網"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "韓聯社",
-          "title": "韓美領導人在海湖莊園舉行會談",
-          "url": "https://cn.yna.co.kr/view/ACK20261219000100881"
+          "source": "紐約時報中文",
+          "title": "「我們都是Jacky」：紐約人在悲痛與憤怒中送別梁傑財- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBISk5KQXdoWjZlVkJKTHIwemlWLUcxZHdIcXFyYUxXQmRRcmo5UWc2cV8yLU00VG5obUhBOWFUWnlwZHpJbVF3UWlJamE4MThHNkc5LWNqYXlydkVwd1I4ZHVqdm91YmlKSUF4NTI5c0dlTUhJRFRST0JrdW0?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "聯合國安理會決定選出臨時秘書長的政策",
+      "summary": [
+        "NHK新聞：聯合國安理會決定選出臨時秘書長的政策"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "聯合國安理會決定選出臨時秘書長的政策",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261219de94179"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "情感證詞與道歉：路易吉‧曼吉奧內的判決內部",
+      "title": "詳訊：韓美元首會晤 就安全問題各抒己見",
       "summary": [
-        "BBC World：情感證詞與道歉：路易吉‧曼吉奧內的判決內部"
+        "韓聯社：詳訊：韓美元首會晤 就安全問題各抒己見"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC World",
-          "title": "情感證詞與道歉：路易吉‧曼吉奧內的判決內部",
-          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+          "source": "韓聯社",
+          "title": "詳訊：韓美元首會晤 就安全問題各抒己見",
+          "url": "https://cn.yna.co.kr/view/ACK20261219000300881"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "眾議院民主黨人提議禁止議員和工作人​​員之間的性關係",
+      "title": "移民被拘留者起訴 ICE 承包商，要求其工資低至每班 3 美元",
       "summary": [
-        "Washington Post：眾議院民主黨人提議禁止議員和工作人​​員之間的性關係"
+        "The Guardian：移民被拘留者起訴 ICE 承包商，要求其工資低至每班 3 美元"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "眾議院民主黨人提議禁止議員和工作人​​員之間的性關係",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRVM4WXU3Qkk4UUktSFpnLXlCV01sakNGWS1iWHNlZ3F4N2FUNktZM3NBU2dDZm1zVWFpMUtET0p0QS1CWUFucy10ZlZid3RHa1c1OVcwVFZ2RlFORDNpbzA3dW1tN2k3U2tKZnlQdXpZTmd4T29GYnA1cFpNalB6SG9DQ183RjJ1YVNRaXR6N3ZaQkhtMDctWElpRTRLUjhqTGdtbVBnLWNNZ2VZVmQzcm9Ddi1MaTdQZUh0YWpR?oc=5"
+          "source": "The Guardian",
+          "title": "移民被拘留者起訴 ICE 承包商，要求其工資低至每班 3 美元",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM2dvb05fbUhlMGpfQmltbzMwUVV6ZjZxNS1DWVBTeUpFazBNc0xwejcxYVh3TVdocUJyWTVvNGZva0h2LWRoa05FOGhPZVRNUTdoZldzREg0cEp6R1JCMWZBX3FkcEpuSzBWZ2JqTEdFeTRsc0NhMHQwVnMxRXN2X01B?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "華爾街週刊 |讓城市可投資，奶茶走向全球，人工智慧的一年回顧",
+      "title": "美國將虛無主義狂熱謀殺邪教列為外國恐怖組織",
       "summary": [
-        "Bloomberg Markets：華爾街週刊 |讓城市可投資，奶茶走向全球，人工智慧的一年回顧"
+        "The Guardian：美國將虛無主義狂熱謀殺邪教列為外國恐怖組織"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "華爾街週刊 |讓城市可投資，奶茶走向全球，人工智慧的一年回顧",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video"
+          "source": "The Guardian",
+          "title": "美國將虛無主義狂熱謀殺邪教列為外國恐怖組織",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZDVrbU9DbWo1dk01bjZVWGc1bFg3TGx6YTRheVROMmkzbmZaTndhVmQxeGRUazNvVXN2bm80MzYzQUwwdW1DSkZ1U2YydlRGMWZPSzRSeG1MZ1Z4b3oxNk1kMWYyWEVoRmhDRTJYelluNzdsNlBhcVAzY2htY1BKTlZsQ1R1OE1ET2hmSmtnTUhScjBHSkJwbVE3RXA?oc=5"
         }
       ]
     }
