@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 06:27",
+  "updated_at": "2026-12-20 06:57",
   "taiwan": [
     {
       "rank": 1,
@@ -195,27 +195,6 @@
     },
     {
       "rank": 9,
-      "title": "聯合國新任秘書長難產　可能推出看守人選",
-      "summary": [
-        "經濟日報：聯合國新任秘書長難產　可能推出看守人選",
-        "自由時報：新任UN秘書長難產 安理會將任命副秘書長代班2個月臨時秘書長"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "聯合國新任秘書長難產　可能推出看守人選",
-          "url": "https://money.udn.com/money/story/5599/9950582"
-        },
-        {
-          "source": "自由時報",
-          "title": "新任UN秘書長難產 安理會將任命副秘書長代班2個月臨時秘書長",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678101"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "臺中男車內講電話突斷訊！家人急尋驚見已昏迷 送醫搶救仍不治",
       "summary": [
         "自由時報：臺中男車內講電話突斷訊！家人急尋驚見已昏迷 送醫搶救仍不治",
@@ -234,32 +213,80 @@
           "url": "https://www.ettoday.net/news/20261219/3291661.htm"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "阿塱壹古道女遊客摔斷手 海巡、消防合力救援",
+      "summary": [
+        "自由時報：阿塱壹古道女遊客摔斷手 海巡、消防合力救援",
+        "ETtoday：阿塱壹古道雨天意外！女遊客摔斷右臂　海巡出動沙灘車救人"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "阿塱壹古道女遊客摔斷手 海巡、消防合力救援",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5678054"
+        },
+        {
+          "source": "ETtoday",
+          "title": "阿塱壹古道雨天意外！女遊客摔斷右臂　海巡出動沙灘車救人",
+          "url": "https://www.ettoday.net/news/20261219/3291681.htm"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "特朗普稱臺灣晶片“中國製造” 臺灣外交部：錯誤論述",
+      "title": "羅馬尼亞指控俄羅斯在北約國家水域襲擊三艘貨船",
       "summary": [
-        "德國之聲：特朗普稱臺灣晶片“中國製造” 臺灣外交部：錯誤論述",
-        "法廣RFI：臺灣學者侍建宇看特朗普臺灣晶片產地說背後的“戰略退卻”"
+        "BBC World：羅馬尼亞指控俄羅斯在北約國家水域襲擊三艘貨船",
+        "NHK新聞：羅馬尼亞總統在無人機襲擊黑海三艘商船後指控俄羅斯",
+        "法廣RFI：三艘商船黑海遇襲 羅馬尼亞譴責俄羅斯"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "德國之聲",
-          "title": "特朗普稱臺灣晶片“中國製造” 臺灣外交部：錯誤論述",
-          "url": "https://www.dw.com/zh/特朗普称台湾芯片-中国制造-台湾外交部：错误论述/a-80265754?maca=chi-rss-chi-all-1127-rdf"
+          "source": "BBC World",
+          "title": "羅馬尼亞指控俄羅斯在北約國家水域襲擊三艘貨船",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "羅馬尼亞總統在無人機襲擊黑海三艘商船後指控俄羅斯",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94441"
         },
         {
           "source": "法廣RFI",
-          "title": "臺灣學者侍建宇看特朗普臺灣晶片產地說背後的“戰略退卻”",
-          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E8%A6%81%E8%81%9E%E8%A7%A3%E8%AA%AA/20261219-%E5%8F%B0%E7%81%A3%E5%AD%B8%E8%80%85%E4%BE%8D%E5%BB%BA%E5%AE%87%E7%9C%8B%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%B0%E7%81%A3%E8%8A%AF%E7%89%87%E7%94%A2%E5%9C%B0%E8%AA%AA%E8%83%8C%E5%BE%8C%E7%9A%84-%E6%88%B0%E7%95%A5%E9%80%80%E5%8D%BB"
+          "title": "三艘商船黑海遇襲 羅馬尼亞譴責俄羅斯",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261219-%E4%B8%89%E8%89%98%E5%95%86%E8%88%B9%E9%BB%91%E6%B5%B7%E9%81%87%E8%A5%B2-%E7%BE%85%E9%A6%AC%E5%B0%BC%E4%BA%9E%E8%AD%B4%E8%B2%AC%E4%BF%84%E7%BE%85%E6%96%AF"
         }
       ]
     },
     {
       "rank": 2,
+      "title": "涉達賴喇嘛戲服爭議　《沙丘3》中國首映取消",
+      "summary": [
+        "德國之聲：涉達賴喇嘛戲服爭議　《沙丘3》中國首映取消",
+        "法廣RFI：一件長袍能氣死中國？——『沙丘3』首映被取消引爆熱議"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "德國之聲",
+          "title": "涉達賴喇嘛戲服爭議　《沙丘3》中國首映取消",
+          "url": "https://www.dw.com/zh/涉达赖喇嘛戏服争议　《沙丘3》中国首映取消/a-80266270?maca=chi-rss-chi-all-1127-rdf"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "一件長袍能氣死中國？——『沙丘3』首映被取消引爆熱議",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261219-%E4%B8%80%E4%BB%B6%E9%95%B7%E8%A2%8D%E8%83%BD%E6%B0%A3%E6%AD%BB%E4%B8%AD%E5%9C%8B-%E6%B2%99%E4%B8%983%E9%A6%96%E6%98%A0%E8%A2%AB%E5%8F%96%E6%B6%88%E5%BC%95%E7%88%86%E7%86%B1%E8%AD%B0"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "AI 喘息還是破產？一場價值 4.5 兆美元的爭論籠罩著市場",
       "summary": [
         "Bloomberg Markets：AI 喘息還是破產？一場價值 4.5 兆美元的爭論籠罩著市場",
@@ -280,27 +307,6 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "羅馬尼亞指控俄羅斯在北約國家水域襲擊三艘貨船",
-      "summary": [
-        "BBC World：羅馬尼亞指控俄羅斯在北約國家水域襲擊三艘貨船",
-        "NHK新聞：羅馬尼亞總統在無人機襲擊黑海三艘商船後指控俄羅斯"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "羅馬尼亞指控俄羅斯在北約國家水域襲擊三艘貨船",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "羅馬尼亞總統在無人機襲擊黑海三艘商船後指控俄羅斯",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94441"
-        }
-      ]
-    },
-    {
       "rank": 4,
       "title": "儘管每日上漲，但與競爭對手相比，康菲石油公司的股票週五表現不佳",
       "summary": [
@@ -317,66 +323,6 @@
     },
     {
       "rank": 5,
-      "title": "特朗普稱2027將與金正恩會晤 警告削減駐韓美軍",
-      "summary": [
-        "德國之聲：特朗普稱2027將與金正恩會晤 警告削減駐韓美軍"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "德國之聲",
-          "title": "特朗普稱2027將與金正恩會晤 警告削減駐韓美軍",
-          "url": "https://www.dw.com/zh/特朗普称2027将与金正恩会晤-警告削减驻韩美军/a-80265834?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "在檢察官辦公室調查的逃稅案件中，嫌疑人使用產生的人工智慧提交了偽造的證據",
-      "summary": [
-        "NHK新聞：在檢察官辦公室調查的逃稅案件中，嫌疑人使用產生的人工智慧提交了偽造的證據"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "在檢察官辦公室調查的逃稅案件中，嫌疑人使用產生的人工智慧提交了偽造的證據",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261219de94303"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "隨著富國銀行提高目標，Palo Alto Networks 股價上漲7.41%，創歷史新高",
-      "summary": [
-        "Yahoo Finance：隨著富國銀行提高目標，Palo Alto Networks 股價上漲7.41%，創歷史新高"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "隨著富國銀行提高目標，Palo Alto Networks 股價上漲7.41%，創歷史新高",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGxVc2p4c1daSGxOdHJOaXREZW5pNGJuVm9EQmVfQVA5SnFfSHIyXzNPd3NnaDN0R3NSWVE1dGs2NTlpcUZvQ1pRSkRCUjU2Rmk0MDVURkkyVV9Xdl9wOURLR2R4amtrYzdJT0k5TDFnY0NHajhhdDdrUDY0dDloZUVQTTBERlZ2ZlFxVDRoT1VodjJreDRVem5pQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "嘉年華公司第四季獲利低於預期，但股價盤前上漲",
-      "summary": [
-        "Yahoo Finance：嘉年華公司第四季獲利低於預期，但股價盤前上漲"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "嘉年華公司第四季獲利低於預期，但股價盤前上漲",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVFsM3ZjTzRyU0NMSFJwcnJ0ekY5UkQ2YzhMeVN0ZktZTHo5WlVHUjVYUVR3Z3VaeDV1MVcwZFdBUkFIVGVZM2tOSDdOSXZfZUlJMHpQVGZiSkRaYXlESFZEcTNnem4tbzZXTWVNcERGb3V4aTAzSU1iUzY0b0V2OUN2S09nM2ZhNTVRTmZsUlBnUXZ1X3lvOVRTZjhHeTM5alNaRA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "世界報：《沙丘3》主角服裝觸及達賴喇嘛“紅線”？能否如期在中國上映難測",
       "summary": [
         "法廣RFI：世界報：《沙丘3》主角服裝觸及達賴喇嘛“紅線”？能否如期在中國上映難測"
@@ -391,7 +337,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 6,
       "title": "中國2026年應屆畢業生創新高1,270萬人 高等教育不再保證美好未來",
       "summary": [
         "法廣RFI：中國2026年應屆畢業生創新高1,270萬人 高等教育不再保證美好未來"
@@ -402,6 +348,66 @@
           "source": "法廣RFI",
           "title": "中國2026年應屆畢業生創新高1,270萬人 高等教育不再保證美好未來",
           "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AA%9E/20261219-%E4%B8%AD%E5%9C%8B2026%E5%B9%B4%E6%87%89%E5%B1%86%E7%95%A2%E6%A5%AD%E7%94%9F%E5%89%B5%E6%96%B0%E9%AB%981-270%E8%90%AC%E4%BA%BA-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E4%B8%8D%E5%86%8D%E4%BF%9D%E8%AD%89%E7%BE%8E%E5%A5%BD%E6%9C%AA%E4%BE%86"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "隨著未來的布魯姆斯和短期主義削弱老公司，紅心隊在伊布羅克斯隊獲得了免費打擊",
+      "summary": [
+        "The Guardian：隨著未來的布魯姆斯和短期主義削弱老公司，紅心隊在伊布羅克斯隊獲得了免費打擊"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "隨著未來的布魯姆斯和短期主義削弱老公司，紅心隊在伊布羅克斯隊獲得了免費打擊",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMFJTU2dZRWZnaDFjd25VSUl6bmk5eExIVEJXVEJfdTdyYXJlZVQ3aFFhSm55b1JiQVlwRnk3cDhhZXhYelAwclVCczVic1NseWRXWEVnd0VjM0FHeWZWaVUwOGNDblJBYk5XNERYNUVnVkdXd0gxdTZSeEVsTkFiei1JNG5uU1pvaUlF?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "伊朗對峙65年來首次威脅美國國防法案",
+      "summary": [
+        "Financial Times：伊朗對峙65年來首次威脅美國國防法案"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "伊朗對峙65年來首次威脅美國國防法案",
+          "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "中國王毅警告人工智慧發展和競爭不受控制",
+      "summary": [
+        "Bloomberg Tech：中國王毅警告人工智慧發展和競爭不受控制"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "中國王毅警告人工智慧發展和競爭不受控制",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "對於那些認為聯準會將在通膨問題上失敗的人來說，這是一項投資",
+      "summary": [
+        "WSJ Markets：對於那些認為聯準會將在通膨問題上失敗的人來說，這是一項投資"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "對於那些認為聯準會將在通膨問題上失敗的人來說，這是一項投資",
+          "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main"
         }
       ]
     }
