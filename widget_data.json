@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 14:56",
+  "updated_at": "2026-12-19 15:25",
   "taiwan": [
     {
       "rank": 1,
@@ -248,27 +248,6 @@
     },
     {
       "rank": 2,
-      "title": "亞馬遜從 2027 年開始利用競爭對手 Zipline 進行無人機送貨",
-      "summary": [
-        "Bloomberg Tech：亞馬遜從 2027 年開始利用競爭對手 Zipline 進行無人機送貨",
-        "CNBC：亞馬遜與競爭對手 Zipline 簽署協議以提高無人機送貨量"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "亞馬遜從 2027 年開始利用競爭對手 Zipline 進行無人機送貨",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-taps-rival-zipline-for-drone-deliveries-starting-in-2027"
-        },
-        {
-          "source": "CNBC",
-          "title": "亞馬遜與競爭對手 Zipline 簽署協議以提高無人機送貨量",
-          "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "股市普遍上漲，但美光警告令準決賽承壓",
       "summary": [
         "Investing.com：股市普遍上漲，但美光警告令準決賽承壓",
@@ -289,7 +268,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "英偉達晶片轉運風波：美國將Megaspeed印尼子公司列入黑名單",
       "summary": [
         "法廣RFI：英偉達晶片轉運風波：美國將Megaspeed印尼子公司列入黑名單",
@@ -310,7 +289,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "士兵在馬杜羅投注案中被判犯有電匯詐欺罪",
       "summary": [
         "Bloomberg Markets：士兵在馬杜羅投注案中被判犯有電匯詐欺罪",
@@ -331,7 +310,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "隨著股票飆升至歷史新高，人為市值突破 2 兆美元",
       "summary": [
         "Yahoo Finance：隨著股票飆升至歷史新高，人為市值突破 2 兆美元",
@@ -352,7 +331,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "押注馬杜羅被捕的美國士兵在Polymarket交易案中被判有罪",
       "summary": [
         "Financial Times：押注馬杜羅被捕的美國士兵在Polymarket交易案中被判有罪",
@@ -373,7 +352,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "華爾街監管機構廢除股票交易規則",
       "summary": [
         "Bloomberg Markets：華爾街監管機構廢除股票交易規則",
@@ -394,7 +373,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "信中提出了有關英偉達董事會何時決定讓黃仁勳重新擔任執行長的問題：報告",
       "summary": [
         "Yahoo Finance：信中提出了有關英偉達董事會何時決定讓黃仁勳重新擔任執行長的問題：報告"
@@ -409,7 +388,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "現場圖集：梁傑財葬禮在紐約舉行- 紐約時報中文網",
       "summary": [
         "紐約時報中文：現場圖集：梁傑財葬禮在紐約舉行- 紐約時報中文網"
@@ -420,6 +399,21 @@
           "source": "紐約時報中文",
           "title": "現場圖集：梁傑財葬禮在紐約舉行- 紐約時報中文網",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvdE1fZzZVUGRfYWhxRktsaVFMX1VQVVYxYkVhb2k0MHk5b256bklfOVYwZlhEaEl3LTUxS0NINm0wTWFOY3hnbjRRUk53Mm9GMVB0enpabWdURWRlX0dic0VSNzd0emhqT01Zc05SUnNSWVF4bkZ4Y3J3?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國人預期壽命突破79歲 創紀錄",
+      "summary": [
+        "Washington Post：美國人預期壽命突破79歲 創紀錄"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "美國人預期壽命突破79歲 創紀錄",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaFh2eUJ5N0ZoNUlMSWExa0tmR3NicGJMMGxvUkdMSUtJRTRVajIzWHY5a3hTWDMwcVQ1WjBZTW5DNmRqYmZEenZuaWhiTTdRZ25BVmluTkNCd3M0OERfdXpvMnhtSEpHcElENGh3Q3Nnd2t3Vm1lQ3ltY3dNX2IxaE5kZ0stUGlDdWxHeE80b0ZMaXUzS1ZsNU1qY1RuaXk1MURCcw?oc=5"
         }
       ]
     }
