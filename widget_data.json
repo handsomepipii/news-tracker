@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 00:26",
+  "updated_at": "2026-12-20 00:56",
   "taiwan": [
     {
       "rank": 1,
@@ -41,7 +41,7 @@
         "自由時報：川普稱臺製晶片是「中國製造」 外交部：錯誤論述",
         "今周刊：影／川普把臺灣製造晶片喊「中國製造」，被記者糾正還繼續講！還原對話過程，美方官員回應了"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "ETtoday",
@@ -57,6 +57,11 @@
           "source": "今周刊",
           "title": "影／川普把臺灣製造晶片喊「中國製造」，被記者糾正還繼續講！還原對話過程，美方官員回應了",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaWdCZmpuTHdoQWtPVm5CR2R0b3M0TVpiU2NDeTZOX1FXam96N1Z2N3V0RWhtNFM2OTFQTUlUTHQyazUyQ2xPOFZDRDk2aGI1d1BEN2tzRk5aZ2E1ZkVxMmdtTGFjMWp4LW5GbEFPTDNyYl9Sb0VxYXNpckl4VzhCOQ?oc=5"
+        },
+        {
+          "source": "風傳媒",
+          "title": "川普連喊臺灣晶片是「中國製造」！外交部怒駁：美方錯誤論述，臺灣就是臺灣 | 張大任 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83dTMyOUlOZlp4MDczMDhsdHd2a0lfM21CclJCbFIzYkdKTW1QNy05d2U0Smdzb1h4NDM4Y3FHMmN2dHVkeVJNQkVndUlvQQ?oc=5"
         }
       ]
     },
@@ -313,27 +318,6 @@
     },
     {
       "rank": 4,
-      "title": "北海道暴風雨警告 日本東部20日起降雪 東京23區有降雪風險",
-      "summary": [
-        "NHK新聞：北海道暴風雨警告 日本東部20日起降雪 東京23區有降雪風險",
-        "Nikkei Asia：日本氣象廳警告東京地區降雪將造成乾擾"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "北海道暴風雨警告 日本東部20日起降雪 東京23區有降雪風險",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261219de94369"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "日本氣象廳警告東京地區降雪將造成乾擾",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHUybHBBQ2N6d0I2c21CVW1LS19PZTJFS1pURnliUDRoODJyRERGS3gwYUVRN0RmVVZGR1F6amR2dnNpbERsWDVqbWVPbjh2YU04WkoxR21aMW5OOGIwMzZydDcwNS1vTVVUNlplRGQxZ3JmRU16SmRnUjR4SG9Wb0U2eUQ5VjZKOVVwYUYzVm9YN2pnQ0lWcER1MElPaW5sVDZGcE9QUEhhZ2J4N1ZYTmhDNW02UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "五角大廈官員：日本防衛戰略改革“朝著正確方向邁出了一步”",
       "summary": [
         "Nikkei Asia：五角大廈官員：日本防衛戰略改革“朝著正確方向邁出了一步”"
@@ -348,77 +332,92 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "厄爾尼諾現象加劇斐濟嚴重乾旱，災難狀態進一步擴大",
+      "rank": 5,
+      "title": "現場圖集：梁傑財葬禮在紐約舉行- 紐約時報中文網",
       "summary": [
-        "BBC World：厄爾尼諾現象加劇斐濟嚴重乾旱，災難狀態進一步擴大"
+        "紐約時報中文：現場圖集：梁傑財葬禮在紐約舉行- 紐約時報中文網"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC World",
-          "title": "厄爾尼諾現象加劇斐濟嚴重乾旱，災難狀態進一步擴大",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+          "source": "紐約時報中文",
+          "title": "現場圖集：梁傑財葬禮在紐約舉行- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yR1Y0dGh6QmlGX0MxQUg4VzFKdXBLMFV2MnAxd2hqUmx1U3o3M2ptNzlyaE9SRkhBbU1hOTA1d0FHdmMycU9LZlJXLW5QN0d2ek9jak1YaU1IQ1hXM0huR3M1bjNKeDRkT2VCVGQxX2VqRzVZWWxlV1lHQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "JR北海道花崎線、醍醐線恢復運營",
+      "summary": [
+        "NHK新聞：JR北海道花崎線、醍醐線恢復運營"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "JR北海道花崎線、醍醐線恢復運營",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261219de94259"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "善用互聯互通機制和離岸市場穩慎推進資本專案開放",
+      "title": "日本將透過財政支援發展離岸風電",
       "summary": [
-        "FT中文網：善用互聯互通機制和離岸市場穩慎推進資本專案開放"
+        "Nikkei Asia：日本將透過財政支援發展離岸風電"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "FT中文網",
-          "title": "善用互聯互通機制和離岸市場穩慎推進資本專案開放",
-          "url": "https://www.ftchinese.com/story/66dc287b-0f16-4039-99e4-56a7ff666888"
+          "source": "Nikkei Asia",
+          "title": "日本將透過財政支援發展離岸風電",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX25XOWJnajR6bUhZdG5LcWJlaXg0dWxBUUFkTThzUU80OEZRZEQyYWJmRE9qWWhTV2hrTkxKT2NlRlJqeThwS1NmcUpxdVpsRWs3QWxidFFEcEhXOHZXSU1mWEhQcHFsbE9JY1FRakZSYTFHX3dQX1Y1UXdTdWtUaHpEdElZeDRlSUdkZ2cydXpES1VFVkpuSkdzZFZiUQ?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "紐約地鐵命案會怎樣影響美國留學？",
+      "title": "大阪岸和田公園發生車禍；孩子掉進洞一樣的洞裡",
       "summary": [
-        "FT中文網：紐約地鐵命案會怎樣影響美國留學？"
+        "NHK新聞：大阪岸和田公園發生車禍；孩子掉進洞一樣的洞裡"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "FT中文網",
-          "title": "紐約地鐵命案會怎樣影響美國留學？",
-          "url": "https://www.ftchinese.com/story/27cdc818-1bd2-41fe-915e-797bf1700bad"
+          "source": "NHK新聞",
+          "title": "大阪岸和田公園發生車禍；孩子掉進洞一樣的洞裡",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261219de94268"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "本週股市的大幅上漲如期而至。這些策略師認為，這就是為什麼這種情況可能不會持續下去。",
+      "title": "麥格理在減記 5 億英鎊後將 KCom 交給貸方",
       "summary": [
-        "MarketWatch：本週股市的大幅上漲如期而至。這些策略師認為，這就是為什麼這種情況可能不會持續下去。"
+        "Financial Times：麥格理在減記 5 億英鎊後將 KCom 交給貸方"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "本週股市的大幅上漲如期而至。這些策略師認為，這就是為什麼這種情況可能不會持續下去。",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOekwxQzFPSmJoc01mLTRoR1lEd2hrMTJCUnhMaU9YdnZjMGhBM2VzeTB3VDhJVXlsTk90NUh1N0t2dEFYOUNVZkxZLUJmMUxlOW5UblROdWVfMmJmV2F1U1ZmU0FnX0lDVWxjRGRRRWVMVWpzUGg5bG11SkFqeVZKZWxtVkRDN2RLcXpHVFdkbUhCS1R3c0l1Q3VWS09jcHlJRkFqTFRGdVRGMHlXZS02LWVpZ3UyNnVrU2QwQWx3Q0lDRE5RUnJyT1g2ekdpODBrR3RNY3dmX2UxZFRMQWlGQXVBSXBpLU1fd2ozX1EyN1Q?oc=5"
+          "source": "Financial Times",
+          "title": "麥格理在減記 5 億英鎊後將 KCom 交給貸方",
+          "url": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Nike 目標是銷售額成長 50 億美元，但轉虧為盈",
+      "title": "經濟學家警告稱，對英國進一步加稅的猜測可能會阻礙投資",
       "summary": [
-        "Yahoo Finance：Nike 目標是銷售額成長 50 億美元，但轉虧為盈"
+        "Financial Times：經濟學家警告稱，對英國進一步加稅的猜測可能會阻礙投資"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "Nike 目標是銷售額成長 50 億美元，但轉虧為盈",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdGVpa3dGb2c5ZjJTNlE1dHRlUklYZk9XNGI2cGlwRmhGekdaVllaeUhpR2ZkV1VVWC1qa24tZnJ1bjJOazF2akpBcVRVb0VxYlVQQTlGaktWZGVjUlE0bzBjbnAxTGRvWkZ3eXE5NmptdXRLem8yQlJTa0NDRHVtNDlMNjdndzFpdlg2cHNEQmhPQ25ncm9Tcw?oc=5"
+          "source": "Financial Times",
+          "title": "經濟學家警告稱，對英國進一步加稅的猜測可能會阻礙投資",
+          "url": "https://www.ft.com/content/1dc590be-95dc-4ac1-979b-d53c77606879?syn-25a6b1a6=1"
         }
       ]
     }
