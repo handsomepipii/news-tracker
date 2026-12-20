@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 18:26",
+  "updated_at": "2026-12-20 18:56",
   "taiwan": [
     {
       "rank": 1,
@@ -57,27 +57,6 @@
     },
     {
       "rank": 3,
-      "title": "臺北馬拉松清晨起跑！市區多處道路管制 注意改道",
-      "summary": [
-        "自由時報：臺北馬拉松清晨起跑！市區多處道路管制 注意改道",
-        "ETtoday：臺北馬拉松今晨起跑　道路管制一次看"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "臺北馬拉松清晨起跑！市區多處道路管制 注意改道",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5678204"
-        },
-        {
-          "source": "ETtoday",
-          "title": "臺北馬拉松今晨起跑　道路管制一次看",
-          "url": "https://www.ettoday.net/news/20261220/3291739.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "川普混稱臺灣晶片「中國製造」　外媒示警影響",
       "summary": [
         "ETtoday：川普混稱臺灣晶片「中國製造」　外媒示警影響",
@@ -98,7 +77,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "《好聲音》女歌手癌逝享年40歲！抗癌6年…妹淚曝臨終仍在哼歌",
       "summary": [
         "ETtoday：《好聲音》女歌手癌逝享年40歲！抗癌6年…妹淚曝臨終仍在哼歌",
@@ -119,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "日本透過新版安保3文書　美國務院：推進共同安全強化同盟",
       "summary": [
         "經濟日報：日本透過新版安保3文書　美國務院：推進共同安全強化同盟",
@@ -140,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "塞國炸藥廠驚爆16死1700傷 《紐時》：美情報顯示俄應負責",
       "summary": [
         "自由時報：塞國炸藥廠驚爆16死1700傷 《紐時》：美情報顯示俄應負責",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "梅洛尼明年初訪中？義媒指羅馬盛傳李強將先訪義",
       "summary": [
         "經濟日報：梅洛尼明年初訪中？義媒指羅馬盛傳李強將先訪義",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "北韓官媒：金正恩發表重要談話　聚焦2027施政方向",
       "summary": [
         "經濟日報：北韓官媒：金正恩發表重要談話　聚焦2027施政方向",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "亞洲第2國！新加坡首架F-35B匿蹤戰機出廠 砸1340億打造新世代空軍",
       "summary": [
         "自由時報：亞洲第2國！新加坡首架F-35B匿蹤戰機出廠 砸1340億打造新世代空軍",
@@ -220,6 +199,27 @@
           "source": "經濟日報",
           "title": "新加坡空軍首架F-35B戰機出廠 2027年啟動飛行訓練",
           "url": "https://money.udn.com/money/story/5599/9951370"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "AI平臺退場恐引發知識資產流失- 商情",
+      "summary": [
+        "工商時報：AI平臺退場恐引發知識資產流失- 商情",
+        "自由時報：臺股破底翻確立短底 AI概念股續扮主流"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "AI平臺退場恐引發知識資產流失- 商情",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aZzdBY0FxTVkzU1U0cWo0VUdrWmNKUVVIaVE2MG1rdGFxclZ1NGpSZFRrVWFWN0hRekoyRUpqdF9QaS1NYVRSdVJrZHl1VTN6V1ZFSU1xYnEyMjZhRDlF?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "臺股破底翻確立短底 AI概念股續扮主流",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5678522"
         }
       ]
     }
@@ -307,16 +307,16 @@
     },
     {
       "rank": 4,
-      "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
+      "title": "香港IPO熱潮失去動力 600宗交易等待",
       "summary": [
-        "Bloomberg Markets：香港 IPO 熱潮失去動力 600 宗交易等待",
+        "Bloomberg Markets：香港IPO熱潮失去動力 600宗交易等待",
         "Investing.com：香港IPO熱潮陷入停滯，逾600家公司等待上市"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
+          "title": "香港IPO熱潮失去動力 600宗交易等待",
           "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting"
         },
         {
@@ -328,36 +328,6 @@
     },
     {
       "rank": 5,
-      "title": "傑弗里斯表示，川普向以色列出售 60 億美元的武器是“不可接受的”",
-      "summary": [
-        "Washington Post：傑弗里斯表示，川普向以色列出售 60 億美元的武器是“不可接受的”"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "傑弗里斯表示，川普向以色列出售 60 億美元的武器是“不可接受的”",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUlkNUZzc3FpWWVkSVJuakx1eXJYaXJ2THdaa0szS1o0TkZQYVVpSF93d2ROVFBsdjI2UEpZbEpMbnhmcXd0a04zZ1hLWVhJaDg2LXB1cTdidDdtd3h6Z3YteXVMR296SGo3cnBVOXR6S1BLeDlpc3EyMk56UUhtYkRTbkJTSjlXM0xIdkF0ek1xZENqYm84MTZYUzNpOXMtUk1XemtuTEpjZl9fLWpMZkJxTzdQUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "MarketWatch 工作人員的最新訊息",
-      "summary": [
-        "MarketWatch：MarketWatch 工作人員的最新訊息"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "MarketWatch 工作人員的最新訊息",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FZmhVVVd1YU1haHRHbWI4ZTBZemdyRUlKT1V4VUczZDJtbGxHSzFyUDBDNk5TNlZEMy10SEdjYXctYU5nYWVJZjR3SHU1R0o1dmNiYkNHaG5keG5ib0hwcXhjcUthRUMzYzJmVg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "[影片]關東甲信地區有大雪預報。東京23區下雪了？天氣預報員解說",
       "summary": [
         "NHK新聞：[影片]關東甲信地區有大雪預報。東京23區下雪了？天氣預報員解說"
@@ -372,7 +342,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "孟加拉國安全部隊與哈西娜支持者衝突 5人死亡",
       "summary": [
         "Nikkei Asia：孟加拉國安全部隊與哈西娜支持者衝突 5人死亡"
@@ -387,7 +357,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "SIL80 | Global X 白銀礦工 ETF TDR 進階圖表",
       "summary": [
         "MarketWatch：SIL80 | Global X 白銀礦工 ETF TDR 進階圖表"
@@ -402,17 +372,47 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "一件長袍能氣死中國？——『沙丘3』首映被取消引爆熱議",
+      "rank": 8,
+      "title": "三份新安全檔案：美國國務院宣佈“積極一步”",
       "summary": [
-        "法廣RFI：一件長袍能氣死中國？——『沙丘3』首映被取消引爆熱議"
+        "NHK新聞：三份新安全檔案：美國國務院宣佈“積極一步”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "一件長袍能氣死中國？——『沙丘3』首映被取消引爆熱議",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261219-%E4%B8%80%E4%BB%B6%E9%95%B7%E8%A2%8D%E8%83%BD%E6%B0%A3%E6%AD%BB%E4%B8%AD%E5%9C%8B-%E6%B2%99%E4%B8%983%E9%A6%96%E6%98%A0%E8%A2%AB%E5%8F%96%E6%B6%88%E5%BC%95%E7%88%86%E7%86%B1%E8%AD%B0"
+          "source": "NHK新聞",
+          "title": "三份新安全檔案：美國國務院宣佈“積極一步”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94455"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "川普官員不顧民主黨的反對，批准向以色列出售價值 60 億美元的武器",
+      "summary": [
+        "Washington Post：川普官員不顧民主黨的反對，批准向以色列出售價值 60 億美元的武器"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "川普官員不顧民主黨的反對，批准向以色列出售價值 60 億美元的武器",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1ZHaTM2M0NEbnE4WVFRY1dHSDdyZjgwaVQ2UHljRWNlOS1EUjVkU3JCSmZXT3NlRXg0NzRmYTZpRkk0Z1k5NkxrX3hNdVZIQ1BnYUFGbGFIeWJnRFNZYmNFZ2tJcEpoRHdUZTctektMV3gybG85al9tWWI0eHhNejdvUXJoeHlYZUltRkpXNkhDYTh5VFNrem9SbGpjNDVuemNJQ1Y0M0c4ZnpaR2xWMjUxZlJWM05DNHpiZ0o0VQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "萬斯挑釁，質問者試圖超越轉捩點演講",
+      "summary": [
+        "Washington Post：萬斯挑釁，質問者試圖超越轉捩點演講"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "萬斯挑釁，質問者試圖超越轉捩點演講",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWjlpcmctT3hOTlloU0xqcnAxTXFVSXZxNmZuYWdSY0JmNncyX3l6YTdLdVZHN0VmeVVSemI2UnpZN0dfM0tELXgtUDRrN2pseERkREY5dTNZX0xEYUF6SFBBU3QtV01oRE84YWprU2hzQkVnQVlZdlNrMlV1ejRuMVVsbnBaa2lJWEFBTElod0l3U3JLckVhNzNhVEl4MTI3MlJKZmI2N3dOWlE1?oc=5"
         }
       ]
     }
