@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 17:26",
+  "updated_at": "2026-12-20 17:57",
   "taiwan": [
     {
       "rank": 1,
@@ -259,6 +259,33 @@
     },
     {
       "rank": 2,
+      "title": "以色列反政府抗議活動演變成暴力事件，警察受傷",
+      "summary": [
+        "BBC World：以色列反政府抗議活動演變成暴力事件，警察受傷",
+        "BBC中文：以色列反政府示威演變成暴力衝突  數十人受傷",
+        "Financial Times：以色列反政府抗議活動演變成暴力活動，造成數十人受傷"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "以色列反政府抗議活動演變成暴力事件，警察受傷",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC中文",
+          "title": "以色列反政府示威演變成暴力衝突  數十人受傷",
+          "url": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Financial Times",
+          "title": "以色列反政府抗議活動演變成暴力活動，造成數十人受傷",
+          "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "科技的完美風暴尚未結束：為什麼約克維爾仍然押注人工智慧",
       "summary": [
         "Investing.com：科技的完美風暴尚未結束：為什麼約克維爾仍然押注人工智慧",
@@ -279,7 +306,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
       "summary": [
         "Bloomberg Markets：香港 IPO 熱潮失去動力 600 宗交易等待",
@@ -296,27 +323,6 @@
           "source": "Investing.com",
           "title": "香港IPO熱潮陷入停滯，逾600家公司等待上市",
           "url": "https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "以色列反政府抗議活動演變成暴力事件，警察受傷",
-      "summary": [
-        "BBC World：以色列反政府抗議活動演變成暴力事件，警察受傷",
-        "BBC中文：以色列反政府示威演變成暴力衝突  數十人受傷"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "以色列反政府抗議活動演變成暴力事件，警察受傷",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC中文",
-          "title": "以色列反政府示威演變成暴力衝突  數十人受傷",
-          "url": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
