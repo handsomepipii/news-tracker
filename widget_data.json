@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 10:28",
+  "updated_at": "2026-12-20 10:56",
   "taiwan": [
     {
       "rank": 1,
@@ -164,27 +164,6 @@
     },
     {
       "rank": 7,
-      "title": "川普威脅撤走駐韓美軍！要求南韓增加軍費、消除900億美元貿易逆差",
-      "summary": [
-        "鉅亨網：川普威脅撤走駐韓美軍！要求南韓增加軍費、消除900億美元貿易逆差",
-        "自由時報：防衛有價 川普提撤軍施壓南韓"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "鉅亨網",
-          "title": "川普威脅撤走駐韓美軍！要求南韓增加軍費、消除900億美元貿易逆差",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2dUlCMjlGM0ZyZ0xVRjJSUHAyYm9JVmJsYWdtUFdGekFqN01WRFBUbXY3ZC1GLUdOOTJLYVVRQXVXSlAyenQtVHlmNmJZOXc?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "防衛有價 川普提撤軍施壓南韓",
-          "url": "https://news.ltn.com.tw/news/world/paper/1782935"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "遭美BIS黑名單波及 智邦澄清與華運無股權關係 即刻暫停所有業務往來",
       "summary": [
         "公開資訊觀測站重訊：遭美BIS黑名單波及 智邦澄清與華運無股權關係 即刻暫停所有業務往來",
@@ -205,7 +184,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "川普親口談川習4會：我們幾乎沒談臺灣　希望兩岸和平",
       "summary": [
         "ETtoday：川普親口談川習4會：我們幾乎沒談臺灣　希望兩岸和平",
@@ -226,7 +205,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "嘉義市湖子內路深夜住宅火警 火勢猛烈",
       "summary": [
         "自由時報：嘉義市湖子內路深夜住宅火警 火勢猛烈",
@@ -243,6 +222,27 @@
           "source": "ETtoday",
           "title": "嘉義深夜大批消防車呼嘯而過！住宅竄烈焰　居民驚：還燒了3棟",
           "url": "https://www.ettoday.net/news/20261220/3291717.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱",
+      "summary": [
+        "自由時報：黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱",
+        "經濟日報：黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678192"
+        },
+        {
+          "source": "經濟日報",
+          "title": "黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱",
+          "url": "https://money.udn.com/money/story/5599/9950935"
         }
       ]
     }
@@ -277,21 +277,78 @@
     },
     {
       "rank": 2,
-      "title": "MarketWatch：股市新聞",
+      "title": "澳洲內政部在不間斷的攻擊浪潮中遭到駭客攻擊",
       "summary": [
-        "MarketWatch：MarketWatch：股市新聞"
+        "Bloomberg Tech：澳洲內政部在不間斷的攻擊浪潮中遭到駭客攻擊",
+        "Nikkei Asia：澳洲內政部遭受網路攻擊"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "MarketWatch：股市新聞",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5"
+          "source": "Bloomberg Tech",
+          "title": "澳洲內政部在不間斷的攻擊浪潮中遭到駭客攻擊",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "澳洲內政部遭受網路攻擊",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5"
         }
       ]
     },
     {
       "rank": 3,
+      "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
+      "summary": [
+        "Bloomberg Markets：香港 IPO 熱潮失去動力 600 宗交易等待",
+        "Investing.com：香港IPO熱潮陷入停滯，逾600家公司等待上市"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting"
+        },
+        {
+          "source": "Investing.com",
+          "title": "香港IPO熱潮陷入停滯，逾600家公司等待上市",
+          "url": "https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "儘管每日上漲，但與競爭對手相比，康菲石油公司的股票週五表現不佳",
+      "summary": [
+        "MarketWatch：儘管每日上漲，但與競爭對手相比，康菲石油公司的股票週五表現不佳"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "MarketWatch",
+          "title": "儘管每日上漲，但與競爭對手相比，康菲石油公司的股票週五表現不佳",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYkEyOVk2WjRucjJxdmt2MTM4UksxZWtDeF8wOGZValVYUnhiMHp0TGxhMFI4dTE4aG9vd1J0UjV4TXlHOXUwS0tlZnVXWklScklaNHFDQXVmWkI4QUpuWkZNZG1vbzFWNGZJaWVZcDB5VFZLcWtlU2VLazBPdHRXWDI4N09KTW9KVloxV0tkeXlyLVBWaktyaFFZSUpNSjVFWFEyYkk0MEdvN29BZmhTVG12QWNOUE5VUDg3SEtYb05jTjJxZ3YzSlBUQV96a0tvMnc4VlFKb0ktZG5XYlB1VVlXZGE?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "日本東部地區出現大雪。包括東京 23 個區在內的關東南部地區也可能下雪。注意交通影響",
+      "summary": [
+        "NHK新聞：日本東部地區出現大雪。包括東京 23 個區在內的關東南部地區也可能下雪。注意交通影響"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "日本東部地區出現大雪。包括東京 23 個區在內的關東南部地區也可能下雪。注意交通影響",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261219de94382"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "傑弗里斯表示，川普向以色列出售 60 億美元的武器是“不可接受的”",
       "summary": [
         "Washington Post：傑弗里斯表示，川普向以色列出售 60 億美元的武器是“不可接受的”"
@@ -306,107 +363,62 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "德語媒體：中美博弈正是歐洲的機會",
-      "summary": [
-        "德國之聲：德語媒體：中美博弈正是歐洲的機會"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "德國之聲",
-          "title": "德語媒體：中美博弈正是歐洲的機會",
-          "url": "https://www.dw.com/zh/德语媒体：中美博弈正是欧洲的机会/a-80255031?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "模特兒經紀公司敦促時尚品牌披露人工智慧生成模特兒的使用情況",
-      "summary": [
-        "The Guardian：模特兒經紀公司敦促時尚品牌披露人工智慧生成模特兒的使用情況"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "模特兒經紀公司敦促時尚品牌披露人工智慧生成模特兒的使用情況",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "智利新發生外洩事故後，英美資源集團面臨銅礦關閉",
-      "summary": [
-        "Bloomberg Markets：智利新發生外洩事故後，英美資源集團面臨銅礦關閉"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "智利新發生外洩事故後，英美資源集團面臨銅礦關閉",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile"
-        }
-      ]
-    },
-    {
       "rank": 7,
-      "title": "國會可以透過「安全 3.0」再次嘗試改善美國退休儲蓄體系。以下是可能擺在桌面上的內容",
+      "title": "MarketWatch 工作人員的最新訊息",
       "summary": [
-        "CNBC：國會可以透過「安全 3.0」再次嘗試改善美國退休儲蓄體系。以下是可能擺在桌面上的內容"
+        "MarketWatch：MarketWatch 工作人員的最新訊息"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNBC",
-          "title": "國會可以透過「安全 3.0」再次嘗試改善美國退休儲蓄體系。以下是可能擺在桌面上的內容",
-          "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
+          "source": "MarketWatch",
+          "title": "MarketWatch 工作人員的最新訊息",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FZmhVVVd1YU1haHRHbWI4ZTBZemdyRUlKT1V4VUczZDJtbGxHSzFyUDBDNk5TNlZEMy10SEdjYXctYU5nYWVJZjR3SHU1R0o1dmNiYkNHaG5keG5ib0hwcXhjcUthRUMzYzJmVg?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "智利監管機構尋求英美資源集團銅礦停產 30 天",
+      "title": "各國如何為公共廣播服務籌措經費？",
       "summary": [
-        "Investing.com：智利監管機構尋求英美資源集團銅礦停產 30 天"
+        "BBC中文：各國如何為公共廣播服務籌措經費？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "智利監管機構尋求英美資源集團銅礦停產 30 天",
-          "url": "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508"
+          "source": "BBC中文",
+          "title": "各國如何為公共廣播服務籌措經費？",
+          "url": "https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "裝在室外空調裝置內的遊戲 PC 在 RTX 3080 GPU 上執行 30 攝氏度的冷卻器",
+      "title": "中美貿易依然緊繃 亞洲鄰國憂心忡忡",
       "summary": [
-        "Tom's Hardware：裝在室外空調裝置內的遊戲 PC 在 RTX 3080 GPU 上執行 30 攝氏度的冷卻器"
+        "德國之聲：中美貿易依然緊繃 亞洲鄰國憂心忡忡"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Tom's Hardware",
-          "title": "裝在室外空調裝置內的遊戲 PC 在 RTX 3080 GPU 上執行 30 攝氏度的冷卻器",
-          "url": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c"
+          "source": "德國之聲",
+          "title": "中美貿易依然緊繃 亞洲鄰國憂心忡忡",
+          "url": "https://www.dw.com/zh/中美贸易依然紧绷-亚洲邻国忧心忡忡/a-80266531?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "NZXT 保固更換讓客戶使用 RAM 和 SSD 代替了他價值 3,000 美元的工作站",
+      "title": "馬克龍第二個總統任期內收入近97.5萬歐元",
       "summary": [
-        "Tom's Hardware：NZXT 保固更換讓客戶使用 RAM 和 SSD 代替了他價值 3,000 美元的工作站"
+        "法廣RFI：馬克龍第二個總統任期內收入近97.5萬歐元"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Tom's Hardware",
-          "title": "NZXT 保固更換讓客戶使用 RAM 和 SSD 代替了他價值 3,000 美元的工作站",
-          "url": "https://www.tomshardware.com/desktops/gaming-pcs/nzxt-warranty-swap-sent-a-customer-used-ram-and-ssds-in-place-of-his-usd3-000-workstation-emails-show-the-rma-process-that-took-months"
+          "source": "法廣RFI",
+          "title": "馬克龍第二個總統任期內收入近97.5萬歐元",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261219-%E9%A6%AC%E5%85%8B%E9%BE%8D%E7%AC%AC%E4%BA%8C%E5%80%8B%E7%B8%BD%E7%B5%B1%E4%BB%BB%E6%9C%9F%E5%85%A7%E6%94%B6%E5%85%A5%E8%BF%9197-5%E8%90%AC%E6%AD%90%E5%85%83"
         }
       ]
     }
