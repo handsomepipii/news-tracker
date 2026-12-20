@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-20 20:26",
+  "updated_at": "2026-12-20 20:57",
   "taiwan": [
     {
       "rank": 1,
+      "title": "輝達傳升高AI晶片出口管控- 日報",
+      "summary": [
+        "工商時報：輝達傳升高AI晶片出口管控- 日報",
+        "ETtoday：快訊／高雄驚傳槍擊命案！知名角頭「細漢達達」傳遭槍殺身亡",
+        "自由時報：楊忠銘「墨境無界」返臺展出 串連臺灣走向世界足跡"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "輝達傳升高AI晶片出口管控- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vaEFSQUJIV1pOdGZQWmUybzJ3VVZka1p1cHp6aEZFcVExWlAzLUxZMndUQWdRVS1wQlJGbE5IQmRNUnppVkhjTXJQTjFLWm1OTk9lai15dnplbFJmTkl3?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／高雄驚傳槍擊命案！知名角頭「細漢達達」傳遭槍殺身亡",
+          "url": "https://www.ettoday.net/news/20261220/3292033.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "楊忠銘「墨境無界」返臺展出 串連臺灣走向世界足跡",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5678738"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "美國會透過NASA授權法案 促擴大美臺太空合作",
       "summary": [
         "自由時報：美國會透過NASA授權法案 促擴大美臺太空合作",
@@ -29,49 +56,7 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "梅洛尼明年初訪中？義媒指羅馬盛傳李強將先訪義",
-      "summary": [
-        "經濟日報：梅洛尼明年初訪中？義媒指羅馬盛傳李強將先訪義",
-        "自由時報：梅洛尼明年初訪中？義媒指羅馬盛傳李強將先訪義"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "梅洛尼明年初訪中？義媒指羅馬盛傳李強將先訪義",
-          "url": "https://money.udn.com/money/story/5599/9951022"
-        },
-        {
-          "source": "自由時報",
-          "title": "梅洛尼明年初訪中？義媒指羅馬盛傳李強將先訪義",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678231"
-        }
-      ]
-    },
-    {
       "rank": 3,
-      "title": "北韓官媒：金正恩發表重要談話　聚焦2027施政方向",
-      "summary": [
-        "經濟日報：北韓官媒：金正恩發表重要談話　聚焦2027施政方向",
-        "自由時報：北韓官媒：金正恩發表重要談話 聚焦2027施政方向"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "北韓官媒：金正恩發表重要談話　聚焦2027施政方向",
-          "url": "https://money.udn.com/money/story/5599/9951020"
-        },
-        {
-          "source": "自由時報",
-          "title": "北韓官媒：金正恩發表重要談話 聚焦2027施政方向",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678228"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "亞洲第2國！新加坡首架F-35B匿蹤戰機出廠 砸1340億打造新世代空軍",
       "summary": [
         "自由時報：亞洲第2國！新加坡首架F-35B匿蹤戰機出廠 砸1340億打造新世代空軍",
@@ -88,6 +73,27 @@
           "source": "經濟日報",
           "title": "新加坡空軍首架F-35B戰機出廠 2027年啟動飛行訓練",
           "url": "https://money.udn.com/money/story/5599/9951370"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "「落山風」強襲東北角？宜蘭頭城工地鷹架2度倒塌 壓毀10多輛車",
+      "summary": [
+        "自由時報：「落山風」強襲東北角？宜蘭頭城工地鷹架2度倒塌 壓毀10多輛車",
+        "公視新聞：宜蘭頭城鷹架遭強風吹倒 壓毀10輛車、縣府裁罰勒令停工"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "「落山風」強襲東北角？宜蘭頭城工地鷹架2度倒塌 壓毀10多輛車",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5678263"
+        },
+        {
+          "source": "公視新聞",
+          "title": "宜蘭頭城鷹架遭強風吹倒 壓毀10輛車、縣府裁罰勒令停工",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80Q2p5ZG9IYnBreDA1UVZET3NnUXRmTUFWTUw3X0xXTll1Vlk5SDZBVGttM2U3NDh0bVJxdUMyUUF1akRYaXMwZF93TnVEbFk?oc=5"
         }
       ]
     },
@@ -114,27 +120,6 @@
     },
     {
       "rank": 6,
-      "title": "輝達傳升高AI晶片出口管控- 日報",
-      "summary": [
-        "工商時報：輝達傳升高AI晶片出口管控- 日報",
-        "ETtoday：快訊／高雄驚傳槍擊命案！知名角頭「細漢達達」傳遭槍殺身亡"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "輝達傳升高AI晶片出口管控- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vaEFSQUJIV1pOdGZQWmUybzJ3VVZka1p1cHp6aEZFcVExWlAzLUxZMndUQWdRVS1wQlJGbE5IQmRNUnppVkhjTXJQTjFLWm1OTk9lai15dnplbFJmTkl3?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／高雄驚傳槍擊命案！知名角頭「細漢達達」傳遭槍殺身亡",
-          "url": "https://www.ettoday.net/news/20261220/3292033.htm"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "澳洲內政部遇網攻　暫關部分線上表單與入口網站",
       "summary": [
         "經濟日報：澳洲內政部遇網攻　暫關部分線上表單與入口網站",
@@ -155,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美副總統範斯出席保守派集會遭嗆　抗議民眾高喊結束戰爭",
       "summary": [
         "經濟日報：美副總統範斯出席保守派集會遭嗆　抗議民眾高喊結束戰爭",
@@ -176,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "遭影射與艾普斯坦案有關　梅蘭妮亞怒斥議員促道歉",
       "summary": [
         "經濟日報：遭影射與艾普斯坦案有關　梅蘭妮亞怒斥議員促道歉",
@@ -197,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "大陸冷氣團「遭疑涉政治」被出征！氣象粉專傻眼解釋 網酸：讀書犯法",
       "summary": [
         "TVBS新聞：大陸冷氣團「遭疑涉政治」被出征！氣象粉專傻眼解釋 網酸：讀書犯法",
@@ -214,6 +199,27 @@
           "source": "中時新聞",
           "title": "「大陸冷氣團」名稱遭疑涉政治慘被出征！氣象粉專傻眼- 生活",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZG04YUpfWHFpZmxvLWkyTGFKSG5KYU90bXlzV2ZNSWN4ZjZrU21TMS1yVE83V0lQUldBa01zWndpZWdta2dKd0llWHZfQmhyYXJ1NnZaSHJuQXExaDViRzN2U2xuRG52TWRLY1pB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國恐逼得黃仁勳投奔中國？彭博示警「70年前慘痛教訓」",
+      "summary": [
+        "經濟日報：美國恐逼得黃仁勳投奔中國？彭博示警「70年前慘痛教訓」",
+        "自由時報：美國恐把黃仁勳逼得投奔中國？外媒示警揭重演「70年前慘案」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美國恐逼得黃仁勳投奔中國？彭博示警「70年前慘痛教訓」",
+          "url": "https://money.udn.com/money/story/5599/9951290"
+        },
+        {
+          "source": "自由時報",
+          "title": "美國恐把黃仁勳逼得投奔中國？外媒示警揭重演「70年前慘案」",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5678707"
         }
       ]
     }
@@ -280,37 +286,16 @@
     },
     {
       "rank": 3,
-      "title": "銀行面臨疑似來自中國和國家行為者的人工智慧網路攻擊",
+      "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
       "summary": [
-        "WSJ Markets：銀行面臨疑似來自中國和國家行為者的人工智慧網路攻擊",
-        "Investing.com：中國人工智慧駭客工具助長針對全球銀行的攻擊激增"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "WSJ Markets",
-          "title": "銀行面臨疑似來自中國和國家行為者的人工智慧網路攻擊",
-          "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main"
-        },
-        {
-          "source": "Investing.com",
-          "title": "中國人工智慧駭客工具助長針對全球銀行的攻擊激增",
-          "url": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "香港IPO熱潮失去動力 600宗交易等待",
-      "summary": [
-        "Bloomberg Markets：香港IPO熱潮失去動力 600宗交易等待",
+        "Bloomberg Markets：香港 IPO 熱潮失去動力 600 宗交易等待",
         "Investing.com：香港IPO熱潮陷入停滯，逾600家公司等待上市"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "香港IPO熱潮失去動力 600宗交易等待",
+          "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
           "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting"
         },
         {
@@ -321,7 +306,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "孟加拉國安全部隊與哈西娜支持者衝突 7人死亡",
       "summary": [
         "Nikkei Asia：孟加拉國安全部隊與哈西娜支持者衝突 7人死亡",
@@ -338,6 +323,27 @@
           "source": "法廣RFI",
           "title": "孟加拉國前總理支持者與國安部隊再起衝突，至少六人喪生",
           "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261220-%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9C%8B%E5%89%8D%E7%B8%BD%E7%90%86%E6%94%AF%E6%8C%81%E8%80%85%E8%88%87%E5%9C%8B%E5%AE%89%E9%83%A8%E9%9A%8A%E5%86%8D%E8%B5%B7%E8%A1%9D%E7%AA%81%EF%BC%8C%E8%87%B3%E5%B0%91%E5%85%AD%E4%BA%BA%E5%96%AA%E7%94%9F"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "根據英國《金融時報》報道，OpenAI 面臨貸款機構更嚴格的要求",
+      "summary": [
+        "Investing.com：根據英國《金融時報》報道，OpenAI 面臨貸款機構更嚴格的要求",
+        "Financial Times：由於對其未來發展存疑，OpenAI 面臨貸款機構更嚴厲的要求"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "根據英國《金融時報》報道，OpenAI 面臨貸款機構更嚴格的要求",
+          "url": "https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012"
+        },
+        {
+          "source": "Financial Times",
+          "title": "由於對其未來發展存疑，OpenAI 面臨貸款機構更嚴厲的要求",
+          "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1"
         }
       ]
     },
@@ -373,46 +379,46 @@
     },
     {
       "rank": 8,
-      "title": "ACBT |美國商業銀行股份公司進階圖表",
+      "title": "[正在直播] 國立高中接力賽女子第一區哪一隊會脫穎而出？",
       "summary": [
-        "MarketWatch：ACBT |美國商業銀行股份公司進階圖表"
+        "NHK新聞：[正在直播] 國立高中接力賽女子第一區哪一隊會脫穎而出？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "ACBT |美國商業銀行股份公司進階圖表",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLUndoMW9ZN2hMWlo5NGlnemRKUmg2b3NJYUl3LThuQVp6c2J5ajNweEhtU1RKaUZDRnQ4dmgxeUlPa1k2aHdfbjRhenlNcDJWU0NYel9XYUZsX2JNd18wbV9KTTk3UQ?oc=5"
+          "source": "NHK新聞",
+          "title": "[正在直播] 國立高中接力賽女子第一區哪一隊會脫穎而出？",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94481"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "觀點：為什麼這個債券市場指標顯示股市的拋售還會進一步加劇",
+      "title": "韓美元首商定推動安全磋商提速",
       "summary": [
-        "MarketWatch：觀點：為什麼這個債券市場指標顯示股市的拋售還會進一步加劇"
+        "韓聯社：韓美元首商定推動安全磋商提速"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "觀點：為什麼這個債券市場指標顯示股市的拋售還會進一步加劇",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjYxanJUb25GRnk5U0pxRHprNk5CNm1keXRwWnlPcXgyeEpSdjlnWFpSZ2xKTjBKbUVoZU1laG9nUEItekFKRlZRWldpUzJQeldYRmFJS0FDcWJqTjFSSzJhWldDNUs1eVNaVGdPbk12ZzcwOGVGN0h5SW83S2JwNUFGTWpKVUlPSFdEcDdsVHVnMHRsM3RlYnd6RHlWT3BDSWVCTXhORWkwMFQwRkdjM2dJbHE1eVFmZmRxbnlpQlpIRFJr?oc=5"
+          "source": "韓聯社",
+          "title": "韓美元首商定推動安全磋商提速",
+          "url": "https://cn.yna.co.kr/view/ACK20261220000100881"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "我的兄弟破產了。我父母正以折扣價賣給他價值 85 萬美元的房子。我反對是自私嗎？",
+      "title": "金正恩出席朝鮮勞動黨九屆三中全會部署發展方針",
       "summary": [
-        "MarketWatch：我的兄弟破產了。我父母正以折扣價賣給他價值 85 萬美元的房子。我反對是自私嗎？"
+        "韓聯社：金正恩出席朝鮮勞動黨九屆三中全會部署發展方針"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "我的兄弟破產了。我父母正以折扣價賣給他價值 85 萬美元的房子。我反對是自私嗎？",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRmRDZHYzMnA4a1VMSXFWaGpzLTM2aE9ZRi1IVVNFbS13MDluWmlzSE5pTVNzYU50TVlRaXVhRVJhSzd2RW5laDZvOU5qVUNQcEF3WnBrY25yX00weVlCdTFtVnJOanRSdHNfQTZ0ZmJuaktjQW5hb3BfRWhsdExHeGlXblpDczhKalNiQ1JkbTBYSG1LcnhMS1hjWmRySDBCOWx1eEhzck9iQ212Yk9OS0M3S29TampReHBya2J5RV82WVZobFFlQ1BsS0NKcVp0VEJEWVBiazI0UmlqWU84?oc=5"
+          "source": "韓聯社",
+          "title": "金正恩出席朝鮮勞動黨九屆三中全會部署發展方針",
+          "url": "https://cn.yna.co.kr/view/ACK20261220000200881"
         }
       ]
     }
