@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 06:26",
+  "updated_at": "2026-12-21 06:56",
   "taiwan": [
     {
       "rank": 1,
@@ -326,21 +326,6 @@
     },
     {
       "rank": 6,
-      "title": "[影片]東京市中心首次降雪；23區也可能降雪；預報員評論",
-      "summary": [
-        "NHK新聞：[影片]東京市中心首次降雪；23區也可能降雪；預報員評論"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "[影片]東京市中心首次降雪；23區也可能降雪；預報員評論",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94690"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "GMGR |嘉民集團年度損益表",
       "summary": [
         "MarketWatch：GMGR |嘉民集團年度損益表"
@@ -355,7 +340,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "傑裡米·C·歐文斯的最新訊息",
       "summary": [
         "MarketWatch：傑裡米·C·歐文斯的最新訊息"
@@ -370,32 +355,47 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "股市新聞，2026 年 12 月 18 日：道瓊指數、標普 500 指數延續漲勢",
+      "rank": 8,
+      "title": "[突發新聞] 佐賀縣知事選舉出口民調結果",
       "summary": [
-        "WSJ Markets：股市新聞，2026 年 12 月 18 日：道瓊指數、標普 500 指數延續漲勢"
+        "NHK新聞：[突發新聞] 佐賀縣知事選舉出口民調結果"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "WSJ Markets",
-          "title": "股市新聞，2026 年 12 月 18 日：道瓊指數、標普 500 指數延續漲勢",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main"
+          "source": "NHK新聞",
+          "title": "[突發新聞] 佐賀縣知事選舉出口民調結果",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94528"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "約旦因教堂槍擊事件而處決三名男子",
+      "summary": [
+        "BBC World：約旦因教堂槍擊事件而處決三名男子"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "約旦因教堂槍擊事件而處決三名男子",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "耐吉的回歸仍是一次黑暗中的嘗試",
+      "title": "英偉達平穩的利潤率值得更多審視",
       "summary": [
-        "WSJ Markets：耐吉的回歸仍是一次黑暗中的嘗試"
+        "WSJ Markets：英偉達平穩的利潤率值得更多審視"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "WSJ Markets",
-          "title": "耐吉的回歸仍是一次黑暗中的嘗試",
-          "url": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main"
+          "title": "英偉達平穩的利潤率值得更多審視",
+          "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main"
         }
       ]
     }
