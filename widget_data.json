@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 00:56",
+  "updated_at": "2026-12-21 01:27",
   "taiwan": [
     {
       "rank": 1,
@@ -45,90 +45,6 @@
     },
     {
       "rank": 3,
-      "title": "板橋湳雅夜市周邊水管破裂 泥水不斷湧出、暫時交管",
-      "summary": [
-        "公視新聞：板橋湳雅夜市周邊水管破裂 泥水不斷湧出、暫時交管",
-        "自由時報：板橋南雅南路自來水幹管爆裂淹水 臺水初估不影響民生用水"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公視新聞",
-          "title": "板橋湳雅夜市周邊水管破裂 泥水不斷湧出、暫時交管",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1la2Fza09wN0RRWUZ2Q3RZaUtpRUZXY1JYMU9odGo1bjhIaUtHR1hSYTFVWmN6UVhxX08tOWVOMExTcWN3dl9aSnBSZ2dad2M?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "板橋南雅南路自來水幹管爆裂淹水 臺水初估不影響民生用水",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5678443"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "美國會透過NASA授權法案 促擴大臺美民用太空合作",
-      "summary": [
-        "公視新聞：美國會透過NASA授權法案 促擴大臺美民用太空合作",
-        "今周刊：美國會透過「NASA授權法案」促擴大臺美太空合作，待川普簽署…涵蓋衛星、大氣研究合作，外交部發聲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公視新聞",
-          "title": "美國會透過NASA授權法案 促擴大臺美民用太空合作",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14dU5PLUxreDJiYnUwY2FodEk4SkhPYy1SUjJybXdIVC1OU0FTaGRQT3lzNG9sYXF3Rk5wNGRzM1QwRlk5MDgxblNXRDJKalE?oc=5"
-        },
-        {
-          "source": "今周刊",
-          "title": "美國會透過「NASA授權法案」促擴大臺美太空合作，待川普簽署…涵蓋衛星、大氣研究合作，外交部發聲",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkk2SlZqcnk4TlNNbk82UzRLaDZUbDBKNUN5Mzl5TUQ0ZFpNbGhrQU1EWkhGWWVKN2hxbFRrczJCNkVlcDZ3Y25ubkQ5WWFUYmtfQ3c3LVppZ01FdTRyajN2b3NoRDRoQVpfZW9YeUoySFVUQ3UtUlhzMV9LZmFtRQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "日本修訂安保3檔案隔天 國會前與各地出現抗議",
-      "summary": [
-        "自由時報：日本修訂安保3檔案隔天 國會前與各地出現抗議",
-        "經濟日報：日本修訂安保3檔案隔天　國會前與各地出現抗議"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "日本修訂安保3檔案隔天 國會前與各地出現抗議",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678414"
-        },
-        {
-          "source": "經濟日報",
-          "title": "日本修訂安保3檔案隔天　國會前與各地出現抗議",
-          "url": "https://money.udn.com/money/story/5599/9951330"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "SpaceX星艦第16次試飛　再拚上下節完整回收",
-      "summary": [
-        "經濟日報：SpaceX星艦第16次試飛　再拚上下節完整回收",
-        "自由時報：SpaceX星艦第16次試飛 再拚上下節完整回收"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "SpaceX星艦第16次試飛　再拚上下節完整回收",
-          "url": "https://money.udn.com/money/story/5599/9951339"
-        },
-        {
-          "source": "自由時報",
-          "title": "SpaceX星艦第16次試飛 再拚上下節完整回收",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678421"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "羽球》王齊麟和新搭檔劉廣珩一起現身 出席王者之志全國羽球賽開幕",
       "summary": [
         "自由時報：羽球》王齊麟和新搭檔劉廣珩一起現身 出席王者之志全國羽球賽開幕",
@@ -149,7 +65,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 4,
       "title": "Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助實驗室驗證！",
       "summary": [
         "科技報橘：Anthropic推「Claude Conjectures」：公開數百個AI生物學猜想，啟動最高1億美元補助實驗室驗證！",
@@ -170,7 +86,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 5,
       "title": "串流疲乏催生CD復興 美國上半年銷量增16％",
       "summary": [
         "自由時報：串流疲乏催生CD復興 美國上半年銷量增16％",
@@ -191,7 +107,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 6,
       "title": "接近川普時已出軌黃樂！華郵爆白宮幕僚不讓川普黃仁勳獨處",
       "summary": [
         "經濟日報：接近川普時已出軌黃樂！華郵爆白宮幕僚不讓川普黃仁勳獨處",
@@ -208,6 +124,90 @@
           "source": "自由時報",
           "title": "白宮怕黃仁勳單獨見川普？華郵揭幕僚「防獨處」安排",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5678641"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "印度礦災軍方潛水員加入搜救　事發一週尋獲生還者機會渺茫",
+      "summary": [
+        "經濟日報：印度礦災軍方潛水員加入搜救　事發一週尋獲生還者機會渺茫",
+        "自由時報：印度礦災軍方潛水員加入搜救 事發一週尋獲生還者機會渺茫"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "印度礦災軍方潛水員加入搜救　事發一週尋獲生還者機會渺茫",
+          "url": "https://money.udn.com/money/story/5599/9951434"
+        },
+        {
+          "source": "自由時報",
+          "title": "印度礦災軍方潛水員加入搜救 事發一週尋獲生還者機會渺茫",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678477"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "日銀升息衝擊房貸族 民眾憂償還本金佔比降",
+      "summary": [
+        "自由時報：日銀升息衝擊房貸族 民眾憂償還本金佔比降",
+        "經濟日報：日銀升息衝擊房貸族　民眾憂償還本金佔比降"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "日銀升息衝擊房貸族 民眾憂償還本金佔比降",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678499"
+        },
+        {
+          "source": "經濟日報",
+          "title": "日銀升息衝擊房貸族　民眾憂償還本金佔比降",
+          "url": "https://money.udn.com/money/story/5599/9951475"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "印尼市集展現耶誕歡樂氣氛 宗教自由仍面臨挑戰",
+      "summary": [
+        "自由時報：印尼市集展現耶誕歡樂氣氛 宗教自由仍面臨挑戰",
+        "經濟日報：印尼市集展現耶誕歡樂氣氛　宗教自由仍面臨挑戰"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "印尼市集展現耶誕歡樂氣氛 宗教自由仍面臨挑戰",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678560"
+        },
+        {
+          "source": "經濟日報",
+          "title": "印尼市集展現耶誕歡樂氣氛　宗教自由仍面臨挑戰",
+          "url": "https://money.udn.com/money/story/5599/9951568"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "理事長性侵大學女兒！給43萬隆乳、找專人拍不雅片　上訴判更重",
+      "summary": [
+        "ETtoday：理事長性侵大學女兒！給43萬隆乳、找專人拍不雅片　上訴判更重",
+        "自由時報：噁！臺中某理事長性侵女兒還給42萬隆乳 辯她做完很開心"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "理事長性侵大學女兒！給43萬隆乳、找專人拍不雅片　上訴判更重",
+          "url": "https://www.ettoday.net/news/20261220/3291971.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "噁！臺中某理事長性侵女兒還給42萬隆乳 辯她做完很開心",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5678832"
         }
       ]
     }
@@ -335,61 +335,61 @@
     },
     {
       "rank": 7,
-      "title": "從網路攻擊到自然災害，如何為任何緊急情況做好準備",
+      "title": "韓執政黨黨首：傾聽大學生對彈劾最高院長的意見",
       "summary": [
-        "The Guardian：從網路攻擊到自然災害，如何為任何緊急情況做好準備"
+        "韓聯社：韓執政黨黨首：傾聽大學生對彈劾最高院長的意見"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "從網路攻擊到自然災害，如何為任何緊急情況做好準備",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQckxuRFBaUHVHRVNHRTNaTm1TWVNncjQxdHZiV1ZoQ3QwV2NCY29zTWpZZlZiMmhYb2xxcW9pZ1NHT05iQ1ROeHNEWHFGX0JnZzJ1NGl6UlcwaVJIWWpPLVFTNzJnMnBrd21FWFJKZUZwRHFuTlFkZ1ZfQWZFRWtNUEIyRXRiZFVYSWJSU2Z4YUlNRU84TzJURDRXVl9US0lTSS03dmhNTlBZOFFmeTFOdllHdVlBVnc?oc=5"
+          "source": "韓聯社",
+          "title": "韓執政黨黨首：傾聽大學生對彈劾最高院長的意見",
+          "url": "https://cn.yna.co.kr/view/ACK20261220001000881"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "沒有頭等艙錢如何乘坐頭等艙",
+      "title": "萬斯在保守派會議上遭到噓聲，向質問者大聲喊叫",
       "summary": [
-        "Washington Post：沒有頭等艙錢如何乘坐頭等艙"
+        "BBC World：萬斯在保守派會議上遭到噓聲，向質問者大聲喊叫"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "沒有頭等艙錢如何乘坐頭等艙",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2ptMkxfcFZGOE1SMXc1R2U1WGNRcmhnUjVQTXNvQVF4MDRSM0xnbGo1enBKWEUxOE4ydUx3TDdUYlAxdEdWX21qOXAzbG1OOWg3T21PYU9WN2VkZGkzc2x4dng2WkE0NG1KWmlyZUMzekJmbGNBVUFxVDByZWZIQWRnSXFJMUpRbk02b01tZHphMjFGMlUtejRKWUQwUQ?oc=5"
+          "source": "BBC World",
+          "title": "萬斯在保守派會議上遭到噓聲，向質問者大聲喊叫",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "BGCTF |大型購物中心有限公司年損益表",
+      "title": "觀看：為何數千名抗議者走上特拉維夫街頭",
       "summary": [
-        "MarketWatch：BGCTF |大型購物中心有限公司年損益表"
+        "BBC World：觀看：為何數千名抗議者走上特拉維夫街頭"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "BGCTF |大型購物中心有限公司年損益表",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVdEdtUGJ3UFBhZ0RwbXU3ZmRwMFBXR2dFYWZESmhYRVdhN1NoM0hNcjVURU5WMkFHU2dPUi1TSFJySEVzNmMwcjA0SlQ2a1p0MFZ5eENCaGd1Smx1amxxWE9ZV3RpQmxueGF4SkwyXzRvUEdYR0E?oc=5"
+          "source": "BBC World",
+          "title": "觀看：為何數千名抗議者走上特拉維夫街頭",
+          "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Anthropic的市值剛突破2兆美元，取代伊隆馬斯克的SpaceX還差190億美元。這是哪一支具有優勢的股票",
+      "title": "梁傑財遇害，討回公道為什麼這麼難？",
       "summary": [
-        "Yahoo Finance：Anthropic的市值剛突破2兆美元，取代伊隆馬斯克的SpaceX還差190億美元。這是哪一支具有優勢的股票"
+        "FT中文網：梁傑財遇害，討回公道為什麼這麼難？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "Anthropic的市值剛突破2兆美元，取代伊隆馬斯克的SpaceX還差190億美元。這是哪一支具有優勢的股票",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWl9HbVNkLUV1Ym9CVkhLREVjWUVCanNTNWhlNnhLTFVTaGsyODRhWGM4NXRveTVVTDBDaDN5aVhrRE1xdlVmV2lUc3B1S0ZqdWdrNV9qVFVyY0FtdlU2VHc3NXROeDVpOHlMQU44dXlaOG9pS3hFbnRGSlNybk92aUprMHZwaExGeno4LUk3Y3V2TWtoYTlGRkhYNG5xdXRJcXc?oc=5"
+          "source": "FT中文網",
+          "title": "梁傑財遇害，討回公道為什麼這麼難？",
+          "url": "https://www.ftchinese.com/story/41050e97-49d7-4bcd-90f2-2a521dcf0e01"
         }
       ]
     }
