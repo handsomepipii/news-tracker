@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-20 15:57",
+  "updated_at": "2026-12-20 16:27",
   "taiwan": [
     {
       "rank": 1,
-      "title": "紐時稱AI擬接手部分航管工作　美FAA駁斥",
-      "summary": [
-        "自由時報：紐時稱AI擬接手部分航管工作　美FAA駁斥",
-        "經濟日報：紐時稱AI擬接手部分航管工作　美FAA駁斥",
-        "ETtoday：AI接手部分航管工作？　美FAA回應了"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "紐時稱AI擬接手部分航管工作　美FAA駁斥",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678199"
-        },
-        {
-          "source": "經濟日報",
-          "title": "紐時稱AI擬接手部分航管工作　美FAA駁斥",
-          "url": "https://money.udn.com/money/story/5599/9950946"
-        },
-        {
-          "source": "ETtoday",
-          "title": "AI接手部分航管工作？　美FAA回應了",
-          "url": "https://www.ettoday.net/news/20261220/3291731.htm"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "川普：調查中國是否介選尋獲敏感檔案　專案小組續運作至明年",
       "summary": [
         "經濟日報：川普：調查中國是否介選尋獲敏感檔案　專案小組續運作至明年",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "古巴總統：不願與美交戰　侵略者將面臨人間煉獄",
       "summary": [
         "自由時報：古巴總統：不願與美交戰　侵略者將面臨人間煉獄",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "美國會透過NASA授權法案 促擴大美臺太空合作",
       "summary": [
         "自由時報：美國會透過NASA授權法案 促擴大美臺太空合作",
@@ -106,6 +79,27 @@
           "source": "今周刊",
           "title": "美國會透過「NASA授權法案」促擴大臺美太空合作，待川普簽署…涵蓋衛星、大氣研究合作，外交部發聲",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkk2SlZqcnk4TlNNbk82UzRLaDZUbDBKNUN5Mzl5TUQ0ZFpNbGhrQU1EWkhGWWVKN2hxbFRrczJCNkVlcDZ3Y25ubkQ5WWFUYmtfQ3c3LVppZ01FdTRyajN2b3NoRDRoQVpfZW9YeUoySFVUQ3UtUlhzMV9LZmFtRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "紐時稱AI擬接手部分航管工作　美FAA駁斥",
+      "summary": [
+        "經濟日報：紐時稱AI擬接手部分航管工作　美FAA駁斥",
+        "ETtoday：AI接手部分航管工作？　美FAA回應了"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "紐時稱AI擬接手部分航管工作　美FAA駁斥",
+          "url": "https://money.udn.com/money/story/10511/9950946"
+        },
+        {
+          "source": "ETtoday",
+          "title": "AI接手部分航管工作？　美FAA回應了",
+          "url": "https://www.ettoday.net/news/20261220/3291731.htm"
         }
       ]
     },
@@ -313,16 +307,16 @@
     },
     {
       "rank": 4,
-      "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
+      "title": "香港IPO熱潮失去動力 600宗交易等待",
       "summary": [
-        "Bloomberg Markets：香港 IPO 熱潮失去動力 600 宗交易等待",
+        "Bloomberg Markets：香港IPO熱潮失去動力 600宗交易等待",
         "Investing.com：香港IPO熱潮陷入停滯，逾600家公司等待上市"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
+          "title": "香港IPO熱潮失去動力 600宗交易等待",
           "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting"
         },
         {
@@ -355,21 +349,6 @@
     },
     {
       "rank": 6,
-      "title": "日本東部地區出現大雪。包括東京 23 個區在內的關東南部地區也可能下雪。注意交通影響",
-      "summary": [
-        "NHK新聞：日本東部地區出現大雪。包括東京 23 個區在內的關東南部地區也可能下雪。注意交通影響"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "日本東部地區出現大雪。包括東京 23 個區在內的關東南部地區也可能下雪。注意交通影響",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261219de94382"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "傑弗里斯表示，川普向以色列出售 60 億美元的武器是“不可接受的”",
       "summary": [
         "Washington Post：傑弗里斯表示，川普向以色列出售 60 億美元的武器是“不可接受的”"
@@ -384,7 +363,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "MarketWatch 工作人員的最新訊息",
       "summary": [
         "MarketWatch：MarketWatch 工作人員的最新訊息"
@@ -395,6 +374,21 @@
           "source": "MarketWatch",
           "title": "MarketWatch 工作人員的最新訊息",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FZmhVVVd1YU1haHRHbWI4ZTBZemdyRUlKT1V4VUczZDJtbGxHSzFyUDBDNk5TNlZEMy10SEdjYXctYU5nYWVJZjR3SHU1R0o1dmNiYkNHaG5keG5ib0hwcXhjcUthRUMzYzJmVg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "[影片]關東甲信地區有大雪預報。東京23區下雪了？天氣預報員解說",
+      "summary": [
+        "NHK新聞：[影片]關東甲信地區有大雪預報。東京23區下雪了？天氣預報員解說"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "[影片]關東甲信地區有大雪預報。東京23區下雪了？天氣預報員解說",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94472"
         }
       ]
     },
@@ -415,16 +409,16 @@
     },
     {
       "rank": 10,
-      "title": "復仇者聯盟：世界末日：死亡、失望與分身－與劇透討論",
+      "title": "SIL80 | Global X 白銀礦工 ETF TDR 進階圖表",
       "summary": [
-        "The Guardian：復仇者聯盟：世界末日：死亡、失望與分身－與劇透討論"
+        "MarketWatch：SIL80 | Global X 白銀礦工 ETF TDR 進階圖表"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "復仇者聯盟：世界末日：死亡、失望與分身－與劇透討論",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBucU1RbW0waGliazhGVzJvUlRjZjdoOHBVYWhqSHBTRERFNm90V183aVdMSjJWMXRCQndHVWJwRTExTTBWUGVzcEZ4R1pHSldhSjhBRV9NNHNBZGQtdldsa01xZHhrTE43bVlPQlZpY1JGZklpLVp6QkxKQkZOaWxSVGVCN1phaFY0Vw?oc=5"
+          "source": "MarketWatch",
+          "title": "SIL80 | Global X 白銀礦工 ETF TDR 進階圖表",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00UVBkYTRacWllblBHSDhiVEJIVEJqUEtPRThWalE0MXY5Z1F0VElOMVhhQ3BtOFoza3d2dWZMWE41NUNnNFRSQmZON3I2ZHNMdy1aeEdrOHRGT3l2a2FxY0VxNjZsUGlRanRxQTJRamJmNXlVOUlGanhR?oc=5"
         }
       ]
     }
