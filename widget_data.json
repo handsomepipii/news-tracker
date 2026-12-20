@@ -1,29 +1,8 @@
 {
-  "updated_at": "2026-12-21 05:56",
+  "updated_at": "2026-12-21 06:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "快訊／高雄驚傳槍擊命案！知名角頭「細漢達達」傳遭槍殺身亡",
-      "summary": [
-        "ETtoday：快訊／高雄驚傳槍擊命案！知名角頭「細漢達達」傳遭槍殺身亡",
-        "自由時報：楊忠銘「墨境無界」返臺展出 串連臺灣走向世界足跡"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／高雄驚傳槍擊命案！知名角頭「細漢達達」傳遭槍殺身亡",
-          "url": "https://www.ettoday.net/news/20261220/3292033.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "楊忠銘「墨境無界」返臺展出 串連臺灣走向世界足跡",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5678738"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "美國防授權法案參院受阻  恐65年來首度無法過關",
       "summary": [
         "自由時報：美國防授權法案參院受阻  恐65年來首度無法過關",
@@ -44,91 +23,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "高雄爆槍響 知名角頭「細漢達達」傳遭5槍擊斃",
-      "summary": [
-        "自由時報：高雄爆槍響 知名角頭「細漢達達」傳遭5槍擊斃",
-        "中時新聞：高雄街頭驚傳槍響！知名角頭「細漢達達」身中5槍不治"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "高雄爆槍響 知名角頭「細漢達達」傳遭5槍擊斃",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5678671"
-        },
-        {
-          "source": "中時新聞",
-          "title": "高雄街頭驚傳槍響！知名角頭「細漢達達」身中5槍不治",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TQ09oRnhIS2Z5U0llQ3ljUzRGeUFWeVRBV0RzWXlRR09nTnJlWUhiZ3BwV1diQ2V4U2w2UThOajhMU29HeUtXX0ZEZDNadlVXdXVzQ3g3cjJkZzJKV2xJQVpCcUVVVFlyNXVlcHp3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "自衛隊員慘死案　日媒：暴露通報與危機管理缺失",
-      "summary": [
-        "經濟日報：自衛隊員慘死案　日媒：暴露通報與危機管理缺失",
-        "自由時報：自衛隊員慘死案 日媒：暴露通報與危機管理缺失"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "自衛隊員慘死案　日媒：暴露通報與危機管理缺失",
-          "url": "https://money.udn.com/money/story/5599/9951710"
-        },
-        {
-          "source": "自由時報",
-          "title": "自衛隊員慘死案 日媒：暴露通報與危機管理缺失",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678664"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "官方出手護航，中國股市觸底反彈",
-      "summary": [
-        "商業周刊：官方出手護航，中國股市觸底反彈",
-        "自由時報：華爾街3券商看走眼！中國經濟慘澹  股市今年狂跌23％"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "商業周刊",
-          "title": "官方出手護航，中國股市觸底反彈",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3d2FxV29UNnJBU0tSaHlUOUJWbmF4SUh4S2gzcjY3U1hJYWpQODhrYTN5Tzh6TnAySFphWnZVYmF4M2ptUWJDNVRpMS13bG5vSzdUQjB2Um90S1dtQ1c4VDhIcGtTbTBHMnVYdG5TNklYNjM3bG1yOFRrYjJoUHM?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "華爾街3券商看走眼！中國經濟慘澹  股市今年狂跌23％",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5678770"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "天氣／冷氣團低溫特報！5縣市恐「跌破10度」，強烈冷空氣持續南侵，真正威力還在後頭？10日預報先看",
-      "summary": [
-        "今周刊：天氣／冷氣團低溫特報！5縣市恐「跌破10度」，強烈冷空氣持續南侵，真正威力還在後頭？10日預報先看",
-        "工商時報：全臺一夜急凍！專家直呼「降溫速度罕見」 5縣市恐跌到10度"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "今周刊",
-          "title": "天氣／冷氣團低溫特報！5縣市恐「跌破10度」，強烈冷空氣持續南侵，真正威力還在後頭？10日預報先看",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSmItbUFtSXNsY0JvNy1paGc2b19tZEhhRzdJbnM1ZE5RY3c1UFh5RXA4WVBjSzhMNVljUHJpSkFqQTdNY3pBNUZRc2V2c09VTkF5dldJR2RsVXF0MjROWVJsVmZIalpIdkdSeDVmMUpfYWQwWjkxaXc4OWxPc0k2cQ?oc=5"
-        },
-        {
-          "source": "工商時報",
-          "title": "全臺一夜急凍！專家直呼「降溫速度罕見」 5縣市恐跌到10度",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ycWpOTnpOM2ZBalV1bTJqTUpfLVJkUzRoR0pxd0pXRmlXd2tZVk14azlWWGZob1N6VkhJNkl6blNQaXhaWV9uekdVaHIzSkRPLW5DU0RfaU9xR3d0STRj?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 2,
       "title": "PLG》車侑城得分破百創聯盟最速！勇士擊敗獵鷹收開季7連勝寫隊史紀錄",
       "summary": [
         "自由時報：PLG》車侑城得分破百創聯盟最速！勇士擊敗獵鷹收開季7連勝寫隊史紀錄",
@@ -149,7 +44,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 3,
       "title": "伊朗禁GTA 6　因內容涉暴力、裸露、犯罪等題材",
       "summary": [
         "經濟日報：伊朗禁GTA 6　因內容涉暴力、裸露、犯罪等題材",
@@ -170,7 +65,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 4,
       "title": "明天最冷！中部以北低溫12度 南部、花東15度 大臺北有短暫雨勢",
       "summary": [
         "自由時報：明天最冷！中部以北低溫12度 南部、花東15度 大臺北有短暫雨勢",
@@ -191,7 +86,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 5,
+      "title": "《點亮新北客家》：借鏡日本經驗，開創客家美食創生新局",
+      "summary": [
+        "關鍵評論網：《點亮新北客家》：借鏡日本經驗，開創客家美食創生新局",
+        "ETtoday：桃園新創會參訪揚秦　「麥味登、炸鷄大獅」品牌臺語諧音藏商機"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "關鍵評論網",
+          "title": "《點亮新北客家》：借鏡日本經驗，開創客家美食創生新局",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tYzY4YzFJQjhXUmdYbUZxWnp3cTNCb3dWNmFHVWNqQlNKQkpzcjhnZ0tOc2J3LW5ocW1KY2tPZFZjQjI5WkN6T1V1bXBnNjEzNGQyTQ?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "桃園新創會參訪揚秦　「麥味登、炸鷄大獅」品牌臺語諧音藏商機",
+          "url": "https://www.ettoday.net/news/20261220/3292046.htm"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "陳妍希慶愛子10歲生日曬母子照　陳曉同天發自拍「手機殼藏4字」",
       "summary": [
         "ETtoday：陳妍希慶愛子10歲生日曬母子照　陳曉同天發自拍「手機殼藏4字」",
@@ -208,6 +124,90 @@
           "source": "中時新聞",
           "title": "陳曉隔4年突發自拍！兒子10歲生日更新動態手機殼藏巧思- 娛樂",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KS0hkOWk1QW1EemRETTduVS1TcFVnS3V2Q0lxcVFCQ1ZtUVQxcTFGMUtCeDh6VEY2cHJaeC15NEoya05DamFUaEdWYkhDVFZ4eV9ENGVIUW5mSklwZkRvR0NvT2FZT0tTejhiRGFn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "教宗歡迎俄烏耶誕停火　籲實現持久和平",
+      "summary": [
+        "經濟日報：教宗歡迎俄烏耶誕停火　籲實現持久和平",
+        "自由時報：教宗歡迎俄烏耶誕停火  籲實現持久和平"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "教宗歡迎俄烏耶誕停火　籲實現持久和平",
+          "url": "https://money.udn.com/money/story/5599/9951933"
+        },
+        {
+          "source": "自由時報",
+          "title": "教宗歡迎俄烏耶誕停火  籲實現持久和平",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678762"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "金融時報：OpenAI信用度面臨考驗　放款機構提更嚴苛條件",
+      "summary": [
+        "經濟日報：金融時報：OpenAI信用度面臨考驗　放款機構提更嚴苛條件",
+        "自由時報：金融時報：OpenAI信用度面臨考驗 放款機構提更嚴苛條件"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "金融時報：OpenAI信用度面臨考驗　放款機構提更嚴苛條件",
+          "url": "https://money.udn.com/money/story/123398/9951962"
+        },
+        {
+          "source": "自由時報",
+          "title": "金融時報：OpenAI信用度面臨考驗 放款機構提更嚴苛條件",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5678775"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "日媒：日方曾請求美國  安排高市早苗G20座位靠近習近平",
+      "summary": [
+        "自由時報：日媒：日方曾請求美國  安排高市早苗G20座位靠近習近平",
+        "經濟日報：日媒：日方曾請求美國　安排高市早苗G20座位靠近習近平"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "日媒：日方曾請求美國  安排高市早苗G20座位靠近習近平",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678792"
+        },
+        {
+          "source": "經濟日報",
+          "title": "日媒：日方曾請求美國　安排高市早苗G20座位靠近習近平",
+          "url": "https://money.udn.com/money/story/5599/9952004"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "HBL》吳沛萱化身「HBL藤真健司」助永仁晉級  女子組8強3隊提前就位",
+      "summary": [
+        "自由時報：HBL》吳沛萱化身「HBL藤真健司」助永仁晉級  女子組8強3隊提前就位",
+        "ETtoday：吳沛萱成「HBL藤真健司」率永仁晉級　女子八強3隊就位"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "HBL》吳沛萱化身「HBL藤真健司」助永仁晉級  女子組8強3隊提前就位",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5678790"
+        },
+        {
+          "source": "ETtoday",
+          "title": "吳沛萱成「HBL藤真健司」率永仁晉級　女子八強3隊就位",
+          "url": "https://sports.ettoday.net/news/3292094"
         }
       ]
     }
@@ -326,21 +326,6 @@
     },
     {
       "rank": 6,
-      "title": "佐賀縣知事選舉計票及出口民調選舉資訊在這裡 [突發新聞]",
-      "summary": [
-        "NHK新聞：佐賀縣知事選舉計票及出口民調選舉資訊在這裡 [突發新聞]"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "佐賀縣知事選舉計票及出口民調選舉資訊在這裡 [突發新聞]",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94520"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "[影片]東京市中心首次降雪；23區也可能降雪；預報員評論",
       "summary": [
         "NHK新聞：[影片]東京市中心首次降雪；23區也可能降雪；預報員評論"
@@ -355,7 +340,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "GMGR |嘉民集團年度損益表",
       "summary": [
         "MarketWatch：GMGR |嘉民集團年度損益表"
@@ -370,7 +355,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "傑裡米·C·歐文斯的最新訊息",
       "summary": [
         "MarketWatch：傑裡米·C·歐文斯的最新訊息"
@@ -385,17 +370,32 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
+      "rank": 9,
+      "title": "股市新聞，2026 年 12 月 18 日：道瓊指數、標普 500 指數延續漲勢",
       "summary": [
-        "BBC中文：美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入"
+        "WSJ Markets：股市新聞，2026 年 12 月 18 日：道瓊指數、標普 500 指數延續漲勢"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC中文",
-          "title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
-          "url": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&at_campaign=rss"
+          "source": "WSJ Markets",
+          "title": "股市新聞，2026 年 12 月 18 日：道瓊指數、標普 500 指數延續漲勢",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "耐吉的回歸仍是一次黑暗中的嘗試",
+      "summary": [
+        "WSJ Markets：耐吉的回歸仍是一次黑暗中的嘗試"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "耐吉的回歸仍是一次黑暗中的嘗試",
+          "url": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main"
         }
       ]
     }
