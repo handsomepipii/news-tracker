@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 02:26",
+  "updated_at": "2026-12-21 02:56",
   "taiwan": [
     {
       "rank": 1,
@@ -45,27 +45,6 @@
     },
     {
       "rank": 3,
-      "title": "日銀升息衝擊房貸族 民眾憂償還本金佔比降",
-      "summary": [
-        "自由時報：日銀升息衝擊房貸族 民眾憂償還本金佔比降",
-        "經濟日報：日銀升息衝擊房貸族　民眾憂償還本金佔比降"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "日銀升息衝擊房貸族 民眾憂償還本金佔比降",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678499"
-        },
-        {
-          "source": "經濟日報",
-          "title": "日銀升息衝擊房貸族　民眾憂償還本金佔比降",
-          "url": "https://money.udn.com/money/story/5599/9951475"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "中國股市2026年重挫 華爾街3大投行押注2027年反彈",
       "summary": [
         "自由時報：中國股市2026年重挫 華爾街3大投行押注2027年反彈",
@@ -86,7 +65,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "印尼市集展現耶誕歡樂氣氛 宗教自由仍面臨挑戰",
       "summary": [
         "自由時報：印尼市集展現耶誕歡樂氣氛 宗教自由仍面臨挑戰",
@@ -107,7 +86,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "理事長性侵大學女兒！給43萬隆乳、找專人拍不雅片　上訴判更重",
       "summary": [
         "ETtoday：理事長性侵大學女兒！給43萬隆乳、找專人拍不雅片　上訴判更重",
@@ -128,7 +107,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "臺海安全攸關印度利益　陳牧民籲積極支援和平穩定",
       "summary": [
         "經濟日報：臺海安全攸關印度利益　陳牧民籲積極支援和平穩定",
@@ -149,7 +128,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "日本自衛隊員慘死前被運進營區 醫務兵曾建議送醫",
       "summary": [
         "自由時報：日本自衛隊員慘死前被運進營區 醫務兵曾建議送醫",
@@ -170,7 +149,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "俄控烏克蘭展開新一波攻擊 克里米亞大橋交通再中斷",
       "summary": [
         "自由時報：俄控烏克蘭展開新一波攻擊 克里米亞大橋交通再中斷",
@@ -187,6 +166,27 @@
           "source": "經濟日報",
           "title": "俄控烏克蘭展開新一波攻擊　克里米亞大橋交通再中斷",
           "url": "https://money.udn.com/money/story/5599/9951639"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "臺北馬交管出包！ 行人穿越賽道釀混亂 交大隊長、中山分局長遭申誡",
+      "summary": [
+        "自由時報：臺北馬交管出包！ 行人穿越賽道釀混亂 交大隊長、中山分局長遭申誡",
+        "ETtoday：臺北馬遭批交管最爛！跑者行人混一起　交通大隊長、分局長被懲處"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺北馬交管出包！ 行人穿越賽道釀混亂 交大隊長、中山分局長遭申誡",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5678610"
+        },
+        {
+          "source": "ETtoday",
+          "title": "臺北馬遭批交管最爛！跑者行人混一起　交通大隊長、分局長被懲處",
+          "url": "https://www.ettoday.net/news/20261221/3292095.htm"
         }
       ]
     },
@@ -215,6 +215,33 @@
   "global": [
     {
       "rank": 1,
+      "title": "參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
+      "summary": [
+        "CNBC：參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
+        "Yahoo Finance：參議院透過晶片出口管制立法，向眾議院傳送一攬子計劃",
+        "Washington Post：因英偉達引發爭議，參議院透過晶片出口管制法案"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "參議院透過晶片出口管制立法，向眾議院傳送一攬子計劃",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5"
+        },
+        {
+          "source": "Washington Post",
+          "title": "因英偉達引發爭議，參議院透過晶片出口管制法案",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "根據英國《金融時報》報道，OpenAI 面臨貸款機構更嚴格的要求",
       "summary": [
         "Investing.com：根據英國《金融時報》報道，OpenAI 面臨貸款機構更嚴格的要求",
@@ -231,27 +258,6 @@
           "source": "Financial Times",
           "title": "由於對其未來發展存疑，OpenAI 面臨貸款機構更嚴厲的要求",
           "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
-      "summary": [
-        "CNBC：參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
-        "Yahoo Finance：參議院透過晶片出口管制立法，向眾議院傳送一攬子計劃"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
-          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "參議院透過晶片出口管制立法，向眾議院傳送一攬子計劃",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5"
         }
       ]
     },
@@ -287,66 +293,6 @@
     },
     {
       "rank": 5,
-      "title": "內政部、阿爾迪、凱馬特等最新受到網路攻擊的影響，澳洲正準備應對更多網路攻擊",
-      "summary": [
-        "The Guardian：內政部、阿爾迪、凱馬特等最新受到網路攻擊的影響，澳洲正準備應對更多網路攻擊"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "內政部、阿爾迪、凱馬特等最新受到網路攻擊的影響，澳洲正準備應對更多網路攻擊",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTGpuSF9qRmdDczB3M0FuaWNZN3RMV0lvSERQRFBGcnlueURySVVoYjJnQVVHdExHRDJDOFRHZ09XN01hRkw3N3lva3Y3TU9HU2xneU9HZ3hvWVcxZXNLMG8yT0FhNTREeS1IRkd2dnRTT2pQSXp0TW9fR0loNHZSaUk5anZ1TjV3WFlocm0xb2VNbHYwT25YTHFZSzVJWlpBbTY2ZTQybnNscEo4YXQ4VE5OMTNRSGR1Um50SVJfVzFUNEE4S0JjQ1JrRXFEMEZrdVdFMDF3ZHVrN3Bud1VF?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "專欄 |川普的林肯紀念堂長廊是一個沒有問題的解決方案",
-      "summary": [
-        "Washington Post：專欄 |川普的林肯紀念堂長廊是一個沒有問題的解決方案"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "專欄 |川普的林肯紀念堂長廊是一個沒有問題的解決方案",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUTl0MC0wOFJBbzdNWVhHS3Z5dW0xQW8zWFdyN2JoR0pSYk5BSUxoOTlBeWJwRk5EU3d6ZVFqalBBMk1FWWpUbzBhZDRRMng5LUNnLVhhT0oxVWlRcERpek1CV2VDRmxaTm5Hb2dtLTYwZWd4aVkzb1ptVTZOcURZMzlyMWlCMGQ5cmlTYXJacnFFVTVoaXBvN2x5NXgzNE91aVE1T1NWeUpHbTRIWnlr?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "民主黨人不確定他們想要誰作為提名人，但他們對哈里斯很冷淡",
-      "summary": [
-        "Washington Post：民主黨人不確定他們想要誰作為提名人，但他們對哈里斯很冷淡"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "民主黨人不確定他們想要誰作為提名人，但他們對哈里斯很冷淡",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTXMxTmFDQnlXUFItcTRQM29ZS2syWTE1MnI5VGVqZVlIRHJlQnFNTm5HSmMxQ0RMQ05Ta2FHamZsUjZLOVN2ak41UW5DaFQ5TGRsZ0dRUnhvSGJmTFFxa296ak50clF3T19BdVNDZmhNcW9WRk1kS21oWmFlanhQWGNsbmsyanhWbkpjaVhWbjV3ZzNVZF9jc0RGdWdUYWljLXBmUlU1ZGtidTQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "MGNR 股票價格 | MGEN Renewables Inc. 股票行情（防禦：實力）",
-      "summary": [
-        "MarketWatch：MGNR 股票價格 | MGEN Renewables Inc. 股票行情（防禦：實力）"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "MGNR 股票價格 | MGEN Renewables Inc. 股票行情（防禦：實力）",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94MXBnTXJHS1FLUkNuZFFtbFhqbXh0OGRINGg4eGtWWDl0dmQwR1VkOTJEVzItVlVXWV9Wd0ZtRVNZTkJQaENrY09TMGlyRmthaDB2ZGEycFRiQXVzY1p1S3dVZjFTTlV3a2dLb1pmZ2diZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "女孩和婦女並不是一個無關緊要的問題：我們欠她們的不僅僅是我們的憤怒艾希莉賈德",
       "summary": [
         "The Guardian：女孩和婦女並不是一個無關緊要的問題：我們欠她們的不僅僅是我們的憤怒艾希莉賈德"
@@ -361,7 +307,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 6,
       "title": "黑石取消了切爾西終端倉庫的2.44億美元抵押品贖回權",
       "summary": [
         "Yahoo Finance：黑石取消了切爾西終端倉庫的2.44億美元抵押品贖回權"
@@ -372,6 +318,66 @@
           "source": "Yahoo Finance",
           "title": "黑石取消了切爾西終端倉庫的2.44億美元抵押品贖回權",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM21EVlhhYXRhM2xlOVp4ZGo3RzRRUjFNNDZtUkRjbUwwektWSnItN01XM29GTkV1ekhnSUpqRHBxRGFRSDlPUnVBMWE1cTRtdjlURTBQcGdhbmRsNTU4SjFpOUhXYUZPVlJ3NXhkb0x3QU1lWXlhV2toYUE5U3FNVzZwNGdUdk95YW44QXJLXzlvdmhtblhLdVVLNFlybGlCV0dTTEIybndndDg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "參議院確認川普對 CFPB 的選擇 約翰遜和其他提名人",
+      "summary": [
+        "Investing.com：參議院確認川普對 CFPB 的選擇 約翰遜和其他提名人"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "參議院確認川普對 CFPB 的選擇 約翰遜和其他提名人",
+          "url": "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "韓多所高校學生會擬開會討論最高院長遭彈劾事態",
+      "summary": [
+        "韓聯社：韓多所高校學生會擬開會討論最高院長遭彈劾事態"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "韓聯社",
+          "title": "韓多所高校學生會擬開會討論最高院長遭彈劾事態",
+          "url": "https://cn.yna.co.kr/view/ACK20261220001400881"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "「戰爭行為」：為什麼加密貨幣大亨的加勒比海私人飛地計畫引起了憤怒",
+      "summary": [
+        "The Guardian：「戰爭行為」：為什麼加密貨幣大亨的加勒比海私人飛地計畫引起了憤怒"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "「戰爭行為」：為什麼加密貨幣大亨的加勒比海私人飛地計畫引起了憤怒",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV1lKT09ObUdVenVrd1dkSkE3OG1Pc1JRLWxjanlqT1p1blMyZFVadmtXMTdqS040WlNORm5idW92ZzRMT0M1a3YtQUphMDRsdE5EWjlVcnFHWGJtck9kTTVURWtPcXh0QlF5cnp2eFFFRVVTTmZhSUw5bU1WSGYydldNU2tObXRVN2lhYklXR05ERURZQjUwbXAzeVF2M3dQRFBiUXBzaEpzbXROeGtER2Nvc1hMN2thZ3FQdC11LU1NSXFaLXdHUjZIZ0lEdUIt?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "巴西提臀術的興衰",
+      "summary": [
+        "Washington Post：巴西提臀術的興衰"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "巴西提臀術的興衰",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2JmQnRuXzN3ZGdFV2hlUjNzVWJ0alJGZUYxd0t3Ny1MYUJxUkRvQzF2Mnc1aFNLOEhVT3JpS3R5NTZoSzRra1Jzdy1YLUdiTlpUYXBpU1I2YUExV0tyMmtUMVc4RkJha09XeGY4djFuR0tPREVILTl3clo2NW80MW55dGs?oc=5"
         }
       ]
     }
