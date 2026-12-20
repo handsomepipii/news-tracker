@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 16:56",
+  "updated_at": "2026-12-20 17:26",
   "taiwan": [
     {
       "rank": 1,
@@ -57,27 +57,6 @@
     },
     {
       "rank": 3,
-      "title": "老師臺上講課學生臺下煮泡麵 網嘆「教育沉淪」校方回應了",
-      "summary": [
-        "中時新聞：老師臺上講課學生臺下煮泡麵 網嘆「教育沉淪」校方回應了",
-        "ETtoday：高職生「上課煮泡麵」無視老師講課　校方回應了"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "老師臺上講課學生臺下煮泡麵 網嘆「教育沉淪」校方回應了",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zcllOaUVtSHE0UTg0VzdWd1hSaFN1aEFrVVlaWVd1SHZnczBhWGlIcFNSbXFpazNMeWtBRWVlck9xVGQzRnZkczA3YXJzZ3ZpTlZyTE9HR2FaandJVC1jaEFOLTdoY2pvYUpZQ3VB?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "高職生「上課煮泡麵」無視老師講課　校方回應了",
-          "url": "https://www.ettoday.net/news/20261220/3291744.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "臺北馬拉松清晨起跑！市區多處道路管制 注意改道",
       "summary": [
         "自由時報：臺北馬拉松清晨起跑！市區多處道路管制 注意改道",
@@ -98,7 +77,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "川普混稱臺灣晶片「中國製造」　外媒示警影響",
       "summary": [
         "ETtoday：川普混稱臺灣晶片「中國製造」　外媒示警影響",
@@ -119,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "《好聲音》女歌手癌逝享年40歲！抗癌6年…妹淚曝臨終仍在哼歌",
       "summary": [
         "ETtoday：《好聲音》女歌手癌逝享年40歲！抗癌6年…妹淚曝臨終仍在哼歌",
@@ -140,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "日本透過新版安保3文書　美國務院：推進共同安全強化同盟",
       "summary": [
         "經濟日報：日本透過新版安保3文書　美國務院：推進共同安全強化同盟",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "塞國炸藥廠驚爆16死1700傷 《紐時》：美情報顯示俄應負責",
       "summary": [
         "自由時報：塞國炸藥廠驚爆16死1700傷 《紐時》：美情報顯示俄應負責",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "梅洛尼明年初訪中？義媒指羅馬盛傳李強將先訪義",
       "summary": [
         "經濟日報：梅洛尼明年初訪中？義媒指羅馬盛傳李強將先訪義",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "北韓官媒：金正恩發表重要談話　聚焦2027施政方向",
       "summary": [
         "經濟日報：北韓官媒：金正恩發表重要談話　聚焦2027施政方向",
@@ -220,6 +199,27 @@
           "source": "自由時報",
           "title": "北韓官媒：金正恩發表重要談話 聚焦2027施政方向",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5678228"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "亞洲第2國！新加坡首架F-35B匿蹤戰機出廠 砸1340億打造新世代空軍",
+      "summary": [
+        "自由時報：亞洲第2國！新加坡首架F-35B匿蹤戰機出廠 砸1340億打造新世代空軍",
+        "經濟日報：新加坡空軍首架F-35B戰機出廠 2027年啟動飛行訓練"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "亞洲第2國！新加坡首架F-35B匿蹤戰機出廠 砸1340億打造新世代空軍",
+          "url": "https://news.ltn.com.tw/news/def/breakingnews/5678254"
+        },
+        {
+          "source": "經濟日報",
+          "title": "新加坡空軍首架F-35B戰機出廠 2027年啟動飛行訓練",
+          "url": "https://money.udn.com/money/story/5599/9951370"
         }
       ]
     }
@@ -259,27 +259,6 @@
     },
     {
       "rank": 2,
-      "title": "羅馬尼亞總統在無人機襲擊黑海三艘商船後指控俄羅斯",
-      "summary": [
-        "NHK新聞：羅馬尼亞總統在無人機襲擊黑海三艘商船後指控俄羅斯",
-        "法廣RFI：三艘商船黑海遇襲 羅馬尼亞譴責俄羅斯"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "羅馬尼亞總統在無人機襲擊黑海三艘商船後指控俄羅斯",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94441"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "三艘商船黑海遇襲 羅馬尼亞譴責俄羅斯",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261219-%E4%B8%89%E8%89%98%E5%95%86%E8%88%B9%E9%BB%91%E6%B5%B7%E9%81%87%E8%A5%B2-%E7%BE%85%E9%A6%AC%E5%B0%BC%E4%BA%9E%E8%AD%B4%E8%B2%AC%E4%BF%84%E7%BE%85%E6%96%AF"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "科技的完美風暴尚未結束：為什麼約克維爾仍然押注人工智慧",
       "summary": [
         "Investing.com：科技的完美風暴尚未結束：為什麼約克維爾仍然押注人工智慧",
@@ -300,7 +279,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
       "summary": [
         "Bloomberg Markets：香港 IPO 熱潮失去動力 600 宗交易等待",
@@ -321,7 +300,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "以色列反政府抗議活動演變成暴力事件，警察受傷",
       "summary": [
         "BBC World：以色列反政府抗議活動演變成暴力事件，警察受傷",
@@ -342,7 +321,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "TBIT | 21Shares 比特幣 ETF 概述",
       "summary": [
         "MarketWatch：TBIT | 21Shares 比特幣 ETF 概述"
@@ -357,7 +336,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "傑弗里斯表示，川普向以色列出售 60 億美元的武器是“不可接受的”",
       "summary": [
         "Washington Post：傑弗里斯表示，川普向以色列出售 60 億美元的武器是“不可接受的”"
@@ -372,7 +351,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "MarketWatch 工作人員的最新訊息",
       "summary": [
         "MarketWatch：MarketWatch 工作人員的最新訊息"
@@ -387,7 +366,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "[影片]關東甲信地區有大雪預報。東京23區下雪了？天氣預報員解說",
       "summary": [
         "NHK新聞：[影片]關東甲信地區有大雪預報。東京23區下雪了？天氣預報員解說"
@@ -402,7 +381,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "孟加拉國安全部隊與哈西娜支持者衝突 5人死亡",
       "summary": [
         "Nikkei Asia：孟加拉國安全部隊與哈西娜支持者衝突 5人死亡"
@@ -413,6 +392,21 @@
           "source": "Nikkei Asia",
           "title": "孟加拉國安全部隊與哈西娜支持者衝突 5人死亡",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnBmUHQwUVI3ajRyNjZjSUNKZXBQM3poY0RiQ1FYSENPT0RUelp6ZGZiQmFlbUxuT1Z4RDFHcHZFbU1NcWZSRXhZcWdVX19uaWQ1c0FGTy1IVm4yc0hzOEpScGZQNWpCVG9OSXp2bzVrbkVwMEd3SzJ1ZEo2OTIxcC05dU5kekdUSWctNDhmcWlXN0tSYnluZlVXTy1yVGVVcGF4Xw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "SIL80 | Global X 白銀礦工 ETF TDR 進階圖表",
+      "summary": [
+        "MarketWatch：SIL80 | Global X 白銀礦工 ETF TDR 進階圖表"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "MarketWatch",
+          "title": "SIL80 | Global X 白銀礦工 ETF TDR 進階圖表",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00UVBkYTRacWllblBHSDhiVEJIVEJqUEtPRThWalE0MXY5Z1F0VElOMVhhQ3BtOFoza3d2dWZMWE41NUNnNFRSQmZON3I2ZHNMdy1aeEdrOHRGT3l2a2FxY0VxNjZsUGlRanRxQTJRamJmNXlVOUlGanhR?oc=5"
         }
       ]
     }
