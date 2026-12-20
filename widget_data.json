@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 11:26",
+  "updated_at": "2026-12-20 11:57",
   "taiwan": [
     {
       "rank": 1,
@@ -164,27 +164,6 @@
     },
     {
       "rank": 7,
-      "title": "川普親口談川習4會：我們幾乎沒談臺灣　希望兩岸和平",
-      "summary": [
-        "ETtoday：川普親口談川習4會：我們幾乎沒談臺灣　希望兩岸和平",
-        "自由時報：澄清與習近平幾乎沒談臺灣 川普：希望臺海和平"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "川普親口談川習4會：我們幾乎沒談臺灣　希望兩岸和平",
-          "url": "https://www.ettoday.net/news/20261219/3291704.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "澄清與習近平幾乎沒談臺灣 川普：希望臺海和平",
-          "url": "https://news.ltn.com.tw/news/politics/paper/1782892"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "嘉義市湖子內路深夜住宅火警 火勢猛烈",
       "summary": [
         "自由時報：嘉義市湖子內路深夜住宅火警 火勢猛烈",
@@ -205,7 +184,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱",
       "summary": [
         "自由時報：黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱",
@@ -226,7 +205,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "老師臺上講課學生臺下煮泡麵 網嘆「教育沉淪」校方回應了",
       "summary": [
         "中時新聞：老師臺上講課學生臺下煮泡麵 網嘆「教育沉淪」校方回應了",
@@ -243,6 +222,27 @@
           "source": "ETtoday",
           "title": "高職生「上課煮泡麵」無視老師講課　校方回應了",
           "url": "https://www.ettoday.net/news/20261220/3291744.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "臺北馬拉松清晨起跑！市區多處道路管制 注意改道",
+      "summary": [
+        "自由時報：臺北馬拉松清晨起跑！市區多處道路管制 注意改道",
+        "ETtoday：臺北馬拉松今晨起跑　道路管制一次看"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺北馬拉松清晨起跑！市區多處道路管制 注意改道",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5678204"
+        },
+        {
+          "source": "ETtoday",
+          "title": "臺北馬拉松今晨起跑　道路管制一次看",
+          "url": "https://www.ettoday.net/news/20261220/3291739.htm"
         }
       ]
     }
@@ -292,16 +292,16 @@
     },
     {
       "rank": 3,
-      "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
+      "title": "香港IPO熱潮失去動力 600宗交易等待",
       "summary": [
-        "Bloomberg Markets：香港 IPO 熱潮失去動力 600 宗交易等待",
+        "Bloomberg Markets：香港IPO熱潮失去動力 600宗交易等待",
         "Investing.com：香港IPO熱潮陷入停滯，逾600家公司等待上市"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
+          "title": "香港IPO熱潮失去動力 600宗交易等待",
           "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting"
         },
         {
@@ -373,46 +373,46 @@
     },
     {
       "rank": 8,
-      "title": "「你的生活正在恢復」：NHS 試驗的酒精成癮計劃的成功案例",
+      "title": "因涉華提問威脅殺掉記者 紐西蘭市長將接受衝突解決培訓",
       "summary": [
-        "The Guardian：「你的生活正在恢復」：NHS 試驗的酒精成癮計劃的成功案例"
+        "BBC中文：因涉華提問威脅殺掉記者 紐西蘭市長將接受衝突解決培訓"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "「你的生活正在恢復」：NHS 試驗的酒精成癮計劃的成功案例",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjQ2VjNYN3dMUC1Ma0VCQW0tM1dwYlhMYkIzTmpUNWM3YzZxWlA5Q2dORlR6M09xX3p5NnZVUEVPdG1RMGZ5UHJlSHlRZ1J5YVNWbXl3U193M3MtT1kybUpuRWNmYThMQVJsT3Flamc5d3VmcUhHSVU1QnFNUU5pRHAwRnhONnBYUW1DeFBJOW1BMjluZUxYVUlJdTZCNkNQWWJBREpuVVM?oc=5"
+          "source": "BBC中文",
+          "title": "因涉華提問威脅殺掉記者 紐西蘭市長將接受衝突解決培訓",
+          "url": "https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "烏克蘭「鐵將軍」在民調中名列前茅後辭去英國大使職務",
+      "title": "G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓",
       "summary": [
-        "The Guardian：烏克蘭「鐵將軍」在民調中名列前茅後辭去英國大使職務"
+        "BBC中文：G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "烏克蘭「鐵將軍」在民調中名列前茅後辭去英國大使職務",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd1RfbWkyT2V5S2o4UkkyaDIzUlFLd3ZaNGZqa0FCMGNPV3ZNeC05Ny1fUGI1dTBIUEJXaDZlMnRTMHAyY0tVbHBBZ25qb0sxQ0gzeEh5aEkxa1pWSWlfY2pJdktIbFpHQ0tRckF0RVJSN3VzRk9Oc3g0ZlBGbXJXai02ODladm1VZWNBN3VkZm5EYU9TMHdJcw?oc=5"
+          "source": "BBC中文",
+          "title": "G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓",
+          "url": "https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "意見 |歐洲在烏克蘭問題上按照特朗普的意願行事。現在他生氣了？",
+      "title": "上市僅一個月，Anthropic市值突破2萬億美元，位居全球第七",
       "summary": [
-        "Washington Post：意見 |歐洲在烏克蘭問題上按照特朗普的意願行事。現在他生氣了？"
+        "法廣RFI：上市僅一個月，Anthropic市值突破2萬億美元，位居全球第七"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "意見 |歐洲在烏克蘭問題上按照特朗普的意願行事。現在他生氣了？",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUThaTHlLWHk3UDFyU2NuOWZsaXVGQ2RJMEZONEJGRy1Cd29oZmd3aG5YVWtMV2ZEbkhRQVF6YVhlTTd1LVpyR2ZQTEZsb0NCZkVCeF9RYUJyejRKZnRaYXBmejM2TF9qcUwtbEpoVGFzb1REZU1JM3k3S09DR3h4azZ6Z3M2MDd4QTIxNkhOcEVUR0NSdE5YUTBuRm1kUEVVRnpQZ0wwUm45QWYteWNIQkJfTHI?oc=5"
+          "source": "法廣RFI",
+          "title": "上市僅一個月，Anthropic市值突破2萬億美元，位居全球第七",
+          "url": "https://www.rfi.fr/tw/%E7%A7%91%E6%8A%80%E8%88%87%E6%96%87%E5%8C%96/20261219-%E4%B8%8A%E5%B8%82%E4%B8%80%E5%80%8B%E6%9C%88%EF%BC%8Canthropic%E5%B8%82%E5%80%BC%E9%A6%96%E6%AC%A1%E7%AA%81%E7%A0%B42%E8%90%AC%E5%84%84%E7%BE%8E%E5%85%83"
         }
       ]
     }
