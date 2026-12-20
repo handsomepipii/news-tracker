@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-21 03:56",
+  "updated_at": "2026-12-21 04:27",
   "taiwan": [
     {
       "rank": 1,
-      "title": "快訊／蔣萬安小內閣異動！陳國君任副市長、殷瑋升副秘　Z9也來了",
+      "title": "桃園龍潭永福宮門神復位 重現一甲子彩繪風華",
       "summary": [
-        "ETtoday：快訊／蔣萬安小內閣異動！陳國君任副市長、殷瑋升副秘　Z9也來了",
-        "自由時報：從經典到韓風！屏東餃子王10強出爐  1/23決戰勝利星村"
+        "自由時報：桃園龍潭永福宮門神復位 重現一甲子彩繪風華",
+        "ETtoday：快訊／「桃園之鬼」回來了！　高錦瑋轟30分雲豹終止5連敗"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "快訊／蔣萬安小內閣異動！陳國君任副市長、殷瑋升副秘　Z9也來了",
-          "url": "https://www.ettoday.net/news/20261220/3291974.htm"
+          "source": "自由時報",
+          "title": "桃園龍潭永福宮門神復位 重現一甲子彩繪風華",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5678579"
         },
         {
-          "source": "自由時報",
-          "title": "從經典到韓風！屏東餃子王10強出爐  1/23決戰勝利星村",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5678652"
+          "source": "ETtoday",
+          "title": "快訊／「桃園之鬼」回來了！　高錦瑋轟30分雲豹終止5連敗",
+          "url": "https://sports.ettoday.net/news/3292048"
         }
       ]
     },
@@ -45,69 +45,6 @@
     },
     {
       "rank": 3,
-      "title": "印尼市集展現耶誕歡樂氣氛 宗教自由仍面臨挑戰",
-      "summary": [
-        "自由時報：印尼市集展現耶誕歡樂氣氛 宗教自由仍面臨挑戰",
-        "經濟日報：印尼市集展現耶誕歡樂氣氛　宗教自由仍面臨挑戰"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "印尼市集展現耶誕歡樂氣氛 宗教自由仍面臨挑戰",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678560"
-        },
-        {
-          "source": "經濟日報",
-          "title": "印尼市集展現耶誕歡樂氣氛　宗教自由仍面臨挑戰",
-          "url": "https://money.udn.com/money/story/5599/9951568"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "理事長性侵大學女兒！給43萬隆乳、找專人拍不雅片　上訴判更重",
-      "summary": [
-        "ETtoday：理事長性侵大學女兒！給43萬隆乳、找專人拍不雅片　上訴判更重",
-        "自由時報：噁！臺中某理事長性侵女兒還給42萬隆乳 辯她做完很開心"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "理事長性侵大學女兒！給43萬隆乳、找專人拍不雅片　上訴判更重",
-          "url": "https://www.ettoday.net/news/20261220/3291971.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "噁！臺中某理事長性侵女兒還給42萬隆乳 辯她做完很開心",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5678832"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "臺海安全攸關印度利益　陳牧民籲積極支援和平穩定",
-      "summary": [
-        "經濟日報：臺海安全攸關印度利益　陳牧民籲積極支援和平穩定",
-        "自由時報：臺海安全攸關印度利益 陳牧民籲積極支援和平穩定"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "臺海安全攸關印度利益　陳牧民籲積極支援和平穩定",
-          "url": "https://money.udn.com/money/story/5599/9951565"
-        },
-        {
-          "source": "自由時報",
-          "title": "臺海安全攸關印度利益 陳牧民籲積極支援和平穩定",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678557"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "日本自衛隊員慘死前被運進營區 醫務兵曾建議送醫",
       "summary": [
         "自由時報：日本自衛隊員慘死前被運進營區 醫務兵曾建議送醫",
@@ -128,7 +65,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
       "title": "俄控烏克蘭展開新一波攻擊 克里米亞大橋交通再中斷",
       "summary": [
         "自由時報：俄控烏克蘭展開新一波攻擊 克里米亞大橋交通再中斷",
@@ -149,7 +86,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "臺北馬交管出包！ 行人穿越賽道釀混亂 交大隊長、中山分局長遭申誡",
       "summary": [
         "自由時報：臺北馬交管出包！ 行人穿越賽道釀混亂 交大隊長、中山分局長遭申誡",
@@ -170,7 +107,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "美國兵役登記新措施上路　役齡男性自動納入名冊",
       "summary": [
         "經濟日報：美國兵役登記新措施上路　役齡男性自動納入名冊",
@@ -191,7 +128,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "自衛隊員慘死案　日媒：暴露通報與危機管理缺失",
       "summary": [
         "經濟日報：自衛隊員慘死案　日媒：暴露通報與危機管理缺失",
@@ -210,38 +147,74 @@
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5678664"
         }
       ]
+    },
+    {
+      "rank": 8,
+      "title": "官方出手護航，中國股市觸底反彈",
+      "summary": [
+        "商業周刊：官方出手護航，中國股市觸底反彈",
+        "自由時報：華爾街3券商看走眼！中國經濟慘澹  股市今年狂跌23％"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "商業周刊",
+          "title": "官方出手護航，中國股市觸底反彈",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3d2FxV29UNnJBU0tSaHlUOUJWbmF4SUh4S2gzcjY3U1hJYWpQODhrYTN5Tzh6TnAySFphWnZVYmF4M2ptUWJDNVRpMS13bG5vSzdUQjB2Um90S1dtQ1c4VDhIcGtTbTBHMnVYdG5TNklYNjM3bG1yOFRrYjJoUHM?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "華爾街3券商看走眼！中國經濟慘澹  股市今年狂跌23％",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5678770"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "天氣／冷氣團低溫特報！5縣市恐「跌破10度」，強烈冷空氣持續南侵，真正威力還在後頭？10日預報先看",
+      "summary": [
+        "今周刊：天氣／冷氣團低溫特報！5縣市恐「跌破10度」，強烈冷空氣持續南侵，真正威力還在後頭？10日預報先看",
+        "工商時報：全臺一夜急凍！專家直呼「降溫速度罕見」 5縣市恐跌到10度"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "今周刊",
+          "title": "天氣／冷氣團低溫特報！5縣市恐「跌破10度」，強烈冷空氣持續南侵，真正威力還在後頭？10日預報先看",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSmItbUFtSXNsY0JvNy1paGc2b19tZEhhRzdJbnM1ZE5RY3c1UFh5RXA4WVBjSzhMNVljUHJpSkFqQTdNY3pBNUZRc2V2c09VTkF5dldJR2RsVXF0MjROWVJsVmZIalpIdkdSeDVmMUpfYWQwWjkxaXc4OWxPc0k2cQ?oc=5"
+        },
+        {
+          "source": "工商時報",
+          "title": "全臺一夜急凍！專家直呼「降溫速度罕見」 5縣市恐跌到10度",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ycWpOTnpOM2ZBalV1bTJqTUpfLVJkUzRoR0pxd0pXRmlXd2tZVk14azlWWGZob1N6VkhJNkl6blNQaXhaWV9uekdVaHIzSkRPLW5DU0RfaU9xR3d0STRj?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "PLG》車侑城得分破百創聯盟最速！勇士擊敗獵鷹收開季7連勝寫隊史紀錄",
+      "summary": [
+        "自由時報：PLG》車侑城得分破百創聯盟最速！勇士擊敗獵鷹收開季7連勝寫隊史紀錄",
+        "ETtoday：怎麼輸？富邦勇士破紀錄開季7連勝　車侑城變身百分最速新秀"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "PLG》車侑城得分破百創聯盟最速！勇士擊敗獵鷹收開季7連勝寫隊史紀錄",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5678724"
+        },
+        {
+          "source": "ETtoday",
+          "title": "怎麼輸？富邦勇士破紀錄開季7連勝　車侑城變身百分最速新秀",
+          "url": "https://sports.ettoday.net/news/3292059"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
-      "summary": [
-        "CNBC：參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
-        "Yahoo Finance：參議院透過晶片出口管制立法，向眾議院傳送一攬子計劃",
-        "Washington Post：因英偉達引發爭議，參議院透過晶片出口管制法案"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
-          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "參議院透過晶片出口管制立法，向眾議院傳送一攬子計劃",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5"
-        },
-        {
-          "source": "Washington Post",
-          "title": "因英偉達引發爭議，參議院透過晶片出口管制法案",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "根據英國《金融時報》報道，OpenAI 面臨貸款機構更嚴格的要求",
       "summary": [
         "Investing.com：根據英國《金融時報》報道，OpenAI 面臨貸款機構更嚴格的要求",
@@ -262,7 +235,64 @@
       ]
     },
     {
+      "rank": 2,
+      "title": "參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
+      "summary": [
+        "CNBC：參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
+        "Yahoo Finance：參議院透過晶片出口管制立法，向眾議院傳送一攬子計劃"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "參議院透過晶片出口管制立法，向眾議院傳送一攬子計劃",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5"
+        }
+      ]
+    },
+    {
       "rank": 3,
+      "title": "因英偉達引發爭議，參議院透過晶片出口管制法案",
+      "summary": [
+        "Washington Post：因英偉達引發爭議，參議院透過晶片出口管制法案",
+        "Investing.com：美國參議院因英偉達擔憂而透過出口管制立法"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "因英偉達引發爭議，參議院透過晶片出口管制法案",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5"
+        },
+        {
+          "source": "Investing.com",
+          "title": "美國參議院因英偉達擔憂而透過出口管制立法",
+          "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "陸上自衛隊隊員在「私人訓練」中遭遇背後猛烈攻擊身亡",
+      "summary": [
+        "NHK新聞：陸上自衛隊隊員在「私人訓練」中遭遇背後猛烈攻擊身亡"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "陸上自衛隊隊員在「私人訓練」中遭遇背後猛烈攻擊身亡",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261220de94668"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "佐賀縣知事選舉計票及出口民調選舉資訊在這裡 [突發新聞]",
       "summary": [
         "NHK新聞：佐賀縣知事選舉計票及出口民調選舉資訊在這裡 [突發新聞]"
@@ -277,7 +307,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "[影片]東京市中心首次降雪；23區也可能降雪；預報員評論",
       "summary": [
         "NHK新聞：[影片]東京市中心首次降雪；23區也可能降雪；預報員評論"
@@ -292,92 +322,62 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "美國擴大出口管制清單  臺灣實體罕見入列",
-      "summary": [
-        "BBC中文：美國擴大出口管制清單  臺灣實體罕見入列"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "美國擴大出口管制清單  臺灣實體罕見入列",
-          "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "美國國會透過法案禁售中國汽車至2042年",
-      "summary": [
-        "BBC中文：美國國會透過法案禁售中國汽車至2042年"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "美國國會透過法案禁售中國汽車至2042年",
-          "url": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "rank": 7,
-      "title": "取締上議院、權力下放與火車票價：英國十年計劃都有哪些內容",
+      "title": "日本批准大幅增加防衛開支　稱面臨「強烈危機感」",
       "summary": [
-        "BBC中文：取締上議院、權力下放與火車票價：英國十年計劃都有哪些內容"
+        "BBC中文：日本批准大幅增加防衛開支　稱面臨「強烈危機感」"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "BBC中文",
-          "title": "取締上議院、權力下放與火車票價：英國十年計劃都有哪些內容",
-          "url": "https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad?at_medium=RSS&at_campaign=rss"
+          "title": "日本批准大幅增加防衛開支　稱面臨「強烈危機感」",
+          "url": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "上半年飆漲 下半年暴跌：中國AI泡沫已瀕臨破裂？",
+      "title": "最好的一年：1974 年，我在白宮，總統恥辱地辭職了——現在誰能想呢？ |約翰·漢弗萊斯",
       "summary": [
-        "德國之聲：上半年飆漲 下半年暴跌：中國AI泡沫已瀕臨破裂？"
+        "The Guardian：最好的一年：1974 年，我在白宮，總統恥辱地辭職了——現在誰能想呢？ |約翰·漢弗萊斯"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "德國之聲",
-          "title": "上半年飆漲 下半年暴跌：中國AI泡沫已瀕臨破裂？",
-          "url": "https://www.dw.com/zh/上半年飙涨-下半年暴跌：中国ai泡沫已濒临破裂？/a-80256758?maca=chi-rss-chi-all-1127-rdf"
+          "source": "The Guardian",
+          "title": "最好的一年：1974 年，我在白宮，總統恥辱地辭職了——現在誰能想呢？ |約翰·漢弗萊斯",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYXM2T3lkdHJiR2hkbHJOSm9IV29zRzVidVA5V19YeV9QTzk5QWl6T0VVd2dBNG1ETUZNNmxTOW55Tjk4aFBvNVJPS29RMkI5X2puUWN0V0h0RDQ0R3pnOGJubnBoTlNPWGFLa2liWlVBNldLSU9EbFFFNmtJNzUxMWVNV2tzSjg0U1VRUTBuNllSNktDYjVBTkw2OFlwOEdKRGNoUnhBZC1lcVZF?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "德國一個州長擁有的權力：什麼能做？什麼不能做？",
+      "title": "西班牙活動人士敦促即將卸任的政府清理積壓的移民申請",
       "summary": [
-        "德國之聲：德國一個州長擁有的權力：什麼能做？什麼不能做？"
+        "The Guardian：西班牙活動人士敦促即將卸任的政府清理積壓的移民申請"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "德國之聲",
-          "title": "德國一個州長擁有的權力：什麼能做？什麼不能做？",
-          "url": "https://www.dw.com/zh/德国一个州长拥有的权力：什么能做？什么不能做？/a-80254975?maca=chi-rss-chi-all-1127-rdf"
+          "source": "The Guardian",
+          "title": "西班牙活動人士敦促即將卸任的政府清理積壓的移民申請",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQVQ2ZmdfMEVUY280VjBjbHVVdklhcTFac3A5NjNfdDVnWGhEWXFzMUZDR1ZfcWZSYUpOOFBQb2RmdlE4VlEzYW8zb2lWS0RBVDFRcFdSZ19tbGc1VS1LNTd1OXlsYmswdGxVb3h2TG5Wa1ZFX2N0UDVueG1PeTlJbGNOd0NPcUhQV3RxUFo0dzZrN1ZHVTN5VXNwajdpREkzSG5xY0dDNXlfemxWVkJYeEJveGFBcDJJNy1JV1FoUmk2U0Z2MkJWcTNVbw?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "德國仍禁迴圈死亡後器官捐獻　醫生呼籲放行",
+      "title": "去年英國反恐逮捕人數是歐盟所有國家總和的六倍",
       "summary": [
-        "德國之聲：德國仍禁迴圈死亡後器官捐獻　醫生呼籲放行"
+        "The Guardian：去年英國反恐逮捕人數是歐盟所有國家總和的六倍"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "德國之聲",
-          "title": "德國仍禁迴圈死亡後器官捐獻　醫生呼籲放行",
-          "url": "https://www.dw.com/zh/德国仍禁循环死亡后器官捐献　医生呼吁放行/a-80228121?maca=chi-rss-chi-all-1127-rdf"
+          "source": "The Guardian",
+          "title": "去年英國反恐逮捕人數是歐盟所有國家總和的六倍",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaW82WEVYWFptM1NQejE1WV8td0xSU2NrWXFWTFBIdG1xeTN3WFBFSTVBUEhsb0YySWFlemZudklvTTBPdWF0aUVvS040R29XWENURkh5R2FaQzY3WUROekp4REluZWs1TFJqMjMyUVZaUXRveDFfRHNtN19zTkttNG84LWRvUkR4MHFUaExXT3RKODh1Tm94WXVPNDBFVXhFZDhKSmt0d1dDWXA1WUxrSnlVa19SWVIxRzZPTDNDRG1GVnZMcnVBVlJOdmdMSnlmaUVIaVFEUQ?oc=5"
         }
       ]
     }
