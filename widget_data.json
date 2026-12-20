@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 14:26",
+  "updated_at": "2026-12-20 14:58",
   "taiwan": [
     {
       "rank": 1,
@@ -111,6 +111,33 @@
     },
     {
       "rank": 5,
+      "title": "美國會透過NASA授權法案 促擴大美臺太空合作",
+      "summary": [
+        "自由時報：美國會透過NASA授權法案 促擴大美臺太空合作",
+        "公視新聞：美國會透過NASA授權法案 促擴大臺美民用太空合作",
+        "今周刊：美國會透過「NASA授權法案」促擴大臺美太空合作，待川普簽署…涵蓋衛星、大氣研究合作，外交部發聲"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美國會透過NASA授權法案 促擴大美臺太空合作",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678215"
+        },
+        {
+          "source": "公視新聞",
+          "title": "美國會透過NASA授權法案 促擴大臺美民用太空合作",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14dU5PLUxreDJiYnUwY2FodEk4SkhPYy1SUjJybXdIVC1OU0FTaGRQT3lzNG9sYXF3Rk5wNGRzM1QwRlk5MDgxblNXRDJKalE?oc=5"
+        },
+        {
+          "source": "今周刊",
+          "title": "美國會透過「NASA授權法案」促擴大臺美太空合作，待川普簽署…涵蓋衛星、大氣研究合作，外交部發聲",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkk2SlZqcnk4TlNNbk82UzRLaDZUbDBKNUN5Mzl5TUQ0ZFpNbGhrQU1EWkhGWWVKN2hxbFRrczJCNkVlcDZ3Y25ubkQ5WWFUYmtfQ3c3LVppZ01FdTRyajN2b3NoRDRoQVpfZW9YeUoySFVUQ3UtUlhzMV9LZmFtRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "愛馬仕邀鄭農軒打造藝術櫥窗- 日報",
       "summary": [
         "工商時報：愛馬仕邀鄭農軒打造藝術櫥窗- 日報",
@@ -131,7 +158,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "老師臺上講課學生臺下煮泡麵 網嘆「教育沉淪」校方回應了",
       "summary": [
         "中時新聞：老師臺上講課學生臺下煮泡麵 網嘆「教育沉淪」校方回應了",
@@ -152,7 +179,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "臺北馬拉松清晨起跑！市區多處道路管制 注意改道",
       "summary": [
         "自由時報：臺北馬拉松清晨起跑！市區多處道路管制 注意改道",
@@ -173,7 +200,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "川普混稱臺灣晶片「中國製造」　外媒示警影響",
       "summary": [
         "ETtoday：川普混稱臺灣晶片「中國製造」　外媒示警影響",
@@ -194,7 +221,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "《好聲音》女歌手癌逝享年40歲！抗癌6年…妹淚曝臨終仍在哼歌",
       "summary": [
         "ETtoday：《好聲音》女歌手癌逝享年40歲！抗癌6年…妹淚曝臨終仍在哼歌",
@@ -213,27 +240,6 @@
           "url": "https://ent.ltn.com.tw/news/breakingnews/5678232"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "日本透過新版安保3文書　美國務院：推進共同安全強化同盟",
-      "summary": [
-        "經濟日報：日本透過新版安保3文書　美國務院：推進共同安全強化同盟",
-        "自由時報：日本透過新版安保3文書 美國務院：推進共同安全強化同盟"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "日本透過新版安保3文書　美國務院：推進共同安全強化同盟",
-          "url": "https://money.udn.com/money/story/5599/9950997"
-        },
-        {
-          "source": "自由時報",
-          "title": "日本透過新版安保3文書 美國務院：推進共同安全強化同盟",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678212"
-        }
-      ]
     }
   ],
   "global": [
@@ -245,7 +251,7 @@
         "Nikkei Asia：澳洲內政部遭受網路攻擊",
         "BBC World：澳洲內政部遭受最新一波網路攻擊"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "Bloomberg Tech",
@@ -261,6 +267,11 @@
           "source": "BBC World",
           "title": "澳洲內政部遭受最新一波網路攻擊",
           "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian",
+          "title": "內政部、阿爾迪、凱馬特等最新受到網路攻擊的影響，澳洲正準備應對更多網路攻擊",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTGpuSF9qRmdDczB3M0FuaWNZN3RMV0lvSERQRFBGcnlueURySVVoYjJnQVVHdExHRDJDOFRHZ09XN01hRkw3N3lva3Y3TU9HU2xneU9HZ3hvWVcxZXNLMG8yT0FhNTREeS1IRkd2dnRTT2pQSXp0TW9fR0loNHZSaUk5anZ1TjV3WFlocm0xb2VNbHYwT25YTHFZSzVJWlpBbTY2ZTQybnNscEo4YXQ4VE5OMTNRSGR1Um50SVJfVzFUNEE4S0JjQ1JrRXFEMEZrdVdFMDF3ZHVrN3Bud1VF?oc=5"
         }
       ]
     },
@@ -308,16 +319,16 @@
     },
     {
       "rank": 4,
-      "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
+      "title": "香港IPO熱潮失去動力 600宗交易等待",
       "summary": [
-        "Bloomberg Markets：香港 IPO 熱潮失去動力 600 宗交易等待",
+        "Bloomberg Markets：香港IPO熱潮失去動力 600宗交易等待",
         "Investing.com：香港IPO熱潮陷入停滯，逾600家公司等待上市"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "香港 IPO 熱潮失去動力 600 宗交易等待",
+          "title": "香港IPO熱潮失去動力 600宗交易等待",
           "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting"
         },
         {
