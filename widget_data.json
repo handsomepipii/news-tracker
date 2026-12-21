@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 07:27",
+  "updated_at": "2026-12-22 07:57",
   "taiwan": [
     {
       "rank": 1,
@@ -51,6 +51,27 @@
     },
     {
       "rank": 3,
+      "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
+      "summary": [
+        "自由時報：美眾院透過晶片出口管制法案 將交由川普簽署",
+        "經濟日報：美眾院透過晶片出口管制法案 將交由川普簽署"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679857"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
+          "url": "https://money.udn.com/money/story/5599/9954455"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
       "summary": [
         "自由時報：黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
@@ -71,7 +92,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
       "summary": [
         "自由時報：Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
@@ -88,27 +109,6 @@
           "source": "經濟日報",
           "title": "Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
           "url": "https://money.udn.com/money/story/5599/9954396"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
-      "summary": [
-        "自由時報：美眾院透過晶片出口管制法案 將交由川普簽署",
-        "經濟日報：美眾院透過晶片出口管制法案 將交由川普簽署"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679857"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
-          "url": "https://money.udn.com/money/story/5599/9954455"
         }
       ]
     },
@@ -177,6 +177,27 @@
     },
     {
       "rank": 9,
+      "title": "廣達AI大將楊麒令拋震撼彈 明年1月4日卸職退休",
+      "summary": [
+        "自由時報：廣達AI大將楊麒令拋震撼彈 明年1月4日卸職退休",
+        "財訊：震撼彈！廣達AI大將楊麒令28年職涯告終 明年1月4日卸任退休"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "廣達AI大將楊麒令拋震撼彈 明年1月4日卸職退休",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679768"
+        },
+        {
+          "source": "財訊",
+          "title": "震撼彈！廣達AI大將楊麒令28年職涯告終 明年1月4日卸任退休",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6OWN2dlBoR1J3SkRhZGkyU2l5TlVLbERVS1hScUlkNGZibEc1RHVPLXpBaWJiVHB5X3BXUTNINmJkbjNMQno1dWtUQU1ZbVU5aXFTRTNKWHUyblUyMllrN1JKUEJOWVRrV0g1bm5LRzB4SlZsZDJFcWJ6Yw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "法國外長親入加薩運送援助物資  創開戰以來外長首例",
       "summary": [
         "自由時報：法國外長親入加薩運送援助物資  創開戰以來外長首例",
@@ -193,27 +214,6 @@
           "source": "經濟日報",
           "title": "法國外長親入加薩運送援助物資　創開戰以來外長首例",
           "url": "https://money.udn.com/money/story/5599/9954001"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "韓國大學生抗議國會彈劾大法院長 30多校5千人將上街遊行",
-      "summary": [
-        "自由時報：韓國大學生抗議國會彈劾大法院長 30多校5千人將上街遊行",
-        "經濟日報：韓國大學生抗議國會彈劾大法院長　30多校共5千人將上街遊行"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "韓國大學生抗議國會彈劾大法院長 30多校5千人將上街遊行",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679764"
-        },
-        {
-          "source": "經濟日報",
-          "title": "韓國大學生抗議國會彈劾大法院長　30多校共5千人將上街遊行",
-          "url": "https://money.udn.com/money/story/5599/9954003"
         }
       ]
     }
@@ -296,27 +296,6 @@
     },
     {
       "rank": 4,
-      "title": "貝魯特大爆炸案調查再推進 黎巴嫩前軍方高層遭逮捕",
-      "summary": [
-        "法廣RFI：貝魯特大爆炸案調查再推進 黎巴嫩前軍方高層遭逮捕",
-        "Financial Times：黎巴嫩因貝魯特港口爆炸案逮捕前高階官員"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "貝魯特大爆炸案調查再推進 黎巴嫩前軍方高層遭逮捕",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261221-%E8%B2%9D%E9%AD%AF%E7%89%B9%E6%B8%AF%E7%88%86%E7%82%B8%E6%A1%88%E8%AA%BF%E6%9F%A5%E5%86%8D%E6%8E%A8%E9%80%B2-%E9%BB%8E%E5%89%8D%E8%BB%8D%E6%96%B9%E9%AB%98%E5%B1%A4%E9%81%AD%E9%80%AE%E6%8D%95"
-        },
-        {
-          "source": "Financial Times",
-          "title": "黎巴嫩因貝魯特港口爆炸案逮捕前高階官員",
-          "url": "https://www.ft.com/content/d0337b2d-c50f-4ef7-a477-2f04a6c43d6e?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "OpenAI 將為精選客戶提供強大的未釋出人工智慧模型",
       "summary": [
         "Bloomberg Tech：OpenAI 將為精選客戶提供強大的未釋出人工智慧模型",
@@ -337,7 +316,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
       "summary": [
         "Bloomberg Tech：納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
@@ -358,7 +337,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "SpaceX 股價週一觸及川普帳戶，早於預期",
       "summary": [
         "CNBC：SpaceX 股價週一觸及川普帳戶，早於預期",
@@ -379,7 +358,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
       "summary": [
         "Investing.com：黃仁勳向英偉達員工道歉，稱他“全力以赴”",
@@ -400,7 +379,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
       "summary": [
         "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
@@ -421,7 +400,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
       "summary": [
         "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
@@ -438,6 +417,27 @@
           "source": "Investing.com",
           "title": "SpaceX 發射第 16 艘星際飛船，目標是首次「塔式捕獲」整艘太空船",
           "url": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
+      "summary": [
+        "BBC World：英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
+        "Investing.com：國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Investing.com",
+          "title": "國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
+          "url": "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049"
         }
       ]
     }
