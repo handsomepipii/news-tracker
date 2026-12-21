@@ -1,40 +1,8 @@
 {
-  "updated_at": "2026-12-22 03:27",
+  "updated_at": "2026-12-22 03:57",
   "taiwan": [
     {
       "rank": 1,
-      "title": "Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
-      "summary": [
-        "自由時報：Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
-        "經濟日報：Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
-        "ETtoday：Booking.com使用者護照、身分證恐外洩　第三方供應商爆資安事件"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679434"
-        },
-        {
-          "source": "經濟日報",
-          "title": "Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
-          "url": "https://money.udn.com/money/story/5599/9953384"
-        },
-        {
-          "source": "ETtoday",
-          "title": "Booking.com使用者護照、身分證恐外洩　第三方供應商爆資安事件",
-          "url": "https://www.ettoday.net/news/20261221/3292524.htm"
-        },
-        {
-          "source": "科技新報",
-          "title": "Booking.com 第三方供應商爆資安事件，使用者個資恐外洩",
-          "url": "https://infosecu.technews.tw/2026/12/21/booking-com-third-party-supplier-security-incident-user-data-leak/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "馬來西亞內閣改組 防長接任副首相、安華兼掌內政部",
       "summary": [
         "自由時報：馬來西亞內閣改組 防長接任副首相、安華兼掌內政部",
@@ -61,70 +29,28 @@
       ]
     },
     {
+      "rank": 2,
+      "title": "以色列新總理首度與埃及總統通話 商討瓦解哈瑪斯",
+      "summary": [
+        "自由時報：以色列新總理首度與埃及總統通話 商討瓦解哈瑪斯",
+        "經濟日報：以色列新總理首度與埃及總統通話　商討瓦解哈瑪斯"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "以色列新總理首度與埃及總統通話 商討瓦解哈瑪斯",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679763"
+        },
+        {
+          "source": "經濟日報",
+          "title": "以色列新總理首度與埃及總統通話　商討瓦解哈瑪斯",
+          "url": "https://money.udn.com/money/story/5599/9954002"
+        }
+      ]
+    },
+    {
       "rank": 3,
-      "title": "傳張麗善接新北副市長 侯友宜：完全尊重李四川規劃",
-      "summary": [
-        "自由時報：傳張麗善接新北副市長 侯友宜：完全尊重李四川規劃",
-        "ETtoday：國軍上將人事洗牌！傳鄭榮豐轉軍備副部長、黃志偉掌空軍"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "傳張麗善接新北副市長 侯友宜：完全尊重李四川規劃",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5679435"
-        },
-        {
-          "source": "ETtoday",
-          "title": "國軍上將人事洗牌！傳鄭榮豐轉軍備副部長、黃志偉掌空軍",
-          "url": "https://www.ettoday.net/news/20261221/3292628.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "真主黨反政府集會爆槍擊1死多傷，聯合國維和部隊將撤軍加劇黎巴嫩暴力擔憂",
-      "summary": [
-        "關鍵評論網：真主黨反政府集會爆槍擊1死多傷，聯合國維和部隊將撤軍加劇黎巴嫩暴力擔憂",
-        "公視新聞：黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "關鍵評論網",
-          "title": "真主黨反政府集會爆槍擊1死多傷，聯合國維和部隊將撤軍加劇黎巴嫩暴力擔憂",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwNmx0QjFva3plUDJ2aEg5dC1ZbHpPR2p5SDU1REgzVkFqTTQxSTRwWDZZSGFiY0duQzF0TGlnSU84SDJMYW5TVHc0WEw4UTU0bUNxTQ?oc=5"
-        },
-        {
-          "source": "公視新聞",
-          "title": "黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pdmFOdDJCZmJTTUFuQ2t4RE9rYnpiWDBVNFlpMVlkeGZ5MWg5WUhqNkkwbkgyVDJvNTd6QzQ5WVpVYlJIWS1VVVZFREMyWWM?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "國泰世華網銀遭駭客攻擊！國泰金發布重大訊息，委請外部資安專家介入調查",
-      "summary": [
-        "公開資訊觀測站重訊：國泰世華網銀遭駭客攻擊！國泰金發布重大訊息，委請外部資安專家介入調查",
-        "自由時報：國泰世華網銀遭境外駭客攻擊 金管會要求全面清查12/30前函報"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "國泰世華網銀遭駭客攻擊！國泰金發布重大訊息，委請外部資安專家介入調查",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UVG1oR2F5dGFhampGaU5fU0ZncThwWjJBQ01JT3ZjaVhEanFfQzhYM0lzallQSzZvUGY3MDlNM1BTU3VPNlNqeGJ1V0txLWN0dUE?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "國泰世華網銀遭境外駭客攻擊 金管會要求全面清查12/30前函報",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679723"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
       "summary": [
         "自由時報：東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
@@ -145,7 +71,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
       "title": "資安署揭委外廠商遭駭事件，駭客盜用廠商客服帳號企圖以DLL側載攻擊入侵機關",
       "summary": [
         "iThome：資安署揭委外廠商遭駭事件，駭客盜用廠商客服帳號企圖以DLL側載攻擊入侵機關",
@@ -166,49 +92,28 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "鍾明軒遭王世堅嗆「小人」再反擊！揪昔投票紀錄　痛批言行不一",
+      "rank": 5,
+      "title": "桃園副市長從臺東借將？傳張善政全力勸進饒慶鈴",
       "summary": [
-        "ETtoday：鍾明軒遭王世堅嗆「小人」再反擊！揪昔投票紀錄　痛批言行不一",
-        "中時新聞：遭疑反廢死雙標王世堅火大回嗆「別唧唧喳喳」 鍾明軒反擊了- 政治"
+        "自由時報：桃園副市長從臺東借將？傳張善政全力勸進饒慶鈴",
+        "ETtoday：國軍上將人事洗牌！傳鄭榮豐轉軍備副部長、黃志偉掌空軍"
       ],
       "media_count": 2,
       "links": [
+        {
+          "source": "自由時報",
+          "title": "桃園副市長從臺東借將？傳張善政全力勸進饒慶鈴",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5679748"
+        },
         {
           "source": "ETtoday",
-          "title": "鍾明軒遭王世堅嗆「小人」再反擊！揪昔投票紀錄　痛批言行不一",
-          "url": "https://star.ettoday.net/news/3292478"
-        },
-        {
-          "source": "中時新聞",
-          "title": "遭疑反廢死雙標王世堅火大回嗆「別唧唧喳喳」 鍾明軒反擊了- 政治",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LQ2pBaWsyYUF6bmt2cXRpWUZ2ci1LcEdSV3lrR3hqaWV3Q2VvZTNkdl8wS0YzTWVvWU40eFpvUXlTelVmel9Ua2c3UWZEUElBRngyd0VnekJRSUFFa0Z3T2RBZVM5UHF3SV9YOEln?oc=5"
+          "title": "國軍上將人事洗牌！傳鄭榮豐轉軍備副部長、黃志偉掌空軍",
+          "url": "https://www.ettoday.net/news/20261221/3292628.htm"
         }
       ]
     },
     {
-      "rank": 9,
-      "title": "12／21群益早安｜全球財經時事深度解說- 證券",
-      "summary": [
-        "工商時報：12／21群益早安｜全球財經時事深度解說- 證券",
-        "商業周刊：全球金融市場評論"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "12／21群益早安｜全球財經時事深度解說- 證券",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DUmY3cW1SWGFoZnlsLV9GUEIwQl9ITUZBdnpBUWZWSTJQQmR6OXZOX096UkdIRHFINnp6WDNoeDdxWVIzbUpYb2o4MnBXbmYxSmxjREZ0TGI2MWwxdWx3?oc=5"
-        },
-        {
-          "source": "商業周刊",
-          "title": "全球金融市場評論",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtWk5RYkQzQzNyMldzcHhHSERNT2hhYmhHcFlZWG5yVnRGSkJjT0xXVHQ3WHE1S1dGSGdnaUdPRmVIblJrSkN1ZVg4aTV1VmMya0NzOG9oZFg4YlRvUDU2OHhxRmNxbzNuSmFBZDFzV3ZIQ3NES2N6bk5ubG1vQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 6,
       "title": "微軟執行長示警AI助長網攻 籲開發低成本資安防護工具",
       "summary": [
         "自由時報：微軟執行長示警AI助長網攻 籲開發低成本資安防護工具",
@@ -225,6 +130,90 @@
           "source": "經濟日報",
           "title": "微軟執行長示警AI助長網攻　籲開發低成本資安防護工具",
           "url": "https://money.udn.com/money/story/5599/9953445"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "天氣/下波冷空氣強度升級 耶誕節後更凍.更低溫｜氣象主播 吳軒彤｜午間氣象｜TVBS新聞20261221 @TVBSNEWS01",
+      "summary": [
+        "TVBS新聞：天氣/下波冷空氣強度升級 耶誕節後更凍.更低溫｜氣象主播 吳軒彤｜午間氣象｜TVBS新聞20261221 @TVBSNEWS01",
+        "商業周刊：冷氣團何時減弱？聖誕節恐更冷！低溫特報、一週天氣一次看"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TVBS新聞",
+          "title": "天氣/下波冷空氣強度升級 耶誕節後更凍.更低溫｜氣象主播 吳軒彤｜午間氣象｜TVBS新聞20261221 @TVBSNEWS01",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6eTlvcVFfa1JKVzU1YlA1cEJDRWdQX1ZreEJpZEthdkdxanJLbzJlZnFsTkIzRmVJZFR3LU5nQ05DcV9TVVMxeTJJZVVSNHZ0SHg4TWF3?oc=5"
+        },
+        {
+          "source": "商業周刊",
+          "title": "冷氣團何時減弱？聖誕節恐更冷！低溫特報、一週天氣一次看",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mM1E2OFdDb3kwVmxtUmk3MmJqcEdZU0xNYWlmdjhMWEtxVUtXaFJwbGxwaEx0NllwektDdmlkTU1BZFQxakJQVTF2UWd3V1QtMjgwQ096dmRROF9hN3V4MVlB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "微軟為因應AI產生資安新挑戰將後量子密碼學時程提前至2027年底",
+      "summary": [
+        "癮科技Cool3c：微軟為因應AI產生資安新挑戰將後量子密碼學時程提前至2027年底",
+        "經濟日報：微軟宣佈 將後量子密碼學目標時程提前至2027年底"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "癮科技Cool3c",
+          "title": "微軟為因應AI產生資安新挑戰將後量子密碼學時程提前至2027年底",
+          "url": "https://www.cool3c.com/article/255027"
+        },
+        {
+          "source": "經濟日報",
+          "title": "微軟宣佈 將後量子密碼學目標時程提前至2027年底",
+          "url": "https://money.udn.com/money/story/5599/9953556"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "國泰世華網銀遭駭客攻擊！國泰金發布重大訊息，委請外部資安專家介入調查",
+      "summary": [
+        "公開資訊觀測站重訊：國泰世華網銀遭駭客攻擊！國泰金發布重大訊息，委請外部資安專家介入調查",
+        "自由時報：國泰世華網銀遭境外駭客攻擊 金管會要求全面清查12/30前函報"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "國泰世華網銀遭駭客攻擊！國泰金發布重大訊息，委請外部資安專家介入調查",
+          "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQZ3V4ZFl1SGJVOHllMkpMSldmb09ZM09Mb0dnQ0EzSmlvQmpmaDU5WS1rYmxaV3dKRTFNU2JLYjA2b1pjWmd6cDNoVERXUEpIRUV2MTRrZ1Btb0pvaklienhwYmZpa2NyQkx3bHVrN2Y2dWlmbWgtTTRLVTFtckgwRnZER1prX1ZOM2hadkJYa2FnVjR2dDZkZ3RzTlZzTjA1dlp6c0swQS1hQnJOXzZLTm43eWFnYlotVUV2SG96dlJETmhEaDVhYzAtYmYwV0RsN09iaGZ6MWFyLXl0YkNiSlcyOW01U0pWSWd0T01NdWp0OFc5T0VRTGNDZFQ2SjM1WU5nT1drVjR3MzdFbHY5ZlRrNzVsYlU0RThVVEROb05WWlowUEFIN3l5S1NnM2FWUUV1bnBGTnl4Q1N6QjBoSE5DUXMwRkpraDNYTmZYWWlDc2NRZU5WUExaZUR5aVc4aTcyUnBPYWtpTEkycHgyRFg0WTdyQnZJMG5OOFU0ajg4Z0gyMjhJZGlKMVJJNE4tdk4yOGxMRUp6LWVFajdSWXJYdlBNODkxMEhGVkpsZzRXX1ExeDY3SloyaW0wTFAwbFVCMm1GV3V3UjlHUU1Ic0ZDR3FKUQ?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "國泰世華網銀遭境外駭客攻擊 金管會要求全面清查12/30前函報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679723"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Booking.com使用者護照、身分證恐外洩　第三方供應商爆資安事件",
+      "summary": [
+        "ETtoday：Booking.com使用者護照、身分證恐外洩　第三方供應商爆資安事件",
+        "科技新報：Booking.com 第三方供應商爆資安事件，使用者個資恐外洩"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "Booking.com使用者護照、身分證恐外洩　第三方供應商爆資安事件",
+          "url": "https://www.ettoday.net/news/20261221/3292524.htm"
+        },
+        {
+          "source": "科技新報",
+          "title": "Booking.com 第三方供應商爆資安事件，使用者個資恐外洩",
+          "url": "https://infosecu.technews.tw/2026/12/21/booking-com-third-party-supplier-security-incident-user-data-leak/"
         }
       ]
     }
