@@ -1,40 +1,8 @@
 {
-  "updated_at": "2026-12-21 21:29",
+  "updated_at": "2026-12-21 21:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "川普晶片製造說惹議，美參議員：實際製造晶片是臺灣",
-      "summary": [
-        "科技新報：川普晶片製造說惹議，美參議員：實際製造晶片是臺灣",
-        "中時新聞：川普稱臺灣製晶片「是中國製」！福斯記者批：宛如一槍未發拱手讓出臺灣- 國際",
-        "經濟日報：美議員糾正川普：輝達晶片是臺灣製造 但恐淪中共攻臺利器"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "川普晶片製造說惹議，美參議員：實際製造晶片是臺灣",
-          "url": "https://technews.tw/2026/12/21/trump-chip-remarks-controversy-taiwan-produces-chips/"
-        },
-        {
-          "source": "中時新聞",
-          "title": "川普稱臺灣製晶片「是中國製」！福斯記者批：宛如一槍未發拱手讓出臺灣- 國際",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VUUp0RHV0b0lLUUhHM3ZlMHM5c2FfY0NDYjhrLWZJaTNVaUE5UE9ENVhsVUlfT0J6c3BnMmZHX2pHeUMtUmpYXzl3SHFSN1BOVklFcHVFQUUtWDdoWkctT2RQdGpNNmM1OGFfcDVn?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美議員糾正川普：輝達晶片是臺灣製造 但恐淪中共攻臺利器",
-          "url": "https://money.udn.com/money/story/5599/9952664"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川普稱臺灣晶片是中國製造　綠黨團：張冠李戴！臺灣人聽不下去",
-          "url": "https://www.ettoday.net/news/20261221/3292376.htm"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
       "summary": [
         "自由時報：Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
@@ -66,7 +34,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "華郵：從白宮晶圓獻禮到國安風暴　黃仁勳與川普交情受考驗",
       "summary": [
         "經濟日報：華郵：從白宮晶圓獻禮到國安風暴　黃仁勳與川普交情受考驗",
@@ -89,6 +57,33 @@
           "source": "科技新報",
           "title": "華郵：從白宮晶圓獻禮到國安風暴，黃仁勳與川普交情受考驗",
           "url": "https://technews.tw/2026/12/21/washington-post-jensen-huang-trump-friendship-tested-national-security/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "川普稱臺灣製晶片「是中國製」！福斯記者批：宛如一槍未發拱手讓出臺灣- 國際",
+      "summary": [
+        "中時新聞：川普稱臺灣製晶片「是中國製」！福斯記者批：宛如一槍未發拱手讓出臺灣- 國際",
+        "經濟日報：美議員糾正川普：輝達晶片是臺灣製造 但恐淪中共攻臺利器",
+        "ETtoday：川普稱臺灣晶片是中國製造　綠黨團：張冠李戴！臺灣人聽不下去"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "中時新聞",
+          "title": "川普稱臺灣製晶片「是中國製」！福斯記者批：宛如一槍未發拱手讓出臺灣- 國際",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VUUp0RHV0b0lLUUhHM3ZlMHM5c2FfY0NDYjhrLWZJaTNVaUE5UE9ENVhsVUlfT0J6c3BnMmZHX2pHeUMtUmpYXzl3SHFSN1BOVklFcHVFQUUtWDdoWkctT2RQdGpNNmM1OGFfcDVn?oc=5"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美議員糾正川普：輝達晶片是臺灣製造 但恐淪中共攻臺利器",
+          "url": "https://money.udn.com/money/story/5599/9952664"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川普稱臺灣晶片是中國製造　綠黨團：張冠李戴！臺灣人聽不下去",
+          "url": "https://www.ettoday.net/news/20261221/3292376.htm"
         }
       ]
     },
