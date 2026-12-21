@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 14:26",
+  "updated_at": "2026-12-21 14:57",
   "taiwan": [
     {
       "rank": 1,
@@ -116,27 +116,6 @@
     },
     {
       "rank": 5,
-      "title": "緩解天然氣短缺　伊朗宣佈22日政府機關停擺一天",
-      "summary": [
-        "自由時報：緩解天然氣短缺　伊朗宣佈22日政府機關停擺一天",
-        "經濟日報：緩解天然氣短缺　伊朗宣佈22日政府機關停擺一天"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "緩解天然氣短缺　伊朗宣佈22日政府機關停擺一天",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678853"
-        },
-        {
-          "source": "經濟日報",
-          "title": "緩解天然氣短缺　伊朗宣佈22日政府機關停擺一天",
-          "url": "https://money.udn.com/money/story/5599/9952223"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係",
       "summary": [
         "自由時報：國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係",
@@ -157,7 +136,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "殺2警因重度酒癮兩死改判無期／徐國勇痛心︰司法不能孤立於民意",
       "summary": [
         "自由時報：殺2警因重度酒癮兩死改判無期／徐國勇痛心︰司法不能孤立於民意",
@@ -178,7 +157,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "高雄街頭驚傳槍響！知名角頭「細漢達達」身中5槍不治",
       "summary": [
         "中時新聞：高雄街頭驚傳槍響！知名角頭「細漢達達」身中5槍不治",
@@ -199,7 +178,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂",
       "summary": [
         "經濟日報：真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂",
@@ -220,7 +199,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "彰化芳苑工業區塑膠回收廠大火 黑煙10公里外可見、暫無傷亡 | 江勳紘 | 風生活",
       "summary": [
         "風傳媒：彰化芳苑工業區塑膠回收廠大火 黑煙10公里外可見、暫無傷亡 | 江勳紘 | 風生活",
@@ -239,43 +218,32 @@
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83Z2NBVlpvYlY2cHpIeTJldDVUUnk2MXBxS1RGenR5c3dvc0R6YmxhNGlFeEhOazRubnQ4blo5N3JfeXQxWEJTUHFMUUZvcU0?oc=5"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "學生花300看天后演出  張惠妹唱翻建中傳只拿10萬",
+      "summary": [
+        "自由時報：學生花300看天后演出  張惠妹唱翻建中傳只拿10萬",
+        "ETtoday：張惠妹唱翻建中傳只拿10萬！學生花300看天后演出　爆大巨蛋檔期"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "學生花300看天后演出  張惠妹唱翻建中傳只拿10萬",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5678875"
+        },
+        {
+          "source": "ETtoday",
+          "title": "張惠妹唱翻建中傳只拿10萬！學生花300看天后演出　爆大巨蛋檔期",
+          "url": "https://star.ettoday.net/news/3292117"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "因英偉達引發爭議，參議院透過晶片出口管制法案",
-      "summary": [
-        "Washington Post：因英偉達引發爭議，參議院透過晶片出口管制法案",
-        "Investing.com：美國參議院因英偉達擔憂而透過出口管制立法",
-        "Nikkei Asia：美國參議院因英偉達擔憂而透過出口管制立法"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "因英偉達引發爭議，參議院透過晶片出口管制法案",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美國參議院因英偉達擔憂而透過出口管制立法",
-          "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "美國參議院因英偉達擔憂而透過出口管制立法",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5"
-        },
-        {
-          "source": "The Guardian",
-          "title": "美國參議院因英偉達擔憂而透過出口管制法案",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "在特工追求自己的目標後，OpenAI 停止了實驗性人工智慧",
       "summary": [
         "Bloomberg Tech：在特工追求自己的目標後，OpenAI 停止了實驗性人工智慧",
@@ -302,7 +270,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "馬來西亞國陣撤回對安瓦爾政府的支援",
       "summary": [
         "Bloomberg Markets：馬來西亞國陣撤回對安瓦爾政府的支援",
@@ -325,6 +293,33 @@
           "source": "MarketWatch",
           "title": "馬來西亞國陣聯盟撤回對總理的支援",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTljZ2liVFdBR0ZMVmg4NnVoOE9pRld6enV0alRXOWJCYmVCcFFkYUlSdU9uMUhXTG1TQzF6RXBrX3VFNDQxdnhJSjZlSkNxX1NnY0lidHNpS0ZJSmlNM2JaYmFfeWs1N01VMkRSa3RScWpDV3RKMzVMekQ1ZUh2aXRZUV93OGlTOXAxOEViMTQ4czN4T1ZsRGRsTjNxYkFpTW5jTHdodm50TWMzN2F0SjVQRWg1d3lUYkJOZWNiejhYOXlpNnpfRg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "美國參議院因英偉達擔憂而透過出口管制立法",
+      "summary": [
+        "Investing.com：美國參議院因英偉達擔憂而透過出口管制立法",
+        "Nikkei Asia：美國參議院因英偉達擔憂而透過出口管制立法",
+        "The Guardian：美國參議院因英偉達擔憂而透過出口管制法案"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "美國參議院因英偉達擔憂而透過出口管制立法",
+          "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "美國參議院因英偉達擔憂而透過出口管制立法",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "title": "美國參議院因英偉達擔憂而透過出口管制法案",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
         }
       ]
     },
