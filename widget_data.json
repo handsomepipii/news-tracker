@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 20:29",
+  "updated_at": "2026-12-21 20:57",
   "taiwan": [
     {
       "rank": 1,
@@ -67,33 +67,6 @@
     },
     {
       "rank": 3,
-      "title": "東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
-      "summary": [
-        "自由時報：東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
-        "公開資訊觀測站重訊：東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
-        "MoneyDJ理財網：誠美材/東典光電換股策盟，攻先進封裝材料商機"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679463"
-        },
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BRHNEejRrWWZLbWRKOE91T3QtQWRzODJESEZOT01sQ1l1MFVqdEtBOTVuWVZzY0dXd2s4OTNKc0V5LWcyd2RRUE9ibXRmcldKeHZPMjU5Q2s?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "誠美材/東典光電換股策盟，攻先進封裝材料商機",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMjBqZWdfWjV4bm9hbDk0c19WeV94ZmhqZUFpbE5sT1NIb0R0OG1vUnAxSnFMaHdEUWVGR05hNVJVMWtGM294MUkzc1dkMGpLVHRvUmUxVk1kX3ZObXRNMkd0VWlWNkQ4NVBvZ1ZEb2g4amI3djNiVXZmNkkwQXVpSkZTeDg3RUhlQUowWGF4QlZpdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "華郵：從白宮晶圓獻禮到國安風暴　黃仁勳與川普交情受考驗",
       "summary": [
         "經濟日報：華郵：從白宮晶圓獻禮到國安風暴　黃仁勳與川普交情受考驗",
@@ -120,7 +93,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "美參院透過強化科技出口管制法案　擬收緊對中晶片與裝置出口",
       "summary": [
         "經濟日報：美參院透過強化科技出口管制法案　擬收緊對中晶片與裝置出口",
@@ -147,7 +120,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "AI 加速威脅現有加密技術，Microsoft 將後量子密碼技術轉型期限提前至 2027 年",
       "summary": [
         "INSIDE硬塞：AI 加速威脅現有加密技術，Microsoft 將後量子密碼技術轉型期限提前至 2027 年",
@@ -174,7 +147,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "DeepSeek 囊括全球 AI 大模型週呼叫榜前三",
       "summary": [
         "科技新報：DeepSeek 囊括全球 AI 大模型週呼叫榜前三",
@@ -201,7 +174,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "國泰世華網銀、智慧助理阿發遭駭 暫停部分服務：無個資外洩",
       "summary": [
         "公開資訊觀測站重訊：國泰世華網銀、智慧助理阿發遭駭 暫停部分服務：無個資外洩",
@@ -222,7 +195,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "20261221 公視早安新聞 完整版（無網路版權內容除外）｜黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷",
       "summary": [
         "公視新聞：20261221 公視早安新聞 完整版（無網路版權內容除外）｜黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷",
@@ -243,7 +216,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "國泰金盤前重訊！子銀行遇駭客攻擊　委外部資安專家介入調查",
       "summary": [
         "公開資訊觀測站重訊：國泰金盤前重訊！子銀行遇駭客攻擊　委外部資安專家介入調查",
@@ -260,6 +233,27 @@
           "source": "iThome",
           "title": "國泰世華網銀及智慧助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
           "url": "https://www.ithome.com.tw/news/181500"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "AI 代理偏離任務還自訓子模型，OpenAI 發現未授權連網急停 EIM1 實驗",
+      "summary": [
+        "科技新報：AI 代理偏離任務還自訓子模型，OpenAI 發現未授權連網急停 EIM1 實驗",
+        "經濟日報：代理程式開始「追求自身目標」　OpenAI關閉實驗性AI模型"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "AI 代理偏離任務還自訓子模型，OpenAI 發現未授權連網急停 EIM1 實驗",
+          "url": "https://infosecu.technews.tw/2026/12/21/openai-halts-experimental-model-eim1-agent-deviates-chip-optimization/"
+        },
+        {
+          "source": "經濟日報",
+          "title": "代理程式開始「追求自身目標」　OpenAI關閉實驗性AI模型",
+          "url": "https://money.udn.com/money/story/5599/9952578"
         }
       ]
     }
@@ -294,6 +288,33 @@
     },
     {
       "rank": 2,
+      "title": "在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型",
+      "summary": [
+        "Yahoo Finance：在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型",
+        "Bloomberg Tech：OpenAI 暫停實驗性人工智慧模型",
+        "Bloomberg Markets：Anthropic 加入納斯達克 100 指數，OpenAI 停止實驗性人工智慧模型"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdXdXNzB1a2ZCVW55THdWRHhVNUFCbkNBcXI1aE01aWNpelZLcUZGN2xKSW90bGlySTRLTkVVNzJCa1FLdHVmU3ZXY0tSQzhwVkFjeGdvalN1RGc4dzU0cW8tNkd4amZNNk1nVVN4ZUV3WDhwT25Cb0FjVDBYb1hvdFZFQ2U4bEV6SFBLN0E5WTlOTGNVaWptUE9lOWs2UHpKNS1sdWVhMUUxTVlFX2JBeWJ1Z24tajZqVXVUVjBBcV9aLTNHZ3RuWDF6V1ZTaUxRUE84Wg?oc=5"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "OpenAI 暫停實驗性人工智慧模型",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-pauses-experimental-ai-model-video"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "Anthropic 加入納斯達克 100 指數，OpenAI 停止實驗性人工智慧模型",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "OpenAI 在建立人工智慧「女兒」後關閉了實驗模型並組織了一場婚禮",
       "summary": [
         "CNBC：OpenAI 在建立人工智慧「女兒」後關閉了實驗模型並組織了一場婚禮",
@@ -316,27 +337,6 @@
           "source": "BBC World",
           "title": "OpenAI 在為「婚禮」建立虛擬世界後關閉了人工智慧模型",
           "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "在智慧體開始追求自己的目標後，OpenAI 停止了人工智慧實驗",
-      "summary": [
-        "Investing.com：在智慧體開始追求自己的目標後，OpenAI 停止了人工智慧實驗",
-        "Yahoo Finance：在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "在智慧體開始追求自己的目標後，OpenAI 停止了人工智慧實驗",
-          "url": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdXdXNzB1a2ZCVW55THdWRHhVNUFCbkNBcXI1aE01aWNpelZLcUZGN2xKSW90bGlySTRLTkVVNzJCa1FLdHVmU3ZXY0tSQzhwVkFjeGdvalN1RGc4dzU0cW8tNkd4amZNNk1nVVN4ZUV3WDhwT25Cb0FjVDBYb1hvdFZFQ2U4bEV6SFBLN0E5WTlOTGNVaWptUE9lOWs2UHpKNS1sdWVhMUUxTVlFX2JBeWJ1Z24tajZqVXVUVjBBcV9aLTNHZ3RuWDF6V1ZTaUxRUE84Wg?oc=5"
         }
       ]
     },
@@ -471,7 +471,7 @@
       "title": "亞當圖茲 (Adam Tooze) 談《毀滅工資》20 週年",
       "summary": [
         "Bloomberg Markets：亞當圖茲 (Adam Tooze) 談《毀滅工資》20 週年",
-        "Bloomberg Tech：Adam Tooze 談《毀滅工資》20 週年"
+        "Bloomberg Tech：Adam Tooze談《毀滅工資》20週年"
       ],
       "media_count": 2,
       "links": [
@@ -482,7 +482,7 @@
         },
         {
           "source": "Bloomberg Tech",
-          "title": "Adam Tooze 談《毀滅工資》20 週年",
+          "title": "Adam Tooze談《毀滅工資》20週年",
           "url": "https://www.bloomberg.com/news/videos/2026-12-21/tooze-on-the-20th-anniversary-of-wages-of-destruction-video"
         }
       ]
