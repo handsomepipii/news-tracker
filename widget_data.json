@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 17:27",
+  "updated_at": "2026-12-21 17:57",
   "taiwan": [
     {
       "rank": 1,
@@ -35,28 +35,33 @@
     },
     {
       "rank": 2,
-      "title": "真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂",
+      "title": "Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
       "summary": [
-        "經濟日報：真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂",
-        "公視新聞：20261221 公視早安新聞 完整版（無網路版權內容除外）｜黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷",
-        "關鍵評論網：真主黨反政府集會爆槍擊1死多傷，聯合國維和部隊將撤軍加劇黎巴嫩暴力擔憂"
+        "自由時報：Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
+        "經濟日報：Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
+        "ETtoday：Booking.com使用者護照、身分證恐外洩　第三方供應商爆資安事件"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
+          "source": "自由時報",
+          "title": "Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679434"
+        },
+        {
           "source": "經濟日報",
-          "title": "真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂",
-          "url": "https://money.udn.com/money/story/5599/9952243"
+          "title": "Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
+          "url": "https://money.udn.com/money/story/5599/9953384"
         },
         {
-          "source": "公視新聞",
-          "title": "20261221 公視早安新聞 完整版（無網路版權內容除外）｜黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aN3pReXJzdFRoQ3FYZnRkcVBHNlJ3Wk5qZkkyNVlnZUx5UlVFX1V1WnY0TDE4bzdvRlVjZE9aa012dDhtd0pYNk5ISQ?oc=5"
+          "source": "ETtoday",
+          "title": "Booking.com使用者護照、身分證恐外洩　第三方供應商爆資安事件",
+          "url": "https://www.ettoday.net/news/20261221/3292524.htm"
         },
         {
-          "source": "關鍵評論網",
-          "title": "真主黨反政府集會爆槍擊1死多傷，聯合國維和部隊將撤軍加劇黎巴嫩暴力擔憂",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwNmx0QjFva3plUDJ2aEg5dC1ZbHpPR2p5SDU1REgzVkFqTTQxSTRwWDZZSGFiY0duQzF0TGlnSU84SDJMYW5TVHc0WEw4UTU0bUNxTQ?oc=5"
+          "source": "科技新報",
+          "title": "Booking.com 第三方供應商爆資安事件，使用者個資恐外洩",
+          "url": "https://infosecu.technews.tw/2026/12/21/booking-com-third-party-supplier-security-incident-user-data-leak/"
         }
       ]
     },
@@ -197,33 +202,6 @@
     },
     {
       "rank": 8,
-      "title": "Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
-      "summary": [
-        "自由時報：Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
-        "經濟日報：Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
-        "ETtoday：Booking.com使用者護照、身分證恐外洩　第三方供應商爆資安事件"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679434"
-        },
-        {
-          "source": "經濟日報",
-          "title": "Booking.com第三方供應商爆資安事件 使用者個資恐外洩",
-          "url": "https://money.udn.com/money/story/5599/9953384"
-        },
-        {
-          "source": "ETtoday",
-          "title": "Booking.com使用者護照、身分證恐外洩　第三方供應商爆資安事件",
-          "url": "https://www.ettoday.net/news/20261221/3292524.htm"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "國泰世華網銀、智慧助理阿發遭駭 暫停部分服務：無個資外洩",
       "summary": [
         "公開資訊觀測站重訊：國泰世華網銀、智慧助理阿發遭駭 暫停部分服務：無個資外洩",
@@ -244,23 +222,44 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "殺2警因重度酒癮兩死改判無期／徐國勇痛心︰司法不能孤立於民意",
+      "rank": 9,
+      "title": "彰化芳苑工業區塑膠回收廠大火 黑煙10公里外可見、暫無傷亡 | 江勳紘 | 風生活",
       "summary": [
-        "自由時報：殺2警因重度酒癮兩死改判無期／徐國勇痛心︰司法不能孤立於民意",
-        "關鍵評論網：臺南殺警案為何死刑改判無期？酒癮與喝醉差在哪？「無期不得假釋」修法一次看懂"
+        "風傳媒：彰化芳苑工業區塑膠回收廠大火 黑煙10公里外可見、暫無傷亡 | 江勳紘 | 風生活",
+        "公視新聞：彰化芳苑工業區塑膠回收廠火警 幸未波及鄰近廠房"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "風傳媒",
+          "title": "彰化芳苑工業區塑膠回收廠大火 黑煙10公里外可見、暫無傷亡 | 江勳紘 | 風生活",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFOG1vQkhkdG5hNnZka190cEhjMzA0elhGOU5ScUJrTXJLQmxJMkhKZkVoUjdPWGlWM3dCdFQweDdNVDBiYTU3dkRmTUNkSFpa?oc=5"
+        },
+        {
+          "source": "公視新聞",
+          "title": "彰化芳苑工業區塑膠回收廠火警 幸未波及鄰近廠房",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83Z2NBVlpvYlY2cHpIeTJldDVUUnk2MXBxS1RGenR5c3dvc0R6YmxhNGlFeEhOazRubnQ4blo5N3JfeXQxWEJTUHFMUUZvcU0?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "學生花300看天后演出  張惠妹唱翻建中傳只拿10萬",
+      "summary": [
+        "自由時報：學生花300看天后演出  張惠妹唱翻建中傳只拿10萬",
+        "ETtoday：張惠妹唱翻建中傳只拿10萬！學生花300看天后演出　爆大巨蛋檔期"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "殺2警因重度酒癮兩死改判無期／徐國勇痛心︰司法不能孤立於民意",
-          "url": "https://news.ltn.com.tw/news/society/paper/1783101"
+          "title": "學生花300看天后演出  張惠妹唱翻建中傳只拿10萬",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5678875"
         },
         {
-          "source": "關鍵評論網",
-          "title": "臺南殺警案為何死刑改判無期？酒癮與喝醉差在哪？「無期不得假釋」修法一次看懂",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wcEVFZ3BpeDNWSFA0WXdqNnotY2JadDlNZTQxWTk0d0VCX1ZiZ3RFQW9fSjhjMFVNLWo5dXAta3BUS0J4SDNlZkVrTG5CbWg0c0htMw?oc=5"
+          "source": "ETtoday",
+          "title": "張惠妹唱翻建中傳只拿10萬！學生花300看天后演出　爆大巨蛋檔期",
+          "url": "https://star.ettoday.net/news/3292117"
         }
       ]
     }
@@ -349,27 +348,6 @@
     },
     {
       "rank": 4,
-      "title": "由於天氣和發射臺故障，SpaceX 推遲了星艦飛行",
-      "summary": [
-        "Bloomberg Tech：由於天氣和發射臺故障，SpaceX 推遲了星艦飛行",
-        "Investing.com：推進劑洩漏後 SpaceX 推遲星際飛船試飛，計劃週一發射"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "由於天氣和發射臺故障，SpaceX 推遲了星艦飛行",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches"
-        },
-        {
-          "source": "Investing.com",
-          "title": "推進劑洩漏後 SpaceX 推遲星際飛船試飛，計劃週一發射",
-          "url": "https://www.investing.com/news/stock-market-news/spacex-delays-starship-test-flight-after-propellant-leak-targets-monday-launch-5097395"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "Brad Jacobs和CKX熱點將私募近15億美元",
       "summary": [
         "Bloomberg Markets：Brad Jacobs和CKX熱點將私募近15億美元",
@@ -390,7 +368,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "報導稱，金管局命令銀行審查網路安全防禦措施",
       "summary": [
         "Bloomberg Markets：報導稱，金管局命令銀行審查網路安全防禦措施",
@@ -411,7 +389,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "菲律賓馬可斯提名資深參議員文森·索托為副總統",
       "summary": [
         "Investing.com：菲律賓馬可斯提名資深參議員文森·索托為副總統",
@@ -432,7 +410,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "奧馳亞、日本菸草公司將帝國菸草公司的報價提高至每股 38.50 英鎊",
       "summary": [
         "Bloomberg Markets：奧馳亞、日本菸草公司將帝國菸草公司的報價提高至每股 38.50 英鎊",
@@ -453,7 +431,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "開雲集團對其持有的 30% Valentino 股份進行了 12 億歐元減值",
       "summary": [
         "Bloomberg Markets：開雲集團對其持有的 30% Valentino 股份進行了 12 億歐元減值",
@@ -474,7 +452,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "GQG 據稱將出售價值 10 億美元的阿達尼旗艦股票",
       "summary": [
         "Bloomberg Markets：GQG 據稱將出售價值 10 億美元的阿達尼旗艦股票",
@@ -491,6 +469,27 @@
           "source": "Investing.com",
           "title": "根據彭博社報道，GQG 出售價值 10 億美元的阿達尼企業股票",
           "url": "https://www.investing.com/news/stock-market-news/gqg-sells-1-billion-in-adani-enterprises-shares-bloomberg-reports-93CH-5097630"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "亞當圖茲 (Adam Tooze) 談《毀滅工資》20 週年",
+      "summary": [
+        "Bloomberg Markets：亞當圖茲 (Adam Tooze) 談《毀滅工資》20 週年",
+        "Bloomberg Tech：Adam Tooze談《毀滅工資》20週年"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "亞當圖茲 (Adam Tooze) 談《毀滅工資》20 週年",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "Adam Tooze談《毀滅工資》20週年",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-21/tooze-on-the-20th-anniversary-of-wages-of-destruction-video"
         }
       ]
     }
