@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 13:26",
+  "updated_at": "2026-12-21 13:56",
   "taiwan": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
         "科技新報：川普晶片製造說惹議，美參議員：實際製造晶片是臺灣",
         "中時新聞：川普稱臺灣製晶片「是中國製」！福斯記者批：宛如一槍未發拱手讓出臺灣- 國際"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "經濟日報",
@@ -25,38 +25,16 @@
           "source": "中時新聞",
           "title": "川普稱臺灣製晶片「是中國製」！福斯記者批：宛如一槍未發拱手讓出臺灣- 國際",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VUUp0RHV0b0lLUUhHM3ZlMHM5c2FfY0NDYjhrLWZJaTNVaUE5UE9ENVhsVUlfT0J6c3BnMmZHX2pHeUMtUmpYXzl3SHFSN1BOVklFcHVFQUUtWDdoWkctT2RQdGpNNmM1OGFfcDVn?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川普稱臺灣晶片是中國製造　綠黨團：張冠李戴！臺灣人聽不下去",
+          "url": "https://www.ettoday.net/news/20261221/3292376.htm"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "美參院透過晶片出口管制法案　眾院料於21日表決",
-      "summary": [
-        "自由時報：美參院透過晶片出口管制法案　眾院料於21日表決",
-        "經濟日報：美參院透過晶片出口管制法案　眾院料於21日表決",
-        "科技新報：美參院透過晶片出口管制法案，眾院料於 21 日表決"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美參院透過晶片出口管制法案　眾院料於21日表決",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678846"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美參院透過晶片出口管制法案　眾院料於21日表決",
-          "url": "https://money.udn.com/money/story/5599/9952207"
-        },
-        {
-          "source": "科技新報",
-          "title": "美參院透過晶片出口管制法案，眾院料於 21 日表決",
-          "url": "https://technews.tw/2026/12/21/us-senate-passes-export-control-legislation-amid-nvidia-concerns/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "超車臺積電、Meta！Anthropic市值飆破2兆美元 躍居全球第7大",
       "summary": [
         "自由時報：超車臺積電、Meta！Anthropic市值飆破2兆美元 躍居全球第7大",
@@ -83,7 +61,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "SpaceX星艦第16次試飛喊卡！　地面燃料系統驚傳外洩",
       "summary": [
         "ETtoday：SpaceX星艦第16次試飛喊卡！　地面燃料系統驚傳外洩",
@@ -106,6 +84,27 @@
           "source": "MoneyDJ理財網",
           "title": "SpaceX星艦試射喊卡地面裝置洩漏、非火箭故障- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRzZ0eGIxMnpKalRIOTZPY1pKTDZpV1BNMUZMNEdoWUxBX2NzZnJlQ1lfcWt5RDhmdk9CNUJVMWxoRWlfMEp1YkgzR04zc3F1aGtVNThVajhDYjRoLWRnTUlvNmZRVHZsdVZmZG1odmVhTFR1b0hkTEUxWUJGb3hKQXpBT2Zpak9pWjRiMnlERVAxZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "美參院透過晶片出口管制法案　眾院料於21日表決",
+      "summary": [
+        "經濟日報：美參院透過晶片出口管制法案　眾院料於21日表決",
+        "科技新報：美參院透過晶片出口管制法案，眾院料於 21 日表決"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美參院透過晶片出口管制法案　眾院料於21日表決",
+          "url": "https://money.udn.com/money/story/5599/9952207"
+        },
+        {
+          "source": "科技新報",
+          "title": "美參院透過晶片出口管制法案，眾院料於 21 日表決",
+          "url": "https://technews.tw/2026/12/21/us-senate-passes-export-control-legislation-amid-nvidia-concerns/"
         }
       ]
     },
@@ -239,38 +238,33 @@
   "global": [
     {
       "rank": 1,
-      "title": "參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
+      "title": "因英偉達引發爭議，參議院透過晶片出口管制法案",
       "summary": [
-        "CNBC：參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
-        "Yahoo Finance：參議院透過晶片出口管制立法，向眾議院傳送一攬子計劃",
-        "Washington Post：因英偉達引發爭議，參議院透過晶片出口管制法案"
+        "Washington Post：因英偉達引發爭議，參議院透過晶片出口管制法案",
+        "Investing.com：美國參議院因英偉達擔憂而透過出口管制立法",
+        "Nikkei Asia：美國參議院因英偉達擔憂而透過出口管制立法"
       ],
-      "media_count": 5,
+      "media_count": 4,
       "links": [
-        {
-          "source": "CNBC",
-          "title": "參議院批准英偉達醜聞中的晶片出口管制法案，並將其傳送給眾議院",
-          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "參議院透過晶片出口管制立法，向眾議院傳送一攬子計劃",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5"
-        },
         {
           "source": "Washington Post",
           "title": "因英偉達引發爭議，參議院透過晶片出口管制法案",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5"
         },
         {
-          "source": "TechCrunch",
-          "title": "美國參議院透過新晶片出口管制",
-          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+          "source": "Investing.com",
+          "title": "美國參議院因英偉達擔憂而透過出口管制立法",
+          "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
         },
         {
-          "source": "NHK新聞",
-          "title": "美國參議院透過法案收緊半導體出口監管",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261221de94907"
+          "source": "Nikkei Asia",
+          "title": "美國參議院因英偉達擔憂而透過出口管制立法",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "title": "美國參議院因英偉達擔憂而透過出口管制法案",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
         }
       ]
     },
@@ -303,54 +297,33 @@
     },
     {
       "rank": 3,
-      "title": "美國參議院因英偉達擔憂而透過出口管制立法",
+      "title": "馬來西亞國陣撤回對安瓦爾政府的支援",
       "summary": [
-        "Investing.com：美國參議院因英偉達擔憂而透過出口管制立法",
-        "Nikkei Asia：美國參議院因英偉達擔憂而透過出口管制立法",
-        "The Guardian：美國參議院因英偉達擔憂而透過出口管制法案"
+        "Bloomberg Markets：馬來西亞國陣撤回對安瓦爾政府的支援",
+        "Nikkei Asia：安瓦爾的主要盟友國陣退出馬來西亞執政聯盟",
+        "MarketWatch：馬來西亞國陣聯盟撤回對總理的支援"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "美國參議院因英偉達擔憂而透過出口管制立法",
-          "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+          "source": "Bloomberg Markets",
+          "title": "馬來西亞國陣撤回對安瓦爾政府的支援",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government"
         },
         {
           "source": "Nikkei Asia",
-          "title": "美國參議院因英偉達擔憂而透過出口管制立法",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5"
+          "title": "安瓦爾的主要盟友國陣退出馬來西亞執政聯盟",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmY0WURuOEVwT2s5bEVwTEl1TjIyUGs0bk8zN3EtSC1uV2YtdDR6bWtTTDVHSnFzdC1zRHdhUi1ES2llcFdheVg0Y3RMbGwxa3pvazEyWVFic3pNcTFqMFlPSjBnY3NxWGpoV0Q1al84OWxNMDRTTV9UZWxIUE54NjVmS1dOZmhPUUg1OUpac3VBbkpPUm1vaQ?oc=5"
         },
         {
-          "source": "The Guardian",
-          "title": "美國參議院因英偉達擔憂而透過出口管制法案",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
+          "source": "MarketWatch",
+          "title": "馬來西亞國陣聯盟撤回對總理的支援",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTljZ2liVFdBR0ZMVmg4NnVoOE9pRld6enV0alRXOWJCYmVCcFFkYUlSdU9uMUhXTG1TQzF6RXBrX3VFNDQxdnhJSjZlSkNxX1NnY0lidHNpS0ZJSmlNM2JaYmFfeWs1N01VMkRSa3RScWpDV3RKMzVMekQ1ZUh2aXRZUV93OGlTOXAxOEViMTQ4czN4T1ZsRGRsTjNxYkFpTW5jTHdodm50TWMzN2F0SjVQRWg1d3lUYkJOZWNiejhYOXlpNnpfRg?oc=5"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "SpaceX因發射臺問題延後星際飛船試飛",
-      "summary": [
-        "Investing.com：SpaceX因發射臺問題延後星際飛船試飛",
-        "Bloomberg Tech：由於天氣和發射臺故障，SpaceX 推遲了星艦飛行"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "SpaceX因發射臺問題延後星際飛船試飛",
-          "url": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "由於天氣和發射臺故障，SpaceX 推遲了星艦飛行",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "微軟納德拉敦促網路防禦者使用廉價的人工智慧",
       "summary": [
         "Bloomberg Tech：微軟納德拉敦促網路防禦者使用廉價的人工智慧",
@@ -367,6 +340,27 @@
           "source": "Investing.com",
           "title": "微軟納德拉敦促為網路安全維護者提供更便宜的人工智慧訪問",
           "url": "https://www.investing.com/news/stock-market-news/microsofts-nadella-urges-cheaper-ai-access-for-cybersecurity-defenders-5097400"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "SpaceX因發射臺問題延後星際飛船試飛",
+      "summary": [
+        "Investing.com：SpaceX因發射臺問題延後星際飛船試飛",
+        "Bloomberg Tech：由於天氣和發射臺故障，SpaceX 推遲了星艦飛行"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "SpaceX因發射臺問題延後星際飛船試飛",
+          "url": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "由於天氣和發射臺故障，SpaceX 推遲了星艦飛行",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches"
         }
       ]
     },
@@ -393,6 +387,27 @@
     },
     {
       "rank": 7,
+      "title": "美國參議院透過新晶片出口管制",
+      "summary": [
+        "TechCrunch：美國參議院透過新晶片出口管制",
+        "NHK新聞：美國參議院透過法案收緊半導體出口監管"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "美國參議院透過新晶片出口管制",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "美國參議院透過法案收緊半導體出口監管",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261221de94907"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "Brad Jacobs和CKX熱點將私募近15億美元",
       "summary": [
         "Bloomberg Markets：Brad Jacobs和CKX熱點將私募近15億美元",
@@ -413,28 +428,28 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "馬來西亞國陣撤回對安瓦爾政府的支援",
+      "rank": 9,
+      "title": "報導稱，金管局命令銀行審查網路安全防禦措施",
       "summary": [
-        "Bloomberg Markets：馬來西亞國陣撤回對安瓦爾政府的支援",
-        "Nikkei Asia：安瓦爾的主要盟友國陣退出馬來西亞執政聯盟"
+        "Bloomberg Markets：報導稱，金管局命令銀行審查網路安全防禦措施",
+        "Investing.com：香港金管局命令銀行在遭受攻擊後審查網路安全防禦措施"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "馬來西亞國陣撤回對安瓦爾政府的支援",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government"
+          "title": "報導稱，金管局命令銀行審查網路安全防禦措施",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/hkma-orders-banks-to-review-cybersecurity-defenses-says-report"
         },
         {
-          "source": "Nikkei Asia",
-          "title": "安瓦爾的主要盟友國陣退出馬來西亞執政聯盟",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmY0WURuOEVwT2s5bEVwTEl1TjIyUGs0bk8zN3EtSC1uV2YtdDR6bWtTTDVHSnFzdC1zRHdhUi1ES2llcFdheVg0Y3RMbGwxa3pvazEyWVFic3pNcTFqMFlPSjBnY3NxWGpoV0Q1al84OWxNMDRTTV9UZWxIUE54NjVmS1dOZmhPUUg1OUpac3VBbkpPUm1vaQ?oc=5"
+          "source": "Investing.com",
+          "title": "香港金管局命令銀行在遭受攻擊後審查網路安全防禦措施",
+          "url": "https://www.investing.com/news/stock-market-news/hkma-orders-banks-to-review-cybersecurity-defenses-after-attacks--report-5097468"
         }
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "菲律賓馬可斯提名資深參議員文森·索托為副總統",
       "summary": [
         "Investing.com：菲律賓馬可斯提名資深參議員文森·索托為副總統",
@@ -451,21 +466,6 @@
           "source": "Nikkei Asia",
           "title": "菲律賓馬可斯提名索托為新任副總統",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1JvR2FuNDdMRFZMUjFTNldFakJlS3Z4OU1DRnhaV0JFSDhtWC1vSzBJT2JDYnFQcEdBNEVzSVNsWFRMbVd3eWdyTVhDSXRvOVVEemVNUlNKXzVVelZnMkd1LWY0SmxVaC0xNlFlTDJUbmxIRk1VTVRaT2Z0X0N3N3ljOHlpYjhEMDNmUFp0V015eHM?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "CNTM.WT | ConnectM Technology Solutions Inc. Wt年損益表",
-      "summary": [
-        "MarketWatch：CNTM.WT | ConnectM Technology Solutions Inc. Wt年損益表"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "CNTM.WT | ConnectM Technology Solutions Inc. Wt年損益表",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zc1hDSXlMWnFyanctQWljZC1WMnRuWWg0ZmNkYXNYcHRrV1ZOR1hWN0tVU2hZU245QlRsa0RNV0haVVVkemxvQzhvWHA1dEVaMVBFekFjUld3ay1tUWVqWGw0aE9sU0FmaDhQSnRrdw?oc=5"
         }
       ]
     }
