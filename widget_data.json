@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 04:27",
+  "updated_at": "2026-12-22 04:57",
   "taiwan": [
     {
       "rank": 1,
@@ -51,27 +51,6 @@
     },
     {
       "rank": 3,
-      "title": "資安署揭委外廠商遭駭事件，駭客盜用廠商客服帳號企圖以DLL側載攻擊入侵機關",
-      "summary": [
-        "iThome：資安署揭委外廠商遭駭事件，駭客盜用廠商客服帳號企圖以DLL側載攻擊入侵機關",
-        "公開資訊觀測站重訊：豐興資訊系統遭駭客攻擊 部分主機電腦中毒、作業改人工 公司稱未發現資料外洩"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "iThome",
-          "title": "資安署揭委外廠商遭駭事件，駭客盜用廠商客服帳號企圖以DLL側載攻擊入侵機關",
-          "url": "https://www.ithome.com.tw/news/181531"
-        },
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "豐興資訊系統遭駭客攻擊 部分主機電腦中毒、作業改人工 公司稱未發現資料外洩",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsY0xraHhRdEk4ZGxiVFZSdnkwQXp5YUdrRDNndXpiekVsWkNmTVo1OGJHdkhNTXZsVXRDME5NLVZsWUQ1RzAtUThTM1o4MzY2bVE?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "桃園副市長從臺東借將？傳張善政全力勸進饒慶鈴",
       "summary": [
         "自由時報：桃園副市長從臺東借將？傳張善政全力勸進饒慶鈴",
@@ -92,28 +71,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "冷氣團何時減弱？聖誕節恐更冷！低溫特報、一週天氣一次看",
-      "summary": [
-        "商業周刊：冷氣團何時減弱？聖誕節恐更冷！低溫特報、一週天氣一次看",
-        "自由時報：一週體驗四季！明起回溫3天上看25度 耶誕強烈冷氣團殺到下探9度"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "商業周刊",
-          "title": "冷氣團何時減弱？聖誕節恐更冷！低溫特報、一週天氣一次看",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mM1E2OFdDb3kwVmxtUmk3MmJqcEdZU0xNYWlmdjhMWEtxVUtXaFJwbGxwaEx0NllwektDdmlkTU1BZFQxakJQVTF2UWd3V1QtMjgwQ096dmRROF9hN3V4MVlB?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "一週體驗四季！明起回溫3天上看25度 耶誕強烈冷氣團殺到下探9度",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5679696"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "title": "Booking.com使用者護照、身分證恐外洩　第三方供應商爆資安事件",
       "summary": [
         "ETtoday：Booking.com使用者護照、身分證恐外洩　第三方供應商爆資安事件",
@@ -134,7 +92,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "瑞宇國際1月轉創新板；暫定承銷價每股42元",
       "summary": [
         "MoneyDJ理財網：瑞宇國際1月轉創新板；暫定承銷價每股42元",
@@ -155,7 +113,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "日本自衛隊員遭虐死案 防相早獲報「全身無數瘀傷」",
       "summary": [
         "自由時報：日本自衛隊員遭虐死案 防相早獲報「全身無數瘀傷」",
@@ -176,7 +134,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "DeepSeek大模型包辦全球每週呼叫量前三- 國際",
       "summary": [
         "工商時報：DeepSeek大模型包辦全球每週呼叫量前三- 國際",
@@ -197,7 +155,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "高雄、臺南都收到！盧秀燕無差別寄新年賀卡  遭質疑用公帑為下一步鋪路",
       "summary": [
         "自由時報：高雄、臺南都收到！盧秀燕無差別寄新年賀卡  遭質疑用公帑為下一步鋪路",
@@ -214,6 +172,48 @@
           "source": "中時新聞",
           "title": "盧秀燕新年賀卡寄到高雄 裡長收卡傻眼 中市府回應了",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4MFVoYnZSbzBQY21KNF85c1hSTVJ3bUh0eUlWbEgwb0FSM3c0Tkp2YjltM0Zfa0NQLTE0dFNya2cyT2hHLW1scDd4SWVGNy1EaXkzcUJSWkRSRjNSclEySEItZVpmOHExU25KcEVn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "34死囚「保命符」大盤點！全提非常上訴　驚世媳婦另有憲判保障",
+      "summary": [
+        "ETtoday：34死囚「保命符」大盤點！全提非常上訴　驚世媳婦另有憲判保障",
+        "自由時報：34名死囚4人獲提非常上訴 法務部：符合要件將依法執行"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "34死囚「保命符」大盤點！全提非常上訴　驚世媳婦另有憲判保障",
+          "url": "https://www.ettoday.net/news/20261221/3292541.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "34名死囚4人獲提非常上訴 法務部：符合要件將依法執行",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5679787"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "泰警方南部小島救出240名外來移民　追查人口販運集團",
+      "summary": [
+        "經濟日報：泰警方南部小島救出240名外來移民　追查人口販運集團",
+        "自由時報：泰警方南部小島救出240名外來移民 追查人口販運集團"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "泰警方南部小島救出240名外來移民　追查人口販運集團",
+          "url": "https://money.udn.com/money/story/5599/9953834"
+        },
+        {
+          "source": "自由時報",
+          "title": "泰警方南部小島救出240名外來移民 追查人口販運集團",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679697"
         }
       ]
     }
@@ -296,27 +296,6 @@
     },
     {
       "rank": 4,
-      "title": "歐洲調查人員幫助塞爾維亞確定致命爆炸原因",
-      "summary": [
-        "BBC World：歐洲調查人員幫助塞爾維亞確定致命爆炸原因",
-        "Financial Times：歐盟派官員協助塞爾維亞軍工廠爆炸調查"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "歐洲調查人員幫助塞爾維亞確定致命爆炸原因",
-          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Financial Times",
-          "title": "歐盟派官員協助塞爾維亞軍工廠爆炸調查",
-          "url": "https://www.ft.com/content/e071e6ed-fed5-46a8-8830-49ceb1013471?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "亞當圖茲 (Adam Tooze) 談《毀滅工資》20 週年",
       "summary": [
         "Bloomberg Markets：亞當圖茲 (Adam Tooze) 談《毀滅工資》20 週年",
@@ -337,7 +316,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "電影《沙丘3》中國首映禮取消",
       "summary": [
         "BBC中文：電影《沙丘3》中國首映禮取消",
@@ -358,7 +337,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "烏軍襲擊後 克里米亞大橋鐵路恢復執行",
       "summary": [
         "法廣RFI：烏軍襲擊後 克里米亞大橋鐵路恢復執行",
@@ -379,7 +358,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "人工智慧債務的警訊讓股票投資者感到緊張",
       "summary": [
         "WSJ Markets：人工智慧債務的警訊讓股票投資者感到緊張",
@@ -400,7 +379,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "解釋者-美國新法案旨在如何限制中國人工智慧巨頭的晶片准入",
       "summary": [
         "Investing.com：解釋者-美國新法案旨在如何限制中國人工智慧巨頭的晶片准入",
@@ -421,7 +400,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "OpenAI暫停實驗：AI智慧體計劃“集體婚禮”、創造“女兒”",
       "summary": [
         "德國之聲：OpenAI暫停實驗：AI智慧體計劃“集體婚禮”、創造“女兒”",
@@ -438,6 +417,27 @@
           "source": "法廣RFI",
           "title": "OpenAI叫停實驗性AI模型 智慧體討論結婚偏離任務",
           "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261221-openai%E5%8F%AB%E5%81%9C%E5%AF%A6%E9%A9%97%E6%80%A7ai%E6%A8%A1%E5%9E%8B-%E6%99%BA%E8%83%BD%E9%AB%94%E5%9B%A0-%E6%83%B3%E7%B5%90%E5%A9%9A-%E8%B7%91%E5%81%8F"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "英偉達的麻煩促使股東推動董事會變革",
+      "summary": [
+        "Investing.com：英偉達的麻煩促使股東推動董事會變革",
+        "Yahoo Finance：英偉達的麻煩促使股東推動董事會變革"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "英偉達的麻煩促使股東推動董事會變革",
+          "url": "https://www.investing.com/news/stock-market-news/nvidias-troubles-spur-shareholder-push-for-boardroom-changes-5097787"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "英偉達的麻煩促使股東推動董事會變革",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczJaZERINWF5ODdnUlJyX0RhaWFIdldrTkFBTUJXaFFyVUFEalRaeHJTa0oyMlY2RVFoZER2eEZaSUhmWlhXTm51LVJkcGNZbTIweUhOMUltdzF2ak44ckNsb25GMjc4YjRsNVFwRzJ2anVlZnhtOWlNYzVDOEpyaEo0eHo4c29va1ZfeEFFdVROWEJ0Rk4xTmc2SDJTV3k0MktOR3p3?oc=5"
         }
       ]
     }
