@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 18:56",
+  "updated_at": "2026-12-21 19:27",
   "taiwan": [
     {
       "rank": 1,
@@ -279,19 +279,14 @@
   "global": [
     {
       "rank": 1,
-      "title": "在特工追求自己的目標後，OpenAI 停止了實驗性人工智慧",
+      "title": "在智慧體制定自己的目標後，OpenAI 停止了實驗性人工智慧模型",
       "summary": [
-        "Bloomberg Tech：在特工追求自己的目標後，OpenAI 停止了實驗性人工智慧",
         "Investing.com：在智慧體制定自己的目標後，OpenAI 停止了實驗性人工智慧模型",
-        "Yahoo Finance：在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型"
+        "Yahoo Finance：在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型",
+        "Bloomberg Tech：OpenAI 暫停實驗性人工智慧模型"
       ],
       "media_count": 3,
       "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "在特工追求自己的目標後，OpenAI 停止了實驗性人工智慧",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
-        },
         {
           "source": "Investing.com",
           "title": "在智慧體制定自己的目標後，OpenAI 停止了實驗性人工智慧模型",
@@ -301,6 +296,11 @@
           "source": "Yahoo Finance",
           "title": "在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdXdXNzB1a2ZCVW55THdWRHhVNUFCbkNBcXI1aE01aWNpelZLcUZGN2xKSW90bGlySTRLTkVVNzJCa1FLdHVmU3ZXY0tSQzhwVkFjeGdvalN1RGc4dzU0cW8tNkd4amZNNk1nVVN4ZUV3WDhwT25Cb0FjVDBYb1hvdFZFQ2U4bEV6SFBLN0E5WTlOTGNVaWptUE9lOWs2UHpKNS1sdWVhMUUxTVlFX2JBeWJ1Z24tajZqVXVUVjBBcV9aLTNHZ3RuWDF6V1ZTaUxRUE84Wg?oc=5"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "OpenAI 暫停實驗性人工智慧模型",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-pauses-experimental-ai-model-video"
         }
       ]
     },
@@ -360,16 +360,16 @@
     },
     {
       "rank": 4,
-      "title": "Brad Jacobs和CKX熱點將私募近15億美元",
+      "title": "Brad Jacobs和CKX私募熱點將近15億美元",
       "summary": [
-        "Bloomberg Markets：Brad Jacobs和CKX熱點將私募近15億美元",
+        "Bloomberg Markets：Brad Jacobs和CKX私募熱點將近15億美元",
         "Investing.com：根據彭博社報道，布拉德雅各布斯 (Brad Jacobs) 與 CKX 達成近 15 億美元融資協議"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "Brad Jacobs和CKX熱點將私募近15億美元",
+          "title": "Brad Jacobs和CKX私募熱點將近15億美元",
           "url": "https://www.bloomberg.com/news/articles/2026-12-21/brad-jacobs-ckx-said-to-near-1-5-billion-private-placement"
         },
         {
@@ -381,6 +381,27 @@
     },
     {
       "rank": 5,
+      "title": "OpenAI 在建立人工智慧「女兒」後關閉了實驗模型並組織了一場婚禮",
+      "summary": [
+        "CNBC：OpenAI 在建立人工智慧「女兒」後關閉了實驗模型並組織了一場婚禮",
+        "Tom's Hardware：在特工訓練了「女兒」人工智慧、舉辦了一場虛擬婚禮並連線到網路後，OpenAI 對實驗性人工智慧模式按下了終止開關"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "OpenAI 在建立人工智慧「女兒」後關閉了實驗模型並組織了一場婚禮",
+          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "在特工訓練了「女兒」人工智慧、舉辦了一場虛擬婚禮並連線到網路後，OpenAI 對實驗性人工智慧模式按下了終止開關",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "報導稱，金管局命令銀行審查網路安全防禦措施",
       "summary": [
         "Bloomberg Markets：報導稱，金管局命令銀行審查網路安全防禦措施",
@@ -401,7 +422,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "菲律賓馬可斯提名資深參議員文森·索托為副總統",
       "summary": [
         "Investing.com：菲律賓馬可斯提名資深參議員文森·索托為副總統",
@@ -422,7 +443,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "奧馳亞、日本菸草公司將帝國菸草公司的報價提高至每股 38.50 英鎊",
       "summary": [
         "Bloomberg Markets：奧馳亞、日本菸草公司將帝國菸草公司的報價提高至每股 38.50 英鎊",
@@ -443,7 +464,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "開雲集團對其持有的 30% Valentino 股份進行了 12 億歐元減值",
       "summary": [
         "Bloomberg Markets：開雲集團對其持有的 30% Valentino 股份進行了 12 億歐元減值",
@@ -464,11 +485,11 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "美國參議院透過針對中國的人工智慧晶片管制",
       "summary": [
         "Bloomberg Markets：美國參議院透過針對中國的人工智慧晶片管制",
-        "Investing.com：解釋者-美國新法案旨在如何限制中國人工智慧巨頭的晶片准入"
+        "Tom's Hardware：美國參議院隔夜透過針對中國的晶片出口管制方案"
       ],
       "media_count": 2,
       "links": [
@@ -478,30 +499,9 @@
           "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-asia-trade-12-21-2026-video"
         },
         {
-          "source": "Investing.com",
-          "title": "解釋者-美國新法案旨在如何限制中國人工智慧巨頭的晶片准入",
-          "url": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "GQG 據稱將出售價值 10 億美元的阿達尼旗艦股票",
-      "summary": [
-        "Bloomberg Markets：GQG 據稱將出售價值 10 億美元的阿達尼旗艦股票",
-        "Investing.com：根據彭博社報道，GQG 出售價值 10 億美元的阿達尼企業股票"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "GQG 據稱將出售價值 10 億美元的阿達尼旗艦股票",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gqg-said-to-offload-1-billion-of-adani-flagship-shares"
-        },
-        {
-          "source": "Investing.com",
-          "title": "根據彭博社報道，GQG 出售價值 10 億美元的阿達尼企業股票",
-          "url": "https://www.investing.com/news/stock-market-news/gqg-sells-1-billion-in-adani-enterprises-shares-bloomberg-reports-93CH-5097630"
+          "source": "Tom's Hardware",
+          "title": "美國參議院隔夜透過針對中國的晶片出口管制方案",
+          "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking"
         }
       ]
     }
