@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-21 10:57",
+  "updated_at": "2026-12-21 11:27",
   "taiwan": [
     {
       "rank": 1,
+      "title": "川普晶片製造說惹議 美參議員：實際製造晶片是臺灣",
+      "summary": [
+        "經濟日報：川普晶片製造說惹議 美參議員：實際製造晶片是臺灣",
+        "科技新報：川普晶片製造說惹議，美參議員：實際製造晶片是臺灣",
+        "中時新聞：川普稱臺灣製晶片「是中國製」！福斯記者批：宛如一槍未發拱手讓出臺灣- 國際"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普晶片製造說惹議 美參議員：實際製造晶片是臺灣",
+          "url": "https://money.udn.com/money/story/5599/9952368"
+        },
+        {
+          "source": "科技新報",
+          "title": "川普晶片製造說惹議，美參議員：實際製造晶片是臺灣",
+          "url": "https://technews.tw/2026/12/21/trump-chip-remarks-controversy-taiwan-produces-chips/"
+        },
+        {
+          "source": "中時新聞",
+          "title": "川普稱臺灣製晶片「是中國製」！福斯記者批：宛如一槍未發拱手讓出臺灣- 國際",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VUUp0RHV0b0lLUUhHM3ZlMHM5c2FfY0NDYjhrLWZJaTNVaUE5UE9ENVhsVUlfT0J6c3BnMmZHX2pHeUMtUmpYXzl3SHFSN1BOVklFcHVFQUUtWDdoWkctT2RQdGpNNmM1OGFfcDVn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "美參院透過晶片出口管制法案　眾院料於21日表決",
       "summary": [
         "自由時報：美參院透過晶片出口管制法案　眾院料於21日表決",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "超車臺積電、Meta！Anthropic市值飆破2兆美元 躍居全球第7大",
       "summary": [
         "自由時報：超車臺積電、Meta！Anthropic市值飆破2兆美元 躍居全球第7大",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "SpaceX星艦第16次試飛喊卡！　地面燃料系統驚傳外洩",
       "summary": [
         "ETtoday：SpaceX星艦第16次試飛喊卡！　地面燃料系統驚傳外洩",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "中國大學推出「官方翻牆」 實名看Google學術、維基",
       "summary": [
         "自由時報：中國大學推出「官方翻牆」 實名看Google學術、維基",
@@ -104,7 +131,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "泰鼎-KY緊急發重訊！泰國一廠火警　出貨產能影響曝光",
       "summary": [
         "公開資訊觀測站重訊：泰鼎-KY緊急發重訊！泰國一廠火警　出貨產能影響曝光",
@@ -125,7 +152,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "傳將接任新北市第三位副市長 張麗善回應了",
       "summary": [
         "中時新聞：傳將接任新北市第三位副市長 張麗善回應了",
@@ -146,7 +173,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "緩解天然氣短缺　伊朗宣佈22日政府機關停擺一天",
       "summary": [
         "自由時報：緩解天然氣短缺　伊朗宣佈22日政府機關停擺一天",
@@ -167,7 +194,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係",
       "summary": [
         "自由時報：國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係",
@@ -188,7 +215,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "高雄街頭驚傳槍響！知名角頭「細漢達達」身中5槍不治",
       "summary": [
         "中時新聞：高雄街頭驚傳槍響！知名角頭「細漢達達」身中5槍不治",
@@ -207,27 +234,6 @@
           "url": "https://www.ettoday.net/news/20261221/3292164.htm"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂",
-      "summary": [
-        "經濟日報：真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂",
-        "公視新聞：20261221 公視早安新聞 完整版（無網路版權內容除外）｜黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂",
-          "url": "https://money.udn.com/money/story/5599/9952243"
-        },
-        {
-          "source": "公視新聞",
-          "title": "20261221 公視早安新聞 完整版（無網路版權內容除外）｜黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aN3pReXJzdFRoQ3FYZnRkcVBHNlJ3Wk5qZkkyNVlnZUx5UlVFX1V1WnY0TDE4bzdvRlVjZE9aa012dDhtd0pYNk5ISQ?oc=5"
-        }
-      ]
     }
   ],
   "global": [
@@ -239,7 +245,7 @@
         "Yahoo Finance：參議院透過晶片出口管制立法，向眾議院傳送一攬子計劃",
         "Washington Post：因英偉達引發爭議，參議院透過晶片出口管制法案"
       ],
-      "media_count": 4,
+      "media_count": 5,
       "links": [
         {
           "source": "CNBC",
@@ -260,6 +266,11 @@
           "source": "TechCrunch",
           "title": "美國參議院透過新晶片出口管制",
           "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "美國參議院透過法案收緊半導體出口監管",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261221de94907"
         }
       ]
     },
