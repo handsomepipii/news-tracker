@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 00:56",
+  "updated_at": "2026-12-22 01:27",
   "taiwan": [
     {
       "rank": 1,
@@ -238,33 +238,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型",
-      "summary": [
-        "Yahoo Finance：在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型",
-        "Bloomberg Tech：OpenAI 暫停實驗性人工智慧模型",
-        "Bloomberg Markets：Anthropic 加入納斯達克 100 指數，OpenAI 停止實驗性人工智慧模型"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdXdXNzB1a2ZCVW55THdWRHhVNUFCbkNBcXI1aE01aWNpelZLcUZGN2xKSW90bGlySTRLTkVVNzJCa1FLdHVmU3ZXY0tSQzhwVkFjeGdvalN1RGc4dzU0cW8tNkd4amZNNk1nVVN4ZUV3WDhwT25Cb0FjVDBYb1hvdFZFQ2U4bEV6SFBLN0E5WTlOTGNVaWptUE9lOWs2UHpKNS1sdWVhMUUxTVlFX2JBeWJ1Z24tajZqVXVUVjBBcV9aLTNHZ3RuWDF6V1ZTaUxRUE84Wg?oc=5"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "OpenAI 暫停實驗性人工智慧模型",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-pauses-experimental-ai-model-video"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "Anthropic 加入納斯達克 100 指數，OpenAI 停止實驗性人工智慧模型",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "第一資本同意以 9.93 億美元收購汽車購物網站，Cars.com 股價上漲 31%",
       "summary": [
         "Investing.com：第一資本同意以 9.93 億美元收購汽車購物網站，Cars.com 股價上漲 31%",
@@ -291,7 +264,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "Instinct 是第一個有權存取亞馬遜清單的人工智慧代理",
       "summary": [
         "The Verge：Instinct 是第一個有權存取亞馬遜清單的人工智慧代理",
@@ -314,6 +287,27 @@
           "source": "Investing.com",
           "title": "亞馬遜與人工智慧助理 Instinct 合作，罕見地向外部代理商開放",
           "url": "https://www.investing.com/news/stock-market-news/amazon-partners-with-ai-assistant-instinct-in-rare-opening-to-outside-agents-5098521"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "OpenAI 暫停實驗性人工智慧模型",
+      "summary": [
+        "Bloomberg Tech：OpenAI 暫停實驗性人工智慧模型",
+        "Bloomberg Markets：Anthropic 加入納斯達克 100 指數，OpenAI 停止實驗性人工智慧模型"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "OpenAI 暫停實驗性人工智慧模型",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-pauses-experimental-ai-model-video"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "Anthropic 加入納斯達克 100 指數，OpenAI 停止實驗性人工智慧模型",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video"
         }
       ]
     },
