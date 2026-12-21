@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 18:26",
+  "updated_at": "2026-12-21 18:56",
   "taiwan": [
     {
       "rank": 1,
@@ -465,6 +465,27 @@
     },
     {
       "rank": 9,
+      "title": "美國參議院透過針對中國的人工智慧晶片管制",
+      "summary": [
+        "Bloomberg Markets：美國參議院透過針對中國的人工智慧晶片管制",
+        "Investing.com：解釋者-美國新法案旨在如何限制中國人工智慧巨頭的晶片准入"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "美國參議院透過針對中國的人工智慧晶片管制",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-asia-trade-12-21-2026-video"
+        },
+        {
+          "source": "Investing.com",
+          "title": "解釋者-美國新法案旨在如何限制中國人工智慧巨頭的晶片准入",
+          "url": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "GQG 據稱將出售價值 10 億美元的阿達尼旗艦股票",
       "summary": [
         "Bloomberg Markets：GQG 據稱將出售價值 10 億美元的阿達尼旗艦股票",
@@ -481,27 +502,6 @@
           "source": "Investing.com",
           "title": "根據彭博社報道，GQG 出售價值 10 億美元的阿達尼企業股票",
           "url": "https://www.investing.com/news/stock-market-news/gqg-sells-1-billion-in-adani-enterprises-shares-bloomberg-reports-93CH-5097630"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "亞當圖茲 (Adam Tooze) 談《毀滅工資》20 週年",
-      "summary": [
-        "Bloomberg Markets：亞當圖茲 (Adam Tooze) 談《毀滅工資》20 週年",
-        "Bloomberg Tech：Adam Tooze談《毀滅工資》20週年"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "亞當圖茲 (Adam Tooze) 談《毀滅工資》20 週年",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "Adam Tooze談《毀滅工資》20週年",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/tooze-on-the-20th-anniversary-of-wages-of-destruction-video"
         }
       ]
     }
