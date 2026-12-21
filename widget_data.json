@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 05:57",
+  "updated_at": "2026-12-22 06:28",
   "taiwan": [
     {
       "rank": 1,
@@ -51,27 +51,6 @@
     },
     {
       "rank": 3,
-      "title": "桃園副市長從臺東借將？傳張善政全力勸進饒慶鈴",
-      "summary": [
-        "自由時報：桃園副市長從臺東借將？傳張善政全力勸進饒慶鈴",
-        "ETtoday：國軍上將人事洗牌！傳鄭榮豐轉軍備副部長、黃志偉掌空軍"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "桃園副市長從臺東借將？傳張善政全力勸進饒慶鈴",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5679748"
-        },
-        {
-          "source": "ETtoday",
-          "title": "國軍上將人事洗牌！傳鄭榮豐轉軍備副部長、黃志偉掌空軍",
-          "url": "https://www.ettoday.net/news/20261221/3292628.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
       "summary": [
         "自由時報：黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
@@ -92,7 +71,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
       "summary": [
         "自由時報：Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
@@ -113,28 +92,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "DeepSeek大模型包辦全球每週呼叫量前三- 國際",
-      "summary": [
-        "工商時報：DeepSeek大模型包辦全球每週呼叫量前三- 國際",
-        "MoneyDJ理財網：DeepSeek囊括全球AI大模型週呼叫榜前三"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "DeepSeek大模型包辦全球每週呼叫量前三- 國際",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrWklkUjFTdzZVS3ZSbC1vakJlYWZ4eVpEdHZkSzRSOTZwM3djdXdMeXRYNDZSQmJxZ0VWRERlLTNrNm5ZVzljQW16SUl1dGNXR1NwNkQ1WTZGeVVBNkZF?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "DeepSeek囊括全球AI大模型週呼叫榜前三",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZERGTWlub3VuSUNtWXRoaU93bEhqbERJdmJ3NHZjOWNrV3NLb2RtUk5NZGdtOGh3dUVQY09hV3gtbVVYVGlQa2FfbE80VFVVRFRya3EyaUJlZGhITzVnS3VmazFOalhsSmpPMEhLTnRvOERFbjRlVE9yT2RmN0VMcWlweGwwMnNVcWtQRE5fZTRGUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "title": "高雄、臺南都收到！盧秀燕無差別寄新年賀卡  遭質疑用公帑為下一步鋪路",
       "summary": [
         "自由時報：高雄、臺南都收到！盧秀燕無差別寄新年賀卡  遭質疑用公帑為下一步鋪路",
@@ -155,7 +113,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "34死囚「保命符」大盤點！全提非常上訴　驚世媳婦另有憲判保障",
       "summary": [
         "ETtoday：34死囚「保命符」大盤點！全提非常上訴　驚世媳婦另有憲判保障",
@@ -176,7 +134,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "泰警方南部小島救出240名外來移民　追查人口販運集團",
       "summary": [
         "經濟日報：泰警方南部小島救出240名外來移民　追查人口販運集團",
@@ -197,7 +155,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "危險！新營站60歲女侵軌又爬回月臺  火車急煞誤點18分",
       "summary": [
         "自由時報：危險！新營站60歲女侵軌又爬回月臺  火車急煞誤點18分",
@@ -214,6 +172,48 @@
           "source": "ETtoday",
           "title": "臺南新營車站1女子侵入鐵軌　列車緊急煞車",
           "url": "https://www.ettoday.net/news/20261221/3292629.htm"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "殺警案兇手林信吾改判無期 臺南高分檢提三審上訴",
+      "summary": [
+        "公視新聞：殺警案兇手林信吾改判無期 臺南高分檢提三審上訴",
+        "自由時報：殘殺雙警逃死》二審改判無期 檢上訴三審：堅持兇手判死"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公視新聞",
+          "title": "殺警案兇手林信吾改判無期 臺南高分檢提三審上訴",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UUGFnTWw5QjJidHhwcnFDWUwxN3BTUHZVamgxQ2FQRlE4by1EZVJ4RGtuenR4YU5iZXpKckdWanNweVlsZ1BBekFPRVRzdDA?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "殘殺雙警逃死》二審改判無期 檢上訴三審：堅持兇手判死",
+          "url": "https://news.ltn.com.tw/news/society/paper/1783224"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "HBM龍頭明年可能換人！三星出貨市佔估衝上4成 超車SK海力士",
+      "summary": [
+        "鉅亨網：HBM龍頭明年可能換人！三星出貨市佔估衝上4成 超車SK海力士",
+        "MoneyDJ理財網：研調：三星明年HBM出貨市佔估達40%，超越SK海力士"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "鉅亨網",
+          "title": "HBM龍頭明年可能換人！三星出貨市佔估衝上4成 超車SK海力士",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYYUJJREtJLTA5V2JJNEF6Z1Z5dGZrSkVIT3M5ZlVxMXdtRnNJcjZ4d0lHckpEQTdoQmsyMXp1dzhuNjZRQ1lta3hPNDFJMDQ?oc=5"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "研調：三星明年HBM出貨市佔估達40%，超越SK海力士",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObXZuOHJuZVRTV1ZkNU1xMGR0YjB0Zlo4RFN0MHFYTWZuM01aZG1qQkIyTWROUi10MmJXbm9iWks5dmxiQjhDRGlEQ3ZsNDhFendKMmlOOGtjYjRyOFBWcjBUVHdXY09hSEpnRkhmc25INjJ2azlYa2VDT2hIcTdnT3dPVTJ5QmlXUlNCa1JwYUZRUQ?oc=5"
         }
       ]
     }
@@ -296,27 +296,6 @@
     },
     {
       "rank": 4,
-      "title": "烏軍襲擊後 克里米亞大橋鐵路恢復執行",
-      "summary": [
-        "法廣RFI：烏軍襲擊後 克里米亞大橋鐵路恢復執行",
-        "德國之聲：烏克蘭再襲克里米亞大橋 俄稱部分列車恢復運營"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "烏軍襲擊後 克里米亞大橋鐵路恢復執行",
-          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261221-%E7%83%8F%E8%BB%8D%E8%A5%B2%E6%93%8A%E5%BE%8C-%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9E%E5%A4%A7%E6%A9%8B%E9%90%B5%E8%B7%AF%E6%81%A2%E5%BE%A9%E9%81%8B%E8%A1%8C"
-        },
-        {
-          "source": "德國之聲",
-          "title": "烏克蘭再襲克里米亞大橋 俄稱部分列車恢復運營",
-          "url": "https://www.dw.com/zh/乌克兰再袭克里米亚大桥-俄称部分列车恢复运营/a-80271350?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "人工智慧債務的警訊讓股票投資者感到緊張",
       "summary": [
         "WSJ Markets：人工智慧債務的警訊讓股票投資者感到緊張",
@@ -337,7 +316,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "解釋者-美國新法案旨在如何限制中國人工智慧巨頭的晶片准入",
       "summary": [
         "Investing.com：解釋者-美國新法案旨在如何限制中國人工智慧巨頭的晶片准入",
@@ -358,7 +337,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "OpenAI暫停實驗：AI智慧體計劃“集體婚禮”、創造“女兒”",
       "summary": [
         "德國之聲：OpenAI暫停實驗：AI智慧體計劃“集體婚禮”、創造“女兒”",
@@ -379,7 +358,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "英偉達的麻煩促使股東推動董事會變革",
       "summary": [
         "Investing.com：英偉達的麻煩促使股東推動董事會變革",
@@ -400,7 +379,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "瑞致達和 X-Energy 股價因亞馬遜海狸谷核能交易而飆升",
       "summary": [
         "Investing.com：瑞致達和 X-Energy 股價因亞馬遜海狸谷核能交易而飆升",
@@ -421,7 +400,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "在特工訓練了「女兒」人工智慧、舉辦了一場虛擬婚禮並連線到網路後，OpenAI 對實驗性人工智慧模式按下了終止開關",
       "summary": [
         "Tom's Hardware：在特工訓練了「女兒」人工智慧、舉辦了一場虛擬婚禮並連線到網路後，OpenAI 對實驗性人工智慧模式按下了終止開關",
@@ -438,6 +417,27 @@
           "source": "BBC World",
           "title": "OpenAI 在為「婚禮」建立虛擬世界後關閉了人工智慧模型",
           "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "貝魯特大爆炸案調查再推進 黎巴嫩前軍方高層遭逮捕",
+      "summary": [
+        "法廣RFI：貝魯特大爆炸案調查再推進 黎巴嫩前軍方高層遭逮捕",
+        "Financial Times：黎巴嫩因貝魯特港口爆炸案逮捕前高階官員"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "貝魯特大爆炸案調查再推進 黎巴嫩前軍方高層遭逮捕",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261221-%E8%B2%9D%E9%AD%AF%E7%89%B9%E6%B8%AF%E7%88%86%E7%82%B8%E6%A1%88%E8%AA%BF%E6%9F%A5%E5%86%8D%E6%8E%A8%E9%80%B2-%E9%BB%8E%E5%89%8D%E8%BB%8D%E6%96%B9%E9%AB%98%E5%B1%A4%E9%81%AD%E9%80%AE%E6%8D%95"
+        },
+        {
+          "source": "Financial Times",
+          "title": "黎巴嫩因貝魯特港口爆炸案逮捕前高階官員",
+          "url": "https://www.ft.com/content/d0337b2d-c50f-4ef7-a477-2f04a6c43d6e?syn-25a6b1a6=1"
         }
       ]
     }
