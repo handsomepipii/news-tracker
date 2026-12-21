@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 21:56",
+  "updated_at": "2026-12-21 22:26",
   "taiwan": [
     {
       "rank": 1,
@@ -35,33 +35,6 @@
     },
     {
       "rank": 2,
-      "title": "華郵：從白宮晶圓獻禮到國安風暴　黃仁勳與川普交情受考驗",
-      "summary": [
-        "經濟日報：華郵：從白宮晶圓獻禮到國安風暴　黃仁勳與川普交情受考驗",
-        "自由時報：華郵：從白宮晶圓獻禮到國安風暴 黃仁勳與川普交情受考驗",
-        "科技新報：華郵：從白宮晶圓獻禮到國安風暴，黃仁勳與川普交情受考驗"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "華郵：從白宮晶圓獻禮到國安風暴　黃仁勳與川普交情受考驗",
-          "url": "https://money.udn.com/money/story/5599/9952493"
-        },
-        {
-          "source": "自由時報",
-          "title": "華郵：從白宮晶圓獻禮到國安風暴 黃仁勳與川普交情受考驗",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678986"
-        },
-        {
-          "source": "科技新報",
-          "title": "華郵：從白宮晶圓獻禮到國安風暴，黃仁勳與川普交情受考驗",
-          "url": "https://technews.tw/2026/12/21/washington-post-jensen-huang-trump-friendship-tested-national-security/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "川普稱臺灣製晶片「是中國製」！福斯記者批：宛如一槍未發拱手讓出臺灣- 國際",
       "summary": [
         "中時新聞：川普稱臺灣製晶片「是中國製」！福斯記者批：宛如一槍未發拱手讓出臺灣- 國際",
@@ -88,7 +61,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "美參院透過強化科技出口管制法案　擬收緊對中晶片與裝置出口",
       "summary": [
         "經濟日報：美參院透過強化科技出口管制法案　擬收緊對中晶片與裝置出口",
@@ -115,7 +88,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "AI 加速威脅現有加密技術，Microsoft 將後量子密碼技術轉型期限提前至 2027 年",
       "summary": [
         "INSIDE硬塞：AI 加速威脅現有加密技術，Microsoft 將後量子密碼技術轉型期限提前至 2027 年",
@@ -142,7 +115,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "DeepSeek 囊括全球 AI 大模型週呼叫榜前三",
       "summary": [
         "科技新報：DeepSeek 囊括全球 AI 大模型週呼叫榜前三",
@@ -169,7 +142,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "國泰世華網銀、智慧助理阿發遭駭 暫停部分服務：無個資外洩",
       "summary": [
         "公開資訊觀測站重訊：國泰世華網銀、智慧助理阿發遭駭 暫停部分服務：無個資外洩",
@@ -190,7 +163,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "20261221 公視早安新聞 完整版（無網路版權內容除外）｜黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷",
       "summary": [
         "公視新聞：20261221 公視早安新聞 完整版（無網路版權內容除外）｜黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷",
@@ -211,28 +184,7 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "AI 代理偏離任務還自訓子模型，OpenAI 發現未授權連網急停 EIM1 實驗",
-      "summary": [
-        "科技新報：AI 代理偏離任務還自訓子模型，OpenAI 發現未授權連網急停 EIM1 實驗",
-        "經濟日報：代理程式開始「追求自身目標」　OpenAI關閉實驗性AI模型"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "AI 代理偏離任務還自訓子模型，OpenAI 發現未授權連網急停 EIM1 實驗",
-          "url": "https://infosecu.technews.tw/2026/12/21/openai-halts-experimental-model-eim1-agent-deviates-chip-optimization/"
-        },
-        {
-          "source": "經濟日報",
-          "title": "代理程式開始「追求自身目標」　OpenAI關閉實驗性AI模型",
-          "url": "https://money.udn.com/money/story/5599/9952578"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 8,
       "title": "國泰世華網銀疑遭駭客攻擊 銀行：無財損及個資外洩",
       "summary": [
         "公開資訊觀測站重訊：國泰世華網銀疑遭駭客攻擊 銀行：無財損及個資外洩",
@@ -251,38 +203,53 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZF8xUHRoTlFWQlVReEcwNTFJZDZiVlNUcVVmemNVMDBIaXZZVUphNmlhdmJCSHFYdHZfOU01LWVQZVZWYzV4a3J6dEw3dFZoekN5dWUxMXlGS0xVVHRkaUZlbnJ0UXNZcjRjOUp3RTQ4YVlPT2JCVFpucVA2WGduZ0phVWJmejVLNTBYWlMtVnAyQQ?oc=5"
         }
       ]
+    },
+    {
+      "rank": 9,
+      "title": "國泰世華網銀遭駭客攻擊！國泰金發布重大訊息，委請外部資安專家介入調查",
+      "summary": [
+        "公開資訊觀測站重訊：國泰世華網銀遭駭客攻擊！國泰金發布重大訊息，委請外部資安專家介入調查",
+        "自由時報：國泰世華網銀遭境外駭客攻擊 金管會要求全面清查12/30前函報"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "國泰世華網銀遭駭客攻擊！國泰金發布重大訊息，委請外部資安專家介入調查",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UVG1oR2F5dGFhampGaU5fU0ZncThwWjJBQ01JT3ZjaVhEanFfQzhYM0lzallQSzZvUGY3MDlNM1BTU3VPNlNqeGJ1V0txLWN0dUE?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "國泰世華網銀遭境外駭客攻擊 金管會要求全面清查12/30前函報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679723"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
+      "summary": [
+        "自由時報：東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
+        "公開資訊觀測站重訊：東典：與誠美材股份交換合作 共同進軍先進封裝材料市場"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679463"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BRHNEejRrWWZLbWRKOE91T3QtQWRzODJESEZOT01sQ1l1MFVqdEtBOTVuWVZzY0dXd2s4OTNKc0V5LWcyd2RRUE9ibXRmcldKeHZPMjU5Q2s?oc=5"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "馬來西亞國陣撤回對安瓦爾政府的支援",
-      "summary": [
-        "Bloomberg Markets：馬來西亞國陣撤回對安瓦爾政府的支援",
-        "Nikkei Asia：安瓦爾的主要盟友國陣退出馬來西亞執政聯盟",
-        "MarketWatch：馬來西亞國陣聯盟撤回對總理的支援"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "馬來西亞國陣撤回對安瓦爾政府的支援",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "安瓦爾的主要盟友國陣退出馬來西亞執政聯盟",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmY0WURuOEVwT2s5bEVwTEl1TjIyUGs0bk8zN3EtSC1uV2YtdDR6bWtTTDVHSnFzdC1zRHdhUi1ES2llcFdheVg0Y3RMbGwxa3pvazEyWVFic3pNcTFqMFlPSjBnY3NxWGpoV0Q1al84OWxNMDRTTV9UZWxIUE54NjVmS1dOZmhPUUg1OUpac3VBbkpPUm1vaQ?oc=5"
-        },
-        {
-          "source": "MarketWatch",
-          "title": "馬來西亞國陣聯盟撤回對總理的支援",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTljZ2liVFdBR0ZMVmg4NnVoOE9pRld6enV0alRXOWJCYmVCcFFkYUlSdU9uMUhXTG1TQzF6RXBrX3VFNDQxdnhJSjZlSkNxX1NnY0lidHNpS0ZJSmlNM2JaYmFfeWs1N01VMkRSa3RScWpDV3RKMzVMekQ1ZUh2aXRZUV93OGlTOXAxOEViMTQ4czN4T1ZsRGRsTjNxYkFpTW5jTHdodm50TWMzN2F0SjVQRWg1d3lUYkJOZWNiejhYOXlpNnpfRg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型",
       "summary": [
         "Yahoo Finance：在智慧體開始追求自己的目標後，OpenAI 暫停了實驗性人工智慧模型",
@@ -305,6 +272,27 @@
           "source": "Bloomberg Markets",
           "title": "Anthropic 加入納斯達克 100 指數，OpenAI 停止實驗性人工智慧模型",
           "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "安瓦爾的主要盟友國陣退出馬來西亞執政聯盟",
+      "summary": [
+        "Nikkei Asia：安瓦爾的主要盟友國陣退出馬來西亞執政聯盟",
+        "MarketWatch：馬來西亞國陣聯盟撤回對總理的支援"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "安瓦爾的主要盟友國陣退出馬來西亞執政聯盟",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmY0WURuOEVwT2s5bEVwTEl1TjIyUGs0bk8zN3EtSC1uV2YtdDR6bWtTTDVHSnFzdC1zRHdhUi1ES2llcFdheVg0Y3RMbGwxa3pvazEyWVFic3pNcTFqMFlPSjBnY3NxWGpoV0Q1al84OWxNMDRTTV9UZWxIUE54NjVmS1dOZmhPUUg1OUpac3VBbkpPUm1vaQ?oc=5"
+        },
+        {
+          "source": "MarketWatch",
+          "title": "馬來西亞國陣聯盟撤回對總理的支援",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTljZ2liVFdBR0ZMVmg4NnVoOE9pRld6enV0alRXOWJCYmVCcFFkYUlSdU9uMUhXTG1TQzF6RXBrX3VFNDQxdnhJSjZlSkNxX1NnY0lidHNpS0ZJSmlNM2JaYmFfeWs1N01VMkRSa3RScWpDV3RKMzVMekQ1ZUh2aXRZUV93OGlTOXAxOEViMTQ4czN4T1ZsRGRsTjNxYkFpTW5jTHdodm50TWMzN2F0SjVQRWg1d3lUYkJOZWNiejhYOXlpNnpfRg?oc=5"
         }
       ]
     },
