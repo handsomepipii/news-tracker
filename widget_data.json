@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 10:26",
+  "updated_at": "2026-12-21 10:57",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "超車臺積電、Meta！Anthropic市值飆破2兆美元 躍居全球第7大",
+      "summary": [
+        "自由時報：超車臺積電、Meta！Anthropic市值飆破2兆美元 躍居全球第7大",
+        "鉅亨網：Anthropic市值飆破2兆美元！超越臺積電、Meta、博通 躍居全球第七大企業",
+        "INSIDE硬塞：Anthropic 市值飆破 2 兆美元！超越臺積電、Meta、博通，躍居全球第七大企業"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "超車臺積電、Meta！Anthropic市值飆破2兆美元 躍居全球第7大",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5678885"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "Anthropic市值飆破2兆美元！超越臺積電、Meta、博通 躍居全球第七大企業",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSDVmaEZNdWttYmU2MVZWRVVUWW9WTEtNOHdwSjFUMENtdlpfTlRKcHZveTdRVE5ybFNKcS1kSTJITnhuNjRNMEFXRDRMd28?oc=5"
+        },
+        {
+          "source": "INSIDE硬塞",
+          "title": "Anthropic 市值飆破 2 兆美元！超越臺積電、Meta、博通，躍居全球第七大企業",
+          "url": "https://www.inside.com.tw/article/43222-anthropic-2-trillion-market-cap-7th-largest-nasdaq-100"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "SpaceX星艦第16次試飛喊卡！　地面燃料系統驚傳外洩",
       "summary": [
         "ETtoday：SpaceX星艦第16次試飛喊卡！　地面燃料系統驚傳外洩",
@@ -56,112 +83,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "美國防授權法案參院受阻  恐65年來首度無法過關",
-      "summary": [
-        "自由時報：美國防授權法案參院受阻  恐65年來首度無法過關",
-        "經濟日報：美國防授權法案參院受阻　恐65年來首度無法過關"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美國防授權法案參院受阻  恐65年來首度無法過關",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678791"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美國防授權法案參院受阻　恐65年來首度無法過關",
-          "url": "https://money.udn.com/money/story/5599/9952002"
-        }
-      ]
-    },
-    {
       "rank": 4,
-      "title": "日媒：日方曾請求美國  安排高市早苗G20座位靠近習近平",
-      "summary": [
-        "自由時報：日媒：日方曾請求美國  安排高市早苗G20座位靠近習近平",
-        "經濟日報：日媒：日方曾請求美國　安排高市早苗G20座位靠近習近平"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "日媒：日方曾請求美國  安排高市早苗G20座位靠近習近平",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678792"
-        },
-        {
-          "source": "經濟日報",
-          "title": "日媒：日方曾請求美國　安排高市早苗G20座位靠近習近平",
-          "url": "https://money.udn.com/money/story/5599/9952004"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "HBL》吳沛萱化身「HBL藤真健司」助永仁晉級  女子組8強3隊提前就位",
-      "summary": [
-        "自由時報：HBL》吳沛萱化身「HBL藤真健司」助永仁晉級  女子組8強3隊提前就位",
-        "ETtoday：吳沛萱成「HBL藤真健司」率永仁晉級　女子八強3隊就位"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "HBL》吳沛萱化身「HBL藤真健司」助永仁晉級  女子組8強3隊提前就位",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5678790"
-        },
-        {
-          "source": "ETtoday",
-          "title": "吳沛萱成「HBL藤真健司」率永仁晉級　女子八強3隊就位",
-          "url": "https://sports.ettoday.net/news/3292094"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "凍到何時？今晚最冷剩8℃「體感個位數」　下週冷氣團接力暴跌溫",
-      "summary": [
-        "ETtoday：凍到何時？今晚最冷剩8℃「體感個位數」　下週冷氣團接力暴跌溫",
-        "風傳媒：天氣預報/入冬最強冷氣團發威！氣溫剩8度「全臺大雨下到這1天」， 下一波更強冷空氣報到時間曝"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "凍到何時？今晚最冷剩8℃「體感個位數」　下週冷氣團接力暴跌溫",
-          "url": "https://www.ettoday.net/news/20261220/3292052.htm"
-        },
-        {
-          "source": "風傳媒",
-          "title": "天氣預報/入冬最強冷氣團發威！氣溫剩8度「全臺大雨下到這1天」， 下一波更強冷空氣報到時間曝",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03eldQV09SQm5ESVV5T2tkRzVzZmxLcGR0NHlKcmlhTkxDVDlMRkttbDVUVVZzak8zczktbW5Tc0dJcHZkZ3RRLXRvVm8wYTZU?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "美國1.15兆美元國防授權法案闖關失敗！今年恐無法透過、打破65年紀錄",
-      "summary": [
-        "鉅亨網：美國1.15兆美元國防授權法案闖關失敗！今年恐無法透過、打破65年紀錄",
-        "ETtoday：65年紀錄恐中斷！　美38兆國防授權法案遭擋"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "鉅亨網",
-          "title": "美國1.15兆美元國防授權法案闖關失敗！今年恐無法透過、打破65年紀錄",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ROWxvWmRQOFdyV01mMWhXRk80U1UwYS1ZdnQ2MDNkcmR0RVpyZ0FQMmtmMVZqOGFfNjllUW1SX1ItXzZ3QjVOcGlLQm1GaVk?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "65年紀錄恐中斷！　美38兆國防授權法案遭擋",
-          "url": "https://www.ettoday.net/news/20261220/3292090.htm"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "中國大學推出「官方翻牆」 實名看Google學術、維基",
       "summary": [
         "自由時報：中國大學推出「官方翻牆」 實名看Google學術、維基",
@@ -182,7 +104,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 5,
       "title": "泰鼎-KY緊急發重訊！泰國一廠火警　出貨產能影響曝光",
       "summary": [
         "公開資訊觀測站重訊：泰鼎-KY緊急發重訊！泰國一廠火警　出貨產能影響曝光",
@@ -203,7 +125,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 6,
       "title": "傳將接任新北市第三位副市長 張麗善回應了",
       "summary": [
         "中時新聞：傳將接任新北市第三位副市長 張麗善回應了",
@@ -220,6 +142,90 @@
           "source": "ETtoday",
           "title": "新北第三位副市長傳是她接任！　張麗善回應了",
           "url": "https://www.ettoday.net/news/20261221/3292088.htm"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "緩解天然氣短缺　伊朗宣佈22日政府機關停擺一天",
+      "summary": [
+        "自由時報：緩解天然氣短缺　伊朗宣佈22日政府機關停擺一天",
+        "經濟日報：緩解天然氣短缺　伊朗宣佈22日政府機關停擺一天"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "緩解天然氣短缺　伊朗宣佈22日政府機關停擺一天",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678853"
+        },
+        {
+          "source": "經濟日報",
+          "title": "緩解天然氣短缺　伊朗宣佈22日政府機關停擺一天",
+          "url": "https://money.udn.com/money/story/5599/9952223"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係",
+      "summary": [
+        "自由時報：國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係",
+        "經濟日報：國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678856"
+        },
+        {
+          "source": "經濟日報",
+          "title": "國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係",
+          "url": "https://money.udn.com/money/story/5599/9952231"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "高雄街頭驚傳槍響！知名角頭「細漢達達」身中5槍不治",
+      "summary": [
+        "中時新聞：高雄街頭驚傳槍響！知名角頭「細漢達達」身中5槍不治",
+        "ETtoday：角頭「細漢達達」遭5槍轟斃！槍手埋伏畫面曝　逃屏東疑燒車滅證"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "中時新聞",
+          "title": "高雄街頭驚傳槍響！知名角頭「細漢達達」身中5槍不治",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TQ09oRnhIS2Z5U0llQ3ljUzRGeUFWeVRBV0RzWXlRR09nTnJlWUhiZ3BwV1diQ2V4U2w2UThOajhMU29HeUtXX0ZEZDNadlVXdXVzQ3g3cjJkZzJKV2xJQVpCcUVVVFlyNXVlcHp3?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "角頭「細漢達達」遭5槍轟斃！槍手埋伏畫面曝　逃屏東疑燒車滅證",
+          "url": "https://www.ettoday.net/news/20261221/3292164.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂",
+      "summary": [
+        "經濟日報：真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂",
+        "公視新聞：20261221 公視早安新聞 完整版（無網路版權內容除外）｜黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂",
+          "url": "https://money.udn.com/money/story/5599/9952243"
+        },
+        {
+          "source": "公視新聞",
+          "title": "20261221 公視早安新聞 完整版（無網路版權內容除外）｜黎巴嫩真主黨反政府示威 散場時爆發槍擊釀1死多傷",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aN3pReXJzdFRoQ3FYZnRkcVBHNlJ3Wk5qZkkyNVlnZUx5UlVFX1V1WnY0TDE4bzdvRlVjZE9aa012dDhtd0pYNk5ISQ?oc=5"
         }
       ]
     }
@@ -328,48 +334,6 @@
     },
     {
       "rank": 5,
-      "title": "數萬名真主黨支持者在貝魯特市中心舉行大規模抗議",
-      "summary": [
-        "BBC World：數萬名真主黨支持者在貝魯特市中心舉行大規模抗議",
-        "Washington Post：真主黨支持者在貝魯特舉行大規模抗議"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "數萬名真主黨支持者在貝魯特市中心舉行大規模抗議",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Washington Post",
-          "title": "真主黨支持者在貝魯特舉行大規模抗議",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWZqX3QyMTlQT19NWnVaVl9vMUpQNF9jVlZLNnA0Tkw1NlNySnZxaHBmeWtnMy0tX2RlRWpWc2xZWkFnVC1XbXY1cWVUcy1GaEtiRHByTXNZaGhnbDl0TkJxazBUSWhOMTd1ajJqeVNBM3VLTkxwWWdMZVludDlvZF9BUGh2Z0J1Ty1BSzZwV2o5LTF4d25uMmRjeUhjN3pJaXFsdTUxU1RoS2c?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "烏克蘭稱，普丁克裡米亞大橋的新一輪襲擊導致鐵路交通中斷",
-      "summary": [
-        "BBC World：烏克蘭稱，普丁克裡米亞大橋的新一輪襲擊導致鐵路交通中斷",
-        "法廣RFI：烏克蘭再次空襲克里米亞大橋導致交通中斷"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "烏克蘭稱，普丁克裡米亞大橋的新一輪襲擊導致鐵路交通中斷",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "烏克蘭再次空襲克里米亞大橋導致交通中斷",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261220-%E7%83%8F%E5%85%8B%E8%98%AD%E5%86%8D%E6%AC%A1%E7%A9%BA%E8%A5%B2%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9E%E5%A4%A7%E6%A9%8B%E5%B0%8E%E8%87%B4%E4%BA%A4%E9%80%9A%E4%B8%AD%E6%96%B7"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "微軟納德拉敦促網路防禦者使用廉價的人工智慧",
       "summary": [
         "Bloomberg Tech：微軟納德拉敦促網路防禦者使用廉價的人工智慧",
@@ -390,7 +354,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "真主黨支持者在貝魯特市中心動員起來，加深政府對峙",
+      "summary": [
+        "Financial Times：真主黨支持者在貝魯特市中心動員起來，加深政府對峙",
+        "Washington Post：真主黨支持者在貝魯特舉行大規模抗議"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "真主黨支持者在貝魯特市中心動員起來，加深政府對峙",
+          "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Washington Post",
+          "title": "真主黨支持者在貝魯特舉行大規模抗議",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWZqX3QyMTlQT19NWnVaVl9vMUpQNF9jVlZLNnA0Tkw1NlNySnZxaHBmeWtnMy0tX2RlRWpWc2xZWkFnVC1XbXY1cWVUcy1GaEtiRHByTXNZaGhnbDl0TkJxazBUSWhOMTd1ajJqeVNBM3VLTkxwWWdMZVludDlvZF9BUGh2Z0J1Ty1BSzZwV2o5LTF4d25uMmRjeUhjN3pJaXFsdTUxU1RoS2c?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "Brad Jacobs和CKX熱點將私募近15億美元",
       "summary": [
         "Bloomberg Markets：Brad Jacobs和CKX熱點將私募近15億美元",
@@ -411,7 +396,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "傑裡米·C·歐文斯的最新訊息",
       "summary": [
         "MarketWatch：傑裡米·C·歐文斯的最新訊息"
@@ -426,7 +411,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "CNTM.WT | ConnectM Technology Solutions Inc. Wt年損益表",
       "summary": [
         "MarketWatch：CNTM.WT | ConnectM Technology Solutions Inc. Wt年損益表"
@@ -437,6 +422,21 @@
           "source": "MarketWatch",
           "title": "CNTM.WT | ConnectM Technology Solutions Inc. Wt年損益表",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zc1hDSXlMWnFyanctQWljZC1WMnRuWWg0ZmNkYXNYcHRrV1ZOR1hWN0tVU2hZU245QlRsa0RNV0haVVVkemxvQzhvWHA1dEVaMVBFekFjUld3ay1tUWVqWGw0aE9sU0FmaDhQSnRrdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "下載37AG資料|石油經典指數微觀證券價格資料",
+      "summary": [
+        "MarketWatch：下載37AG資料|石油經典指數微觀證券價格資料"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "MarketWatch",
+          "title": "下載37AG資料|石油經典指數微觀證券價格資料",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZGowSFprV2ZrUENWQU8yOGV1N2xTYWVVRDJaMUJrQl9FWl8xT1dhYWNOSkxIWnZFTUgzeWZKQWUzVlE0eGVWTk1zcnBaMGlDbmJTbEJpeEpRX2dOZFR5UWpkUUQ3clVBVTZvTHNDR05tYk5fdDBrQ1VQNG5sc1VwUWxsUFp2UEdjOEotaUQ0NVRETnVYSzVkTQ?oc=5"
         }
       ]
     }
