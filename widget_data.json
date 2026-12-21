@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 23:26",
+  "updated_at": "2026-12-21 23:59",
   "taiwan": [
     {
       "rank": 1,
@@ -35,33 +35,6 @@
     },
     {
       "rank": 2,
-      "title": "美參院透過強化科技出口管制法案　擬收緊對中晶片與裝置出口",
-      "summary": [
-        "經濟日報：美參院透過強化科技出口管制法案　擬收緊對中晶片與裝置出口",
-        "科技新報：美參院透過強化科技出口管制法案，擬收緊對中晶片與裝置出口",
-        "科技報橘：美參院一致同意透過晶片出口管制三法：強化國會把關、驗證晶片去向、要求盟友限售裝置"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美參院透過強化科技出口管制法案　擬收緊對中晶片與裝置出口",
-          "url": "https://money.udn.com/money/story/5599/9952827"
-        },
-        {
-          "source": "科技新報",
-          "title": "美參院透過強化科技出口管制法案，擬收緊對中晶片與裝置出口",
-          "url": "https://technews.tw/2026/12/21/us-senate-passes-tech-export-control-bill-tightening-china-chips-equipment/"
-        },
-        {
-          "source": "科技報橘",
-          "title": "美參院一致同意透過晶片出口管制三法：強化國會把關、驗證晶片去向、要求盟友限售裝置",
-          "url": "https://techorange.com/2026/12/21/senate-passes-three-chip-export-bills/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "AI 加速威脅現有加密技術，Microsoft 將後量子密碼技術轉型期限提前至 2027 年",
       "summary": [
         "INSIDE硬塞：AI 加速威脅現有加密技術，Microsoft 將後量子密碼技術轉型期限提前至 2027 年",
@@ -88,7 +61,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "DeepSeek 囊括全球 AI 大模型週呼叫榜前三",
       "summary": [
         "科技新報：DeepSeek 囊括全球 AI 大模型週呼叫榜前三",
@@ -115,28 +88,28 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "國泰世華網銀、智慧助理阿發遭駭 暫停部分服務：無個資外洩",
+      "rank": 4,
+      "title": "國泰世華網銀與智慧助理「阿發」傳遭攻擊！緊急暫停部分服務、無個資外洩",
       "summary": [
-        "公開資訊觀測站重訊：國泰世華網銀、智慧助理阿發遭駭 暫停部分服務：無個資外洩",
-        "鉅亨網：國泰世華網銀與智慧助理「阿發」傳遭攻擊！緊急暫停部分服務、無個資外洩"
+        "鉅亨網：國泰世華網銀與智慧助理「阿發」傳遭攻擊！緊急暫停部分服務、無個資外洩",
+        "公開資訊觀測站重訊：國泰世華網銀與智慧助理「阿發」傳遭攻擊！緊急暫停部分服務、無個資外洩"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "公開資訊觀測站重訊",
-          "title": "國泰世華網銀、智慧助理阿發遭駭 暫停部分服務：無個資外洩",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5cUVCdGI1VEt1QmdSR0ZwTFA2dURid0d0WTgyQUJzNVI2OHZYaTUtN181WmFEVUt4NWQ0Y25aRUI1NzJRTXFzZ3plblRvS2x4TnZzazJWRkE?oc=5"
-        },
-        {
           "source": "鉅亨網",
           "title": "國泰世華網銀與智慧助理「阿發」傳遭攻擊！緊急暫停部分服務、無個資外洩",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ENm9ybmlXMS1RTkpkcVIwajduSXRweGp2N3llMWZ4UHA0eGVXcVpPU0dtbXd2RWs1NzROQkJFWVdUbE1pSEZBUGlXOURFeUU?oc=5"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "國泰世華網銀與智慧助理「阿發」傳遭攻擊！緊急暫停部分服務、無個資外洩",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wVmxIMEtEM3NTMVI0VU9Na1FxcU5iV1NxTEQ4OHkzbHl6UU5PS0ZmUXBNOGd4bFZYaWFQTE1Eci14Mks5V2taeU9sNEpOUm10WVZsalY2d3ZJWEpSNDJwdE9tYkU?oc=5"
         }
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "國泰世華網銀疑遭駭客攻擊 銀行：無財損及個資外洩",
       "summary": [
         "公開資訊觀測站重訊：國泰世華網銀疑遭駭客攻擊 銀行：無財損及個資外洩",
@@ -157,7 +130,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "真主黨反政府集會爆槍擊1死多傷，聯合國維和部隊將撤軍加劇黎巴嫩暴力擔憂",
       "summary": [
         "關鍵評論網：真主黨反政府集會爆槍擊1死多傷，聯合國維和部隊將撤軍加劇黎巴嫩暴力擔憂",
@@ -178,7 +151,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "國泰世華網銀遭駭客攻擊！國泰金發布重大訊息，委請外部資安專家介入調查",
       "summary": [
         "公開資訊觀測站重訊：國泰世華網銀遭駭客攻擊！國泰金發布重大訊息，委請外部資安專家介入調查",
@@ -199,7 +172,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
       "summary": [
         "自由時報：東典：與誠美材股份交換合作 共同進軍先進封裝材料市場",
@@ -220,23 +193,44 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "華郵：從白宮晶圓獻禮到國安風暴 黃仁勳與川普交情受考驗",
+      "rank": 9,
+      "title": "美參院透過強化科技出口管制法案，擬收緊對中晶片與裝置出口",
       "summary": [
-        "自由時報：華郵：從白宮晶圓獻禮到國安風暴 黃仁勳與川普交情受考驗",
-        "科技新報：華郵：從白宮晶圓獻禮到國安風暴，黃仁勳與川普交情受考驗"
+        "科技新報：美參院透過強化科技出口管制法案，擬收緊對中晶片與裝置出口",
+        "科技報橘：美參院一致同意透過晶片出口管制三法：強化國會把關、驗證晶片去向、要求盟友限售裝置"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "華郵：從白宮晶圓獻禮到國安風暴 黃仁勳與川普交情受考驗",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5678986"
+          "source": "科技新報",
+          "title": "美參院透過強化科技出口管制法案，擬收緊對中晶片與裝置出口",
+          "url": "https://technews.tw/2026/12/21/us-senate-passes-tech-export-control-bill-tightening-china-chips-equipment/"
+        },
+        {
+          "source": "科技報橘",
+          "title": "美參院一致同意透過晶片出口管制三法：強化國會把關、驗證晶片去向、要求盟友限售裝置",
+          "url": "https://techorange.com/2026/12/21/senate-passes-three-chip-export-bills/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "輝達晶片疑遭走私　星國重查Megaspeed、必要時修法",
+      "summary": [
+        "經濟日報：輝達晶片疑遭走私　星國重查Megaspeed、必要時修法",
+        "科技新報：輝達晶片疑遭走私，星國重查 Megaspeed、必要時修法"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "輝達晶片疑遭走私　星國重查Megaspeed、必要時修法",
+          "url": "https://money.udn.com/money/story/5599/9952869"
         },
         {
           "source": "科技新報",
-          "title": "華郵：從白宮晶圓獻禮到國安風暴，黃仁勳與川普交情受考驗",
-          "url": "https://technews.tw/2026/12/21/washington-post-jensen-huang-trump-friendship-tested-national-security/"
+          "title": "輝達晶片疑遭走私，星國重查 Megaspeed、必要時修法",
+          "url": "https://technews.tw/2026/12/21/singapore-prepared-to-change-the-law-where-necessary-to-protect-u-s-chips/"
         }
       ]
     }
@@ -340,48 +334,6 @@
     },
     {
       "rank": 5,
-      "title": "川普一怒之下將安大略湖改名為“美國湖”，提起訴訟",
-      "summary": [
-        "The Guardian：川普一怒之下將安大略湖改名為“美國湖”，提起訴訟",
-        "BBC World：訴訟挑戰川普將安大略湖更名為美國湖"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "川普一怒之下將安大略湖改名為“美國湖”，提起訴訟",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnh6WTI4V1N3c1Z3U1RnZ2tBZGc2MFNJRmFKVGVsQVRqYVhVNzhpaXFWZl9JVW4wU1ZXb2J2M1k1WF90MFBJWHdDUlRsVGNVR1BCSUhvS1piYmI4MEdNaTUwQ1AxMDBHelMxT2w1MlVZbkZRc1BPYW56THEtWmd2bnlWY0x1NkkxME0teV9NOUl4UTRIaVBnX08wbGI1R2hNUVZueXVPVQ?oc=5"
-        },
-        {
-          "source": "BBC World",
-          "title": "訴訟挑戰川普將安大略湖更名為美國湖",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "報導稱，金管局命令銀行審查網路安全防禦措施",
-      "summary": [
-        "Bloomberg Markets：報導稱，金管局命令銀行審查網路安全防禦措施",
-        "Investing.com：香港金管局命令銀行在遭受攻擊後審查網路安全防禦措施"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "報導稱，金管局命令銀行審查網路安全防禦措施",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/hkma-orders-banks-to-review-cybersecurity-defenses-says-report"
-        },
-        {
-          "source": "Investing.com",
-          "title": "香港金管局命令銀行在遭受攻擊後審查網路安全防禦措施",
-          "url": "https://www.investing.com/news/stock-market-news/hkma-orders-banks-to-review-cybersecurity-defenses-after-attacks--report-5097468"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "菲律賓馬可斯提名資深參議員文森·索托為副總統",
       "summary": [
         "Investing.com：菲律賓馬可斯提名資深參議員文森·索托為副總統",
@@ -402,7 +354,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "奧馳亞、日本菸草公司將帝國菸草公司的報價提高至每股 38.50 英鎊",
       "summary": [
         "Bloomberg Markets：奧馳亞、日本菸草公司將帝國菸草公司的報價提高至每股 38.50 英鎊",
@@ -423,7 +375,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "開雲集團對其持有的 30% Valentino 股份進行了 12 億歐元減值",
       "summary": [
         "Bloomberg Markets：開雲集團對其持有的 30% Valentino 股份進行了 12 億歐元減值",
@@ -444,7 +396,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "美國參議院透過針對中國的人工智慧晶片管制",
       "summary": [
         "Bloomberg Markets：美國參議院透過針對中國的人工智慧晶片管制",
@@ -461,6 +413,48 @@
           "source": "Tom's Hardware",
           "title": "美國參議院隔夜透過針對中國的晶片出口管制方案",
           "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "GQG 據稱將出售價值 10 億美元的阿達尼旗艦股票",
+      "summary": [
+        "Bloomberg Markets：GQG 據稱將出售價值 10 億美元的阿達尼旗艦股票",
+        "Investing.com：根據彭博社報道，GQG 出售價值 10 億美元的阿達尼企業股票"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "GQG 據稱將出售價值 10 億美元的阿達尼旗艦股票",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gqg-said-to-offload-1-billion-of-adani-flagship-shares"
+        },
+        {
+          "source": "Investing.com",
+          "title": "根據彭博社報道，GQG 出售價值 10 億美元的阿達尼企業股票",
+          "url": "https://www.investing.com/news/stock-market-news/gqg-sells-1-billion-in-adani-enterprises-shares-bloomberg-reports-93CH-5097630"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "歐洲調查人員幫助塞爾維亞確定致命爆炸原因",
+      "summary": [
+        "BBC World：歐洲調查人員幫助塞爾維亞確定致命爆炸原因",
+        "Financial Times：歐盟派官員協助塞爾維亞軍工廠爆炸調查"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "歐洲調查人員幫助塞爾維亞確定致命爆炸原因",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Financial Times",
+          "title": "歐盟派官員協助塞爾維亞軍工廠爆炸調查",
+          "url": "https://www.ft.com/content/e071e6ed-fed5-46a8-8830-49ceb1013471?syn-25a6b1a6=1"
         }
       ]
     }
