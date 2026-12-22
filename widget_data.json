@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 10:27",
+  "updated_at": "2026-12-22 10:56",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "德國央行：中國全球競爭成阻力 拖累德出口成長",
+      "summary": [
+        "自由時報：德國央行：中國全球競爭成阻力 拖累德出口成長",
+        "經濟日報：德國央行：中國全球競爭成阻力　拖累德出口成長",
+        "科技新報：德國央行：中國全球競爭成阻力，拖累德出口成長"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "德國央行：中國全球競爭成阻力 拖累德出口成長",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679822"
+        },
+        {
+          "source": "經濟日報",
+          "title": "德國央行：中國全球競爭成阻力　拖累德出口成長",
+          "url": "https://money.udn.com/money/story/5599/9954177"
+        },
+        {
+          "source": "科技新報",
+          "title": "德國央行：中國全球競爭成阻力，拖累德出口成長",
+          "url": "https://technews.tw/2026/12/22/bundesbank-china-competition-drags-german-exports/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "歐盟與英國再延電動車關稅　盼減輕車廠負擔",
       "summary": [
         "自由時報：歐盟與英國再延電動車關稅　盼減輕車廠負擔",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
       "summary": [
         "ETtoday：川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
       "summary": [
         "自由時報：美眾院透過晶片出口管制法案 將交由川普簽署",
@@ -104,7 +131,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
       "summary": [
         "自由時報：Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
@@ -125,70 +152,28 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "HBL》女子組8強有6隊出爐 永平只拿2勝「驚奇」晉級",
-      "summary": [
-        "自由時報：HBL》女子組8強有6隊出爐 永平只拿2勝「驚奇」晉級",
-        "ETtoday：HBL女子組八強6隊提前出爐　金甌、淡商確定落入外卡戰"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "HBL》女子組8強有6隊出爐 永平只拿2勝「驚奇」晉級",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5679799"
-        },
-        {
-          "source": "ETtoday",
-          "title": "HBL女子組八強6隊提前出爐　金甌、淡商確定落入外卡戰",
-          "url": "https://sports.ettoday.net/news/3292678"
-        }
-      ]
-    },
-    {
       "rank": 7,
-      "title": "殺警案改判　總統府：賴清德不捨！司法應回應社會對公平正義期待",
+      "title": "新加坡擴大Megaspeed調查　再納3家公司",
       "summary": [
-        "ETtoday：殺警案改判　總統府：賴清德不捨！司法應回應社會對公平正義期待",
-        "自由時報：殺警案改判》總統府︰司法應回應公平正義期待"
+        "經濟日報：新加坡擴大Megaspeed調查　再納3家公司",
+        "科技新報：新加坡擴大 Megaspeed 調查，再納三家公司"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "殺警案改判　總統府：賴清德不捨！司法應回應社會對公平正義期待",
-          "url": "https://www.ettoday.net/news/20261221/3292648.htm"
+          "source": "經濟日報",
+          "title": "新加坡擴大Megaspeed調查　再納3家公司",
+          "url": "https://money.udn.com/money/story/5599/9954135"
         },
         {
-          "source": "自由時報",
-          "title": "殺警案改判》總統府︰司法應回應公平正義期待",
-          "url": "https://news.ltn.com.tw/news/society/paper/1783227"
+          "source": "科技新報",
+          "title": "新加坡擴大 Megaspeed 調查，再納三家公司",
+          "url": "https://technews.tw/2026/12/22/singapore-expands-megaspeed-investigation-three-companies/"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "德國央行：中國全球競爭成阻力 拖累德出口成長",
-      "summary": [
-        "自由時報：德國央行：中國全球競爭成阻力 拖累德出口成長",
-        "經濟日報：德國央行：中國全球競爭成阻力　拖累德出口成長"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "德國央行：中國全球競爭成阻力 拖累德出口成長",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679822"
-        },
-        {
-          "source": "經濟日報",
-          "title": "德國央行：中國全球競爭成阻力　拖累德出口成長",
-          "url": "https://money.udn.com/money/story/5599/9954177"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "歐元區12月消費者信心改善　歐洲股市收高",
       "summary": [
         "自由時報：歐元區12月消費者信心改善　歐洲股市收高",
@@ -209,7 +194,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴",
       "summary": [
         "自由時報：早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴",
@@ -228,38 +213,32 @@
           "url": "https://money.udn.com/money/story/5599/9954367"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
+      "summary": [
+        "自由時報：以色列新總理將會晤川普　預告主要商討議題為伊朗",
+        "經濟日報：以色列新總理將會晤川普　預告主要商討議題為伊朗"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679851"
+        },
+        {
+          "source": "經濟日報",
+          "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
+          "url": "https://money.udn.com/money/story/5599/9954375"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
-      "summary": [
-        "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
-        "Investing.com：SpaceX 發射第 16 艘星際飛船，目標是首次「塔式捕獲」整艘太空船",
-        "Yahoo Finance：SpaceX 在最新的星艦發射中首次捕獲超重型助推器"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch"
-        },
-        {
-          "source": "Investing.com",
-          "title": "SpaceX 發射第 16 艘星際飛船，目標是首次「塔式捕獲」整艘太空船",
-          "url": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "SpaceX 在最新的星艦發射中首次捕獲超重型助推器",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkJpUGhsRDlyck5qZkJYNnRIbkpiUVBUV2praDJxLVpSOW5kelZVbW9CbnhjNng5NHdQM0M1TzEtY2NBcVU1bkp2V0FpX3JUZFhaXzJ2WlBVcVlhSFMyRy1oNUd1VWZWZnBDSTJWaElaeHJqU295Q0FBOWJ3ZzZHcWhBQ0tpZ2hXdW9aYnJiT2Z2UUZBREJOajBTaDVQRUxSMlg5YWc0Q29ieWdCU2JobFNwbU50T3NCS2tSS2haWVZMU0NvX1hXQkJHNlVqU3VVMEVJLVVB?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
       "summary": [
         "Nikkei Asia：索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
@@ -286,49 +265,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "第一資本斥資約 9.93 億美元收購 Cars.com",
-      "summary": [
-        "CNBC：第一資本斥資約 9.93 億美元收購 Cars.com",
-        "Yahoo Finance：第一資本收購Cars.com"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "第一資本斥資約 9.93 億美元收購 Cars.com",
-          "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "第一資本收購Cars.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaG5hMEtnZTVzdmVEOVdBLTVyVDZUT0ZDa2lGNzc0ZllNb1RhM09Md2ZocVNaM0JWV214aUVkZEpjTlNfcmdWczBsS2l3OUpKNXZVUXZWaWFicjJLQ3BvOVktZGlNMFBlbExBWjBtT0F2S185dUY5aHF6N203N0xORFFuaWdqNHRxa3dodWU4QTliUkQtN1ZzVA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "AI 代理 Instinct 現在可以讓你瀏覽亞馬遜，但你需要使用 Alexa 才能結帳",
-      "summary": [
-        "TechCrunch：AI 代理 Instinct 現在可以讓你瀏覽亞馬遜，但你需要使用 Alexa 才能結帳",
-        "Investing.com：亞馬遜與人工智慧助理 Instinct 合作，罕見地向外部代理商開放"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TechCrunch",
-          "title": "AI 代理 Instinct 現在可以讓你瀏覽亞馬遜，但你需要使用 Alexa 才能結帳",
-          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
-        },
-        {
-          "source": "Investing.com",
-          "title": "亞馬遜與人工智慧助理 Instinct 合作，罕見地向外部代理商開放",
-          "url": "https://www.investing.com/news/stock-market-news/amazon-partners-with-ai-assistant-instinct-in-rare-opening-to-outside-agents-5098521"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 2,
       "title": "納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
       "summary": [
         "Bloomberg Tech：納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
@@ -349,7 +286,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 3,
       "title": "SpaceX 股價週一觸及川普帳戶，早於預期",
       "summary": [
         "CNBC：SpaceX 股價週一觸及川普帳戶，早於預期",
@@ -370,7 +307,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
       "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
       "summary": [
         "Investing.com：黃仁勳向英偉達員工道歉，稱他“全力以赴”",
@@ -391,7 +328,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
       "summary": [
         "CNBC：Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
@@ -412,7 +349,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
       "summary": [
         "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
@@ -433,7 +370,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
+      "summary": [
+        "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
+        "Yahoo Finance：SpaceX 在最新的星艦發射中首次捕獲超重型助推器"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "SpaceX 在最新的星艦發射中首次捕獲超重型助推器",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkJpUGhsRDlyck5qZkJYNnRIbkpiUVBUV2praDJxLVpSOW5kelZVbW9CbnhjNng5NHdQM0M1TzEtY2NBcVU1bkp2V0FpX3JUZFhaXzJ2WlBVcVlhSFMyRy1oNUd1VWZWZnBDSTJWaElaeHJqU295Q0FBOWJ3ZzZHcWhBQ0tpZ2hXdW9aYnJiT2Z2UUZBREJOajBTaDVQRUxSMlg5YWc0Q29ieWdCU2JobFNwbU50T3NCS2tSS2haWVZMU0NvX1hXQkJHNlVqU3VVMEVJLVVB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
       "summary": [
         "BBC World：英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
@@ -450,6 +408,48 @@
           "source": "Investing.com",
           "title": "國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
           "url": "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "耐吉終止與凱文·杜蘭特的終身合約",
+      "summary": [
+        "CNBC：耐吉終止與凱文·杜蘭特的終身合約",
+        "Investing.com：耐吉與 NBA 球星凱文杜蘭特終止終身合約"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "耐吉終止與凱文·杜蘭特的終身合約",
+          "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "耐吉與 NBA 球星凱文杜蘭特終止終身合約",
+          "url": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
+      "summary": [
+        "Financial Times：智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
+        "The Guardian：影響研究顯示，到 2036 年，人工智慧可能會“填補英國公共財政 1100 億英鎊的缺口”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
+          "url": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?syn-25a6b1a6=1"
+        },
+        {
+          "source": "The Guardian",
+          "title": "影響研究顯示，到 2036 年，人工智慧可能會“填補英國公共財政 1100 億英鎊的缺口”",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmZycUVaalJySTVLZGdycnA0TGJsX3RkTzgxejdoVkNGc18wSzV3OVBqZm1EZ0I3SVFHWUprVFpxSTdIMi1CX3dlOF9kcFpEaU5pWncxNng5TVhKM28xOXB5SUVtLUZRUjA0WkI1aDBnNFltbkNpSW1oWEFERksxcXZKSVFtMHZVWWc?oc=5"
         }
       ]
     }
