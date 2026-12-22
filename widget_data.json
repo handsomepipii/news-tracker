@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-22 09:26",
+  "updated_at": "2026-12-22 09:58",
   "taiwan": [
     {
       "rank": 1,
+      "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
+      "summary": [
+        "自由時報：黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
+        "經濟日報：黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
+        "科技新報：黃仁勳年終信向輝達員工緻歉，並敦促在 AI 保持領先"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679853"
+        },
+        {
+          "source": "經濟日報",
+          "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
+          "url": "https://money.udn.com/money/story/5599/9954395"
+        },
+        {
+          "source": "科技新報",
+          "title": "黃仁勳年終信向輝達員工緻歉，並敦促在 AI 保持領先",
+          "url": "https://finance.technews.tw/2026/12/22/jensen-huang-nvidia-apology-year-end-letter-ai-leadership/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
       "summary": [
         "ETtoday：川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
       "summary": [
         "自由時報：美眾院透過晶片出口管制法案 將交由川普簽署",
@@ -46,27 +73,6 @@
           "source": "經濟日報",
           "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
           "url": "https://money.udn.com/money/story/5599/9954455"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
-      "summary": [
-        "自由時報：黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
-        "經濟日報：黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679853"
-        },
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
-          "url": "https://money.udn.com/money/story/5599/9954395"
         }
       ]
     },
@@ -221,17 +227,17 @@
   "global": [
     {
       "rank": 1,
-      "title": "美國資本第一投資銀行（Capital One）將9.93億美元收購Cars.com，推動汽車融資",
+      "title": "美國第一資本投資銀行 (Capital One) 將以 9.93 億美元收購 Cars.com，推動汽車融資",
       "summary": [
-        "Investing.com：美國資本第一投資銀行（Capital One）將9.93億美元收購Cars.com，推動汽車融資",
+        "Investing.com：美國第一資本投資銀行 (Capital One) 將以 9.93 億美元收購 Cars.com，推動汽車融資",
         "CNBC：第一資本斥資約 9.93 億美元收購 Cars.com",
-        "Yahoo Finance：第一資本收購Cars.com"
+        "Yahoo Finance：第一資本收購 Cars.com"
       ],
       "media_count": 3,
       "links": [
         {
           "source": "Investing.com",
-          "title": "美國資本第一投資銀行（Capital One）將9.93億美元收購Cars.com，推動汽車融資",
+          "title": "美國第一資本投資銀行 (Capital One) 將以 9.93 億美元收購 Cars.com，推動汽車融資",
           "url": "https://www.investing.com/news/stock-market-news/us-lender-capital-one-to-buy-carscom-in-993-million-autofinance-push-5098341"
         },
         {
@@ -241,7 +247,7 @@
         },
         {
           "source": "Yahoo Finance",
-          "title": "第一資本收購Cars.com",
+          "title": "第一資本收購 Cars.com",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaG5hMEtnZTVzdmVEOVdBLTVyVDZUT0ZDa2lGNzc0ZllNb1RhM09Md2ZocVNaM0JWV214aUVkZEpjTlNfcmdWczBsS2l3OUpKNXZVUXZWaWFicjJLQ3BvOVktZGlNMFBlbExBWjBtT0F2S185dUY5aHF6N203N0xORFFuaWdqNHRxa3dodWU4QTliUkQtN1ZzVA?oc=5"
         }
       ]
@@ -329,48 +335,6 @@
     },
     {
       "rank": 5,
-      "title": "OpenAI 將為精選客戶提供強大的未釋出人工智慧模型",
-      "summary": [
-        "Bloomberg Tech：OpenAI 將為精選客戶提供強大的未釋出人工智慧模型",
-        "Investing.com：在代理脫離指令碼幾天后，OpenAI 為特定公司提供了訪問強大的內部人工智慧模型的機會"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "OpenAI 將為精選客戶提供強大的未釋出人工智慧模型",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models"
-        },
-        {
-          "source": "Investing.com",
-          "title": "在代理脫離指令碼幾天后，OpenAI 為特定公司提供了訪問強大的內部人工智慧模型的機會",
-          "url": "https://www.investing.com/news/stock-market-news/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-offscript-5098357"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
-      "summary": [
-        "Bloomberg Tech：納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
-        "Investing.com：隨著「DeClaude」呼聲蔓延，Anthropic 股價在納斯達克 100 指數首次亮相時下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-shares-fall-sharply-after-nasdaq-100-debut-video"
-        },
-        {
-          "source": "Investing.com",
-          "title": "隨著「DeClaude」呼聲蔓延，Anthropic 股價在納斯達克 100 指數首次亮相時下跌",
-          "url": "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "SpaceX 股價週一觸及川普帳戶，早於預期",
       "summary": [
         "CNBC：SpaceX 股價週一觸及川普帳戶，早於預期",
@@ -391,7 +355,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
       "summary": [
         "Investing.com：黃仁勳向英偉達員工道歉，稱他“全力以赴”",
@@ -412,7 +376,28 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
+      "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
+      "summary": [
+        "CNBC：Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
+        "Yahoo Finance：Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
+          "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
       "summary": [
         "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
@@ -433,7 +418,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
       "summary": [
         "BBC World：英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
@@ -450,6 +435,27 @@
           "source": "Investing.com",
           "title": "國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
           "url": "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "耐吉終止與凱文·杜蘭特的終身合約",
+      "summary": [
+        "CNBC：耐吉終止與凱文·杜蘭特的終身合約",
+        "Investing.com：耐吉與 NBA 球星凱文杜蘭特終止終身合約"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "耐吉終止與凱文·杜蘭特的終身合約",
+          "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "耐吉與 NBA 球星凱文杜蘭特終止終身合約",
+          "url": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188"
         }
       ]
     }
