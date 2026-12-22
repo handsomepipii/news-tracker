@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 10:56",
+  "updated_at": "2026-12-22 11:26",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "德國央行：中國全球競爭成阻力 拖累德出口成長",
-      "summary": [
-        "自由時報：德國央行：中國全球競爭成阻力 拖累德出口成長",
-        "經濟日報：德國央行：中國全球競爭成阻力　拖累德出口成長",
-        "科技新報：德國央行：中國全球競爭成阻力，拖累德出口成長"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "德國央行：中國全球競爭成阻力 拖累德出口成長",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679822"
-        },
-        {
-          "source": "經濟日報",
-          "title": "德國央行：中國全球競爭成阻力　拖累德出口成長",
-          "url": "https://money.udn.com/money/story/5599/9954177"
-        },
-        {
-          "source": "科技新報",
-          "title": "德國央行：中國全球競爭成阻力，拖累德出口成長",
-          "url": "https://technews.tw/2026/12/22/bundesbank-china-competition-drags-german-exports/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "歐盟與英國再延電動車關稅　盼減輕車廠負擔",
       "summary": [
         "自由時報：歐盟與英國再延電動車關稅　盼減輕車廠負擔",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
       "summary": [
         "ETtoday：川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
       "summary": [
         "自由時報：美眾院透過晶片出口管制法案 將交由川普簽署",
@@ -131,7 +104,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
       "summary": [
         "自由時報：Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
@@ -152,28 +125,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "新加坡擴大Megaspeed調查　再納3家公司",
-      "summary": [
-        "經濟日報：新加坡擴大Megaspeed調查　再納3家公司",
-        "科技新報：新加坡擴大 Megaspeed 調查，再納三家公司"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "新加坡擴大Megaspeed調查　再納3家公司",
-          "url": "https://money.udn.com/money/story/5599/9954135"
-        },
-        {
-          "source": "科技新報",
-          "title": "新加坡擴大 Megaspeed 調查，再納三家公司",
-          "url": "https://technews.tw/2026/12/22/singapore-expands-megaspeed-investigation-three-companies/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "title": "歐元區12月消費者信心改善　歐洲股市收高",
       "summary": [
         "自由時報：歐元區12月消費者信心改善　歐洲股市收高",
@@ -194,7 +146,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴",
       "summary": [
         "自由時報：早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴",
@@ -215,7 +167,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
       "summary": [
         "自由時報：以色列新總理將會晤川普　預告主要商討議題為伊朗",
@@ -232,6 +184,48 @@
           "source": "經濟日報",
           "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
           "url": "https://money.udn.com/money/story/5599/9954375"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
+      "summary": [
+        "自由時報：安理會選出聯合國代理秘書長　待聯大會議批准",
+        "經濟日報：安理會選出聯合國代理秘書長　待聯大會議批准"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679855"
+        },
+        {
+          "source": "經濟日報",
+          "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
+          "url": "https://money.udn.com/money/story/5599/9954409"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "市場關注中東航運持續遇襲　國際油價小升",
+      "summary": [
+        "自由時報：市場關注中東航運持續遇襲　國際油價小升",
+        "經濟日報：市場關注中東航運持續遇襲　國際油價小升"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "市場關注中東航運持續遇襲　國際油價小升",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679856"
+        },
+        {
+          "source": "經濟日報",
+          "title": "市場關注中東航運持續遇襲　國際油價小升",
+          "url": "https://money.udn.com/money/story/5599/9954413"
         }
       ]
     }
