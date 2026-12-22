@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 13:26",
+  "updated_at": "2026-12-22 13:57",
   "taiwan": [
     {
       "rank": 1,
@@ -185,27 +185,6 @@
     },
     {
       "rank": 8,
-      "title": "歐元區12月消費者信心改善　歐洲股市收高",
-      "summary": [
-        "自由時報：歐元區12月消費者信心改善　歐洲股市收高",
-        "經濟日報：歐元區12月消費者信心改善　歐洲股市收高"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "歐元區12月消費者信心改善　歐洲股市收高",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679844"
-        },
-        {
-          "source": "經濟日報",
-          "title": "歐元區12月消費者信心改善　歐洲股市收高",
-          "url": "https://money.udn.com/money/story/5599/9954359"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴",
       "summary": [
         "自由時報：早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴",
@@ -226,7 +205,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
       "summary": [
         "自由時報：以色列新總理將會晤川普　預告主要商討議題為伊朗",
@@ -243,6 +222,27 @@
           "source": "經濟日報",
           "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
           "url": "https://money.udn.com/money/story/5599/9954375"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
+      "summary": [
+        "自由時報：安理會選出聯合國代理秘書長　待聯大會議批准",
+        "經濟日報：安理會選出聯合國代理秘書長　待聯大會議批准"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679855"
+        },
+        {
+          "source": "經濟日報",
+          "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
+          "url": "https://money.udn.com/money/story/5599/9954409"
         }
       ]
     }
@@ -277,132 +277,6 @@
     },
     {
       "rank": 2,
-      "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
-      "summary": [
-        "Investing.com：黃仁勳向英偉達員工道歉，稱他“全力以赴”",
-        "Yahoo Finance：英偉達執行長黃仁勳再次道歉，稱他「全力以赴」向員工傳達年終訊息"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
-          "url": "https://www.investing.com/news/stock-market-news/huang-apologizes-to-nvidia-staff-says-hes-all-in-5098730"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "英偉達執行長黃仁勳再次道歉，稱他「全力以赴」向員工傳達年終訊息",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
-      "summary": [
-        "CNBC：Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
-        "Yahoo Finance：Anthropic 同日推出 Claude Opus 5.6 和 Sonnet 5.6 OpenAI 推出新模型"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
-          "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "Anthropic 同日推出 Claude Opus 5.6 和 Sonnet 5.6 OpenAI 推出新模型",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
-      "summary": [
-        "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
-        "Financial Times：馬斯克和 SpaceX 向川普帳戶捐款可能超過 200 億美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion"
-        },
-        {
-          "source": "Financial Times",
-          "title": "馬斯克和 SpaceX 向川普帳戶捐款可能超過 200 億美元",
-          "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
-      "summary": [
-        "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
-        "Yahoo Finance：SpaceX 在最新的星艦發射中首次捕獲超重型助推器"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "SpaceX 在最新的星艦發射中首次捕獲超重型助推器",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkJpUGhsRDlyck5qZkJYNnRIbkpiUVBUV2praDJxLVpSOW5kelZVbW9CbnhjNng5NHdQM0M1TzEtY2NBcVU1bkp2V0FpX3JUZFhaXzJ2WlBVcVlhSFMyRy1oNUd1VWZWZnBDSTJWaElaeHJqU295Q0FBOWJ3ZzZHcWhBQ0tpZ2hXdW9aYnJiT2Z2UUZBREJOajBTaDVQRUxSMlg5YWc0Q29ieWdCU2JobFNwbU50T3NCS2tSS2haWVZMU0NvX1hXQkJHNlVqU3VVMEVJLVVB?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
-      "summary": [
-        "BBC World：英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
-        "Investing.com：國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Investing.com",
-          "title": "國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
-          "url": "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "人工智慧正在加劇網路犯罪攻擊",
-      "summary": [
-        "Bloomberg Tech：人工智慧正在加劇網路犯罪攻擊",
-        "Financial Times：人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "人工智慧正在加劇網路犯罪攻擊",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/ai-is-supercharging-criminal-cyber-attacks-video"
-        },
-        {
-          "source": "Financial Times",
-          "title": "人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
-          "url": "https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "耐吉終止與凱文·杜蘭特的終身合約",
       "summary": [
         "CNBC：耐吉終止與凱文·杜蘭特的終身合約",
@@ -423,7 +297,154 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
+      "summary": [
+        "Investing.com：黃仁勳向英偉達員工道歉，稱他“全力以赴”",
+        "Yahoo Finance：英偉達執行長黃仁勳再次道歉，稱他「全力以赴」向員工傳達年終訊息"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
+          "url": "https://www.investing.com/news/stock-market-news/huang-apologizes-to-nvidia-staff-says-hes-all-in-5098730"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "英偉達執行長黃仁勳再次道歉，稱他「全力以赴」向員工傳達年終訊息",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
+      "summary": [
+        "CNBC：Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
+        "Yahoo Finance：Anthropic 同日推出 Claude Opus 5.6 和 Sonnet 5.6 OpenAI 推出新模型"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
+          "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Anthropic 同日推出 Claude Opus 5.6 和 Sonnet 5.6 OpenAI 推出新模型",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
+      "summary": [
+        "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
+        "Financial Times：馬斯克和 SpaceX 向川普帳戶捐款可能超過 200 億美元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion"
+        },
+        {
+          "source": "Financial Times",
+          "title": "馬斯克和 SpaceX 向川普帳戶捐款可能超過 200 億美元",
+          "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
+      "summary": [
+        "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
+        "Yahoo Finance：SpaceX 在最新的星艦發射中首次捕獲超重型助推器"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "SpaceX 在最新的星艦發射中首次捕獲超重型助推器",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkJpUGhsRDlyck5qZkJYNnRIbkpiUVBUV2praDJxLVpSOW5kelZVbW9CbnhjNng5NHdQM0M1TzEtY2NBcVU1bkp2V0FpX3JUZFhaXzJ2WlBVcVlhSFMyRy1oNUd1VWZWZnBDSTJWaElaeHJqU295Q0FBOWJ3ZzZHcWhBQ0tpZ2hXdW9aYnJiT2Z2UUZBREJOajBTaDVQRUxSMlg5YWc0Q29ieWdCU2JobFNwbU50T3NCS2tSS2haWVZMU0NvX1hXQkJHNlVqU3VVMEVJLVVB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
+      "summary": [
+        "BBC World：英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
+        "Investing.com：國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Investing.com",
+          "title": "國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
+          "url": "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "人工智慧正在加劇網路犯罪攻擊",
+      "summary": [
+        "Bloomberg Tech：人工智慧正在加劇網路犯罪攻擊",
+        "Financial Times：人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "人工智慧正在加劇網路犯罪攻擊",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-21/ai-is-supercharging-criminal-cyber-attacks-video"
+        },
+        {
+          "source": "Financial Times",
+          "title": "人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
+          "url": "https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
       "rank": 9,
+      "title": "川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
+      "summary": [
+        "Washington Post：川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
+        "Investing.com：根據《華盛頓郵報》報道，川普政府同意將紅十字會總部網站出售給圖書館基金會"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZUxDZWMwMll1bUptaWZ2YnNpcHJBcElSRk9zRzl0anJsZnM2SkxVU050WXI1NEtrR0lUcVVpNTdpenp1WjYxbUFRY09sMzZETFl1a2hpNVhKTDQ5bnlLZXhOcXhORG1Kb0c1LWY1eFFYTDVaSEViUjNJSm02QjRsVGhnVTc3N2dBYWhta0JyTzdIUHJZbE9zeGpOTGZHTTAzYUd5cnhaYTNhN29MSmE0ckRKaGd6S251T2FiSWhPcVNjQllNNGw2WjdKWGlkR09IdXZCaHFORjg4eVc4RUlvMA?oc=5"
+        },
+        {
+          "source": "Investing.com",
+          "title": "根據《華盛頓郵報》報道，川普政府同意將紅十字會總部網站出售給圖書館基金會",
+          "url": "https://www.investing.com/news/stock-market-news/trump-administration-agrees-to-sell-red-cross-hq-site-to-library-foundation-washington-post-reports-93CH-5099504"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
       "summary": [
         "Financial Times：智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
@@ -440,27 +461,6 @@
           "source": "The Guardian",
           "title": "影響研究顯示，到 2036 年，人工智慧可能會“填補英國公共財政 1100 億英鎊的缺口”",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmZycUVaalJySTVLZGdycnA0TGJsX3RkTzgxejdoVkNGc18wSzV3OVBqZm1EZ0I3SVFHWUprVFpxSTdIMi1CX3dlOF9kcFpEaU5pWncxNng5TVhKM28xOXB5SUVtLUZRUjA0WkI1aDBnNFltbkNpSW1oWEFERksxcXZKSVFtMHZVWWc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
-      "summary": [
-        "MarketWatch：AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
-        "Yahoo Finance：AST SpaceMobile 股價因與三大電信巨頭達成交易而飆升"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOXYtTDdQVTI3ZHdGRjVuRm1Ca3VSd3ZsLUJJS1dmSkRPdEs2OE4xODBrOVVzZC1jQTlqQTVidFhJdFdXRXAyNE1wRWVBVlltNW1fOWFkMHJFSTNHaGRwQzJJRmJ4UHA5TXc1Wm5oRDNzU1d4U183NVhFbjJ2TGpVZjNNVFZ0QTVkRWhlRDdYVW1XZWNlRlBfSUxNVF9LQktBeXFycXluTnpnVk9UdXk4a2dqNmJ3TVpoQnEtb0t2RG15elVGd0E?oc=5"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "AST SpaceMobile 股價因與三大電信巨頭達成交易而飆升",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmVZUm1lcGo5QlJ0MV9ZMzNCVVczaVBqM0RqZkM0X3VocGJWMWZqd1FncndMTzNhMFNMOWN3dHNhTWtvd2dwRDNIUVdtci1LRVVSRFg3M3hCZWpGTFY0MVRiOFo5SFYzb0lHMHRBWW1falVSNml4b09PWWcwWFpqWXZId094aFpXWVZiXzVMUjN2Z2dGTlBYb1FSVkVlSnpNUmEzbno3R0ZVSmVHb3FpWXVhcnNoeVZQVlZQNkJLdndaVWM?oc=5"
         }
       ]
     }
