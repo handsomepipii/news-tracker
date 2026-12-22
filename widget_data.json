@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 14:26",
+  "updated_at": "2026-12-22 14:56",
   "taiwan": [
     {
       "rank": 1,
@@ -244,6 +244,33 @@
   "global": [
     {
       "rank": 1,
+      "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
+      "summary": [
+        "Yahoo Finance：中國指責美國「濫用出口管制」以應對新的晶片限制",
+        "Financial Times：中國因美國新出口管制威脅而傳喚其晶片製造商",
+        "Bloomberg Markets：中國猛烈抨擊美國晶片限制的“瘋狂”，誓言採取反制措施"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "中國因美國新出口管制威脅而傳喚其晶片製造商",
+          "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "中國猛烈抨擊美國晶片限制的“瘋狂”，誓言採取反制措施",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
       "summary": [
         "Nikkei Asia：索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
@@ -270,7 +297,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "美國國會透過對中國晶片出口的全面控制",
       "summary": [
         "Nikkei Asia：美國國會透過對中國晶片出口的全面控制",
@@ -297,7 +324,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "耐吉終止與凱文·杜蘭特的終身合約",
       "summary": [
         "CNBC：耐吉終止與凱文·杜蘭特的終身合約",
@@ -318,7 +345,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
       "summary": [
         "Investing.com：黃仁勳向英偉達員工道歉，稱他“全力以赴”",
@@ -339,7 +366,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
       "summary": [
         "CNBC：Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
@@ -360,7 +387,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
       "summary": [
         "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
@@ -381,7 +408,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
       "summary": [
         "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
@@ -402,7 +429,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
       "summary": [
         "BBC World：英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
@@ -423,7 +450,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "人工智慧正在加劇網路犯罪攻擊",
       "summary": [
         "Bloomberg Tech：人工智慧正在加劇網路犯罪攻擊",
@@ -440,27 +467,6 @@
           "source": "Financial Times",
           "title": "人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
           "url": "https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
-      "summary": [
-        "Washington Post：川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
-        "Investing.com：根據《華盛頓郵報》報道，川普政府同意將紅十字會總部網站出售給圖書館基金會"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZUxDZWMwMll1bUptaWZ2YnNpcHJBcElSRk9zRzl0anJsZnM2SkxVU050WXI1NEtrR0lUcVVpNTdpenp1WjYxbUFRY09sMzZETFl1a2hpNVhKTDQ5bnlLZXhOcXhORG1Kb0c1LWY1eFFYTDVaSEViUjNJSm02QjRsVGhnVTc3N2dBYWhta0JyTzdIUHJZbE9zeGpOTGZHTTAzYUd5cnhaYTNhN29MSmE0ckRKaGd6S251T2FiSWhPcVNjQllNNGw2WjdKWGlkR09IdXZCaHFORjg4eVc4RUlvMA?oc=5"
-        },
-        {
-          "source": "Investing.com",
-          "title": "根據《華盛頓郵報》報道，川普政府同意將紅十字會總部網站出售給圖書館基金會",
-          "url": "https://www.investing.com/news/stock-market-news/trump-administration-agrees-to-sell-red-cross-hq-site-to-library-foundation-washington-post-reports-93CH-5099504"
         }
       ]
     }
