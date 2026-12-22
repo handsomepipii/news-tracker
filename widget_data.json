@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 04:27",
+  "updated_at": "2026-12-23 04:59",
   "taiwan": [
     {
       "rank": 1,
@@ -99,27 +99,6 @@
     },
     {
       "rank": 5,
-      "title": "趁輝達落難 路透：英特爾向中國爭取 AI 晶片訂單 已獲200萬顆採購承諾",
-      "summary": [
-        "經濟日報：趁輝達落難 路透：英特爾向中國爭取 AI 晶片訂單 已獲200萬顆採購承諾",
-        "科技新報：英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "趁輝達落難 路透：英特爾向中國爭取 AI 晶片訂單 已獲200萬顆採購承諾",
-          "url": "https://money.udn.com/money/story/5599/9955832"
-        },
-        {
-          "source": "科技新報",
-          "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
-          "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "美國會透過晶片管制法案  中：若一意孤行必反制",
       "summary": [
         "科技新報：美國會透過晶片管制法案  中：若一意孤行必反制",
@@ -140,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
       "summary": [
         "科技新報：金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "AI網路升級掀網通ASIC變革！Chiplet成關鍵 高速互連、先進封裝需求升溫",
       "summary": [
         "財訊：AI網路升級掀網通ASIC變革！Chiplet成關鍵 高速互連、先進封裝需求升溫",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "印度加強外國公民管制　參加抗議恐遭驅逐出境",
       "summary": [
         "自由時報：印度加強外國公民管制　參加抗議恐遭驅逐出境",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "亞馬遜結盟 AI 新創 Instinct  掌控 AI 購物主導權",
       "summary": [
         "科技新報：亞馬遜結盟 AI 新創 Instinct  掌控 AI 購物主導權",
@@ -222,6 +201,27 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzNfQktqS0pRZHhPM3ljVERjNUhoRkNjTzl6R2FrbDJCRUJpN2dFcnFiTDJnTGFaZmV4WFB4ejVydnZYTFF2NE1XMi15RWM0Y3ExTTZUVHBaOVdFUUw2U0YwR0tXbGtWcXVmWWZaRkVBWWJTZ0dxLTNtbjVOa0JoS3hFNDIwUUlzanJSaTYyeldwZw?oc=5"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "印度國營銀行印度銀行揭露兩起銀行應用資安事故行動，肯亞分行核心銀行體係也預防性暫停運作",
+      "summary": [
+        "iThome：印度國營銀行印度銀行揭露兩起銀行應用資安事故行動，肯亞分行核心銀行體係也預防性暫停運作",
+        "公開資訊觀測站重訊：印度國營銀行印度銀行接連揭露肯亞分行及烏幹達子公司行動銀行資安事故，肯亞分行核心銀行體係也預防性暫停運作"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "印度國營銀行印度銀行揭露兩起銀行應用資安事故行動，肯亞分行核心銀行體係也預防性暫停運作",
+          "url": "https://www.ithome.com.tw/news/181574"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "印度國營銀行印度銀行接連揭露肯亞分行及烏幹達子公司行動銀行資安事故，肯亞分行核心銀行體係也預防性暫停運作",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sc3pJR25jVXlPaHpNV3hqR2g3MjNYbkliYXJjVG1KUFlITjE1R0dIN1RDcW1BZWw5NV9aTlh2SVZweWtpVG9aNkFqSlNPZw?oc=5"
+        }
+      ]
     }
   ],
   "global": [
@@ -233,7 +233,7 @@
         "Bloomberg Tech：SpaceX 在發射後回收了整個星艦火箭",
         "CNBC：SpaceX 在試飛中首次回收 Starship 的助推器和太空船"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "Investing.com",
@@ -249,6 +249,11 @@
           "source": "CNBC",
           "title": "SpaceX 在試飛中首次回收 Starship 的助推器和太空船",
           "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "SpaceX首次將Starship和助推器一起恢復",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
         }
       ]
     },
