@@ -1,143 +1,8 @@
 {
-  "updated_at": "2026-12-22 20:56",
+  "updated_at": "2026-12-22 21:27",
   "taiwan": [
     {
       "rank": 1,
-      "title": "OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
-      "summary": [
-        "科技新報：OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
-        "iThome：OpenAI公佈企業合作計畫OpenAI Voyager，開放使用未公開的前沿模型，首波公佈GPT-Ada",
-        "科技報橘：OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先考古"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
-          "url": "https://technews.tw/2026/12/22/introducing-openai-voyager/"
-        },
-        {
-          "source": "iThome",
-          "title": "OpenAI公佈企業合作計畫OpenAI Voyager，開放使用未公開的前沿模型，首波公佈GPT-Ada",
-          "url": "https://www.ithome.com.tw/news/181546"
-        },
-        {
-          "source": "科技報橘",
-          "title": "OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先考古",
-          "url": "https://techorange.com/2026/12/22/openai-voyager-project-explained/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
-      "summary": [
-        "自由時報：OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
-        "iThome：OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
-        "科技新報：OpenAI 推出 GPT-6.2 Cyber 並放寬資安人員使用限制，費用未公佈"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
-          "url": "https://ai.ltn.com.tw/article/breakingnews/5680068"
-        },
-        {
-          "source": "iThome",
-          "title": "OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
-          "url": "https://www.ithome.com.tw/news/181555"
-        },
-        {
-          "source": "科技新報",
-          "title": "OpenAI 推出 GPT-6.2 Cyber 並放寬資安人員使用限制，費用未公佈",
-          "url": "https://technews.tw/2026/12/22/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
-      "summary": [
-        "經濟日報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
-        "自由時報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
-        "科技新報：韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
-          "url": "https://money.udn.com/money/story/5599/9955319"
-        },
-        {
-          "source": "自由時報",
-          "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680306"
-        },
-        {
-          "source": "科技新報",
-          "title": "韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權",
-          "url": "https://technews.tw/2026/12/22/south-korea-independent-ai-lee-jae-myung-digital-sovereignty/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
-      "summary": [
-        "經濟日報：AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
-        "科技新報：金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
-        "MoneyDJ理財網：AI自我改進無須人介入？傳Anthropic估最快明夏"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
-          "url": "https://money.udn.com/money/story/5599/9955415"
-        },
-        {
-          "source": "科技新報",
-          "title": "金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
-          "url": "https://infosecu.technews.tw/2026/12/22/anthropic-expects-self-improving-ai-to-arrive-by-next-summer/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "AI自我改進無須人介入？傳Anthropic估最快明夏",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnIwZDlLamRDMkYxZ2R0QlNJbDFOUmV4VlpJNTNNVUVxaDZuX2Q5UzVCd25YbUFOUVJRc3RtR0NMbmEwNXZnOGhOZkwxSGp1cjJVeXplUFdQaThmc2dtcjJiWUVfcFZqcXg2RUhnM1VndElVRmxUeUpyS1pRZEo3cjZlRWdGQVNGVnVVNWZtbTBGZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
-      "summary": [
-        "自由時報：鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
-        "科技新報：盧超群看好 2027 年半導體景氣，DRAM 缺貨恐延續至 2029 年",
-        "MoneyDJ理財網：鈺創董座稱DRAM缺貨至2029，明年產業景氣看優"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5680458"
-        },
-        {
-          "source": "科技新報",
-          "title": "盧超群看好 2027 年半導體景氣，DRAM 缺貨恐延續至 2029 年",
-          "url": "https://finance.technews.tw/2026/12/22/dram-shortage-may-persist-until-2029/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "鈺創董座稱DRAM缺貨至2029，明年產業景氣看優",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEY5TU1VWXJNSjFaWWtNeTc0N3hRTElWZDdMc1JvVnMyN3o5dVAzano0MDNfUmJnMUFZQmFjX1FnOWw4VGFjWmNUbC16M1dGRDNZREwySF94Z1JSeWFhRzZTalZnTjk3YUJUR0R5WFFfRjF3WHFBbko4YndQTjNERzY2UEI3RFNURGcyUVgwYzZtdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "中裕新藥護體外資愛買- 日報",
       "summary": [
         "工商時報：中裕新藥護體外資愛買- 日報",
@@ -164,7 +29,169 @@
       ]
     },
     {
+      "rank": 2,
+      "title": "OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
+      "summary": [
+        "科技新報：OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
+        "iThome：OpenAI公佈企業合作計畫OpenAI Voyager，開放使用未公開的前沿模型，首波公佈GPT-Ada",
+        "科技報橘：OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先考古"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
+          "url": "https://technews.tw/2026/12/22/introducing-openai-voyager/"
+        },
+        {
+          "source": "iThome",
+          "title": "OpenAI公佈企業合作計畫OpenAI Voyager，開放使用未公開的前沿模型，首波公佈GPT-Ada",
+          "url": "https://www.ithome.com.tw/news/181546"
+        },
+        {
+          "source": "科技報橘",
+          "title": "OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先考古",
+          "url": "https://techorange.com/2026/12/22/openai-voyager-project-explained/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
+      "summary": [
+        "自由時報：OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
+        "iThome：OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
+        "科技新報：OpenAI 推出 GPT-6.2 Cyber 並放寬資安人員使用限制，費用未公佈"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
+          "url": "https://ai.ltn.com.tw/article/breakingnews/5680068"
+        },
+        {
+          "source": "iThome",
+          "title": "OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
+          "url": "https://www.ithome.com.tw/news/181555"
+        },
+        {
+          "source": "科技新報",
+          "title": "OpenAI 推出 GPT-6.2 Cyber 並放寬資安人員使用限制，費用未公佈",
+          "url": "https://technews.tw/2026/12/22/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
+      "summary": [
+        "TVBS新聞：川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
+        "經濟日報：美進口無煙煤100%關稅明年1月生效　臺灣等國上限15%",
+        "科技新報：美進口無煙煤 100% 關稅明年 1 月生效，臺灣等國上限 15%"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "TVBS新聞",
+          "title": "川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pNDlGektjTlNlc3dJcmJ5N09JQ25RbGdpYWhYZ0luRkRjeDdlRVZFSU9JMFBZZVZ2SlNiLURzVnk2ZTcxcjdMTUxDZDZINlU?oc=5"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美進口無煙煤100%關稅明年1月生效　臺灣等國上限15%",
+          "url": "https://money.udn.com/money/story/5599/9955397"
+        },
+        {
+          "source": "科技新報",
+          "title": "美進口無煙煤 100% 關稅明年 1 月生效，臺灣等國上限 15%",
+          "url": "https://technews.tw/2026/12/22/us-anthracite-tariff-january-taiwan-cap/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
+      "summary": [
+        "經濟日報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
+        "自由時報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
+        "科技新報：韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
+          "url": "https://money.udn.com/money/story/5599/9955319"
+        },
+        {
+          "source": "自由時報",
+          "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680306"
+        },
+        {
+          "source": "科技新報",
+          "title": "韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權",
+          "url": "https://technews.tw/2026/12/22/south-korea-independent-ai-lee-jae-myung-digital-sovereignty/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
+      "summary": [
+        "經濟日報：AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
+        "科技新報：金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
+        "MoneyDJ理財網：AI自我改進無須人介入？傳Anthropic估最快明夏"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
+          "url": "https://money.udn.com/money/story/5599/9955415"
+        },
+        {
+          "source": "科技新報",
+          "title": "金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
+          "url": "https://infosecu.technews.tw/2026/12/22/anthropic-expects-self-improving-ai-to-arrive-by-next-summer/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "AI自我改進無須人介入？傳Anthropic估最快明夏",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnIwZDlLamRDMkYxZ2R0QlNJbDFOUmV4VlpJNTNNVUVxaDZuX2Q5UzVCd25YbUFOUVJRc3RtR0NMbmEwNXZnOGhOZkwxSGp1cjJVeXplUFdQaThmc2dtcjJiWUVfcFZqcXg2RUhnM1VndElVRmxUeUpyS1pRZEo3cjZlRWdGQVNGVnVVNWZtbTBGZw?oc=5"
+        }
+      ]
+    },
+    {
       "rank": 7,
+      "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
+      "summary": [
+        "自由時報：鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
+        "科技新報：盧超群看好 2027 年半導體景氣，DRAM 缺貨恐延續至 2029 年",
+        "MoneyDJ理財網：鈺創董座稱DRAM缺貨至2029，明年產業景氣看優"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5680458"
+        },
+        {
+          "source": "科技新報",
+          "title": "盧超群看好 2027 年半導體景氣，DRAM 缺貨恐延續至 2029 年",
+          "url": "https://finance.technews.tw/2026/12/22/dram-shortage-may-persist-until-2029/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "鈺創董座稱DRAM缺貨至2029，明年產業景氣看優",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEY5TU1VWXJNSjFaWWtNeTc0N3hRTElWZDdMc1JvVnMyN3o5dVAzano0MDNfUmJnMUFZQmFjX1FnOWw4VGFjWmNUbC16M1dGRDNZREwySF94Z1JSeWFhRzZTalZnTjk3YUJUR0R5WFFfRjF3WHFBbko4YndQTjNERzY2UEI3RFNURGcyUVgwYzZtdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
       "summary": [
         "ETtoday：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
@@ -191,7 +218,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
       "summary": [
         "自由時報：美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
@@ -218,7 +245,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "停車場、廣場施工！ 三貂角燈塔園區明起暫停開放",
       "summary": [
         "自由時報：停車場、廣場施工！ 三貂角燈塔園區明起暫停開放",
@@ -237,80 +264,32 @@
           "url": "https://finance.ettoday.net/news/3293132"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
-      "summary": [
-        "經濟日報：美晶片管制重拳掃到盟友　歐洲跳腳",
-        "科技新報：美晶片管制重拳掃到盟友，歐洲跳腳"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
-          "url": "https://money.udn.com/money/story/5599/9955420"
-        },
-        {
-          "source": "科技新報",
-          "title": "美晶片管制重拳掃到盟友，歐洲跳腳",
-          "url": "https://technews.tw/2026/12/22/us-chip-controls-hit-allies-europe-outraged/"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
+      "title": "Moonshot 推出新的人工智慧模型，重點關注速度和經濟性",
       "summary": [
-        "Yahoo Finance：中國指責美國「濫用出口管制」以應對新的晶片限制",
-        "Financial Times：中國因美國新出口管制威脅而傳喚其晶片製造商",
-        "Bloomberg Markets：中國猛烈抨擊美國晶片限制的“瘋狂”，誓言採取反制措施"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "中國因美國新出口管制威脅而傳喚其晶片製造商",
-          "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "中國猛烈抨擊美國晶片限制的“瘋狂”，誓言採取反制措施",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "美國準備更多限制，中國警告不要掀起人工智慧“矽幕”",
-      "summary": [
-        "Bloomberg Tech：美國準備更多限制，中國警告不要掀起人工智慧“矽幕”",
-        "Bloomberg Markets：美國透過針對中國的全面晶片限制"
+        "Bloomberg Tech：Moonshot 推出新的人工智慧模型，重點關注速度和經濟性",
+        "Yahoo Finance：Moonshot 推出新的人工智慧模型，重點關注速度和經濟性"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Bloomberg Tech",
-          "title": "美國準備更多限制，中國警告不要掀起人工智慧“矽幕”",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/china-warns-against-ai-silicon-curtain-amid-us-curbs-video"
+          "title": "Moonshot 推出新的人工智慧模型，重點關注速度和經濟性",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2"
         },
         {
-          "source": "Bloomberg Markets",
-          "title": "美國透過針對中國的全面晶片限制",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-china-show-12-22-2026-video"
+          "source": "Yahoo Finance",
+          "title": "Moonshot 推出新的人工智慧模型，重點關注速度和經濟性",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMVVwVVR0cVBxMXI0WUdiek43N3ZXdzZEUkVvTWQ1eldsOVA5WnhidnBtVVc3aUttLVUyZnMyTG9BMk9iNHYxM1hfcmZKZ0lnRmlCWUtqTWxMMWU0aXU3eENYT1pDUE9wYkRlQl9ITlphdUEta2lwUW82WkFBc2RPMVFwa0RISVdIOEZQMmM3SGdTdlRwWWk3Xzh6QQ?oc=5"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "美國國會透過對中國晶片出口的全面控制",
       "summary": [
         "Nikkei Asia：美國國會透過對中國晶片出口的全面控制",
@@ -327,6 +306,27 @@
           "source": "NHK新聞",
           "title": "美國國會透過法案收緊對中國和其他國家半導體出口的監管",
           "url": "https://news.web.nhk/newsweb/na/nd-20261222de95507"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
+      "summary": [
+        "Yahoo Finance：中國指責美國「濫用出口管制」以應對新的晶片限制",
+        "Financial Times：中國因美國新出口管制威脅而傳喚其晶片製造商"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "中國因美國新出口管制威脅而傳喚其晶片製造商",
+          "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1"
         }
       ]
     },
@@ -437,6 +437,27 @@
     },
     {
       "rank": 9,
+      "title": "ASML警告稱，美國的出口限制可能會加劇晶片短缺，推動中國製造自己的機器",
+      "summary": [
+        "CNBC：ASML警告稱，美國的出口限制可能會加劇晶片短缺，推動中國製造自己的機器",
+        "Tom's Hardware：ASML和歐盟譴責美國對中國晶片製造裝置的新禁令——警告服務限制可能會加劇晶片短缺並使智慧財產權面臨風險"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "ASML警告稱，美國的出口限制可能會加劇晶片短缺，推動中國製造自己的機器",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "ASML和歐盟譴責美國對中國晶片製造裝置的新禁令——警告服務限制可能會加劇晶片短缺並使智慧財產權面臨風險",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
       "summary": [
         "CNBC：SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
@@ -453,27 +474,6 @@
           "source": "Investing.com",
           "title": "SAP 正在洽談收購人工智慧規劃公司 Pigment",
           "url": "https://www.investing.com/news/stock-market-news/sap-in-talks-to-acquire-ai-planning-firm-pigment-93CH-5099661"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "特朗普首次會見以色列新總理 中東議題成焦點",
-      "summary": [
-        "法廣RFI：特朗普首次會見以色列新總理 中東議題成焦點",
-        "BBC World：以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "特朗普首次會見以色列新總理 中東議題成焦點",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261222-%E7%89%B9%E6%9C%97%E6%99%AE%E9%A6%96%E6%AC%A1%E6%9C%83%E8%A6%8B%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E7%B8%BD%E7%90%86-%E4%B8%AD%E6%9D%B1%E8%AD%B0%E9%A1%8C%E6%88%90%E7%84%A6%E9%BB%9E"
-        },
-        {
-          "source": "BBC World",
-          "title": "以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程",
-          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
