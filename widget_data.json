@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 16:26",
+  "updated_at": "2026-12-22 16:57",
   "taiwan": [
     {
       "rank": 1,
@@ -35,33 +35,6 @@
     },
     {
       "rank": 2,
-      "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
-      "summary": [
-        "自由時報：黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
-        "經濟日報：黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
-        "科技新報：黃仁勳年終信向輝達員工緻歉，並敦促在 AI 保持領先"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679853"
-        },
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
-          "url": "https://money.udn.com/money/story/5599/9954395"
-        },
-        {
-          "source": "科技新報",
-          "title": "黃仁勳年終信向輝達員工緻歉，並敦促在 AI 保持領先",
-          "url": "https://finance.technews.tw/2026/12/22/jensen-huang-nvidia-apology-year-end-letter-ai-leadership/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
       "summary": [
         "科技新報：OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
@@ -88,7 +61,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
       "summary": [
         "自由時報：OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
@@ -111,6 +84,33 @@
           "source": "科技新報",
           "title": "OpenAI 推出 GPT-6.2 Cyber 並放寬資安人員使用限制，費用未公佈",
           "url": "https://technews.tw/2026/12/22/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
+      "summary": [
+        "經濟日報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
+        "自由時報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
+        "科技新報：韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
+          "url": "https://money.udn.com/money/story/5599/9955319"
+        },
+        {
+          "source": "自由時報",
+          "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680306"
+        },
+        {
+          "source": "科技新報",
+          "title": "韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權",
+          "url": "https://technews.tw/2026/12/22/south-korea-independent-ai-lee-jae-myung-digital-sovereignty/"
         }
       ]
     },
@@ -185,6 +185,27 @@
     },
     {
       "rank": 8,
+      "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
+      "summary": [
+        "經濟日報：黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
+        "科技新報：黃仁勳年終信向輝達員工緻歉，並敦促在 AI 保持領先"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
+          "url": "https://money.udn.com/money/story/5599/9954395"
+        },
+        {
+          "source": "科技新報",
+          "title": "黃仁勳年終信向輝達員工緻歉，並敦促在 AI 保持領先",
+          "url": "https://finance.technews.tw/2026/12/22/jensen-huang-nvidia-apology-year-end-letter-ai-leadership/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
       "summary": [
         "經濟日報：影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
@@ -205,44 +226,23 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
-      "summary": [
-        "自由時報：安理會選出聯合國代理秘書長　待聯大會議批准",
-        "經濟日報：安理會選出聯合國代理秘書長　待聯大會議批准"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679855"
-        },
-        {
-          "source": "經濟日報",
-          "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
-          "url": "https://money.udn.com/money/story/5599/9954409"
-        }
-      ]
-    },
-    {
       "rank": 10,
-      "title": "市場關注中東航運持續遇襲　國際油價小升",
+      "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
       "summary": [
-        "自由時報：市場關注中東航運持續遇襲　國際油價小升",
-        "經濟日報：市場關注中東航運持續遇襲　國際油價小升"
+        "經濟日報：美晶片管制重拳掃到盟友　歐洲跳腳",
+        "科技新報：美晶片管制重拳掃到盟友，歐洲跳腳"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "市場關注中東航運持續遇襲　國際油價小升",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679856"
+          "source": "經濟日報",
+          "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
+          "url": "https://money.udn.com/money/story/5599/9955420"
         },
         {
-          "source": "經濟日報",
-          "title": "市場關注中東航運持續遇襲　國際油價小升",
-          "url": "https://money.udn.com/money/story/5599/9954413"
+          "source": "科技新報",
+          "title": "美晶片管制重拳掃到盟友，歐洲跳腳",
+          "url": "https://technews.tw/2026/12/22/us-chip-controls-hit-allies-europe-outraged/"
         }
       ]
     }
