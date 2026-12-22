@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 09:58",
+  "updated_at": "2026-12-22 10:27",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "歐盟與英國再延電動車關稅　盼減輕車廠負擔",
+      "summary": [
+        "自由時報：歐盟與英國再延電動車關稅　盼減輕車廠負擔",
+        "經濟日報：歐盟與英國再延電動車關稅　盼減輕車廠負擔",
+        "科技新報：歐盟與英國再延電動車關稅，盼減輕車廠負擔"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "歐盟與英國再延電動車關稅　盼減輕車廠負擔",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679846"
+        },
+        {
+          "source": "經濟日報",
+          "title": "歐盟與英國再延電動車關稅　盼減輕車廠負擔",
+          "url": "https://money.udn.com/money/story/5599/9954365"
+        },
+        {
+          "source": "科技新報",
+          "title": "歐盟與英國再延電動車關稅，盼減輕車廠負擔",
+          "url": "https://technews.tw/2026/12/22/eu-uk-delay-ev-tariffs-ease-automakers-burden/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
       "summary": [
         "ETtoday：川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
       "summary": [
         "自由時報：美眾院透過晶片出口管制法案 將交由川普簽署",
@@ -77,7 +104,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
       "summary": [
         "自由時報：Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
@@ -98,128 +125,107 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "日本關西財界睽違2年訪中 80人訪團會晤何立峰",
-      "summary": [
-        "自由時報：日本關西財界睽違2年訪中 80人訪團會晤何立峰",
-        "經濟日報：日本關西財界睽違2年訪中　80人訪團會晤何立峰"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "日本關西財界睽違2年訪中 80人訪團會晤何立峰",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679785"
-        },
-        {
-          "source": "經濟日報",
-          "title": "日本關西財界睽違2年訪中　80人訪團會晤何立峰",
-          "url": "https://money.udn.com/money/story/5599/9954075"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "title": "新北新店透天民宅惡火 行動不便獨居婦葬身火窟",
+      "title": "HBL》女子組8強有6隊出爐 永平只拿2勝「驚奇」晉級",
       "summary": [
-        "自由時報：新北新店透天民宅惡火 行動不便獨居婦葬身火窟",
-        "TVBS新聞：快訊／新店山區民宅陷火海！消防百人馳援 臥床婦人命喪火窟"
+        "自由時報：HBL》女子組8強有6隊出爐 永平只拿2勝「驚奇」晉級",
+        "ETtoday：HBL女子組八強6隊提前出爐　金甌、淡商確定落入外卡戰"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "新北新店透天民宅惡火 行動不便獨居婦葬身火窟",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5679790"
+          "title": "HBL》女子組8強有6隊出爐 永平只拿2勝「驚奇」晉級",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5679799"
         },
         {
-          "source": "TVBS新聞",
-          "title": "快訊／新店山區民宅陷火海！消防百人馳援 臥床婦人命喪火窟",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYRFlzZEw2WmlDX0xqZzg4VFgtTWVSdW4teTZPMVc0d0J1UVdrZGUybkV0dDlxTHFSVUtwOHdFV0xuekpMdGRUUE83aDVmSFk?oc=5"
+          "source": "ETtoday",
+          "title": "HBL女子組八強6隊提前出爐　金甌、淡商確定落入外卡戰",
+          "url": "https://sports.ettoday.net/news/3292678"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "歐盟汽車排放標準與「歐洲製造」規則未達共識　2027年再議",
+      "title": "殺警案改判　總統府：賴清德不捨！司法應回應社會對公平正義期待",
       "summary": [
-        "自由時報：歐盟汽車排放標準與「歐洲製造」規則未達共識　2027年再議",
-        "經濟日報：歐盟汽車排放標準與「歐洲製造」規則未達共識　2027年再議"
+        "ETtoday：殺警案改判　總統府：賴清德不捨！司法應回應社會對公平正義期待",
+        "自由時報：殺警案改判》總統府︰司法應回應公平正義期待"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "歐盟汽車排放標準與「歐洲製造」規則未達共識　2027年再議",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679784"
+          "source": "ETtoday",
+          "title": "殺警案改判　總統府：賴清德不捨！司法應回應社會對公平正義期待",
+          "url": "https://www.ettoday.net/news/20261221/3292648.htm"
         },
         {
-          "source": "經濟日報",
-          "title": "歐盟汽車排放標準與「歐洲製造」規則未達共識　2027年再議",
-          "url": "https://money.udn.com/money/story/5599/9954074"
+          "source": "自由時報",
+          "title": "殺警案改判》總統府︰司法應回應公平正義期待",
+          "url": "https://news.ltn.com.tw/news/society/paper/1783227"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "冰島農場附近發現北極熊　當局以安全為由下令射殺",
+      "title": "德國央行：中國全球競爭成阻力 拖累德出口成長",
       "summary": [
-        "自由時報：冰島農場附近發現北極熊　當局以安全為由下令射殺",
-        "經濟日報：冰島農場附近發現北極熊　當局以安全為由下令射殺"
+        "自由時報：德國央行：中國全球競爭成阻力 拖累德出口成長",
+        "經濟日報：德國央行：中國全球競爭成阻力　拖累德出口成長"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "冰島農場附近發現北極熊　當局以安全為由下令射殺",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679789"
+          "title": "德國央行：中國全球競爭成阻力 拖累德出口成長",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679822"
         },
         {
           "source": "經濟日報",
-          "title": "冰島農場附近發現北極熊　當局以安全為由下令射殺",
-          "url": "https://money.udn.com/money/story/5599/9954079"
+          "title": "德國央行：中國全球競爭成阻力　拖累德出口成長",
+          "url": "https://money.udn.com/money/story/5599/9954177"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "英男邀網友迷姦妻子面臨重刑　檢方批假面好男人",
+      "title": "歐元區12月消費者信心改善　歐洲股市收高",
       "summary": [
-        "經濟日報：英男邀網友迷姦妻子面臨重刑　檢方批假面好男人",
-        "自由時報：英男邀網友迷姦妻子面臨重刑　檢方批假面好男人"
+        "自由時報：歐元區12月消費者信心改善　歐洲股市收高",
+        "經濟日報：歐元區12月消費者信心改善　歐洲股市收高"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "英男邀網友迷姦妻子面臨重刑　檢方批假面好男人",
-          "url": "https://money.udn.com/money/story/5599/9954097"
+          "source": "自由時報",
+          "title": "歐元區12月消費者信心改善　歐洲股市收高",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679844"
         },
         {
-          "source": "自由時報",
-          "title": "英男邀網友迷姦妻子面臨重刑　檢方批假面好男人",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679798"
+          "source": "經濟日報",
+          "title": "歐元區12月消費者信心改善　歐洲股市收高",
+          "url": "https://money.udn.com/money/story/5599/9954359"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "IKEA稱合作夥伴遭駭客網攻　顧客資料外洩",
+      "title": "早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴",
       "summary": [
-        "經濟日報：IKEA稱合作夥伴遭駭客網攻　顧客資料外洩",
-        "自由時報：IKEA稱合作夥伴遭駭客網攻　顧客資料外洩"
+        "自由時報：早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴",
+        "經濟日報：早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "IKEA稱合作夥伴遭駭客網攻　顧客資料外洩",
-          "url": "https://money.udn.com/money/story/5599/9954076"
+          "source": "自由時報",
+          "title": "早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679849"
         },
         {
-          "source": "自由時報",
-          "title": "IKEA稱合作夥伴遭駭客網攻　顧客資料外洩",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679786"
+          "source": "經濟日報",
+          "title": "早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴",
+          "url": "https://money.udn.com/money/story/5599/9954367"
         }
       ]
     }
@@ -227,60 +233,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "美國第一資本投資銀行 (Capital One) 將以 9.93 億美元收購 Cars.com，推動汽車融資",
-      "summary": [
-        "Investing.com：美國第一資本投資銀行 (Capital One) 將以 9.93 億美元收購 Cars.com，推動汽車融資",
-        "CNBC：第一資本斥資約 9.93 億美元收購 Cars.com",
-        "Yahoo Finance：第一資本收購 Cars.com"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "美國第一資本投資銀行 (Capital One) 將以 9.93 億美元收購 Cars.com，推動汽車融資",
-          "url": "https://www.investing.com/news/stock-market-news/us-lender-capital-one-to-buy-carscom-in-993-million-autofinance-push-5098341"
-        },
-        {
-          "source": "CNBC",
-          "title": "第一資本斥資約 9.93 億美元收購 Cars.com",
-          "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "第一資本收購 Cars.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaG5hMEtnZTVzdmVEOVdBLTVyVDZUT0ZDa2lGNzc0ZllNb1RhM09Md2ZocVNaM0JWV214aUVkZEpjTlNfcmdWczBsS2l3OUpKNXZVUXZWaWFicjJLQ3BvOVktZGlNMFBlbExBWjBtT0F2S185dUY5aHF6N203N0xORFFuaWdqNHRxa3dodWU4QTliUkQtN1ZzVA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Instinct 是第一個有權存取亞馬遜清單的人工智慧代理",
-      "summary": [
-        "The Verge：Instinct 是第一個有權存取亞馬遜清單的人工智慧代理",
-        "TechCrunch：AI 代理 Instinct 現在可以讓你瀏覽亞馬遜，但你需要使用 Alexa 才能結帳",
-        "Investing.com：亞馬遜與人工智慧助理 Instinct 合作，罕見地向外部代理商開放"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "The Verge",
-          "title": "Instinct 是第一個有權存取亞馬遜清單的人工智慧代理",
-          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "AI 代理 Instinct 現在可以讓你瀏覽亞馬遜，但你需要使用 Alexa 才能結帳",
-          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
-        },
-        {
-          "source": "Investing.com",
-          "title": "亞馬遜與人工智慧助理 Instinct 合作，罕見地向外部代理商開放",
-          "url": "https://www.investing.com/news/stock-market-news/amazon-partners-with-ai-assistant-instinct-in-rare-opening-to-outside-agents-5098521"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
       "summary": [
         "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
@@ -307,7 +259,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
       "summary": [
         "Nikkei Asia：索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
@@ -334,7 +286,70 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "第一資本斥資約 9.93 億美元收購 Cars.com",
+      "summary": [
+        "CNBC：第一資本斥資約 9.93 億美元收購 Cars.com",
+        "Yahoo Finance：第一資本收購Cars.com"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "第一資本斥資約 9.93 億美元收購 Cars.com",
+          "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "第一資本收購Cars.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaG5hMEtnZTVzdmVEOVdBLTVyVDZUT0ZDa2lGNzc0ZllNb1RhM09Md2ZocVNaM0JWV214aUVkZEpjTlNfcmdWczBsS2l3OUpKNXZVUXZWaWFicjJLQ3BvOVktZGlNMFBlbExBWjBtT0F2S185dUY5aHF6N203N0xORFFuaWdqNHRxa3dodWU4QTliUkQtN1ZzVA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "AI 代理 Instinct 現在可以讓你瀏覽亞馬遜，但你需要使用 Alexa 才能結帳",
+      "summary": [
+        "TechCrunch：AI 代理 Instinct 現在可以讓你瀏覽亞馬遜，但你需要使用 Alexa 才能結帳",
+        "Investing.com：亞馬遜與人工智慧助理 Instinct 合作，罕見地向外部代理商開放"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "AI 代理 Instinct 現在可以讓你瀏覽亞馬遜，但你需要使用 Alexa 才能結帳",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+        },
+        {
+          "source": "Investing.com",
+          "title": "亞馬遜與人工智慧助理 Instinct 合作，罕見地向外部代理商開放",
+          "url": "https://www.investing.com/news/stock-market-news/amazon-partners-with-ai-assistant-instinct-in-rare-opening-to-outside-agents-5098521"
+        }
+      ]
+    },
+    {
       "rank": 5,
+      "title": "納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
+      "summary": [
+        "Bloomberg Tech：納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
+        "Investing.com：隨著「DeClaude」呼聲蔓延，Anthropic 股價在納斯達克 100 指數首次亮相時下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-shares-fall-sharply-after-nasdaq-100-debut-video"
+        },
+        {
+          "source": "Investing.com",
+          "title": "隨著「DeClaude」呼聲蔓延，Anthropic 股價在納斯達克 100 指數首次亮相時下跌",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "SpaceX 股價週一觸及川普帳戶，早於預期",
       "summary": [
         "CNBC：SpaceX 股價週一觸及川普帳戶，早於預期",
@@ -355,7 +370,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
       "summary": [
         "Investing.com：黃仁勳向英偉達員工道歉，稱他“全力以赴”",
@@ -376,11 +391,11 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
       "summary": [
         "CNBC：Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
-        "Yahoo Finance：Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model"
+        "Yahoo Finance：Anthropic 同日推出 Claude Opus 5.6 和 Sonnet 5.6 OpenAI 推出新模型"
       ],
       "media_count": 2,
       "links": [
@@ -391,13 +406,13 @@
         },
         {
           "source": "Yahoo Finance",
-          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+          "title": "Anthropic 同日推出 Claude Opus 5.6 和 Sonnet 5.6 OpenAI 推出新模型",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5"
         }
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
       "summary": [
         "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
@@ -418,7 +433,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
       "summary": [
         "BBC World：英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
@@ -435,27 +450,6 @@
           "source": "Investing.com",
           "title": "國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
           "url": "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "耐吉終止與凱文·杜蘭特的終身合約",
-      "summary": [
-        "CNBC：耐吉終止與凱文·杜蘭特的終身合約",
-        "Investing.com：耐吉與 NBA 球星凱文杜蘭特終止終身合約"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "耐吉終止與凱文·杜蘭特的終身合約",
-          "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html"
-        },
-        {
-          "source": "Investing.com",
-          "title": "耐吉與 NBA 球星凱文杜蘭特終止終身合約",
-          "url": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188"
         }
       ]
     }
