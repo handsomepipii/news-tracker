@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 15:27",
+  "updated_at": "2026-12-22 15:57",
   "taiwan": [
     {
       "rank": 1,
@@ -116,6 +116,33 @@
     },
     {
       "rank": 5,
+      "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
+      "summary": [
+        "自由時報：鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
+        "科技新報：盧超群看好 2027 年半導體景氣，DRAM 缺貨恐延續至 2029 年",
+        "MoneyDJ理財網：鈺創董座稱DRAM缺貨至2029，明年產業景氣看優"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5680458"
+        },
+        {
+          "source": "科技新報",
+          "title": "盧超群看好 2027 年半導體景氣，DRAM 缺貨恐延續至 2029 年",
+          "url": "https://finance.technews.tw/2026/12/22/dram-shortage-may-persist-until-2029/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "鈺創董座稱DRAM缺貨至2029，明年產業景氣看優",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEY5TU1VWXJNSjFaWWtNeTc0N3hRTElWZDdMc1JvVnMyN3o5dVAzano0MDNfUmJnMUFZQmFjX1FnOWw4VGFjWmNUbC16M1dGRDNZREwySF94Z1JSeWFhRzZTalZnTjk3YUJUR0R5WFFfRjF3WHFBbko4YndQTjNERzY2UEI3RFNURGcyUVgwYzZtdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
       "summary": [
         "自由時報：美眾院透過晶片出口管制法案 將交由川普簽署",
@@ -136,7 +163,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
       "summary": [
         "自由時報：Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
@@ -157,7 +184,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
       "summary": [
         "經濟日報：影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
@@ -174,27 +201,6 @@
           "source": "科技新報",
           "title": "黃仁勳回鍋首受訪談國安角色，稱遵守出口管制只是第一步",
           "url": "https://infosecu.technews.tw/2026/12/22/jensen-huang-national-security-export-controls/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
-      "summary": [
-        "自由時報：以色列新總理將會晤川普　預告主要商討議題為伊朗",
-        "經濟日報：以色列新總理將會晤川普　預告主要商討議題為伊朗"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679851"
-        },
-        {
-          "source": "經濟日報",
-          "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
-          "url": "https://money.udn.com/money/story/5599/9954375"
         }
       ]
     },
@@ -346,27 +352,6 @@
     },
     {
       "rank": 5,
-      "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
-      "summary": [
-        "CNBC：Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
-        "Yahoo Finance：Anthropic 同日推出 Claude Opus 5.6 和 Sonnet 5.6 OpenAI 推出新模型"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
-          "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "Anthropic 同日推出 Claude Opus 5.6 和 Sonnet 5.6 OpenAI 推出新模型",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
       "summary": [
         "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
@@ -387,7 +372,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
       "summary": [
         "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
@@ -408,7 +393,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
       "summary": [
         "BBC World：英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
@@ -429,7 +414,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "人工智慧正在加劇網路犯罪攻擊",
       "summary": [
         "Bloomberg Tech：人工智慧正在加劇網路犯罪攻擊",
@@ -450,7 +435,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
       "summary": [
         "Washington Post：川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
@@ -467,6 +452,27 @@
           "source": "Investing.com",
           "title": "根據《華盛頓郵報》報道，川普政府同意將紅十字會總部網站出售給圖書館基金會",
           "url": "https://www.investing.com/news/stock-market-news/trump-administration-agrees-to-sell-red-cross-hq-site-to-library-foundation-washington-post-reports-93CH-5099504"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
+      "summary": [
+        "Financial Times：智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
+        "The Guardian：影響研究顯示，到 2036 年，人工智慧可能會“填補英國公共財政 1100 億英鎊的缺口”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
+          "url": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?syn-25a6b1a6=1"
+        },
+        {
+          "source": "The Guardian",
+          "title": "影響研究顯示，到 2036 年，人工智慧可能會“填補英國公共財政 1100 億英鎊的缺口”",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmZycUVaalJySTVLZGdycnA0TGJsX3RkTzgxejdoVkNGc18wSzV3OVBqZm1EZ0I3SVFHWUprVFpxSTdIMi1CX3dlOF9kcFpEaU5pWncxNng5TVhKM28xOXB5SUVtLUZRUjA0WkI1aDBnNFltbkNpSW1oWEFERksxcXZKSVFtMHZVWWc?oc=5"
         }
       ]
     }
