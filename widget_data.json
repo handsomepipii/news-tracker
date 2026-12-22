@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-23 03:58",
+  "updated_at": "2026-12-23 04:27",
   "taiwan": [
     {
       "rank": 1,
-      "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
-      "summary": [
-        "ETtoday：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
-        "經濟日報：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
-        "科技新報：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
-          "url": "https://www.ettoday.net/news/20261222/3292990.htm"
-        },
-        {
-          "source": "經濟日報",
-          "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
-          "url": "https://money.udn.com/money/story/5599/9955705"
-        },
-        {
-          "source": "科技新報",
-          "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
-          "url": "https://technews.tw/2026/12/22/ft-china-summons-chipmakers-assess-us-export-controls/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
       "summary": [
         "自由時報：美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "墨西哥小說家寫飲血殺人魔　被控啟發犯罪遭逮",
       "summary": [
         "自由時報：墨西哥小說家寫飲血殺人魔　被控啟發犯罪遭逮",
@@ -83,6 +56,27 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "彰縣正副議長選舉藍營未定　許原龍表態爭取議長",
+      "summary": [
+        "自由時報：彰縣正副議長選舉藍營未定　許原龍表態爭取議長",
+        "工商時報：茂訊攜TASA 進軍衛星航太- 日報"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "彰縣正副議長選舉藍營未定　許原龍表態爭取議長",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5680833"
+        },
+        {
+          "source": "工商時報",
+          "title": "茂訊攜TASA 進軍衛星航太- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UWk02dFRaLTdJQk5DajZzN0FhYnJoOWY3OVZGUjFRNkM3RnNucV9sLUFQNEg4RW12a3Y0eXQ0OVJ2ai10dklVaWNydVBWbk56NmlqT0JPMmxuVkQ4aE5N?oc=5"
+        }
+      ]
+    },
+    {
       "rank": 4,
       "title": "美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及",
       "summary": [
@@ -105,48 +99,6 @@
     },
     {
       "rank": 5,
-      "title": "一銀攜手臺灣金聯推「續建資金承諾」 強化建案資金管理",
-      "summary": [
-        "自由時報：一銀攜手臺灣金聯推「續建資金承諾」 強化建案資金管理",
-        "MoneyDJ理財網：一銀攜臺灣金聯推續建資金承諾 強化建案資金管理"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "一銀攜手臺灣金聯推「續建資金承諾」 強化建案資金管理",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5680515"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "一銀攜臺灣金聯推續建資金承諾 強化建案資金管理",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcTU3WTVSZU15QVhqQzVFdUI1RFlSZWpTS2VZYVRlSkptXzh0dHRabVhKcVNCTXktMldsemN1clBGSmtrT3JzN3hHMTQwNnpRMkowS3hPOUN3aHZkVG55RUlSQjJXSjdOT0FLRGIxSVFZNXBuWU1yc19fWjBZNWNzUEJ0Ump1clVqMWRaZGw5d2VpZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "日本南鳥島稀土開發新計畫曝光　力拚2031年度商業化生產",
-      "summary": [
-        "經濟日報：日本南鳥島稀土開發新計畫曝光　力拚2031年度商業化生產",
-        "科技新報：日本南鳥島稀土開發新計畫曝光，力拚 2031 年度商業化生產"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "日本南鳥島稀土開發新計畫曝光　力拚2031年度商業化生產",
-          "url": "https://money.udn.com/money/story/5599/9955769"
-        },
-        {
-          "source": "科技新報",
-          "title": "日本南鳥島稀土開發新計畫曝光，力拚 2031 年度商業化生產",
-          "url": "https://technews.tw/2026/12/22/japan-targets-commercial-rare-earth-production-by-fiscal-2031/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "趁輝達落難 路透：英特爾向中國爭取 AI 晶片訂單 已獲200萬顆採購承諾",
       "summary": [
         "經濟日報：趁輝達落難 路透：英特爾向中國爭取 AI 晶片訂單 已獲200萬顆採購承諾",
@@ -167,7 +119,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "美國會透過晶片管制法案  中：若一意孤行必反制",
       "summary": [
         "科技新報：美國會透過晶片管制法案  中：若一意孤行必反制",
@@ -188,7 +140,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
       "summary": [
         "科技新報：金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
@@ -209,7 +161,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "AI網路升級掀網通ASIC變革！Chiplet成關鍵 高速互連、先進封裝需求升溫",
       "summary": [
         "財訊：AI網路升級掀網通ASIC變革！Chiplet成關鍵 高速互連、先進封裝需求升溫",
@@ -228,11 +180,80 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHFtclVIdVotQ25mQzhiU2U4YkJnMk5wQ3JNa1c4OXYtaGVLVl9WT1M2LVFHMUdXODBqQmpmNVdSWmZuaU04eEUtbGQ0V052MGlxMTJhS1dCSmVGOTdrblZfWGJLaTZrVHk0M2JESjVYQk5UekFkUmc2cVBlY1ZEMzZNS2RGRWlMRy1sSi16dHN3QQ?oc=5"
         }
       ]
+    },
+    {
+      "rank": 9,
+      "title": "印度加強外國公民管制　參加抗議恐遭驅逐出境",
+      "summary": [
+        "自由時報：印度加強外國公民管制　參加抗議恐遭驅逐出境",
+        "經濟日報：印度加強外國公民管制　參加抗議恐遭驅逐出境"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "印度加強外國公民管制　參加抗議恐遭驅逐出境",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680679"
+        },
+        {
+          "source": "經濟日報",
+          "title": "印度加強外國公民管制　參加抗議恐遭驅逐出境",
+          "url": "https://money.udn.com/money/story/5599/9955998"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "亞馬遜結盟 AI 新創 Instinct  掌控 AI 購物主導權",
+      "summary": [
+        "科技新報：亞馬遜結盟 AI 新創 Instinct  掌控 AI 購物主導權",
+        "MoneyDJ理財網：亞馬遜結盟AI新創Instinct 掌控AI購物主導權"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "亞馬遜結盟 AI 新創 Instinct  掌控 AI 購物主導權",
+          "url": "https://technews.tw/2026/12/22/amazon-partners-ai-startup-instinct-control-ai-shopping/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "亞馬遜結盟AI新創Instinct 掌控AI購物主導權",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzNfQktqS0pRZHhPM3ljVERjNUhoRkNjTzl6R2FrbDJCRUJpN2dFcnFiTDJnTGFaZmV4WFB4ejVydnZYTFF2NE1XMi15RWM0Y3ExTTZUVHBaOVdFUUw2U0YwR0tXbGtWcXVmWWZaRkVBWWJTZ0dxLTNtbjVOa0JoS3hFNDIwUUlzanJSaTYyeldwZw?oc=5"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
+      "title": "SpaceX 旨在透過史無前例的火箭回收來完成星際飛船的飛行",
+      "summary": [
+        "Investing.com：SpaceX 旨在透過史無前例的火箭回收來完成星際飛船的飛行",
+        "Bloomberg Tech：SpaceX 在發射後回收了整個星艦火箭",
+        "CNBC：SpaceX 在試飛中首次回收 Starship 的助推器和太空船"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "SpaceX 旨在透過史無前例的火箭回收來完成星際飛船的飛行",
+          "url": "https://www.investing.com/news/stock-market-news/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery-5099828"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "SpaceX 在發射後回收了整個星艦火箭",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-recovers-entire-starship-rocket-after-launch-video"
+        },
+        {
+          "source": "CNBC",
+          "title": "SpaceX 在試飛中首次回收 Starship 的助推器和太空船",
+          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "特朗普首次會見以色列新總理 中東議題成焦點",
       "summary": [
         "法廣RFI：特朗普首次會見以色列新總理 中東議題成焦點",
@@ -259,28 +280,34 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
+      "rank": 3,
+      "title": "參議院民主黨人呼籲赫格斯就伊朗戰爭議題在國會作證",
       "summary": [
-        "CNBC：SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
-        "Investing.com：SAP 正在洽談收購人工智慧規劃公司 Pigment"
+        "CNBC：參議院民主黨人呼籲赫格斯就伊朗戰爭議題在國會作證",
+        "Washington Post：參議院委員會傳喚赫格斯就伊朗戰爭作證",
+        "Bloomberg Markets：授權的民主黨人就伊朗戰爭問題向國會傳喚赫格塞斯"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
           "source": "CNBC",
-          "title": "SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
-          "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+          "title": "參議院民主黨人呼籲赫格斯就伊朗戰爭議題在國會作證",
+          "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
         },
         {
-          "source": "Investing.com",
-          "title": "SAP 正在洽談收購人工智慧規劃公司 Pigment",
-          "url": "https://www.investing.com/news/stock-market-news/sap-in-talks-to-acquire-ai-planning-firm-pigment-93CH-5099661"
+          "source": "Washington Post",
+          "title": "參議院委員會傳喚赫格斯就伊朗戰爭作證",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdUFXM29kSElxWmVNVUZPZU8zcTVaM3gzVkFWVEJWcHFGektTbTZvbjFGTFFQN05VUm82dHN2d3BiR0E5dDVuRUozeGJKbUhrcGFBSkJxa2JKS0JJSHZKV1FPOG5YejZ6ZmlZQWZyY0pUeU5MVjltd1ZjTEhxdEFZYVV2YVcyblVrQXh0eGhIWlJpbmJkV1dyS1ZpWnZaYk1YT01R?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "授權的民主黨人就伊朗戰爭問題向國會傳喚赫格塞斯",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/empowered-democrats-summon-hegseth-before-congress-over-iran-war"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "伊朗指責美國空襲伊拉克 誓言展開報復",
       "summary": [
         "法廣RFI：伊朗指責美國空襲伊拉克 誓言展開報復",
@@ -301,7 +328,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "技嘉 AORUS 15 XE4 使用者在將筆記型電腦置於睡眠模式後醒來發現鍵帽變形和起泡；熱安全切斷失敗的結果",
       "summary": [
         "Wccftech：技嘉 AORUS 15 XE4 使用者在將筆記型電腦置於睡眠模式後醒來發現鍵帽變形和起泡；熱安全切斷失敗的結果",
@@ -322,7 +349,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "澤倫斯基任命加夫裡什為烏克蘭下一任駐美大使",
       "summary": [
         "Bloomberg Markets：澤倫斯基任命加夫裡什為烏克蘭下一任駐美大使",
@@ -343,7 +370,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Visa 支出資料顯示，2026 年美國假期支出成長 5%",
       "summary": [
         "Investing.com：Visa 支出資料顯示，2026 年美國假期支出成長 5%",
@@ -364,7 +391,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Xbox 重大故障導致部分玩家無法登入和玩遊戲",
       "summary": [
         "BBC World：Xbox 重大故障導致部分玩家無法登入和玩遊戲",
@@ -385,7 +412,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "民主黨誓言阻止美國紅十字會總部出售給川普圖書館基金會的報道",
       "summary": [
         "BBC World：民主黨誓言阻止美國紅十字會總部出售給川普圖書館基金會的報道",
@@ -406,7 +433,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "烏克蘭研發國產彈道飛彈“首次成功出擊”",
       "summary": [
         "NHK新聞：烏克蘭研發國產彈道飛彈“首次成功出擊”",
@@ -423,27 +450,6 @@
           "source": "Investing.com",
           "title": "烏克蘭聲稱首次成功進行 FP-7 彈道飛彈攻擊",
           "url": "https://www.investing.com/news/stock-market-news/ukraine-claims-first-successful-fp7-ballistic-missile-strike-5100286"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "智利對英美資源集團提起環境破壞刑事訴訟",
-      "summary": [
-        "Investing.com：智利對英美資源集團提起環境破壞刑事訴訟",
-        "Financial Times：智利就水汙染危機對英美資源集團員工提起刑事訴訟"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "智利對英美資源集團提起環境破壞刑事訴訟",
-          "url": "https://www.investing.com/news/stock-market-news/chile-files-criminal-complaint-against-anglo-american-for-environmental-damage-5100525"
-        },
-        {
-          "source": "Financial Times",
-          "title": "智利就水汙染危機對英美資源集團員工提起刑事訴訟",
-          "url": "https://www.ft.com/content/5d6399e7-f6b4-470f-8e94-94e1d90380b3?syn-25a6b1a6=1"
         }
       ]
     }
