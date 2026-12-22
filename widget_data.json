@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 06:27",
+  "updated_at": "2026-12-23 06:56",
   "taiwan": [
     {
       "rank": 1,
@@ -57,6 +57,33 @@
     },
     {
       "rank": 3,
+      "title": "星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
+      "summary": [
+        "經濟日報：星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
+        "自由時報：星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
+        "ETtoday：SpaceX創紀錄！　星艦太空船首次完整回收"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
+          "url": "https://money.udn.com/money/story/5599/9956743"
+        },
+        {
+          "source": "自由時報",
+          "title": "星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5680951"
+        },
+        {
+          "source": "ETtoday",
+          "title": "SpaceX創紀錄！　星艦太空船首次完整回收",
+          "url": "https://www.ettoday.net/news/20261223/3293230.htm"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "彰縣正副議長選舉藍營未定　許原龍表態爭取議長",
       "summary": [
         "自由時報：彰縣正副議長選舉藍營未定　許原龍表態爭取議長",
@@ -77,70 +104,28 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "馬來西亞政壇風波延燒  安華暫緩內閣人事決定",
+      "rank": 5,
+      "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
       "summary": [
-        "自由時報：馬來西亞政壇風波延燒  安華暫緩內閣人事決定",
-        "經濟日報：馬來西亞政壇風波延燒 安華暫緩內閣人事決定"
+        "經濟日報：標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
+        "自由時報：標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失"
       ],
       "media_count": 2,
       "links": [
-        {
-          "source": "自由時報",
-          "title": "馬來西亞政壇風波延燒  安華暫緩內閣人事決定",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680739"
-        },
         {
           "source": "經濟日報",
-          "title": "馬來西亞政壇風波延燒 安華暫緩內閣人事決定",
-          "url": "https://money.udn.com/money/story/5599/9956099"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "鴻海集團攜手川崎重工 在臺成立AI機器人合資公司",
-      "summary": [
-        "MoneyDJ理財網：鴻海集團攜手川崎重工 在臺成立AI機器人合資公司",
-        "風傳媒：鴻海旗下廣宇攜日本川崎重工在臺籌組AI機器人公司！首攻半人形機器人進軍工廠、醫院 | 魏鑫陽 | 財經"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "MoneyDJ理財網",
-          "title": "鴻海集團攜手川崎重工 在臺成立AI機器人合資公司",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaGNyeklTQ00yM09OcGR0Y1NFQ1dsTnduVnRTSDVXQm1YZFVhZmNKZGRkd2xkeFI1eTE3VXBRU2R5NHMzT2FiaXhGQ0gtV0pWb3ctcUJCZFBoMS1hUFZzQ3FLYWdmNVZHQ3oyQl9XX0JVeGo2X2pHQzNvN09LOGF4ZE92YWticDdUZEE3VEhuYTlCUQ?oc=5"
+          "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
+          "url": "https://money.udn.com/money/story/5599/9956721"
         },
         {
-          "source": "風傳媒",
-          "title": "鴻海旗下廣宇攜日本川崎重工在臺籌組AI機器人公司！首攻半人形機器人進軍工廠、醫院 | 魏鑫陽 | 財經",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5majFxSzlzWVA5RHRmXzNkVm9LWG15dUhOZnlqZmtRVFYtaGpQZXlKQ0ZveDc0OFJqOGpabnpxS0VTOWhkVXZsWGZ2TkRLUQ?oc=5"
+          "source": "自由時報",
+          "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5680946"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "學者再提「臺灣病」 央行澄清：壓匯率、反主權基金論述「與事實不符」",
-      "summary": [
-        "財訊：學者再提「臺灣病」 央行澄清：壓匯率、反主權基金論述「與事實不符」",
-        "自由時報：遭指壓低匯率、阻擋主權基金  央行駁斥：與事實不符"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "財訊",
-          "title": "學者再提「臺灣病」 央行澄清：壓匯率、反主權基金論述「與事實不符」",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RckpGeVIxV2JSemNwQUdsY29idkdRRlFhNW9GVUFuTFk0emhoZ0dGSVI0Q2RJemFrRXUycUpZMlU1eFB6Q3lJNGtreXIyV0VyMldlV3ZEWEdqRVFXUjVVeFdDTUFQeWh4NHNYeDh6YXVkSWRiTnp4dVczZw?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "遭指壓低匯率、阻擋主權基金  央行駁斥：與事實不符",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5680827"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "惡意欠租房東沒輒？　租服公會盼：2027「租霸條款」修法",
       "summary": [
         "ETtoday：惡意欠租房東沒輒？　租服公會盼：2027「租霸條款」修法",
@@ -161,7 +146,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "傳2040年禁售燃油汽機車　交通部：無此規劃",
       "summary": [
         "自由時報：傳2040年禁售燃油汽機車　交通部：無此規劃",
@@ -182,7 +167,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "印尼透過死刑執行法　學者關注人權議題",
       "summary": [
         "自由時報：印尼透過死刑執行法　學者關注人權議題",
@@ -203,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "外國人購置日本安保重要區不動產　中國46%居冠、臺灣第2",
       "summary": [
         "自由時報：外國人購置日本安保重要區不動產　中國46%居冠、臺灣第2",
@@ -220,6 +205,27 @@
           "source": "經濟日報",
           "title": "外國人購置日本安保重要區不動產　中國46%居冠、臺灣第2",
           "url": "https://money.udn.com/money/story/5599/9956385"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈",
+      "summary": [
+        "自由時報：韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈",
+        "經濟日報：韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680864"
+        },
+        {
+          "source": "經濟日報",
+          "title": "韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈",
+          "url": "https://money.udn.com/money/story/5599/9956380"
         }
       ]
     }
@@ -263,7 +269,7 @@
       "summary": [
         "Bloomberg Tech：SpaceX 在發射後回收了整個星艦火箭",
         "CNBC：SpaceX 在試飛中首次回收 Starship 的助推器和太空船",
-        "TechCrunch：SpaceX首次將Starship和助推器一起恢復"
+        "TechCrunch：SpaceX首次將Starship及其助推器一起恢復"
       ],
       "media_count": 3,
       "links": [
@@ -279,13 +285,40 @@
         },
         {
           "source": "TechCrunch",
-          "title": "SpaceX首次將Starship和助推器一起恢復",
+          "title": "SpaceX首次將Starship及其助推器一起恢復",
           "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
         }
       ]
     },
     {
       "rank": 3,
+      "title": "以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程",
+      "summary": [
+        "BBC World：以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程",
+        "Financial Times：艾森科特將在作為以色列總理的首次出訪中會見川普",
+        "NHK新聞：川普總統與以色列總理艾森科特會面"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Financial Times",
+          "title": "艾森科特將在作為以色列總理的首次出訪中會見川普",
+          "url": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26?syn-25a6b1a6=1"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "川普總統與以色列總理艾森科特會面",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "參議院民主黨人呼籲赫格斯就伊朗戰爭議題在國會作證",
       "summary": [
         "CNBC：參議院民主黨人呼籲赫格斯就伊朗戰爭議題在國會作證",
@@ -312,7 +345,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "技嘉 AORUS 15 XE4 使用者在將筆記型電腦置於睡眠模式後醒來發現鍵帽變形和起泡；熱安全切斷失敗的結果",
       "summary": [
         "Wccftech：技嘉 AORUS 15 XE4 使用者在將筆記型電腦置於睡眠模式後醒來發現鍵帽變形和起泡；熱安全切斷失敗的結果",
@@ -333,7 +366,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "澤倫斯基任命加夫裡什為烏克蘭下一任駐美大使",
       "summary": [
         "Bloomberg Markets：澤倫斯基任命加夫裡什為烏克蘭下一任駐美大使",
@@ -350,27 +383,6 @@
           "source": "Financial Times",
           "title": "澤連斯基任命烏克蘭駐美國和英國新大使",
           "url": "https://www.ft.com/content/bfce9957-44a5-4959-b0cc-a729047a0e97?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程",
-      "summary": [
-        "BBC World：以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程",
-        "Financial Times：艾森科特將在作為以色列總理的首次出訪中會見川普"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程",
-          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Financial Times",
-          "title": "艾森科特將在作為以色列總理的首次出訪中會見川普",
-          "url": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26?syn-25a6b1a6=1"
         }
       ]
     },
