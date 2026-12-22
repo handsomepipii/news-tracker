@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 01:57",
+  "updated_at": "2026-12-23 02:27",
   "taiwan": [
     {
       "rank": 1,
@@ -138,27 +138,6 @@
     },
     {
       "rank": 6,
-      "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
-      "summary": [
-        "經濟日報：美晶片管制重拳掃到盟友　歐洲跳腳",
-        "科技新報：美晶片管制重拳掃到盟友，歐洲跳腳"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
-          "url": "https://money.udn.com/money/story/5599/9955420"
-        },
-        {
-          "source": "科技新報",
-          "title": "美晶片管制重拳掃到盟友，歐洲跳腳",
-          "url": "https://technews.tw/2026/12/22/us-chip-controls-hit-allies-europe-outraged/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及",
       "summary": [
         "自由時報：美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及",
@@ -179,65 +158,86 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
+      "rank": 7,
+      "title": "展碁國際、美好證券、同致、國巨揭露資安事故",
       "summary": [
-        "自由時報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
-        "科技新報：韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權"
+        "iThome：展碁國際、美好證券、同致、國巨揭露資安事故",
+        "公開資訊觀測站重訊：展碁國際、美好證券、同致、國巨揭露資安事故"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680306"
+          "source": "iThome",
+          "title": "展碁國際、美好證券、同致、國巨揭露資安事故",
+          "url": "https://www.ithome.com.tw/news/181563"
         },
         {
-          "source": "科技新報",
-          "title": "韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權",
-          "url": "https://technews.tw/2026/12/22/south-korea-independent-ai-lee-jae-myung-digital-sovereignty/"
+          "source": "公開資訊觀測站重訊",
+          "title": "展碁國際、美好證券、同致、國巨揭露資安事故",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yUG9ZX2lNSkhySkhlOWd2WG84cVJPM29OTGtEQjI1UllIamtYQWNUN2RUeDJIWHNvZDRoaEg3c1pPbUcwamg4V2xYM2huUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "北京反制美晶片管制不只稀土 彭博盤點三大手段 連美 AI 基建都可能受創",
+      "summary": [
+        "經濟日報：北京反制美晶片管制不只稀土 彭博盤點三大手段 連美 AI 基建都可能受創",
+        "自由時報：美鎖死高階AI晶片、雲端算力  北京備妥稀土、AI元件斷鏈反擊"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "北京反制美晶片管制不只稀土 彭博盤點三大手段 連美 AI 基建都可能受創",
+          "url": "https://money.udn.com/money/story/5599/9955572"
+        },
+        {
+          "source": "自由時報",
+          "title": "美鎖死高階AI晶片、雲端算力  北京備妥稀土、AI元件斷鏈反擊",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680914"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "三貂角燈塔施工 23日起園區暫停開放",
+      "title": "AI+資安雙利多 網通股思科、Arista可望一魚兩吃",
       "summary": [
-        "自由時報：三貂角燈塔施工 23日起園區暫停開放",
-        "ETtoday：配合三貂角燈塔停車場、廣場施工　園區明日起暫停開放"
+        "MoneyDJ理財網：AI+資安雙利多 網通股思科、Arista可望一魚兩吃",
+        "科技新報：AI＋資安雙利多  網通股思科、Arista 可望一魚兩吃"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "三貂角燈塔施工 23日起園區暫停開放",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5680133"
+          "source": "MoneyDJ理財網",
+          "title": "AI+資安雙利多 網通股思科、Arista可望一魚兩吃",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFBsaXVFdlB1eWtQWm5DN2JHUzZva2hJN0xLdVo4aGUwSjhnQ2JjWExQNGE2dDYtVnhDcENOYV9KUkxnTzNDUzFVMmFaUXpOeFI0MWN5ZllEbjQxdUlkNkpCYkQxZmEzV3FrSjZiV0dmRkdOY2RHVDRMd3VjSkoxeEp0cDRVYU1zaVhjRGp4Z3ZxUQ?oc=5"
         },
         {
-          "source": "ETtoday",
-          "title": "配合三貂角燈塔停車場、廣場施工　園區明日起暫停開放",
-          "url": "https://finance.ettoday.net/news/3293132"
+          "source": "科技新報",
+          "title": "AI＋資安雙利多  網通股思科、Arista 可望一魚兩吃",
+          "url": "https://infosecu.technews.tw/2026/12/22/cisco-and-arista-benefit-from-ai-cybersecurity-boom/"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Google 雲端發文認 AI 搜尋侵蝕點選遭急刪，官方歸咎編輯疏失滅火",
+      "title": "宇宙人冬至報喜尾牙激增3倍 小玉動念買房阿奎送0050慰勞老婆",
       "summary": [
-        "科技新報：Google 雲端發文認 AI 搜尋侵蝕點選遭急刪，官方歸咎編輯疏失滅火",
-        "自由時報：Google雲端團隊稱AI讓網站點選大減 與搜尋部門說法相左、發文不到一週就撤下"
+        "自由時報：宇宙人冬至報喜尾牙激增3倍 小玉動念買房阿奎送0050慰勞老婆",
+        "ETtoday：宇宙人尾牙暴增3倍！　小玉認「想買房了」阿奎霸氣送0050寵妻"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "科技新報",
-          "title": "Google 雲端發文認 AI 搜尋侵蝕點選遭急刪，官方歸咎編輯疏失滅火",
-          "url": "https://technews.tw/2026/12/22/google-admits-ai-search-traffic-decline/"
+          "source": "自由時報",
+          "title": "宇宙人冬至報喜尾牙激增3倍 小玉動念買房阿奎送0050慰勞老婆",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5680477"
         },
         {
-          "source": "自由時報",
-          "title": "Google雲端團隊稱AI讓網站點選大減 與搜尋部門說法相左、發文不到一週就撤下",
-          "url": "https://ai.ltn.com.tw/article/breakingnews/5680902"
+          "source": "ETtoday",
+          "title": "宇宙人尾牙暴增3倍！　小玉認「想買房了」阿奎霸氣送0050寵妻",
+          "url": "https://star.ettoday.net/news/3293115"
         }
       ]
     }
