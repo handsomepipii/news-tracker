@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:56",
+  "updated_at": "2026-12-22 18:27",
   "taiwan": [
     {
       "rank": 1,
@@ -170,17 +170,71 @@
     },
     {
       "rank": 7,
-      "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
+      "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
       "summary": [
-        "自由時報：美眾院透過晶片出口管制法案 將交由川普簽署",
+        "ETtoday：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
+        "經濟日報：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
+        "科技新報：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
+          "url": "https://www.ettoday.net/news/20261222/3292990.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
+          "url": "https://money.udn.com/money/story/5599/9955705"
+        },
+        {
+          "source": "科技新報",
+          "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
+          "url": "https://technews.tw/2026/12/22/ft-china-summons-chipmakers-assess-us-export-controls/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
+      "summary": [
+        "自由時報：美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
+        "經濟日報：美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
+        "科技新報：美晶片管制從直接出口延伸海外，中企所受衝擊一次看"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680622"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
+          "url": "https://money.udn.com/money/story/5599/9955908"
+        },
+        {
+          "source": "科技新報",
+          "title": "美晶片管制從直接出口延伸海外，中企所受衝擊一次看",
+          "url": "https://technews.tw/2026/12/22/us-chip-controls-extend-overseas-impact-chinese-enterprises/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美眾院331比0透過晶片出口管制法案！將送川普簽署 阻技術流向中國",
+      "summary": [
+        "自由時報：美眾院331比0透過晶片出口管制法案！將送川普簽署 阻技術流向中國",
         "經濟日報：美眾院透過晶片出口管制法案 將交由川普簽署"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679857"
+          "title": "美眾院331比0透過晶片出口管制法案！將送川普簽署 阻技術流向中國",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679860"
         },
         {
           "source": "經濟日報",
@@ -190,7 +244,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
       "summary": [
         "經濟日報：影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
@@ -207,48 +261,6 @@
           "source": "科技新報",
           "title": "黃仁勳回鍋首受訪談國安角色，稱遵守出口管制只是第一步",
           "url": "https://infosecu.technews.tw/2026/12/22/jensen-huang-national-security-export-controls/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
-      "summary": [
-        "經濟日報：美晶片管制重拳掃到盟友　歐洲跳腳",
-        "科技新報：美晶片管制重拳掃到盟友，歐洲跳腳"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
-          "url": "https://money.udn.com/money/story/5599/9955420"
-        },
-        {
-          "source": "科技新報",
-          "title": "美晶片管制重拳掃到盟友，歐洲跳腳",
-          "url": "https://technews.tw/2026/12/22/us-chip-controls-hit-allies-europe-outraged/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "市場關注中東航運持續遇襲　國際油價小升",
-      "summary": [
-        "自由時報：市場關注中東航運持續遇襲　國際油價小升",
-        "經濟日報：市場關注中東航運持續遇襲　國際油價小升"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "市場關注中東航運持續遇襲　國際油價小升",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679856"
-        },
-        {
-          "source": "經濟日報",
-          "title": "市場關注中東航運持續遇襲　國際油價小升",
-          "url": "https://money.udn.com/money/story/5599/9954413"
         }
       ]
     }
@@ -310,27 +322,6 @@
     },
     {
       "rank": 3,
-      "title": "耐吉終止與凱文·杜蘭特的終身合約",
-      "summary": [
-        "CNBC：耐吉終止與凱文·杜蘭特的終身合約",
-        "Investing.com：耐吉與 NBA 球星凱文杜蘭特終止終身合約"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "耐吉終止與凱文·杜蘭特的終身合約",
-          "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html"
-        },
-        {
-          "source": "Investing.com",
-          "title": "耐吉與 NBA 球星凱文杜蘭特終止終身合約",
-          "url": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "美國準備更多限制，中國警告不要掀起人工智慧“矽幕”",
       "summary": [
         "Bloomberg Tech：美國準備更多限制，中國警告不要掀起人工智慧“矽幕”",
@@ -351,49 +342,28 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
+      "rank": 4,
+      "title": "國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
       "summary": [
-        "BBC World：英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
-        "Investing.com：國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普"
+        "Investing.com：國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
+        "Bloomberg Markets：美國晶片限制法案在眾議院透過後將提交給川普"
       ],
       "media_count": 2,
       "links": [
-        {
-          "source": "BBC World",
-          "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-        },
         {
           "source": "Investing.com",
           "title": "國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
           "url": "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "人工智慧正在加劇網路犯罪攻擊",
-      "summary": [
-        "Bloomberg Tech：人工智慧正在加劇網路犯罪攻擊",
-        "Financial Times：人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "人工智慧正在加劇網路犯罪攻擊",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/ai-is-supercharging-criminal-cyber-attacks-video"
         },
         {
-          "source": "Financial Times",
-          "title": "人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
-          "url": "https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769?syn-25a6b1a6=1"
+          "source": "Bloomberg Markets",
+          "title": "美國晶片限制法案在眾議院透過後將提交給川普",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video"
         }
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
       "summary": [
         "Washington Post：川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
@@ -414,7 +384,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
       "summary": [
         "Financial Times：智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
@@ -435,7 +405,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購",
       "summary": [
         "Bloomberg Tech：索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購",
@@ -456,7 +426,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
       "summary": [
         "MarketWatch：AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
@@ -473,6 +443,48 @@
           "source": "Yahoo Finance",
           "title": "AST SpaceMobile 股價因與三大電信巨頭達成交易而飆升",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmVZUm1lcGo5QlJ0MV9ZMzNCVVczaVBqM0RqZkM0X3VocGJWMWZqd1FncndMTzNhMFNMOWN3dHNhTWtvd2dwRDNIUVdtci1LRVVSRFg3M3hCZWpGTFY0MVRiOFo5SFYzb0lHMHRBWW1falVSNml4b09PWWcwWFpqWXZId094aFpXWVZiXzVMUjN2Z2dGTlBYb1FSVkVlSnpNUmEzbno3R0ZVSmVHb3FpWXVhcnNoeVZQVlZQNkJLdndaVWM?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
+      "summary": [
+        "BBC中文：AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
+        "NHK新聞：AI在虛擬空間舉辦“婚禮”，優先考慮自己的目標並停止實驗"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
+          "url": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "AI在虛擬空間舉辦“婚禮”，優先考慮自己的目標並停止實驗",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95643"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "馬來西亞在政治動盪中任命新財政部長",
+      "summary": [
+        "Bloomberg Markets：馬來西亞在政治動盪中任命新財政部長",
+        "Investing.com：馬來西亞內閣改組後任命新任財政部長"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "馬來西亞在政治動盪中任命新財政部長",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/malaysia-gets-new-finance-minister-amid-political-turmoil"
+        },
+        {
+          "source": "Investing.com",
+          "title": "馬來西亞內閣改組後任命新任財政部長",
+          "url": "https://www.investing.com/news/stock-market-news/malaysia-names-new-finance-minister-after-cabinet-reshuffle-93CH-5099506"
         }
       ]
     }
