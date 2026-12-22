@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 00:26",
+  "updated_at": "2026-12-23 00:56",
   "taiwan": [
     {
       "rank": 1,
@@ -290,69 +290,6 @@
     },
     {
       "rank": 2,
-      "title": "AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
-      "summary": [
-        "BBC中文：AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
-        "NHK新聞：AI在虛擬空間舉辦“婚禮”，優先考慮自己的目標並停止實驗"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
-          "url": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "AI在虛擬空間舉辦“婚禮”，優先考慮自己的目標並停止實驗",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95643"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "馬來西亞在政治動盪中任命新財政部長",
-      "summary": [
-        "Bloomberg Markets：馬來西亞在政治動盪中任命新財政部長",
-        "Investing.com：馬來西亞內閣改組後任命新任財政部長"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "馬來西亞在政治動盪中任命新財政部長",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/malaysia-gets-new-finance-minister-amid-political-turmoil"
-        },
-        {
-          "source": "Investing.com",
-          "title": "馬來西亞內閣改組後任命新任財政部長",
-          "url": "https://www.investing.com/news/stock-market-news/malaysia-names-new-finance-minister-after-cabinet-reshuffle-93CH-5099506"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "澳洲 PLS 稱將透過現貨市場增加鋰銷售",
-      "summary": [
-        "Bloomberg Markets：澳洲 PLS 稱將透過現貨市場增加鋰銷售",
-        "Investing.com：根據彭博社報道，PLS 集團計劃增加鋰現貨銷售"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "澳洲 PLS 稱將透過現貨市場增加鋰銷售",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/australia-s-pls-said-to-eye-more-lithium-sales-via-spot-market"
-        },
-        {
-          "source": "Investing.com",
-          "title": "根據彭博社報道，PLS 集團計劃增加鋰現貨銷售",
-          "url": "https://www.investing.com/news/stock-market-news/pls-group-plans-to-increase-lithium-spot-sales-bloomberg-reports-93CH-5099540"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
       "summary": [
         "Financial Times：人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
@@ -373,7 +310,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 3,
       "title": "獨家：英偉達步履蹣跚，英特爾贏得了中國主要人工智慧晶片承諾",
       "summary": [
         "Investing.com：獨家：英偉達步履蹣跚，英特爾贏得了中國主要人工智慧晶片承諾",
@@ -394,7 +331,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
       "title": "ASML警告稱，美國的出口限制可能會加劇晶片短缺，推動中國製造自己的機器",
       "summary": [
         "CNBC：ASML警告稱，美國的出口限制可能會加劇晶片短缺，推動中國製造自己的機器",
@@ -415,7 +352,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
       "summary": [
         "CNBC：SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
@@ -436,7 +373,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "伊朗指責美國空襲伊拉克 誓言展開報復",
       "summary": [
         "法廣RFI：伊朗指責美國空襲伊拉克 誓言展開報復",
@@ -457,7 +394,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "技嘉 AORUS 15 XE4 使用者在將筆記型電腦置於睡眠模式後醒來發現鍵帽變形和起泡；熱安全切斷失敗的結果",
       "summary": [
         "Wccftech：技嘉 AORUS 15 XE4 使用者在將筆記型電腦置於睡眠模式後醒來發現鍵帽變形和起泡；熱安全切斷失敗的結果",
@@ -474,6 +411,69 @@
           "source": "Tom's Hardware",
           "title": "技嘉筆記型電腦使用者在筆記型電腦休眠一整夜後醒來，發現鍵帽起泡、融化——風扇在現代待機狀態下保持關閉狀態，因為 PBT 鍵在 40°C 時開始融化",
           "url": "https://www.tomshardware.com/laptops/gigabyte-laptop-owner-wakes-up-to-bubbled-melted-keycaps-after-leaving-laptop-asleep-overnight-fans-stay-off-in-modern-standby-as-pbt-keys-start-melting-at-40-c"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "澤倫斯基任命加夫裡什為烏克蘭下一任駐美大使",
+      "summary": [
+        "Bloomberg Markets：澤倫斯基任命加夫裡什為烏克蘭下一任駐美大使",
+        "Financial Times：澤連斯基任命烏克蘭駐美國和英國新大使"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "澤倫斯基任命加夫裡什為烏克蘭下一任駐美大使",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/zelenskyy-names-gavrysh-as-ukraine-s-next-ambassador-to-us"
+        },
+        {
+          "source": "Financial Times",
+          "title": "澤連斯基任命烏克蘭駐美國和英國新大使",
+          "url": "https://www.ft.com/content/bfce9957-44a5-4959-b0cc-a729047a0e97?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Visa 支出資料顯示，2026 年美國假期支出成長 5%",
+      "summary": [
+        "Investing.com：Visa 支出資料顯示，2026 年美國假期支出成長 5%",
+        "Yahoo Finance：Visa表示，隨著線上銷售的回升，美國假期零售支出成長了5%"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "Visa 支出資料顯示，2026 年美國假期支出成長 5%",
+          "url": "https://www.investing.com/news/stock-market-news/us-holiday-spending-grew-5-in-2026-visa-spending-data-show-5100070"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Visa表示，隨著線上銷售的回升，美國假期零售支出成長了5%",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdGl6QzdVYVpJbVFPNnZLY0h3bG5kRUQyNV9FMTVqUGFWWVY0RkZPR0xJUlFMUFAtYXJLM1lNUjV4M0tBbld3Rk1KUVZnakdfRjNrWVVOM3Utc2JiZWFzUWwzNmVUbUczTnVsUlFjUk1uOGhweE9udG5PNk83ZWhvSU4xbEZpWGNPa3g0TkNWM21BZGJKRlJVbXRuYlQxbDBRR1NwdzhOb0tZaEFiVkNEWk1GR3lTZnpMclRuZnZFZFR0WG9D?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Xbox 重大故障導致部分玩家無法登入和玩遊戲",
+      "summary": [
+        "BBC World：Xbox 重大故障導致部分玩家無法登入和玩遊戲",
+        "The Verge：Xbox 已關閉，導致使用者無法登入和玩遊戲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Xbox 重大故障導致部分玩家無法登入和玩遊戲",
+          "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Verge",
+          "title": "Xbox 已關閉，導致使用者無法登入和玩遊戲",
+          "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
         }
       ]
     }
