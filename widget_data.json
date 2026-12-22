@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 02:27",
+  "updated_at": "2026-12-23 02:57",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
-      "summary": [
-        "科技新報：AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
-        "財訊：AI網路升級掀網通ASIC變革！Chiplet成關鍵 高速互連、先進封裝需求升溫",
-        "MoneyDJ理財網：研調：AI網路升級推動網通ASIC Chiplet化"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
-          "url": "https://technews.tw/2026/12/22/ai-network-upgrade-networking-asic-chiplet-high-speed-interconnect-advanced-packaging/"
-        },
-        {
-          "source": "財訊",
-          "title": "AI網路升級掀網通ASIC變革！Chiplet成關鍵 高速互連、先進封裝需求升溫",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4cEtJY0V3c0wxRDEzVmEyNjdhNVVhbkhIb3RZU0xUMEt2czNrdXpMeWF3bkdkbWx5VVdRbExmM2R3Y3NxVm1WcVJ5WEM3TG5NV0I3LVJua1QyRmFLUHNWcWdMSDJyaTAxNGZtNy16RUFRdFZhbFNBSU0ycw?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "研調：AI網路升級推動網通ASIC Chiplet化",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHFtclVIdVotQ25mQzhiU2U4YkJnMk5wQ3JNa1c4OXYtaGVLVl9WT1M2LVFHMUdXODBqQmpmNVdSWmZuaU04eEUtbGQ0V052MGlxMTJhS1dCSmVGOTdrblZfWGJLaTZrVHk0M2JESjVYQk5UekFkUmc2cVBlY1ZEMzZNS2RGRWlMRy1sSi16dHN3QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
       "summary": [
         "自由時報：鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
       "summary": [
         "ETtoday：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
       "summary": [
         "自由時報：美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
@@ -137,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及",
       "summary": [
         "自由時報：美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及",
@@ -158,70 +131,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "展碁國際、美好證券、同致、國巨揭露資安事故",
-      "summary": [
-        "iThome：展碁國際、美好證券、同致、國巨揭露資安事故",
-        "公開資訊觀測站重訊：展碁國際、美好證券、同致、國巨揭露資安事故"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "iThome",
-          "title": "展碁國際、美好證券、同致、國巨揭露資安事故",
-          "url": "https://www.ithome.com.tw/news/181563"
-        },
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "展碁國際、美好證券、同致、國巨揭露資安事故",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yUG9ZX2lNSkhySkhlOWd2WG84cVJPM29OTGtEQjI1UllIamtYQWNUN2RUeDJIWHNvZDRoaEg3c1pPbUcwamg4V2xYM2huUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "北京反制美晶片管制不只稀土 彭博盤點三大手段 連美 AI 基建都可能受創",
-      "summary": [
-        "經濟日報：北京反制美晶片管制不只稀土 彭博盤點三大手段 連美 AI 基建都可能受創",
-        "自由時報：美鎖死高階AI晶片、雲端算力  北京備妥稀土、AI元件斷鏈反擊"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "北京反制美晶片管制不只稀土 彭博盤點三大手段 連美 AI 基建都可能受創",
-          "url": "https://money.udn.com/money/story/5599/9955572"
-        },
-        {
-          "source": "自由時報",
-          "title": "美鎖死高階AI晶片、雲端算力  北京備妥稀土、AI元件斷鏈反擊",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680914"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "AI+資安雙利多 網通股思科、Arista可望一魚兩吃",
-      "summary": [
-        "MoneyDJ理財網：AI+資安雙利多 網通股思科、Arista可望一魚兩吃",
-        "科技新報：AI＋資安雙利多  網通股思科、Arista 可望一魚兩吃"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "MoneyDJ理財網",
-          "title": "AI+資安雙利多 網通股思科、Arista可望一魚兩吃",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFBsaXVFdlB1eWtQWm5DN2JHUzZva2hJN0xLdVo4aGUwSjhnQ2JjWExQNGE2dDYtVnhDcENOYV9KUkxnTzNDUzFVMmFaUXpOeFI0MWN5ZllEbjQxdUlkNkpCYkQxZmEzV3FrSjZiV0dmRkdOY2RHVDRMd3VjSkoxeEp0cDRVYU1zaVhjRGp4Z3ZxUQ?oc=5"
-        },
-        {
-          "source": "科技新報",
-          "title": "AI＋資安雙利多  網通股思科、Arista 可望一魚兩吃",
-          "url": "https://infosecu.technews.tw/2026/12/22/cisco-and-arista-benefit-from-ai-cybersecurity-boom/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 6,
       "title": "宇宙人冬至報喜尾牙激增3倍 小玉動念買房阿奎送0050慰勞老婆",
       "summary": [
         "自由時報：宇宙人冬至報喜尾牙激增3倍 小玉動念買房阿奎送0050慰勞老婆",
@@ -238,6 +148,90 @@
           "source": "ETtoday",
           "title": "宇宙人尾牙暴增3倍！　小玉認「想買房了」阿奎霸氣送0050寵妻",
           "url": "https://star.ettoday.net/news/3293115"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "鴻海子公司攜川崎重工在臺成立 AI 機器人公司，首攻製造與醫療",
+      "summary": [
+        "科技新報：鴻海子公司攜川崎重工在臺成立 AI 機器人公司，首攻製造與醫療",
+        "MoneyDJ理財網：鴻海集團攜手川崎重工 在臺成立AI機器人合資公司"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "鴻海子公司攜川崎重工在臺成立 AI 機器人公司，首攻製造與醫療",
+          "url": "https://finance.technews.tw/2026/12/22/foxconn-panpi-physical-ai/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "鴻海集團攜手川崎重工 在臺成立AI機器人合資公司",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaGNyeklTQ00yM09OcGR0Y1NFQ1dsTnduVnRTSDVXQm1YZFVhZmNKZGRkd2xkeFI1eTE3VXBRU2R5NHMzT2FiaXhGQ0gtV0pWb3ctcUJCZFBoMS1hUFZzQ3FLYWdmNVZHQ3oyQl9XX0JVeGo2X2pHQzNvN09LOGF4ZE92YWticDdUZEE3VEhuYTlCUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "貝瑞：AI 泡沫已破  Anthropic 幾可空、保險業不妙",
+      "summary": [
+        "科技新報：貝瑞：AI 泡沫已破  Anthropic 幾可空、保險業不妙",
+        "MoneyDJ理財網：貝瑞：AI泡沫已破 Anthropic幾可空、保險業不妙"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "貝瑞：AI 泡沫已破  Anthropic 幾可空、保險業不妙",
+          "url": "https://finance.technews.tw/2026/12/22/michael-burry-says-the-ai-bubble-has-burst/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "貝瑞：AI泡沫已破 Anthropic幾可空、保險業不妙",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcVdMX0dtYUI3M09ha3hpeHl5VGYwT2lmeFJiUWJfRXR3WDdDZS03T2hSX2k1VTdBRUlBcWJ1d1p0MFNpZ1pjNXBzX0hLWDgwdENFSm92TE93QkpyeGlNX0o5TkppRGp6YUZMR1A4ZjhoMnNOcFg5azVpM3MyRFM3a2wxQnYyZGRjd3pubXlnNlhaUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "家登精密花壇大樓動土，提升半導體與航太供應鏈韌性",
+      "summary": [
+        "科技新報：家登精密花壇大樓動土，提升半導體與航太供應鏈韌性",
+        "自由時報：家登花壇大樓動土 強化半導體、航太零件開發生產"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "家登精密花壇大樓動土，提升半導體與航太供應鏈韌性",
+          "url": "https://finance.technews.tw/2026/12/22/groundbreaking-for-gudeng-precisions-huatan-building/"
+        },
+        {
+          "source": "自由時報",
+          "title": "家登花壇大樓動土 強化半導體、航太零件開發生產",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5680652"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Google推出Antigravity行動版，開發者可用手機指派AI寫程式與審查程式碼",
+      "summary": [
+        "iThome：Google推出Antigravity行動版，開發者可用手機指派AI寫程式與審查程式碼",
+        "INSIDE硬塞：Google推出Antigravity手機版，iOS與Android可管理AI代理，終端代理同步開放"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "iThome",
+          "title": "Google推出Antigravity行動版，開發者可用手機指派AI寫程式與審查程式碼",
+          "url": "https://www.ithome.com.tw/news/181561"
+        },
+        {
+          "source": "INSIDE硬塞",
+          "title": "Google推出Antigravity手機版，iOS與Android可管理AI代理，終端代理同步開放",
+          "url": "https://www.inside.com.tw/article/43230-google-antigravity-mobile-app-android-ios-remote-agents-remote-control-push-approval"
         }
       ]
     }
@@ -440,22 +434,22 @@
     },
     {
       "rank": 10,
-      "title": "烏克蘭研發國產彈道飛彈“首次成功出擊”",
+      "title": "民主黨誓言阻止美國紅十字會總部出售給川普圖書館基金會的報道",
       "summary": [
-        "NHK新聞：烏克蘭研發國產彈道飛彈“首次成功出擊”",
-        "Investing.com：烏克蘭聲稱首次成功進行 FP-7 彈道飛彈攻擊"
+        "BBC World：民主黨誓言阻止美國紅十字會總部出售給川普圖書館基金會的報道",
+        "Financial Times：民主黨誓言阻止川普政府降價出售紅十字會總部"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "烏克蘭研發國產彈道飛彈“首次成功出擊”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95983"
+          "source": "BBC World",
+          "title": "民主黨誓言阻止美國紅十字會總部出售給川普圖書館基金會的報道",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "Investing.com",
-          "title": "烏克蘭聲稱首次成功進行 FP-7 彈道飛彈攻擊",
-          "url": "https://www.investing.com/news/stock-market-news/ukraine-claims-first-successful-fp7-ballistic-missile-strike-5100286"
+          "source": "Financial Times",
+          "title": "民主黨誓言阻止川普政府降價出售紅十字會總部",
+          "url": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1"
         }
       ]
     }
