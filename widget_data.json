@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-22 20:26",
+  "updated_at": "2026-12-22 20:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "川普宣佈對無煙煤加徵100％進口關稅 臺灣等夥伴享15％上限",
-      "summary": [
-        "自由時報：川普宣佈對無煙煤加徵100％進口關稅 臺灣等夥伴享15％上限",
-        "經濟日報：川普簽署公告加徵100%無煙煤關稅！臺灣合計稅率上限15%",
-        "TVBS新聞：川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普宣佈對無煙煤加徵100％進口關稅 臺灣等夥伴享15％上限",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679906"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普簽署公告加徵100%無煙煤關稅！臺灣合計稅率上限15%",
-          "url": "https://money.udn.com/money/story/5599/9954589"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pNDlGektjTlNlc3dJcmJ5N09JQ25RbGdpYWhYZ0luRkRjeDdlRVZFSU9JMFBZZVZ2SlNiLURzVnk2ZTcxcjdMTUxDZDZINlU?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
       "summary": [
         "科技新報：OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
       "summary": [
         "自由時報：OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
       "summary": [
         "經濟日報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
       "summary": [
         "經濟日報：AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
@@ -137,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
       "summary": [
         "自由時報：鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
@@ -160,6 +133,33 @@
           "source": "MoneyDJ理財網",
           "title": "鈺創董座稱DRAM缺貨至2029，明年產業景氣看優",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEY5TU1VWXJNSjFaWWtNeTc0N3hRTElWZDdMc1JvVnMyN3o5dVAzano0MDNfUmJnMUFZQmFjX1FnOWw4VGFjWmNUbC16M1dGRDNZREwySF94Z1JSeWFhRzZTalZnTjk3YUJUR0R5WFFfRjF3WHFBbko4YndQTjNERzY2UEI3RFNURGcyUVgwYzZtdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "中裕新藥護體外資愛買- 日報",
+      "summary": [
+        "工商時報：中裕新藥護體外資愛買- 日報",
+        "ETtoday：快訊／第一線人員執勤遭公審！　臺電證實身分、出面慰問",
+        "自由時報：彰縣正副議長選舉藍營未定　許原龍表態爭取議長"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "中裕新藥護體外資愛買- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ja05ZT0U2VHNyblRIZVN4dk5CX0hncmVSY2pXNkFKQ2dDam5DeTdZUjg5VkNXT055NVJLY3JCSTJhVmpiVVBvYUI3TEUzTUM1UnZLdzFrTFVwZjVOSDlv?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／第一線人員執勤遭公審！　臺電證實身分、出面慰問",
+          "url": "https://finance.ettoday.net/news/3292994"
+        },
+        {
+          "source": "自由時報",
+          "title": "彰縣正副議長選舉藍營未定　許原龍表態爭取議長",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5680833"
         }
       ]
     },
@@ -219,27 +219,6 @@
     },
     {
       "rank": 9,
-      "title": "影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
-      "summary": [
-        "經濟日報：影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
-        "科技新報：黃仁勳回鍋首受訪談國安角色，稱遵守出口管制只是第一步"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
-          "url": "https://money.udn.com/money/story/5599/9954558"
-        },
-        {
-          "source": "科技新報",
-          "title": "黃仁勳回鍋首受訪談國安角色，稱遵守出口管制只是第一步",
-          "url": "https://infosecu.technews.tw/2026/12/22/jensen-huang-national-security-export-controls/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "停車場、廣場施工！ 三貂角燈塔園區明起暫停開放",
       "summary": [
         "自由時報：停車場、廣場施工！ 三貂角燈塔園區明起暫停開放",
@@ -256,6 +235,27 @@
           "source": "ETtoday",
           "title": "配合三貂角燈塔停車場、廣場施工　園區明日起暫停開放",
           "url": "https://finance.ettoday.net/news/3293132"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
+      "summary": [
+        "經濟日報：美晶片管制重拳掃到盟友　歐洲跳腳",
+        "科技新報：美晶片管制重拳掃到盟友，歐洲跳腳"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
+          "url": "https://money.udn.com/money/story/5599/9955420"
+        },
+        {
+          "source": "科技新報",
+          "title": "美晶片管制重拳掃到盟友，歐洲跳腳",
+          "url": "https://technews.tw/2026/12/22/us-chip-controls-hit-allies-europe-outraged/"
         }
       ]
     }
@@ -311,48 +311,6 @@
     },
     {
       "rank": 3,
-      "title": "索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購",
-      "summary": [
-        "Bloomberg Tech：索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購",
-        "Investing.com：索尼撤回對日本鏡頭製造商騰龍的收購"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/sony-scuttles-takeover-of-lens-maker-tamron-in-volatile-market"
-        },
-        {
-          "source": "Investing.com",
-          "title": "索尼撤回對日本鏡頭製造商騰龍的收購",
-          "url": "https://www.investing.com/news/stock-market-news/sony-pulls-bid-for-japanese-lens-maker-tamron-5099270"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
-      "summary": [
-        "MarketWatch：AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
-        "Yahoo Finance：AST SpaceMobile 股價因與三大電信巨頭達成交易而飆升"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOXYtTDdQVTI3ZHdGRjVuRm1Ca3VSd3ZsLUJJS1dmSkRPdEs2OE4xODBrOVVzZC1jQTlqQTVidFhJdFdXRXAyNE1wRWVBVlltNW1fOWFkMHJFSTNHaGRwQzJJRmJ4UHA5TXc1Wm5oRDNzU1d4U183NVhFbjJ2TGpVZjNNVFZ0QTVkRWhlRDdYVW1XZWNlRlBfSUxNVF9LQktBeXFycXluTnpnVk9UdXk4a2dqNmJ3TVpoQnEtb0t2RG15elVGd0E?oc=5"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "AST SpaceMobile 股價因與三大電信巨頭達成交易而飆升",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmVZUm1lcGo5QlJ0MV9ZMzNCVVczaVBqM0RqZkM0X3VocGJWMWZqd1FncndMTzNhMFNMOWN3dHNhTWtvd2dwRDNIUVdtci1LRVVSRFg3M3hCZWpGTFY0MVRiOFo5SFYzb0lHMHRBWW1falVSNml4b09PWWcwWFpqWXZId094aFpXWVZiXzVMUjN2Z2dGTlBYb1FSVkVlSnpNUmEzbno3R0ZVSmVHb3FpWXVhcnNoeVZQVlZQNkJLdndaVWM?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "美國國會透過對中國晶片出口的全面控制",
       "summary": [
         "Nikkei Asia：美國國會透過對中國晶片出口的全面控制",
@@ -373,7 +331,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "美國針對晶片出口的新限制令亞洲半導體股市下滑",
       "summary": [
         "Investing.com：美國針對晶片出口的新限制令亞洲半導體股市下滑",
@@ -394,7 +352,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
       "summary": [
         "BBC中文：AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
@@ -415,7 +373,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "馬來西亞在政治動盪中任命新財政部長",
       "summary": [
         "Bloomberg Markets：馬來西亞在政治動盪中任命新財政部長",
@@ -436,7 +394,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "澳洲 PLS 稱將透過現貨市場增加鋰銷售",
       "summary": [
         "Bloomberg Markets：澳洲 PLS 稱將透過現貨市場增加鋰銷售",
@@ -457,7 +415,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
       "summary": [
         "Financial Times：人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
@@ -474,6 +432,48 @@
           "source": "Bloomberg Tech",
           "title": "人工智慧網路攻擊正在席捲全球網路防禦公司",
           "url": "https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
+      "summary": [
+        "CNBC：SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
+        "Investing.com：SAP 正在洽談收購人工智慧規劃公司 Pigment"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
+          "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "SAP 正在洽談收購人工智慧規劃公司 Pigment",
+          "url": "https://www.investing.com/news/stock-market-news/sap-in-talks-to-acquire-ai-planning-firm-pigment-93CH-5099661"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "特朗普首次會見以色列新總理 中東議題成焦點",
+      "summary": [
+        "法廣RFI：特朗普首次會見以色列新總理 中東議題成焦點",
+        "BBC World：以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "特朗普首次會見以色列新總理 中東議題成焦點",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261222-%E7%89%B9%E6%9C%97%E6%99%AE%E9%A6%96%E6%AC%A1%E6%9C%83%E8%A6%8B%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E7%B8%BD%E7%90%86-%E4%B8%AD%E6%9D%B1%E8%AD%B0%E9%A1%8C%E6%88%90%E7%84%A6%E9%BB%9E"
+        },
+        {
+          "source": "BBC World",
+          "title": "以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
