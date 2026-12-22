@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-22 21:27",
+  "updated_at": "2026-12-22 21:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "中裕新藥護體外資愛買- 日報",
-      "summary": [
-        "工商時報：中裕新藥護體外資愛買- 日報",
-        "ETtoday：快訊／第一線人員執勤遭公審！　臺電證實身分、出面慰問",
-        "自由時報：彰縣正副議長選舉藍營未定　許原龍表態爭取議長"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "中裕新藥護體外資愛買- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ja05ZT0U2VHNyblRIZVN4dk5CX0hncmVSY2pXNkFKQ2dDam5DeTdZUjg5VkNXT055NVJLY3JCSTJhVmpiVVBvYUI3TEUzTUM1UnZLdzFrTFVwZjVOSDlv?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／第一線人員執勤遭公審！　臺電證實身分、出面慰問",
-          "url": "https://finance.ettoday.net/news/3292994"
-        },
-        {
-          "source": "自由時報",
-          "title": "彰縣正副議長選舉藍營未定　許原龍表態爭取議長",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5680833"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
       "summary": [
         "科技新報：OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
       "summary": [
         "自由時報：OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
       "summary": [
         "TVBS新聞：川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
       "summary": [
         "經濟日報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
@@ -137,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
       "summary": [
         "經濟日報：AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
@@ -160,6 +133,33 @@
           "source": "MoneyDJ理財網",
           "title": "AI自我改進無須人介入？傳Anthropic估最快明夏",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnIwZDlLamRDMkYxZ2R0QlNJbDFOUmV4VlpJNTNNVUVxaDZuX2Q5UzVCd25YbUFOUVJRc3RtR0NMbmEwNXZnOGhOZkwxSGp1cjJVeXplUFdQaThmc2dtcjJiWUVfcFZqcXg2RUhnM1VndElVRmxUeUpyS1pRZEo3cjZlRWdGQVNGVnVVNWZtbTBGZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
+      "summary": [
+        "科技新報：AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
+        "財訊：AI網路升級掀網通ASIC變革！Chiplet成關鍵 高速互連、先進封裝需求升溫",
+        "MoneyDJ理財網：研調：AI網路升級推動網通ASIC Chiplet化"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
+          "url": "https://technews.tw/2026/12/22/ai-network-upgrade-networking-asic-chiplet-high-speed-interconnect-advanced-packaging/"
+        },
+        {
+          "source": "財訊",
+          "title": "AI網路升級掀網通ASIC變革！Chiplet成關鍵 高速互連、先進封裝需求升溫",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4cEtJY0V3c0wxRDEzVmEyNjdhNVVhbkhIb3RZU0xUMEt2czNrdXpMeWF3bkdkbWx5VVdRbExmM2R3Y3NxVm1WcVJ5WEM3TG5NV0I3LVJua1QyRmFLUHNWcWdMSDJyaTAxNGZtNy16RUFRdFZhbFNBSU0ycw?oc=5"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "研調：AI網路升級推動網通ASIC Chiplet化",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHFtclVIdVotQ25mQzhiU2U4YkJnMk5wQ3JNa1c4OXYtaGVLVl9WT1M2LVFHMUdXODBqQmpmNVdSWmZuaU04eEUtbGQ0V052MGlxMTJhS1dCSmVGOTdrblZfWGJLaTZrVHk0M2JESjVYQk5UekFkUmc2cVBlY1ZEMzZNS2RGRWlMRy1sSi16dHN3QQ?oc=5"
         }
       ]
     },
