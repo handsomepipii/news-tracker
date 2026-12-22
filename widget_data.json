@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 23:26",
+  "updated_at": "2026-12-22 23:56",
   "taiwan": [
     {
       "rank": 1,
@@ -290,48 +290,6 @@
     },
     {
       "rank": 2,
-      "title": "美國國會透過法案收緊對中國和其他國家半導體出口的監管",
-      "summary": [
-        "NHK新聞：美國國會透過法案收緊對中國和其他國家半導體出口的監管",
-        "德國之聲：美參眾兩院透過出口管制新法 中國：堅決反對泛化國安"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "美國國會透過法案收緊對中國和其他國家半導體出口的監管",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95507"
-        },
-        {
-          "source": "德國之聲",
-          "title": "美參眾兩院透過出口管制新法 中國：堅決反對泛化國安",
-          "url": "https://www.dw.com/zh/美參眾兩院通過出口管制新法-中國：堅決反對泛化國安/a-80268833?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "美國針對晶片出口的新限制令亞洲半導體股市下滑",
-      "summary": [
-        "Investing.com：美國針對晶片出口的新限制令亞洲半導體股市下滑",
-        "Financial Times：美國出口限制導致晶片庫存下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "美國針對晶片出口的新限制令亞洲半導體股市下滑",
-          "url": "https://www.investing.com/news/stock-market-news/asia-semiconductor-stocks-slide-on-fresh-us-curbs-targeting-chip-exports-5099394"
-        },
-        {
-          "source": "Financial Times",
-          "title": "美國出口限制導致晶片庫存下跌",
-          "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
       "summary": [
         "BBC中文：AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
@@ -352,7 +310,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "馬來西亞在政治動盪中任命新財政部長",
       "summary": [
         "Bloomberg Markets：馬來西亞在政治動盪中任命新財政部長",
@@ -373,7 +331,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "澳洲 PLS 稱將透過現貨市場增加鋰銷售",
       "summary": [
         "Bloomberg Markets：澳洲 PLS 稱將透過現貨市場增加鋰銷售",
@@ -394,7 +352,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
       "summary": [
         "Financial Times：人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
@@ -415,7 +373,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "獨家：英偉達步履蹣跚，英特爾贏得了中國主要人工智慧晶片承諾",
       "summary": [
         "Investing.com：獨家：英偉達步履蹣跚，英特爾贏得了中國主要人工智慧晶片承諾",
@@ -436,7 +394,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "ASML警告稱，美國的出口限制可能會加劇晶片短缺，推動中國製造自己的機器",
       "summary": [
         "CNBC：ASML警告稱，美國的出口限制可能會加劇晶片短缺，推動中國製造自己的機器",
@@ -457,7 +415,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
       "summary": [
         "CNBC：SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
@@ -474,6 +432,48 @@
           "source": "Investing.com",
           "title": "SAP 正在洽談收購人工智慧規劃公司 Pigment",
           "url": "https://www.investing.com/news/stock-market-news/sap-in-talks-to-acquire-ai-planning-firm-pigment-93CH-5099661"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "伊朗指責美國空襲伊拉克 誓言展開報復",
+      "summary": [
+        "法廣RFI：伊朗指責美國空襲伊拉克 誓言展開報復",
+        "BBC World：伊朗指責美國對伊拉克發動致命無人機攻擊"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "伊朗指責美國空襲伊拉克 誓言展開報復",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261222-%E4%BC%8A%E6%9C%97%E6%8C%87%E8%B2%AC%E7%BE%8E%E5%9C%8B%E7%A9%BA%E8%A5%B2%E4%BC%8A%E6%8B%89%E5%85%8B-%E8%AA%93%E8%A8%80%E5%B1%95%E9%96%8B%E5%A0%B1%E5%BE%A9"
+        },
+        {
+          "source": "BBC World",
+          "title": "伊朗指責美國對伊拉克發動致命無人機攻擊",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "技嘉 AORUS 15 XE4 使用者在將筆記型電腦置於睡眠模式後醒來發現鍵帽變形和起泡；熱安全切斷失敗的結果",
+      "summary": [
+        "Wccftech：技嘉 AORUS 15 XE4 使用者在將筆記型電腦置於睡眠模式後醒來發現鍵帽變形和起泡；熱安全切斷失敗的結果",
+        "Tom's Hardware：技嘉筆記型電腦使用者在筆記型電腦休眠一整夜後醒來，發現鍵帽起泡、融化——風扇在現代待機狀態下保持關閉狀態，因為 PBT 鍵在 40°C 時開始融化"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Wccftech",
+          "title": "技嘉 AORUS 15 XE4 使用者在將筆記型電腦置於睡眠模式後醒來發現鍵帽變形和起泡；熱安全切斷失敗的結果",
+          "url": "https://wccftech.com/gigabyte-aorus-15-xe4-warped-bubbled-keycaps-sleep-mode/"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "技嘉筆記型電腦使用者在筆記型電腦休眠一整夜後醒來，發現鍵帽起泡、融化——風扇在現代待機狀態下保持關閉狀態，因為 PBT 鍵在 40°C 時開始融化",
+          "url": "https://www.tomshardware.com/laptops/gigabyte-laptop-owner-wakes-up-to-bubbled-melted-keycaps-after-leaving-laptop-asleep-overnight-fans-stay-off-in-modern-standby-as-pbt-keys-start-melting-at-40-c"
         }
       ]
     }
