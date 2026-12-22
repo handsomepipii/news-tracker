@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-22 22:56",
+  "updated_at": "2026-12-22 23:26",
   "taiwan": [
     {
       "rank": 1,
+      "title": "中裕新藥護體外資愛買- 日報",
+      "summary": [
+        "工商時報：中裕新藥護體外資愛買- 日報",
+        "ETtoday：快訊／第一線人員執勤遭公審！　臺電證實身分、出面慰問",
+        "自由時報：彰縣正副議長選舉藍營未定　許原龍表態爭取議長"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "中裕新藥護體外資愛買- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ja05ZT0U2VHNyblRIZVN4dk5CX0hncmVSY2pXNkFKQ2dDam5DeTdZUjg5VkNXT055NVJLY3JCSTJhVmpiVVBvYUI3TEUzTUM1UnZLdzFrTFVwZjVOSDlv?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／第一線人員執勤遭公審！　臺電證實身分、出面慰問",
+          "url": "https://finance.ettoday.net/news/3292994"
+        },
+        {
+          "source": "自由時報",
+          "title": "彰縣正副議長選舉藍營未定　許原龍表態爭取議長",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5680833"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
       "summary": [
         "TVBS新聞：川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
       "summary": [
         "經濟日報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
       "summary": [
         "經濟日報：AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
       "summary": [
         "科技新報：AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
@@ -110,7 +137,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
       "summary": [
         "自由時報：鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
@@ -137,7 +164,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
       "summary": [
         "ETtoday：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
@@ -164,7 +191,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
       "summary": [
         "自由時報：美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
@@ -191,7 +218,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "停車場、廣場施工！ 三貂角燈塔園區明起暫停開放",
       "summary": [
         "自由時報：停車場、廣場施工！ 三貂角燈塔園區明起暫停開放",
@@ -212,7 +239,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
       "summary": [
         "經濟日報：美晶片管制重拳掃到盟友　歐洲跳腳",
@@ -229,27 +256,6 @@
           "source": "科技新報",
           "title": "美晶片管制重拳掃到盟友，歐洲跳腳",
           "url": "https://technews.tw/2026/12/22/us-chip-controls-hit-allies-europe-outraged/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及",
-      "summary": [
-        "自由時報：美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及",
-        "經濟日報：美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5680623"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及",
-          "url": "https://money.udn.com/money/story/5599/9955910"
         }
       ]
     }
@@ -305,27 +311,6 @@
     },
     {
       "rank": 3,
-      "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
-      "summary": [
-        "Yahoo Finance：中國指責美國「濫用出口管制」以應對新的晶片限制",
-        "Financial Times：中國因美國新出口管制威脅而傳喚其晶片製造商"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "中國因美國新出口管制威脅而傳喚其晶片製造商",
-          "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "美國針對晶片出口的新限制令亞洲半導體股市下滑",
       "summary": [
         "Investing.com：美國針對晶片出口的新限制令亞洲半導體股市下滑",
@@ -346,7 +331,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
       "summary": [
         "BBC中文：AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
@@ -367,7 +352,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "馬來西亞在政治動盪中任命新財政部長",
       "summary": [
         "Bloomberg Markets：馬來西亞在政治動盪中任命新財政部長",
@@ -388,7 +373,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "澳洲 PLS 稱將透過現貨市場增加鋰銷售",
       "summary": [
         "Bloomberg Markets：澳洲 PLS 稱將透過現貨市場增加鋰銷售",
@@ -409,7 +394,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
       "summary": [
         "Financial Times：人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
@@ -430,7 +415,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "獨家：英偉達步履蹣跚，英特爾贏得了中國主要人工智慧晶片承諾",
       "summary": [
         "Investing.com：獨家：英偉達步履蹣跚，英特爾贏得了中國主要人工智慧晶片承諾",
@@ -451,7 +436,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "ASML警告稱，美國的出口限制可能會加劇晶片短缺，推動中國製造自己的機器",
       "summary": [
         "CNBC：ASML警告稱，美國的出口限制可能會加劇晶片短缺，推動中國製造自己的機器",
@@ -468,6 +453,27 @@
           "source": "Tom's Hardware",
           "title": "ASML和歐盟譴責美國對中國晶片製造裝置的新禁令——警告服務限制可能會加劇晶片短缺並使智慧財產權面臨風險",
           "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
+      "summary": [
+        "CNBC：SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
+        "Investing.com：SAP 正在洽談收購人工智慧規劃公司 Pigment"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
+          "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "SAP 正在洽談收購人工智慧規劃公司 Pigment",
+          "url": "https://www.investing.com/news/stock-market-news/sap-in-talks-to-acquire-ai-planning-firm-pigment-93CH-5099661"
         }
       ]
     }
