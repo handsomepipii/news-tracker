@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 18:57",
+  "updated_at": "2026-12-22 19:26",
   "taiwan": [
     {
       "rank": 1,
@@ -143,6 +143,33 @@
     },
     {
       "rank": 6,
+      "title": "AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
+      "summary": [
+        "經濟日報：AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
+        "科技新報：金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
+        "MoneyDJ理財網：AI自我改進無須人介入？傳Anthropic估最快明夏"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
+          "url": "https://money.udn.com/money/story/5599/9955415"
+        },
+        {
+          "source": "科技新報",
+          "title": "金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
+          "url": "https://infosecu.technews.tw/2026/12/22/anthropic-expects-self-improving-ai-to-arrive-by-next-summer/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "AI自我改進無須人介入？傳Anthropic估最快明夏",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnIwZDlLamRDMkYxZ2R0QlNJbDFOUmV4VlpJNTNNVUVxaDZuX2Q5UzVCd25YbUFOUVJRc3RtR0NMbmEwNXZnOGhOZkwxSGp1cjJVeXplUFdQaThmc2dtcjJiWUVfcFZqcXg2RUhnM1VndElVRmxUeUpyS1pRZEo3cjZlRWdGQVNGVnVVNWZtbTBGZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
       "summary": [
         "自由時報：鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
@@ -169,7 +196,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
       "summary": [
         "ETtoday：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
@@ -196,7 +223,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
       "summary": [
         "自由時報：美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
@@ -223,7 +250,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
       "summary": [
         "經濟日報：影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
@@ -242,59 +269,11 @@
           "url": "https://infosecu.technews.tw/2026/12/22/jensen-huang-national-security-export-controls/"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
-      "summary": [
-        "經濟日報：美晶片管制重拳掃到盟友　歐洲跳腳",
-        "科技新報：美晶片管制重拳掃到盟友，歐洲跳腳"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
-          "url": "https://money.udn.com/money/story/5599/9955420"
-        },
-        {
-          "source": "科技新報",
-          "title": "美晶片管制重拳掃到盟友，歐洲跳腳",
-          "url": "https://technews.tw/2026/12/22/us-chip-controls-hit-allies-europe-outraged/"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "美國國會透過對中國晶片出口的全面控制",
-      "summary": [
-        "Nikkei Asia：美國國會透過對中國晶片出口的全面控制",
-        "NHK新聞：美國國會透過法案收緊對中國和其他國家半導體出口的監管",
-        "德國之聲：美參眾兩院透過出口管制新法 中國：堅決反對泛化國安"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "美國國會透過對中國晶片出口的全面控制",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHplN2xaVWhnVU95MEVYRkF2QTBzWGY0M2pNVUJFS0YxVS1ORUFHcDBjQTRLSU81WTMtN2k3VWlzbVd4cmlFeDhBdkIwX3hSV2FzUEFsV2RhellrN2JFRWtwWkVidWtQNTBiUTNWRmkwR1MzOXd6U3R6M0JLazZuVnVPZXF4azI2QzVzcVhSSUE5Q1A3WS1NS3o1VUNJNGtHb1g2TW9NZVZFYUlTNEVzYW1hZXdIQTl1LWc?oc=5"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "美國國會透過法案收緊對中國和其他國家半導體出口的監管",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95507"
-        },
-        {
-          "source": "德國之聲",
-          "title": "美參眾兩院透過出口管制新法 中國：堅決反對泛化國安",
-          "url": "https://www.dw.com/zh/美參眾兩院通過出口管制新法-中國：堅決反對泛化國安/a-80268833?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
       "summary": [
         "Yahoo Finance：中國指責美國「濫用出口管制」以應對新的晶片限制",
@@ -321,7 +300,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "美國準備更多限制，中國警告不要掀起人工智慧“矽幕”",
       "summary": [
         "Bloomberg Tech：美國準備更多限制，中國警告不要掀起人工智慧“矽幕”",
@@ -342,7 +321,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
       "summary": [
         "Washington Post：川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
@@ -363,7 +342,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
       "summary": [
         "Financial Times：智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
@@ -384,7 +363,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購",
       "summary": [
         "Bloomberg Tech：索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購",
@@ -405,7 +384,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
       "summary": [
         "MarketWatch：AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
@@ -422,6 +401,27 @@
           "source": "Yahoo Finance",
           "title": "AST SpaceMobile 股價因與三大電信巨頭達成交易而飆升",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmVZUm1lcGo5QlJ0MV9ZMzNCVVczaVBqM0RqZkM0X3VocGJWMWZqd1FncndMTzNhMFNMOWN3dHNhTWtvd2dwRDNIUVdtci1LRVVSRFg3M3hCZWpGTFY0MVRiOFo5SFYzb0lHMHRBWW1falVSNml4b09PWWcwWFpqWXZId094aFpXWVZiXzVMUjN2Z2dGTlBYb1FSVkVlSnpNUmEzbno3R0ZVSmVHb3FpWXVhcnNoeVZQVlZQNkJLdndaVWM?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "美國國會透過對中國晶片出口的全面控制",
+      "summary": [
+        "Nikkei Asia：美國國會透過對中國晶片出口的全面控制",
+        "NHK新聞：美國國會透過法案收緊對中國和其他國家半導體出口的監管"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "美國國會透過對中國晶片出口的全面控制",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHplN2xaVWhnVU95MEVYRkF2QTBzWGY0M2pNVUJFS0YxVS1ORUFHcDBjQTRLSU81WTMtN2k3VWlzbVd4cmlFeDhBdkIwX3hSV2FzUEFsV2RhellrN2JFRWtwWkVidWtQNTBiUTNWRmkwR1MzOXd6U3R6M0JLazZuVnVPZXF4azI2QzVzcVhSSUE5Q1A3WS1NS3o1VUNJNGtHb1g2TW9NZVZFYUlTNEVzYW1hZXdIQTl1LWc?oc=5"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "美國國會透過法案收緊對中國和其他國家半導體出口的監管",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95507"
         }
       ]
     },
