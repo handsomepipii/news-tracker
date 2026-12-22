@@ -1,56 +1,35 @@
 {
-  "updated_at": "2026-12-22 08:56",
+  "updated_at": "2026-12-22 09:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "馬來西亞內閣改組 防長接任副首相、安華兼掌內政部",
+      "title": "川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
       "summary": [
-        "自由時報：馬來西亞內閣改組 防長接任副首相、安華兼掌內政部",
-        "經濟日報：馬來西亞內閣改組　防長接任副首相、安華兼掌內政部",
-        "ETtoday：馬來西亞內閣大改組　首相宣佈名單"
+        "ETtoday：川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
+        "自由時報：川普宣佈對無煙煤加徵100％進口關稅 臺灣等夥伴享15％上限",
+        "經濟日報：川普簽署公告加徵100%無煙煤關稅！臺灣合計稅率上限15%"
       ],
       "media_count": 3,
       "links": [
         {
+          "source": "ETtoday",
+          "title": "川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
+          "url": "https://www.ettoday.net/news/20261222/3292719.htm"
+        },
+        {
           "source": "自由時報",
-          "title": "馬來西亞內閣改組 防長接任副首相、安華兼掌內政部",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679766"
+          "title": "川普宣佈對無煙煤加徵100％進口關稅 臺灣等夥伴享15％上限",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679906"
         },
         {
           "source": "經濟日報",
-          "title": "馬來西亞內閣改組　防長接任副首相、安華兼掌內政部",
-          "url": "https://money.udn.com/money/story/5599/9954005"
-        },
-        {
-          "source": "ETtoday",
-          "title": "馬來西亞內閣大改組　首相宣佈名單",
-          "url": "https://www.ettoday.net/news/20261222/3292653.htm"
+          "title": "川普簽署公告加徵100%無煙煤關稅！臺灣合計稅率上限15%",
+          "url": "https://money.udn.com/money/story/5599/9954589"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "以色列新總理首度與埃及總統通話 商討瓦解哈瑪斯",
-      "summary": [
-        "自由時報：以色列新總理首度與埃及總統通話 商討瓦解哈瑪斯",
-        "經濟日報：以色列新總理首度與埃及總統通話　商討瓦解哈瑪斯"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "以色列新總理首度與埃及總統通話 商討瓦解哈瑪斯",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679763"
-        },
-        {
-          "source": "經濟日報",
-          "title": "以色列新總理首度與埃及總統通話　商討瓦解哈瑪斯",
-          "url": "https://money.udn.com/money/story/5599/9954002"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
       "summary": [
         "自由時報：美眾院透過晶片出口管制法案 將交由川普簽署",
@@ -71,7 +50,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
       "summary": [
         "自由時報：黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
@@ -92,7 +71,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
       "summary": [
         "自由時報：Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
@@ -113,91 +92,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "廣達AI大將楊麒令拋震撼彈 明年1月4日卸職退休",
-      "summary": [
-        "自由時報：廣達AI大將楊麒令拋震撼彈 明年1月4日卸職退休",
-        "財訊：震撼彈！廣達AI大將楊麒令28年職涯告終 明年1月4日卸任退休"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "廣達AI大將楊麒令拋震撼彈 明年1月4日卸職退休",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5679768"
-        },
-        {
-          "source": "財訊",
-          "title": "震撼彈！廣達AI大將楊麒令28年職涯告終 明年1月4日卸任退休",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6OWN2dlBoR1J3SkRhZGkyU2l5TlVLbERVS1hScUlkNGZibEc1RHVPLXpBaWJiVHB5X3BXUTNINmJkbjNMQno1dWtUQU1ZbVU5aXFTRTNKWHUyblUyMllrN1JKUEJOWVRrV0g1bm5LRzB4SlZsZDJFcWJ6Yw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "法國外長親入加薩運送援助物資  創開戰以來外長首例",
-      "summary": [
-        "自由時報：法國外長親入加薩運送援助物資  創開戰以來外長首例",
-        "經濟日報：法國外長親入加薩運送援助物資　創開戰以來外長首例"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "法國外長親入加薩運送援助物資  創開戰以來外長首例",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679762"
-        },
-        {
-          "source": "經濟日報",
-          "title": "法國外長親入加薩運送援助物資　創開戰以來外長首例",
-          "url": "https://money.udn.com/money/story/5599/9954001"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "韓國大學生抗議國會彈劾大法院長 30多校5千人將上街遊行",
-      "summary": [
-        "自由時報：韓國大學生抗議國會彈劾大法院長 30多校5千人將上街遊行",
-        "經濟日報：韓國大學生抗議國會彈劾大法院長　30多校共5千人將上街遊行"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "韓國大學生抗議國會彈劾大法院長 30多校5千人將上街遊行",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679764"
-        },
-        {
-          "source": "經濟日報",
-          "title": "韓國大學生抗議國會彈劾大法院長　30多校共5千人將上街遊行",
-          "url": "https://money.udn.com/money/story/5599/9954003"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "韓亞航空走入歷史 成田機場管制員暖心送別感動網友",
-      "summary": [
-        "自由時報：韓亞航空走入歷史 成田機場管制員暖心送別感動網友",
-        "經濟日報：韓亞航空走入歷史　成田機場管制員暖心送別感動網友"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "韓亞航空走入歷史 成田機場管制員暖心送別感動網友",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679758"
-        },
-        {
-          "source": "經濟日報",
-          "title": "韓亞航空走入歷史　成田機場管制員暖心送別感動網友",
-          "url": "https://money.udn.com/money/story/5599/9953991"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 5,
       "title": "日本關西財界睽違2年訪中 80人訪團會晤何立峰",
       "summary": [
         "自由時報：日本關西財界睽違2年訪中 80人訪團會晤何立峰",
@@ -216,14 +111,119 @@
           "url": "https://money.udn.com/money/story/5599/9954075"
         }
       ]
+    },
+    {
+      "rank": 6,
+      "title": "新北新店透天民宅惡火 行動不便獨居婦葬身火窟",
+      "summary": [
+        "自由時報：新北新店透天民宅惡火 行動不便獨居婦葬身火窟",
+        "TVBS新聞：快訊／新店山區民宅陷火海！消防百人馳援 臥床婦人命喪火窟"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "新北新店透天民宅惡火 行動不便獨居婦葬身火窟",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5679790"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "快訊／新店山區民宅陷火海！消防百人馳援 臥床婦人命喪火窟",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYRFlzZEw2WmlDX0xqZzg4VFgtTWVSdW4teTZPMVc0d0J1UVdrZGUybkV0dDlxTHFSVUtwOHdFV0xuekpMdGRUUE83aDVmSFk?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "歐盟汽車排放標準與「歐洲製造」規則未達共識　2027年再議",
+      "summary": [
+        "自由時報：歐盟汽車排放標準與「歐洲製造」規則未達共識　2027年再議",
+        "經濟日報：歐盟汽車排放標準與「歐洲製造」規則未達共識　2027年再議"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "歐盟汽車排放標準與「歐洲製造」規則未達共識　2027年再議",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679784"
+        },
+        {
+          "source": "經濟日報",
+          "title": "歐盟汽車排放標準與「歐洲製造」規則未達共識　2027年再議",
+          "url": "https://money.udn.com/money/story/5599/9954074"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "冰島農場附近發現北極熊　當局以安全為由下令射殺",
+      "summary": [
+        "自由時報：冰島農場附近發現北極熊　當局以安全為由下令射殺",
+        "經濟日報：冰島農場附近發現北極熊　當局以安全為由下令射殺"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "冰島農場附近發現北極熊　當局以安全為由下令射殺",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679789"
+        },
+        {
+          "source": "經濟日報",
+          "title": "冰島農場附近發現北極熊　當局以安全為由下令射殺",
+          "url": "https://money.udn.com/money/story/5599/9954079"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "英男邀網友迷姦妻子面臨重刑　檢方批假面好男人",
+      "summary": [
+        "經濟日報：英男邀網友迷姦妻子面臨重刑　檢方批假面好男人",
+        "自由時報：英男邀網友迷姦妻子面臨重刑　檢方批假面好男人"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "英男邀網友迷姦妻子面臨重刑　檢方批假面好男人",
+          "url": "https://money.udn.com/money/story/5599/9954097"
+        },
+        {
+          "source": "自由時報",
+          "title": "英男邀網友迷姦妻子面臨重刑　檢方批假面好男人",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679798"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "IKEA稱合作夥伴遭駭客網攻　顧客資料外洩",
+      "summary": [
+        "經濟日報：IKEA稱合作夥伴遭駭客網攻　顧客資料外洩",
+        "自由時報：IKEA稱合作夥伴遭駭客網攻　顧客資料外洩"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "IKEA稱合作夥伴遭駭客網攻　顧客資料外洩",
+          "url": "https://money.udn.com/money/story/5599/9954076"
+        },
+        {
+          "source": "自由時報",
+          "title": "IKEA稱合作夥伴遭駭客網攻　顧客資料外洩",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679786"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "第一資本同意以 9.93 億美元收購汽車購物網站，Cars.com 股價上漲 31%",
+      "title": "美國資本第一投資銀行（Capital One）將9.93億美元收購Cars.com，推動汽車融資",
       "summary": [
-        "Investing.com：第一資本同意以 9.93 億美元收購汽車購物網站，Cars.com 股價上漲 31%",
+        "Investing.com：美國資本第一投資銀行（Capital One）將9.93億美元收購Cars.com，推動汽車融資",
         "CNBC：第一資本斥資約 9.93 億美元收購 Cars.com",
         "Yahoo Finance：第一資本收購Cars.com"
       ],
@@ -231,8 +231,8 @@
       "links": [
         {
           "source": "Investing.com",
-          "title": "第一資本同意以 9.93 億美元收購汽車購物網站，Cars.com 股價上漲 31%",
-          "url": "https://www.investing.com/news/stock-market-news/carscom-shares-jump-31-as-capital-one-agrees-to-buy-carshopping-site-for-993m-5098246"
+          "title": "美國資本第一投資銀行（Capital One）將9.93億美元收購Cars.com，推動汽車融資",
+          "url": "https://www.investing.com/news/stock-market-news/us-lender-capital-one-to-buy-carscom-in-993-million-autofinance-push-5098341"
         },
         {
           "source": "CNBC",
@@ -275,6 +275,60 @@
     },
     {
       "rank": 3,
+      "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
+      "summary": [
+        "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
+        "Investing.com：SpaceX 發射第 16 艘星際飛船，目標是首次「塔式捕獲」整艘太空船",
+        "Yahoo Finance：SpaceX 在最新的星艦發射中首次捕獲超重型助推器"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch"
+        },
+        {
+          "source": "Investing.com",
+          "title": "SpaceX 發射第 16 艘星際飛船，目標是首次「塔式捕獲」整艘太空船",
+          "url": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "SpaceX 在最新的星艦發射中首次捕獲超重型助推器",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkJpUGhsRDlyck5qZkJYNnRIbkpiUVBUV2praDJxLVpSOW5kelZVbW9CbnhjNng5NHdQM0M1TzEtY2NBcVU1bkp2V0FpX3JUZFhaXzJ2WlBVcVlhSFMyRy1oNUd1VWZWZnBDSTJWaElaeHJqU295Q0FBOWJ3ZzZHcWhBQ0tpZ2hXdW9aYnJiT2Z2UUZBREJOajBTaDVQRUxSMlg5YWc0Q29ieWdCU2JobFNwbU50T3NCS2tSS2haWVZMU0NvX1hXQkJHNlVqU3VVMEVJLVVB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
+      "summary": [
+        "Nikkei Asia：索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
+        "Bloomberg Tech：索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購",
+        "Investing.com：索尼撤回對日本鏡頭製造商騰龍的收購"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnF4Mk03dkhQcGw4OWJMRi1UVnp3SkdZWWRLNVQ2SllPQkpxSWdKeWpFWUpILXpRYndVMWZCdFBDdVhDQS13dW5Bd0s4dnhFeFRvbXBQc3E0V1F2eVRBM2JkNnlacDJ3Z0hTaUgtRUhBeFdFckx5ZG9OSUM4UG9BMDNaa1FWeGx2UUV0NlR2SXdqSXh4dktoZUxyYngwNThfaWZ1RFdzSGcwVERQcHc?oc=5"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/sony-scuttles-takeover-of-lens-maker-tamron-in-volatile-market"
+        },
+        {
+          "source": "Investing.com",
+          "title": "索尼撤回對日本鏡頭製造商騰龍的收購",
+          "url": "https://www.investing.com/news/stock-market-news/sony-pulls-bid-for-japanese-lens-maker-tamron-5099270"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "OpenAI 將為精選客戶提供強大的未釋出人工智慧模型",
       "summary": [
         "Bloomberg Tech：OpenAI 將為精選客戶提供強大的未釋出人工智慧模型",
@@ -295,7 +349,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
       "summary": [
         "Bloomberg Tech：納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
@@ -316,7 +370,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "SpaceX 股價週一觸及川普帳戶，早於預期",
       "summary": [
         "CNBC：SpaceX 股價週一觸及川普帳戶，早於預期",
@@ -337,7 +391,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
       "summary": [
         "Investing.com：黃仁勳向英偉達員工道歉，稱他“全力以赴”",
@@ -358,7 +412,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
       "summary": [
         "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
@@ -375,48 +429,6 @@
           "source": "Financial Times",
           "title": "馬斯克和 SpaceX 向川普帳戶捐款可能超過 200 億美元",
           "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
-      "summary": [
-        "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
-        "Investing.com：SpaceX 發射第 16 艘星際飛船，目標是首次「塔式捕獲」整艘太空船"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch"
-        },
-        {
-          "source": "Investing.com",
-          "title": "SpaceX 發射第 16 艘星際飛船，目標是首次「塔式捕獲」整艘太空船",
-          "url": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
-      "summary": [
-        "Nikkei Asia：索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
-        "Bloomberg Tech：索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnF4Mk03dkhQcGw4OWJMRi1UVnp3SkdZWWRLNVQ2SllPQkpxSWdKeWpFWUpILXpRYndVMWZCdFBDdVhDQS13dW5Bd0s4dnhFeFRvbXBQc3E0V1F2eVRBM2JkNnlacDJ3Z0hTaUgtRUhBeFdFckx5ZG9OSUM4UG9BMDNaa1FWeGx2UUV0NlR2SXdqSXh4dktoZUxyYngwNThfaWZ1RFdzSGcwVERQcHc?oc=5"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/sony-scuttles-takeover-of-lens-maker-tamron-in-volatile-market"
         }
       ]
     },
