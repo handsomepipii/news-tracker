@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 07:57",
+  "updated_at": "2026-12-22 08:26",
   "taiwan": [
     {
       "rank": 1,
@@ -72,6 +72,27 @@
     },
     {
       "rank": 4,
+      "title": "桃園副市長從臺東借將？傳張善政全力勸進饒慶鈴",
+      "summary": [
+        "自由時報：桃園副市長從臺東借將？傳張善政全力勸進饒慶鈴",
+        "ETtoday：鄭朝方副手佈局曝！外傳現任竹縣副縣長陳見賢「可望留任」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "桃園副市長從臺東借將？傳張善政全力勸進饒慶鈴",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5679748"
+        },
+        {
+          "source": "ETtoday",
+          "title": "鄭朝方副手佈局曝！外傳現任竹縣副縣長陳見賢「可望留任」",
+          "url": "https://www.ettoday.net/news/20261221/3292671.htm"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
       "summary": [
         "自由時報：黃仁勳年終信向輝達員工緻歉　並敦促在AI保持領先",
@@ -92,7 +113,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
       "summary": [
         "自由時報：Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
@@ -109,27 +130,6 @@
           "source": "經濟日報",
           "title": "Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
           "url": "https://money.udn.com/money/story/5599/9954396"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "危險！新營站60歲女侵軌又爬回月臺  火車急煞誤點18分",
-      "summary": [
-        "自由時報：危險！新營站60歲女侵軌又爬回月臺  火車急煞誤點18分",
-        "ETtoday：臺南新營車站1女子侵入鐵軌　列車緊急煞車"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "危險！新營站60歲女侵軌又爬回月臺  火車急煞誤點18分",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5679721"
-        },
-        {
-          "source": "ETtoday",
-          "title": "臺南新營車站1女子侵入鐵軌　列車緊急煞車",
-          "url": "https://www.ettoday.net/news/20261221/3292629.htm"
         }
       ]
     },
@@ -275,27 +275,6 @@
     },
     {
       "rank": 3,
-      "title": "Anthropic 加入納斯達克 100 指數，OpenAI 停止實驗性人工智慧模型",
-      "summary": [
-        "Bloomberg Markets：Anthropic 加入納斯達克 100 指數，OpenAI 停止實驗性人工智慧模型",
-        "Bloomberg Tech：在特工追求自己的目標後，OpenAI 停止了實驗性人工智慧"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "Anthropic 加入納斯達克 100 指數，OpenAI 停止實驗性人工智慧模型",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "在特工追求自己的目標後，OpenAI 停止了實驗性人工智慧",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-video"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "OpenAI 將為精選客戶提供強大的未釋出人工智慧模型",
       "summary": [
         "Bloomberg Tech：OpenAI 將為精選客戶提供強大的未釋出人工智慧模型",
@@ -316,7 +295,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
       "summary": [
         "Bloomberg Tech：納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
@@ -337,7 +316,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "SpaceX 股價週一觸及川普帳戶，早於預期",
       "summary": [
         "CNBC：SpaceX 股價週一觸及川普帳戶，早於預期",
@@ -358,7 +337,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
       "summary": [
         "Investing.com：黃仁勳向英偉達員工道歉，稱他“全力以赴”",
@@ -379,7 +358,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
       "summary": [
         "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
@@ -400,7 +379,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
       "summary": [
         "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
@@ -421,7 +400,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
       "summary": [
         "BBC World：英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
@@ -438,6 +417,27 @@
           "source": "Investing.com",
           "title": "國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
           "url": "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "耐吉終止與凱文·杜蘭特的終身合約",
+      "summary": [
+        "CNBC：耐吉終止與凱文·杜蘭特的終身合約",
+        "Investing.com：耐吉與 NBA 球星凱文杜蘭特終止終身合約"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "耐吉終止與凱文·杜蘭特的終身合約",
+          "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html"
+        },
+        {
+          "source": "Investing.com",
+          "title": "耐吉與 NBA 球星凱文杜蘭特終止終身合約",
+          "url": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188"
         }
       ]
     }
