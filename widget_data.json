@@ -1,21 +1,16 @@
 {
-  "updated_at": "2026-12-22 19:26",
+  "updated_at": "2026-12-22 19:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
+      "title": "川普宣佈對無煙煤加徵100％進口關稅 臺灣等夥伴享15％上限",
       "summary": [
-        "ETtoday：川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
         "自由時報：川普宣佈對無煙煤加徵100％進口關稅 臺灣等夥伴享15％上限",
-        "經濟日報：川普簽署公告加徵100%無煙煤關稅！臺灣合計稅率上限15%"
+        "經濟日報：川普簽署公告加徵100%無煙煤關稅！臺灣合計稅率上限15%",
+        "TVBS新聞：川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "ETtoday",
-          "title": "川普宣佈「無煙煤」加徵100%關稅　臺灣稅率曝光",
-          "url": "https://www.ettoday.net/news/20261222/3292719.htm"
-        },
         {
           "source": "自由時報",
           "title": "川普宣佈對無煙煤加徵100％進口關稅 臺灣等夥伴享15％上限",
@@ -35,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "美眾院331比0透過AI晶片管制法案 送交川普簽署",
-      "summary": [
-        "鉅亨網：美眾院331比0透過AI晶片管制法案 送交川普簽署",
-        "MoneyDJ理財網：美眾院一致透過對中晶片管制案 送交川普簽署",
-        "商業周刊：美眾院一致透過對中晶片管制案，送交川普簽署－MoneyDJ 理財網"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "鉅亨網",
-          "title": "美眾院331比0透過AI晶片管制法案 送交川普簽署",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zWExfeDRUYlBkT3BPeFZNa2JySHhkQ21VWlJJZnZ3LTNRWkpLNFF5OFZnMlhIU3F3UFMxOHVPVXk1QWN4elpZS0hsODA4LU0?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "美眾院一致透過對中晶片管制案 送交川普簽署",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaWU0TEttUWxhaVhjUE95LUl2MVlweEhpUnZ6MTVlNm5kQnk2cXpYZVFfMGl5RTYwUjVhNHdBLXkta1FFbFRUdUFFS0JwV1B1UVd4SWpIS2I2dV85WjV5eGhrN1N5SFhab0l6SjhVaHcwcjJyZ1oxdFM5WGJzVGM4b3NZNVpxeDE4VjR0VjFHZ1pNZw?oc=5"
-        },
-        {
-          "source": "商業周刊",
-          "title": "美眾院一致透過對中晶片管制案，送交川普簽署－MoneyDJ 理財網",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jZEdPYXo1Y3RjUXZISFNWYjVvM3Q1YVVsSnM1MDFneFlIQWRjVFkwZkI2T0YtUXkyZXRYYmNkZWVtSTV6TlRhVEtfdXF2aV9rNTBUOVpBTm9PMllqTVVWa3poQUxhUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
       "summary": [
         "科技新報：OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
@@ -88,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
       "summary": [
         "自由時報：OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
@@ -115,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
       "summary": [
         "經濟日報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
@@ -142,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
       "summary": [
         "經濟日報：AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
@@ -169,7 +137,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
       "summary": [
         "自由時報：鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
@@ -196,7 +164,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
       "summary": [
         "ETtoday：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
@@ -223,7 +191,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
       "summary": [
         "自由時報：美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
@@ -250,7 +218,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
       "summary": [
         "經濟日報：影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
@@ -267,6 +235,27 @@
           "source": "科技新報",
           "title": "黃仁勳回鍋首受訪談國安角色，稱遵守出口管制只是第一步",
           "url": "https://infosecu.technews.tw/2026/12/22/jensen-huang-national-security-export-controls/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "停車場、廣場施工！ 三貂角燈塔園區明起暫停開放",
+      "summary": [
+        "自由時報：停車場、廣場施工！ 三貂角燈塔園區明起暫停開放",
+        "ETtoday：配合三貂角燈塔停車場、廣場施工　園區明日起暫停開放"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "停車場、廣場施工！ 三貂角燈塔園區明起暫停開放",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5680108"
+        },
+        {
+          "source": "ETtoday",
+          "title": "配合三貂角燈塔停車場、廣場施工　園區明日起暫停開放",
+          "url": "https://finance.ettoday.net/news/3293132"
         }
       ]
     }
