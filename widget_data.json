@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 00:56",
+  "updated_at": "2026-12-23 01:26",
   "taiwan": [
     {
       "rank": 1,
@@ -30,60 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
-      "summary": [
-        "TVBS新聞：川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
-        "經濟日報：美進口無煙煤100%關稅明年1月生效　臺灣等國上限15%",
-        "科技新報：美進口無煙煤 100% 關稅明年 1 月生效，臺灣等國上限 15%"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "TVBS新聞",
-          "title": "川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pNDlGektjTlNlc3dJcmJ5N09JQ25RbGdpYWhYZ0luRkRjeDdlRVZFSU9JMFBZZVZ2SlNiLURzVnk2ZTcxcjdMTUxDZDZINlU?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美進口無煙煤100%關稅明年1月生效　臺灣等國上限15%",
-          "url": "https://money.udn.com/money/story/5599/9955397"
-        },
-        {
-          "source": "科技新報",
-          "title": "美進口無煙煤 100% 關稅明年 1 月生效，臺灣等國上限 15%",
-          "url": "https://technews.tw/2026/12/22/us-anthracite-tariff-january-taiwan-cap/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
-      "summary": [
-        "經濟日報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
-        "自由時報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
-        "科技新報：韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
-          "url": "https://money.udn.com/money/story/5599/9955319"
-        },
-        {
-          "source": "自由時報",
-          "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680306"
-        },
-        {
-          "source": "科技新報",
-          "title": "韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權",
-          "url": "https://technews.tw/2026/12/22/south-korea-independent-ai-lee-jae-myung-digital-sovereignty/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
       "summary": [
         "經濟日報：AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
@@ -110,7 +56,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
       "summary": [
         "科技新報：AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
@@ -137,7 +83,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
       "summary": [
         "自由時報：鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
@@ -164,7 +110,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
       "summary": [
         "ETtoday：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
@@ -191,7 +137,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
       "summary": [
         "自由時報：美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
@@ -218,7 +164,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
       "summary": [
         "經濟日報：美晶片管制重拳掃到盟友　歐洲跳腳",
@@ -239,7 +185,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及",
       "summary": [
         "自由時報：美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及",
@@ -256,6 +202,48 @@
           "source": "經濟日報",
           "title": "美國會透過晶片出口管制法案　東京威力科創、尼康恐受波及",
           "url": "https://money.udn.com/money/story/5599/9955910"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Nike 突解除終身代言合約  杜蘭特：震驚又難過",
+      "summary": [
+        "科技新報：Nike 突解除終身代言合約  杜蘭特：震驚又難過",
+        "經濟日報：Nike 終止與 NBA 球星杜蘭特的終身代言合約"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "Nike 突解除終身代言合約  杜蘭特：震驚又難過",
+          "url": "https://finance.technews.tw/2026/12/22/nike-ends-lifetime-endorsement-deal-with-kevin-durant/"
+        },
+        {
+          "source": "經濟日報",
+          "title": "Nike 終止與 NBA 球星杜蘭特的終身代言合約",
+          "url": "https://money.udn.com/money/story/5599/9955947"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Agility 躋身大摩人型機器人百強  股價飆創掛牌高",
+      "summary": [
+        "科技新報：Agility 躋身大摩人型機器人百強  股價飆創掛牌高",
+        "MoneyDJ理財網：Agility躋身大摩人形機器人百強 股價飆創掛牌高"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "Agility 躋身大摩人型機器人百強  股價飆創掛牌高",
+          "url": "https://finance.technews.tw/2026/12/22/agility-joins-morgan-stanley-top-100-humanoid-robotics-list-as-shares-hit-record-highs/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "Agility躋身大摩人形機器人百強 股價飆創掛牌高",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXJncWhhZncwNXJoUUtEUEd2ZzJJZlZRcWgyc3V1XzNtVmV1S3psTFJIQ2phWUxKbzRZTzBaV0JXWWRxZV9IUWRXXzNlZ0hlYy0zbXhaWUVzX0JiYW10YnpyS1hEVlZxTzhnS2FQSTlvR3VoalZQTlVzQm1iMy1qeVVReDNUbV9sWmctNUVMTjl1dw?oc=5"
         }
       ]
     }
@@ -290,27 +278,6 @@
     },
     {
       "rank": 2,
-      "title": "人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
-      "summary": [
-        "Financial Times：人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
-        "Bloomberg Tech：人工智慧網路攻擊正在席捲全球網路防禦公司"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "人工智慧助長「無情」駭客攻擊，英國金融業網路攻擊創歷史新高",
-          "url": "https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "人工智慧網路攻擊正在席捲全球網路防禦公司",
-          "url": "https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "獨家：英偉達步履蹣跚，英特爾贏得了中國主要人工智慧晶片承諾",
       "summary": [
         "Investing.com：獨家：英偉達步履蹣跚，英特爾贏得了中國主要人工智慧晶片承諾",
@@ -331,7 +298,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "ASML警告稱，美國的出口限制可能會加劇晶片短缺，推動中國製造自己的機器",
       "summary": [
         "CNBC：ASML警告稱，美國的出口限制可能會加劇晶片短缺，推動中國製造自己的機器",
@@ -352,7 +319,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
       "summary": [
         "CNBC：SAP 希望透過 Pigment 交易在人工智慧領域迎頭趕上。訊息人士稱價格為 30 億美元",
@@ -373,7 +340,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "伊朗指責美國空襲伊拉克 誓言展開報復",
       "summary": [
         "法廣RFI：伊朗指責美國空襲伊拉克 誓言展開報復",
@@ -394,7 +361,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "技嘉 AORUS 15 XE4 使用者在將筆記型電腦置於睡眠模式後醒來發現鍵帽變形和起泡；熱安全切斷失敗的結果",
       "summary": [
         "Wccftech：技嘉 AORUS 15 XE4 使用者在將筆記型電腦置於睡眠模式後醒來發現鍵帽變形和起泡；熱安全切斷失敗的結果",
@@ -415,7 +382,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "澤倫斯基任命加夫裡什為烏克蘭下一任駐美大使",
       "summary": [
         "Bloomberg Markets：澤倫斯基任命加夫裡什為烏克蘭下一任駐美大使",
@@ -436,7 +403,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Visa 支出資料顯示，2026 年美國假期支出成長 5%",
       "summary": [
         "Investing.com：Visa 支出資料顯示，2026 年美國假期支出成長 5%",
@@ -457,7 +424,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Xbox 重大故障導致部分玩家無法登入和玩遊戲",
       "summary": [
         "BBC World：Xbox 重大故障導致部分玩家無法登入和玩遊戲",
@@ -474,6 +441,27 @@
           "source": "The Verge",
           "title": "Xbox 已關閉，導致使用者無法登入和玩遊戲",
           "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "烏克蘭研發國產彈道飛彈“首次成功出擊”",
+      "summary": [
+        "NHK新聞：烏克蘭研發國產彈道飛彈“首次成功出擊”",
+        "Investing.com：烏克蘭聲稱首次成功進行 FP-7 彈道飛彈攻擊"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "烏克蘭研發國產彈道飛彈“首次成功出擊”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95983"
+        },
+        {
+          "source": "Investing.com",
+          "title": "烏克蘭聲稱首次成功進行 FP-7 彈道飛彈攻擊",
+          "url": "https://www.investing.com/news/stock-market-news/ukraine-claims-first-successful-fp7-ballistic-missile-strike-5100286"
         }
       ]
     }
