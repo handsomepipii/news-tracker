@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 15:57",
+  "updated_at": "2026-12-22 16:26",
   "taiwan": [
     {
       "rank": 1,
@@ -250,33 +250,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
-      "summary": [
-        "Yahoo Finance：中國指責美國「濫用出口管制」以應對新的晶片限制",
-        "Financial Times：中國因美國新出口管制威脅而傳喚其晶片製造商",
-        "Bloomberg Markets：中國猛烈抨擊美國晶片限制的“瘋狂”，誓言採取反制措施"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "中國因美國新出口管制威脅而傳喚其晶片製造商",
-          "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "中國猛烈抨擊美國晶片限制的“瘋狂”，誓言採取反制措施",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
       "summary": [
         "Nikkei Asia：索尼在策略反思中放棄了對鏡頭製造商騰龍的收購要約",
@@ -303,7 +276,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "美國國會透過對中國晶片出口的全面控制",
       "summary": [
         "Nikkei Asia：美國國會透過對中國晶片出口的全面控制",
@@ -330,6 +303,33 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
+      "summary": [
+        "Yahoo Finance：中國指責美國「濫用出口管制」以應對新的晶片限制",
+        "Financial Times：中國因美國新出口管制威脅而傳喚其晶片製造商",
+        "Bloomberg Markets：中國猛烈抨擊美國晶片限制的“瘋狂”，誓言採取反制措施"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "中國指責美國「濫用出口管制」以應對新的晶片限制",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "中國因美國新出口管制威脅而傳喚其晶片製造商",
+          "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "中國猛烈抨擊美國晶片限制的“瘋狂”，誓言採取反制措施",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty"
+        }
+      ]
+    },
+    {
       "rank": 4,
       "title": "耐吉終止與凱文·杜蘭特的終身合約",
       "summary": [
@@ -352,22 +352,22 @@
     },
     {
       "rank": 5,
-      "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
+      "title": "美國準備更多限制，中國警告不要掀起人工智慧“矽幕”",
       "summary": [
-        "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
-        "Financial Times：馬斯克和 SpaceX 向川普帳戶捐款可能超過 200 億美元"
+        "Bloomberg Tech：美國準備更多限制，中國警告不要掀起人工智慧“矽幕”",
+        "Bloomberg Markets：美國透過針對中國的全面晶片限制"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion"
+          "source": "Bloomberg Tech",
+          "title": "美國準備更多限制，中國警告不要掀起人工智慧“矽幕”",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/china-warns-against-ai-silicon-curtain-amid-us-curbs-video"
         },
         {
-          "source": "Financial Times",
-          "title": "馬斯克和 SpaceX 向川普帳戶捐款可能超過 200 億美元",
-          "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1"
+          "source": "Bloomberg Markets",
+          "title": "美國透過針對中國的全面晶片限制",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-china-show-12-22-2026-video"
         }
       ]
     },
