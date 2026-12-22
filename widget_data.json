@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 11:26",
+  "updated_at": "2026-12-22 11:57",
   "taiwan": [
     {
       "rank": 1,
@@ -260,27 +260,6 @@
     },
     {
       "rank": 2,
-      "title": "納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
-      "summary": [
-        "Bloomberg Tech：納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
-        "Investing.com：隨著「DeClaude」呼聲蔓延，Anthropic 股價在納斯達克 100 指數首次亮相時下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "納斯達克 100 指數首次亮相後，Anthropic 股價大幅下跌",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-shares-fall-sharply-after-nasdaq-100-debut-video"
-        },
-        {
-          "source": "Investing.com",
-          "title": "隨著「DeClaude」呼聲蔓延，Anthropic 股價在納斯達克 100 指數首次亮相時下跌",
-          "url": "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "SpaceX 股價週一觸及川普帳戶，早於預期",
       "summary": [
         "CNBC：SpaceX 股價週一觸及川普帳戶，早於預期",
@@ -301,7 +280,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
       "summary": [
         "Investing.com：黃仁勳向英偉達員工道歉，稱他“全力以赴”",
@@ -322,7 +301,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
       "summary": [
         "CNBC：Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
@@ -343,7 +322,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
       "summary": [
         "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
@@ -364,7 +343,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
       "summary": [
         "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
@@ -385,7 +364,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
       "summary": [
         "BBC World：英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
@@ -406,7 +385,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "耐吉終止與凱文·杜蘭特的終身合約",
       "summary": [
         "CNBC：耐吉終止與凱文·杜蘭特的終身合約",
@@ -427,7 +406,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
       "summary": [
         "Financial Times：智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
@@ -444,6 +423,27 @@
           "source": "The Guardian",
           "title": "影響研究顯示，到 2036 年，人工智慧可能會“填補英國公共財政 1100 億英鎊的缺口”",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmZycUVaalJySTVLZGdycnA0TGJsX3RkTzgxejdoVkNGc18wSzV3OVBqZm1EZ0I3SVFHWUprVFpxSTdIMi1CX3dlOF9kcFpEaU5pWncxNng5TVhKM28xOXB5SUVtLUZRUjA0WkI1aDBnNFltbkNpSW1oWEFERksxcXZKSVFtMHZVWWc?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
+      "summary": [
+        "MarketWatch：AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
+        "Yahoo Finance：AST SpaceMobile 股價因與三大電信巨頭達成交易而飆升"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "MarketWatch",
+          "title": "AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOXYtTDdQVTI3ZHdGRjVuRm1Ca3VSd3ZsLUJJS1dmSkRPdEs2OE4xODBrOVVzZC1jQTlqQTVidFhJdFdXRXAyNE1wRWVBVlltNW1fOWFkMHJFSTNHaGRwQzJJRmJ4UHA5TXc1Wm5oRDNzU1d4U183NVhFbjJ2TGpVZjNNVFZ0QTVkRWhlRDdYVW1XZWNlRlBfSUxNVF9LQktBeXFycXluTnpnVk9UdXk4a2dqNmJ3TVpoQnEtb0t2RG15elVGd0E?oc=5"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "AST SpaceMobile 股價因與三大電信巨頭達成交易而飆升",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmVZUm1lcGo5QlJ0MV9ZMzNCVVczaVBqM0RqZkM0X3VocGJWMWZqd1FncndMTzNhMFNMOWN3dHNhTWtvd2dwRDNIUVdtci1LRVVSRFg3M3hCZWpGTFY0MVRiOFo5SFYzb0lHMHRBWW1falVSNml4b09PWWcwWFpqWXZId094aFpXWVZiXzVMUjN2Z2dGTlBYb1FSVkVlSnpNUmEzbno3R0ZVSmVHb3FpWXVhcnNoeVZQVlZQNkJLdndaVWM?oc=5"
         }
       ]
     }
