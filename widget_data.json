@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 18:27",
+  "updated_at": "2026-12-22 18:57",
   "taiwan": [
     {
       "rank": 1,
@@ -224,27 +224,6 @@
     },
     {
       "rank": 9,
-      "title": "美眾院331比0透過晶片出口管制法案！將送川普簽署 阻技術流向中國",
-      "summary": [
-        "自由時報：美眾院331比0透過晶片出口管制法案！將送川普簽署 阻技術流向中國",
-        "經濟日報：美眾院透過晶片出口管制法案 將交由川普簽署"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美眾院331比0透過晶片出口管制法案！將送川普簽署 阻技術流向中國",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679860"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
-          "url": "https://money.udn.com/money/story/5599/9954455"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
       "summary": [
         "經濟日報：影／黃仁勳復職後首度受訪 談美國安責任：遵守出口管制只是第一步",
@@ -261,6 +240,27 @@
           "source": "科技新報",
           "title": "黃仁勳回鍋首受訪談國安角色，稱遵守出口管制只是第一步",
           "url": "https://infosecu.technews.tw/2026/12/22/jensen-huang-national-security-export-controls/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
+      "summary": [
+        "經濟日報：美晶片管制重拳掃到盟友　歐洲跳腳",
+        "科技新報：美晶片管制重拳掃到盟友，歐洲跳腳"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
+          "url": "https://money.udn.com/money/story/5599/9955420"
+        },
+        {
+          "source": "科技新報",
+          "title": "美晶片管制重拳掃到盟友，歐洲跳腳",
+          "url": "https://technews.tw/2026/12/22/us-chip-controls-hit-allies-europe-outraged/"
         }
       ]
     }
@@ -343,27 +343,6 @@
     },
     {
       "rank": 4,
-      "title": "國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
-      "summary": [
-        "Investing.com：國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
-        "Bloomberg Markets：美國晶片限制法案在眾議院透過後將提交給川普"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "國會透過全面的人工智慧晶片和工具出口限制，並將法案傳送給川普",
-          "url": "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "美國晶片限制法案在眾議院透過後將提交給川普",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
       "summary": [
         "Washington Post：川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
@@ -384,7 +363,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
       "summary": [
         "Financial Times：智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
@@ -405,7 +384,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購",
       "summary": [
         "Bloomberg Tech：索尼在動蕩的市場中放棄了對鏡頭製造商騰龍的收購",
@@ -426,7 +405,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
       "summary": [
         "MarketWatch：AST SpaceMobile 的股票剛剛受到美國最大無線營運商的巨大提振",
@@ -443,6 +422,27 @@
           "source": "Yahoo Finance",
           "title": "AST SpaceMobile 股價因與三大電信巨頭達成交易而飆升",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmVZUm1lcGo5QlJ0MV9ZMzNCVVczaVBqM0RqZkM0X3VocGJWMWZqd1FncndMTzNhMFNMOWN3dHNhTWtvd2dwRDNIUVdtci1LRVVSRFg3M3hCZWpGTFY0MVRiOFo5SFYzb0lHMHRBWW1falVSNml4b09PWWcwWFpqWXZId094aFpXWVZiXzVMUjN2Z2dGTlBYb1FSVkVlSnpNUmEzbno3R0ZVSmVHb3FpWXVhcnNoeVZQVlZQNkJLdndaVWM?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "美國針對晶片出口的新限制令亞洲半導體股市下滑",
+      "summary": [
+        "Investing.com：美國針對晶片出口的新限制令亞洲半導體股市下滑",
+        "Financial Times：美國出口限制導致晶片庫存下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "美國針對晶片出口的新限制令亞洲半導體股市下滑",
+          "url": "https://www.investing.com/news/stock-market-news/asia-semiconductor-stocks-slide-on-fresh-us-curbs-targeting-chip-exports-5099394"
+        },
+        {
+          "source": "Financial Times",
+          "title": "美國出口限制導致晶片庫存下跌",
+          "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
         }
       ]
     },
