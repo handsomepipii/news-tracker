@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 13:57",
+  "updated_at": "2026-12-22 14:26",
   "taiwan": [
     {
       "rank": 1,
@@ -62,33 +62,6 @@
     },
     {
       "rank": 3,
-      "title": "歐盟與英國再延電動車關稅　盼減輕車廠負擔",
-      "summary": [
-        "自由時報：歐盟與英國再延電動車關稅　盼減輕車廠負擔",
-        "經濟日報：歐盟與英國再延電動車關稅　盼減輕車廠負擔",
-        "科技新報：歐盟與英國再延電動車關稅，盼減輕車廠負擔"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "歐盟與英國再延電動車關稅　盼減輕車廠負擔",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5679846"
-        },
-        {
-          "source": "經濟日報",
-          "title": "歐盟與英國再延電動車關稅　盼減輕車廠負擔",
-          "url": "https://money.udn.com/money/story/5599/9954365"
-        },
-        {
-          "source": "科技新報",
-          "title": "歐盟與英國再延電動車關稅，盼減輕車廠負擔",
-          "url": "https://technews.tw/2026/12/22/eu-uk-delay-ev-tariffs-ease-automakers-burden/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
       "summary": [
         "科技新報：OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
@@ -115,7 +88,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
       "summary": [
         "自由時報：OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
@@ -142,7 +115,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "美眾院透過晶片出口管制法案 將交由川普簽署",
       "summary": [
         "自由時報：美眾院透過晶片出口管制法案 將交由川普簽署",
@@ -163,7 +136,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
       "summary": [
         "自由時報：Anthropic 修訂了 Claude 框架以預防 AI 代理失敗",
@@ -184,7 +157,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴",
       "summary": [
         "自由時報：早稻田大學生涉買大麻菸油　臺灣留學生獲不起訴",
@@ -205,7 +178,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
       "summary": [
         "自由時報：以色列新總理將會晤川普　預告主要商討議題為伊朗",
@@ -226,7 +199,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
       "summary": [
         "自由時報：安理會選出聯合國代理秘書長　待聯大會議批准",
@@ -243,6 +216,27 @@
           "source": "經濟日報",
           "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
           "url": "https://money.udn.com/money/story/5599/9954409"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "市場關注中東航運持續遇襲　國際油價小升",
+      "summary": [
+        "自由時報：市場關注中東航運持續遇襲　國際油價小升",
+        "經濟日報：市場關注中東航運持續遇襲　國際油價小升"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "市場關注中東航運持續遇襲　國際油價小升",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679856"
+        },
+        {
+          "source": "經濟日報",
+          "title": "市場關注中東航運持續遇襲　國際油價小升",
+          "url": "https://money.udn.com/money/story/5599/9954413"
         }
       ]
     }
@@ -277,6 +271,33 @@
     },
     {
       "rank": 2,
+      "title": "美國國會透過對中國晶片出口的全面控制",
+      "summary": [
+        "Nikkei Asia：美國國會透過對中國晶片出口的全面控制",
+        "NHK新聞：美國國會透過法案收緊對中國和其他國家半導體出口的監管",
+        "德國之聲：美參眾兩院透過出口管制新法 中國：堅決反對泛化國安"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "美國國會透過對中國晶片出口的全面控制",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHplN2xaVWhnVU95MEVYRkF2QTBzWGY0M2pNVUJFS0YxVS1ORUFHcDBjQTRLSU81WTMtN2k3VWlzbVd4cmlFeDhBdkIwX3hSV2FzUEFsV2RhellrN2JFRWtwWkVidWtQNTBiUTNWRmkwR1MzOXd6U3R6M0JLazZuVnVPZXF4azI2QzVzcVhSSUE5Q1A3WS1NS3o1VUNJNGtHb1g2TW9NZVZFYUlTNEVzYW1hZXdIQTl1LWc?oc=5"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "美國國會透過法案收緊對中國和其他國家半導體出口的監管",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95507"
+        },
+        {
+          "source": "德國之聲",
+          "title": "美參眾兩院透過出口管制新法 中國：堅決反對泛化國安",
+          "url": "https://www.dw.com/zh/美參眾兩院通過出口管制新法-中國：堅決反對泛化國安/a-80268833?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "耐吉終止與凱文·杜蘭特的終身合約",
       "summary": [
         "CNBC：耐吉終止與凱文·杜蘭特的終身合約",
@@ -297,7 +318,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "黃仁勳向英偉達員工道歉，稱他“全力以赴”",
       "summary": [
         "Investing.com：黃仁勳向英偉達員工道歉，稱他“全力以赴”",
@@ -318,7 +339,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
       "summary": [
         "CNBC：Anthropic推出兩款新的AI模型，Claude Opus 5.6和Claude Sonnet 5.6",
@@ -339,7 +360,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
       "summary": [
         "Bloomberg Markets：SpaceX 向川普帳戶捐贈金額可能高達 200 億美元",
@@ -360,7 +381,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
       "summary": [
         "Bloomberg Tech：SpaceX 登陸星艦助推器，目標是實現首次雙捕獲",
@@ -381,7 +402,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
       "summary": [
         "BBC World：英偉達醜聞曝光後，美國國會透過人工智慧晶片出口限制",
@@ -402,7 +423,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "人工智慧正在加劇網路犯罪攻擊",
       "summary": [
         "Bloomberg Tech：人工智慧正在加劇網路犯罪攻擊",
@@ -423,7 +444,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
       "summary": [
         "Washington Post：川普政府簽署協議將紅十字會總部出售給總統圖書館基金會",
@@ -440,27 +461,6 @@
           "source": "Investing.com",
           "title": "根據《華盛頓郵報》報道，川普政府同意將紅十字會總部網站出售給圖書館基金會",
           "url": "https://www.investing.com/news/stock-market-news/trump-administration-agrees-to-sell-red-cross-hq-site-to-library-foundation-washington-post-reports-93CH-5099504"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
-      "summary": [
-        "Financial Times：智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
-        "The Guardian：影響研究顯示，到 2036 年，人工智慧可能會“填補英國公共財政 1100 億英鎊的缺口”"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
-          "url": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?syn-25a6b1a6=1"
-        },
-        {
-          "source": "The Guardian",
-          "title": "影響研究顯示，到 2036 年，人工智慧可能會“填補英國公共財政 1100 億英鎊的缺口”",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmZycUVaalJySTVLZGdycnA0TGJsX3RkTzgxejdoVkNGc18wSzV3OVBqZm1EZ0I3SVFHWUprVFpxSTdIMi1CX3dlOF9kcFpEaU5pWncxNng5TVhKM28xOXB5SUVtLUZRUjA0WkI1aDBnNFltbkNpSW1oWEFERksxcXZKSVFtMHZVWWc?oc=5"
         }
       ]
     }
