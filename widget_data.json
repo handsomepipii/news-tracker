@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-22 21:56",
+  "updated_at": "2026-12-22 22:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
-      "summary": [
-        "科技新報：OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
-        "iThome：OpenAI公佈企業合作計畫OpenAI Voyager，開放使用未公開的前沿模型，首波公佈GPT-Ada",
-        "科技報橘：OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先考古"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "OpenAI 發表 Voyager 計劃，開放特定企業搶先使用獎勵 GPT-Ada 模型",
-          "url": "https://technews.tw/2026/12/22/introducing-openai-voyager/"
-        },
-        {
-          "source": "iThome",
-          "title": "OpenAI公佈企業合作計畫OpenAI Voyager，開放使用未公開的前沿模型，首波公佈GPT-Ada",
-          "url": "https://www.ithome.com.tw/news/181546"
-        },
-        {
-          "source": "科技報橘",
-          "title": "OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先考古",
-          "url": "https://techorange.com/2026/12/22/openai-voyager-project-explained/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
       "summary": [
         "自由時報：OpenAI推出GPT-6.2 Cyber，串聯6個漏洞免登入就能遠端取得裝置最高許可權",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
       "summary": [
         "TVBS新聞：川普再祭100%關稅！鎖定「無煙煤」進口 臺灣享15%優惠稅率",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
       "summary": [
         "經濟日報：韓國推自主AI　李在明：勿依賴海外服務放棄數位主權",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
       "summary": [
         "經濟日報：AI研發快要不需要人類了？Anthropic估最快明年夏天 CEO籲設「速限」",
@@ -137,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
       "summary": [
         "科技新報：AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
@@ -164,7 +137,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
       "summary": [
         "自由時報：鈺創盧超群：DRAM缺貨至少到2029年 未來不再劇烈跌價",
@@ -191,7 +164,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
       "summary": [
         "ETtoday：金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
@@ -218,7 +191,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
       "summary": [
         "自由時報：美晶片管制從直接出口延伸海外　中企所受衝擊一次看",
@@ -245,7 +218,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "停車場、廣場施工！ 三貂角燈塔園區明起暫停開放",
       "summary": [
         "自由時報：停車場、廣場施工！ 三貂角燈塔園區明起暫停開放",
@@ -262,6 +235,27 @@
           "source": "ETtoday",
           "title": "配合三貂角燈塔停車場、廣場施工　園區明日起暫停開放",
           "url": "https://finance.ettoday.net/news/3293132"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
+      "summary": [
+        "經濟日報：美晶片管制重拳掃到盟友　歐洲跳腳",
+        "科技新報：美晶片管制重拳掃到盟友，歐洲跳腳"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美晶片管制重拳掃到盟友　歐洲跳腳",
+          "url": "https://money.udn.com/money/story/5599/9955420"
+        },
+        {
+          "source": "科技新報",
+          "title": "美晶片管制重拳掃到盟友，歐洲跳腳",
+          "url": "https://technews.tw/2026/12/22/us-chip-controls-hit-allies-europe-outraged/"
         }
       ]
     }
