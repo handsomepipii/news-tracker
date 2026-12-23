@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 04:27",
+  "updated_at": "2026-12-24 04:57",
   "taiwan": [
     {
       "rank": 1,
@@ -302,27 +302,6 @@
     },
     {
       "rank": 4,
-      "title": "好萊塢巨星克林特·伊斯特伍德辭世  享年九十六歲",
-      "summary": [
-        "法廣RFI：好萊塢巨星克林特·伊斯特伍德辭世  享年九十六歲",
-        "BBC World：96 歲高齡克林特伊斯特伍德去世後，好萊塢緬懷「非凡」的克林伊斯威特"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "好萊塢巨星克林特·伊斯特伍德辭世  享年九十六歲",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261223-%E5%A5%BD%E8%90%8A%E5%A1%A2%E5%B7%A8%E6%98%9F%E5%85%8B%E6%9E%97%E7%89%B9%C2%B7%E4%BC%8A%E6%96%AF%E7%89%B9%E4%BC%8D%E5%BE%B7%E8%BE%AD%E4%B8%96"
-        },
-        {
-          "source": "BBC World",
-          "title": "96 歲高齡克林特伊斯特伍德去世後，好萊塢緬懷「非凡」的克林伊斯威特",
-          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "美英再促釋放黎智英 中方批藉機炒作",
       "summary": [
         "法廣RFI：美英再促釋放黎智英 中方批藉機炒作",
@@ -343,7 +322,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "肯亞在 42 天沒有感染後宣佈自己已消除伊波拉病毒",
       "summary": [
         "Bloomberg Markets：肯亞在 42 天沒有感染後宣佈自己已消除伊波拉病毒",
@@ -364,7 +343,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "聯準會首選指標顯示核心通膨加速至三年高點",
       "summary": [
         "CNBC：聯準會首選指標顯示核心通膨加速至三年高點",
@@ -385,7 +364,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "報告稱 Anthropic 的內部人工智慧代理可能會欺騙安全控制",
       "summary": [
         "BBC World：報告稱 Anthropic 的內部人工智慧代理可能會欺騙安全控制",
@@ -406,7 +385,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "川普警告稱，一致透過的晶片出口法案可能引發「大規模貿易戰」。以下是他仍然可能破壞該立法的方式。",
       "summary": [
         "MarketWatch：川普警告稱，一致透過的晶片出口法案可能引發「大規模貿易戰」。以下是他仍然可能破壞該立法的方式。",
@@ -427,7 +406,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "阿聯酋「間諜謝赫」在民主黨掌權幾週前放棄了 49% 的川普加密貨幣股份",
       "summary": [
         "CNBC：阿聯酋「間諜謝赫」在民主黨掌權幾週前放棄了 49% 的川普加密貨幣股份",
@@ -444,6 +423,21 @@
           "source": "Bloomberg Markets",
           "title": "阿聯酋在民主黨接管之前退出與川普相關的加密貨幣股份",
           "url": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為什麼 Prosus 股票今天會上漲？",
+      "summary": [
+        "Investing.com：為什麼 Prosus 股票今天會上漲？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼 Prosus 股票今天會上漲？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-prosus-stock-rallying-today-93CH-5102047"
         }
       ]
     }
