@@ -1,40 +1,8 @@
 {
-  "updated_at": "2026-12-23 18:29",
+  "updated_at": "2026-12-23 18:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
-      "summary": [
-        "自由時報：星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
-        "ETtoday：SpaceX創紀錄！　星艦太空船首次完整回收",
-        "經濟日報：SpaceX 攻克火箭聖杯！星艦完成史上首次雙重回收 明年挑戰每週發射"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5680951"
-        },
-        {
-          "source": "ETtoday",
-          "title": "SpaceX創紀錄！　星艦太空船首次完整回收",
-          "url": "https://www.ettoday.net/news/20261223/3293230.htm"
-        },
-        {
-          "source": "經濟日報",
-          "title": "SpaceX 攻克火箭聖杯！星艦完成史上首次雙重回收 明年挑戰每週發射",
-          "url": "https://money.udn.com/money/story/5599/9956901"
-        },
-        {
-          "source": "科技新報",
-          "title": "SpaceX 完整回收星艦  史上頭遭 馬斯克：將再升空",
-          "url": "https://technews.tw/2026/12/23/spacex-recovers-starships-booster-and-spacecraft-for-the-first-time-in-test-flight/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "川普說「再看看」！不動用否決權就能封殺美晶片出口管制法案？",
       "summary": [
         "經濟日報：川普說「再看看」！不動用否決權就能封殺美晶片出口管制法案？",
@@ -61,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "紐時：伊朗無人機驚見輝達晶片　美出口管制受考驗",
       "summary": [
         "自由時報：紐時：伊朗無人機驚見輝達晶片　美出口管制受考驗",
@@ -84,6 +52,33 @@
           "source": "科技新報",
           "title": "紐時：伊朗無人機驚見輝達晶片，美出口管制受考驗",
           "url": "https://technews.tw/2026/12/23/u-s-chips-powered-iranian-drones-that-attacked-american-forces/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "馬拉度納猝逝案宣判！6醫護全有罪 私人醫師重判10年",
+      "summary": [
+        "自由時報：馬拉度納猝逝案宣判！6醫護全有罪 私人醫師重判10年",
+        "經濟日報：馬拉度納之死醫療團隊6人有罪　私人醫師判刑10年",
+        "風傳媒：馬拉度納之死：私人醫師犯「間接故意殺人罪」判刑10年，醫療團隊6人有罪 | 國際中心 | 新聞"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "馬拉度納猝逝案宣判！6醫護全有罪 私人醫師重判10年",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5680979"
+        },
+        {
+          "source": "經濟日報",
+          "title": "馬拉度納之死醫療團隊6人有罪　私人醫師判刑10年",
+          "url": "https://money.udn.com/money/story/5599/9957968"
+        },
+        {
+          "source": "風傳媒",
+          "title": "馬拉度納之死：私人醫師犯「間接故意殺人罪」判刑10年，醫療團隊6人有罪 | 國際中心 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56Skp5MExydmFNR3Vra2hMQVZmN0Q3WnFrUGYyYXltSi1zcExTSVlSWXIzbmtZYlM3S1ZqUF9lcUhvZk1XQWJ6SHI1THJiQQ?oc=5"
         }
       ]
     },
@@ -143,27 +138,6 @@
     },
     {
       "rank": 6,
-      "title": "寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
-      "summary": [
-        "自由時報：寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
-        "ETtoday：挑戰今冬最冷　連假「全臺大降溫」寒流機率高"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5680959"
-        },
-        {
-          "source": "ETtoday",
-          "title": "挑戰今冬最冷　連假「全臺大降溫」寒流機率高",
-          "url": "https://www.ettoday.net/news/20261223/3293216.htm"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "川普首會以色列新總理後鬆口：暫不打算對伊朗動武！",
       "summary": [
         "經濟日報：川普首會以色列新總理後鬆口：暫不打算對伊朗動武！",
@@ -180,6 +154,27 @@
           "source": "ETtoday",
           "title": "川普暫不打伊朗！　擬砍以色列千億軍援：他們不需要了",
           "url": "https://www.ettoday.net/news/20261223/3293444.htm"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "SpaceX 攻克火箭聖杯！星艦完成史上首次雙重回收 明年挑戰每週發射",
+      "summary": [
+        "經濟日報：SpaceX 攻克火箭聖杯！星艦完成史上首次雙重回收 明年挑戰每週發射",
+        "科技新報：SpaceX 完整回收星艦  史上頭遭 馬斯克：將再升空"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "SpaceX 攻克火箭聖杯！星艦完成史上首次雙重回收 明年挑戰每週發射",
+          "url": "https://money.udn.com/money/story/5599/9956901"
+        },
+        {
+          "source": "科技新報",
+          "title": "SpaceX 完整回收星艦  史上頭遭 馬斯克：將再升空",
+          "url": "https://technews.tw/2026/12/23/spacex-recovers-starships-booster-and-spacecraft-for-the-first-time-in-test-flight/"
         }
       ]
     },
@@ -227,22 +222,22 @@
     },
     {
       "rank": 10,
-      "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
+      "title": "烏克蘭國產FP-7彈道飛彈首度建功 澤倫斯基宣佈成功打擊俄軍目標",
       "summary": [
-        "自由時報：市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
-        "經濟日報：美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌"
+        "自由時報：烏克蘭國產FP-7彈道飛彈首度建功 澤倫斯基宣佈成功打擊俄軍目標",
+        "ETtoday：烏國產FP-7彈道飛彈首擊中俄軍　澤倫斯基：再獲美防空軍援"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5680956"
+          "title": "烏克蘭國產FP-7彈道飛彈首度建功 澤倫斯基宣佈成功打擊俄軍目標",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680957"
         },
         {
-          "source": "經濟日報",
-          "title": "美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌",
-          "url": "https://money.udn.com/money/story/123398/9956793"
+          "source": "ETtoday",
+          "title": "烏國產FP-7彈道飛彈首擊中俄軍　澤倫斯基：再獲美防空軍援",
+          "url": "https://www.ettoday.net/news/20261223/3293234.htm"
         }
       ]
     }
@@ -250,69 +245,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "川普總統與以色列總理艾森科特會面",
-      "summary": [
-        "NHK新聞：川普總統與以色列總理艾森科特會面",
-        "Nikkei Asia：川普與以色列總理艾森科特進行首次面對面會談"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "川普總統與以色列總理艾森科特會面",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "川普與以色列總理艾森科特進行首次面對面會談",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVzJzeEsyNk5BZS1neG12aVhlajJXTmY3WHNmam9JYlFZRnZuZXU5bzNpUnNYeEJCMlN5S202R092YzFBWUwtTE5FNG96dGFpTml3MVVWazI2QWd0TW41S0ZjaGd0bU81cDVRaGEwTExsVUc5UHpkbGkwT01rWVdRczA0M1dFeXFMVGRMTVJZaDBueVlhZTR5S0ZHd20ySE43b1RWejVnNmc5RmRNNjM3TXhmWEVlZ0FK?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
-      "summary": [
-        "Bloomberg Markets：在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
-        "Bloomberg Tech：Palantir 在北約人工智慧目標專案中面臨競爭對手和不信任"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "Palantir 在北約人工智慧目標專案中面臨競爭對手和不信任",
-          "url": "https://www.bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "川普是否簽署人工智慧晶片出口管制法案尚未確定",
-      "summary": [
-        "CNBC：川普是否簽署人工智慧晶片出口管制法案尚未確定",
-        "Yahoo Finance：川普表示對簽署晶片出口管制法案猶豫不決"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "川普是否簽署人工智慧晶片出口管制法案尚未確定",
-          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "川普表示對簽署晶片出口管制法案猶豫不決",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRG5ndkFpRDZLazdoTGV6elNnZnptV0I5UHp3STdHVXU1dFpzUUtOYl9oNVRJc2tmallWSTg3elVOSHhtTVNpQTlENWV3WFVHYWU4ZEF1TWhrT0RXQ2VtX3MweE5IRU54WGJGeGMzTFowQ2dyNTAtRURhSU1HdUdfMmMxbHlNMHdUTVF1TDJ1dVljdDZJdmZiM29TdnZMUmxxZ1lqSS13WEdqNE9VWkNDeEdEbUlfN0I5OWpv?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "美國最大的電網監管機構呼籲停止資料中心連線",
       "summary": [
         "Bloomberg Tech：美國最大的電網監管機構呼籲停止資料中心連線",
@@ -333,7 +265,28 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 2,
+      "title": "川普表示他正在「考慮」限制晶片出口的法案",
+      "summary": [
+        "Bloomberg Tech：川普表示他正在「考慮」限制晶片出口的法案",
+        "法廣RFI：“走著瞧”：特朗普暗示否決限制晶片出口的法案，主要針對對華出口"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "川普表示他正在「考慮」限制晶片出口的法案",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "“走著瞧”：特朗普暗示否決限制晶片出口的法案，主要針對對華出口",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E5%A0%B1%E7%B4%99%E6%91%98%E8%A6%81/20261223-%E8%B5%B0%E7%9D%80%E7%9E%A7-%E7%89%B9%E6%9C%97%E6%99%AE%E6%9A%97%E7%A4%BA%E5%90%A6%E6%B1%BA%E9%99%90%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%9A%84%E6%B3%95%E6%A1%88%EF%BC%8C%E4%B8%BB%E8%A6%81%E9%87%9D%E5%B0%8D%E5%B0%8D%E8%8F%AF%E5%87%BA%E5%8F%A3"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
       "summary": [
         "NHK新聞：北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
@@ -354,7 +307,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
       "summary": [
         "CNBC：川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
@@ -375,7 +328,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "奧斯卡獲獎電影製片人和簡潔明星克林特伊斯特伍德去世，享年 96 歲",
       "summary": [
         "Washington Post：奧斯卡獲獎電影製片人和簡潔明星克林特伊斯特伍德去世，享年 96 歲",
@@ -396,7 +349,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "韓公佈公共機構地方遷移計劃 174家機構將遷出首爾",
       "summary": [
         "韓聯社：韓公佈公共機構地方遷移計劃 174家機構將遷出首爾",
@@ -417,7 +370,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
       "summary": [
         "Investing.com：豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
@@ -438,7 +391,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "菲律賓國會批准文森特·索托擔任副總統",
       "summary": [
         "Investing.com：菲律賓國會批准文森特·索托擔任副總統",
@@ -455,6 +408,48 @@
           "source": "Nikkei Asia",
           "title": "菲律賓國會批准文森特·索托擔任副總統",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcHBTbnlncU1SaHBmLTF3M183V0FDcVhoWHpHOEF1dml4akFxaHR0TGZpR3hfTjMzNUU2WXVFYTNRd1JEQWtlbncyWmJRYy1mVVh1c19aNFFOaERJNmNTYWJJQU1RQXVkVTFwc0lnMjdxaWtTd0pCVjgza1d6OFJjNzJQYmZ6ZTNoV0NKTmgtdVlLQ0tsUUgtVw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "中國因出口違規對日本稀土企業處以罰款",
+      "summary": [
+        "Nikkei Asia：中國因出口違規對日本稀土企業處以罰款",
+        "法廣RFI：中國重罰兩家日資企業違規出口鎵"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "中國因出口違規對日本稀土企業處以罰款",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVUlyejdlVWVBaDg3V1dPOXJRZWFDQUdQY3BMRW9PUkx2emJGcy1VS2Y5cDFnRGJsaFFoaG54a3RhTWNuSmxjWjlfdWYyeXhLSEtLdEl5cW9uNjgyWjA3RFFUYUJyN0EwU25FSEtCQW4zVXR5OVZNUHBjZHZlbFhBSHllUXNfa3JmY2hFOUJPOUFKNU9GaWpVZEJtN0NpN1VwTzlMeWpNeUgyWS1hSG9SZWZkV2NZeWdyM1RJYXU5UXgyTzBmX3o2enkxT3BGcWxleE44ZHVGUmtNQQ?oc=5"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "中國重罰兩家日資企業違規出口鎵",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261223-%E4%B8%AD%E5%9C%8B%E9%87%8D%E7%BD%B0%E5%85%A9%E5%AE%B6%E6%97%A5%E8%B3%87%E4%BC%81%E6%A5%AD%E9%81%95%E8%A6%8F%E5%87%BA%E5%8F%A3%E9%8E%B5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "肯亞在 42 天沒有感染後宣佈自己已消除伊波拉病毒",
+      "summary": [
+        "Bloomberg Markets：肯亞在 42 天沒有感染後宣佈自己已消除伊波拉病毒",
+        "BBC World：42天沒有新增病例後，肯亞宣佈擺脫伊波拉疫情"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "肯亞在 42 天沒有感染後宣佈自己已消除伊波拉病毒",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/kenya-declares-itself-ebola-free-after-42-days-of-no-infections"
+        },
+        {
+          "source": "BBC World",
+          "title": "42天沒有新增病例後，肯亞宣佈擺脫伊波拉疫情",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
