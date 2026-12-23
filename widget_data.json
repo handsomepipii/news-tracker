@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 09:57",
+  "updated_at": "2026-12-23 10:28",
   "taiwan": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
         "自由時報：星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
         "ETtoday：SpaceX創紀錄！　星艦太空船首次完整回收"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "經濟日報",
@@ -25,6 +25,11 @@
           "source": "ETtoday",
           "title": "SpaceX創紀錄！　星艦太空船首次完整回收",
           "url": "https://www.ettoday.net/news/20261223/3293230.htm"
+        },
+        {
+          "source": "科技新報",
+          "title": "SpaceX 完整回收星艦  史上頭遭 馬斯克：將再升空",
+          "url": "https://technews.tw/2026/12/23/spacex-recovers-starships-booster-and-spacecraft-for-the-first-time-in-test-flight/"
         }
       ]
     },
@@ -84,6 +89,33 @@
     },
     {
       "rank": 4,
+      "title": "紐時：伊朗無人機驚見輝達晶片　美出口管制受考驗",
+      "summary": [
+        "自由時報：紐時：伊朗無人機驚見輝達晶片　美出口管制受考驗",
+        "經濟日報：紐時：伊朗無人機驚見輝達晶片　美出口管制受考驗",
+        "科技新報：紐時：伊朗無人機驚見輝達晶片，美出口管制受考驗"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "紐時：伊朗無人機驚見輝達晶片　美出口管制受考驗",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5681082"
+        },
+        {
+          "source": "經濟日報",
+          "title": "紐時：伊朗無人機驚見輝達晶片　美出口管制受考驗",
+          "url": "https://money.udn.com/money/story/5599/9956984"
+        },
+        {
+          "source": "科技新報",
+          "title": "紐時：伊朗無人機驚見輝達晶片，美出口管制受考驗",
+          "url": "https://technews.tw/2026/12/23/u-s-chips-powered-iranian-drones-that-attacked-american-forces/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使",
       "summary": [
         "自由時報：烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使",
@@ -110,7 +142,34 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "研究示警Anthropic AI代理若失控　現有機制難以偵測",
+      "summary": [
+        "經濟日報：研究示警Anthropic AI代理若失控　現有機制難以偵測",
+        "科技新報：研究示警 Anthropic AI 代理若失控，現有機制難以偵測",
+        "iThome：獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "研究示警Anthropic AI代理若失控　現有機制難以偵測",
+          "url": "https://money.udn.com/money/story/5599/9956864"
+        },
+        {
+          "source": "科技新報",
+          "title": "研究示警 Anthropic AI 代理若失控，現有機制難以偵測",
+          "url": "https://infosecu.technews.tw/2026/12/23/study-warns-anthropic-ai-agents-out-of-control-hard-to-detect/"
+        },
+        {
+          "source": "iThome",
+          "title": "獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期",
+          "url": "https://www.ithome.com.tw/news/181598"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
       "summary": [
         "經濟日報：標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
@@ -131,7 +190,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
       "summary": [
         "經濟日報：市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
@@ -152,7 +211,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
       "summary": [
         "自由時報：寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
@@ -173,65 +232,23 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "東京診所問中國籍患者「會不會插隊」　法院認定歧視判賠",
-      "summary": [
-        "自由時報：東京診所問中國籍患者「會不會插隊」　法院認定歧視判賠",
-        "經濟日報：東京診所問中國籍患者「會不會插隊」　法院認定歧視判賠"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "東京診所問中國籍患者「會不會插隊」　法院認定歧視判賠",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680881"
-        },
-        {
-          "source": "經濟日報",
-          "title": "東京診所問中國籍患者「會不會插隊」　法院認定歧視判賠",
-          "url": "https://money.udn.com/money/story/5599/9956407"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "索馬利蘭「臺灣醫學中心」工程期中會勘　盼促進醫療合作",
-      "summary": [
-        "自由時報：索馬利蘭「臺灣醫學中心」工程期中會勘　盼促進醫療合作",
-        "經濟日報：索馬利蘭「臺灣醫學中心」工程期中會勘　盼促進醫療合作"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "索馬利蘭「臺灣醫學中心」工程期中會勘　盼促進醫療合作",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680878"
-        },
-        {
-          "source": "經濟日報",
-          "title": "索馬利蘭「臺灣醫學中心」工程期中會勘　盼促進醫療合作",
-          "url": "https://money.udn.com/money/story/5599/9956404"
-        }
-      ]
-    },
-    {
       "rank": 10,
-      "title": "租霸欠租竟虧損60萬？包租代管業催修法 租約經公證卻欠保障",
+      "title": "富士山封山期救援將收費　山梨縣直升機5分鐘2100元",
       "summary": [
-        "財訊：租霸欠租竟虧損60萬？包租代管業催修法 租約經公證卻欠保障",
-        "自由時報：房客欠租趕不走 租服公會籲速修「租霸條款」"
+        "自由時報：富士山封山期救援將收費　山梨縣直升機5分鐘2100元",
+        "經濟日報：富士山封山期救援將收費　山梨縣直升機5分鐘2100元"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "財訊",
-          "title": "租霸欠租竟虧損60萬？包租代管業催修法 租約經公證卻欠保障",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaNUpUZEpFRmdPdFhqS3BXRzBBd3pieGN5bkpnZFJfT1F4U1VNUlhrWmN4WTNWWHNTeTZ0TzRieE9YekxySFFiTURjdGtOTTJhcHhTUzFhNGQwTlRiSE5SXw?oc=5"
+          "source": "自由時報",
+          "title": "富士山封山期救援將收費　山梨縣直升機5分鐘2100元",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680888"
         },
         {
-          "source": "自由時報",
-          "title": "房客欠租趕不走 租服公會籲速修「租霸條款」",
-          "url": "https://estate.ltn.com.tw/article/29745"
+          "source": "經濟日報",
+          "title": "富士山封山期救援將收費　山梨縣直升機5分鐘2100元",
+          "url": "https://money.udn.com/money/story/5599/9956415"
         }
       ]
     }
