@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 17:56",
+  "updated_at": "2026-12-23 18:29",
   "taiwan": [
     {
       "rank": 1,
@@ -143,27 +143,6 @@
     },
     {
       "rank": 6,
-      "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
-      "summary": [
-        "經濟日報：市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
-        "自由時報：市場憂美中重啟晶片戰　美股收黑費半重挫逾4%"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
-          "url": "https://money.udn.com/money/story/123398/9956781"
-        },
-        {
-          "source": "自由時報",
-          "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5680956"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
       "summary": [
         "自由時報：寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
@@ -184,7 +163,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "川普首會以色列新總理後鬆口：暫不打算對伊朗動武！",
       "summary": [
         "經濟日報：川普首會以色列新總理後鬆口：暫不打算對伊朗動武！",
@@ -205,7 +184,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "日本政府明年度預算暴增24% 首破150兆日圓 發債規模卻低於預期",
       "summary": [
         "經濟日報：日本政府明年度預算暴增24% 首破150兆日圓 發債規模卻低於預期",
@@ -226,7 +205,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "提前11秒偵測危險卻未示警　特斯拉Autopilot遭控失靈",
       "summary": [
         "經濟日報：提前11秒偵測危險卻未示警　特斯拉Autopilot遭控失靈",
@@ -243,6 +222,27 @@
           "source": "科技新報",
           "title": "提前 11 秒偵測危險卻未示警，特斯拉 Autopilot 遭控失靈",
           "url": "https://technews.tw/2026/12/23/tesla-autopilot-accused-of-failing-to-warn-drivers-of-danger/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
+      "summary": [
+        "自由時報：市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
+        "經濟日報：美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5680956"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌",
+          "url": "https://money.udn.com/money/story/123398/9956793"
         }
       ]
     }
@@ -397,6 +397,27 @@
     },
     {
       "rank": 8,
+      "title": "韓公佈公共機構地方遷移計劃 174家機構將遷出首爾",
+      "summary": [
+        "韓聯社：韓公佈公共機構地方遷移計劃 174家機構將遷出首爾",
+        "法廣RFI：韓國擬遷174機構出首爾 央行員工抗議"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "韓聯社",
+          "title": "韓公佈公共機構地方遷移計劃 174家機構將遷出首爾",
+          "url": "https://cn.yna.co.kr/view/ACK20261223001600881"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "韓國擬遷174機構出首爾 央行員工抗議",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261223-%E9%9F%93%E5%9C%8B%E6%93%AC%E9%81%B7174%E6%A9%9F%E6%A7%8B%E5%87%BA%E9%A6%96%E7%88%BE-%E5%A4%AE%E8%A1%8C%E5%93%A1%E5%B7%A5%E6%8A%97%E8%AD%B0"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
       "summary": [
         "Investing.com：豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
@@ -417,7 +438,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "菲律賓國會批准文森特·索托擔任副總統",
       "summary": [
         "Investing.com：菲律賓國會批准文森特·索托擔任副總統",
@@ -434,27 +455,6 @@
           "source": "Nikkei Asia",
           "title": "菲律賓國會批准文森特·索托擔任副總統",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcHBTbnlncU1SaHBmLTF3M183V0FDcVhoWHpHOEF1dml4akFxaHR0TGZpR3hfTjMzNUU2WXVFYTNRd1JEQWtlbncyWmJRYy1mVVh1c19aNFFOaERJNmNTYWJJQU1RQXVkVTFwc0lnMjdxaWtTd0pCVjgza1d6OFJjNzJQYmZ6ZTNoV0NKTmgtdVlLQ0tsUUgtVw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "中國因出口違規對日本稀土企業處以罰款",
-      "summary": [
-        "Nikkei Asia：中國因出口違規對日本稀土企業處以罰款",
-        "法廣RFI：中國重罰兩家日資企業違規出口鎵"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "中國因出口違規對日本稀土企業處以罰款",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVUlyejdlVWVBaDg3V1dPOXJRZWFDQUdQY3BMRW9PUkx2emJGcy1VS2Y5cDFnRGJsaFFoaG54a3RhTWNuSmxjWjlfdWYyeXhLSEtLdEl5cW9uNjgyWjA3RFFUYUJyN0EwU25FSEtCQW4zVXR5OVZNUHBjZHZlbFhBSHllUXNfa3JmY2hFOUJPOUFKNU9GaWpVZEJtN0NpN1VwTzlMeWpNeUgyWS1hSG9SZWZkV2NZeWdyM1RJYXU5UXgyTzBmX3o2enkxT3BGcWxleE44ZHVGUmtNQQ?oc=5"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "中國重罰兩家日資企業違規出口鎵",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261223-%E4%B8%AD%E5%9C%8B%E9%87%8D%E7%BD%B0%E5%85%A9%E5%AE%B6%E6%97%A5%E8%B3%87%E4%BC%81%E6%A5%AD%E9%81%95%E8%A6%8F%E5%87%BA%E5%8F%A3%E9%8E%B5"
         }
       ]
     }
