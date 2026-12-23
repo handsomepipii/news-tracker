@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23 19:26",
+  "updated_at": "2026-12-23 19:57",
   "taiwan": [
     {
       "rank": 1,
-      "title": "川普說「再看看」！不動用否決權就能封殺美晶片出口管制法案？",
+      "title": "簽不簽再看看？川普對晶片出口管制法案有疑慮 受訪親曝原因",
       "summary": [
-        "經濟日報：川普說「再看看」！不動用否決權就能封殺美晶片出口管制法案？",
+        "經濟日報：簽不簽再看看？川普對晶片出口管制法案有疑慮 受訪親曝原因",
         "自由時報：川普憂晶片出口管制法案傷害產業　是否簽署「再看看」",
         "鉅亨網：川普質疑晶片出口管制法案！警告晶片股恐大跌 未承諾簽署"
       ],
@@ -13,8 +13,8 @@
       "links": [
         {
           "source": "經濟日報",
-          "title": "川普說「再看看」！不動用否決權就能封殺美晶片出口管制法案？",
-          "url": "https://money.udn.com/money/story/5599/9956799"
+          "title": "簽不簽再看看？川普對晶片出口管制法案有疑慮 受訪親曝原因",
+          "url": "https://money.udn.com/money/story/5599/9956836"
         },
         {
           "source": "自由時報",
@@ -201,27 +201,6 @@
     },
     {
       "rank": 9,
-      "title": "影／黃仁勳自嘲像被公車撞！揭輝達接班計畫、解釋為何不指定接班人",
-      "summary": [
-        "經濟日報：影／黃仁勳自嘲像被公車撞！揭輝達接班計畫、解釋為何不指定接班人",
-        "數位時代：黃仁勳復職首受訪！坦言醜聞「像被公車撞」，輝達設臨時營運團隊為何仍不指定接班人？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "影／黃仁勳自嘲像被公車撞！揭輝達接班計畫、解釋為何不指定接班人",
-          "url": "https://money.udn.com/money/story/5599/9956818"
-        },
-        {
-          "source": "數位時代",
-          "title": "黃仁勳復職首受訪！坦言醜聞「像被公車撞」，輝達設臨時營運團隊為何仍不指定接班人？",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdFVLZkgwbTltNEo5MUtCVGVFcTRpVFUzT2ZHMmZjSmhwSk13TGloeDF6SkRfSTZWdmVBMWpfbURyYXBNTENGVWNWM2RhSjJ4YjJkclM5UUhYUm04Z21RVDYtQVdmWGxsV3l6Zmd2VDdlOVBwYjlHbjNHb3A1aUJXMHFOS3FmRnR2UFV6Sg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "北韓警告日本列島恐成打擊目標　批日擴軍魯莽",
       "summary": [
         "自由時報：北韓警告日本列島恐成打擊目標　批日擴軍魯莽",
@@ -240,32 +219,32 @@
           "url": "https://money.udn.com/money/story/5599/9956843"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "保齡球式連撞！高雄男疑毒駕 凌晨猛撞16輛機車全倒",
+      "summary": [
+        "自由時報：保齡球式連撞！高雄男疑毒駕 凌晨猛撞16輛機車全倒",
+        "ETtoday：高雄男毒駕失控「連撞16機車」巨響如被轟炸　整排全爛慘狀曝"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "保齡球式連撞！高雄男疑毒駕 凌晨猛撞16輛機車全倒",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5680987"
+        },
+        {
+          "source": "ETtoday",
+          "title": "高雄男毒駕失控「連撞16機車」巨響如被轟炸　整排全爛慘狀曝",
+          "url": "https://www.ettoday.net/news/20261223/3293289.htm"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "美國最大的電網監管機構呼籲停止資料中心連線",
-      "summary": [
-        "Bloomberg Tech：美國最大的電網監管機構呼籲停止資料中心連線",
-        "Investing.com：根據彭博社報道，PJM 電網監管機構敦促停止新的資料中心連線"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "美國最大的電網監管機構呼籲停止資料中心連線",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
-        },
-        {
-          "source": "Investing.com",
-          "title": "根據彭博社報道，PJM 電網監管機構敦促停止新的資料中心連線",
-          "url": "https://www.investing.com/news/stock-market-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports-93CH-5101776"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "川普表示他正在「考慮」限制晶片出口的法案",
       "summary": [
         "Bloomberg Tech：川普表示他正在「考慮」限制晶片出口的法案",
@@ -286,7 +265,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
       "summary": [
         "NHK新聞：北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
@@ -307,7 +286,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
       "summary": [
         "CNBC：川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
@@ -328,7 +307,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "奧斯卡獲獎電影製片人和簡潔明星克林特伊斯特伍德去世，享年 96 歲",
       "summary": [
         "Washington Post：奧斯卡獲獎電影製片人和簡潔明星克林特伊斯特伍德去世，享年 96 歲",
@@ -349,7 +328,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "韓公佈公共機構地方遷移計劃 174家機構將遷出首爾",
       "summary": [
         "韓聯社：韓公佈公共機構地方遷移計劃 174家機構將遷出首爾",
@@ -370,7 +349,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
       "summary": [
         "Investing.com：豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
@@ -391,7 +370,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "菲律賓國會批准文森特·索托擔任副總統",
       "summary": [
         "Investing.com：菲律賓國會批准文森特·索托擔任副總統",
@@ -412,7 +391,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "中國因出口違規對日本稀土企業處以罰款",
       "summary": [
         "Nikkei Asia：中國因出口違規對日本稀土企業處以罰款",
@@ -429,6 +408,27 @@
           "source": "法廣RFI",
           "title": "中國重罰兩家日資企業違規出口鎵",
           "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261223-%E4%B8%AD%E5%9C%8B%E9%87%8D%E7%BD%B0%E5%85%A9%E5%AE%B6%E6%97%A5%E8%B3%87%E4%BC%81%E6%A5%AD%E9%81%95%E8%A6%8F%E5%87%BA%E5%8F%A3%E9%8E%B5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美英再促釋放黎智英 中方批藉機炒作",
+      "summary": [
+        "法廣RFI：美英再促釋放黎智英 中方批藉機炒作",
+        "德國之聲：美英呼籲釋放黎智英 北京稱外部勢力“炒作”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "美英再促釋放黎智英 中方批藉機炒作",
+          "url": "https://www.rfi.fr/tw/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261223-%E7%BE%8E%E8%8B%B1%E5%86%8D%E4%BF%83%E9%87%8B%E6%94%BE%E9%BB%8E%E6%99%BA%E8%8B%B1-%E4%B8%AD%E6%96%B9%E6%89%B9%E8%97%89%E6%A9%9F%E7%82%92%E4%BD%9C"
+        },
+        {
+          "source": "德國之聲",
+          "title": "美英呼籲釋放黎智英 北京稱外部勢力“炒作”",
+          "url": "https://www.dw.com/zh/美英呼吁释放黎智英-北京称外部势力-炒作/a-80286305?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
