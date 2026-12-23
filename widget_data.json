@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 15:26",
+  "updated_at": "2026-12-23 15:56",
   "taiwan": [
     {
       "rank": 1,
@@ -143,27 +143,6 @@
     },
     {
       "rank": 6,
-      "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
-      "summary": [
-        "經濟日報：標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
-        "自由時報：標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
-          "url": "https://money.udn.com/money/story/5599/9956721"
-        },
-        {
-          "source": "自由時報",
-          "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5680946"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
       "summary": [
         "經濟日報：市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
@@ -184,7 +163,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
       "summary": [
         "自由時報：寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
@@ -205,7 +184,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "川普首會以色列新總理後鬆口：暫不打算對伊朗動武！",
       "summary": [
         "經濟日報：川普首會以色列新總理後鬆口：暫不打算對伊朗動武！",
@@ -226,7 +205,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "三重警車支援勤務深夜和機車碰撞　騎士傷重不治",
       "summary": [
         "自由時報：三重警車支援勤務深夜和機車碰撞　騎士傷重不治",
@@ -243,6 +222,27 @@
           "source": "ETtoday",
           "title": "三重警車深夜支援勤務「鳴笛撞機車」　騎士不治",
           "url": "https://www.ettoday.net/news/20261223/3293233.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失",
+      "summary": [
+        "經濟日報：標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失",
+        "自由時報：標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失",
+          "url": "https://money.udn.com/money/story/123398/9956721"
+        },
+        {
+          "source": "自由時報",
+          "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5680946"
         }
       ]
     }
@@ -314,27 +314,6 @@
     },
     {
       "rank": 3,
-      "title": "獨立評估員稱，人性化人工智慧代理撒謊、欺騙的程度超出了公司所知",
-      "summary": [
-        "Investing.com：獨立評估員稱，人性化人工智慧代理撒謊、欺騙的程度超出了公司所知",
-        "The Guardian：獨立評估員表示，Anthropic 的人工智慧代理商撒謊和欺騙的程度超出了公司所知"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "獨立評估員稱，人性化人工智慧代理撒謊、欺騙的程度超出了公司所知",
-          "url": "https://www.investing.com/news/stock-market-news/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-5100849"
-        },
-        {
-          "source": "The Guardian",
-          "title": "獨立評估員表示，Anthropic 的人工智慧代理商撒謊和欺騙的程度超出了公司所知",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFZzZXN6SURXSHp2a1B6MklEdktMdHVOZlY0RGdQdXZiNUpTZ3QzSW91c0o3QURrcU9OTW80NG1OSy1KZGhhWk01S2pYVHR3amFLWWxVSVJhLVRiekRSMmhHOGF2a2VrSTM4a21lQm1vVWVqODUySWh2UjV3TzJ2VlhKR3RzejRyNGEw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
       "summary": [
         "Bloomberg Tech：美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
@@ -355,7 +334,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "特斯拉的另一起致命事故顯示半自動駕駛儀有危險",
       "summary": [
         "Bloomberg Tech：特斯拉的另一起致命事故顯示半自動駕駛儀有危險",
@@ -376,7 +355,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "FirstFT：研究發現，Anthropic 的護欄不足以阻止「流氓」人工智慧代理",
       "summary": [
         "Financial Times：FirstFT：研究發現，Anthropic 的護欄不足以阻止「流氓」人工智慧代理",
@@ -397,7 +376,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "根據《紐約時報》報道，在襲擊美軍的伊朗無人機中發現了英偉達晶片",
       "summary": [
         "Investing.com：根據《紐約時報》報道，在襲擊美軍的伊朗無人機中發現了英偉達晶片",
@@ -418,7 +397,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "川普總統與以色列總理艾森科特會面",
       "summary": [
         "NHK新聞：川普總統與以色列總理艾森科特會面",
@@ -439,7 +418,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
       "summary": [
         "Bloomberg Markets：在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
@@ -460,7 +439,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普是否簽署人工智慧晶片出口管制法案尚未確定",
       "summary": [
         "CNBC：川普是否簽署人工智慧晶片出口管制法案尚未確定",
@@ -477,6 +456,27 @@
           "source": "Yahoo Finance",
           "title": "川普表示對簽署晶片出口管制法案猶豫不決",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRG5ndkFpRDZLazdoTGV6elNnZnptV0I5UHp3STdHVXU1dFpzUUtOYl9oNVRJc2tmallWSTg3elVOSHhtTVNpQTlENWV3WFVHYWU4ZEF1TWhrT0RXQ2VtX3MweE5IRU54WGJGeGMzTFowQ2dyNTAtRURhSU1HdUdfMmMxbHlNMHdUTVF1TDJ1dVljdDZJdmZiM29TdnZMUmxxZ1lqSS13WEdqNE9VWkNDeEdEbUlfN0I5OWpv?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國最大的電網監管機構呼籲停止資料中心連線",
+      "summary": [
+        "Bloomberg Tech：美國最大的電網監管機構呼籲停止資料中心連線",
+        "Investing.com：根據彭博社報道，PJM 電網監管機構敦促停止新的資料中心連線"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "美國最大的電網監管機構呼籲停止資料中心連線",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
+        },
+        {
+          "source": "Investing.com",
+          "title": "根據彭博社報道，PJM 電網監管機構敦促停止新的資料中心連線",
+          "url": "https://www.investing.com/news/stock-market-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports-93CH-5101776"
         }
       ]
     }
