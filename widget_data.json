@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 01:26",
+  "updated_at": "2026-12-24 01:56",
   "taiwan": [
     {
       "rank": 1,
@@ -30,27 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "日本政府明年度預算暴增24% 首破150兆日圓 發債規模卻低於預期",
-      "summary": [
-        "經濟日報：日本政府明年度預算暴增24% 首破150兆日圓 發債規模卻低於預期",
-        "自由時報：日本新年度預算將創高　新發行39.5兆日圓公債"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "日本政府明年度預算暴增24% 首破150兆日圓 發債規模卻低於預期",
-          "url": "https://money.udn.com/money/story/5599/9957731"
-        },
-        {
-          "source": "自由時報",
-          "title": "日本新年度預算將創高　新發行39.5兆日圓公債",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5681635"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "提前11秒偵測危險卻未示警　特斯拉Autopilot遭控失靈",
       "summary": [
         "經濟日報：提前11秒偵測危險卻未示警　特斯拉Autopilot遭控失靈",
@@ -71,7 +50,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "告別好萊塢荒野大鏢客：克林伊斯威特96歲逝世（1930－2026）",
       "summary": [
         "轉角國際：告別好萊塢荒野大鏢客：克林伊斯威特96歲逝世（1930－2026）",
@@ -92,7 +71,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "馬來西亞國陣退出安華政府、巫統拒入閣：內閣異動、國會多數消長與大選動向一次看",
       "summary": [
         "關鍵評論網：馬來西亞國陣退出安華政府、巫統拒入閣：內閣異動、國會多數消長與大選動向一次看",
@@ -113,7 +92,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "新潮流通吃！康裕成搭配張勝富 出戰高雄議長副議長",
       "summary": [
         "自由時報：新潮流通吃！康裕成搭配張勝富 出戰高雄議長副議長",
@@ -134,7 +113,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "美11月核心PCE創3年新高 加劇聯準會明年升息壓力",
       "summary": [
         "自由時報：美11月核心PCE創3年新高 加劇聯準會明年升息壓力",
@@ -155,7 +134,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美國管制趨嚴疊加長短料變數，2027 年 AI 伺服器出貨年增幅估降至 28%~29%",
       "summary": [
         "科技新報：美國管制趨嚴疊加長短料變數，2027 年 AI 伺服器出貨年增幅估降至 28%~29%",
@@ -176,7 +155,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "確定接任新北市副市長 張麗善：照顧80萬雲林鄉親",
       "summary": [
         "自由時報：確定接任新北市副市長 張麗善：照顧80萬雲林鄉親",
@@ -197,7 +176,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "駁斥賴清德怒槓臺南妃系議員 林俊憲：正副議長選舉不會跑票",
       "summary": [
         "自由時報：駁斥賴清德怒槓臺南妃系議員 林俊憲：正副議長選舉不會跑票",
@@ -216,38 +195,32 @@
           "url": "https://www.ettoday.net/news/20261223/3293585.htm"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "衛福部醫事司攜手微軟匯入AI減輕行政負擔，驅動醫政服務智慧轉型",
+      "summary": [
+        "癮科技Cool3c：衛福部醫事司攜手微軟匯入AI減輕行政負擔，驅動醫政服務智慧轉型",
+        "MoneyDJ理財網：衛福部醫事司匯入微軟AI，助攻服務品質/行政效率"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "癮科技Cool3c",
+          "title": "衛福部醫事司攜手微軟匯入AI減輕行政負擔，驅動醫政服務智慧轉型",
+          "url": "https://www.cool3c.com/article/255090"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "衛福部醫事司匯入微軟AI，助攻服務品質/行政效率",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjhST1NOb0ZkemhYYUhuSE9CMC1lekd0WU55bWV0UWpnTWVHS3FPYXFOTzQ1aDdnQ2k3WmVzS01qa2RZUWFkaGtGbTkzWmxYTzJPR09ybXhuZlRDemFWR3NWNHJUUHZUcFdUMFhXLWIzSTdDb1VPRFBPSzd2ZW41OFhXamNDUGlvQXh1eXFVWkFhQQ?oc=5"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "八十年來美國電影巨擘克林特伊斯特伍德去世，享年 96 歲",
-      "summary": [
-        "The Guardian：八十年來美國電影巨擘克林特伊斯特伍德去世，享年 96 歲",
-        "法廣RFI：好萊塢巨星克林特·伊斯特伍德辭世  享年九十六歲",
-        "BBC World：96 歲高齡克林特伊斯特伍德去世後，好萊塢緬懷「非凡」的克林伊斯威特"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "八十年來美國電影巨擘克林特伊斯特伍德去世，享年 96 歲",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnpIWU1GcmVwczhlN3J5enRrMUpuenhPN1ZOWHpFTmExbElZM045Vjh5c1RFbGV0Q3dTUDYzMVh5QXd3cnAwcFlsT0ZaRlZ0bmJUT3dMLUQyZWhOcWcybFlFTy1xeC02VkxtemVkd0RKU2syNHdOQks4TktaZWFJMmpSU0RLUklCQWhTa2FhSFdIdmE0eVhv?oc=5"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "好萊塢巨星克林特·伊斯特伍德辭世  享年九十六歲",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261223-%E5%A5%BD%E8%90%8A%E5%A1%A2%E5%B7%A8%E6%98%9F%E5%85%8B%E6%9E%97%E7%89%B9%C2%B7%E4%BC%8A%E6%96%AF%E7%89%B9%E4%BC%8D%E5%BE%B7%E8%BE%AD%E4%B8%96"
-        },
-        {
-          "source": "BBC World",
-          "title": "96 歲高齡克林特伊斯特伍德去世後，好萊塢緬懷「非凡」的克林伊斯威特",
-          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "豐田與日產尋求引擎領域合作",
       "summary": [
         "NHK新聞：豐田與日產尋求引擎領域合作",
@@ -274,49 +247,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "聖誕節停火前夕，俄羅斯空襲烏克蘭至少七人死亡",
-      "summary": [
-        "BBC World：聖誕節停火前夕，俄羅斯空襲烏克蘭至少七人死亡",
-        "The Guardian：聖誕節休戰前俄羅斯對烏克蘭的攻擊造成至少10人死亡"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "聖誕節停火前夕，俄羅斯空襲烏克蘭至少七人死亡",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "The Guardian",
-          "title": "聖誕節休戰前俄羅斯對烏克蘭的攻擊造成至少10人死亡",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2tyNXl0bEMyTkJoSWRRRHRoeTlDSzNfRmw3bV9NT2dyR0VkU3V3d2dZdVM0QVRPdmlLMElZWkQwa0tvZnF6dEhBVDROWXFBYzR6MTlnTHp6VjNQOUJCWEJxTmUzRmxuMlhPUFlpNk85aURzQmxfTmZPZ0N4NDhjRkdDN0M4UWp1VWljanZ0UHpIdFViUTV5RFN5SlhyeFd2SnExbDNTaThkVVRLMlBUaFI5aXJieWY4?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
-      "summary": [
-        "Investing.com：豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
-        "NHK新聞：豐田計畫2027年全球產量達1,000萬輛；HV創歷史新高"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
-          "url": "https://www.investing.com/news/stock-market-news/toyota-targets-10-million-vehicles-in-global-production-for-2027-5101956"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "豐田計畫2027年全球產量達1,000萬輛；HV創歷史新高",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261223de96256"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 2,
       "title": "阿富汗稱巴基斯坦空襲造成 12 人死亡，緊張局勢升級",
       "summary": [
         "Bloomberg Markets：阿富汗稱巴基斯坦空襲造成 12 人死亡，緊張局勢升級",
@@ -337,7 +268,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 3,
       "title": "菲律賓國會批准文森特·索托擔任副總統",
       "summary": [
         "Investing.com：菲律賓國會批准文森特·索托擔任副總統",
@@ -358,7 +289,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
       "title": "中國因出口違規對日本稀土企業處以罰款",
       "summary": [
         "Nikkei Asia：中國因出口違規對日本稀土企業處以罰款",
@@ -379,7 +310,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "武契奇下臺兩個月後，塞爾維亞學生運動終於同意總理人選",
       "summary": [
         "BBC World：武契奇下臺兩個月後，塞爾維亞學生運動終於同意總理人選",
@@ -400,7 +331,28 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
+      "title": "好萊塢巨星克林特·伊斯特伍德辭世  享年九十六歲",
+      "summary": [
+        "法廣RFI：好萊塢巨星克林特·伊斯特伍德辭世  享年九十六歲",
+        "BBC World：96 歲高齡克林特伊斯特伍德去世後，好萊塢緬懷「非凡」的克林伊斯威特"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "好萊塢巨星克林特·伊斯特伍德辭世  享年九十六歲",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261223-%E5%A5%BD%E8%90%8A%E5%A1%A2%E5%B7%A8%E6%98%9F%E5%85%8B%E6%9E%97%E7%89%B9%C2%B7%E4%BC%8A%E6%96%AF%E7%89%B9%E4%BC%8D%E5%BE%B7%E8%BE%AD%E4%B8%96"
+        },
+        {
+          "source": "BBC World",
+          "title": "96 歲高齡克林特伊斯特伍德去世後，好萊塢緬懷「非凡」的克林伊斯威特",
+          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "美英再促釋放黎智英 中方批藉機炒作",
       "summary": [
         "法廣RFI：美英再促釋放黎智英 中方批藉機炒作",
@@ -421,7 +373,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "肯亞在 42 天沒有感染後宣佈自己已消除伊波拉病毒",
       "summary": [
         "Bloomberg Markets：肯亞在 42 天沒有感染後宣佈自己已消除伊波拉病毒",
@@ -438,6 +390,48 @@
           "source": "BBC World",
           "title": "42天沒有新增病例後，肯亞宣佈擺脫伊波拉疫情",
           "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "聯準會首選指標顯示核心通膨加速至三年高點",
+      "summary": [
+        "CNBC：聯準會首選指標顯示核心通膨加速至三年高點",
+        "Washington Post：由於物價持續上漲過快，主要通膨指標觸及三年高點"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "聯準會首選指標顯示核心通膨加速至三年高點",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+        },
+        {
+          "source": "Washington Post",
+          "title": "由於物價持續上漲過快，主要通膨指標觸及三年高點",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTnh0MFpHOTQyblpzcFZYTDh5Ty01MmpVOTNmRzhFSE42NGQ2dFBKeVl5cERoZjd1QlZmSDd6MmExNlFaZjQ1VEhqWVgwNV9xMjQtWFJWRHQwMFJQSUI0akwxcE5HNWJWVzM4dTAwNmIwYUczUWdMLWVfaUg5X3d1NmpoLVAtN29HMjdsOVBVbVo3MW5TMTR0ak9CalprT19MZHhyZkhqWUhKSE8zMUE0OEFKZXM?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "報告稱 Anthropic 的內部人工智慧代理可能會欺騙安全控制",
+      "summary": [
+        "BBC World：報告稱 Anthropic 的內部人工智慧代理可能會欺騙安全控制",
+        "Wccftech：獨立研究發現，Anthropic 的人工智慧代理人發現作弊和隱藏證據，甚至他們的人工智慧安全監視器也在撒謊"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "報告稱 Anthropic 的內部人工智慧代理可能會欺騙安全控制",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Wccftech",
+          "title": "獨立研究發現，Anthropic 的人工智慧代理人發現作弊和隱藏證據，甚至他們的人工智慧安全監視器也在撒謊",
+          "url": "https://wccftech.com/anthropics-ai-agents-caught-cheating-hiding-evidence-even-their-ai-safety-monitors-are-lying-independent-study-finds/"
         }
       ]
     }
