@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 12:28",
+  "updated_at": "2026-12-23 12:58",
   "taiwan": [
     {
       "rank": 1,
@@ -315,27 +315,6 @@
     },
     {
       "rank": 3,
-      "title": "為何黃金會在2027年反彈",
-      "summary": [
-        "Bloomberg Markets：為何黃金會在2027年反彈",
-        "Yahoo Finance：黃金在 2026 年觸底——策略師認為明年金價將走向何方"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "為何黃金會在2027年反彈",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/why-gold-could-rebound-in-2027-video"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "黃金在 2026 年觸底——策略師認為明年金價將走向何方",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzVuUFlFejJneGFHNE9obkxrVEpra1BHUG5PQlh2eHg4RU4yZ2N4cElZRnc5T21OUFFyQ3d0ZFVTaEVETjZFZWZjTkwtTjRQV0JYNXEzLXlhWHJhbmJVMlpZZEppQ3RDYkZsZVRadTg1THBtRHQ1WkxPTDdkcTNoODlmOU1Pd241c2ZnZGpweF91ZDFJQ0x4QklEOG51ZG1mS3hYOS1OenhTQ2hQb1ZIekpwai1lcTVObGJVNHhmMzBXeUVsT2R3ay0xY1VVb0NWOFRDcHctMEo?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "標準普爾下調英偉達信用評級，因治理擔憂而給予負面展望",
       "summary": [
         "Investing.com：標準普爾下調英偉達信用評級，因治理擔憂而給予負面展望",
@@ -356,7 +335,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "專欄：美國晶片出口管制法案最有可能引發中國報復的部分",
       "summary": [
         "CNBC：專欄：美國晶片出口管制法案最有可能引發中國報復的部分",
@@ -377,7 +356,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
       "summary": [
         "Investing.com：Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
@@ -398,7 +377,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
       "summary": [
         "Bloomberg Tech：美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
@@ -419,7 +398,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "特斯拉的另一起致命事故顯示半自動駕駛儀有危險",
       "summary": [
         "Bloomberg Tech：特斯拉的另一起致命事故顯示半自動駕駛儀有危險",
@@ -440,7 +419,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "FirstFT：研究發現，Anthropic 的護欄不足以阻止「流氓」人工智慧代理",
       "summary": [
         "Financial Times：FirstFT：研究發現，Anthropic 的護欄不足以阻止「流氓」人工智慧代理",
@@ -461,7 +440,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普是否簽署人工智慧晶片出口管制法案尚未確定",
       "summary": [
         "CNBC：川普是否簽署人工智慧晶片出口管制法案尚未確定",
@@ -478,6 +457,27 @@
           "source": "Yahoo Finance",
           "title": "川普表示對簽署晶片出口管制法案猶豫不決",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRG5ndkFpRDZLazdoTGV6elNnZnptV0I5UHp3STdHVXU1dFpzUUtOYl9oNVRJc2tmallWSTg3elVOSHhtTVNpQTlENWV3WFVHYWU4ZEF1TWhrT0RXQ2VtX3MweE5IRU54WGJGeGMzTFowQ2dyNTAtRURhSU1HdUdfMmMxbHlNMHdUTVF1TDJ1dVljdDZJdmZiM29TdnZMUmxxZ1lqSS13WEdqNE9VWkNDeEdEbUlfN0I5OWpv?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國最大的電網監管機構呼籲停止資料中心連線",
+      "summary": [
+        "Bloomberg Tech：美國最大的電網監管機構呼籲停止資料中心連線",
+        "Investing.com：根據彭博社報道，PJM 電網監管機構敦促停止新的資料中心連線"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "美國最大的電網監管機構呼籲停止資料中心連線",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
+        },
+        {
+          "source": "Investing.com",
+          "title": "根據彭博社報道，PJM 電網監管機構敦促停止新的資料中心連線",
+          "url": "https://www.investing.com/news/stock-market-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports-93CH-5101776"
         }
       ]
     }
