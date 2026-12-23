@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:56",
+  "updated_at": "2026-12-23 17:26",
   "taiwan": [
     {
       "rank": 1,
@@ -250,19 +250,13 @@
   "global": [
     {
       "rank": 1,
-      "title": "SpaceX捕獲了星艦和超重型助推器，這是航空航天工業的一個重要里程碑",
+      "title": "SpaceX性歷史兩次捕獲星艦火箭",
       "summary": [
-        "Yahoo Finance：SpaceX捕獲了星艦和超重型助推器，這是航空航天工業的一個重要里程碑",
         "BBC World：SpaceX性歷史兩次捕獲星艦火箭",
         "NHK新聞：SpaceX大型太空船首次成功回收火箭與太空船"
       ],
-      "media_count": 3,
+      "media_count": 2,
       "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "SpaceX捕獲了星艦和超重型助推器，這是航空航天工業的一個重要里程碑",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbnRQRUJFMEZuaC0yTjBESHd4QjdMeFd0TkEzQ0hnSFRfZlhmS2JqaWZvb0lxaVQ1YWMtVUdMaVlXOWNoUWJJR0dtMHBDTWh1NzBBUm9hOWowV0gzamt2X3ExVWtPd3pvMy04aWt3M0NrdDFBNjFfdnhTUExhSjVzaEVNMUxDNXZGaVNsUjhEcjN1MVRyYjBpel81VjRpLWxXb2V6RUkxMVpZMDZJOEJYUVFZQ2tSMnVLVEtvVzR1ZjVuNFpVRVNiekYta1lqNUdCZk94X1VXRFI2MlM5X2VDR18zZm9zRl9PZFE?oc=5"
-        },
         {
           "source": "BBC World",
           "title": "SpaceX性歷史兩次捕獲星艦火箭",
@@ -277,27 +271,6 @@
     },
     {
       "rank": 2,
-      "title": "特斯拉的另一起致命事故顯示半自動駕駛儀有危險",
-      "summary": [
-        "Bloomberg Tech：特斯拉的另一起致命事故顯示半自動駕駛儀有危險",
-        "Investing.com：特斯拉因 2025 年與駕駛員輔助技術相關的致命事故而被起訴"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "特斯拉的另一起致命事故顯示半自動駕駛儀有危險",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/tesla-crash-points-to-autopilot-danger-around-semis-video"
-        },
-        {
-          "source": "Investing.com",
-          "title": "特斯拉因 2025 年與駕駛員輔助技術相關的致命事故而被起訴",
-          "url": "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "FirstFT：研究發現，Anthropic 的護欄不足以阻止「流氓」人工智慧代理",
       "summary": [
         "Financial Times：FirstFT：研究發現，Anthropic 的護欄不足以阻止「流氓」人工智慧代理",
@@ -318,7 +291,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "根據《紐約時報》報道，在襲擊美軍的伊朗無人機中發現了英偉達晶片",
       "summary": [
         "Investing.com：根據《紐約時報》報道，在襲擊美軍的伊朗無人機中發現了英偉達晶片",
@@ -339,7 +312,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "川普總統與以色列總理艾森科特會面",
       "summary": [
         "NHK新聞：川普總統與以色列總理艾森科特會面",
@@ -360,7 +333,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
       "summary": [
         "Bloomberg Markets：在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
@@ -381,7 +354,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "川普是否簽署人工智慧晶片出口管制法案尚未確定",
       "summary": [
         "CNBC：川普是否簽署人工智慧晶片出口管制法案尚未確定",
@@ -402,7 +375,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美國最大的電網監管機構呼籲停止資料中心連線",
       "summary": [
         "Bloomberg Tech：美國最大的電網監管機構呼籲停止資料中心連線",
@@ -423,7 +396,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
       "summary": [
         "NHK新聞：北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
@@ -444,7 +417,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
       "summary": [
         "CNBC：川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
@@ -461,6 +434,27 @@
           "source": "BBC World",
           "title": "川普在艾森科特會議後表示，沒有立即對伊朗採取進一步軍事行動的計劃",
           "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "奧斯卡獲獎電影製片人和簡潔明星克林特伊斯特伍德去世，享年 96 歲",
+      "summary": [
+        "Washington Post：奧斯卡獲獎電影製片人和簡潔明星克林特伊斯特伍德去世，享年 96 歲",
+        "The Guardian：八十年來美國電影巨擘克林特伊斯特伍德去世，享年 96 歲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "奧斯卡獲獎電影製片人和簡潔明星克林特伊斯特伍德去世，享年 96 歲",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0k5QjNNUFMtaHNidE10UzhSdk5yaDl3Ni1jT1dLcGoyV0VVNDRJZmdxTjd5Q2JfNHBKQ0JfZmRCTGx3dU9qX2QtN1BORGpZd2FLWWsxNHU4dGpXZlZ0WXZDMVkxU0EtVnFwMzBsMWRmZUtadjN1YU83aUt5VFA2WmFUcGNIamFtTTFUVkt3UFI2dVYwMmhvYk1NYUVHcmtnRHJYY1B1VER4V0xuTGpTV1Utdw?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "title": "八十年來美國電影巨擘克林特伊斯特伍德去世，享年 96 歲",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnpIWU1GcmVwczhlN3J5enRrMUpuenhPN1ZOWHpFTmExbElZM045Vjh5c1RFbGV0Q3dTUDYzMVh5QXd3cnAwcFlsT0ZaRlZ0bmJUT3dMLUQyZWhOcWcybFlFTy1xeC02VkxtemVkd0RKU2syNHdOQks4TktaZWFJMmpSU0RLUklCQWhTa2FhSFdIdmE0eVhv?oc=5"
         }
       ]
     }
