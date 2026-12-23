@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-23 08:27",
+  "updated_at": "2026-12-23 08:56",
   "taiwan": [
     {
       "rank": 1,
+      "title": "烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
+      "summary": [
+        "自由時報：烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
+        "經濟日報：烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
+        "ETtoday：烏國產FP-7彈道飛彈首擊中俄軍　澤倫斯基：再獲美防空軍援"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680941"
+        },
+        {
+          "source": "經濟日報",
+          "title": "烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
+          "url": "https://money.udn.com/money/story/5599/9956700"
+        },
+        {
+          "source": "ETtoday",
+          "title": "烏國產FP-7彈道飛彈首擊中俄軍　澤倫斯基：再獲美防空軍援",
+          "url": "https://www.ettoday.net/news/20261223/3293234.htm"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "墨西哥小說家寫飲血殺人魔　被控啟發犯罪遭逮",
       "summary": [
         "自由時報：墨西哥小說家寫飲血殺人魔　被控啟發犯罪遭逮",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使",
       "summary": [
         "自由時報：烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
       "summary": [
         "經濟日報：星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
@@ -83,49 +110,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "彰縣正副議長選舉藍營未定　許原龍表態爭取議長",
-      "summary": [
-        "自由時報：彰縣正副議長選舉藍營未定　許原龍表態爭取議長",
-        "工商時報：茂訊攜TASA 進軍衛星航太- 日報"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "彰縣正副議長選舉藍營未定　許原龍表態爭取議長",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5680833"
-        },
-        {
-          "source": "工商時報",
-          "title": "茂訊攜TASA 進軍衛星航太- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UWk02dFRaLTdJQk5DajZzN0FhYnJoOWY3OVZGUjFRNkM3RnNucV9sLUFQNEg4RW12a3Y0eXQ0OVJ2ai10dklVaWNydVBWbk56NmlqT0JPMmxuVkQ4aE5N?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
-      "summary": [
-        "自由時報：烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
-        "經濟日報：烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680941"
-        },
-        {
-          "source": "經濟日報",
-          "title": "烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
-          "url": "https://money.udn.com/money/story/5599/9956700"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
       "summary": [
         "經濟日報：標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
@@ -146,7 +131,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
       "summary": [
         "經濟日報：市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
@@ -167,7 +152,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
       "summary": [
         "自由時報：寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
@@ -188,7 +173,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "外國人購置日本安保重要區不動產　中國46%居冠、臺灣第2",
       "summary": [
         "自由時報：外國人購置日本安保重要區不動產　中國46%居冠、臺灣第2",
@@ -209,7 +194,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈",
       "summary": [
         "自由時報：韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈",
@@ -226,6 +211,27 @@
           "source": "經濟日報",
           "title": "韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈",
           "url": "https://money.udn.com/money/story/5599/9956380"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "傳尼坦雅胡下臺前擬攻伊朗　因華府與以軍不支援作罷",
+      "summary": [
+        "自由時報：傳尼坦雅胡下臺前擬攻伊朗　因華府與以軍不支援作罷",
+        "經濟日報：傳尼坦雅胡下臺前擬攻伊朗　因華府與以軍不支援作罷"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "傳尼坦雅胡下臺前擬攻伊朗　因華府與以軍不支援作罷",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680860"
+        },
+        {
+          "source": "經濟日報",
+          "title": "傳尼坦雅胡下臺前擬攻伊朗　因華府與以軍不支援作罷",
+          "url": "https://money.udn.com/money/story/5599/9956378"
         }
       ]
     }
@@ -292,33 +298,6 @@
     },
     {
       "rank": 3,
-      "title": "以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程",
-      "summary": [
-        "BBC World：以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程",
-        "Financial Times：艾森科特將在作為以色列總理的首次出訪中會見川普",
-        "NHK新聞：川普總統與以色列總理艾森科特會面"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "以色列新總理艾森科特首次會見川普，伊朗議題成為重要議程",
-          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Financial Times",
-          "title": "艾森科特將在作為以色列總理的首次出訪中會見川普",
-          "url": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26?syn-25a6b1a6=1"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "川普總統與以色列總理艾森科特會面",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "參議院民主黨人呼籲赫格斯就伊朗戰爭議題在國會作證",
       "summary": [
         "CNBC：參議院民主黨人呼籲赫格斯就伊朗戰爭議題在國會作證",
@@ -345,28 +324,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "Visa 支出資料顯示，2026 年美國假期支出成長 5%",
-      "summary": [
-        "Investing.com：Visa 支出資料顯示，2026 年美國假期支出成長 5%",
-        "Yahoo Finance：Visa表示，隨著線上銷售的回升，美國假期零售支出成長了5%"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "Visa 支出資料顯示，2026 年美國假期支出成長 5%",
-          "url": "https://www.investing.com/news/stock-market-news/us-holiday-spending-grew-5-in-2026-visa-spending-data-show-5100070"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "Visa表示，隨著線上銷售的回升，美國假期零售支出成長了5%",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdGl6QzdVYVpJbVFPNnZLY0h3bG5kRUQyNV9FMTVqUGFWWVY0RkZPR0xJUlFMUFAtYXJLM1lNUjV4M0tBbld3Rk1KUVZnakdfRjNrWVVOM3Utc2JiZWFzUWwzNmVUbUczTnVsUlFjUk1uOGhweE9udG5PNk83ZWhvSU4xbEZpWGNPa3g0TkNWM21BZGJKRlJVbXRuYlQxbDBRR1NwdzhOb0tZaEFiVkNEWk1GR3lTZnpMclRuZnZFZFR0WG9D?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "title": "Xbox 重大故障導致部分玩家無法登入和玩遊戲",
       "summary": [
         "BBC World：Xbox 重大故障導致部分玩家無法登入和玩遊戲",
@@ -387,7 +345,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "民主黨誓言阻止美國紅十字會總部出售給川普圖書館基金會的報道",
       "summary": [
         "BBC World：民主黨誓言阻止美國紅十字會總部出售給川普圖書館基金會的報道",
@@ -408,7 +366,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "烏克蘭研發國產彈道飛彈“首次成功出擊”",
       "summary": [
         "NHK新聞：烏克蘭研發國產彈道飛彈“首次成功出擊”",
@@ -429,7 +387,28 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
+      "title": "艾森科特將在作為以色列總理的首次出訪中會見川普",
+      "summary": [
+        "Financial Times：艾森科特將在作為以色列總理的首次出訪中會見川普",
+        "NHK新聞：川普總統與以色列總理艾森科特會面"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "艾森科特將在作為以色列總理的首次出訪中會見川普",
+          "url": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26?syn-25a6b1a6=1"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "川普總統與以色列總理艾森科特會面",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "智利對英美資源集團提起環境破壞刑事訴訟",
       "summary": [
         "Investing.com：智利對英美資源集團提起環境破壞刑事訴訟",
@@ -450,7 +429,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Adnoc 尋求購買兩艘較舊的液化天然氣船用於霍爾木茲航線",
       "summary": [
         "Bloomberg Markets：Adnoc 尋求購買兩艘較舊的液化天然氣船用於霍爾木茲航線",
@@ -467,6 +446,27 @@
           "source": "Investing.com",
           "title": "Adnoc尋求購買兩艘舊液化天然氣油輪用於霍爾木茲出口",
           "url": "https://www.investing.com/news/stock-market-news/adnoc-seeks-to-buy-two-older-lng-tankers-for-hormuz-exports--bloomberg-93CH-5100723"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為何黃金會在2027年反彈",
+      "summary": [
+        "Bloomberg Markets：為何黃金會在2027年反彈",
+        "Yahoo Finance：黃金在 2026 年觸底——策略師認為明年金價將走向何方"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "為何黃金會在2027年反彈",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/why-gold-could-rebound-in-2027-video"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "黃金在 2026 年觸底——策略師認為明年金價將走向何方",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzVuUFlFejJneGFHNE9obkxrVEpra1BHUG5PQlh2eHg4RU4yZ2N4cElZRnc5T21OUFFyQ3d0ZFVTaEVETjZFZWZjTkwtTjRQV0JYNXEzLXlhWHJhbmJVMlpZZEppQ3RDYkZsZVRadTg1THBtRHQ1WkxPTDdkcTNoODlmOU1Pd241c2ZnZGpweF91ZDFJQ0x4QklEOG51ZG1mS3hYOS1OenhTQ2hQb1ZIekpwai1lcTVObGJVNHhmMzBXeUVsT2R3ay0xY1VVb0NWOFRDcHctMEo?oc=5"
         }
       ]
     }
