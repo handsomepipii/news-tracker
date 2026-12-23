@@ -1,21 +1,16 @@
 {
-  "updated_at": "2026-12-23 17:26",
+  "updated_at": "2026-12-23 17:56",
   "taiwan": [
     {
       "rank": 1,
       "title": "星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
       "summary": [
-        "經濟日報：星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
         "自由時報：星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
-        "ETtoday：SpaceX創紀錄！　星艦太空船首次完整回收"
+        "ETtoday：SpaceX創紀錄！　星艦太空船首次完整回收",
+        "經濟日報：SpaceX 攻克火箭聖杯！星艦完成史上首次雙重回收 明年挑戰每週發射"
       ],
       "media_count": 4,
       "links": [
-        {
-          "source": "經濟日報",
-          "title": "星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
-          "url": "https://money.udn.com/money/story/5599/9956743"
-        },
         {
           "source": "自由時報",
           "title": "星艦上節太空船順利著陸　SpaceX首次完整回收火箭",
@@ -25,6 +20,11 @@
           "source": "ETtoday",
           "title": "SpaceX創紀錄！　星艦太空船首次完整回收",
           "url": "https://www.ettoday.net/news/20261223/3293230.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "SpaceX 攻克火箭聖杯！星艦完成史上首次雙重回收 明年挑戰每週發射",
+          "url": "https://money.udn.com/money/story/5599/9956901"
         },
         {
           "source": "科技新報",
@@ -250,69 +250,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "SpaceX性歷史兩次捕獲星艦火箭",
-      "summary": [
-        "BBC World：SpaceX性歷史兩次捕獲星艦火箭",
-        "NHK新聞：SpaceX大型太空船首次成功回收火箭與太空船"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "SpaceX性歷史兩次捕獲星艦火箭",
-          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "SpaceX大型太空船首次成功回收火箭與太空船",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261223de96050"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "FirstFT：研究發現，Anthropic 的護欄不足以阻止「流氓」人工智慧代理",
-      "summary": [
-        "Financial Times：FirstFT：研究發現，Anthropic 的護欄不足以阻止「流氓」人工智慧代理",
-        "Yahoo Finance：報導稱，Anthropic 的內部控制不足以捕捉流氓人工智慧代理"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "FirstFT：研究發現，Anthropic 的護欄不足以阻止「流氓」人工智慧代理",
-          "url": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "報導稱，Anthropic 的內部控制不足以捕捉流氓人工智慧代理",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVVpxOFBtMm1WR3VmbEE5MTBoTDJNdmdUNXJSQW1fZjd2a3ljcFRRa24zQWI0ckVKUUctMFFsQkRhTzlDSzZSTUcyWDZBdE5feVJvWmpBM0k0ckpJbDVGTzFJRDZLQUU3dmFyM1htMV9VQ29Kd1RSTlREdER0NHBRNU9VTzViSzM4M1NNZlFyLVNBQlVqZW5uX1ctYjg1MmNMeURIZUFlLUNGa2ZWUUFORlQ4amc0ekJVMTRWYWhaUHktWG1ITU0zWkJGV3J3X0RWRkpFTDl3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "根據《紐約時報》報道，在襲擊美軍的伊朗無人機中發現了英偉達晶片",
-      "summary": [
-        "Investing.com：根據《紐約時報》報道，在襲擊美軍的伊朗無人機中發現了英偉達晶片",
-        "紐約時報中文：襲擊美軍的伊朗無人機中發現英偉達晶片- 紐約時報中文網"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "根據《紐約時報》報道，在襲擊美軍的伊朗無人機中發現了英偉達晶片",
-          "url": "https://www.investing.com/news/stock-market-news/nvidia-chips-found-in-iranian-drones-attacking-us-forces-nyt-reports-5101093"
-        },
-        {
-          "source": "紐約時報中文",
-          "title": "襲擊美軍的伊朗無人機中發現英偉達晶片- 紐約時報中文網",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTHpqcDZNRUhUajJlaHV5bGFoM2h5dzBzY0lVbWVmTU5ma3dvYUNMSnJTVUxuOV90Zk9uUmltOFlsZGlLTGtueHV1cXViT0Vud1l5MW84VW5sNWFjcDQ2LTh3UG44MlRLc0lRSGEtMU9wUkFGNnVoQnMtVFFtTk1DRw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "川普總統與以色列總理艾森科特會面",
       "summary": [
         "NHK新聞：川普總統與以色列總理艾森科特會面",
@@ -333,7 +270,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 2,
       "title": "在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
       "summary": [
         "Bloomberg Markets：在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
@@ -354,7 +291,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 3,
       "title": "川普是否簽署人工智慧晶片出口管制法案尚未確定",
       "summary": [
         "CNBC：川普是否簽署人工智慧晶片出口管制法案尚未確定",
@@ -375,7 +312,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
       "title": "美國最大的電網監管機構呼籲停止資料中心連線",
       "summary": [
         "Bloomberg Tech：美國最大的電網監管機構呼籲停止資料中心連線",
@@ -396,7 +333,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
       "summary": [
         "NHK新聞：北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
@@ -417,7 +354,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
       "summary": [
         "CNBC：川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
@@ -438,7 +375,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "奧斯卡獲獎電影製片人和簡潔明星克林特伊斯特伍德去世，享年 96 歲",
       "summary": [
         "Washington Post：奧斯卡獲獎電影製片人和簡潔明星克林特伊斯特伍德去世，享年 96 歲",
@@ -455,6 +392,69 @@
           "source": "The Guardian",
           "title": "八十年來美國電影巨擘克林特伊斯特伍德去世，享年 96 歲",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnpIWU1GcmVwczhlN3J5enRrMUpuenhPN1ZOWHpFTmExbElZM045Vjh5c1RFbGV0Q3dTUDYzMVh5QXd3cnAwcFlsT0ZaRlZ0bmJUT3dMLUQyZWhOcWcybFlFTy1xeC02VkxtemVkd0RKU2syNHdOQks4TktaZWFJMmpSU0RLUklCQWhTa2FhSFdIdmE0eVhv?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
+      "summary": [
+        "Investing.com：豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
+        "NHK新聞：豐田計畫2027年全球產量達1,000萬輛；HV創歷史新高"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
+          "url": "https://www.investing.com/news/stock-market-news/toyota-targets-10-million-vehicles-in-global-production-for-2027-5101956"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "豐田計畫2027年全球產量達1,000萬輛；HV創歷史新高",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261223de96256"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "菲律賓國會批准文森特·索托擔任副總統",
+      "summary": [
+        "Investing.com：菲律賓國會批准文森特·索托擔任副總統",
+        "Nikkei Asia：菲律賓國會批准文森特·索托擔任副總統"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "菲律賓國會批准文森特·索托擔任副總統",
+          "url": "https://www.investing.com/news/stock-market-news/philippine-congress-approves-vicente-sotto-as-vice-president-5101998"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "菲律賓國會批准文森特·索托擔任副總統",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcHBTbnlncU1SaHBmLTF3M183V0FDcVhoWHpHOEF1dml4akFxaHR0TGZpR3hfTjMzNUU2WXVFYTNRd1JEQWtlbncyWmJRYy1mVVh1c19aNFFOaERJNmNTYWJJQU1RQXVkVTFwc0lnMjdxaWtTd0pCVjgza1d6OFJjNzJQYmZ6ZTNoV0NKTmgtdVlLQ0tsUUgtVw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中國因出口違規對日本稀土企業處以罰款",
+      "summary": [
+        "Nikkei Asia：中國因出口違規對日本稀土企業處以罰款",
+        "法廣RFI：中國重罰兩家日資企業違規出口鎵"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "中國因出口違規對日本稀土企業處以罰款",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVUlyejdlVWVBaDg3V1dPOXJRZWFDQUdQY3BMRW9PUkx2emJGcy1VS2Y5cDFnRGJsaFFoaG54a3RhTWNuSmxjWjlfdWYyeXhLSEtLdEl5cW9uNjgyWjA3RFFUYUJyN0EwU25FSEtCQW4zVXR5OVZNUHBjZHZlbFhBSHllUXNfa3JmY2hFOUJPOUFKNU9GaWpVZEJtN0NpN1VwTzlMeWpNeUgyWS1hSG9SZWZkV2NZeWdyM1RJYXU5UXgyTzBmX3o2enkxT3BGcWxleE44ZHVGUmtNQQ?oc=5"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "中國重罰兩家日資企業違規出口鎵",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261223-%E4%B8%AD%E5%9C%8B%E9%87%8D%E7%BD%B0%E5%85%A9%E5%AE%B6%E6%97%A5%E8%B3%87%E4%BC%81%E6%A5%AD%E9%81%95%E8%A6%8F%E5%87%BA%E5%8F%A3%E9%8E%B5"
         }
       ]
     }
