@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 20:29",
+  "updated_at": "2026-12-23 20:57",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "研究示警Anthropic AI代理若失控　現有機制難以偵測",
-      "summary": [
-        "經濟日報：研究示警Anthropic AI代理若失控　現有機制難以偵測",
-        "科技新報：研究示警 Anthropic AI 代理若失控，現有機制難以偵測",
-        "iThome：獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "研究示警Anthropic AI代理若失控　現有機制難以偵測",
-          "url": "https://money.udn.com/money/story/5599/9956864"
-        },
-        {
-          "source": "科技新報",
-          "title": "研究示警 Anthropic AI 代理若失控，現有機制難以偵測",
-          "url": "https://infosecu.technews.tw/2026/12/23/study-warns-anthropic-ai-agents-out-of-control-hard-to-detect/"
-        },
-        {
-          "source": "iThome",
-          "title": "獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期",
-          "url": "https://www.ithome.com.tw/news/181598"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "川普憂晶片出口管制法案傷害產業　是否簽署「再看看」",
       "summary": [
         "自由時報：川普憂晶片出口管制法案傷害產業　是否簽署「再看看」",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "川普拒立AI新法　白宮：開發商須對自身產品傷害負責",
       "summary": [
         "經濟日報：川普拒立AI新法　白宮：開發商須對自身產品傷害負責",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "SpaceX 攻克火箭聖杯！星艦完成史上首次雙重回收 明年挑戰每週發射",
       "summary": [
         "經濟日報：SpaceX 攻克火箭聖杯！星艦完成史上首次雙重回收 明年挑戰每週發射",
@@ -131,7 +104,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "日本政府明年度預算暴增24% 首破150兆日圓 發債規模卻低於預期",
       "summary": [
         "經濟日報：日本政府明年度預算暴增24% 首破150兆日圓 發債規模卻低於預期",
@@ -152,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "提前11秒偵測危險卻未示警　特斯拉Autopilot遭控失靈",
       "summary": [
         "經濟日報：提前11秒偵測危險卻未示警　特斯拉Autopilot遭控失靈",
@@ -173,65 +146,86 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "耶誕老人飛越日內瓦湖市集  美景節慶盛妝冬日蒙特勒",
+      "rank": 7,
+      "title": "公司治理風暴未散  輝達遭標普降評至「AA-」",
       "summary": [
-        "自由時報：耶誕老人飛越日內瓦湖市集  美景節慶盛妝冬日蒙特勒",
-        "經濟日報：耶誕老人飛越日內瓦湖市集 美景節慶盛妝冬日蒙特勒"
+        "科技新報：公司治理風暴未散  輝達遭標普降評至「AA-」",
+        "MoneyDJ理財網：公司治理風暴未散 輝達遭標普降評至「AA-」"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "耶誕老人飛越日內瓦湖市集  美景節慶盛妝冬日蒙特勒",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5681021"
+          "source": "科技新報",
+          "title": "公司治理風暴未散  輝達遭標普降評至「AA-」",
+          "url": "https://technews.tw/2026/12/23/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns/"
         },
         {
-          "source": "經濟日報",
-          "title": "耶誕老人飛越日內瓦湖市集 美景節慶盛妝冬日蒙特勒",
-          "url": "https://money.udn.com/money/story/5599/9956878"
+          "source": "MoneyDJ理財網",
+          "title": "公司治理風暴未散 輝達遭標普降評至「AA-」",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbkJJVlh5SXdQVi1GNllUSmVfS0VuT2xKcmx1Ql9tcG54UHNuS0VEaWdfc3BtQ2lBRk9HZXhoalhxX1I2b0JSTmxHcmFJazh0VVF3SHdNNmVjWkVxZGluajlYZmppRFlWZHZhcWt6UWRQcnpvVzJjNVdCNlNONFJ0STM0Mk9lWEs1Y1R5a0RCcnNoUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Anthropic 襄助抗量子攻擊  比特幣爆軋空  Zcash 飆",
+      "summary": [
+        "科技新報：Anthropic 襄助抗量子攻擊  比特幣爆軋空  Zcash 飆",
+        "MoneyDJ理財網：Anthropic襄助抗量子攻擊 比特幣爆軋空 Zcash飆"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "Anthropic 襄助抗量子攻擊  比特幣爆軋空  Zcash 飆",
+          "url": "https://technews.tw/2026/12/23/anthropic-post-quantum-defense-bitcoin-squeeze-zcash-surges/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "Anthropic襄助抗量子攻擊 比特幣爆軋空 Zcash飆",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHZFZEJNTHVGR0xkMG44QS14cGlRRVota0hqeHVieFk2eC1rUmJfU1VmZXdUZFdTOVFVbUhvanFHNUJpV0VDdDFKUURQY25oNmx1SGtZSHpiNllwUDVpdy11U1N4YlJzeEFncDNGSG10MGxEVE5BV0xkQlo2NkN4N2tiZEx2VjFWTnBMbm9hbjlCdw?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "美國會透過最嚴晶片管制法案，學者：中國 AI 發展恐放緩",
+      "title": "川普首會以色列新總理後鬆口：暫不打算對伊朗動武！",
       "summary": [
-        "科技新報：美國會透過最嚴晶片管制法案，學者：中國 AI 發展恐放緩",
-        "自由時報：美國管制AI晶片出口 施振榮：欲限制中國發展的手段"
+        "經濟日報：川普首會以色列新總理後鬆口：暫不打算對伊朗動武！",
+        "ETtoday：川普暫不打伊朗！　擬砍以色列千億軍援：他們不需要了"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "科技新報",
-          "title": "美國會透過最嚴晶片管制法案，學者：中國 AI 發展恐放緩",
-          "url": "https://technews.tw/2026/12/23/us-congress-passes-strict-chip-controls-china-ai-slowdown/"
+          "source": "經濟日報",
+          "title": "川普首會以色列新總理後鬆口：暫不打算對伊朗動武！",
+          "url": "https://money.udn.com/money/story/5599/9956920"
         },
         {
-          "source": "自由時報",
-          "title": "美國管制AI晶片出口 施振榮：欲限制中國發展的手段",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5681360"
+          "source": "ETtoday",
+          "title": "川普暫不打伊朗！　擬砍以色列千億軍援：他們不需要了",
+          "url": "https://www.ettoday.net/news/20261223/3293444.htm"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "AI 旺  全球半導體銷售額破紀錄、連 6 個月「倍增」",
+      "title": "輝達組臨時營運團隊　防範突發危機接手運作",
       "summary": [
-        "科技新報：AI 旺  全球半導體銷售額破紀錄、連 6 個月「倍增」",
-        "MoneyDJ理財網：AI旺 全球半導體銷售額破紀錄、連6個月\"倍增\""
+        "經濟日報：輝達組臨時營運團隊　防範突發危機接手運作",
+        "科技新報：輝達組臨時營運團隊，防範突發危機接手運作"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "科技新報",
-          "title": "AI 旺  全球半導體銷售額破紀錄、連 6 個月「倍增」",
-          "url": "https://technews.tw/2026/12/23/global-semiconductor-sales-increase-5-9-month-to-month-in-october/"
+          "source": "經濟日報",
+          "title": "輝達組臨時營運團隊　防範突發危機接手運作",
+          "url": "https://money.udn.com/money/story/123398/9956879"
         },
         {
-          "source": "MoneyDJ理財網",
-          "title": "AI旺 全球半導體銷售額破紀錄、連6個月\"倍增\"",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY01GX1oxRkp3MW9sSWJrWDBEMGdwOVd0RjZUUThSZUZieElHamlERUpqSC1xVWRxT0ZHX3Y4NTJNOEZDUzFVMmhHdVZJby1ZT1hna3hOSGp4SjM4TVBfY25KY3BmR1lfcTlKTzkwR1c1elVnMEpWNHYxaWdsMklDRG5lUzc5Y3Q0T082Y2ZVNl9udw?oc=5"
+          "source": "科技新報",
+          "title": "輝達組臨時營運團隊，防範突發危機接手運作",
+          "url": "https://finance.technews.tw/2026/12/23/nvidia-temporary-operations-team-crisis-management/"
         }
       ]
     }
@@ -344,6 +338,27 @@
     },
     {
       "rank": 6,
+      "title": "聖誕節停火前夕，俄羅斯空襲烏克蘭至少七人死亡",
+      "summary": [
+        "BBC World：聖誕節停火前夕，俄羅斯空襲烏克蘭至少七人死亡",
+        "The Guardian：聖誕節休戰前俄羅斯對烏克蘭的攻擊造成至少10人死亡"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "聖誕節停火前夕，俄羅斯空襲烏克蘭至少七人死亡",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian",
+          "title": "聖誕節休戰前俄羅斯對烏克蘭的攻擊造成至少10人死亡",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2tyNXl0bEMyTkJoSWRRRHRoeTlDSzNfRmw3bV9NT2dyR0VkU3V3d2dZdVM0QVRPdmlLMElZWkQwa0tvZnF6dEhBVDROWXFBYzR6MTlnTHp6VjNQOUJCWEJxTmUzRmxuMlhPUFlpNk85aURzQmxfTmZPZ0N4NDhjRkdDN0M4UWp1VWljanZ0UHpIdFViUTV5RFN5SlhyeFd2SnExbDNTaThkVVRLMlBUaFI5aXJieWY4?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
       "summary": [
         "Investing.com：豐田的目標是到 2027 年全球產量達到 1,000 萬輛",
@@ -364,7 +379,28 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "title": "阿富汗稱巴基斯坦空襲造成 12 人死亡，緊張局勢升級",
+      "summary": [
+        "Bloomberg Markets：阿富汗稱巴基斯坦空襲造成 12 人死亡，緊張局勢升級",
+        "Investing.com：塔利班稱，在地雷襲擊緊張局勢中，巴基斯坦對阿富汗發動空襲，造成 12 人死亡"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "阿富汗稱巴基斯坦空襲造成 12 人死亡，緊張局勢升級",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb"
+        },
+        {
+          "source": "Investing.com",
+          "title": "塔利班稱，在地雷襲擊緊張局勢中，巴基斯坦對阿富汗發動空襲，造成 12 人死亡",
+          "url": "https://www.investing.com/news/stock-market-news/pakistani-airstrike-in-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions-5102250"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "菲律賓國會批准文森特·索托擔任副總統",
       "summary": [
         "Investing.com：菲律賓國會批准文森特·索托擔任副總統",
@@ -385,7 +421,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "中國因出口違規對日本稀土企業處以罰款",
       "summary": [
         "Nikkei Asia：中國因出口違規對日本稀土企業處以罰款",
@@ -402,48 +438,6 @@
           "source": "法廣RFI",
           "title": "中國重罰兩家日資企業違規出口鎵",
           "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261223-%E4%B8%AD%E5%9C%8B%E9%87%8D%E7%BD%B0%E5%85%A9%E5%AE%B6%E6%97%A5%E8%B3%87%E4%BC%81%E6%A5%AD%E9%81%95%E8%A6%8F%E5%87%BA%E5%8F%A3%E9%8E%B5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美英再促釋放黎智英 中方批藉機炒作",
-      "summary": [
-        "法廣RFI：美英再促釋放黎智英 中方批藉機炒作",
-        "德國之聲：美英呼籲釋放黎智英 北京稱外部勢力“炒作”"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "美英再促釋放黎智英 中方批藉機炒作",
-          "url": "https://www.rfi.fr/tw/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261223-%E7%BE%8E%E8%8B%B1%E5%86%8D%E4%BF%83%E9%87%8B%E6%94%BE%E9%BB%8E%E6%99%BA%E8%8B%B1-%E4%B8%AD%E6%96%B9%E6%89%B9%E8%97%89%E6%A9%9F%E7%82%92%E4%BD%9C"
-        },
-        {
-          "source": "德國之聲",
-          "title": "美英呼籲釋放黎智英 北京稱外部勢力“炒作”",
-          "url": "https://www.dw.com/zh/美英呼吁释放黎智英-北京称外部势力-炒作/a-80286305?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "肯亞在 42 天沒有感染後宣佈自己已消除伊波拉病毒",
-      "summary": [
-        "Bloomberg Markets：肯亞在 42 天沒有感染後宣佈自己已消除伊波拉病毒",
-        "BBC World：42天沒有新增病例後，肯亞宣佈擺脫伊波拉疫情"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "肯亞在 42 天沒有感染後宣佈自己已消除伊波拉病毒",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/kenya-declares-itself-ebola-free-after-42-days-of-no-infections"
-        },
-        {
-          "source": "BBC World",
-          "title": "42天沒有新增病例後，肯亞宣佈擺脫伊波拉疫情",
-          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
