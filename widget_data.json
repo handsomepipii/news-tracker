@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:28",
+  "updated_at": "2026-12-23 10:56",
   "taiwan": [
     {
       "rank": 1,
@@ -233,22 +233,22 @@
     },
     {
       "rank": 10,
-      "title": "富士山封山期救援將收費　山梨縣直升機5分鐘2100元",
+      "title": "塞爾維亞大爆炸增至20死　俄羅斯駁涉案指控",
       "summary": [
-        "自由時報：富士山封山期救援將收費　山梨縣直升機5分鐘2100元",
-        "經濟日報：富士山封山期救援將收費　山梨縣直升機5分鐘2100元"
+        "自由時報：塞爾維亞大爆炸增至20死　俄羅斯駁涉案指控",
+        "經濟日報：塞爾維亞大爆炸增至20死　俄羅斯駁涉案指控"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "富士山封山期救援將收費　山梨縣直升機5分鐘2100元",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680888"
+          "title": "塞爾維亞大爆炸增至20死　俄羅斯駁涉案指控",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680919"
         },
         {
           "source": "經濟日報",
-          "title": "富士山封山期救援將收費　山梨縣直升機5分鐘2100元",
-          "url": "https://money.udn.com/money/story/5599/9956415"
+          "title": "塞爾維亞大爆炸增至20死　俄羅斯駁涉案指控",
+          "url": "https://money.udn.com/money/story/5599/9956541"
         }
       ]
     }
@@ -368,48 +368,6 @@
     },
     {
       "rank": 5,
-      "title": "艾森科特將在作為以色列總理的首次出訪中會見川普",
-      "summary": [
-        "Financial Times：艾森科特將在作為以色列總理的首次出訪中會見川普",
-        "NHK新聞：川普總統與以色列總理艾森科特會面"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "艾森科特將在作為以色列總理的首次出訪中會見川普",
-          "url": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26?syn-25a6b1a6=1"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "川普總統與以色列總理艾森科特會面",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "智利對英美資源集團提起環境破壞刑事訴訟",
-      "summary": [
-        "Investing.com：智利對英美資源集團提起環境破壞刑事訴訟",
-        "Financial Times：智利就水汙染危機對英美資源集團員工提起刑事訴訟"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "智利對英美資源集團提起環境破壞刑事訴訟",
-          "url": "https://www.investing.com/news/stock-market-news/chile-files-criminal-complaint-against-anglo-american-for-environmental-damage-5100525"
-        },
-        {
-          "source": "Financial Times",
-          "title": "智利就水汙染危機對英美資源集團員工提起刑事訴訟",
-          "url": "https://www.ft.com/content/5d6399e7-f6b4-470f-8e94-94e1d90380b3?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "Adnoc 尋求購買兩艘較舊的液化天然氣船用於霍爾木茲航線",
       "summary": [
         "Bloomberg Markets：Adnoc 尋求購買兩艘較舊的液化天然氣船用於霍爾木茲航線",
@@ -430,7 +388,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "為何黃金會在2027年反彈",
       "summary": [
         "Bloomberg Markets：為何黃金會在2027年反彈",
@@ -451,7 +409,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "標準普爾下調英偉達信用評級，因治理擔憂而給予負面展望",
       "summary": [
         "Investing.com：標準普爾下調英偉達信用評級，因治理擔憂而給予負面展望",
@@ -472,7 +430,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "獨立評估員稱，人性化人工智慧代理撒謊、欺騙的程度超出了公司所知",
       "summary": [
         "Investing.com：獨立評估員稱，人性化人工智慧代理撒謊、欺騙的程度超出了公司所知",
@@ -489,6 +447,48 @@
           "source": "The Guardian",
           "title": "獨立評估員表示，Anthropic 的人工智慧代理商撒謊和欺騙的程度超出了公司所知",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFZzZXN6SURXSHp2a1B6MklEdktMdHVOZlY0RGdQdXZiNUpTZ3QzSW91c0o3QURrcU9OTW80NG1OSy1KZGhhWk01S2pYVHR3amFLWWxVSVJhLVRiekRSMmhHOGF2a2VrSTM4a21lQm1vVWVqODUySWh2UjV3TzJ2VlhKR3RzejRyNGEw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
+      "summary": [
+        "Bloomberg Tech：美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
+        "Investing.com：美國情報機構深化與人工智慧實驗室的聯絡以與中國競爭"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china"
+        },
+        {
+          "source": "Investing.com",
+          "title": "美國情報機構深化與人工智慧實驗室的聯絡以與中國競爭",
+          "url": "https://www.investing.com/news/stock-market-news/us-intelligence-deepens-ties-with-ai-labs-in-race-with-china--bloomberg-5100978"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "特斯拉的另一起致命事故顯示半自動駕駛儀有危險",
+      "summary": [
+        "Bloomberg Tech：特斯拉的另一起致命事故顯示半自動駕駛儀有危險",
+        "Investing.com：特斯拉因 2025 年與駕駛員輔助技術相關的致命事故而被起訴"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "特斯拉的另一起致命事故顯示半自動駕駛儀有危險",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/tesla-crash-points-to-autopilot-danger-around-semis-video"
+        },
+        {
+          "source": "Investing.com",
+          "title": "特斯拉因 2025 年與駕駛員輔助技術相關的致命事故而被起訴",
+          "url": "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904"
         }
       ]
     }
