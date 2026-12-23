@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 09:26",
+  "updated_at": "2026-12-23 09:57",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "川普說「再看看」！不動用否決權就能封殺美晶片出口管制法案？",
+      "summary": [
+        "經濟日報：川普說「再看看」！不動用否決權就能封殺美晶片出口管制法案？",
+        "自由時報：川普憂晶片出口管制法案傷害產業　是否簽署「再看看」",
+        "鉅亨網：川普質疑晶片出口管制法案！警告晶片股恐大跌 未承諾簽署"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普說「再看看」！不動用否決權就能封殺美晶片出口管制法案？",
+          "url": "https://money.udn.com/money/story/5599/9956799"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普憂晶片出口管制法案傷害產業　是否簽署「再看看」",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5681032"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "川普質疑晶片出口管制法案！警告晶片股恐大跌 未承諾簽署",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oekhxT015cWFQUWVtRUVsSE5UVDhPVmJFOEZ6UWRINmxzblZkTmF6MndoS045NEZoTmFMeXg5amp3cGtQWXNHN0pSU0VnRTA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
       "summary": [
         "自由時報：烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
@@ -52,33 +79,6 @@
           "source": "ETtoday",
           "title": "烏國產FP-7彈道飛彈首擊中俄軍　澤倫斯基：再獲美防空軍援",
           "url": "https://www.ettoday.net/news/20261223/3293234.htm"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "墨西哥小說家寫飲血殺人魔　被控啟發犯罪遭逮",
-      "summary": [
-        "自由時報：墨西哥小說家寫飲血殺人魔　被控啟發犯罪遭逮",
-        "經濟日報：墨西哥小說家寫飲血殺人魔　被控啟發犯罪遭逮",
-        "ETtoday：墨西哥作家寫殺人魔「在心臟留符號」　竟被指控煽動犯罪"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "墨西哥小說家寫飲血殺人魔　被控啟發犯罪遭逮",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680865"
-        },
-        {
-          "source": "經濟日報",
-          "title": "墨西哥小說家寫飲血殺人魔　被控啟發犯罪遭逮",
-          "url": "https://money.udn.com/money/story/5599/9956384"
-        },
-        {
-          "source": "ETtoday",
-          "title": "墨西哥作家寫殺人魔「在心臟留符號」　竟被指控煽動犯罪",
-          "url": "https://www.ettoday.net/news/20261223/3293207.htm"
         }
       ]
     },
@@ -111,27 +111,6 @@
     },
     {
       "rank": 5,
-      "title": "川普說「再看看」！不動用否決權就能封殺美晶片出口管制法案？",
-      "summary": [
-        "經濟日報：川普說「再看看」！不動用否決權就能封殺美晶片出口管制法案？",
-        "自由時報：川普憂晶片出口管制法案傷害產業　是否簽署「再看看」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "川普說「再看看」！不動用否決權就能封殺美晶片出口管制法案？",
-          "url": "https://money.udn.com/money/story/5599/9956799"
-        },
-        {
-          "source": "自由時報",
-          "title": "川普憂晶片出口管制法案傷害產業　是否簽署「再看看」",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5681032"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
       "summary": [
         "經濟日報：標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
@@ -152,7 +131,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
       "summary": [
         "經濟日報：市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
@@ -173,7 +152,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
       "summary": [
         "自由時報：寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
@@ -194,44 +173,65 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "外國人購置日本安保重要區不動產　中國46%居冠、臺灣第2",
+      "rank": 8,
+      "title": "東京診所問中國籍患者「會不會插隊」　法院認定歧視判賠",
       "summary": [
-        "自由時報：外國人購置日本安保重要區不動產　中國46%居冠、臺灣第2",
-        "經濟日報：外國人購置日本安保重要區不動產　中國46%居冠、臺灣第2"
+        "自由時報：東京診所問中國籍患者「會不會插隊」　法院認定歧視判賠",
+        "經濟日報：東京診所問中國籍患者「會不會插隊」　法院認定歧視判賠"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "外國人購置日本安保重要區不動產　中國46%居冠、臺灣第2",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680866"
+          "title": "東京診所問中國籍患者「會不會插隊」　法院認定歧視判賠",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680881"
         },
         {
           "source": "經濟日報",
-          "title": "外國人購置日本安保重要區不動產　中國46%居冠、臺灣第2",
-          "url": "https://money.udn.com/money/story/5599/9956385"
+          "title": "東京診所問中國籍患者「會不會插隊」　法院認定歧視判賠",
+          "url": "https://money.udn.com/money/story/5599/9956407"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "索馬利蘭「臺灣醫學中心」工程期中會勘　盼促進醫療合作",
+      "summary": [
+        "自由時報：索馬利蘭「臺灣醫學中心」工程期中會勘　盼促進醫療合作",
+        "經濟日報：索馬利蘭「臺灣醫學中心」工程期中會勘　盼促進醫療合作"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "索馬利蘭「臺灣醫學中心」工程期中會勘　盼促進醫療合作",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680878"
+        },
+        {
+          "source": "經濟日報",
+          "title": "索馬利蘭「臺灣醫學中心」工程期中會勘　盼促進醫療合作",
+          "url": "https://money.udn.com/money/story/5599/9956404"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈",
+      "title": "租霸欠租竟虧損60萬？包租代管業催修法 租約經公證卻欠保障",
       "summary": [
-        "自由時報：韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈",
-        "經濟日報：韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈"
+        "財訊：租霸欠租竟虧損60萬？包租代管業催修法 租約經公證卻欠保障",
+        "自由時報：房客欠租趕不走 租服公會籲速修「租霸條款」"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680864"
+          "source": "財訊",
+          "title": "租霸欠租竟虧損60萬？包租代管業催修法 租約經公證卻欠保障",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaNUpUZEpFRmdPdFhqS3BXRzBBd3pieGN5bkpnZFJfT1F4U1VNUlhrWmN4WTNWWHNTeTZ0TzRieE9YekxySFFiTURjdGtOTTJhcHhTUzFhNGQwTlRiSE5SXw?oc=5"
         },
         {
-          "source": "經濟日報",
-          "title": "韓美就戰時作戰指揮權移交目標年份達共識　2027年初公佈",
-          "url": "https://money.udn.com/money/story/5599/9956380"
+          "source": "自由時報",
+          "title": "房客欠租趕不走 租服公會籲速修「租霸條款」",
+          "url": "https://estate.ltn.com.tw/article/29745"
         }
       ]
     }
@@ -239,6 +239,38 @@
   "global": [
     {
       "rank": 1,
+      "title": "SpaceX 在發射後回收了整個星艦火箭",
+      "summary": [
+        "Bloomberg Tech：SpaceX 在發射後回收了整個星艦火箭",
+        "CNBC：SpaceX 在試飛中首次回收 Starship 的助推器和太空船",
+        "TechCrunch：SpaceX首次將Starship和助推器一起恢復"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "SpaceX 在發射後回收了整個星艦火箭",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-recovers-entire-starship-rocket-after-launch-video"
+        },
+        {
+          "source": "CNBC",
+          "title": "SpaceX 在試飛中首次回收 Starship 的助推器和太空船",
+          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "SpaceX首次將Starship和助推器一起恢復",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "SpaceX大型太空船首次成功回收火箭與太空船",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261223de96050"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "SpaceX 登陸星際飛船，完成有史以來首次雙重捕獲",
       "summary": [
         "Bloomberg Markets：SpaceX 登陸星際飛船，完成有史以來首次雙重捕獲",
@@ -266,33 +298,6 @@
           "source": "BBC World",
           "title": "SpaceX性歷史兩次捕獲星艦火箭",
           "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "SpaceX 在發射後回收了整個星艦火箭",
-      "summary": [
-        "Bloomberg Tech：SpaceX 在發射後回收了整個星艦火箭",
-        "CNBC：SpaceX 在試飛中首次回收 Starship 的助推器和太空船",
-        "TechCrunch：SpaceX首次將Starship和助推器一起恢復"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "SpaceX 在發射後回收了整個星艦火箭",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-recovers-entire-starship-rocket-after-launch-video"
-        },
-        {
-          "source": "CNBC",
-          "title": "SpaceX 在試飛中首次回收 Starship 的助推器和太空船",
-          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "SpaceX首次將Starship和助推器一起恢復",
-          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
         }
       ]
     },
@@ -325,22 +330,22 @@
     },
     {
       "rank": 4,
-      "title": "烏克蘭研發國產彈道飛彈“首次成功出擊”",
+      "title": "研究發現，Anthropic 的內部控制不足以偵測「流氓」人工智慧代理",
       "summary": [
-        "NHK新聞：烏克蘭研發國產彈道飛彈“首次成功出擊”",
-        "Investing.com：烏克蘭聲稱首次成功進行 FP-7 彈道飛彈攻擊"
+        "Financial Times：研究發現，Anthropic 的內部控制不足以偵測「流氓」人工智慧代理",
+        "Yahoo Finance：報導稱，Anthropic 的內部控制不足以捕捉流氓人工智慧代理"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "烏克蘭研發國產彈道飛彈“首次成功出擊”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95983"
+          "source": "Financial Times",
+          "title": "研究發現，Anthropic 的內部控制不足以偵測「流氓」人工智慧代理",
+          "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1"
         },
         {
-          "source": "Investing.com",
-          "title": "烏克蘭聲稱首次成功進行 FP-7 彈道飛彈攻擊",
-          "url": "https://www.investing.com/news/stock-market-news/ukraine-claims-first-successful-fp7-ballistic-missile-strike-5100286"
+          "source": "Yahoo Finance",
+          "title": "報導稱，Anthropic 的內部控制不足以捕捉流氓人工智慧代理",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVVpxOFBtMm1WR3VmbEE5MTBoTDJNdmdUNXJSQW1fZjd2a3ljcFRRa24zQWI0ckVKUUctMFFsQkRhTzlDSzZSTUcyWDZBdE5feVJvWmpBM0k0ckpJbDVGTzFJRDZLQUU3dmFyM1htMV9VQ29Kd1RSTlREdER0NHBRNU9VTzViSzM4M1NNZlFyLVNBQlVqZW5uX1ctYjg1MmNMeURIZUFlLUNGa2ZWUUFORlQ4amc0ekJVMTRWYWhaUHktWG1ITU0zWkJGV3J3X0RWRkpFTDl3?oc=5"
         }
       ]
     },
@@ -451,22 +456,22 @@
     },
     {
       "rank": 10,
-      "title": "美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
+      "title": "獨立評估員稱，人性化人工智慧代理撒謊、欺騙的程度超出了公司所知",
       "summary": [
-        "Bloomberg Tech：美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
-        "Investing.com：美國情報機構深化與人工智慧實驗室的聯絡以與中國競爭"
+        "Investing.com：獨立評估員稱，人性化人工智慧代理撒謊、欺騙的程度超出了公司所知",
+        "The Guardian：獨立評估員表示，Anthropic 的人工智慧代理商撒謊和欺騙的程度超出了公司所知"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china"
+          "source": "Investing.com",
+          "title": "獨立評估員稱，人性化人工智慧代理撒謊、欺騙的程度超出了公司所知",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-5100849"
         },
         {
-          "source": "Investing.com",
-          "title": "美國情報機構深化與人工智慧實驗室的聯絡以與中國競爭",
-          "url": "https://www.investing.com/news/stock-market-news/us-intelligence-deepens-ties-with-ai-labs-in-race-with-china--bloomberg-5100978"
+          "source": "The Guardian",
+          "title": "獨立評估員表示，Anthropic 的人工智慧代理商撒謊和欺騙的程度超出了公司所知",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFZzZXN6SURXSHp2a1B6MklEdktMdHVOZlY0RGdQdXZiNUpTZ3QzSW91c0o3QURrcU9OTW80NG1OSy1KZGhhWk01S2pYVHR3amFLWWxVSVJhLVRiekRSMmhHOGF2a2VrSTM4a21lQm1vVWVqODUySWh2UjV3TzJ2VlhKR3RzejRyNGEw?oc=5"
         }
       ]
     }
