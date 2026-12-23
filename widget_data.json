@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 15:56",
+  "updated_at": "2026-12-23 16:27",
   "taiwan": [
     {
       "rank": 1,
@@ -206,22 +206,22 @@
     },
     {
       "rank": 9,
-      "title": "三重警車支援勤務深夜和機車碰撞　騎士傷重不治",
+      "title": "日本政府明年度預算暴增24% 首破150兆日圓 發債規模卻低於預期",
       "summary": [
-        "自由時報：三重警車支援勤務深夜和機車碰撞　騎士傷重不治",
-        "ETtoday：三重警車深夜支援勤務「鳴笛撞機車」　騎士不治"
+        "經濟日報：日本政府明年度預算暴增24% 首破150兆日圓 發債規模卻低於預期",
+        "自由時報：日本新年度預算將創高　新發行39.5兆日圓公債"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "三重警車支援勤務深夜和機車碰撞　騎士傷重不治",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5680948"
+          "source": "經濟日報",
+          "title": "日本政府明年度預算暴增24% 首破150兆日圓 發債規模卻低於預期",
+          "url": "https://money.udn.com/money/story/5599/9957731"
         },
         {
-          "source": "ETtoday",
-          "title": "三重警車深夜支援勤務「鳴笛撞機車」　騎士不治",
-          "url": "https://www.ettoday.net/news/20261223/3293233.htm"
+          "source": "自由時報",
+          "title": "日本新年度預算將創高　新發行39.5兆日圓公債",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5681635"
         }
       ]
     },
@@ -250,28 +250,23 @@
   "global": [
     {
       "rank": 1,
-      "title": "SpaceX 在發射後回收了整個星艦火箭",
+      "title": "SpaceX首次將Starship和助推器一起恢復",
       "summary": [
-        "Bloomberg Tech：SpaceX 在發射後回收了整個星艦火箭",
-        "CNBC：SpaceX 在試飛中首次回收 Starship 的助推器和太空船",
-        "TechCrunch：SpaceX首次將Starship和助推器一起恢復"
+        "TechCrunch：SpaceX首次將Starship和助推器一起恢復",
+        "BBC World：SpaceX性歷史兩次捕獲星艦火箭",
+        "NHK新聞：SpaceX大型太空船首次成功回收火箭與太空船"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "SpaceX 在發射後回收了整個星艦火箭",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-recovers-entire-starship-rocket-after-launch-video"
-        },
-        {
-          "source": "CNBC",
-          "title": "SpaceX 在試飛中首次回收 Starship 的助推器和太空船",
-          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
-        },
         {
           "source": "TechCrunch",
           "title": "SpaceX首次將Starship和助推器一起恢復",
           "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+        },
+        {
+          "source": "BBC World",
+          "title": "SpaceX性歷史兩次捕獲星艦火箭",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "NHK新聞",
@@ -282,59 +277,6 @@
     },
     {
       "rank": 2,
-      "title": "SpaceX 登陸星際飛船，完成有史以來首次雙重捕獲",
-      "summary": [
-        "Bloomberg Markets：SpaceX 登陸星際飛船，完成有史以來首次雙重捕獲",
-        "Investing.com：SpaceX 在發射塔上歷史性地捕獲了 Starship 軌道飛行器",
-        "Yahoo Finance：SpaceX捕獲了星艦和超重型助推器，這是航空航天工業的一個重要里程碑"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "SpaceX 登陸星際飛船，完成有史以來首次雙重捕獲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video"
-        },
-        {
-          "source": "Investing.com",
-          "title": "SpaceX 在發射塔上歷史性地捕獲了 Starship 軌道飛行器",
-          "url": "https://www.investing.com/news/stock-market-news/spacex-catches-starship-orbiter-at-launch-tower-in-historic-flight-5100894"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "SpaceX捕獲了星艦和超重型助推器，這是航空航天工業的一個重要里程碑",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbnRQRUJFMEZuaC0yTjBESHd4QjdMeFd0TkEzQ0hnSFRfZlhmS2JqaWZvb0lxaVQ1YWMtVUdMaVlXOWNoUWJJR0dtMHBDTWh1NzBBUm9hOWowV0gzamt2X3ExVWtPd3pvMy04aWt3M0NrdDFBNjFfdnhTUExhSjVzaEVNMUxDNXZGaVNsUjhEcjN1MVRyYjBpel81VjRpLWxXb2V6RUkxMVpZMDZJOEJYUVFZQ2tSMnVLVEtvVzR1ZjVuNFpVRVNiekYta1lqNUdCZk94X1VXRFI2MlM5X2VDR18zZm9zRl9PZFE?oc=5"
-        },
-        {
-          "source": "BBC World",
-          "title": "SpaceX性歷史兩次捕獲星艦火箭",
-          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
-      "summary": [
-        "Bloomberg Tech：美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
-        "Investing.com：美國情報機構深化與人工智慧實驗室的聯絡以與中國競爭"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "美國間諜機構與頂級人工智慧公司分享英特爾英特爾訊息，與中國競爭",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美國情報機構深化與人工智慧實驗室的聯絡以與中國競爭",
-          "url": "https://www.investing.com/news/stock-market-news/us-intelligence-deepens-ties-with-ai-labs-in-race-with-china--bloomberg-5100978"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "特斯拉的另一起致命事故顯示半自動駕駛儀有危險",
       "summary": [
         "Bloomberg Tech：特斯拉的另一起致命事故顯示半自動駕駛儀有危險",
@@ -355,7 +297,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "FirstFT：研究發現，Anthropic 的護欄不足以阻止「流氓」人工智慧代理",
       "summary": [
         "Financial Times：FirstFT：研究發現，Anthropic 的護欄不足以阻止「流氓」人工智慧代理",
@@ -376,7 +318,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "根據《紐約時報》報道，在襲擊美軍的伊朗無人機中發現了英偉達晶片",
       "summary": [
         "Investing.com：根據《紐約時報》報道，在襲擊美軍的伊朗無人機中發現了英偉達晶片",
@@ -397,7 +339,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "川普總統與以色列總理艾森科特會面",
       "summary": [
         "NHK新聞：川普總統與以色列總理艾森科特會面",
@@ -418,7 +360,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
       "summary": [
         "Bloomberg Markets：在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
@@ -439,7 +381,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "川普是否簽署人工智慧晶片出口管制法案尚未確定",
       "summary": [
         "CNBC：川普是否簽署人工智慧晶片出口管制法案尚未確定",
@@ -460,7 +402,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "美國最大的電網監管機構呼籲停止資料中心連線",
       "summary": [
         "Bloomberg Tech：美國最大的電網監管機構呼籲停止資料中心連線",
@@ -477,6 +419,48 @@
           "source": "Investing.com",
           "title": "根據彭博社報道，PJM 電網監管機構敦促停止新的資料中心連線",
           "url": "https://www.investing.com/news/stock-market-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports-93CH-5101776"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
+      "summary": [
+        "NHK新聞：北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
+        "FT中文網：一週世界輿論聚焦：日本“無核三原則”與韓美關係的變遷"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261223de96149"
+        },
+        {
+          "source": "FT中文網",
+          "title": "一週世界輿論聚焦：日本“無核三原則”與韓美關係的變遷",
+          "url": "https://www.ftchinese.com/story/1bba7bb3-ebce-4f46-8706-ca10d210d1c9"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
+      "summary": [
+        "CNBC：川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
+        "BBC World：川普在艾森科特會議後表示，沒有立即對伊朗採取進一步軍事行動的計劃"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
+          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+        },
+        {
+          "source": "BBC World",
+          "title": "川普在艾森科特會議後表示，沒有立即對伊朗採取進一步軍事行動的計劃",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
