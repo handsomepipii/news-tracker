@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 21:57",
+  "updated_at": "2026-12-23 22:27",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "SpaceX 完整回收星艦  史上頭遭 馬斯克：將再升空",
-      "summary": [
-        "科技新報：SpaceX 完整回收星艦  史上頭遭 馬斯克：將再升空",
-        "自由時報：SpaceX首度完整回收星艦　馬斯克盼降低成本實現火星夢",
-        "經濟日報：SpaceX首度完整回收星艦　馬斯克盼降低成本實現火星夢"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "SpaceX 完整回收星艦  史上頭遭 馬斯克：將再升空",
-          "url": "https://technews.tw/2026/12/23/spacex-recovers-starships-booster-and-spacecraft-for-the-first-time-in-test-flight/"
-        },
-        {
-          "source": "自由時報",
-          "title": "SpaceX首度完整回收星艦　馬斯克盼降低成本實現火星夢",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5681167"
-        },
-        {
-          "source": "經濟日報",
-          "title": "SpaceX首度完整回收星艦　馬斯克盼降低成本實現火星夢",
-          "url": "https://money.udn.com/money/story/5599/9957176"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "川普拒立AI新法　白宮：開發商須對自身產品傷害負責",
       "summary": [
         "經濟日報：川普拒立AI新法　白宮：開發商須對自身產品傷害負責",
@@ -83,28 +56,28 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "川普首晤以色列新總理　稱暫無攻打伊朗計畫",
+      "rank": 3,
+      "title": "韓國推動174個公共機構遷往地方 央行將赴世宗市",
       "summary": [
-        "經濟日報：川普首晤以色列新總理　稱暫無攻打伊朗計畫",
-        "公視新聞：以色列新總理艾森科特訪美川普稱暫無攻擊伊朗計畫｜20261223 公視午間新聞｜ 公視新聞PNN"
+        "經濟日報：韓國推動174個公共機構遷往地方 央行將赴世宗市",
+        "自由時報：韓國174個公共機構將遷往地方　央行員工走上街頭抗議"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "經濟日報",
-          "title": "川普首晤以色列新總理　稱暫無攻打伊朗計畫",
-          "url": "https://money.udn.com/money/story/5599/9957067"
+          "title": "韓國推動174個公共機構遷往地方 央行將赴世宗市",
+          "url": "https://money.udn.com/money/story/5599/9957318"
         },
         {
-          "source": "公視新聞",
-          "title": "以色列新總理艾森科特訪美川普稱暫無攻擊伊朗計畫｜20261223 公視午間新聞｜ 公視新聞PNN",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TVXV4VnBUSWlVeG1RR3AwWHh4aV9HSmliSHpTS1RvWmFhaWhYbUdFNkJTbTRJaHN6UzVaclZtak5lOFJsMlFuNERtVQ?oc=5"
+          "source": "自由時報",
+          "title": "韓國174個公共機構將遷往地方　央行員工走上街頭抗議",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5682058"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "日本政府明年度預算暴增24% 首破150兆日圓 發債規模卻低於預期",
       "summary": [
         "經濟日報：日本政府明年度預算暴增24% 首破150兆日圓 發債規模卻低於預期",
@@ -125,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "提前11秒偵測危險卻未示警　特斯拉Autopilot遭控失靈",
       "summary": [
         "經濟日報：提前11秒偵測危險卻未示警　特斯拉Autopilot遭控失靈",
@@ -146,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "告別好萊塢荒野大鏢客：克林伊斯威特96歲逝世（1930－2026）",
       "summary": [
         "轉角國際：告別好萊塢荒野大鏢客：克林伊斯威特96歲逝世（1930－2026）",
@@ -167,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "馬來西亞國陣退出安華政府、巫統拒入閣：內閣異動、國會多數消長與大選動向一次看",
       "summary": [
         "關鍵評論網：馬來西亞國陣退出安華政府、巫統拒入閣：內閣異動、國會多數消長與大選動向一次看",
@@ -188,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "新潮流通吃！康裕成搭配張勝富 出戰高雄議長副議長",
       "summary": [
         "自由時報：新潮流通吃！康裕成搭配張勝富 出戰高雄議長副議長",
@@ -209,23 +182,44 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "分析：中國測試軌道飛彈　美中俄太空軍備競賽升溫",
+      "rank": 9,
+      "title": "美11月核心PCE創3年新高 加劇聯準會明年升息壓力",
       "summary": [
-        "自由時報：分析：中國測試軌道飛彈　美中俄太空軍備競賽升溫",
-        "經濟日報：分析：中國測試軌道飛彈　美中俄太空軍備競賽升溫"
+        "自由時報：美11月核心PCE創3年新高 加劇聯準會明年升息壓力",
+        "經濟日報：美國11月PCE年增率3.8%高於預期　為聯準會添升息壓力"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "分析：中國測試軌道飛彈　美中俄太空軍備競賽升溫",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5681141"
+          "title": "美11月核心PCE創3年新高 加劇聯準會明年升息壓力",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5682072"
         },
         {
           "source": "經濟日報",
-          "title": "分析：中國測試軌道飛彈　美中俄太空軍備競賽升溫",
-          "url": "https://money.udn.com/money/story/5599/9957085"
+          "title": "美國11月PCE年增率3.8%高於預期　為聯準會添升息壓力",
+          "url": "https://money.udn.com/money/story/5599/9958863"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "SpaceX首度完整回收星艦　馬斯克盼降低成本實現火星夢",
+      "summary": [
+        "自由時報：SpaceX首度完整回收星艦　馬斯克盼降低成本實現火星夢",
+        "經濟日報：SpaceX首度完整回收星艦　馬斯克盼降低成本實現火星夢"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "SpaceX首度完整回收星艦　馬斯克盼降低成本實現火星夢",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5681167"
+        },
+        {
+          "source": "經濟日報",
+          "title": "SpaceX首度完整回收星艦　馬斯克盼降低成本實現火星夢",
+          "url": "https://money.udn.com/money/story/5599/9957176"
         }
       ]
     }
@@ -233,27 +227,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "川普表示他正在「考慮」限制晶片出口的法案",
-      "summary": [
-        "Bloomberg Tech：川普表示他正在「考慮」限制晶片出口的法案",
-        "法廣RFI：“走著瞧”：特朗普暗示否決限制晶片出口的法案，主要針對對華出口"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "川普表示他正在「考慮」限制晶片出口的法案",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "“走著瞧”：特朗普暗示否決限制晶片出口的法案，主要針對對華出口",
-          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E5%A0%B1%E7%B4%99%E6%91%98%E8%A6%81/20261223-%E8%B5%B0%E7%9D%80%E7%9E%A7-%E7%89%B9%E6%9C%97%E6%99%AE%E6%9A%97%E7%A4%BA%E5%90%A6%E6%B1%BA%E9%99%90%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%9A%84%E6%B3%95%E6%A1%88%EF%BC%8C%E4%B8%BB%E8%A6%81%E9%87%9D%E5%B0%8D%E5%B0%8D%E8%8F%AF%E5%87%BA%E5%8F%A3"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
       "summary": [
         "NHK新聞：北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
@@ -274,7 +247,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
       "summary": [
         "CNBC：川普表示「沒有立即計劃」對伊朗採取新的軍事行動",
@@ -291,6 +264,27 @@
           "source": "BBC World",
           "title": "川普在艾森科特會議後表示，沒有立即對伊朗採取進一步軍事行動的計劃",
           "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "川普表示對簽署晶片出口管制法案猶豫不決",
+      "summary": [
+        "Yahoo Finance：川普表示對簽署晶片出口管制法案猶豫不決",
+        "法廣RFI：“走著瞧”：特朗普暗示否決限制晶片出口的法案，主要針對對華出口"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "川普表示對簽署晶片出口管制法案猶豫不決",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRG5ndkFpRDZLazdoTGV6elNnZnptV0I5UHp3STdHVXU1dFpzUUtOYl9oNVRJc2tmallWSTg3elVOSHhtTVNpQTlENWV3WFVHYWU4ZEF1TWhrT0RXQ2VtX3MweE5IRU54WGJGeGMzTFowQ2dyNTAtRURhSU1HdUdfMmMxbHlNMHdUTVF1TDJ1dVljdDZJdmZiM29TdnZMUmxxZ1lqSS13WEdqNE9VWkNDeEdEbUlfN0I5OWpv?oc=5"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "“走著瞧”：特朗普暗示否決限制晶片出口的法案，主要針對對華出口",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E5%A0%B1%E7%B4%99%E6%91%98%E8%A6%81/20261223-%E8%B5%B0%E7%9D%80%E7%9E%A7-%E7%89%B9%E6%9C%97%E6%99%AE%E6%9A%97%E7%A4%BA%E5%90%A6%E6%B1%BA%E9%99%90%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%9A%84%E6%B3%95%E6%A1%88%EF%BC%8C%E4%B8%BB%E8%A6%81%E9%87%9D%E5%B0%8D%E5%B0%8D%E8%8F%AF%E5%87%BA%E5%8F%A3"
         }
       ]
     },
