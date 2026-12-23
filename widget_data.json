@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 13:56",
+  "updated_at": "2026-12-23 14:27",
   "taiwan": [
     {
       "rank": 1,
@@ -62,33 +62,6 @@
     },
     {
       "rank": 3,
-      "title": "烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
-      "summary": [
-        "自由時報：烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
-        "經濟日報：烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
-        "ETtoday：烏國產FP-7彈道飛彈首擊中俄軍　澤倫斯基：再獲美防空軍援"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680941"
-        },
-        {
-          "source": "經濟日報",
-          "title": "烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標",
-          "url": "https://money.udn.com/money/story/5599/9956700"
-        },
-        {
-          "source": "ETtoday",
-          "title": "烏國產FP-7彈道飛彈首擊中俄軍　澤倫斯基：再獲美防空軍援",
-          "url": "https://www.ettoday.net/news/20261223/3293234.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "紐時：伊朗無人機驚見輝達晶片　美出口管制受考驗",
       "summary": [
         "自由時報：紐時：伊朗無人機驚見輝達晶片　美出口管制受考驗",
@@ -115,34 +88,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使",
-      "summary": [
-        "自由時報：烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使",
-        "經濟日報：烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使",
-        "ETtoday：烏克蘭外交人事大變動！　澤倫斯基新任命駐美英法等10多國大使"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5680940"
-        },
-        {
-          "source": "經濟日報",
-          "title": "烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使",
-          "url": "https://money.udn.com/money/story/5599/9956696"
-        },
-        {
-          "source": "ETtoday",
-          "title": "烏克蘭外交人事大變動！　澤倫斯基新任命駐美英法等10多國大使",
-          "url": "https://www.ettoday.net/news/20261223/3293211.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "title": "研究示警Anthropic AI代理若失控　現有機制難以偵測",
       "summary": [
         "經濟日報：研究示警Anthropic AI代理若失控　現有機制難以偵測",
@@ -169,7 +115,34 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "title": "川普拒立AI新法　白宮：開發商須對自身產品傷害負責",
+      "summary": [
+        "經濟日報：川普拒立AI新法　白宮：開發商須對自身產品傷害負責",
+        "自由時報：川普拒立AI新法　白宮：開發商須對自身產品傷害負責",
+        "科技新報：川普拒立 AI 新法，白宮：開發商須對自身產品傷害負責"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普拒立AI新法　白宮：開發商須對自身產品傷害負責",
+          "url": "https://money.udn.com/money/story/5599/9957368"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普拒立AI新法　白宮：開發商須對自身產品傷害負責",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5681299"
+        },
+        {
+          "source": "科技新報",
+          "title": "川普拒立 AI 新法，白宮：開發商須對自身產品傷害負責",
+          "url": "https://infosecu.technews.tw/2026/12/23/trump-refuses-new-ai-laws-white-house-developers-responsible-harm/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
       "summary": [
         "經濟日報：標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
@@ -190,7 +163,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
       "summary": [
         "經濟日報：市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
@@ -211,7 +184,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
       "summary": [
         "自由時報：寒流恐週五報到！氣象署曝「最冷2天」：中部以北、東半部非常寒冷",
@@ -232,7 +205,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普首會以色列新總理後鬆口：暫不打算對伊朗動武！",
       "summary": [
         "經濟日報：川普首會以色列新總理後鬆口：暫不打算對伊朗動武！",
@@ -251,6 +224,27 @@
           "url": "https://www.ettoday.net/news/20261223/3293444.htm"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "理科太太請求重判！前夫偷用她個資代繳百萬　認罪道歉仍被打臉",
+      "summary": [
+        "ETtoday：理科太太請求重判！前夫偷用她個資代繳百萬　認罪道歉仍被打臉",
+        "自由時報：前夫偷用個資繳費認罪道歉仍被打臉   理科太太請求重判"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "理科太太請求重判！前夫偷用她個資代繳百萬　認罪道歉仍被打臉",
+          "url": "https://www.ettoday.net/news/20261223/3293205.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "前夫偷用個資繳費認罪道歉仍被打臉   理科太太請求重判",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5680964"
+        }
+      ]
     }
   ],
   "global": [
@@ -260,7 +254,7 @@
       "summary": [
         "Bloomberg Tech：SpaceX 在發射後回收了整個星艦火箭",
         "CNBC：SpaceX 在試飛中首次回收 Starship 的助推器和太空船",
-        "TechCrunch：SpaceX首次將Starship及其助推器一起恢復"
+        "TechCrunch：SpaceX首次將Starship和助推器一起恢復"
       ],
       "media_count": 4,
       "links": [
@@ -276,7 +270,7 @@
         },
         {
           "source": "TechCrunch",
-          "title": "SpaceX首次將Starship及其助推器一起恢復",
+          "title": "SpaceX首次將Starship和助推器一起恢復",
           "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
         },
         {
