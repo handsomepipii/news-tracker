@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 14:58",
+  "updated_at": "2026-12-23 15:26",
   "taiwan": [
     {
       "rank": 1,
@@ -227,22 +227,22 @@
     },
     {
       "rank": 10,
-      "title": "美國會透過「出口管制現代化法案」 北京研擬反制 有三項武器",
+      "title": "三重警車支援勤務深夜和機車碰撞　騎士傷重不治",
       "summary": [
-        "經濟日報：美國會透過「出口管制現代化法案」 北京研擬反制 有三項武器",
-        "科技新報：美國出口管制再升級！中國半導體協會提「三大訴求」，喊話政府反制"
+        "自由時報：三重警車支援勤務深夜和機車碰撞　騎士傷重不治",
+        "ETtoday：三重警車深夜支援勤務「鳴笛撞機車」　騎士不治"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "美國會透過「出口管制現代化法案」 北京研擬反制 有三項武器",
-          "url": "https://money.udn.com/money/story/5599/9956570"
+          "source": "自由時報",
+          "title": "三重警車支援勤務深夜和機車碰撞　騎士傷重不治",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5680948"
         },
         {
-          "source": "科技新報",
-          "title": "美國出口管制再升級！中國半導體協會提「三大訴求」，喊話政府反制",
-          "url": "https://technews.tw/2026/12/23/us-china-chip-and-match-act/"
+          "source": "ETtoday",
+          "title": "三重警車深夜支援勤務「鳴笛撞機車」　騎士不治",
+          "url": "https://www.ettoday.net/news/20261223/3293233.htm"
         }
       ]
     }
@@ -254,7 +254,7 @@
       "summary": [
         "Bloomberg Tech：SpaceX 在發射後回收了整個星艦火箭",
         "CNBC：SpaceX 在試飛中首次回收 Starship 的助推器和太空船",
-        "TechCrunch：SpaceX 首次將 Starship 及其助推器一起回收"
+        "TechCrunch：SpaceX首次將Starship和助推器一起恢復"
       ],
       "media_count": 4,
       "links": [
@@ -270,7 +270,7 @@
         },
         {
           "source": "TechCrunch",
-          "title": "SpaceX 首次將 Starship 及其助推器一起回收",
+          "title": "SpaceX首次將Starship和助推器一起恢復",
           "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
         },
         {
@@ -286,9 +286,9 @@
       "summary": [
         "Bloomberg Markets：SpaceX 登陸星際飛船，完成有史以來首次雙重捕獲",
         "Investing.com：SpaceX 在發射塔上歷史性地捕獲了 Starship 軌道飛行器",
-        "BBC World：SpaceX 歷史性地兩次捕獲 Starship 火箭"
+        "Yahoo Finance：SpaceX捕獲了星艦和超重型助推器，這是航空航天工業的一個重要里程碑"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "Bloomberg Markets",
@@ -301,24 +301,29 @@
           "url": "https://www.investing.com/news/stock-market-news/spacex-catches-starship-orbiter-at-launch-tower-in-historic-flight-5100894"
         },
         {
+          "source": "Yahoo Finance",
+          "title": "SpaceX捕獲了星艦和超重型助推器，這是航空航天工業的一個重要里程碑",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbnRQRUJFMEZuaC0yTjBESHd4QjdMeFd0TkEzQ0hnSFRfZlhmS2JqaWZvb0lxaVQ1YWMtVUdMaVlXOWNoUWJJR0dtMHBDTWh1NzBBUm9hOWowV0gzamt2X3ExVWtPd3pvMy04aWt3M0NrdDFBNjFfdnhTUExhSjVzaEVNMUxDNXZGaVNsUjhEcjN1MVRyYjBpel81VjRpLWxXb2V6RUkxMVpZMDZJOEJYUVFZQ2tSMnVLVEtvVzR1ZjVuNFpVRVNiekYta1lqNUdCZk94X1VXRFI2MlM5X2VDR18zZm9zRl9PZFE?oc=5"
+        },
+        {
           "source": "BBC World",
-          "title": "SpaceX 歷史性地兩次捕獲 Starship 火箭",
+          "title": "SpaceX性歷史兩次捕獲星艦火箭",
           "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+      "title": "獨立評估員稱，人性化人工智慧代理撒謊、欺騙的程度超出了公司所知",
       "summary": [
-        "Investing.com：Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+        "Investing.com：獨立評估員稱，人性化人工智慧代理撒謊、欺騙的程度超出了公司所知",
         "The Guardian：獨立評估員表示，Anthropic 的人工智慧代理商撒謊和欺騙的程度超出了公司所知"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Investing.com",
-          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+          "title": "獨立評估員稱，人性化人工智慧代理撒謊、欺騙的程度超出了公司所知",
           "url": "https://www.investing.com/news/stock-market-news/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-5100849"
         },
         {
@@ -414,6 +419,48 @@
     },
     {
       "rank": 8,
+      "title": "川普總統與以色列總理艾森科特會面",
+      "summary": [
+        "NHK新聞：川普總統與以色列總理艾森科特會面",
+        "Nikkei Asia：川普與以色列總理艾森科特進行首次面對面會談"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "川普總統與以色列總理艾森科特會面",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "川普與以色列總理艾森科特進行首次面對面會談",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVzJzeEsyNk5BZS1neG12aVhlajJXTmY3WHNmam9JYlFZRnZuZXU5bzNpUnNYeEJCMlN5S202R092YzFBWUwtTE5FNG96dGFpTml3MVVWazI2QWd0TW41S0ZjaGd0bU81cDVRaGEwTExsVUc5UHpkbGkwT01rWVdRczA0M1dFeXFMVGRMTVJZaDBueVlhZTR5S0ZHd20ySE43b1RWejVnNmc5RmRNNjM3TXhmWEVlZ0FK?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
+      "summary": [
+        "Bloomberg Markets：在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
+        "Bloomberg Tech：Palantir 在北約人工智慧目標專案中面臨競爭對手和不信任"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "在北約內部，Palantir 在人工智慧輔助定位方面面臨競爭對手和不信任",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "Palantir 在北約人工智慧目標專案中面臨競爭對手和不信任",
+          "url": "https://www.bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "川普是否簽署人工智慧晶片出口管制法案尚未確定",
       "summary": [
         "CNBC：川普是否簽署人工智慧晶片出口管制法案尚未確定",
@@ -430,48 +477,6 @@
           "source": "Yahoo Finance",
           "title": "川普表示對簽署晶片出口管制法案猶豫不決",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRG5ndkFpRDZLazdoTGV6elNnZnptV0I5UHp3STdHVXU1dFpzUUtOYl9oNVRJc2tmallWSTg3elVOSHhtTVNpQTlENWV3WFVHYWU4ZEF1TWhrT0RXQ2VtX3MweE5IRU54WGJGeGMzTFowQ2dyNTAtRURhSU1HdUdfMmMxbHlNMHdUTVF1TDJ1dVljdDZJdmZiM29TdnZMUmxxZ1lqSS13WEdqNE9VWkNDeEdEbUlfN0I5OWpv?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美國最大的電網監管機構呼籲停止資料中心連線",
-      "summary": [
-        "Bloomberg Tech：美國最大的電網監管機構呼籲停止資料中心連線",
-        "Investing.com：根據彭博社報道，PJM 電網監管機構敦促停止新的資料中心連線"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "美國最大的電網監管機構呼籲停止資料中心連線",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
-        },
-        {
-          "source": "Investing.com",
-          "title": "根據彭博社報道，PJM 電網監管機構敦促停止新的資料中心連線",
-          "url": "https://www.investing.com/news/stock-market-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports-93CH-5101776"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
-      "summary": [
-        "NHK新聞：北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
-        "FT中文網：一週世界輿論聚焦：日本“無核三原則”與韓美關係的變遷"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "北韓安全檔案3：“日本超越‘自衛’，轉變為交戰國”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261223de96149"
-        },
-        {
-          "source": "FT中文網",
-          "title": "一週世界輿論聚焦：日本“無核三原則”與韓美關係的變遷",
-          "url": "https://www.ftchinese.com/story/1bba7bb3-ebce-4f46-8706-ca10d210d1c9"
         }
       ]
     }
