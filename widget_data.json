@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 11:26",
+  "updated_at": "2026-12-24 11:56",
   "taiwan": [
     {
       "rank": 1,
@@ -138,27 +138,6 @@
     },
     {
       "rank": 6,
-      "title": "美第3季GDP成長率維持4.3%　創3年來最快增速",
-      "summary": [
-        "經濟日報：美第3季GDP成長率維持4.3%　創3年來最快增速",
-        "自由時報：美國第3季GDP成長率終值4.3%　未修正符合市場預期"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美第3季GDP成長率維持4.3%　創3年來最快增速",
-          "url": "https://money.udn.com/money/story/5599/9959199"
-        },
-        {
-          "source": "自由時報",
-          "title": "美國第3季GDP成長率終值4.3%　未修正符合市場預期",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5682085"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "川普：美中貿易休戰延長6個月　避免關稅局勢升級",
       "summary": [
         "經濟日報：川普：美中貿易休戰延長6個月　避免關稅局勢升級",
@@ -175,6 +154,27 @@
           "source": "科技新報",
           "title": "川普：美中貿易休戰延長 6 個月，避免關稅局勢升級",
           "url": "https://technews.tw/2026/12/24/us-china-trade-truce-extended-by-six-months/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "美第3季GDP成長率維持4.3%　創3年來最快增速",
+      "summary": [
+        "經濟日報：美第3季GDP成長率維持4.3%　創3年來最快增速",
+        "自由時報：美國第3季GDP成長率終值4.3%　未修正符合市場預期"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美第3季GDP成長率維持4.3%　創3年來最快增速",
+          "url": "https://money.udn.com/money/story/5599/9959199"
+        },
+        {
+          "source": "自由時報",
+          "title": "美國第3季GDP成長率終值4.3%　未修正符合市場預期",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5682085"
         }
       ]
     },
@@ -249,7 +249,7 @@
       "summary": [
         "Financial Times：中美同意將貿易休戰期延長六個月",
         "NHK新聞：美國財長等透露中美貿易戰「休戰」同意延長6個月",
-        "MarketWatch：由於晶片出口法案的緊張局勢加劇，美國和中國將貿易休戰期延長六個月"
+        "Yahoo Finance：美國財政部表示，中美同意將貿易休戰再延長 6 個月。貝森特 說"
       ],
       "media_count": 5,
       "links": [
@@ -264,11 +264,6 @@
           "url": "https://news.web.nhk/newsweb/na/nd-20261224de96602"
         },
         {
-          "source": "MarketWatch",
-          "title": "由於晶片出口法案的緊張局勢加劇，美國和中國將貿易休戰期延長六個月",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcVJUTmFhZHhuczA3YWRmd2NIYlZMUDFva1JTb3p3eXlITzRHLU5XM1VYOFRidTFUd1dKMVhWNGVEVWxiUGg3RmRqLVZCaVBLZnJnUWhNVmR0eE0xemUxbFJlQW9UeTEwa3laTmFXZ3pRbi0zemNiaVQ3R0llTFJ6eHg4ZjVfVDdpWDRiMTl6NFViSF85QWh0QlRsLU8zWWFqY0EwbHo5Y3YzUExaODBMb21iS0JuODFRc0ttWU1CeEphV1dUWjU1ZzBkM3NfTGh0Vy1xbVF2OWhaeURVNHc?oc=5"
-        },
-        {
           "source": "Yahoo Finance",
           "title": "美國財政部表示，中美同意將貿易休戰再延長 6 個月。貝森特 說",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZlBkNmxqV2dUR3BSRV9MQ0kzbGk2Wm9TSkZOelJDX1pCeFVMMjByTXJ2QllIUWh5RVY3U2FqVWh6Qi1oNW42cEFJZTRRZ1VmWkNFWnA4R1ptNEpnTWRtWER3enA0ajFMb2NGVHhocWplZHpwS3ZyRmp5X3EtekNHaEViVzk3d0VXSzJLbXlSZTJLWVdqMmlGOWdzU25DaEh5RkdFbDZORXJiYlhqZF9tanRrVExGd04xMXo5bkxGNDR3M2EwM1U3Z0xvOWhncmZlOVhkdUxyZkFoMTR2X3dndA?oc=5"
@@ -277,6 +272,11 @@
           "source": "BBC World",
           "title": "中美貿易休戰期延長六個月",
           "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC中文",
+          "title": "美中同意貿易休戰期再延六個月",
+          "url": "https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -314,33 +314,6 @@
     },
     {
       "rank": 3,
-      "title": "中國考慮實施稀土出口禁令，美國股市上漲",
-      "summary": [
-        "Investing.com：中國考慮實施稀土出口禁令，美國股市上漲",
-        "The Guardian：據報道，美國限制人工智慧晶片後，中國考慮禁止稀土出口",
-        "Yahoo Finance：隨著美國晶片戰升級，中國考慮實施稀土出口禁令"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "中國考慮實施稀土出口禁令，美國股市上漲",
-          "url": "https://www.investing.com/news/stock-market-news/usar-jumps-as-china-eyes-rare-earth-export-ban-5102578"
-        },
-        {
-          "source": "The Guardian",
-          "title": "據報道，美國限制人工智慧晶片後，中國考慮禁止稀土出口",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1JMRFhNaGpaYms4X1U3QndJejJLX05CaFlkQzFEcjB3LTRQMDJEYWFWaF9pckVVUm04RWNla2ozS001RVMxT3dVWWF1REs3R3lyd0hIdkpSQ1lXRWVHSjNnRmF3NlJWbW56a1IwUm5Ha2FTcTM4RUphQld6bVJ5c3AwUFA3WGhibkFMa1FfYk5yUQ?oc=5"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "隨著美國晶片戰升級，中國考慮實施稀土出口禁令",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVlyTlhQLUs5T2FrZ3VRLUNQdHQ4N0xBeEd4MzVzWHA4RGh5dVZWWjA5eFU1NVlEUENWcXZJS0NVQmQycnBEWE5aeTlRay1oNTNjWmpUYXIxNkUtcl9BRGlLb2RxNTZBZzRFbkgwSEpiQ3FicGVIekNRZE9fWlFiNU5HQUVJMVljYkhCTi1ReWpvWDQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "SK 海力士將向人工智慧、半導體基金投資 100 億美元",
       "summary": [
         "Bloomberg Tech：SK 海力士將向人工智慧、半導體基金投資 100 億美元",
@@ -363,6 +336,27 @@
           "source": "韓聯社",
           "title": "SK海力士將向AI及半導體基金出資100億美元",
           "url": "https://cn.yna.co.kr/view/ACK20261224000600881"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "據報道，美國限制人工智慧晶片後，中國考慮禁止稀土出口",
+      "summary": [
+        "The Guardian：據報道，美國限制人工智慧晶片後，中國考慮禁止稀土出口",
+        "Yahoo Finance：隨著美國晶片戰升級，中國考慮實施稀土出口禁令"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "據報道，美國限制人工智慧晶片後，中國考慮禁止稀土出口",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1JMRFhNaGpaYms4X1U3QndJejJLX05CaFlkQzFEcjB3LTRQMDJEYWFWaF9pckVVUm04RWNla2ozS001RVMxT3dVWWF1REs3R3lyd0hIdkpSQ1lXRWVHSjNnRmF3NlJWbW56a1IwUm5Ha2FTcTM4RUphQld6bVJ5c3AwUFA3WGhibkFMa1FfYk5yUQ?oc=5"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "隨著美國晶片戰升級，中國考慮實施稀土出口禁令",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVlyTlhQLUs5T2FrZ3VRLUNQdHQ4N0xBeEd4MzVzWHA4RGh5dVZWWjA5eFU1NVlEUENWcXZJS0NVQmQycnBEWE5aeTlRay1oNTNjWmpUYXIxNkUtcl9BRGlLb2RxNTZBZzRFbkgwSEpiQ3FicGVIekNRZE9fWlFiNU5HQUVJMVljYkhCTi1ReWpvWDQ?oc=5"
         }
       ]
     },
