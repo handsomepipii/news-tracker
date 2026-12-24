@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-24 13:27",
+  "updated_at": "2026-12-24 13:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "北京報復美國加大晶片管制 擬禁稀土出口",
-      "summary": [
-        "經濟日報：北京報復美國加大晶片管制 擬禁稀土出口",
-        "工商時報：外媒：傳中國考慮全面禁止稀土出口反制美國晶片法案- 兩岸",
-        "ETtoday：報復美晶片法案！　傳中國稀土不排除禁止出口"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "北京報復美國加大晶片管制 擬禁稀土出口",
-          "url": "https://money.udn.com/money/story/5599/9959039"
-        },
-        {
-          "source": "工商時報",
-          "title": "外媒：傳中國考慮全面禁止稀土出口反制美國晶片法案- 兩岸",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kTDdqTm9nMzRudndua0t2QjQtSmg4bkFDdjNXRmtjVklLWFE4ME1VemJOaDZVOS1YNDlaT1Q4Y3pzZUF3SEx3bXJ2WDA1N0NrVmRndlpFV3dQakVOMjFV?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "報復美晶片法案！　傳中國稀土不排除禁止出口",
-          "url": "https://www.ettoday.net/news/20261224/3293887.htm"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "馬斯克打造光明之路　「盲視」首植人體只待核准",
       "summary": [
         "自由時報：馬斯克打造光明之路　「盲視」首植人體只待核准",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "紐時：SpaceX明年預計採購2500億美元輝達晶片",
       "summary": [
         "經濟日報：紐時：SpaceX明年預計採購2500億美元輝達晶片",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "美財長：美中同意貿易休戰延長至明年7月10日",
       "summary": [
         "自由時報：美財長：美中同意貿易休戰延長至明年7月10日",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "SpaceX坦承對烏克蘭星鏈限速　為保護平民已區域性解除",
       "summary": [
         "自由時報：SpaceX坦承對烏克蘭星鏈限速　為保護平民已區域性解除",
@@ -137,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "川普：美中貿易休戰延長6個月　避免關稅局勢升級",
       "summary": [
         "經濟日報：川普：美中貿易休戰延長6個月　避免關稅局勢升級",
@@ -158,7 +131,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "美第3季GDP成長率維持4.3%　創3年來最快增速",
       "summary": [
         "經濟日報：美第3季GDP成長率維持4.3%　創3年來最快增速",
@@ -179,7 +152,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "焦點股》北極星藥業-KY：賣廠利多出盡 股價一度跌停",
       "summary": [
         "自由時報：焦點股》北極星藥業-KY：賣廠利多出盡 股價一度跌停",
@@ -200,7 +173,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "南韓世紀離婚案纏訟9年多定讞！SK會長崔泰源須付前妻230億現金",
       "summary": [
         "經濟日報：南韓世紀離婚案纏訟9年多定讞！SK會長崔泰源須付前妻230億現金",
@@ -221,7 +194,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "新加坡巴士衝撞45車釀21傷  警開槍制止駕駛中彈身亡",
       "summary": [
         "自由時報：新加坡巴士衝撞45車釀21傷  警開槍制止駕駛中彈身亡",
@@ -238,6 +211,27 @@
           "source": "經濟日報",
           "title": "新加坡巴士衝撞45車釀21傷 警開槍制止駕駛中彈身亡",
           "url": "https://money.udn.com/money/story/5599/9960019"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美議員警告：美若對古巴動武　恐給中國犯臺理由",
+      "summary": [
+        "自由時報：美議員警告：美若對古巴動武　恐給中國犯臺理由",
+        "經濟日報：美議員警告：美若對古巴動武　恐給中國犯臺理由"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美議員警告：美若對古巴動武　恐給中國犯臺理由",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5682134"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美議員警告：美若對古巴動武　恐給中國犯臺理由",
+          "url": "https://money.udn.com/money/story/5599/9959151"
         }
       ]
     }
@@ -389,27 +383,6 @@
     },
     {
       "rank": 6,
-      "title": "川普將簽署農業法案成為法律，鞏固農業安全網並推遲 SNAP 削減",
-      "summary": [
-        "CNBC：川普將簽署農業法案成為法律，鞏固農業安全網並推遲 SNAP 削減",
-        "Washington Post：川普簽署農業法案，增加針對食品券詐欺的命令"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "川普將簽署農業法案成為法律，鞏固農業安全網並推遲 SNAP 削減",
-          "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
-        },
-        {
-          "source": "Washington Post",
-          "title": "川普簽署農業法案，增加針對食品券詐欺的命令",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblJnNllKSlZ1R1VkNjllWFhZZzN3dmRaLXBJa1AzblBSZlBacFBmWTFCdkVkUkZhX2NqaU4tMUlsYVVqQmRpU3JPUFladUV4bXladzBjZnVPeFd3OVVoX3hEb2lFREE4OFI1Q3VIRm9JTTRfdkk1M0Jwd0VvNVBIX0pEaFB4N3lHV3ktam5abUp6cHprQXlINGQ1OHp2RklrQml1NUM1YlZRQUs4c2tLc3BuZjJ2dUIy?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "SpaceX 提供有關烏克蘭星鏈爭議的更多細節",
       "summary": [
         "Bloomberg Markets：SpaceX 提供有關烏克蘭星鏈爭議的更多細節",
@@ -430,7 +403,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美一名法官暫停特朗普政府驅逐索馬利亞難民的計畫",
       "summary": [
         "法廣RFI：美一名法官暫停特朗普政府驅逐索馬利亞難民的計畫",
@@ -451,7 +424,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "聖誕季最繁忙出行日    風暴致美交通混亂  多處停電",
       "summary": [
         "法廣RFI：聖誕季最繁忙出行日    風暴致美交通混亂  多處停電",
@@ -472,7 +445,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "OpenAI 在更嚴格的控制下恢復使用實驗性人工智慧",
       "summary": [
         "Bloomberg Tech：OpenAI 在更嚴格的控制下恢復使用實驗性人工智慧",
@@ -489,6 +462,27 @@
           "source": "Investing.com",
           "title": "OpenAI 將在更嚴格的限制下恢復實驗性人工智慧使用",
           "url": "https://www.investing.com/news/stock-market-news/openai-to-resume-experimental-ai-use-under-tighter-restrictions-5103651"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中美貿易休戰延長提振市場情緒，亞洲股市上漲",
+      "summary": [
+        "Investing.com：中美貿易休戰延長提振市場情緒，亞洲股市上漲",
+        "Bloomberg Markets：中美貿易休戰、科技股上漲提振市場情緒"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "中美貿易休戰延長提振市場情緒，亞洲股市上漲",
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "中美貿易休戰、科技股上漲提振市場情緒",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-asia-trade-12-24-2026-video"
         }
       ]
     }
