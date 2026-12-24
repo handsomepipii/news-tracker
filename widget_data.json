@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 01:56",
+  "updated_at": "2026-12-25 02:26",
   "taiwan": [
     {
       "rank": 1,
@@ -307,48 +307,6 @@
     },
     {
       "rank": 4,
-      "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
-      "summary": [
-        "BBC中文：新加坡快速公路爆追截 警察擊斃巴士司機",
-        "BBC World：新加坡巴士司機在高速公路上發生戲劇性追逐後被警察擊斃"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
-          "url": "https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "title": "新加坡巴士司機在高速公路上發生戲劇性追逐後被警察擊斃",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
-      "summary": [
-        "BBC World：烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
-        "Financial Times：俄羅斯和烏克蘭開始假期停火"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Financial Times",
-          "title": "俄羅斯和烏克蘭開始假期停火",
-          "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "美中延長貿易休戰六個月",
       "summary": [
         "法廣RFI：美中延長貿易休戰六個月",
@@ -369,7 +327,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "孟加拉購20架中國戰機",
       "summary": [
         "法廣RFI：孟加拉購20架中國戰機",
@@ -390,7 +348,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "隨著中美貿易休戰的延長，新興市場股票和貨幣上漲",
+      "summary": [
+        "Bloomberg Markets：隨著中美貿易休戰的延長，新興市場股票和貨幣上漲",
+        "WSJ Markets：貿易休戰有助於擴大股市漲勢"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "隨著中美貿易休戰的延長，新興市場股票和貨幣上漲",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended"
+        },
+        {
+          "source": "WSJ Markets",
+          "title": "貿易休戰有助於擴大股市漲勢",
+          "url": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "中美貿易休戰提振市場情緒，美國股指期貨小幅走高",
       "summary": [
         "Investing.com：中美貿易休戰提振市場情緒，美國股指期貨小幅走高",
@@ -407,6 +386,27 @@
           "source": "Bloomberg Markets",
           "title": "中美貿易休戰延長後股市小幅走高",
           "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "俄羅斯和烏克蘭開始假期停火",
+      "summary": [
+        "Financial Times：俄羅斯和烏克蘭開始假期停火",
+        "Washington Post：假期停火幾小時後，烏克蘭和俄羅斯指控違反協議"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "俄羅斯和烏克蘭開始假期停火",
+          "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Washington Post",
+          "title": "假期停火幾小時後，烏克蘭和俄羅斯指控違反協議",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVdaQUZ0NTdtSDZuak9tUUpCUl9meFpBU0NhajZmR2pRR2dCVHZrd1lPU05RdDNzeE5EUHFqbnRBTVIxSkNIdWJDaHZTdnpkdUhiSzlvT3pQX2t6OEVhT1VITXcwbGhHeXN2RW9HWW9PajdrVVFJM3VWRkJDdUFadWZYMUxkS0gtdEh1YWE0aEFnN0RLYWlPVU1TQkJjemktS3N6a1FBSUZvZWZ5cmxj?oc=5"
         }
       ]
     },
