@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 19:57",
+  "updated_at": "2026-12-24 20:28",
   "taiwan": [
     {
       "rank": 1,
@@ -57,6 +57,33 @@
     },
     {
       "rank": 3,
+      "title": "SK海力士砸100億美元 投資AI和半導體",
+      "summary": [
+        "自由時報：SK海力士砸100億美元 投資AI和半導體",
+        "經濟日報：SK海力士宣佈2027年投資100億美元　佈局AI與半導體",
+        "科技新報：SK 海力士宣佈 2027 年投資 100 億美元，佈局 AI 與半導體"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "SK海力士砸100億美元 投資AI和半導體",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5682169"
+        },
+        {
+          "source": "經濟日報",
+          "title": "SK海力士宣佈2027年投資100億美元　佈局AI與半導體",
+          "url": "https://money.udn.com/money/story/5599/9959705"
+        },
+        {
+          "source": "科技新報",
+          "title": "SK 海力士宣佈 2027 年投資 100 億美元，佈局 AI 與半導體",
+          "url": "https://technews.tw/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "臺大醫院突響緊急廣播！醫師全身染血倒宿舍 尚未脫離險境",
       "summary": [
         "TVBS新聞：臺大醫院突響緊急廣播！醫師全身染血倒宿舍 尚未脫離險境",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "川普：美中貿易休戰延長6個月　避免關稅局勢升級",
       "summary": [
         "經濟日報：川普：美中貿易休戰延長6個月　避免關稅局勢升級",
@@ -104,7 +131,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "焦點股》北極星藥業-KY：賣廠利多出盡 股價一度跌停",
       "summary": [
         "自由時報：焦點股》北極星藥業-KY：賣廠利多出盡 股價一度跌停",
@@ -125,7 +152,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "新加坡巴士衝撞45車釀21傷  警開槍制止駕駛中彈身亡",
       "summary": [
         "自由時報：新加坡巴士衝撞45車釀21傷  警開槍制止駕駛中彈身亡",
@@ -146,86 +173,65 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "耶誕休戰前俄羅斯空襲烏克蘭  教宗致電澤倫斯基聲援",
+      "rank": 8,
+      "title": "聯合國秘書長接班陷僵　波拉德暫代領導人至明年2月底",
       "summary": [
-        "自由時報：耶誕休戰前俄羅斯空襲烏克蘭  教宗致電澤倫斯基聲援",
-        "經濟日報：耶誕休戰前俄羅斯空襲烏克蘭 教宗致電澤倫斯基聲援"
+        "自由時報：聯合國秘書長接班陷僵　波拉德暫代領導人至明年2月底",
+        "經濟日報：聯合國秘書長接班陷僵　波拉德暫代領導人至明年2月底"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "耶誕休戰前俄羅斯空襲烏克蘭  教宗致電澤倫斯基聲援",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5682167"
+          "title": "聯合國秘書長接班陷僵　波拉德暫代領導人至明年2月底",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5682180"
         },
         {
           "source": "經濟日報",
-          "title": "耶誕休戰前俄羅斯空襲烏克蘭 教宗致電澤倫斯基聲援",
-          "url": "https://money.udn.com/money/story/5599/9959299"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "警車闖紅燈撞死男大生！　石明謹嘆這3件事推了一把",
-      "summary": [
-        "ETtoday：警車闖紅燈撞死男大生！　石明謹嘆這3件事推了一把",
-        "自由時報：警車鳴笛闖紅燈撞死男大生　劉世芳：若涉國賠將尊重"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "警車闖紅燈撞死男大生！　石明謹嘆這3件事推了一把",
-          "url": "https://www.ettoday.net/news/20261224/3293911.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "警車鳴笛闖紅燈撞死男大生　劉世芳：若涉國賠將尊重",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682286"
+          "title": "聯合國秘書長接班陷僵　波拉德暫代領導人至明年2月底",
+          "url": "https://money.udn.com/money/story/5599/9959319"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "消失34年！　「臺灣酒井法子」變法官",
+      "title": "美國能源部祭新規　擬限制中俄等電網裝置進口",
       "summary": [
-        "ETtoday：消失34年！　「臺灣酒井法子」變法官",
-        "自由時報：法官化身精算師？ 算林信吾7旬出獄！遊毓蘭氣炸"
+        "經濟日報：美國能源部祭新規　擬限制中俄等電網裝置進口",
+        "MoneyDJ理財網：美擬祭新規，限制進口中俄等國電網裝置"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "消失34年！　「臺灣酒井法子」變法官",
-          "url": "https://www.ettoday.net/news/20261224/3293900.htm"
+          "source": "經濟日報",
+          "title": "美國能源部祭新規　擬限制中俄等電網裝置進口",
+          "url": "https://money.udn.com/money/story/5599/9959362"
         },
         {
-          "source": "自由時報",
-          "title": "法官化身精算師？ 算林信吾7旬出獄！遊毓蘭氣炸",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5682586"
+          "source": "MoneyDJ理財網",
+          "title": "美擬祭新規，限制進口中俄等國電網裝置",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQnpfQjFJQmR4RHd2NFVVNHp3OXZQQnk0U0dfTXdwbEdsUUlkS2FHSWVhR1pZNmlXdVBIU2VzdnlLQWtIVG15MDBLUy1rM1g4WmxSbERlaW1taVVjeEdabHBvZWk5NmJ6d3dUeFBpajEyckpTREk1TzZRX045QjRWLXo5OVE4R0JxS3c4dkpnUldEdw?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "SpaceX證實曾對烏克蘭星鏈限速！　原因曝光",
+      "title": "避開勞動節示威爭議　法國2027年總統大選提前一週登場",
       "summary": [
-        "ETtoday：SpaceX證實曾對烏克蘭星鏈限速！　原因曝光",
-        "經濟日報：SpaceX 披露烏克蘭星鏈限速事件更多細節"
+        "自由時報：避開勞動節示威爭議　法國2027年總統大選提前一週登場",
+        "經濟日報：避開勞動節示威爭議　法國2027年總統大選提前一週登場"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "SpaceX證實曾對烏克蘭星鏈限速！　原因曝光",
-          "url": "https://www.ettoday.net/news/20261224/3293902.htm"
+          "source": "自由時報",
+          "title": "避開勞動節示威爭議　法國2027年總統大選提前一週登場",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5682239"
         },
         {
           "source": "經濟日報",
-          "title": "SpaceX 披露烏克蘭星鏈限速事件更多細節",
-          "url": "https://money.udn.com/money/story/5599/9959202"
+          "title": "避開勞動節示威爭議　法國2027年總統大選提前一週登場",
+          "url": "https://money.udn.com/money/story/5599/9959417"
         }
       ]
     }
@@ -236,20 +242,15 @@
       "title": "中美貿易休戰期延長六個月",
       "summary": [
         "BBC World：中美貿易休戰期延長六個月",
-        "Yahoo Finance：川普稱中美同意將貿易休戰再延長六個月",
-        "BBC中文：美中同意貿易休戰期再延六個月"
+        "BBC中文：美中同意貿易休戰期再延六個月",
+        "Bloomberg Markets：美國稱中國貿易休戰期延長六個月"
       ],
-      "media_count": 5,
+      "media_count": 4,
       "links": [
         {
           "source": "BBC World",
           "title": "中美貿易休戰期延長六個月",
           "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "川普稱中美同意將貿易休戰再延長六個月",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVgzWU5BeTBzbFlJUTM5blRtZ2w5eE1sTnJ6anZWX0RrbnhKN0R6cDl4MkFGNVNXMkNDaTV2bGpHR0I2bEJsaTFyVmlFSGxub0JwaG9CcUFTTWhqNnFrMkMxVUpEYWZtdmpPZ0UtTkd5LV9ZR2kxdk9yY0FIWnREdzlVQm9ITlRBX2JXb3BqRFR3UnpfRmxxVS0wamZtbk13dkRESGpnVURnZnA3QjNWbmhyejJnTGUxM2hnY0ZHWkEyUS1VY2QwQy11TFQ?oc=5"
         },
         {
           "source": "BBC中文",
@@ -312,48 +313,6 @@
     },
     {
       "rank": 4,
-      "title": "馬斯克旗下 SpaceX 表示，因無人機使用而限制烏克蘭境內的 Starlink",
-      "summary": [
-        "BBC World：馬斯克旗下 SpaceX 表示，因無人機使用而限制烏克蘭境內的 Starlink",
-        "The Guardian：SpaceX 表示，由於未經授權使用無人機，其在烏克蘭的 Starlink 速度減慢"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "馬斯克旗下 SpaceX 表示，因無人機使用而限制烏克蘭境內的 Starlink",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "The Guardian",
-          "title": "SpaceX 表示，由於未經授權使用無人機，其在烏克蘭的 Starlink 速度減慢",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGg4T0VTYXBlYnhRRkV1X2dVcXZyVHBodXBZVVVSbXdpOUxVbUhUdHowU3hGRU02UlJiaGRJS2c3ZXFnRTU5WGlCczRITkZod3JBZ08zTWNHaXJBU1dxQTBwWkpvS0t1LUtFbWNJaE5LQ3puMmFDRmdkejhKRHUxSW5WaTRJMGdD?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "SK海力士將投資100億美元人工智慧、半導體基金",
-      "summary": [
-        "Investing.com：SK海力士將投資100億美元人工智慧、半導體基金",
-        "韓聯社：SK海力士將向AI及半導體基金出資100億美元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "SK海力士將投資100億美元人工智慧、半導體基金",
-          "url": "https://www.investing.com/news/stock-market-news/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund-5103379"
-        },
-        {
-          "source": "韓聯社",
-          "title": "SK海力士將向AI及半導體基金出資100億美元",
-          "url": "https://cn.yna.co.kr/view/ACK20261224000600881"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "OpenAI 在更嚴格的控制下恢復使用實驗性人工智慧",
       "summary": [
         "Bloomberg Tech：OpenAI 在更嚴格的控制下恢復使用實驗性人工智慧",
@@ -374,7 +333,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "中美貿易休戰面臨晶片出口管制阻力",
       "summary": [
         "Bloomberg Tech：中美貿易休戰面臨晶片出口管制阻力",
@@ -395,7 +354,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "新加坡將對Megaspeed調查提出刑事指控",
       "summary": [
         "Bloomberg Tech：新加坡將對Megaspeed調查提出刑事指控",
@@ -416,7 +375,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
       "summary": [
         "BBC中文：新加坡快速公路爆追截 警察擊斃巴士司機",
@@ -437,7 +396,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
       "summary": [
         "BBC World：烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
@@ -454,6 +413,42 @@
           "source": "Financial Times",
           "title": "俄羅斯和烏克蘭開始假期停火",
           "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "孟加拉購20架中國戰機",
+      "summary": [
+        "法廣RFI：孟加拉購20架中國戰機",
+        "德國之聲：孟加拉國訂購20架中國戰機"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "孟加拉購20架中國戰機",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261224-%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%B3%BC20%E6%9E%B6%E4%B8%AD%E5%9C%8B%E6%88%B0%E6%A9%9F"
+        },
+        {
+          "source": "德國之聲",
+          "title": "孟加拉國訂購20架中國戰機",
+          "url": "https://www.dw.com/zh/孟加拉国订购20架中国战机/a-80292176?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "梁傑財之死令我最難以釋懷的一點- 紐約時報中文網",
+      "summary": [
+        "紐約時報中文：梁傑財之死令我最難以釋懷的一點- 紐約時報中文網"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "紐約時報中文",
+          "title": "梁傑財之死令我最難以釋懷的一點- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdllvR2haYzV2SHNpcGdOM3VjWno0MzUtZFF6QVhHQ1NnTnhwTEJWZlNEQVZYdnNMWnEzX0hZdU1HSVdTdTJFZXdFZjcyYUs1MUJ1ZjBmODhKVW5uVThrcjQ4a09seWVMb0JkeDR2ZUl3bUJDcThiaDNfaDVsekVDSg?oc=5"
         }
       ]
     }
