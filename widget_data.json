@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 16:26",
+  "updated_at": "2026-12-24 16:56",
   "taiwan": [
     {
       "rank": 1,
@@ -414,6 +414,27 @@
     },
     {
       "rank": 8,
+      "title": "新加坡將對Megaspeed調查提出刑事指控",
+      "summary": [
+        "Bloomberg Tech：新加坡將對Megaspeed調查提出刑事指控",
+        "法廣RFI：新加坡擴大晶片案調查 將起訴Megaspeed"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "新加坡將對Megaspeed調查提出刑事指控",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "新加坡擴大晶片案調查 將起訴Megaspeed",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261224-%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%93%B4%E5%A4%A7%E8%8A%AF%E7%89%87%E6%A1%88%E8%AA%BF%E6%9F%A5-%E5%B0%87%E8%B5%B7%E8%A8%B4megaspeed"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
       "summary": [
         "BBC中文：新加坡快速公路爆追截 警察擊斃巴士司機",
@@ -434,7 +455,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "隨著美國晶片戰升級，中國考慮實施稀土出口禁令",
       "summary": [
         "Yahoo Finance：隨著美國晶片戰升級，中國考慮實施稀土出口禁令"
@@ -445,21 +466,6 @@
           "source": "Yahoo Finance",
           "title": "隨著美國晶片戰升級，中國考慮實施稀土出口禁令",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVlyTlhQLUs5T2FrZ3VRLUNQdHQ4N0xBeEd4MzVzWHA4RGh5dVZWWjA5eFU1NVlEUENWcXZJS0NVQmQycnBEWE5aeTlRay1oNTNjWmpUYXIxNkUtcl9BRGlLb2RxNTZBZzRFbkgwSEpiQ3FicGVIekNRZE9fWlFiNU5HQUVJMVljYkhCTi1ReWpvWDQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "梁傑財之死令我最難以釋懷的一點- 紐約時報中文網",
-      "summary": [
-        "紐約時報中文：梁傑財之死令我最難以釋懷的一點- 紐約時報中文網"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "紐約時報中文",
-          "title": "梁傑財之死令我最難以釋懷的一點- 紐約時報中文網",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdllvR2haYzV2SHNpcGdOM3VjWno0MzUtZFF6QVhHQ1NnTnhwTEJWZlNEQVZYdnNMWnEzX0hZdU1HSVdTdTJFZXdFZjcyYUs1MUJ1ZjBmODhKVW5uVThrcjQ4a09seWVMb0JkeDR2ZUl3bUJDcThiaDNfaDVsekVDSg?oc=5"
         }
       ]
     }
