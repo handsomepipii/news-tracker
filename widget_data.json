@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 15:56",
+  "updated_at": "2026-12-24 16:26",
   "taiwan": [
     {
       "rank": 1,
@@ -195,27 +195,6 @@
     },
     {
       "rank": 9,
-      "title": "俄軍耶誕停火前發動攻擊　紅十字會基輔總部陷火海",
-      "summary": [
-        "自由時報：俄軍耶誕停火前發動攻擊　紅十字會基輔總部陷火海",
-        "經濟日報：俄軍耶誕停火前發動攻擊　紅十字會基輔總部陷火海"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "俄軍耶誕停火前發動攻擊　紅十字會基輔總部陷火海",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5682142"
-        },
-        {
-          "source": "經濟日報",
-          "title": "俄軍耶誕停火前發動攻擊　紅十字會基輔總部陷火海",
-          "url": "https://money.udn.com/money/story/5599/9959183"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "報復美晶片法案！　傳中國稀土不排除禁止出口",
       "summary": [
         "ETtoday：報復美晶片法案！　傳中國稀土不排除禁止出口",
@@ -232,6 +211,27 @@
           "source": "MoneyDJ理財網",
           "title": "反制美晶片管制 傳中國醞釀全面禁止稀土出口",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWklYWURzc09jNTBQMFFSZmlUMEVEWGQzTG40dXNmWGVFMnBFY0FVOXMyUEhRUHd6N0JIN3NDNFJ4QmFXQjRzQTV2c0VOZmp6eTd5LS16QUJSMXRsMlpRMlJ4UzJuY3h5bHkwZFZWZlJndjREUjNleUVEYXF6RGNVRVFqU2RkN1RfbVVqYW83SkNpUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "輝達帶動晶片股走揚　美股收紅費半漲逾1.7%",
+      "summary": [
+        "經濟日報：輝達帶動晶片股走揚　美股收紅費半漲逾1.7%",
+        "自由時報：輝達帶動晶片股走揚　美股收紅費半漲逾1.7%"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "輝達帶動晶片股走揚　美股收紅費半漲逾1.7%",
+          "url": "https://money.udn.com/money/story/123398/9959208"
+        },
+        {
+          "source": "自由時報",
+          "title": "輝達帶動晶片股走揚　美股收紅費半漲逾1.7%",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5682146"
         }
       ]
     }
