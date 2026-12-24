@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 08:27",
+  "updated_at": "2026-12-24 08:56",
   "taiwan": [
     {
       "rank": 1,
@@ -84,6 +84,33 @@
     },
     {
       "rank": 4,
+      "title": "SpaceX坦承對烏克蘭星鏈限速　為保護平民已區域性解除",
+      "summary": [
+        "自由時報：SpaceX坦承對烏克蘭星鏈限速　為保護平民已區域性解除",
+        "經濟日報：SpaceX坦承對烏克蘭星鏈限速　為保護平民已區域性解除",
+        "科技新報：SpaceX 坦承對烏克蘭星鏈限速，為保護平民已區域性解除"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "SpaceX坦承對烏克蘭星鏈限速　為保護平民已區域性解除",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5682148"
+        },
+        {
+          "source": "經濟日報",
+          "title": "SpaceX坦承對烏克蘭星鏈限速　為保護平民已區域性解除",
+          "url": "https://money.udn.com/money/story/5599/9959248"
+        },
+        {
+          "source": "科技新報",
+          "title": "SpaceX 坦承對烏克蘭星鏈限速，為保護平民已區域性解除",
+          "url": "https://technews.tw/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "美11月核心PCE創3年新高 加劇聯準會明年升息壓力",
       "summary": [
         "自由時報：美11月核心PCE創3年新高 加劇聯準會明年升息壓力",
@@ -104,7 +131,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "美國第3季GDP成長率終值4.3%　未修正符合市場預期",
       "summary": [
         "經濟日報：美國第3季GDP成長率終值4.3%　未修正符合市場預期",
@@ -125,7 +152,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "新潮流通吃！康裕成搭配張勝富 出戰高雄議長副議長",
       "summary": [
         "自由時報：新潮流通吃！康裕成搭配張勝富 出戰高雄議長副議長",
@@ -146,7 +173,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "SpaceX星艦第16次試飛 首度完成回收上下節火箭創舉",
       "summary": [
         "公視新聞：SpaceX星艦第16次試飛 首度完成回收上下節火箭創舉",
@@ -167,7 +194,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "不畏遭出征！凃二姊現身正義守夜獲掌聲　籲不放棄：直到制度改變",
       "summary": [
         "ETtoday：不畏遭出征！凃二姊現身正義守夜獲掌聲　籲不放棄：直到制度改變",
@@ -188,7 +215,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "天氣預報/寒流來了！氣溫驟降剩6度「最濕冷時間曝」，聖誕節天氣、 全臺變天時段出爐",
       "summary": [
         "風傳媒：天氣預報/寒流來了！氣溫驟降剩6度「最濕冷時間曝」，聖誕節天氣、 全臺變天時段出爐",
@@ -205,27 +232,6 @@
           "source": "商業周刊",
           "title": "聖誕節寒流恐來襲！低溫探9度、連假哪天最冷？一週天氣一次看",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mM1E2OFdDb3kwVmxtUmk3MmJqcEdZU0xNYWlmdjhMWEtxVUtXaFJwbGxwaEx0NllwektDdmlkTU1BZFQxakJQVTF2UWd3V1QtMjgwQ096dmRROF9hN3V4MVlB?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "韓國174個公共機構將遷往地方　央行員工走上街頭抗議",
-      "summary": [
-        "自由時報：韓國174個公共機構將遷往地方　央行員工走上街頭抗議",
-        "經濟日報：韓國174個公共機構將遷往地方　央行員工走上街頭抗議"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "韓國174個公共機構將遷往地方　央行員工走上街頭抗議",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5682058"
-        },
-        {
-          "source": "經濟日報",
-          "title": "韓國174個公共機構將遷往地方　央行員工走上街頭抗議",
-          "url": "https://money.udn.com/money/story/5599/9958824"
         }
       ]
     }
@@ -297,33 +303,6 @@
     },
     {
       "rank": 3,
-      "title": "美國新屋銷售跌至四年來最低水平",
-      "summary": [
-        "Bloomberg Markets：美國新屋銷售跌至四年來最低水平",
-        "CNBC：美國11月新屋銷售跌至四年多低點",
-        "Financial Times：美國新屋銷售跌至四年低點"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "美國新屋銷售跌至四年來最低水平",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022"
-        },
-        {
-          "source": "CNBC",
-          "title": "美國11月新屋銷售跌至四年多低點",
-          "url": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html"
-        },
-        {
-          "source": "Financial Times",
-          "title": "美國新屋銷售跌至四年低點",
-          "url": "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "中國考慮實施稀土出口禁令，美國股市上漲",
       "summary": [
         "Investing.com：中國考慮實施稀土出口禁令，美國股市上漲",
@@ -346,6 +325,33 @@
           "source": "Yahoo Finance",
           "title": "隨著美國晶片戰升級，中國考慮實施稀土出口禁令",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVlyTlhQLUs5T2FrZ3VRLUNQdHQ4N0xBeEd4MzVzWHA4RGh5dVZWWjA5eFU1NVlEUENWcXZJS0NVQmQycnBEWE5aeTlRay1oNTNjWmpUYXIxNkUtcl9BRGlLb2RxNTZBZzRFbkgwSEpiQ3FicGVIekNRZE9fWlFiNU5HQUVJMVljYkhCTi1ReWpvWDQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "美國新屋銷售跌至四年來最低水平",
+      "summary": [
+        "Bloomberg Markets：美國新屋銷售跌至四年來最低水平",
+        "CNBC：美國11月新屋銷售跌至四年多低點",
+        "Financial Times：美國新屋銷售跌至四年低點"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "美國新屋銷售跌至四年來最低水平",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022"
+        },
+        {
+          "source": "CNBC",
+          "title": "美國11月新屋銷售跌至四年多低點",
+          "url": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html"
+        },
+        {
+          "source": "Financial Times",
+          "title": "美國新屋銷售跌至四年低點",
+          "url": "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1"
         }
       ]
     },
