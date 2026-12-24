@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 02:56",
+  "updated_at": "2026-12-25 03:26",
   "taiwan": [
     {
       "rank": 1,
@@ -57,27 +57,6 @@
     },
     {
       "rank": 3,
-      "title": "黃仁勳與馬斯克交情逾10年　事業緊密相互依賴卻也因定價生摩擦",
-      "summary": [
-        "經濟日報：黃仁勳與馬斯克交情逾10年　事業緊密相互依賴卻也因定價生摩擦",
-        "科技新報：黃仁勳與馬斯克 10 年情誼，合作密切卻因定價生摩擦"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "黃仁勳與馬斯克交情逾10年　事業緊密相互依賴卻也因定價生摩擦",
-          "url": "https://money.udn.com/money/story/5599/9960401"
-        },
-        {
-          "source": "科技新報",
-          "title": "黃仁勳與馬斯克 10 年情誼，合作密切卻因定價生摩擦",
-          "url": "https://technews.tw/2026/12/24/jensen-huang-elon-musk-friendship-collaboration-pricing-friction/"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "2大條件皆吻合！他曾預言金融海嘯 警告AI產業正重蹈覆轍",
       "summary": [
         "經濟日報：2大條件皆吻合！他曾預言金融海嘯 警告AI產業正重蹈覆轍",
@@ -98,7 +77,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "交通部終於放行，特斯拉 FSD 改名 TAD 展開道路測試",
       "summary": [
         "科技新報：交通部終於放行，特斯拉 FSD 改名 TAD 展開道路測試",
@@ -119,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "金融時報：美企買回1.2兆美元庫藏股　金額創新高",
       "summary": [
         "經濟日報：金融時報：美企買回1.2兆美元庫藏股　金額創新高",
@@ -140,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "入冬首波寒流報到 林保署：登能高越嶺應備妥「雪季3寶」",
       "summary": [
         "自由時報：入冬首波寒流報到 林保署：登能高越嶺應備妥「雪季3寶」",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "特斯拉宣佈正式啟動TAD智慧輔助駕駛在臺道路測試 明年Q1送審",
       "summary": [
         "工商時報：特斯拉宣佈正式啟動TAD智慧輔助駕駛在臺道路測試 明年Q1送審",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "臺大醫院意外！住院醫師倒臥男宿舍頸部大量出血搶救中- 社會",
       "summary": [
         "中時新聞：臺大醫院意外！住院醫師倒臥男宿舍頸部大量出血搶救中- 社會",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "技嘉葉培城：年底小逆風沒在怕 明年仍高度成長",
       "summary": [
         "自由時報：技嘉葉培城：年底小逆風沒在怕 明年仍高度成長",
@@ -220,6 +199,27 @@
           "source": "科技新報",
           "title": "遭遇逆風，技嘉葉培城喊沒有在怕：明年仍要高度成長",
           "url": "https://finance.technews.tw/2026/12/24/2026-gigabyte/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "首波寒流到！週五白天氣溫一路降 先濕後乾「低溫剩8度」",
+      "summary": [
+        "自由時報：首波寒流到！週五白天氣溫一路降 先濕後乾「低溫剩8度」",
+        "風傳媒：天氣預報/寒流來了全臺變天！降溫轉濕冷「氣溫暴跌探6度以下」， 雨下最大時間曝"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "首波寒流到！週五白天氣溫一路降 先濕後乾「低溫剩8度」",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5682984"
+        },
+        {
+          "source": "風傳媒",
+          "title": "天氣預報/寒流來了全臺變天！降溫轉濕冷「氣溫暴跌探6度以下」， 雨下最大時間曝",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Wa29IejVKMldwMjZlaXVMWU9uNVd4Y0NTOUthQUtQVEIwX0dIQk9Lc3dVZ2VHaDJjRkZVaEZrcmtTeUc2bjFhTlQwR0YzTGZr?oc=5"
         }
       ]
     }
@@ -328,6 +328,27 @@
     },
     {
       "rank": 5,
+      "title": "川普稱 NVIDIA 的 Blackwell“15 分鐘內就會過時”，因為他的低端晶片間距與最大晶圓、矽 DRM 和中國稀土最後期限相衝突",
+      "summary": [
+        "Wccftech：川普稱 NVIDIA 的 Blackwell“15 分鐘內就會過時”，因為他的低端晶片間距與最大晶圓、矽 DRM 和中國稀土最後期限相衝突",
+        "Yahoo Finance：唐納德·川普（Donald Trump）在談到 NVIDIA 的 Blackwell 晶片時表示，「15 分鐘內就會過時」。由於他推遲了晶片出口計劃，該股在一週內飆升了 15%"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Wccftech",
+          "title": "川普稱 NVIDIA 的 Blackwell“15 分鐘內就會過時”，因為他的低端晶片間距與最大晶圓、矽 DRM 和中國稀土最後期限相衝突",
+          "url": "https://wccftech.com/trump-nvidia-blackwell-obsolete-15-minutes-chip-export-controls-china/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "唐納德·川普（Donald Trump）在談到 NVIDIA 的 Blackwell 晶片時表示，「15 分鐘內就會過時」。由於他推遲了晶片出口計劃，該股在一週內飆升了 15%",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQks3bXJHeVNsdkkyS3ZzaXpVaThDejd2V0lTT2tTY3lCeVhMM3p1MjRsSXI2WGFNTXBRTEgtSm8xTTBrSkU4aHR6WmdaQ0RWd2tBSWFCdWZMSWNXSGc2XzdYVkU1ZldramtuMi1zM3ZKSkNCRzJSQkNlWFZyYzNxaTRhMXI4Tm1pX1Y0YTl5b2dITjFFdlJhMVZHU3Y?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "孟加拉購20架中國戰機",
       "summary": [
         "法廣RFI：孟加拉購20架中國戰機",
@@ -348,7 +369,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "隨著中美貿易休戰的延長，新興市場股票和貨幣上漲",
       "summary": [
         "Bloomberg Markets：隨著中美貿易休戰的延長，新興市場股票和貨幣上漲",
@@ -369,7 +390,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "中美貿易休戰提振市場情緒，美國股指期貨小幅走高",
       "summary": [
         "Investing.com：中美貿易休戰提振市場情緒，美國股指期貨小幅走高",
@@ -390,7 +411,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "俄羅斯和烏克蘭開始假期停火",
       "summary": [
         "Financial Times：俄羅斯和烏克蘭開始假期停火",
@@ -411,7 +432,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "微軟正在為 Windows 11 帶來原生 NVMe 支援，承諾更快的 SSD 效能、更低的 CPU 開銷和更好的 SLC 快取",
       "summary": [
         "Wccftech：微軟正在為 Windows 11 帶來原生 NVMe 支援，承諾更快的 SSD 效能、更低的 CPU 開銷和更好的 SLC 快取",
@@ -428,27 +449,6 @@
           "source": "Tom's Hardware",
           "title": "微軟程式將把 NVMe 驅動引入 Windows 11，顯著提高 SSD 執行並降低 CPU 使用率 - 新驅動程式與 SLC 驅動器的改進一起向 Windows Insider 提供",
           "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
-      "summary": [
-        "Investing.com：美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
-        "Yahoo Finance：美中貿易休戰，美元堅挺，股市在聖誕節期間提振"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
-          "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-uschina-trade-truce-brings-christmas-cheer-5103905"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "美中貿易休戰，美元堅挺，股市在聖誕節期間提振",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenBWR3Zud1VRZzhvdjJyc3hURTBNSWxfUTlXTTF2dTZSSE1HMWcwNUpKLWtBemV1cXh0RFNOWk1WaUF3V21CeFFPUlBWYlRZQmZNRHJjSUc4Y2ZmUUNBYk5wSUVDcm41S2NCb19tQUxjUkF0bVQ4TkxvZUFHRERJek4xME1JcWFQcmN0ZzltbFAzWm8wVEE?oc=5"
         }
       ]
     }
