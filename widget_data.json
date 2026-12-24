@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 19:27",
+  "updated_at": "2026-12-24 19:57",
   "taiwan": [
     {
       "rank": 1,
@@ -375,6 +375,27 @@
     },
     {
       "rank": 7,
+      "title": "中美貿易休戰面臨晶片出口管制阻力",
+      "summary": [
+        "Bloomberg Tech：中美貿易休戰面臨晶片出口管制阻力",
+        "The Guardian：第一件事：在晶片法緊張局勢中美中貿易「休戰」延長"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "中美貿易休戰面臨晶片出口管制阻力",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/us-china-trade-truce-faces-chip-export-control-pushback-video"
+        },
+        {
+          "source": "The Guardian",
+          "title": "第一件事：在晶片法緊張局勢中美中貿易「休戰」延長",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3NKVk41Ul9qMUUwdC01THEyQnpkMFlySkpId0hLaUdTLTQ0YThDdVlwWm5zVzdYTUVicHdyQU1NV0I3NjBDanltaVFqaHFpSklQbTlNZWRfY2dBUk1qRlFnOXlwY240ejVZa21DSHFBQ0ZfeG1COUNWbkpqRlRFOVItRTVPRWk3MkQyMjNRV3pDWGNGaVNoVVFkSTBzOGZidHNvU0JpMUhfN1JTRHFHODZ3?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "新加坡將對Megaspeed調查提出刑事指控",
       "summary": [
         "Bloomberg Tech：新加坡將對Megaspeed調查提出刑事指控",
@@ -395,7 +416,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
       "summary": [
         "BBC中文：新加坡快速公路爆追截 警察擊斃巴士司機",
@@ -416,32 +437,23 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "隨著美國晶片戰升級，中國考慮實施稀土出口禁令",
-      "summary": [
-        "Yahoo Finance：隨著美國晶片戰升級，中國考慮實施稀土出口禁令"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "隨著美國晶片戰升級，中國考慮實施稀土出口禁令",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVlyTlhQLUs5T2FrZ3VRLUNQdHQ4N0xBeEd4MzVzWHA4RGh5dVZWWjA5eFU1NVlEUENWcXZJS0NVQmQycnBEWE5aeTlRay1oNTNjWmpUYXIxNkUtcl9BRGlLb2RxNTZBZzRFbkgwSEpiQ3FicGVIekNRZE9fWlFiNU5HQUVJMVljYkhCTi1ReWpvWDQ?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 10,
-      "title": "梁傑財之死令我最難以釋懷的一點- 紐約時報中文網",
+      "title": "烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
       "summary": [
-        "紐約時報中文：梁傑財之死令我最難以釋懷的一點- 紐約時報中文網"
+        "BBC World：烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
+        "Financial Times：俄羅斯和烏克蘭開始假期停火"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "紐約時報中文",
-          "title": "梁傑財之死令我最難以釋懷的一點- 紐約時報中文網",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdllvR2haYzV2SHNpcGdOM3VjWno0MzUtZFF6QVhHQ1NnTnhwTEJWZlNEQVZYdnNMWnEzX0hZdU1HSVdTdTJFZXdFZjcyYUs1MUJ1ZjBmODhKVW5uVThrcjQ4a09seWVMb0JkeDR2ZUl3bUJDcThiaDNfaDVsekVDSg?oc=5"
+          "source": "BBC World",
+          "title": "烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Financial Times",
+          "title": "俄羅斯和烏克蘭開始假期停火",
+          "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1"
         }
       ]
     }
