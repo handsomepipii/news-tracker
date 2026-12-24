@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 23:26",
+  "updated_at": "2026-12-24 23:57",
   "taiwan": [
     {
       "rank": 1,
@@ -126,48 +126,6 @@
     },
     {
       "rank": 6,
-      "title": "藥局買事後避孕藥設16歲門檻　石崇良：考量刑法規定",
-      "summary": [
-        "自由時報：藥局買事後避孕藥設16歲門檻　石崇良：考量刑法規定",
-        "ETtoday：藥局買事後避孕藥設16歲門檻　石崇良：考量刑法規定"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "藥局買事後避孕藥設16歲門檻　石崇良：考量刑法規定",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682418"
-        },
-        {
-          "source": "ETtoday",
-          "title": "藥局買事後避孕藥設16歲門檻　石崇良：考量刑法規定",
-          "url": "https://health.ettoday.net/news/3294210"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "日本沖繩將演練大規模撤離　範圍含與那國島",
-      "summary": [
-        "自由時報：日本沖繩將演練大規模撤離　範圍含與那國島",
-        "經濟日報：日本沖繩將演練大規模撤離　範圍含與那國島"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "日本沖繩將演練大規模撤離　範圍含與那國島",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5682420"
-        },
-        {
-          "source": "經濟日報",
-          "title": "日本沖繩將演練大規模撤離　範圍含與那國島",
-          "url": "https://money.udn.com/money/story/5599/9959832"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "比特幣首見連兩年下跌  「四年週期」面臨考驗",
       "summary": [
         "科技新報：比特幣首見連兩年下跌  「四年週期」面臨考驗",
@@ -188,7 +146,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "網傳中國醫院爆滿疑「不明病毒」作祟 羅一鈞揭疫情現況",
       "summary": [
         "自由時報：網傳中國醫院爆滿疑「不明病毒」作祟 羅一鈞揭疫情現況",
@@ -209,7 +167,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "牛舌佑介連開2店！南西店今開幕「明年1/8進駐松山CITYLINK」",
       "summary": [
         "ETtoday：牛舌佑介連開2店！南西店今開幕「明年1/8進駐松山CITYLINK」",
@@ -226,6 +184,48 @@
           "source": "工商時報",
           "title": "中鼎攜崑鼎奪臺積電亞利桑那三期環工案- 日報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXaU9vLXU0QXhzUzdQajYzekN3Tk1GMVJfTUxuRmZaTU9FVFlZWTdwRS1kTDk3ZTVLUVdCWmpUZTdBT2NBX3FZX2xyNzF4WkV6S3lwQzFwaDFaeG9INTdv?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "季芹拍恐怖片驚現不明瘀青　脖子現詭異齒痕急求平安",
+      "summary": [
+        "ETtoday：季芹拍恐怖片驚現不明瘀青　脖子現詭異齒痕急求平安",
+        "中時新聞：拍鬼片前真的出事了 季芹身體無端多瘀青、脖子見齒痕"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "季芹拍恐怖片驚現不明瘀青　脖子現詭異齒痕急求平安",
+          "url": "https://star.ettoday.net/news/3294122"
+        },
+        {
+          "source": "中時新聞",
+          "title": "拍鬼片前真的出事了 季芹身體無端多瘀青、脖子見齒痕",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VMlB4REJZOThrYldUelRldTFTRlBldk9fajVKa0xjcUJEVGZtRklIejlDZzBEaHN5dmQycHpYUDlpbENsSXBsTlZYOTZJRHBVc1lhb3NOYWI0M2NBekptSWVRaU1sTU1vOXp6U1hn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "AI 該有「聰明上限」？OpenAI 奧特曼籲美國設聯邦機構，最強模型須透過安全論證才能再提升",
+      "summary": [
+        "科技報橘：AI 該有「聰明上限」？OpenAI 奧特曼籲美國設聯邦機構，最強模型須透過安全論證才能再提升",
+        "iThome：OpenAI籲美國成立聯邦AI監管機構，為超級智慧設定能力上限"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技報橘",
+          "title": "AI 該有「聰明上限」？OpenAI 奧特曼籲美國設聯邦機構，最強模型須透過安全論證才能再提升",
+          "url": "https://techorange.com/2026/12/24/altman-urges-federal-ai-agency/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        },
+        {
+          "source": "iThome",
+          "title": "OpenAI籲美國成立聯邦AI監管機構，為超級智慧設定能力上限",
+          "url": "https://www.ithome.com.tw/news/181648"
         }
       ]
     }
@@ -292,33 +292,6 @@
     },
     {
       "rank": 3,
-      "title": "美中同意貿易休戰期再延六個月",
-      "summary": [
-        "BBC中文：美中同意貿易休戰期再延六個月",
-        "Bloomberg Markets：美國稱中國貿易休戰期延長六個月",
-        "法廣RFI：美中延長貿易休戰六個月"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "美中同意貿易休戰期再延六個月",
-          "url": "https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/trad?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "美國稱中國貿易休戰期延長六個月",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "美中延長貿易休戰六個月",
-          "url": "https://www.rfi.fr/tw/%E7%B6%93%E8%B2%BF/20261224-%E7%BE%8E%E4%B8%AD%E5%BB%B6%E9%95%B7%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E5%85%AD%E5%80%8B%E6%9C%88"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "巴勃羅·託雷如何改變體育媒體",
       "summary": [
         "Bloomberg Markets：巴勃羅·託雷如何改變體育媒體",
@@ -339,7 +312,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "中美貿易休戰面臨晶片出口管制阻力",
       "summary": [
         "Bloomberg Tech：中美貿易休戰面臨晶片出口管制阻力",
@@ -360,7 +333,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "新加坡將對Megaspeed調查提出刑事指控",
       "summary": [
         "Bloomberg Tech：新加坡將對Megaspeed調查提出刑事指控",
@@ -381,7 +354,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "SpaceX 表示，由於未經授權使用無人機，其在烏克蘭的 Starlink 速度減慢",
       "summary": [
         "The Guardian：SpaceX 表示，由於未經授權使用無人機，其在烏克蘭的 Starlink 速度減慢",
@@ -402,7 +375,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "中美貿易休戰、科技股上漲提振市場情緒",
       "summary": [
         "Bloomberg Markets：中美貿易休戰、科技股上漲提振市場情緒",
@@ -423,7 +396,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
       "summary": [
         "BBC中文：新加坡快速公路爆追截 警察擊斃巴士司機",
@@ -444,7 +417,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
       "summary": [
         "BBC World：烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
@@ -461,6 +434,27 @@
           "source": "Financial Times",
           "title": "俄羅斯和烏克蘭開始假期停火",
           "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國稱中國貿易休戰期延長六個月",
+      "summary": [
+        "Bloomberg Markets：美國稱中國貿易休戰期延長六個月",
+        "法廣RFI：美中延長貿易休戰六個月"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "美國稱中國貿易休戰期延長六個月",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "美中延長貿易休戰六個月",
+          "url": "https://www.rfi.fr/tw/%E7%B6%93%E8%B2%BF/20261224-%E7%BE%8E%E4%B8%AD%E5%BB%B6%E9%95%B7%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E5%85%AD%E5%80%8B%E6%9C%88"
         }
       ]
     }
