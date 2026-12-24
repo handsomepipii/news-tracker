@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 03:57",
+  "updated_at": "2026-12-25 04:26",
   "taiwan": [
     {
       "rank": 1,
@@ -51,48 +51,6 @@
     },
     {
       "rank": 3,
-      "title": "交通部終於放行，特斯拉 FSD 改名 TAD 展開道路測試",
-      "summary": [
-        "科技新報：交通部終於放行，特斯拉 FSD 改名 TAD 展開道路測試",
-        "INSIDE硬塞：Tesla FSD 在臺更名 TAD 智慧輔助駕駛，交通部已核准 12 月 28 開始路測"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "交通部終於放行，特斯拉 FSD 改名 TAD 展開道路測試",
-          "url": "https://technews.tw/2026/12/24/tesla-fsd-in-taiwan-tad-road-test/"
-        },
-        {
-          "source": "INSIDE硬塞",
-          "title": "Tesla FSD 在臺更名 TAD 智慧輔助駕駛，交通部已核准 12 月 28 開始路測",
-          "url": "https://www.inside.com.tw/article/43254-tesla-tw-tad-fsd"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "金融時報：美企買回1.2兆美元庫藏股　金額創新高",
-      "summary": [
-        "經濟日報：金融時報：美企買回1.2兆美元庫藏股　金額創新高",
-        "科技新報：金融時報：美企買回 1.2 兆美元庫藏股，金額創新高"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "金融時報：美企買回1.2兆美元庫藏股　金額創新高",
-          "url": "https://money.udn.com/money/story/123398/9960578"
-        },
-        {
-          "source": "科技新報",
-          "title": "金融時報：美企買回 1.2 兆美元庫藏股，金額創新高",
-          "url": "https://finance.technews.tw/2026/12/24/us-corporate-buybacks-hit-record-highs/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "入冬首波寒流報到 林保署：登能高越嶺應備妥「雪季3寶」",
       "summary": [
         "自由時報：入冬首波寒流報到 林保署：登能高越嶺應備妥「雪季3寶」",
@@ -113,7 +71,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "特斯拉宣佈正式啟動TAD智慧輔助駕駛在臺道路測試 明年Q1送審",
       "summary": [
         "工商時報：特斯拉宣佈正式啟動TAD智慧輔助駕駛在臺道路測試 明年Q1送審",
@@ -134,7 +92,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "臺大醫院意外！住院醫師倒臥男宿舍頸部大量出血搶救中- 社會",
       "summary": [
         "中時新聞：臺大醫院意外！住院醫師倒臥男宿舍頸部大量出血搶救中- 社會",
@@ -155,7 +113,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "技嘉葉培城：年底小逆風沒在怕 明年仍高度成長",
       "summary": [
         "自由時報：技嘉葉培城：年底小逆風沒在怕 明年仍高度成長",
@@ -176,7 +134,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "首波寒流到！週五白天氣溫一路降 先濕後乾「低溫剩8度」",
       "summary": [
         "自由時報：首波寒流到！週五白天氣溫一路降 先濕後乾「低溫剩8度」",
@@ -197,7 +155,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "桃園機場旅運量突破5000萬人次  創啟用以來新高",
       "summary": [
         "自由時報：桃園機場旅運量突破5000萬人次  創啟用以來新高",
@@ -214,6 +172,48 @@
           "source": "ETtoday",
           "title": "桃園機場湧現出國人潮　年度旅運量今破5千萬人次創新高",
           "url": "https://www.ettoday.net/news/20261224/3294419.htm"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "巴基斯坦自殺炸彈攻擊增至27死　另37人受傷",
+      "summary": [
+        "自由時報：巴基斯坦自殺炸彈攻擊增至27死　另37人受傷",
+        "經濟日報：巴基斯坦自殺炸彈攻擊增至27死　另37人受傷"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "巴基斯坦自殺炸彈攻擊增至27死　另37人受傷",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683109"
+        },
+        {
+          "source": "經濟日報",
+          "title": "巴基斯坦自殺炸彈攻擊增至27死　另37人受傷",
+          "url": "https://money.udn.com/money/story/5599/9961072"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "馬來西亞執政聯盟分裂　國家元首諭令內閣留任穩定政局",
+      "summary": [
+        "自由時報：馬來西亞執政聯盟分裂　國家元首諭令內閣留任穩定政局",
+        "經濟日報：馬來西亞執政聯盟分裂　國家元首諭令內閣留任穩定政局"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "馬來西亞執政聯盟分裂　國家元首諭令內閣留任穩定政局",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683152"
+        },
+        {
+          "source": "經濟日報",
+          "title": "馬來西亞執政聯盟分裂　國家元首諭令內閣留任穩定政局",
+          "url": "https://money.udn.com/money/story/5599/9961155"
         }
       ]
     }
