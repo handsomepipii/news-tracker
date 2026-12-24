@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 00:56",
+  "updated_at": "2026-12-25 01:26",
   "taiwan": [
     {
       "rank": 1,
@@ -307,48 +307,6 @@
     },
     {
       "rank": 4,
-      "title": "SpaceX 表示，由於未經授權使用無人機，其在烏克蘭的 Starlink 速度減慢",
-      "summary": [
-        "The Guardian：SpaceX 表示，由於未經授權使用無人機，其在烏克蘭的 Starlink 速度減慢",
-        "德國之聲：SpaceX：烏克蘭無人機未獲得使用Starlink和Starshield服務的許可權"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "SpaceX 表示，由於未經授權使用無人機，其在烏克蘭的 Starlink 速度減慢",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGg4T0VTYXBlYnhRRkV1X2dVcXZyVHBodXBZVVVSbXdpOUxVbUhUdHowU3hGRU02UlJiaGRJS2c3ZXFnRTU5WGlCczRITkZod3JBZ08zTWNHaXJBU1dxQTBwWkpvS0t1LUtFbWNJaE5LQ3puMmFDRmdkejhKRHUxSW5WaTRJMGdD?oc=5"
-        },
-        {
-          "source": "德國之聲",
-          "title": "SpaceX：烏克蘭無人機未獲得使用Starlink和Starshield服務的許可權",
-          "url": "https://www.dw.com/zh/spacex：乌克兰无人机未获得使用starlink和starshield服务的权限/a-80292515?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "中美貿易休戰、科技股上漲提振市場情緒",
-      "summary": [
-        "Bloomberg Markets：中美貿易休戰、科技股上漲提振市場情緒",
-        "Investing.com：中美貿易休戰提振市場情緒，美國股指期貨小幅走高"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "中美貿易休戰、科技股上漲提振市場情緒",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-asia-trade-12-24-2026-video"
-        },
-        {
-          "source": "Investing.com",
-          "title": "中美貿易休戰提振市場情緒，美國股指期貨小幅走高",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
       "summary": [
         "BBC中文：新加坡快速公路爆追截 警察擊斃巴士司機",
@@ -369,7 +327,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
       "summary": [
         "BBC World：烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
@@ -390,7 +348,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "美國稱中國貿易休戰期延長六個月",
       "summary": [
         "Bloomberg Markets：美國稱中國貿易休戰期延長六個月",
@@ -411,7 +369,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "孟加拉購20架中國戰機",
       "summary": [
         "法廣RFI：孟加拉購20架中國戰機",
@@ -432,7 +390,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "title": "中美貿易休戰提振市場情緒，美國股指期貨小幅走高",
+      "summary": [
+        "Investing.com：中美貿易休戰提振市場情緒，美國股指期貨小幅走高",
+        "Bloomberg Markets：中美貿易休戰延長後股市小幅走高"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "中美貿易休戰提振市場情緒，美國股指期貨小幅走高",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "中美貿易休戰延長後股市小幅走高",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "微軟正在為 Windows 11 帶來原生 NVMe 支援，承諾更快的 SSD 效能、更低的 CPU 開銷和更好的 SLC 快取",
       "summary": [
         "Wccftech：微軟正在為 Windows 11 帶來原生 NVMe 支援，承諾更快的 SSD 效能、更低的 CPU 開銷和更好的 SLC 快取",
@@ -449,6 +428,27 @@
           "source": "Tom's Hardware",
           "title": "微軟程式將把 NVMe 驅動引入 Windows 11，顯著提高 SSD 執行並降低 CPU 使用率 - 新驅動程式與 SLC 驅動器的改進一起向 Windows Insider 提供",
           "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
+      "summary": [
+        "Investing.com：美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
+        "Yahoo Finance：美中貿易休戰，美元堅挺，股市在聖誕節期間提振"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-uschina-trade-truce-brings-christmas-cheer-5103905"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "美中貿易休戰，美元堅挺，股市在聖誕節期間提振",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenBWR3Zud1VRZzhvdjJyc3hURTBNSWxfUTlXTTF2dTZSSE1HMWcwNUpKLWtBemV1cXh0RFNOWk1WaUF3V21CeFFPUlBWYlRZQmZNRHJjSUc4Y2ZmUUNBYk5wSUVDcm41S2NCb19tQUxjUkF0bVQ4TkxvZUFHRERJek4xME1JcWFQcmN0ZzltbFAzWm8wVEE?oc=5"
         }
       ]
     }
