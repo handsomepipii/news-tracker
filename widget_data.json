@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 20:28",
+  "updated_at": "2026-12-24 20:56",
   "taiwan": [
     {
       "rank": 1,
@@ -111,22 +111,22 @@
     },
     {
       "rank": 5,
-      "title": "川普：美中貿易休戰延長6個月　避免關稅局勢升級",
+      "title": "川普：美中貿易休戰延長 6 個月，避免關稅局勢升級",
       "summary": [
-        "經濟日報：川普：美中貿易休戰延長6個月　避免關稅局勢升級",
-        "科技新報：川普：美中貿易休戰延長 6 個月，避免關稅局勢升級"
+        "科技新報：川普：美中貿易休戰延長 6 個月，避免關稅局勢升級",
+        "經濟日報：美中延長貿易休戰半年　政策盤算與晶片法案變數一次看"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "川普：美中貿易休戰延長6個月　避免關稅局勢升級",
-          "url": "https://money.udn.com/money/story/5599/9959310"
-        },
-        {
           "source": "科技新報",
           "title": "川普：美中貿易休戰延長 6 個月，避免關稅局勢升級",
           "url": "https://technews.tw/2026/12/24/us-china-trade-truce-extended-by-six-months/"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美中延長貿易休戰半年　政策盤算與晶片法案變數一次看",
+          "url": "https://money.udn.com/money/story/5599/9959639"
         }
       ]
     },
@@ -174,27 +174,6 @@
     },
     {
       "rank": 8,
-      "title": "聯合國秘書長接班陷僵　波拉德暫代領導人至明年2月底",
-      "summary": [
-        "自由時報：聯合國秘書長接班陷僵　波拉德暫代領導人至明年2月底",
-        "經濟日報：聯合國秘書長接班陷僵　波拉德暫代領導人至明年2月底"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "聯合國秘書長接班陷僵　波拉德暫代領導人至明年2月底",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5682180"
-        },
-        {
-          "source": "經濟日報",
-          "title": "聯合國秘書長接班陷僵　波拉德暫代領導人至明年2月底",
-          "url": "https://money.udn.com/money/story/5599/9959319"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "美國能源部祭新規　擬限制中俄等電網裝置進口",
       "summary": [
         "經濟日報：美國能源部祭新規　擬限制中俄等電網裝置進口",
@@ -215,7 +194,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "避開勞動節示威爭議　法國2027年總統大選提前一週登場",
       "summary": [
         "自由時報：避開勞動節示威爭議　法國2027年總統大選提前一週登場",
@@ -234,6 +213,27 @@
           "url": "https://money.udn.com/money/story/5599/9959417"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "壽星元旦玩樂園免費　身分證對中「2027」任一碼有優惠",
+      "summary": [
+        "ETtoday：壽星元旦玩樂園免費　身分證對中「2027」任一碼有優惠",
+        "自由時報：新年第1站衝樂園！ 壽星免費、身分證對中「2027」任一碼優惠入園"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "壽星元旦玩樂園免費　身分證對中「2027」任一碼有優惠",
+          "url": "https://www.ettoday.net/news/20261224/3293942.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "新年第1站衝樂園！ 壽星免費、身分證對中「2027」任一碼優惠入園",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5682395"
+        }
+      ]
     }
   ],
   "global": [
@@ -242,15 +242,20 @@
       "title": "中美貿易休戰期延長六個月",
       "summary": [
         "BBC World：中美貿易休戰期延長六個月",
-        "BBC中文：美中同意貿易休戰期再延六個月",
-        "Bloomberg Markets：美國稱中國貿易休戰期延長六個月"
+        "Yahoo Finance：川普稱中美同意將貿易休戰再延長六個月",
+        "BBC中文：美中同意貿易休戰期再延六個月"
       ],
-      "media_count": 4,
+      "media_count": 5,
       "links": [
         {
           "source": "BBC World",
           "title": "中美貿易休戰期延長六個月",
           "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "川普稱中美同意將貿易休戰再延長六個月",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVgzWU5BeTBzbFlJUTM5blRtZ2w5eE1sTnJ6anZWX0RrbnhKN0R6cDl4MkFGNVNXMkNDaTV2bGpHR0I2bEJsaTFyVmlFSGxub0JwaG9CcUFTTWhqNnFrMkMxVUpEYWZtdmpPZ0UtTkd5LV9ZR2kxdk9yY0FIWnREdzlVQm9ITlRBX2JXb3BqRFR3UnpfRmxxVS0wamZtbk13dkRESGpnVURnZnA3QjNWbmhyejJnTGUxM2hnY0ZHWkEyUS1VY2QwQy11TFQ?oc=5"
         },
         {
           "source": "BBC中文",
@@ -271,6 +276,59 @@
     },
     {
       "rank": 2,
+      "title": "荷蘭法院命令 Meta 停止在荷蘭銷售智慧眼鏡",
+      "summary": [
+        "Investing.com：荷蘭法院命令 Meta 停止在荷蘭銷售智慧眼鏡",
+        "BBC World：荷蘭禁止銷售 Meta 智慧眼鏡",
+        "Bloomberg Tech：因隱私問題 Meta 智慧眼鏡在荷蘭被禁"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "荷蘭法院命令 Meta 停止在荷蘭銷售智慧眼鏡",
+          "url": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755"
+        },
+        {
+          "source": "BBC World",
+          "title": "荷蘭禁止銷售 Meta 智慧眼鏡",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "因隱私問題 Meta 智慧眼鏡在荷蘭被禁",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu"
+        },
+        {
+          "source": "The Verge",
+          "title": "Meta被勒令停止在荷蘭銷售智慧眼鏡",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "中美貿易休戰延長後稀土股回落",
+      "summary": [
+        "Bloomberg Markets：中美貿易休戰延長後稀土股回落",
+        "Investing.com：中美貿易休戰延長緩解供應擔憂，亞洲稀土庫存下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "中美貿易休戰延長後稀土股回落",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension"
+        },
+        {
+          "source": "Investing.com",
+          "title": "中美貿易休戰延長緩解供應擔憂，亞洲稀土庫存下跌",
+          "url": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "中美貿易休戰延長提振市場情緒，亞洲股市上漲",
       "summary": [
         "Investing.com：中美貿易休戰延長提振市場情緒，亞洲股市上漲",
@@ -291,7 +349,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "巴勃羅·託雷如何改變體育媒體",
       "summary": [
         "Bloomberg Markets：巴勃羅·託雷如何改變體育媒體",
@@ -312,7 +370,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "OpenAI 在更嚴格的控制下恢復使用實驗性人工智慧",
       "summary": [
         "Bloomberg Tech：OpenAI 在更嚴格的控制下恢復使用實驗性人工智慧",
@@ -333,7 +391,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "中美貿易休戰面臨晶片出口管制阻力",
       "summary": [
         "Bloomberg Tech：中美貿易休戰面臨晶片出口管制阻力",
@@ -354,7 +412,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "新加坡將對Megaspeed調查提出刑事指控",
       "summary": [
         "Bloomberg Tech：新加坡將對Megaspeed調查提出刑事指控",
@@ -375,7 +433,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
       "summary": [
         "BBC中文：新加坡快速公路爆追截 警察擊斃巴士司機",
@@ -396,7 +454,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
       "summary": [
         "BBC World：烏克蘭和俄羅斯在猛烈轟炸後實施為期兩天的聖誕節停火",
@@ -413,42 +471,6 @@
           "source": "Financial Times",
           "title": "俄羅斯和烏克蘭開始假期停火",
           "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "孟加拉購20架中國戰機",
-      "summary": [
-        "法廣RFI：孟加拉購20架中國戰機",
-        "德國之聲：孟加拉國訂購20架中國戰機"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "孟加拉購20架中國戰機",
-          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261224-%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%B3%BC20%E6%9E%B6%E4%B8%AD%E5%9C%8B%E6%88%B0%E6%A9%9F"
-        },
-        {
-          "source": "德國之聲",
-          "title": "孟加拉國訂購20架中國戰機",
-          "url": "https://www.dw.com/zh/孟加拉国订购20架中国战机/a-80292176?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "梁傑財之死令我最難以釋懷的一點- 紐約時報中文網",
-      "summary": [
-        "紐約時報中文：梁傑財之死令我最難以釋懷的一點- 紐約時報中文網"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "紐約時報中文",
-          "title": "梁傑財之死令我最難以釋懷的一點- 紐約時報中文網",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdllvR2haYzV2SHNpcGdOM3VjWno0MzUtZFF6QVhHQ1NnTnhwTEJWZlNEQVZYdnNMWnEzX0hZdU1HSVdTdTJFZXdFZjcyYUs1MUJ1ZjBmODhKVW5uVThrcjQ4a09seWVMb0JkeDR2ZUl3bUJDcThiaDNfaDVsekVDSg?oc=5"
         }
       ]
     }
