@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-25 09:26",
+  "updated_at": "2026-12-25 09:56",
   "taiwan": [
     {
       "rank": 1,
+      "title": "中鼎攜崑鼎奪臺積電亞利桑那三期環工案- 日報",
+      "summary": [
+        "工商時報：中鼎攜崑鼎奪臺積電亞利桑那三期環工案- 日報",
+        "自由時報：屏東某農會前總幹事涉勾結男子吞千萬　2人續押禁見",
+        "ETtoday：桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "中鼎攜崑鼎奪臺積電亞利桑那三期環工案- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXaU9vLXU0QXhzUzdQajYzekN3Tk1GMVJfTUxuRmZaTU9FVFlZWTdwRS1kTDk3ZTVLUVdCWmpUZTdBT2NBX3FZX2xyNzF4WkV6S3lwQzFwaDFaeG9INTdv?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "屏東某農會前總幹事涉勾結男子吞千萬　2人續押禁見",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683217"
+        },
+        {
+          "source": "ETtoday",
+          "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
+          "url": "https://www.ettoday.net/news/20261225/3294479.htm"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "川普：很快會簽署晶片出口管制法案",
       "summary": [
         "自由時報：川普：很快會簽署晶片出口管制法案",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
       "summary": [
         "自由時報：新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "川普將簽署晶片出口管制法案！稱與習近平關係很好、但不會否決",
       "summary": [
         "經濟日報：川普將簽署晶片出口管制法案！稱與習近平關係很好、但不會否決",
@@ -77,49 +104,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "遊淑貞第2波小內閣  沈中元回鍋文化局長、陳建村調縣長室主任",
-      "summary": [
-        "自由時報：遊淑貞第2波小內閣  沈中元回鍋文化局長、陳建村調縣長室主任",
-        "ETtoday：桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "遊淑貞第2波小內閣  沈中元回鍋文化局長、陳建村調縣長室主任",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683181"
-        },
-        {
-          "source": "ETtoday",
-          "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
-          "url": "https://www.ettoday.net/news/20261225/3294479.htm"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "俄烏耶誕停火　澤倫斯基：前線大致平靜仍有部分違規",
-      "summary": [
-        "自由時報：俄烏耶誕停火　澤倫斯基：前線大致平靜仍有部分違規",
-        "經濟日報：俄烏耶誕停火　澤倫斯基：前線大致平靜仍有部分違規"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "俄烏耶誕停火　澤倫斯基：前線大致平靜仍有部分違規",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683190"
-        },
-        {
-          "source": "經濟日報",
-          "title": "俄烏耶誕停火　澤倫斯基：前線大致平靜仍有部分違規",
-          "url": "https://money.udn.com/money/story/5599/9961216"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "探視永和氣爆重傷消防員  張智倫籲提高保險給付、擴大保障",
       "summary": [
         "自由時報：探視永和氣爆重傷消防員  張智倫籲提高保險給付、擴大保障",
@@ -140,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "短袖過耶誕　新加坡封街派對帶動歲末商機",
       "summary": [
         "自由時報：短袖過耶誕　新加坡封街派對帶動歲末商機",
@@ -161,7 +146,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "加強海上保安　日本宣佈2031年度前增2000億日圓預算",
       "summary": [
         "自由時報：加強海上保安　日本宣佈2031年度前增2000億日圓預算",
@@ -182,7 +167,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "美晶片出口管制　分析：中國DUV製造技術仍遠落後",
       "summary": [
         "自由時報：美晶片出口管制　分析：中國DUV製造技術仍遠落後",
@@ -203,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "耶誕老人送祝福　平安夜飛越臺灣上空",
       "summary": [
         "自由時報：耶誕老人送祝福　平安夜飛越臺灣上空",
@@ -222,28 +207,43 @@
           "url": "https://money.udn.com/money/story/5599/9961291"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "寒流來襲急凍！3縣市恐跌破6度 15縣市10度以下",
+      "summary": [
+        "自由時報：寒流來襲急凍！3縣市恐跌破6度 15縣市10度以下",
+        "ETtoday：寒流驟降超過10℃！18縣市低溫特報　1000公尺高山可追雪"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "寒流來襲急凍！3縣市恐跌破6度 15縣市10度以下",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5683255"
+        },
+        {
+          "source": "ETtoday",
+          "title": "寒流驟降超過10℃！18縣市低溫特報　1000公尺高山可追雪",
+          "url": "https://www.ettoday.net/news/20261225/3294511.htm"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "荷蘭法院因隱私和人工智慧資料問題而禁止銷售 Meta 智慧眼鏡",
+      "title": "荷蘭法院下令停售Meta智慧眼鏡",
       "summary": [
-        "Investing.com：荷蘭法院因隱私和人工智慧資料問題而禁止銷售 Meta 智慧眼鏡",
-        "TechCrunch：荷蘭法院以公共隱私風險為由禁止銷售 Meta“變態眼鏡”",
+        "德國之聲：荷蘭法院下令停售Meta智慧眼鏡",
         "NHK新聞：荷蘭法院禁止 Meta 銷售“智慧眼鏡”"
       ],
-      "media_count": 3,
+      "media_count": 2,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "荷蘭法院因隱私和人工智慧資料問題而禁止銷售 Meta 智慧眼鏡",
-          "url": "https://www.investing.com/news/stock-market-news/dutch-court-bans-meta-smart-glasses-sales-over-privacy-and-ai-data-concerns-5103864"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "荷蘭法院以公共隱私風險為由禁止銷售 Meta“變態眼鏡”",
-          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+          "source": "德國之聲",
+          "title": "荷蘭法院下令停售Meta智慧眼鏡",
+          "url": "https://www.dw.com/zh/荷兰法院下令停售meta智能眼镜/a-80292584?maca=chi-rss-chi-all-1127-rdf"
         },
         {
           "source": "NHK新聞",
@@ -254,48 +254,6 @@
     },
     {
       "rank": 2,
-      "title": "SpaceX：烏克蘭無人機未獲得使用Starlink和Starshield服務的許可權",
-      "summary": [
-        "德國之聲：SpaceX：烏克蘭無人機未獲得使用Starlink和Starshield服務的許可權",
-        "Washington Post：SpaceX承認在烏克蘭限制星鏈，並引用未經授權的無人機使用"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "德國之聲",
-          "title": "SpaceX：烏克蘭無人機未獲得使用Starlink和Starshield服務的許可權",
-          "url": "https://www.dw.com/zh/spacex：乌克兰无人机未获得使用starlink和starshield服务的权限/a-80292515?maca=chi-rss-chi-all-1127-rdf"
-        },
-        {
-          "source": "Washington Post",
-          "title": "SpaceX承認在烏克蘭限制星鏈，並引用未經授權的無人機使用",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHdQVnpGdVhNOUZVQXpvbWNCTGVKNHNWYWxEREVxVTBwRU56a1h2SE93NTZvYWZqdzFSSm51Ym9wZDRSSVlYODRXS3M0VlFkTDFZaTctWURQY1hvbUNmckF4MzNabHdGdW9hbndXTUNQdEs2ODRhcW5fRDhwNWhuTzJpSkJpaGNjWGJIWW1LRjRYZHRuWmc1cnU2UnlsRExqNWx0ZmhDbjZPMm5MOEh6YWU3cUx4SF9Gb3BqM3NYdmw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "前 Nvidia 客戶 Megaspeed 將在新加坡被起訴",
-      "summary": [
-        "Investing.com：前 Nvidia 客戶 Megaspeed 將在新加坡被起訴",
-        "Yahoo Finance：據報導，由於中國晶片走私醜聞擴大，新加坡將向 Nvidia 客戶 Megaspeed 收取費用"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "前 Nvidia 客戶 Megaspeed 將在新加坡被起訴",
-          "url": "https://www.investing.com/news/stock-market-news/former-nvidia-customer-megaspeed-to-be-charged-in-singapore-5103863"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "據報導，由於中國晶片走私醜聞擴大，新加坡將向 Nvidia 客戶 Megaspeed 收取費用",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkxDaEJEYTczVm96X195RDJXWFg0V1dXNUJHSmF0LXU2ZG9ZR1dTLXJ4eGNkN2J5VFlQMUlPZFJJWEpzb3pfMzcyWUJVbXViUkhfNHZseVEyeWc1MUJKWFpJOG03d0ZPVTlwOGVlb0VtOFY5aTZ0NXFvSFVJM3JlSDI3UnBJdGlpdDh5YVV0bnBqdDZsdmdZbEIyUTVEQUhGNThCa2pPUncyeGM?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "美國太空總署在節日前夕分享「聖誕樹」星團的影象",
       "summary": [
         "BBC World：美國太空總署在節日前夕分享「聖誕樹」星團的影象",
@@ -316,7 +274,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
       "summary": [
         "Investing.com：美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
@@ -337,7 +295,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "美中貿易休戰延長6個月至7月10日",
       "summary": [
         "Nikkei Asia：美中貿易休戰延長6個月至7月10日",
@@ -358,7 +316,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "根據英國《金融時報》報道，畢馬威全球老闆批准對澳洲企業進行救助",
       "summary": [
         "Investing.com：根據英國《金融時報》報道，畢馬威全球老闆批准對澳洲企業進行救助",
@@ -379,7 +337,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "布拉德利·圖斯克希望英偉達執行長黃仁勳下臺，穆罕默德·埃裡安表示他應該停止說話",
       "summary": [
         "Yahoo Finance：布拉德利·圖斯克希望英偉達執行長黃仁勳下臺，穆罕默德·埃裡安表示他應該停止說話"
@@ -394,7 +352,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "美國軍事幹預威脅之下的古巴",
       "summary": [
         "法廣RFI：美國軍事幹預威脅之下的古巴"
@@ -409,17 +367,47 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "阿蘇混凝土工業 公寓主體結構也使用非法預拌混凝土",
+      "rank": 8,
+      "title": "中國稱再啟臺灣東部海域執法行動 臺灣：無權管轄 周邊船舶毋須理會",
       "summary": [
-        "NHK新聞：阿蘇混凝土工業 公寓主體結構也使用非法預拌混凝土"
+        "法廣RFI：中國稱再啟臺灣東部海域執法行動 臺灣：無權管轄 周邊船舶毋須理會"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "阿蘇混凝土工業 公寓主體結構也使用非法預拌混凝土",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97205"
+          "source": "法廣RFI",
+          "title": "中國稱再啟臺灣東部海域執法行動 臺灣：無權管轄 周邊船舶毋須理會",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261224-%E4%B8%AD%E5%9C%8B%E7%A8%B1%E5%86%8D%E5%95%9F%E5%8F%B0%E7%81%A3%E6%9D%B1%E9%83%A8%E6%B5%B7%E5%9F%9F%E5%9F%B7%E6%B3%95%E8%A1%8C%E5%8B%95-%E5%8F%B0%E7%81%A3-%E7%84%A1%E6%AC%8A%E7%AE%A1%E8%BD%84-%E5%91%A8%E9%82%8A%E8%88%B9%E8%88%B6%E6%AF%8B%E9%A0%88%E7%90%86%E6%9C%83"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Snap 減產延後，川普簽署全面農業法案",
+      "summary": [
+        "The Guardian：Snap 減產延後，川普簽署全面農業法案"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "Snap 減產延後，川普簽署全面農業法案",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iYzE0blBqaDFKZ2JwUGZkSXd4R2NlYUhhcXU2UFpNQlpodHdLLVBJT3FFNHlLbmdhc0JTaUxlY0EwaTRKSU1OZUJVUkZjVEZKQXg3SHZFNk9QUk1zemJSRmJ5UHdWaWZsRk9HQnBnZVI?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "《衛報》對美國對哈瓦那威脅的看法：川普希望輕鬆獲勝。古巴人可能會輸掉這兩種方式|社論",
+      "summary": [
+        "The Guardian：《衛報》對美國對哈瓦那威脅的看法：川普希望輕鬆獲勝。古巴人可能會輸掉這兩種方式|社論"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "《衛報》對美國對哈瓦那威脅的看法：川普希望輕鬆獲勝。古巴人可能會輸掉這兩種方式|社論",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOTZSTXpqdXZzeHpubk5MLWJFeUVjUnV1TkxRWFhUanVVaVRzekU1WWZpcFI4QlFCQjFjTlRqbXpvMEVOUGtja3A3ZUVpbFIzY2p5RjJEY3k0a3FxTktJZTI2N0lvU1dwTWMza2dXS3dQdHY3X0VvSk5pRDctZ1R0NURTQUFydGU4S2dLdzVYbmxCblk0NlNjeTNlMjVvOTFkbDRXNkhsWnZxUGZQUXNsUldLMGt2eElNc3ZqX0YxRWlvdFljbW40NnFkR0FtWDhsUTJieDB3OUVTb2c0R1czT2Q0NDQxZ0ljZllOQ0FJalZuLUhGTkFR?oc=5"
         }
       ]
     }
