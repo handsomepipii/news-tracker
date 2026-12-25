@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 00:56",
+  "updated_at": "2026-12-26 01:25",
   "taiwan": [
     {
       "rank": 1,
@@ -141,6 +141,27 @@
     },
     {
       "rank": 7,
+      "title": "冬日限定三重鴨鴨公園花海盛開 向日葵與萬壽菊首亮相",
+      "summary": [
+        "自由時報：冬日限定三重鴨鴨公園花海盛開 向日葵與萬壽菊首亮相",
+        "ETtoday：新北河濱花海正茂盛！三重鴨鴨公園首種向日葵　花期至1月底"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "冬日限定三重鴨鴨公園花海盛開 向日葵與萬壽菊首亮相",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5683620"
+        },
+        {
+          "source": "ETtoday",
+          "title": "新北河濱花海正茂盛！三重鴨鴨公園首種向日葵　花期至1月底",
+          "url": "https://travel.ettoday.net/article/3294702.htm"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "現實版聖誕老人！華裔女富豪「無條件送禮」　網許願清單曝光",
       "summary": [
         "ETtoday：現實版聖誕老人！華裔女富豪「無條件送禮」　網許願清單曝光",
@@ -161,7 +182,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "韓國海關疑遭AI駭客入侵　恐釀約86萬人個資外洩",
       "summary": [
         "經濟日報：韓國海關疑遭AI駭客入侵　恐釀約86萬人個資外洩",
@@ -182,7 +203,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "才卸任市長！盧秀燕宣佈明啟動「聽臺灣之旅」　家鄉基隆開始",
       "summary": [
         "ETtoday：才卸任市長！盧秀燕宣佈明啟動「聽臺灣之旅」　家鄉基隆開始",
@@ -199,27 +220,6 @@
           "source": "自由時報",
           "title": "盧秀燕進駐新辦公室  宣佈展開「聽臺灣之旅」首站家鄉基隆出發",
           "url": "https://news.ltn.com.tw/news/society/breakingnews/5683836"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "最特別的耶誕節！迷你棒球全國賽前進國訓中心",
-      "summary": [
-        "ETtoday：最特別的耶誕節！迷你棒球全國賽前進國訓中心",
-        "自由時報：棒球》國訓中心活化場館 迷你棒球小將耶誕節圓夢"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "最特別的耶誕節！迷你棒球全國賽前進國訓中心",
-          "url": "https://sports.ettoday.net/news/3294801"
-        },
-        {
-          "source": "自由時報",
-          "title": "棒球》國訓中心活化場館 迷你棒球小將耶誕節圓夢",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5683918"
         }
       ]
     }
@@ -368,46 +368,46 @@
     },
     {
       "rank": 8,
-      "title": "黎智英住院訊息傳出後 英美臺重提要求北京放人",
+      "title": "國土交通省將推出10年固定利率作為因應抵押貸款利率上升的對策",
       "summary": [
-        "BBC中文：黎智英住院訊息傳出後 英美臺重提要求北京放人"
+        "NHK新聞：國土交通省將推出10年固定利率作為因應抵押貸款利率上升的對策"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC中文",
-          "title": "黎智英住院訊息傳出後 英美臺重提要求北京放人",
-          "url": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss"
+          "source": "NHK新聞",
+          "title": "國土交通省將推出10年固定利率作為因應抵押貸款利率上升的對策",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97500"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "你來評判吧：我的妻子是一名校長。她是否應該調整聖誕節的服務以配合我們的用餐時間？",
+      "title": "韓日外長通電話 商定推動下月穿梭外交順利開展",
       "summary": [
-        "The Guardian：你來評判吧：我的妻子是一名校長。她是否應該調整聖誕節的服務以配合我們的用餐時間？"
+        "韓聯社：韓日外長通電話 商定推動下月穿梭外交順利開展"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "你來評判吧：我的妻子是一名校長。她是否應該調整聖誕節的服務以配合我們的用餐時間？",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTFYyNEVyT2xZb3lCel9RUjlLQ0hqS25QaDNZTWNldno3dFZRbDBUY2Nnd1NGdndIZVQzTF9aSTJZRUs0MWVVZzNOYXZFa3NnanZtNk5WRHpWM08yLXJaQW5xNThTVmRpeV9wR0tHRnJ0NV9wRGJjTGl1OXd2dHdSVjFXYjJGRUZEUkk5cGpSSjU5N09QRUZTTFJWWDBKdXJLdDg1NGFjTDlQTVJLMTIzOEJFcEt5WVpCNmc?oc=5"
+          "source": "韓聯社",
+          "title": "韓日外長通電話 商定推動下月穿梭外交順利開展",
+          "url": "https://cn.yna.co.kr/view/ACK20261225001100881"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "川普將簽署晶片出口法案，但可能會尋求限制其範圍",
+      "title": "聖誕節期間，澳洲的慈善工作者深入挖掘，為有需要的人提供食物——今年比往年更忙",
       "summary": [
-        "Washington Post：川普將簽署晶片出口法案，但可能會尋求限制其範圍"
+        "The Guardian：聖誕節期間，澳洲的慈善工作者深入挖掘，為有需要的人提供食物——今年比往年更忙"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "川普將簽署晶片出口法案，但可能會尋求限制其範圍",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNajF2TU8wNnRUVHlfQXRLejRXZG9VczZnREFQWjhpdVJRVGJyU1JzODIwYTFVb0hQVHFkWDRDXzlTa2o2ZjJUV21zcklxQTRxMHNMdm1MdWhPNnQyRTlpdjFlLWkta244TmR2dXZBdDJEcF9ZWElneE9mWlNhX1hQODJEYi1PVHpIcTJCLTRxUjhoSEFPMExtNmRwNWhMc2gtajhZMjRDN2N0VzlHdDAwMlpn?oc=5"
+          "source": "The Guardian",
+          "title": "聖誕節期間，澳洲的慈善工作者深入挖掘，為有需要的人提供食物——今年比往年更忙",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVkRUcEJhQjZPbUpkMnY5aXRlR0xFN2Z6S0NaeE1xOHI0Q1lMLThvNlZITkhZLS05WUc4RUtiNE1GR1NvWFlvU2JVV2drOTdlVXZsSy1kZVJDQlRRVTgwakRiQmwwdXFCaTFjUDNFcWNRWWZoMDhUN0VsbDBDNDFvb3A3ZldwOUFQZzdJTld0enJ2MTg5N0EwOUdjQ0ZYbUpLREdvZWhpSEp1cGFQ?oc=5"
         }
       ]
     }
