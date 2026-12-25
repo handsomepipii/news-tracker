@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-25 14:26",
+  "updated_at": "2026-12-25 14:56",
   "taiwan": [
     {
       "rank": 1,
       "title": "川普：很快會簽署晶片出口管制法案",
       "summary": [
-        "自由時報：川普：很快會簽署晶片出口管制法案",
         "經濟日報：川普：很快會簽署晶片出口管制法案",
+        "自由時報：川普稱將簽署晶片出口管制法案　強調美中關係良好",
         "科技新報：半導體業者再添變數，川普將簽署晶片出口管制法案"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "自由時報",
-          "title": "川普：很快會簽署晶片出口管制法案",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683266"
-        },
-        {
           "source": "經濟日報",
           "title": "川普：很快會簽署晶片出口管制法案",
           "url": "https://money.udn.com/money/story/5599/9961508"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普稱將簽署晶片出口管制法案　強調美中關係良好",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683318"
         },
         {
           "source": "科技新報",
@@ -356,16 +356,22 @@
     },
     {
       "rank": 6,
-      "title": "美國軍事幹預威脅之下的古巴",
+      "title": "中國承諾2027年加速財政支出以提振經濟",
       "summary": [
-        "法廣RFI：美國軍事幹預威脅之下的古巴"
+        "Bloomberg Markets：中國承諾2027年加速財政支出以提振經濟",
+        "Investing.com：中國計劃2027年增加財政支出以支援經濟成長"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "美國軍事幹預威脅之下的古巴",
-          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E4%B8%96%E7%95%8C%E5%A0%B1/20261224-%E7%BE%8E%E5%9C%8B%E8%BB%8D%E4%BA%8B%E5%B9%B2%E9%A0%90%E5%A8%81%E8%84%85%E4%B9%8B%E4%B8%8B%E7%9A%84%E5%8F%A4%E5%B7%B4"
+          "source": "Bloomberg Markets",
+          "title": "中國承諾2027年加速財政支出以提振經濟",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy"
+        },
+        {
+          "source": "Investing.com",
+          "title": "中國計劃2027年增加財政支出以支援經濟成長",
+          "url": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069"
         }
       ]
     },
@@ -386,46 +392,46 @@
     },
     {
       "rank": 8,
-      "title": "「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局",
+      "title": "韓國西南部海域兩船相撞致重油洩漏",
       "summary": [
-        "BBC中文：「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局"
+        "韓聯社：韓國西南部海域兩船相撞致重油洩漏"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC中文",
-          "title": "「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局",
-          "url": "https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/trad?at_medium=RSS&at_campaign=rss"
+          "source": "韓聯社",
+          "title": "韓國西南部海域兩船相撞致重油洩漏",
+          "url": "https://cn.yna.co.kr/view/ACK20261225000300881"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "美國收緊移民退稅資格 H-1B工作簽證受影響",
+      "title": "SpaceX承認在烏克蘭限制星鏈，並引用未經授權的無人機使用",
       "summary": [
-        "法廣RFI：美國收緊移民退稅資格 H-1B工作簽證受影響"
+        "Washington Post：SpaceX承認在烏克蘭限制星鏈，並引用未經授權的無人機使用"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "美國收緊移民退稅資格 H-1B工作簽證受影響",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261224-%E7%BE%8E%E5%9C%8B%E6%94%B6%E7%B7%8A%E7%A7%BB%E6%B0%91%E9%80%80%E7%A8%85%E8%B3%87%E6%A0%BC-h-1b%E5%B7%A5%E4%BD%9C%E7%B0%BD%E8%AD%89%E5%8F%97%E5%BD%B1%E9%9F%BF"
+          "source": "Washington Post",
+          "title": "SpaceX承認在烏克蘭限制星鏈，並引用未經授權的無人機使用",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHdQVnpGdVhNOUZVQXpvbWNCTGVKNHNWYWxEREVxVTBwRU56a1h2SE93NTZvYWZqdzFSSm51Ym9wZDRSSVlYODRXS3M0VlFkTDFZaTctWURQY1hvbUNmckF4MzNabHdGdW9hbndXTUNQdEs2ODRhcW5fRDhwNWhuTzJpSkJpaGNjWGJIWW1LRjRYZHRuWmc1cnU2UnlsRExqNWx0ZmhDbjZPMm5MOEh6YWU3cUx4SF9Gb3BqM3NYdmw?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "伯利恆慶祝聖誕節 期盼戰後更美好的未來",
+      "title": "強烈、異常溫暖的風暴襲擊美國東北部",
       "summary": [
-        "法廣RFI：伯利恆慶祝聖誕節 期盼戰後更美好的未來"
+        "Bloomberg Markets：強烈、異常溫暖的風暴襲擊美國東北部"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "伯利恆慶祝聖誕節 期盼戰後更美好的未來",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261224-%E4%BC%AF%E5%88%A9%E6%81%86%E6%85%B6%E7%A5%9D%E8%81%96%E8%AA%95%E7%AF%80-%E6%9C%9F%E7%9B%BC%E6%88%B0%E5%BE%8C%E6%9B%B4%E7%BE%8E%E5%A5%BD%E7%9A%84%E6%9C%AA%E4%BE%86"
+          "source": "Bloomberg Markets",
+          "title": "強烈、異常溫暖的風暴襲擊美國東北部",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video"
         }
       ]
     }
