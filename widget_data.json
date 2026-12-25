@@ -1,62 +1,8 @@
 {
-  "updated_at": "2026-12-25 18:26",
+  "updated_at": "2026-12-25 18:55",
   "taiwan": [
     {
       "rank": 1,
-      "title": "不擋晶片管制法案了！川普：很快會簽署",
-      "summary": [
-        "自由時報：不擋晶片管制法案了！川普：很快會簽署",
-        "經濟日報：川普改口願簽晶片管制法案！強調許多細節仍由總統決定",
-        "鉅亨網：川普將簽署對中晶片管制法案！4大措施一次看：擴大監管、追蹤AI晶片流向"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "不擋晶片管制法案了！川普：很快會簽署",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5683284"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普改口願簽晶片管制法案！強調許多細節仍由總統決定",
-          "url": "https://money.udn.com/money/story/5599/9961592"
-        },
-        {
-          "source": "鉅亨網",
-          "title": "川普將簽署對中晶片管制法案！4大措施一次看：擴大監管、追蹤AI晶片流向",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVbW9FRXpWOTRIWEk0NW8zc3c3WUtvWVBTRDBpQTZMQUhuRXVsZnVZRl9qbG56OEs0YW9haHhDalZVQ0s2QWJBVGNZVWhra1U?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾",
-      "summary": [
-        "自由時報：川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾",
-        "經濟日報：川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾",
-        "工商時報：中美貿易添波瀾川普將簽晶片出口管制法案北京揚言反制- 國際"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683283"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾",
-          "url": "https://money.udn.com/money/story/5599/9961585"
-        },
-        {
-          "source": "工商時報",
-          "title": "中美貿易添波瀾川普將簽晶片出口管制法案北京揚言反制- 國際",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MNTViS2tCbU9OOUJ1cWxOeGh1eHFKMTJlN04teG02UlR2VnVXZll0OG44R29KbW93SzhXRDdzVDVTa29vRVVweU5uWTAxZmdCSzZLN3lGX05ZU0xpb2xV?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "國際太空站冷卻泵故障　太空人平安夜出艙漫步維修",
       "summary": [
         "自由時報：國際太空站冷卻泵故障　太空人平安夜出艙漫步維修",
@@ -83,7 +29,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
       "summary": [
         "自由時報：紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
@@ -110,7 +56,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "日本行政系統My Number遭駭  恐30萬人個資外洩",
       "summary": [
         "自由時報：日本行政系統My Number遭駭  恐30萬人個資外洩",
@@ -137,7 +83,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "南韓海關網站遭AI駭客入侵！86萬旅客個資恐外洩　護照號碼也遭殃",
       "summary": [
         "ETtoday：南韓海關網站遭AI駭客入侵！86萬旅客個資恐外洩　護照號碼也遭殃",
@@ -164,7 +110,28 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "title": "川普改口願簽晶片管制法案！強調許多細節仍由總統決定",
+      "summary": [
+        "經濟日報：川普改口願簽晶片管制法案！強調許多細節仍由總統決定",
+        "鉅亨網：川普將簽署對中晶片管制法案！4大措施一次看：擴大監管、追蹤AI晶片流向"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普改口願簽晶片管制法案！強調許多細節仍由總統決定",
+          "url": "https://money.udn.com/money/story/5599/9961592"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "川普將簽署對中晶片管制法案！4大措施一次看：擴大監管、追蹤AI晶片流向",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVbW9FRXpWOTRIWEk0NW8zc3c3WUtvWVBTRDBpQTZMQUhuRXVsZnVZRl9qbG56OEs0YW9haHhDalZVQ0s2QWJBVGNZVWhra1U?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "很快動武？川普警告古巴不得擁有武器 證實魯比歐正在對話",
       "summary": [
         "經濟日報：很快動武？川普警告古巴不得擁有武器 證實魯比歐正在對話",
@@ -181,6 +148,27 @@
           "source": "ETtoday",
           "title": "川普威脅對古巴動武　專家警告「馬杜洛難複製」：恐反擊美國本土",
           "url": "https://www.ettoday.net/news/20261225/3294594.htm"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "耶誕快樂！NASA送上2500光年外「宇宙聖誕樹」",
+      "summary": [
+        "自由時報：耶誕快樂！NASA送上2500光年外「宇宙聖誕樹」",
+        "經濟日報：NASA平安夜分享宇宙「耶誕樹」　五彩恆星宛如閃爍裝飾球"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "耶誕快樂！NASA送上2500光年外「宇宙聖誕樹」",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683565"
+        },
+        {
+          "source": "經濟日報",
+          "title": "NASA平安夜分享宇宙「耶誕樹」　五彩恆星宛如閃爍裝飾球",
+          "url": "https://money.udn.com/money/story/5599/9962588"
         }
       ]
     },
@@ -293,21 +281,6 @@
     },
     {
       "rank": 3,
-      "title": "中國經濟未來的需求結構",
-      "summary": [
-        "FT中文網：中國經濟未來的需求結構"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "FT中文網",
-          "title": "中國經濟未來的需求結構",
-          "url": "https://www.ftchinese.com/story/7f5f2e32-633a-450b-b83a-8210bb6202e7"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "韓國西南部海域兩船相撞致重油洩漏",
       "summary": [
         "韓聯社：韓國西南部海域兩船相撞致重油洩漏"
@@ -322,92 +295,107 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "名古屋：攔車、搶劫、噴灑、棍棒毆打",
+      "rank": 4,
+      "title": "丹尼·邁耶（Danny Meyer）談Shake Shack救援十一號麥迪遜如何公園",
       "summary": [
-        "NHK新聞：名古屋：攔車、搶劫、噴灑、棍棒毆打"
+        "Bloomberg Markets：丹尼·邁耶（Danny Meyer）談Shake Shack救援十一號麥迪遜如何公園"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "名古屋：攔車、搶劫、噴灑、棍棒毆打",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97251"
+          "source": "Bloomberg Markets",
+          "title": "丹尼·邁耶（Danny Meyer）談Shake Shack救援十一號麥迪遜如何公園",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "兩名花旗集團員工如何推動銀行參與 10 億美元的俄羅斯計劃",
+      "summary": [
+        "WSJ Markets：兩名花旗集團員工如何推動銀行參與 10 億美元的俄羅斯計劃"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "兩名花旗集團員工如何推動銀行參與 10 億美元的俄羅斯計劃",
+          "url": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_markets_main"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "瑪爾塔·梅薩羅斯逝世訃告",
+      "title": "據報道，赫格塞斯批准五角大廈支援 ICE 驅逐航班",
       "summary": [
-        "The Guardian：瑪爾塔·梅薩羅斯逝世訃告"
+        "The Guardian：據報道，赫格塞斯批准五角大廈支援 ICE 驅逐航班"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "瑪爾塔·梅薩羅斯逝世訃告",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TVWRzMUFGYnh4S3BMMzBTakFCT2Q4MjJhTzRZM25Qb09MNFBfYzB6bHFjRFB1V1lncnFHQ0pad05Fa2ctS3d2d1NXZE0xTElBY3JDU2d0SHdtSHd0MHVMSFRYZFlBNkRIanN5VS13N0N3ZXBUVzRz?oc=5"
+          "title": "據報道，赫格塞斯批准五角大廈支援 ICE 驅逐航班",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUtCN2RXNkpCU2hQSVZCQVM4LUhBdjRZV0hYUGMwOFBLVlpyeTlDcWc2TElCR016OVA4S29yekJHQmVBaG5LWmJoTFVjc3FtTVJWU3V5ZXQ1aW1qRF9jbTFEYnhfWVJUZDBCM2h5VTFtUnZVNWlMUjNsNFdmM19BSEU1Z1VFLW50bnBBMW9YMVFJc1Q5d2tTUGw0c3VRNnE0akE?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "研究睡眠的醫生和研究人員的最佳建議",
+      "title": "部長表示丹麥「積極」的綠色目標並未阻礙經濟發展",
       "summary": [
-        "Washington Post：研究睡眠的醫生和研究人員的最佳建議"
+        "The Guardian：部長表示丹麥「積極」的綠色目標並未阻礙經濟發展"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "研究睡眠的醫生和研究人員的最佳建議",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXFFOGpFeW5XYVNtbm01akxtMXVmblJyZktQQmVmSHVfSVJaNVA0Y1hyQzZ6S21oOUp6cnVrY0wwRW42Q3VyOGo2SHVHV2hnN2k4eGRTUWVXeHFoU1VqVExUZHZBdEJtMDc5MTBDOTdscnZ2TWJFaDFIb2V4bkRwaWFXdXpWZEpLVGF5a1lKeHpDWDE2Y1NZSVVKTnNDSHdT?oc=5"
+          "source": "The Guardian",
+          "title": "部長表示丹麥「積極」的綠色目標並未阻礙經濟發展",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnlSR1F4TUg1UHdMUkFVTmRWMHlKWl95VUVlYW5oNzlHRkhPLVMyMXBRS3pXMlVlX2RXemVfaGZTV1pJNy1IZFhFbmVNcGNwWGFsVHROLXVHc3dFc2ZTWkhCNDBLSnhLaHhqeWI1WHZoeFBucEp5ZXpSTFZiNlRoNXo3TmwtcWtVSHJHOHNTSGxyNkI1QzRjd2RSNkxnWklkMnNfZm5rTWdkcmd0?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "意見 |華盛頓橫渡特拉華河，扭轉了革命的潮流",
+      "title": "太空人進行平安夜太空行走以修復國際太空站",
       "summary": [
-        "Washington Post：意見 |華盛頓橫渡特拉華河，扭轉了革命的潮流"
+        "Washington Post：太空人進行平安夜太空行走以修復國際太空站"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Washington Post",
-          "title": "意見 |華盛頓橫渡特拉華河，扭轉了革命的潮流",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWjFMNkZwVS04NHFqbHU3TjlheXhDLWJFeUxPaUlHMl9RejBxeFRSZmVjdk5CbmQ1OTRCT3ViMm9oaFJqYjI2RG5XTWtuV0M2MWxQcllSWWVkTzRWU1AxZFlyc2dhSGEzTFVXejB3ZHZld2NxSEhBTGdzTjNxRGFVWF96NUFQT29wUE5RYzFHdnZKenFEdExUa2ctV0tNMURkUldMdGhJaXRFVHdDR2Q2aXprcVFmMHZsbGpXYTcwcGJ4UQ?oc=5"
+          "title": "太空人進行平安夜太空行走以修復國際太空站",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObDhWWVI3VGJ0QzBvc2ZJX0NjN3pOTXJrZlJ2Z3dBOEhNUHZ0b3FtZzFJMXhGd1NMaFlUSWgwWmtvRmJGcFZ5aXdleTJVVllJeVhHRWtyMHQ2YkJBRF9NMTdsVDNIUUZPMVo5Ni1Qekt0R2dBRWtBbk1aUzVULUo1R0NUU2JHZUNEYzFweW1GYzljY085ams5RHlIaXpVclFMOUFyUQ?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "黃仁勳辭職又復職：一場關鍵人風險的全球巨頭定價實驗",
+      "title": "川普面臨新現實，白宮與民主黨開啟秘密管道",
       "summary": [
-        "FT中文網：黃仁勳辭職又復職：一場關鍵人風險的全球巨頭定價實驗"
+        "Washington Post：川普面臨新現實，白宮與民主黨開啟秘密管道"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "FT中文網",
-          "title": "黃仁勳辭職又復職：一場關鍵人風險的全球巨頭定價實驗",
-          "url": "https://www.ftchinese.com/story/9cc0fb5e-5209-4e55-aead-3b2b4e1a08d5"
+          "source": "Washington Post",
+          "title": "川普面臨新現實，白宮與民主黨開啟秘密管道",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORVFTeVZERFgzVmFRNTNMYmJXclRGREUxX0NvRXJycEZGY0V0YTJaQzM5ZGhmTWY1OUF5OHpQczlfeTFHQVZpNC0yejZUU1ZDY3pwOERiYW5pRG5MYk0zMjFVdjZBaTA1a3ZYV05rZml6R3RaemQ2TlQ2bVh2clh6b3BHVE96bDh2NkFaakd5MTBwbDY3akxqT3l4cHpCZ2ZJMTlEdHBIby1wdmw1aWVXUGlB?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "艾迪·馬丁內斯：他畫出了怎樣的“純過日子”？",
+      "title": "風暴擾亂了假期旅行，取消了數百個航班並延誤了數千個航班",
       "summary": [
-        "FT中文網：艾迪·馬丁內斯：他畫出了怎樣的“純過日子”？"
+        "Washington Post：風暴擾亂了假期旅行，取消了數百個航班並延誤了數千個航班"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "FT中文網",
-          "title": "艾迪·馬丁內斯：他畫出了怎樣的“純過日子”？",
-          "url": "https://www.ftchinese.com/story/907da7ae-617b-45fc-ad68-8e533c670849"
+          "source": "Washington Post",
+          "title": "風暴擾亂了假期旅行，取消了數百個航班並延誤了數千個航班",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbmRkM1ZsdnBPVlB4c1JTS3RkWE11cUt3ekltUkpzLTZ0bDh5TXFuVVp2aFNrZE9jcVBIOWotT0JVbjY2RjZlTGdfVU8tLVY0OVowMldleHczR2hQR09xN0E0RWI1MzRXV3JmbllYWko0VXo0eTNLb2tNOVMyZlBoXzFYR1o0RlVRbTFJZHY4ZDdPMTRTMEFmZWtQVHhfaTZOdWgzelJKUC1Qc0ZoOUxoeWZ0OE53NDVvcFRKb1RKcW9JakU?oc=5"
         }
       ]
     }
