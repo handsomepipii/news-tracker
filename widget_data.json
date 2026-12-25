@@ -1,8 +1,67 @@
 {
-  "updated_at": "2026-12-25 19:56",
+  "updated_at": "2026-12-25 20:27",
   "taiwan": [
     {
       "rank": 1,
+      "title": "川普稱將簽署晶片出口管制法案　強調美中關係良好",
+      "summary": [
+        "自由時報：川普稱將簽署晶片出口管制法案　強調美中關係良好",
+        "經濟日報：川普稱將簽署晶片出口管制法案　強調美中關係良好",
+        "科技新報：半導體業者再添變數，川普將簽署晶片出口管制法案"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川普稱將簽署晶片出口管制法案　強調美中關係良好",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683318"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普稱將簽署晶片出口管制法案　強調美中關係良好",
+          "url": "https://money.udn.com/money/story/5599/9961628"
+        },
+        {
+          "source": "科技新報",
+          "title": "半導體業者再添變數，川普將簽署晶片出口管制法案",
+          "url": "https://technews.tw/2026/12/25/trump-chip-export-control-bill-semiconductor-uncertainty/"
+        },
+        {
+          "source": "工商時報",
+          "title": "中美貿易添波瀾川普將簽晶片出口管制法案北京揚言反制- 國際",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MNTViS2tCbU9OOUJ1cWxOeGh1eHFKMTJlN04teG02UlR2VnVXZll0OG44R29KbW93SzhXRDdzVDVTa29vRVVweU5uWTAxZmdCSzZLN3lGX05ZU0xpb2xV?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "新北議長選舉陳世軒力爭副議長到底喊「議長票投蔣根煌」綠營提名大調動",
+      "summary": [
+        "自由時報：新北議長選舉陳世軒力爭副議長到底喊「議長票投蔣根煌」綠營提名大調動",
+        "TVBS新聞：李四川就職新北市長 同仁夾道送行侯友宜｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+        "ETtoday：彰化議會藍營分裂！綠營助攻許原龍奪議長　李俊諭搶下副議長"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "新北議長選舉陳世軒力爭副議長到底喊「議長票投蔣根煌」綠營提名大調動",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683348"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "李四川就職新北市長 同仁夾道送行侯友宜｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JVFh0VTdZRWdabV9ZQXFqY1lXZ01odDdhZzl4a0Z4ZGVObzZHLTVhNE5mZVk0TTFVQ3BmN1VTZUV6dWtscWd4QW91Sk9IeWxyVVFqVTNB?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "彰化議會藍營分裂！綠營助攻許原龍奪議長　李俊諭搶下副議長",
+          "url": "https://www.ettoday.net/news/20261225/3294709.htm"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "國際太空站冷卻泵故障　太空人平安夜出艙漫步維修",
       "summary": [
         "自由時報：國際太空站冷卻泵故障　太空人平安夜出艙漫步維修",
@@ -29,7 +88,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 4,
       "title": "紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
       "summary": [
         "自由時報：紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
@@ -56,7 +115,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "日本行政系統My Number遭駭  恐30萬人個資外洩",
       "summary": [
         "自由時報：日本行政系統My Number遭駭  恐30萬人個資外洩",
@@ -83,7 +142,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "南韓海關網站遭AI駭客入侵！86萬旅客個資恐外洩　護照號碼也遭殃",
       "summary": [
         "ETtoday：南韓海關網站遭AI駭客入侵！86萬旅客個資恐外洩　護照號碼也遭殃",
@@ -110,7 +169,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "很快動武？川普警告古巴不得擁有武器 證實魯比歐正在對話",
       "summary": [
         "經濟日報：很快動武？川普警告古巴不得擁有武器 證實魯比歐正在對話",
@@ -131,7 +190,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "耶誕快樂！NASA送上2500光年外「宇宙聖誕樹」",
       "summary": [
         "自由時報：耶誕快樂！NASA送上2500光年外「宇宙聖誕樹」",
@@ -152,7 +211,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "盧秀燕卸任致詞被噓！何欣純說話了　籲民眾「給盧說話空間」",
       "summary": [
         "ETtoday：盧秀燕卸任致詞被噓！何欣純說話了　籲民眾「給盧說話空間」",
@@ -173,7 +232,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "阿波羅8號照片藏近60年秘密！AI找出中國核試影像 恐是史上唯一",
       "summary": [
         "經濟日報：阿波羅8號照片藏近60年秘密！AI找出中國核試影像 恐是史上唯一",
@@ -190,48 +249,6 @@
           "source": "自由時報",
           "title": "阿波羅8號意外拍下中國氫彈試爆　近60年後AI揭開謎團",
           "url": "https://news.ltn.com.tw/news/life/breakingnews/5683856"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "快訊／臺中小隊長涉洩密遭搜尋　漏夜偵訊15萬交保",
-      "summary": [
-        "ETtoday：快訊／臺中小隊長涉洩密遭搜尋　漏夜偵訊15萬交保",
-        "TVBS新聞：快訊／藍營守住臺中市議會！張清照搭檔顏莉敏3連霸正副議長"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／臺中小隊長涉洩密遭搜尋　漏夜偵訊15萬交保",
-          "url": "https://www.ettoday.net/news/20261225/3294539.htm"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "快訊／藍營守住臺中市議會！張清照搭檔顏莉敏3連霸正副議長",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoZmdZNTNiemdrOVpuY0ttS1M4ZU8wMllSaXRPUV9fWlZiRFlObWJLNVVFc2ZoVElUbzlXUUpLQnFZbl9jVFF0OFlYRXZoQU9EbURz?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "曾馨瑩「曾經以為真心可以換來真心」平安夜吐委屈…Melody力挺",
-      "summary": [
-        "ETtoday：曾馨瑩「曾經以為真心可以換來真心」平安夜吐委屈…Melody力挺",
-        "自由時報：曾馨瑩心碎爆「不為人知的委屈」！絕口不提郭臺銘 蔡依珊、Melody發聲力挺"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "曾馨瑩「曾經以為真心可以換來真心」平安夜吐委屈…Melody力挺",
-          "url": "https://star.ettoday.net/news/3294529"
-        },
-        {
-          "source": "自由時報",
-          "title": "曾馨瑩心碎爆「不為人知的委屈」！絕口不提郭臺銘 蔡依珊、Melody發聲力挺",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5683357"
         }
       ]
     }
@@ -281,6 +298,27 @@
     },
     {
       "rank": 3,
+      "title": "荷蘭法院宣佈禁售Meta智慧眼鏡",
+      "summary": [
+        "BBC中文：荷蘭法院宣佈禁售Meta智慧眼鏡",
+        "The Guardian：Dutch court bans sale of Meta smart glasses over personal privacy concerns"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "荷蘭法院宣佈禁售Meta智慧眼鏡",
+          "url": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDFzQm9vby0wMnZVWUlMTkdiMTFublI0RzJNZWtoVm1yV3lPMlR4VS1SZ3VNa19ZMXNfckVfMTFhbVJnMVg5dGNxSlRTTTRRX3pFcjNLNkZBdUZUUmVXUlk4WEYxX1B6Qll5UjdObWJWRjhMMjZMRkxwMDhFc2xIY1RnRmtyc2lQMDk0bUZkLVQxS0l0WmVoZ2VJRFYzX3YzUVFrTndjRDJVamZjTnd1MUR4ck1IaWxmSTFKUE13?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "韓國西南部海域兩船相撞致重油洩漏",
       "summary": [
         "韓聯社：韓國西南部海域兩船相撞致重油洩漏"
@@ -295,82 +333,22 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "丹尼·邁耶（Danny Meyer）談Shake Shack救援十一號麥迪遜如何公園",
+      "rank": 5,
+      "title": "丹尼·邁耶 (Danny Meyer) 談 Shake Shack 如何拯救十一號麥迪遜公園",
       "summary": [
-        "Bloomberg Markets：丹尼·邁耶（Danny Meyer）談Shake Shack救援十一號麥迪遜如何公園"
+        "Bloomberg Markets：丹尼·邁耶 (Danny Meyer) 談 Shake Shack 如何拯救十一號麥迪遜公園"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "丹尼·邁耶（Danny Meyer）談Shake Shack救援十一號麥迪遜如何公園",
+          "title": "丹尼·邁耶 (Danny Meyer) 談 Shake Shack 如何拯救十一號麥迪遜公園",
           "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park"
         }
       ]
     },
     {
-      "rank": 5,
-      "title": "喬治亞頒令禁止代孕 一對中國夫婦涉法帶胚胎逃難",
-      "summary": [
-        "BBC中文：喬治亞頒令禁止代孕 一對中國夫婦涉法帶胚胎逃難"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "喬治亞頒令禁止代孕 一對中國夫婦涉法帶胚胎逃難",
-          "url": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "title": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
-      "summary": [
-        "BBC中文：佳節當前 美國太空總署分享「聖誕樹」星團影像"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
-          "url": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Anthropic 的內部人工智慧團隊有數十萬人，這使得人類監控變得困難",
-      "summary": [
-        "NHK新聞：Anthropic 的內部人工智慧團隊有數十萬人，這使得人類監控變得困難"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "Anthropic 的內部人工智慧團隊有數十萬人，這使得人類監控變得困難",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97284"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "蘋果重奪最有價值公司稱號，市值重新逼近 5T 美元",
-      "summary": [
-        "Yahoo Finance：蘋果重奪最有價值公司稱號，市值重新逼近 5T 美元"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "蘋果重奪最有價值公司稱號，市值重新逼近 5T 美元",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1FxOFdaSmliZmttUDFXVnhKNFVkOEZPcDBTZnpFSTBEaV91aUlyTF9TTXdtYjNaQWdBdDZVX0JrTFZwTkQ0dVE3MmJpMk1PSUE1WGhZVU90cEVMWkNrc3JTUnAtekZ6SnJZZFFIQXBqVHdQMkdzTHc4eFBPWmlqbkpIbDQzUExIdllvRkNyU1FKTFhoZkEtYTF4MDAtWm54d2FmMk53UkN2TV9QSGc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "聖誕節放假期間，飲食和健身習慣會受多大影響？",
       "summary": [
         "BBC中文：聖誕節放假期間，飲食和健身習慣會受多大影響？"
@@ -385,7 +363,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "內閣核准明年預算 總額達1,516,587億日圓 創歷史新高",
       "summary": [
         "NHK新聞：內閣核准明年預算 總額達1,516,587億日圓 創歷史新高"
@@ -396,6 +374,51 @@
           "source": "NHK新聞",
           "title": "內閣核准明年預算 總額達1,516,587億日圓 創歷史新高",
           "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "法官裁定教育部錯誤地削減了低收入學生 1.34 億美元的助學金",
+      "summary": [
+        "Washington Post：法官裁定教育部錯誤地削減了低收入學生 1.34 億美元的助學金"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "法官裁定教育部錯誤地削減了低收入學生 1.34 億美元的助學金",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWpYWUJTUjNyTW5qd3J3TmVvZ2hGbGMwZTdhaUNMMWZEQ0ItMExrZWFHU0QzYlFwT0NJaDczMzJJT09LQk9LVkY5ek55aVl0V1V3bm9SNVoxdnVRRDIxYkFBVVdVcEUzS0RBRTY3aHlFNUh0LWdIVlFqZ0dfV0Njb0d0emttZ042MEd6MEdJcE0wTkx6Tjdqd3p3dFFmT29MUjdpcERLWnQtVi1qcUNsUjhSa04wekdRS0dnRg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Moderna 的 700% 登月計劃和 Nvidia 的 1.2 兆美元的自由落體使得 2026 年股市將出現多年來最瘋狂的走勢",
+      "summary": [
+        "Yahoo Finance：Moderna 的 700% 登月計劃和 Nvidia 的 1.2 兆美元的自由落體使得 2026 年股市將出現多年來最瘋狂的走勢"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "Moderna 的 700% 登月計劃和 Nvidia 的 1.2 兆美元的自由落體使得 2026 年股市將出現多年來最瘋狂的走勢",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbGpWQkVvNkxGSHhkT1Z6YnZCMlRHb0QwSDFMNmprQ09qRG1MZ0xGOVluU0lLc19YdWtrUHZMakF1ZDUxOEZ6a2RiZ0Q0c3hzWjc1aEFMVjk5cDF5bkhRRVRveUVhN3E4WWRCdVI1MTM1WnFWb2pwUVp4YUxRcmppU1BSNkFHUEtVUDdJM1F3SnFVRHZiWWR6WEVYWVg3MHBWZ0tzOGNBZkc2SERSQ1RmRlZKcEhCdG9XUFRWM3MtZ1JBZ2Zlb2Y3SENveXVSSEt4cTZ2akw2dVZ6TjlUR3FxcE9iLWozUFVjSk5QcXhLZUVLSkkxcmdYNFZ1dHI?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普與中國達成為期 6 個月的貿易休戰。國會可能已經毀了它",
+      "summary": [
+        "Yahoo Finance：川普與中國達成為期 6 個月的貿易休戰。國會可能已經毀了它"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "川普與中國達成為期 6 個月的貿易休戰。國會可能已經毀了它",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWtCYTE4THZZZkNlajFtdkN0UkFhSU1ud0ZwTlQ3dHRfTjFkWFlFX1UwWGJOQWFjN0dPLVZxRjVEZFhfX2tGRTNvTWZ3b2RiM2p3S0lSSUkzSzY0UkNNWEtuVmZUM3V6QVJNSVF6YXd4N1BFN2RGaUQxd2NlcEwwcFUzTmVoNmJTbEpBM2d2M29NeVdxdzln?oc=5"
         }
       ]
     }
