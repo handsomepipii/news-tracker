@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-25 09:56",
+  "updated_at": "2026-12-25 10:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "中鼎攜崑鼎奪臺積電亞利桑那三期環工案- 日報",
-      "summary": [
-        "工商時報：中鼎攜崑鼎奪臺積電亞利桑那三期環工案- 日報",
-        "自由時報：屏東某農會前總幹事涉勾結男子吞千萬　2人續押禁見",
-        "ETtoday：桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "中鼎攜崑鼎奪臺積電亞利桑那三期環工案- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXaU9vLXU0QXhzUzdQajYzekN3Tk1GMVJfTUxuRmZaTU9FVFlZWTdwRS1kTDk3ZTVLUVdCWmpUZTdBT2NBX3FZX2xyNzF4WkV6S3lwQzFwaDFaeG9INTdv?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "屏東某農會前總幹事涉勾結男子吞千萬　2人續押禁見",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683217"
-        },
-        {
-          "source": "ETtoday",
-          "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
-          "url": "https://www.ettoday.net/news/20261225/3294479.htm"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "川普：很快會簽署晶片出口管制法案",
       "summary": [
         "自由時報：川普：很快會簽署晶片出口管制法案",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
       "summary": [
         "自由時報：新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
@@ -83,6 +56,27 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "屏東某農會前總幹事涉勾結男子吞千萬　2人續押禁見",
+      "summary": [
+        "自由時報：屏東某農會前總幹事涉勾結男子吞千萬　2人續押禁見",
+        "ETtoday：桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "屏東某農會前總幹事涉勾結男子吞千萬　2人續押禁見",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683217"
+        },
+        {
+          "source": "ETtoday",
+          "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
+          "url": "https://www.ettoday.net/news/20261225/3294479.htm"
+        }
+      ]
+    },
+    {
       "rank": 4,
       "title": "川普將簽署晶片出口管制法案！稱與習近平關係很好、但不會否決",
       "summary": [
@@ -105,69 +99,6 @@
     },
     {
       "rank": 5,
-      "title": "探視永和氣爆重傷消防員  張智倫籲提高保險給付、擴大保障",
-      "summary": [
-        "自由時報：探視永和氣爆重傷消防員  張智倫籲提高保險給付、擴大保障",
-        "ETtoday：永和氣爆消防員重傷！張智倫前往探視　籲提高保險給付、擴大保障"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "探視永和氣爆重傷消防員  張智倫籲提高保險給付、擴大保障",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683183"
-        },
-        {
-          "source": "ETtoday",
-          "title": "永和氣爆消防員重傷！張智倫前往探視　籲提高保險給付、擴大保障",
-          "url": "https://www.ettoday.net/news/20261225/3294496.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "短袖過耶誕　新加坡封街派對帶動歲末商機",
-      "summary": [
-        "自由時報：短袖過耶誕　新加坡封街派對帶動歲末商機",
-        "經濟日報：短袖過耶誕　新加坡封街派對帶動歲末商機"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "短袖過耶誕　新加坡封街派對帶動歲末商機",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683197"
-        },
-        {
-          "source": "經濟日報",
-          "title": "短袖過耶誕　新加坡封街派對帶動歲末商機",
-          "url": "https://money.udn.com/money/story/5599/9961248"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "加強海上保安　日本宣佈2031年度前增2000億日圓預算",
-      "summary": [
-        "自由時報：加強海上保安　日本宣佈2031年度前增2000億日圓預算",
-        "經濟日報：加強海上保安　日本宣佈2031年度前增2000億日圓預算"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "加強海上保安　日本宣佈2031年度前增2000億日圓預算",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683196"
-        },
-        {
-          "source": "經濟日報",
-          "title": "加強海上保安　日本宣佈2031年度前增2000億日圓預算",
-          "url": "https://money.udn.com/money/story/5599/9961232"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "美晶片出口管制　分析：中國DUV製造技術仍遠落後",
       "summary": [
         "自由時報：美晶片出口管制　分析：中國DUV製造技術仍遠落後",
@@ -188,7 +119,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "耶誕老人送祝福　平安夜飛越臺灣上空",
       "summary": [
         "自由時報：耶誕老人送祝福　平安夜飛越臺灣上空",
@@ -209,7 +140,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "寒流來襲急凍！3縣市恐跌破6度 15縣市10度以下",
       "summary": [
         "自由時報：寒流來襲急凍！3縣市恐跌破6度 15縣市10度以下",
@@ -228,32 +159,74 @@
           "url": "https://www.ettoday.net/news/20261225/3294511.htm"
         }
       ]
+    },
+    {
+      "rank": 8,
+      "title": "Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
+      "summary": [
+        "經濟日報：Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
+        "科技新報：Meta 智慧眼鏡易用於偷拍，荷蘭法院禁售"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
+          "url": "https://money.udn.com/money/story/5599/9961492"
+        },
+        {
+          "source": "科技新報",
+          "title": "Meta 智慧眼鏡易用於偷拍，荷蘭法院禁售",
+          "url": "https://technews.tw/2026/12/25/dutch-court-bans-sales-of-meta-smart-glasses/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
+      "summary": [
+        "自由時報：烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
+        "經濟日報：烏克蘭與俄羅斯實施耶誕停火　雙方互控違規"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683268"
+        },
+        {
+          "source": "經濟日報",
+          "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
+          "url": "https://money.udn.com/money/story/5599/9961515"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
+      "summary": [
+        "自由時報：川普接受NBC訪問　稱數週內決定是否對古巴動武",
+        "經濟日報：川普接受NBC訪問　稱數週內決定是否對古巴動武"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683276"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
+          "url": "https://money.udn.com/money/story/5599/9961551"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "荷蘭法院下令停售Meta智慧眼鏡",
-      "summary": [
-        "德國之聲：荷蘭法院下令停售Meta智慧眼鏡",
-        "NHK新聞：荷蘭法院禁止 Meta 銷售“智慧眼鏡”"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "德國之聲",
-          "title": "荷蘭法院下令停售Meta智慧眼鏡",
-          "url": "https://www.dw.com/zh/荷兰法院下令停售meta智能眼镜/a-80292584?maca=chi-rss-chi-all-1127-rdf"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "荷蘭法院禁止 Meta 銷售“智慧眼鏡”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97270"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "美國太空總署在節日前夕分享「聖誕樹」星團的影象",
       "summary": [
         "BBC World：美國太空總署在節日前夕分享「聖誕樹」星團的影象",
@@ -274,7 +247,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
       "summary": [
         "Investing.com：美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
@@ -295,7 +268,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "美中貿易休戰延長6個月至7月10日",
       "summary": [
         "Nikkei Asia：美中貿易休戰延長6個月至7月10日",
@@ -316,7 +289,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "根據英國《金融時報》報道，畢馬威全球老闆批准對澳洲企業進行救助",
       "summary": [
         "Investing.com：根據英國《金融時報》報道，畢馬威全球老闆批准對澳洲企業進行救助",
@@ -337,7 +310,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "布拉德利·圖斯克希望英偉達執行長黃仁勳下臺，穆罕默德·埃裡安表示他應該停止說話",
       "summary": [
         "Yahoo Finance：布拉德利·圖斯克希望英偉達執行長黃仁勳下臺，穆罕默德·埃裡安表示他應該停止說話"
@@ -352,7 +325,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "美國軍事幹預威脅之下的古巴",
       "summary": [
         "法廣RFI：美國軍事幹預威脅之下的古巴"
@@ -367,47 +340,62 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "中國稱再啟臺灣東部海域執法行動 臺灣：無權管轄 周邊船舶毋須理會",
+      "rank": 7,
+      "title": "Iris Ohyama 因未經授權存取約 875 萬人而導致資訊洩露",
       "summary": [
-        "法廣RFI：中國稱再啟臺灣東部海域執法行動 臺灣：無權管轄 周邊船舶毋須理會"
+        "NHK新聞：Iris Ohyama 因未經授權存取約 875 萬人而導致資訊洩露"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "中國稱再啟臺灣東部海域執法行動 臺灣：無權管轄 周邊船舶毋須理會",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261224-%E4%B8%AD%E5%9C%8B%E7%A8%B1%E5%86%8D%E5%95%9F%E5%8F%B0%E7%81%A3%E6%9D%B1%E9%83%A8%E6%B5%B7%E5%9F%9F%E5%9F%B7%E6%B3%95%E8%A1%8C%E5%8B%95-%E5%8F%B0%E7%81%A3-%E7%84%A1%E6%AC%8A%E7%AE%A1%E8%BD%84-%E5%91%A8%E9%82%8A%E8%88%B9%E8%88%B6%E6%AF%8B%E9%A0%88%E7%90%86%E6%9C%83"
+          "source": "NHK新聞",
+          "title": "Iris Ohyama 因未經授權存取約 875 萬人而導致資訊洩露",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97213"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "辛巴威著名反制裁活動家在南非被槍殺",
+      "summary": [
+        "BBC World：辛巴威著名反制裁活動家在南非被槍殺"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "辛巴威著名反制裁活動家在南非被槍殺",
+          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Snap 減產延後，川普簽署全面農業法案",
+      "title": "今年最終通膨資料公佈後股市回吐漲幅",
       "summary": [
-        "The Guardian：Snap 減產延後，川普簽署全面農業法案"
+        "Bloomberg Markets：今年最終通膨資料公佈後股市回吐漲幅"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "Snap 減產延後，川普簽署全面農業法案",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iYzE0blBqaDFKZ2JwUGZkSXd4R2NlYUhhcXU2UFpNQlpodHdLLVBJT3FFNHlLbmdhc0JTaUxlY0EwaTRKSU1OZUJVUkZjVEZKQXg3SHZFNk9QUk1zemJSRmJ5UHdWaWZsRk9HQnBnZVI?oc=5"
+          "source": "Bloomberg Markets",
+          "title": "今年最終通膨資料公佈後股市回吐漲幅",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-pare-gains-after-final-inflation-print-of-the-year"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "《衛報》對美國對哈瓦那威脅的看法：川普希望輕鬆獲勝。古巴人可能會輸掉這兩種方式|社論",
+      "title": "中國停戰協議延長後，標普 500 指數將連續一週上漲",
       "summary": [
-        "The Guardian：《衛報》對美國對哈瓦那威脅的看法：川普希望輕鬆獲勝。古巴人可能會輸掉這兩種方式|社論"
+        "Bloomberg Tech：中國停戰協議延長後，標普 500 指數將連續一週上漲"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "《衛報》對美國對哈瓦那威脅的看法：川普希望輕鬆獲勝。古巴人可能會輸掉這兩種方式|社論",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOTZSTXpqdXZzeHpubk5MLWJFeUVjUnV1TkxRWFhUanVVaVRzekU1WWZpcFI4QlFCQjFjTlRqbXpvMEVOUGtja3A3ZUVpbFIzY2p5RjJEY3k0a3FxTktJZTI2N0lvU1dwTWMza2dXS3dQdHY3X0VvSk5pRDctZ1R0NURTQUFydGU4S2dLdzVYbmxCblk0NlNjeTNlMjVvOTFkbDRXNkhsWnZxUGZQUXNsUldLMGt2eElNc3ZqX0YxRWlvdFljbW40NnFkR0FtWDhsUTJieDB3OUVTb2c0R1czT2Q0NDQxZ0ljZllOQ0FJalZuLUhGTkFR?oc=5"
+          "source": "Bloomberg Tech",
+          "title": "中國停戰協議延長後，標普 500 指數將連續一週上漲",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends"
         }
       ]
     }
