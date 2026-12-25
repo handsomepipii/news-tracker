@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-25 11:56",
+  "updated_at": "2026-12-25 12:27",
   "taiwan": [
     {
       "rank": 1,
+      "title": "不擋晶片管制法案了！川普：很快會簽署",
+      "summary": [
+        "自由時報：不擋晶片管制法案了！川普：很快會簽署",
+        "經濟日報：川普改口願簽晶片管制法案！強調許多細節仍由總統決定",
+        "鉅亨網：川普將簽署對中晶片管制法案！4大措施一次看：擴大監管、追蹤AI晶片流向"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "不擋晶片管制法案了！川普：很快會簽署",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5683284"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普改口願簽晶片管制法案！強調許多細節仍由總統決定",
+          "url": "https://money.udn.com/money/story/5599/9961592"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "川普將簽署對中晶片管制法案！4大措施一次看：擴大監管、追蹤AI晶片流向",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVbW9FRXpWOTRIWEk0NW8zc3c3WUtvWVBTRDBpQTZMQUhuRXVsZnVZRl9qbG56OEs0YW9haHhDalZVQ0s2QWJBVGNZVWhra1U?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
       "summary": [
         "ETtoday：桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "川普：很快會簽署晶片出口管制法案",
       "summary": [
         "自由時報：川普：很快會簽署晶片出口管制法案",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
       "summary": [
         "自由時報：新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
@@ -83,7 +110,34 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "title": "國際太空站冷卻泵故障　太空人平安夜出艙漫步維修",
+      "summary": [
+        "自由時報：國際太空站冷卻泵故障　太空人平安夜出艙漫步維修",
+        "經濟日報：國際太空站冷卻泵故障　太空人平安夜出艙漫步維修",
+        "科技新報：國際太空站冷卻泵故障，太空人平安夜出艙漫步維修"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "國際太空站冷卻泵故障　太空人平安夜出艙漫步維修",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5683353"
+        },
+        {
+          "source": "經濟日報",
+          "title": "國際太空站冷卻泵故障　太空人平安夜出艙漫步維修",
+          "url": "https://money.udn.com/money/story/5599/9961690"
+        },
+        {
+          "source": "科技新報",
+          "title": "國際太空站冷卻泵故障，太空人平安夜出艙漫步維修",
+          "url": "https://technews.tw/2026/12/25/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
       "summary": [
         "自由時報：紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
@@ -110,7 +164,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "川普將簽署晶片出口管制法案！稱與習近平關係很好、但不會否決",
       "summary": [
         "經濟日報：川普將簽署晶片出口管制法案！稱與習近平關係很好、但不會否決",
@@ -131,7 +185,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "很快動武？川普警告古巴不得擁有武器 證實魯比歐正在對話",
       "summary": [
         "經濟日報：很快動武？川普警告古巴不得擁有武器 證實魯比歐正在對話",
@@ -152,7 +206,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "寒流來襲急凍！3縣市恐跌破6度 15縣市10度以下",
       "summary": [
         "自由時報：寒流來襲急凍！3縣市恐跌破6度 15縣市10度以下",
@@ -173,7 +227,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
       "summary": [
         "經濟日報：Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
@@ -190,48 +244,6 @@
           "source": "科技新報",
           "title": "Meta 智慧眼鏡易用於偷拍，荷蘭法院禁售",
           "url": "https://technews.tw/2026/12/25/dutch-court-bans-sales-of-meta-smart-glasses/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
-      "summary": [
-        "自由時報：烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
-        "經濟日報：烏克蘭與俄羅斯實施耶誕停火　雙方互控違規"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683268"
-        },
-        {
-          "source": "經濟日報",
-          "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
-          "url": "https://money.udn.com/money/story/5599/9961515"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
-      "summary": [
-        "自由時報：川普接受NBC訪問　稱數週內決定是否對古巴動武",
-        "經濟日報：川普接受NBC訪問　稱數週內決定是否對古巴動武"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683276"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
-          "url": "https://money.udn.com/money/story/5599/9961551"
         }
       ]
     }
@@ -281,16 +293,22 @@
     },
     {
       "rank": 3,
-      "title": "布拉德利·圖斯克希望英偉達執行長黃仁勳下臺，穆罕默德·埃裡安表示他應該停止說話",
+      "title": "平安夜太空行走因國際太空站「挑剔」的聯結器而中斷",
       "summary": [
-        "Yahoo Finance：布拉德利·圖斯克希望英偉達執行長黃仁勳下臺，穆罕默德·埃裡安表示他應該停止說話"
+        "BBC World：平安夜太空行走因國際太空站「挑剔」的聯結器而中斷",
+        "BBC中文：國際太空站「棘手」聯結器中斷了平安夜的太空漫步"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "布拉德利·圖斯克希望英偉達執行長黃仁勳下臺，穆罕默德·埃裡安表示他應該停止說話",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcWc4cVdVMDNhXzFneGl3ZFZQeW1XcWdGaGVYbGhRZzA5VDBuVE5MUjlCUmVsS1RldDhBcEdyeENZVzZLNWlJcWRFaEp5LVVVZnRDZjBsMHIwSkEyLUlwQUpNTlJlZm1UT1FqaDVqZndJc2ZneWF4emZ0bjdMZWZZVmVDM1hwUnM2NGNBT29jTFZHbzJ4c0FIeUc4MUkzejZDTWtVLXhFRE1xdV8zQ053WHlfRVRnM0VzR3ZiZ0pBaVRTNXJXMDRCcC1hSl96SV9pLUNQWmRPRDBJV0YwX2ZHdF9KT0tpOTl1TUpoSzEzM0Q?oc=5"
+          "source": "BBC World",
+          "title": "平安夜太空行走因國際太空站「挑剔」的聯結器而中斷",
+          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC中文",
+          "title": "國際太空站「棘手」聯結器中斷了平安夜的太空漫步",
+          "url": "https://www.bbc.com/zhongwen/articles/cr933qekv77wo/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -311,91 +329,91 @@
     },
     {
       "rank": 5,
-      "title": "一個不為人知的新秀如何成為指揮官進攻的焦點",
+      "title": "「美國聖誕城」的經濟建立在冰雪幻想之上。暖冬正在改寫劇本",
       "summary": [
-        "Washington Post：一個不為人知的新秀如何成為指揮官進攻的焦點"
+        "The Guardian：「美國聖誕城」的經濟建立在冰雪幻想之上。暖冬正在改寫劇本"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "一個不為人知的新秀如何成為指揮官進攻的焦點",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlZlVUMzd2h3d3NMYURsRGhFakxRaVhJeUN4ejBQcXpxS1pfWDJHV0NqT3dyVjFFODN2endkcTBTRkpmTjZZMlJMY3FzMEhCWGJuMTNCaTdmVGpmN0F1WWVWNEhnQnV5NGxha2hpR3plQkdEOUNzR0tqMk5VM0xORGVJZ2l6NVhRNzZscnZ3bXkteTc2OGM1RWwwbkRWYzdzQlBjWGF2dU9DQzFIdFJiNnZn?oc=5"
+          "source": "The Guardian",
+          "title": "「美國聖誕城」的經濟建立在冰雪幻想之上。暖冬正在改寫劇本",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVdmRWFZcTVEUnA1N1JYb3g3cWJ6R0RpX3B5QU42RjNyM1FjRmpMcGNkUEVacWtKUDcwSy1vSEVOcUJ1ay0tWlhWSHZhX09POUkya0hrNTh1dE41bmYwNjI1eW9CeWhIVHVOa3BUVWlxVk9MUmhqMUtSaS10NERJTVpqWkhoWkRwOXZWdzNNRFdCU002RzVLcHZzMTBiRk1p?oc=5"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "切爾西鐘錶公司押注傳統鐘錶市場",
+      "title": "Airbnb 早期投資者 Rick Heitzmann 表示，武器化人工智慧使網路安全成為 2027 年的首要任務",
       "summary": [
-        "Bloomberg Markets：切爾西鐘錶公司押注傳統鐘錶市場"
+        "CNBC：Airbnb 早期投資者 Rick Heitzmann 表示，武器化人工智慧使網路安全成為 2027 年的首要任務"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "切爾西鐘錶公司押注傳統鐘錶市場",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video"
+          "source": "CNBC",
+          "title": "Airbnb 早期投資者 Rick Heitzmann 表示，武器化人工智慧使網路安全成為 2027 年的首要任務",
+          "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "特洛伊·蓋耶斯基 (Troy Gayeski) 表示，人工智慧貿易面臨回報考驗",
+      "title": "平安夜的漲勢提振了我們的股票——以及為什麼我們不為 Meta 眼鏡的挫折而擔心",
       "summary": [
-        "Bloomberg Tech：特洛伊·蓋耶斯基 (Troy Gayeski) 表示，人工智慧貿易面臨回報考驗"
+        "CNBC：平安夜的漲勢提振了我們的股票——以及為什麼我們不為 Meta 眼鏡的挫折而擔心"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "特洛伊·蓋耶斯基 (Troy Gayeski) 表示，人工智慧貿易面臨回報考驗",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video"
+          "source": "CNBC",
+          "title": "平安夜的漲勢提振了我們的股票——以及為什麼我們不為 Meta 眼鏡的挫折而擔心",
+          "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "馬斯克 (Elon Musk) 售價 29,999 美元的特斯拉 Cyber​​cab 可能會給投資者敲響警鐘",
+      "title": "由於 AI 代理商相互協作，Anthropic 的股價飆升至 2 兆美元以上",
       "summary": [
-        "Yahoo Finance：馬斯克 (Elon Musk) 售價 29,999 美元的特斯拉 Cyber​​cab 可能會給投資者敲響警鐘"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "馬斯克 (Elon Musk) 售價 29,999 美元的特斯拉 Cyber​​cab 可能會給投資者敲響警鐘",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc1hBNi1ka2xhQkMyY1NIYUpWR0ZxUHB3Y0w1U1p3ZzBsRXE3R0pELXVRRDYzUDJZZUlpNjVUZTZsMGxubUpETVRsVk9XSkpOaTcyd0lqWEhGdlRKM2VVaTE3US02VXoxZWtqZDdnYTRSQVk1ZmJnT2pESVk2Qk0ya0gxS0VEa0N5ZGVmNG5JOVEyZTJNLUpGQTM0OUpGbXpJbGlmTUtRXzZMUFNKS2NEamIzbXlGMHJLVWZuSUUwVW53MEN6UE80RkxjdHdrUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美中貿易休戰，美元堅挺，股市在聖誕節期間提振",
-      "summary": [
-        "Yahoo Finance：美中貿易休戰，美元堅挺，股市在聖誕節期間提振"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "美中貿易休戰，美元堅挺，股市在聖誕節期間提振",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenBWR3Zud1VRZzhvdjJyc3hURTBNSWxfUTlXTTF2dTZSSE1HMWcwNUpKLWtBemV1cXh0RFNOWk1WaUF3V21CeFFPUlBWYlRZQmZNRHJjSUc4Y2ZmUUNBYk5wSUVDcm41S2NCb19tQUxjUkF0bVQ4TkxvZUFHRERJek4xME1JcWFQcmN0ZzltbFAzWm8wVEE?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "以色列股市收盤走高； TA 35 上漲 0.93%",
-      "summary": [
-        "Investing.com：以色列股市收盤走高； TA 35 上漲 0.93%"
+        "Investing.com：由於 AI 代理商相互協作，Anthropic 的股價飆升至 2 兆美元以上"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Investing.com",
-          "title": "以色列股市收盤走高； TA 35 上漲 0.93%",
-          "url": "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-093-5103958"
+          "title": "由於 AI 代理商相互協作，Anthropic 的股價飆升至 2 兆美元以上",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-stock-soars-past-2-trillion-as-its-ai-agents-put-each-other-to-work-5103968"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "瑞穗重申了該休閒股的最佳理念狀態",
+      "summary": [
+        "Investing.com：瑞穗重申了該休閒股的最佳理念狀態"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "瑞穗重申了該休閒股的最佳理念狀態",
+          "url": "https://www.investing.com/news/stock-market-news/mizuho-reiterated-best-idea-status-for-this-leisure-stock-5103967"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "雲端服務前景發出警告後 WhiteFiber 股價下跌 10%",
+      "summary": [
+        "Investing.com：雲端服務前景發出警告後 WhiteFiber 股價下跌 10%"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "雲端服務前景發出警告後 WhiteFiber 股價下跌 10%",
+          "url": "https://www.investing.com/news/stock-market-news/whitefiber-shares-slide-10-after-warning-on-cloud-services-outlook-5103963"
         }
       ]
     }
