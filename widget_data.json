@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 03:56",
+  "updated_at": "2026-12-26 04:26",
   "taiwan": [
     {
       "rank": 1,
@@ -72,17 +72,17 @@
     },
     {
       "rank": 4,
-      "title": "韓國海關疑遭 AI 駭客入侵，恐釀約 86 萬人個資外洩",
+      "title": "南韓海關申報網站疑遭駭 86萬人個資恐外洩",
       "summary": [
-        "科技新報：韓國海關疑遭 AI 駭客入侵，恐釀約 86 萬人個資外洩",
+        "自由時報：南韓海關申報網站疑遭駭 86萬人個資恐外洩",
         "風傳媒：韓國海關線上申報系統疑遭駭客用AI入侵！約86萬人個資恐外洩，入境旅客姓名與護照前3碼有風險| 中央社 | 新聞"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "科技新報",
-          "title": "韓國海關疑遭 AI 駭客入侵，恐釀約 86 萬人個資外洩",
-          "url": "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/"
+          "source": "自由時報",
+          "title": "南韓海關申報網站疑遭駭 86萬人個資恐外洩",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683848"
         },
         {
           "source": "風傳媒",
@@ -227,7 +227,7 @@
         "Washington Post：芬蘭稱其擊落了一枚疑似攜帶爆炸物的俄羅斯巡航飛彈",
         "法廣RFI：芬蘭稱其擊落的飛行物疑似俄羅斯巡航導彈，歐洲領導人密集發聲"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "Bloomberg Markets",
@@ -243,6 +243,11 @@
           "source": "法廣RFI",
           "title": "芬蘭稱其擊落的飛行物疑似俄羅斯巡航導彈，歐洲領導人密集發聲",
           "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261225-%E8%8A%AC%E8%98%AD%E7%A8%B1%E5%85%B6%E6%93%8A%E8%90%BD%E7%9A%84%E9%A3%9B%E8%A1%8C%E7%89%A9%E7%96%91%E4%BC%BC%E4%BF%84%E7%BE%85%E6%96%AF%E5%B7%A1%E8%88%AA%E5%B0%8E%E5%BD%88%EF%BC%8C%E6%AD%90%E6%B4%B2%E9%A0%98%E5%B0%8E%E4%BA%BA%E5%AF%86%E9%9B%86%E7%99%BC%E8%81%B2"
+        },
+        {
+          "source": "Financial Times",
+          "title": "芬蘭稱墜落物體可能是俄羅斯巡弋飛彈",
+          "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
         }
       ]
     },
@@ -332,6 +337,27 @@
     },
     {
       "rank": 6,
+      "title": "特斯拉第一位 Cyber​​cab 私人車主經歷了「激動人心」的首次駕駛",
+      "summary": [
+        "Yahoo Finance：特斯拉第一位 Cyber​​cab 私人車主經歷了「激動人心」的首次駕駛",
+        "TechCrunch：特斯拉向私人客戶交付第一輛 Cyber​​cab"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "特斯拉第一位 Cyber​​cab 私人車主經歷了「激動人心」的首次駕駛",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0x3cDVQRTA3a1ZjeWxQZGtsTmw5bTdraW1xWWxsMGVGMkQzRkFjX25GU1JtZThJdkxmV1BMZ3BaYVJiZUpuV1FXaG1lSVdvUDlXTmpsOGhlem9BOXExbl9iT2ZNNnFRb1lwNklobGRXT0lmSnJiVFZ2YjR6b1BjZE1OR3d2N2FyZFRpTWtHRDc4UFJHNDhPSl95VnV6RURJV1pGbWxoT2F5bHAzZGVESmx6UEphWUE?oc=5"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "特斯拉向私人客戶交付第一輛 Cyber​​cab",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "丹尼·邁耶（Danny Meyer）談Shake Shack救援十一號麥迪遜如何公園",
       "summary": [
         "Bloomberg Markets：丹尼·邁耶（Danny Meyer）談Shake Shack救援十一號麥迪遜如何公園"
@@ -346,7 +372,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Ameriprise Financial Inc. 股票在強勁交易日表現優於競爭對手",
       "summary": [
         "MarketWatch：Ameriprise Financial Inc. 股票在強勁交易日表現優於競爭對手"
@@ -361,47 +387,32 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "【直播行程】防衛大臣小泉出席特別防衛檢查狀況記者會",
-      "summary": [
-        "NHK新聞：【直播行程】防衛大臣小泉出席特別防衛檢查狀況記者會"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "【直播行程】防衛大臣小泉出席特別防衛檢查狀況記者會",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97397"
-        }
-      ]
-    },
-    {
       "rank": 9,
-      "title": "防衛預算明年預算提案：12.7兆日圓創史上最高 比今年多3.9兆日圓",
+      "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
       "summary": [
-        "NHK新聞：防衛預算明年預算提案：12.7兆日圓創史上最高 比今年多3.9兆日圓"
+        "BBC中文：既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "防衛預算明年預算提案：12.7兆日圓創史上最高 比今年多3.9兆日圓",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581"
+          "source": "BBC中文",
+          "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
+          "url": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "中國罕見的全白大熊貓「驚人」地存活到成年",
+      "title": "聖誕玩具：中國依舊主導法國市場",
       "summary": [
-        "The Guardian：中國罕見的全白大熊貓「驚人」地存活到成年"
+        "法廣RFI：聖誕玩具：中國依舊主導法國市場"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "中國罕見的全白大熊貓「驚人」地存活到成年",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOai1KbXMtYUVkbnd2VXMtN05nSHlhYkxOS3pROUx2VVBITTduRnBvaThvb3B2TlRCcGRGcF92SG96bFRqdF9LYkp2dlBzNTRZbnZwdmU2VXoxdHNDSk5YRE95aU5ISDF0UXhpN3M3NWtiVGcxT2dna3NqSlF3Vm42ZnkxXzJGc0o4YlpPd3RzNUJWcVphVDhkZGJHT0haQQ?oc=5"
+          "source": "法廣RFI",
+          "title": "聖誕玩具：中國依舊主導法國市場",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261225-%E8%81%96%E8%AA%95%E7%8E%A9%E5%85%B7-%E4%B8%AD%E5%9C%8B%E4%BE%9D%E8%88%8A%E4%B8%BB%E5%B0%8E%E6%B3%95%E5%9C%8B%E5%B8%82%E5%A0%B4"
         }
       ]
     }
