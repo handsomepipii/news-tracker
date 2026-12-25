@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:27",
+  "updated_at": "2026-12-25 12:56",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
-      "summary": [
-        "ETtoday：桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
-        "自由時報：桃園市議會第4屆成立大會 地院庭長袁雪華監誓完成就職",
-        "TVBS新聞：李四川就職新北市長 同仁夾道送行侯友宜｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
-          "url": "https://www.ettoday.net/news/20261225/3294479.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "桃園市議會第4屆成立大會 地院庭長袁雪華監誓完成就職",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683354"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "李四川就職新北市長 同仁夾道送行侯友宜｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JVFh0VTdZRWdabV9ZQXFqY1lXZ01odDdhZzl4a0Z4ZGVObzZHLTVhNE5mZVk0TTFVQ3BmN1VTZUV6dWtscWd4QW91Sk9IeWxyVVFqVTNB?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "川普：很快會簽署晶片出口管制法案",
       "summary": [
         "自由時報：川普：很快會簽署晶片出口管制法案",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
       "summary": [
         "自由時報：新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "國際太空站冷卻泵故障　太空人平安夜出艙漫步維修",
       "summary": [
         "自由時報：國際太空站冷卻泵故障　太空人平安夜出艙漫步維修",
@@ -137,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
       "summary": [
         "自由時報：紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
@@ -164,7 +137,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "川普將簽署晶片出口管制法案！稱與習近平關係很好、但不會否決",
       "summary": [
         "經濟日報：川普將簽署晶片出口管制法案！稱與習近平關係很好、但不會否決",
@@ -181,6 +154,27 @@
           "source": "自由時報",
           "title": "川普稱將簽署晶片出口管制法案　強調美中關係良好",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5683318"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "交棒新北重擔給李四川  侯友宜送2份大禮",
+      "summary": [
+        "自由時報：交棒新北重擔給李四川  侯友宜送2份大禮",
+        "TVBS新聞：李四川就職新北市長 同仁夾道送行侯友宜｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "交棒新北重擔給李四川  侯友宜送2份大禮",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683451"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "李四川就職新北市長 同仁夾道送行侯友宜｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JVFh0VTdZRWdabV9ZQXFqY1lXZ01odDdhZzl4a0Z4ZGVObzZHLTVhNE5mZVk0TTFVQ3BmN1VTZUV6dWtscWd4QW91Sk9IeWxyVVFqVTNB?oc=5"
         }
       ]
     },
@@ -207,27 +201,6 @@
     },
     {
       "rank": 9,
-      "title": "寒流來襲急凍！3縣市恐跌破6度 15縣市10度以下",
-      "summary": [
-        "自由時報：寒流來襲急凍！3縣市恐跌破6度 15縣市10度以下",
-        "ETtoday：寒流驟降超過10℃！18縣市低溫特報　1000公尺高山可追雪"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "寒流來襲急凍！3縣市恐跌破6度 15縣市10度以下",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5683255"
-        },
-        {
-          "source": "ETtoday",
-          "title": "寒流驟降超過10℃！18縣市低溫特報　1000公尺高山可追雪",
-          "url": "https://www.ettoday.net/news/20261225/3294511.htm"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
       "summary": [
         "經濟日報：Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
@@ -244,6 +217,27 @@
           "source": "科技新報",
           "title": "Meta 智慧眼鏡易用於偷拍，荷蘭法院禁售",
           "url": "https://technews.tw/2026/12/25/dutch-court-bans-sales-of-meta-smart-glasses/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
+      "summary": [
+        "自由時報：烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
+        "經濟日報：烏克蘭與俄羅斯實施耶誕停火　雙方互控違規"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683268"
+        },
+        {
+          "source": "經濟日報",
+          "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
+          "url": "https://money.udn.com/money/story/5599/9961515"
         }
       ]
     }
@@ -314,6 +308,21 @@
     },
     {
       "rank": 4,
+      "title": "布拉德利·圖斯克希望英偉達執行長黃仁勳下臺，穆罕默德·埃裡安表示他應該停止說話",
+      "summary": [
+        "Yahoo Finance：布拉德利·圖斯克希望英偉達執行長黃仁勳下臺，穆罕默德·埃裡安表示他應該停止說話"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "布拉德利·圖斯克希望英偉達執行長黃仁勳下臺，穆罕默德·埃裡安表示他應該停止說話",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcWc4cVdVMDNhXzFneGl3ZFZQeW1XcWdGaGVYbGhRZzA5VDBuVE5MUjlCUmVsS1RldDhBcEdyeENZVzZLNWlJcWRFaEp5LVVVZnRDZjBsMHIwSkEyLUlwQUpNTlJlZm1UT1FqaDVqZndJc2ZneWF4emZ0bjdMZWZZVmVDM1hwUnM2NGNBT29jTFZHbzJ4c0FIeUc4MUkzejZDTWtVLXhFRE1xdV8zQ053WHlfRVRnM0VzR3ZiZ0pBaVRTNXJXMDRCcC1hSl96SV9pLUNQWmRPRDBJV0YwX2ZHdF9KT0tpOTl1TUpoSzEzM0Q?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "美國軍事幹預威脅之下的古巴",
       "summary": [
         "法廣RFI：美國軍事幹預威脅之下的古巴"
@@ -328,92 +337,77 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "「美國聖誕城」的經濟建立在冰雪幻想之上。暖冬正在改寫劇本",
-      "summary": [
-        "The Guardian：「美國聖誕城」的經濟建立在冰雪幻想之上。暖冬正在改寫劇本"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "「美國聖誕城」的經濟建立在冰雪幻想之上。暖冬正在改寫劇本",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVdmRWFZcTVEUnA1N1JYb3g3cWJ6R0RpX3B5QU42RjNyM1FjRmpMcGNkUEVacWtKUDcwSy1vSEVOcUJ1ay0tWlhWSHZhX09POUkya0hrNTh1dE41bmYwNjI1eW9CeWhIVHVOa3BUVWlxVk9MUmhqMUtSaS10NERJTVpqWkhoWkRwOXZWdzNNRFdCU002RzVLcHZzMTBiRk1p?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "title": "Airbnb 早期投資者 Rick Heitzmann 表示，武器化人工智慧使網路安全成為 2027 年的首要任務",
+      "title": "比利時國王利用聖誕節演說呼籲結束政治危機",
       "summary": [
-        "CNBC：Airbnb 早期投資者 Rick Heitzmann 表示，武器化人工智慧使網路安全成為 2027 年的首要任務"
+        "BBC World：比利時國王利用聖誕節演說呼籲結束政治危機"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNBC",
-          "title": "Airbnb 早期投資者 Rick Heitzmann 表示，武器化人工智慧使網路安全成為 2027 年的首要任務",
-          "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+          "source": "BBC World",
+          "title": "比利時國王利用聖誕節演說呼籲結束政治危機",
+          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "平安夜的漲勢提振了我們的股票——以及為什麼我們不為 Meta 眼鏡的挫折而擔心",
+      "title": "西洋棋：生病的卡爾森在伊斯坦堡面臨世界快棋和世界閃電戰冠軍測試",
       "summary": [
-        "CNBC：平安夜的漲勢提振了我們的股票——以及為什麼我們不為 Meta 眼鏡的挫折而擔心"
+        "The Guardian：西洋棋：生病的卡爾森在伊斯坦堡面臨世界快棋和世界閃電戰冠軍測試"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNBC",
-          "title": "平安夜的漲勢提振了我們的股票——以及為什麼我們不為 Meta 眼鏡的挫折而擔心",
-          "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
+          "source": "The Guardian",
+          "title": "西洋棋：生病的卡爾森在伊斯坦堡面臨世界快棋和世界閃電戰冠軍測試",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNWUxM1hxSks2dHRXVzl5aVByWUdkUmFKUjNhZnJOWHV6djdkZFJtUjI0R1lnSXRfSWNGMEVoRGpiWEhRYVdYMEhZQm5CUmFzWXZGOXVyUXVCbHNVSk41TENtaWJ5bkdObmQyYUxqWWNLZ3NRR2Y4TXNuNXRQa2twdVZ3SVpPZWdSQWpidE5nNHF1b3VLOXBaOWVwaGVkblBNTVRhSHpuam5aWWRsZkZOTkNneExOTWdCUzAwY0k4RQ?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "由於 AI 代理商相互協作，Anthropic 的股價飆升至 2 兆美元以上",
+      "title": "人們等了一個多小時才看到的耶穌誕生場景",
       "summary": [
-        "Investing.com：由於 AI 代理商相互協作，Anthropic 的股價飆升至 2 兆美元以上"
+        "Washington Post：人們等了一個多小時才看到的耶穌誕生場景"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "由於 AI 代理商相互協作，Anthropic 的股價飆升至 2 兆美元以上",
-          "url": "https://www.investing.com/news/stock-market-news/anthropic-stock-soars-past-2-trillion-as-its-ai-agents-put-each-other-to-work-5103968"
+          "source": "Washington Post",
+          "title": "人們等了一個多小時才看到的耶穌誕生場景",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ242VHkyZHRxVE4wYzdpTk5DQXZXUEJCd1BGOFR6RHVDbXhzSTlEaU41azhBenpCRDRuSWR2M2dmdmYyQUk5Y1lzX01zSm93cEFCWEFvbXdwS21hNVktVjVFNUNtRV9tdTA0cmJnY0pDVXhiakszeVJUNzMzNG5LY2hDZEI1RWJOTUp2MDVSOXJlUTI5VTRBaXBlQzFnRWFQVUUyQjhaUVlERF95WV9PM2g0bEJxSmhiNFo2djdRLWdqZw?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "瑞穗重申了該休閒股的最佳理念狀態",
+      "title": "中美貿易休戰延長後股市小幅走高",
       "summary": [
-        "Investing.com：瑞穗重申了該休閒股的最佳理念狀態"
+        "Bloomberg Markets：中美貿易休戰延長後股市小幅走高"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "瑞穗重申了該休閒股的最佳理念狀態",
-          "url": "https://www.investing.com/news/stock-market-news/mizuho-reiterated-best-idea-status-for-this-leisure-stock-5103967"
+          "source": "Bloomberg Markets",
+          "title": "中美貿易休戰延長後股市小幅走高",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "雲端服務前景發出警告後 WhiteFiber 股價下跌 10%",
+      "title": "英偉達如何從全球最有價值公司的寶座上跌落——一張圖表",
       "summary": [
-        "Investing.com：雲端服務前景發出警告後 WhiteFiber 股價下跌 10%"
+        "MarketWatch：英偉達如何從全球最有價值公司的寶座上跌落——一張圖表"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "雲端服務前景發出警告後 WhiteFiber 股價下跌 10%",
-          "url": "https://www.investing.com/news/stock-market-news/whitefiber-shares-slide-10-after-warning-on-cloud-services-outlook-5103963"
+          "source": "MarketWatch",
+          "title": "英偉達如何從全球最有價值公司的寶座上跌落——一張圖表",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXZOM2tWTGNCQjE4NUtxQUNzd1dXSnhZTXI2RGRDVkNXUklwbTZQQ0tKUTFGUURtU1FISVltTW5ELWU1aGZYZ1lnUkhfZDNuM0VsbkNXY0RLOExEdWR6TmloRlJJbTJIcDVueE5SRkVTclBJMW9jN1NIVGpGajYxb2sxbDg5dmVFYVZPNV9CZ1YyTEdzME5IQ0VtelRzVG9PdG5NVXpadnp2ZDlpbmROLW1KcGlmU2JhYjRDWEE0YlY?oc=5"
         }
       ]
     }
