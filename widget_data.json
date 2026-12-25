@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-25 08:57",
+  "updated_at": "2026-12-25 09:26",
   "taiwan": [
     {
       "rank": 1,
+      "title": "川普：很快會簽署晶片出口管制法案",
+      "summary": [
+        "自由時報：川普：很快會簽署晶片出口管制法案",
+        "經濟日報：川普：很快會簽署晶片出口管制法案",
+        "科技新報：半導體業者再添變數，川普將簽署晶片出口管制法案"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川普：很快會簽署晶片出口管制法案",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683266"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普：很快會簽署晶片出口管制法案",
+          "url": "https://money.udn.com/money/story/5599/9961508"
+        },
+        {
+          "source": "科技新報",
+          "title": "半導體業者再添變數，川普將簽署晶片出口管制法案",
+          "url": "https://technews.tw/2026/12/25/trump-chip-export-control-bill-semiconductor-uncertainty/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
       "summary": [
         "自由時報：新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
@@ -29,27 +56,6 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "川普：很快會簽署晶片出口管制法案",
-      "summary": [
-        "自由時報：川普：很快會簽署晶片出口管制法案",
-        "經濟日報：川普：很快會簽署晶片出口管制法案"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普：很快會簽署晶片出口管制法案",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683266"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普：很快會簽署晶片出口管制法案",
-          "url": "https://money.udn.com/money/story/5599/9961508"
-        }
-      ]
-    },
-    {
       "rank": 3,
       "title": "川普將簽署晶片出口管制法案！稱與習近平關係很好、但不會否決",
       "summary": [
@@ -72,27 +78,6 @@
     },
     {
       "rank": 4,
-      "title": "耶誕前夕俄羅斯移交251具烏軍遺體　烏克蘭歸還22具",
-      "summary": [
-        "自由時報：耶誕前夕俄羅斯移交251具烏軍遺體　烏克蘭歸還22具",
-        "經濟日報：耶誕前夕俄羅斯移交251具烏軍遺體　烏克蘭歸還22具"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "耶誕前夕俄羅斯移交251具烏軍遺體　烏克蘭歸還22具",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683173"
-        },
-        {
-          "source": "經濟日報",
-          "title": "耶誕前夕俄羅斯移交251具烏軍遺體　烏克蘭歸還22具",
-          "url": "https://money.udn.com/money/story/5599/9961181"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "遊淑貞第2波小內閣  沈中元回鍋文化局長、陳建村調縣長室主任",
       "summary": [
         "自由時報：遊淑貞第2波小內閣  沈中元回鍋文化局長、陳建村調縣長室主任",
@@ -113,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "俄烏耶誕停火　澤倫斯基：前線大致平靜仍有部分違規",
       "summary": [
         "自由時報：俄烏耶誕停火　澤倫斯基：前線大致平靜仍有部分違規",
@@ -134,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "探視永和氣爆重傷消防員  張智倫籲提高保險給付、擴大保障",
       "summary": [
         "自由時報：探視永和氣爆重傷消防員  張智倫籲提高保險給付、擴大保障",
@@ -155,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "短袖過耶誕　新加坡封街派對帶動歲末商機",
       "summary": [
         "自由時報：短袖過耶誕　新加坡封街派對帶動歲末商機",
@@ -176,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "加強海上保安　日本宣佈2031年度前增2000億日圓預算",
       "summary": [
         "自由時報：加強海上保安　日本宣佈2031年度前增2000億日圓預算",
@@ -197,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "美晶片出口管制　分析：中國DUV製造技術仍遠落後",
       "summary": [
         "自由時報：美晶片出口管制　分析：中國DUV製造技術仍遠落後",
@@ -216,33 +201,49 @@
           "url": "https://technews.tw/2026/12/25/us-chip-export-controls-china-duv-manufacturing-lag/"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "耶誕老人送祝福　平安夜飛越臺灣上空",
+      "summary": [
+        "自由時報：耶誕老人送祝福　平安夜飛越臺灣上空",
+        "經濟日報：耶誕老人送祝福　平安夜飛越臺灣上空"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "耶誕老人送祝福　平安夜飛越臺灣上空",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683224"
+        },
+        {
+          "source": "經濟日報",
+          "title": "耶誕老人送祝福　平安夜飛越臺灣上空",
+          "url": "https://money.udn.com/money/story/5599/9961291"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "荷蘭法院命令 Meta 停止智慧眼鏡銷售；公司提出上訴",
+      "title": "荷蘭法院因隱私和人工智慧資料問題而禁止銷售 Meta 智慧眼鏡",
       "summary": [
-        "Investing.com：荷蘭法院命令 Meta 停止智慧眼鏡銷售；公司提出上訴",
+        "Investing.com：荷蘭法院因隱私和人工智慧資料問題而禁止銷售 Meta 智慧眼鏡",
         "TechCrunch：荷蘭法院以公共隱私風險為由禁止銷售 Meta“變態眼鏡”",
-        "德國之聲：荷蘭法院下令停售Meta智慧眼鏡"
+        "NHK新聞：荷蘭法院禁止 Meta 銷售“智慧眼鏡”"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
         {
           "source": "Investing.com",
-          "title": "荷蘭法院命令 Meta 停止智慧眼鏡銷售；公司提出上訴",
-          "url": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-smart-glasses-sales-company-to-appeal-5103824"
+          "title": "荷蘭法院因隱私和人工智慧資料問題而禁止銷售 Meta 智慧眼鏡",
+          "url": "https://www.investing.com/news/stock-market-news/dutch-court-bans-meta-smart-glasses-sales-over-privacy-and-ai-data-concerns-5103864"
         },
         {
           "source": "TechCrunch",
           "title": "荷蘭法院以公共隱私風險為由禁止銷售 Meta“變態眼鏡”",
           "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
-        },
-        {
-          "source": "德國之聲",
-          "title": "荷蘭法院下令停售Meta智慧眼鏡",
-          "url": "https://www.dw.com/zh/荷兰法院下令停售meta智能眼镜/a-80292584?maca=chi-rss-chi-all-1127-rdf"
         },
         {
           "source": "NHK新聞",
@@ -409,16 +410,16 @@
     },
     {
       "rank": 10,
-      "title": "日本相撲協會紀律解僱官員；用於購買用於賭博等的土肥節裝置的資金",
+      "title": "阿蘇混凝土工業 公寓主體結構也使用非法預拌混凝土",
       "summary": [
-        "NHK新聞：日本相撲協會紀律解僱官員；用於購買用於賭博等的土肥節裝置的資金"
+        "NHK新聞：阿蘇混凝土工業 公寓主體結構也使用非法預拌混凝土"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "日本相撲協會紀律解僱官員；用於購買用於賭博等的土肥節裝置的資金",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97198"
+          "title": "阿蘇混凝土工業 公寓主體結構也使用非法預拌混凝土",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97205"
         }
       ]
     }
