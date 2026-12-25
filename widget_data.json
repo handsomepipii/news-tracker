@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-26 01:25",
+  "updated_at": "2026-12-26 01:57",
   "taiwan": [
     {
       "rank": 1,
+      "title": "快訊／藍營守住臺中市議會！張清照搭檔顏莉敏3連霸正副議長",
+      "summary": [
+        "TVBS新聞：快訊／藍營守住臺中市議會！張清照搭檔顏莉敏3連霸正副議長",
+        "工商時報：巨大劉湧昌獲金輪獎終身成就獎- 日報",
+        "自由時報：立委鄉長上任！社福專家吳玉琴就職嘉縣鹿草鄉長"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "TVBS新聞",
+          "title": "快訊／藍營守住臺中市議會！張清照搭檔顏莉敏3連霸正副議長",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoZmdZNTNiemdrOVpuY0ttS1M4ZU8wMllSaXRPUV9fWlZiRFlObWJLNVVFc2ZoVElUbzlXUUpLQnFZbl9jVFF0OFlYRXZoQU9EbURz?oc=5"
+        },
+        {
+          "source": "工商時報",
+          "title": "巨大劉湧昌獲金輪獎終身成就獎- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yQ09HS3lFRE5lZWh6dEtFdU83ZUd1NVQ1eTlWUGZLZU9TeUo3ZHNxUlRCSWtEQ09HVXNEakEwdDdHRDRyTE1MV0tNVVhDa1BVcUlmNTItNmtRYjI2bFcw?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "立委鄉長上任！社福專家吳玉琴就職嘉縣鹿草鄉長",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683992"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "日本行政系統My Number遭駭  恐30萬人個資外洩",
       "summary": [
         "自由時報：日本行政系統My Number遭駭  恐30萬人個資外洩",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "南韓海關網站遭AI駭客入侵！86萬旅客個資恐外洩　護照號碼也遭殃",
       "summary": [
         "ETtoday：南韓海關網站遭AI駭客入侵！86萬旅客個資恐外洩　護照號碼也遭殃",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "阿波羅8號照片藏近60年秘密！AI找出中國核試影像 恐是史上唯一",
       "summary": [
         "經濟日報：阿波羅8號照片藏近60年秘密！AI找出中國核試影像 恐是史上唯一",
@@ -77,7 +104,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "芬蘭擊落無人飛行物疑是俄羅斯飛彈　北約秘書長譴責",
       "summary": [
         "自由時報：芬蘭擊落無人飛行物疑是俄羅斯飛彈　北約秘書長譴責",
@@ -98,91 +125,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "盧秀燕卸任致詞被噓！何欣純說話了　籲民眾「給盧說話空間」",
-      "summary": [
-        "ETtoday：盧秀燕卸任致詞被噓！何欣純說話了　籲民眾「給盧說話空間」",
-        "自由時報：盧秀燕致詞遭噓　何欣純盼給說話空間"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "盧秀燕卸任致詞被噓！何欣純說話了　籲民眾「給盧說話空間」",
-          "url": "https://www.ettoday.net/news/20261225/3294706.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "盧秀燕致詞遭噓　何欣純盼給說話空間",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683806"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "title": "中美貿易添波瀾川普將簽晶片出口管制法案北京揚言反制- 國際",
-      "summary": [
-        "工商時報：中美貿易添波瀾川普將簽晶片出口管制法案北京揚言反制- 國際",
-        "公視新聞：川普承諾簽AI晶片出口管制法案 中國警告將採取反制措施"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "中美貿易添波瀾川普將簽晶片出口管制法案北京揚言反制- 國際",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MNTViS2tCbU9OOUJ1cWxOeGh1eHFKMTJlN04teG02UlR2VnVXZll0OG44R29KbW93SzhXRDdzVDVTa29vRVVweU5uWTAxZmdCSzZLN3lGX05ZU0xpb2xV?oc=5"
-        },
-        {
-          "source": "公視新聞",
-          "title": "川普承諾簽AI晶片出口管制法案 中國警告將採取反制措施",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5TVJObERyUUliVm92c2dHR0dxY0duazZiMUUteksza3NTaTVEN2p5VUMyZ2NjclZfTDJXY0hheWlJdkZ0QmNjSldMdXo5dXc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "冬日限定三重鴨鴨公園花海盛開 向日葵與萬壽菊首亮相",
-      "summary": [
-        "自由時報：冬日限定三重鴨鴨公園花海盛開 向日葵與萬壽菊首亮相",
-        "ETtoday：新北河濱花海正茂盛！三重鴨鴨公園首種向日葵　花期至1月底"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "冬日限定三重鴨鴨公園花海盛開 向日葵與萬壽菊首亮相",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5683620"
-        },
-        {
-          "source": "ETtoday",
-          "title": "新北河濱花海正茂盛！三重鴨鴨公園首種向日葵　花期至1月底",
-          "url": "https://travel.ettoday.net/article/3294702.htm"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "現實版聖誕老人！華裔女富豪「無條件送禮」　網許願清單曝光",
-      "summary": [
-        "ETtoday：現實版聖誕老人！華裔女富豪「無條件送禮」　網許願清單曝光",
-        "自由時報：32歲華裔女富豪化身耶誕老人狂撒錢  43個陌生人願望成真"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "現實版聖誕老人！華裔女富豪「無條件送禮」　網許願清單曝光",
-          "url": "https://www.ettoday.net/news/20261225/3290290.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "32歲華裔女富豪化身耶誕老人狂撒錢  43個陌生人願望成真",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5683987"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "韓國海關疑遭AI駭客入侵　恐釀約86萬人個資外洩",
       "summary": [
         "經濟日報：韓國海關疑遭AI駭客入侵　恐釀約86萬人個資外洩",
@@ -203,7 +146,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "才卸任市長！盧秀燕宣佈明啟動「聽臺灣之旅」　家鄉基隆開始",
       "summary": [
         "ETtoday：才卸任市長！盧秀燕宣佈明啟動「聽臺灣之旅」　家鄉基隆開始",
@@ -222,53 +165,74 @@
           "url": "https://news.ltn.com.tw/news/society/breakingnews/5683836"
         }
       ]
+    },
+    {
+      "rank": 8,
+      "title": "最特別的耶誕節！迷你棒球全國賽前進國訓中心",
+      "summary": [
+        "ETtoday：最特別的耶誕節！迷你棒球全國賽前進國訓中心",
+        "自由時報：棒球》國訓中心活化場館 迷你棒球小將耶誕節圓夢"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "最特別的耶誕節！迷你棒球全國賽前進國訓中心",
+          "url": "https://sports.ettoday.net/news/3294801"
+        },
+        {
+          "source": "自由時報",
+          "title": "棒球》國訓中心活化場館 迷你棒球小將耶誕節圓夢",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5683918"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "雪梨耶誕節異常寒冷　創2012年以來同日最低溫",
+      "summary": [
+        "自由時報：雪梨耶誕節異常寒冷　創2012年以來同日最低溫",
+        "經濟日報：雪梨耶誕節異常寒冷　創2012年以來同日最低溫"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "雪梨耶誕節異常寒冷　創2012年以來同日最低溫",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683881"
+        },
+        {
+          "source": "經濟日報",
+          "title": "雪梨耶誕節異常寒冷　創2012年以來同日最低溫",
+          "url": "https://money.udn.com/money/story/5599/9962511"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "臺南市區公車起火緊急疏散乘客20多人　駕駛送醫",
+      "summary": [
+        "自由時報：臺南市區公車起火緊急疏散乘客20多人　駕駛送醫",
+        "ETtoday：快訊／臺南公車突竄火「燒成一團火球」　疏散20乘客司機嗆傷"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺南市區公車起火緊急疏散乘客20多人　駕駛送醫",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683929"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／臺南公車突竄火「燒成一團火球」　疏散20乘客司機嗆傷",
+          "url": "https://www.ettoday.net/news/20261225/3294846.htm"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "中國承諾2027年加速財政支出以提振經濟",
-      "summary": [
-        "Bloomberg Markets：中國承諾2027年加速財政支出以提振經濟",
-        "Investing.com：中國計劃2027年增加財政支出以支援經濟成長"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "中國承諾2027年加速財政支出以提振經濟",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy"
-        },
-        {
-          "source": "Investing.com",
-          "title": "中國計劃2027年增加財政支出以支援經濟成長",
-          "url": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "川普將簽署對中國人工智慧晶片的限制；北京威脅進行報復",
-      "summary": [
-        "Nikkei Asia：川普將簽署對中國人工智慧晶片的限制；北京威脅進行報復",
-        "The Guardian：川普表示他將批准打擊中國取得先進人工智慧晶片"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "川普將簽署對中國人工智慧晶片的限制；北京威脅進行報復",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOWIwRXc4V2ltU1Uza1JVODdQOWI1aVVEVEVvVExMbmthSmlUMGItXzZLNW9Dd3BkZmtOZEY5VVdXcVB4U2J0UFNFMVVkWGF2aGNJdGpOYXQwaG1GNW02NWFFMnBvNVZzbFdYd29zTFBtLU5MZEJZOUd3SWlTazVUWFRxM1V5cXROVUxvd2ZLeXkwWF82eG9PejlOMHRqSmFvSW9EdHM5ZVNENkJMMzJ2WGMxVEpkTk8tbUI3Q0YybmhmN3FRTjV1TVhIeHNybzhpcHkzQWh2YXU?oc=5"
-        },
-        {
-          "source": "The Guardian",
-          "title": "川普表示他將批准打擊中國取得先進人工智慧晶片",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUh4QXlUWWpwNkFrLXdpUWI5aE50TzFqRDMzbkFmNDNuT0ZYR280Y2NqNWJWalJSOUd2ZldJT1RxakVRNlNyYk9FZjJVUkE4R0ZDMERKLUhVOG5HMGtzcUNWT3RicFJ6cllwTVlHc3BzemJUT1FKdFNSaWhiNEtpUDgxclpmY2dhdFF2WVZfMTliZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "荷蘭法院宣佈禁售Meta智慧眼鏡",
       "summary": [
         "BBC中文：荷蘭法院宣佈禁售Meta智慧眼鏡",
@@ -289,7 +253,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "特朗普改口稱將籤晶片法案 中國回應“必將堅決反制”",
       "summary": [
         "德國之聲：特朗普改口稱將籤晶片法案 中國回應“必將堅決反制”",
@@ -310,7 +274,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "特朗普說數週內決定是否動武 古巴稱已高度戰備",
       "summary": [
         "德國之聲：特朗普說數週內決定是否動武 古巴稱已高度戰備",
@@ -331,7 +295,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "剛果民主共和國金沙薩洪水造成至少 115 人死亡",
       "summary": [
         "BBC World：剛果民主共和國金沙薩洪水造成至少 115 人死亡",
@@ -352,7 +316,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "丹尼·邁耶（Danny Meyer）談Shake Shack救援十一號麥迪遜如何公園",
       "summary": [
         "Bloomberg Markets：丹尼·邁耶（Danny Meyer）談Shake Shack救援十一號麥迪遜如何公園"
@@ -367,47 +331,77 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "國土交通省將推出10年固定利率作為因應抵押貸款利率上升的對策",
+      "rank": 6,
+      "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
       "summary": [
-        "NHK新聞：國土交通省將推出10年固定利率作為因應抵押貸款利率上升的對策"
+        "BBC中文：「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
+          "url": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "首次發布惡意經營行為「預警訊息」；消費者事務局使用人工智慧分析諮詢",
+      "summary": [
+        "NHK新聞：首次發布惡意經營行為「預警訊息」；消費者事務局使用人工智慧分析諮詢"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "國土交通省將推出10年固定利率作為因應抵押貸款利率上升的對策",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97500"
+          "title": "首次發布惡意經營行為「預警訊息」；消費者事務局使用人工智慧分析諮詢",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97497"
         }
       ]
     },
     {
-      "rank": 9,
-      "title": "韓日外長通電話 商定推動下月穿梭外交順利開展",
+      "rank": 8,
+      "title": "韓政府上調寒潮災難危機預警至第二級別",
       "summary": [
-        "韓聯社：韓日外長通電話 商定推動下月穿梭外交順利開展"
+        "韓聯社：韓政府上調寒潮災難危機預警至第二級別"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "韓聯社",
-          "title": "韓日外長通電話 商定推動下月穿梭外交順利開展",
-          "url": "https://cn.yna.co.kr/view/ACK20261225001100881"
+          "title": "韓政府上調寒潮災難危機預警至第二級別",
+          "url": "https://cn.yna.co.kr/view/ACK20261225001200881"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "法務大臣山下表示，政府已經「徹底審理」了一名在移民拘留期間死亡的婦女的審判",
+      "summary": [
+        "NHK新聞：法務大臣山下表示，政府已經「徹底審理」了一名在移民拘留期間死亡的婦女的審判"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "法務大臣山下表示，政府已經「徹底審理」了一名在移民拘留期間死亡的婦女的審判",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97512"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "聖誕節期間，澳洲的慈善工作者深入挖掘，為有需要的人提供食物——今年比往年更忙",
+      "title": "詳訊：韓國西南部海域兩船相撞漏油 大規模汙染風險較低",
       "summary": [
-        "The Guardian：聖誕節期間，澳洲的慈善工作者深入挖掘，為有需要的人提供食物——今年比往年更忙"
+        "韓聯社：詳訊：韓國西南部海域兩船相撞漏油 大規模汙染風險較低"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "聖誕節期間，澳洲的慈善工作者深入挖掘，為有需要的人提供食物——今年比往年更忙",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVkRUcEJhQjZPbUpkMnY5aXRlR0xFN2Z6S0NaeE1xOHI0Q1lMLThvNlZITkhZLS05WUc4RUtiNE1GR1NvWFlvU2JVV2drOTdlVXZsSy1kZVJDQlRRVTgwakRiQmwwdXFCaTFjUDNFcWNRWWZoMDhUN0VsbDBDNDFvb3A3ZldwOUFQZzdJTld0enJ2MTg5N0EwOUdjQ0ZYbUpLREdvZWhpSEp1cGFQ?oc=5"
+          "source": "韓聯社",
+          "title": "詳訊：韓國西南部海域兩船相撞漏油 大規模汙染風險較低",
+          "url": "https://cn.yna.co.kr/view/ACK20261225001300881"
         }
       ]
     }
