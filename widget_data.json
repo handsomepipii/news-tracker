@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:26",
+  "updated_at": "2026-12-25 10:56",
   "taiwan": [
     {
       "rank": 1,
@@ -57,27 +57,6 @@
     },
     {
       "rank": 3,
-      "title": "屏東某農會前總幹事涉勾結男子吞千萬　2人續押禁見",
-      "summary": [
-        "自由時報：屏東某農會前總幹事涉勾結男子吞千萬　2人續押禁見",
-        "ETtoday：桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "屏東某農會前總幹事涉勾結男子吞千萬　2人續押禁見",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5683217"
-        },
-        {
-          "source": "ETtoday",
-          "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
-          "url": "https://www.ettoday.net/news/20261225/3294479.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "川普將簽署晶片出口管制法案！稱與習近平關係很好、但不會否決",
       "summary": [
         "經濟日報：川普將簽署晶片出口管制法案！稱與習近平關係很好、但不會否決",
@@ -98,7 +77,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "美晶片出口管制　分析：中國DUV製造技術仍遠落後",
       "summary": [
         "自由時報：美晶片出口管制　分析：中國DUV製造技術仍遠落後",
@@ -119,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "耶誕老人送祝福　平安夜飛越臺灣上空",
       "summary": [
         "自由時報：耶誕老人送祝福　平安夜飛越臺灣上空",
@@ -136,6 +115,27 @@
           "source": "經濟日報",
           "title": "耶誕老人送祝福　平安夜飛越臺灣上空",
           "url": "https://money.udn.com/money/story/5599/9961291"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "美中延長貿易休戰啟動「耶誕行情」  美股早盤走高臺積電ADR漲0.4％",
+      "summary": [
+        "自由時報：美中延長貿易休戰啟動「耶誕行情」  美股早盤走高臺積電ADR漲0.4％",
+        "經濟日報：美中延長貿易休兵提振市場　美股耶誕夜多收高"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美中延長貿易休戰啟動「耶誕行情」  美股早盤走高臺積電ADR漲0.4％",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5683242"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美中延長貿易休兵提振市場　美股耶誕夜多收高",
+          "url": "https://money.udn.com/money/story/123398/9961522"
         }
       ]
     },
@@ -162,6 +162,27 @@
     },
     {
       "rank": 8,
+      "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
+      "summary": [
+        "ETtoday：桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
+        "自由時報：桃園市議會第4屆成立大會 地院庭長袁雪華監誓完成就職"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
+          "url": "https://www.ettoday.net/news/20261225/3294479.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "桃園市議會第4屆成立大會 地院庭長袁雪華監誓完成就職",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683354"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
       "summary": [
         "經濟日報：Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
@@ -182,7 +203,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
       "summary": [
         "自由時報：烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
@@ -201,74 +222,11 @@
           "url": "https://money.udn.com/money/story/5599/9961515"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
-      "summary": [
-        "自由時報：川普接受NBC訪問　稱數週內決定是否對古巴動武",
-        "經濟日報：川普接受NBC訪問　稱數週內決定是否對古巴動武"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683276"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
-          "url": "https://money.udn.com/money/story/5599/9961551"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "美國太空總署在節日前夕分享「聖誕樹」星團的影象",
-      "summary": [
-        "BBC World：美國太空總署在節日前夕分享「聖誕樹」星團的影象",
-        "BBC中文：佳節當前 美國太空總署分享「聖誕樹」星團影像"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "美國太空總署在節日前夕分享「聖誕樹」星團的影象",
-          "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC中文",
-          "title": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
-          "url": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
-      "summary": [
-        "Investing.com：美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
-        "Yahoo Finance：美中貿易休戰，美元堅挺，股市在聖誕節期間提振"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "美中貿易休戰帶來聖誕歡樂，華爾街開盤走高",
-          "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-uschina-trade-truce-brings-christmas-cheer-5103905"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "美中貿易休戰，美元堅挺，股市在聖誕節期間提振",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenBWR3Zud1VRZzhvdjJyc3hURTBNSWxfUTlXTTF2dTZSSE1HMWcwNUpKLWtBemV1cXh0RFNOWk1WaUF3V21CeFFPUlBWYlRZQmZNRHJjSUc4Y2ZmUUNBYk5wSUVDcm41S2NCb19tQUxjUkF0bVQ4TkxvZUFHRERJek4xME1JcWFQcmN0ZzltbFAzWm8wVEE?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "美中貿易休戰延長6個月至7月10日",
       "summary": [
         "Nikkei Asia：美中貿易休戰延長6個月至7月10日",
@@ -289,7 +247,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "根據英國《金融時報》報道，畢馬威全球老闆批准對澳洲企業進行救助",
       "summary": [
         "Investing.com：根據英國《金融時報》報道，畢馬威全球老闆批准對澳洲企業進行救助",
@@ -310,7 +268,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "布拉德利·圖斯克希望英偉達執行長黃仁勳下臺，穆罕默德·埃裡安表示他應該停止說話",
       "summary": [
         "Yahoo Finance：布拉德利·圖斯克希望英偉達執行長黃仁勳下臺，穆罕默德·埃裡安表示他應該停止說話"
@@ -325,7 +283,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "美國軍事幹預威脅之下的古巴",
       "summary": [
         "法廣RFI：美國軍事幹預威脅之下的古巴"
@@ -340,62 +298,92 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Iris Ohyama 因未經授權存取約 875 萬人而導致資訊洩露",
+      "rank": 5,
+      "title": "馬克龍敦促伊朗停止對法敵對行動",
       "summary": [
-        "NHK新聞：Iris Ohyama 因未經授權存取約 875 萬人而導致資訊洩露"
+        "法廣RFI：馬克龍敦促伊朗停止對法敵對行動"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "馬克龍敦促伊朗停止對法敵對行動",
+          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261224-%E9%A6%AC%E5%85%8B%E9%BE%8D%E6%95%A6%E4%BF%83%E4%BC%8A%E6%9C%97%E5%81%9C%E6%AD%A2%E5%B0%8D%E6%B3%95%E6%95%B5%E5%B0%8D%E8%A1%8C%E5%8B%95"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "日本海上保安廳因騙取每日津貼對包括船長在內的152人提出刑事指控",
+      "summary": [
+        "NHK新聞：日本海上保安廳因騙取每日津貼對包括船長在內的152人提出刑事指控"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "Iris Ohyama 因未經授權存取約 875 萬人而導致資訊洩露",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97213"
+          "title": "日本海上保安廳因騙取每日津貼對包括船長在內的152人提出刑事指控",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97221"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "尼泊爾泥石流：541名失蹤者宣告死亡；死亡人數超過4,400人",
+      "summary": [
+        "NHK新聞：尼泊爾泥石流：541名失蹤者宣告死亡；死亡人數超過4,400人"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "尼泊爾泥石流：541名失蹤者宣告死亡；死亡人數超過4,400人",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97215"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "辛巴威著名反制裁活動家在南非被槍殺",
+      "title": "阿蘇混凝土工業公司回應稱“多名員工意識到存在不當行為”",
       "summary": [
-        "BBC World：辛巴威著名反制裁活動家在南非被槍殺"
+        "NHK新聞：阿蘇混凝土工業公司回應稱“多名員工意識到存在不當行為”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC World",
-          "title": "辛巴威著名反制裁活動家在南非被槍殺",
-          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
+          "source": "NHK新聞",
+          "title": "阿蘇混凝土工業公司回應稱“多名員工意識到存在不當行為”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97232"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "今年最終通膨資料公佈後股市回吐漲幅",
+      "title": "聖誕風暴帶來降雪和降雨，威脅美國度假遊客",
       "summary": [
-        "Bloomberg Markets：今年最終通膨資料公佈後股市回吐漲幅"
+        "The Guardian：聖誕風暴帶來降雪和降雨，威脅美國度假遊客"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "今年最終通膨資料公佈後股市回吐漲幅",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-pare-gains-after-final-inflation-print-of-the-year"
+          "source": "The Guardian",
+          "title": "聖誕風暴帶來降雪和降雨，威脅美國度假遊客",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8ySllvN3BiallDOFdvLTNYdnlEdnRvTjRzRkpXYWJPRUNlUFZqSmFXUWJyUVJPOGVkNC1UdE5ReXRudG5TbGNkZk1xem9FZnNkeEY1WGYtb3RsaU9qaWtrOEJ0RE1KalVWY200ajNzU3VjLTBY?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "中國停戰協議延長後，標普 500 指數將連續一週上漲",
+      "title": "2026 年精選：關於睡眠大腦的令人難以置信的科學 – 播客",
       "summary": [
-        "Bloomberg Tech：中國停戰協議延長後，標普 500 指數將連續一週上漲"
+        "The Guardian：2026 年精選：關於睡眠大腦的令人難以置信的科學 – 播客"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "中國停戰協議延長後，標普 500 指數將連續一週上漲",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends"
+          "source": "The Guardian",
+          "title": "2026 年精選：關於睡眠大腦的令人難以置信的科學 – 播客",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOE5yamE2R1JKRmV2UmExZXZhU0JfSy1CYzNrd29vZkJCYVZSOFZ1YUxtUk03eElnX0VHUHBJSWxzVU9lUjdjb0FLN0VtTDNHTWVXOHR5QUpXV25HeU9keVQwQTBSU1RRQVdvb3BaaTUtZ2FZSnczOHh4QWd4dDBhdERtUWhzVFZQN1FMY1Fiam1CUy1xcDQ0S0FUOWRjdFZTb3k4LUlWb2VxOTU4OVNGc3d5QU91U3lFZmhj?oc=5"
         }
       ]
     }
