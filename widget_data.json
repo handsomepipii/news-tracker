@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 01:57",
+  "updated_at": "2026-12-26 02:26",
   "taiwan": [
     {
       "rank": 1,
@@ -84,27 +84,6 @@
     },
     {
       "rank": 4,
-      "title": "阿波羅8號照片藏近60年秘密！AI找出中國核試影像 恐是史上唯一",
-      "summary": [
-        "經濟日報：阿波羅8號照片藏近60年秘密！AI找出中國核試影像 恐是史上唯一",
-        "自由時報：阿波羅8號意外拍下中國氫彈試爆　近60年後AI揭開謎團"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "阿波羅8號照片藏近60年秘密！AI找出中國核試影像 恐是史上唯一",
-          "url": "https://money.udn.com/money/story/5599/9962244"
-        },
-        {
-          "source": "自由時報",
-          "title": "阿波羅8號意外拍下中國氫彈試爆　近60年後AI揭開謎團",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5683856"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "芬蘭擊落無人飛行物疑是俄羅斯飛彈　北約秘書長譴責",
       "summary": [
         "自由時報：芬蘭擊落無人飛行物疑是俄羅斯飛彈　北約秘書長譴責",
@@ -121,6 +100,27 @@
           "source": "經濟日報",
           "title": "芬蘭擊落無人飛行物疑是俄羅斯飛彈　北約秘書長譴責",
           "url": "https://money.udn.com/money/story/5599/9962685"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "阿波羅8號意外拍下中國氫彈試爆　近60年後AI揭開謎團",
+      "summary": [
+        "自由時報：阿波羅8號意外拍下中國氫彈試爆　近60年後AI揭開謎團",
+        "經濟日報：阿波羅8號意外拍下中國氫彈試爆　近60年後AI揭開謎團"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "阿波羅8號意外拍下中國氫彈試爆　近60年後AI揭開謎團",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5683856"
+        },
+        {
+          "source": "經濟日報",
+          "title": "阿波羅8號意外拍下中國氫彈試爆　近60年後AI揭開謎團",
+          "url": "https://money.udn.com/money/story/5599/9962465"
         }
       ]
     },
@@ -254,6 +254,27 @@
     },
     {
       "rank": 2,
+      "title": "斯塔布稱芬蘭本週擊落了一枚可能的俄羅斯飛彈",
+      "summary": [
+        "Bloomberg Markets：斯塔布稱芬蘭本週擊落了一枚可能的俄羅斯飛彈",
+        "Washington Post：芬蘭稱其擊落了一枚疑似攜帶爆炸物的俄羅斯巡航飛彈"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "斯塔布稱芬蘭本週擊落了一枚可能的俄羅斯飛彈",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week"
+        },
+        {
+          "source": "Washington Post",
+          "title": "芬蘭稱其擊落了一枚疑似攜帶爆炸物的俄羅斯巡航飛彈",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRXBsOHBXYmRKdDI2dTFZdWNBV0RRYktKVDhNUEtuTF9qS1hmVnlsR1hjY19XUDRobWM3VzVzbFNoZEhXNnl6ajgwemNWMDFKZWdQTExFaE13MGZpN0s2dmc2azdodGROb0Qwa0dUci1iRE15ZjNoUmVSMTNSdG5TQU92LXpOX3ByNnFtcVQ2WFg4MHZmZ0Z4TlFIb09GTGtucVpsNVZXSThNSEIyOUZpRmlweEI3UWc3cnJSOHAxVWl4dw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "特朗普改口稱將籤晶片法案 中國回應“必將堅決反制”",
       "summary": [
         "德國之聲：特朗普改口稱將籤晶片法案 中國回應“必將堅決反制”",
@@ -274,7 +295,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "特朗普說數週內決定是否動武 古巴稱已高度戰備",
       "summary": [
         "德國之聲：特朗普說數週內決定是否動武 古巴稱已高度戰備",
@@ -295,7 +316,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "剛果民主共和國金沙薩洪水造成至少 115 人死亡",
       "summary": [
         "BBC World：剛果民主共和國金沙薩洪水造成至少 115 人死亡",
@@ -316,7 +337,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "丹尼·邁耶（Danny Meyer）談Shake Shack救援十一號麥迪遜如何公園",
       "summary": [
         "Bloomberg Markets：丹尼·邁耶（Danny Meyer）談Shake Shack救援十一號麥迪遜如何公園"
@@ -331,52 +352,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
-      "summary": [
-        "BBC中文：「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
-          "url": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "rank": 7,
-      "title": "首次發布惡意經營行為「預警訊息」；消費者事務局使用人工智慧分析諮詢",
-      "summary": [
-        "NHK新聞：首次發布惡意經營行為「預警訊息」；消費者事務局使用人工智慧分析諮詢"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "首次發布惡意經營行為「預警訊息」；消費者事務局使用人工智慧分析諮詢",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97497"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "韓政府上調寒潮災難危機預警至第二級別",
-      "summary": [
-        "韓聯社：韓政府上調寒潮災難危機預警至第二級別"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "韓聯社",
-          "title": "韓政府上調寒潮災難危機預警至第二級別",
-          "url": "https://cn.yna.co.kr/view/ACK20261225001200881"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "法務大臣山下表示，政府已經「徹底審理」了一名在移民拘留期間死亡的婦女的審判",
       "summary": [
         "NHK新聞：法務大臣山下表示，政府已經「徹底審理」了一名在移民拘留期間死亡的婦女的審判"
@@ -391,7 +367,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "詳訊：韓國西南部海域兩船相撞漏油 大規模汙染風險較低",
       "summary": [
         "韓聯社：詳訊：韓國西南部海域兩船相撞漏油 大規模汙染風險較低"
@@ -402,6 +378,36 @@
           "source": "韓聯社",
           "title": "詳訊：韓國西南部海域兩船相撞漏油 大規模汙染風險較低",
           "url": "https://cn.yna.co.kr/view/ACK20261225001300881"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "停火帶來暫時的和平，基輔享受聖誕節的歡樂",
+      "summary": [
+        "The Guardian：停火帶來暫時的和平，基輔享受聖誕節的歡樂"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "停火帶來暫時的和平，基輔享受聖誕節的歡樂",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0pEZHgxTjhMSmJkb3NFLURQOXVlVWtRR1hkTXd4YlB4OERMcC02blVmTkdZZ0lRVG9yaUNiNnZlazdfbWlFNzhVUTZ5dGxTYzZHMEtyN2RzTUduNkNOc2xxVTQxdmYtRngtVEhfdzNJNlBMU0dPN0hCcEN1M1pYRjEwa1Jqc3Q0OE55NzE0MFhmcy1zU1ZRMg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "民調發現，大多數英國人對使用智慧眼鏡感到不舒服",
+      "summary": [
+        "The Guardian：民調發現，大多數英國人對使用智慧眼鏡感到不舒服"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "民調發現，大多數英國人對使用智慧眼鏡感到不舒服",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWpRMUoxMmstdTlBYlpWUVp4NGF5bVBtYi0ycU9EbktUSDRocHB3Tzk4OGNlN0RCbGRxYmNxU1l2UzZMTDA3Y0UzN3R4VS1FLUozdkJmM19LYnFFd0JKNHVldDV1SzF0OXE3Vk5TQk1pZk1DM2Jid0VYRl82SUdZeng2R3g0dUoteks4Zll6T0hNdkxsdGsza3dVWVJHWUhGNkY5Y21nNXZQaENiQUE?oc=5"
         }
       ]
     }
