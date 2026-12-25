@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-25 10:56",
+  "updated_at": "2026-12-25 11:25",
   "taiwan": [
     {
       "rank": 1,
+      "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
+      "summary": [
+        "ETtoday：桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
+        "自由時報：桃園市議會第4屆成立大會 地院庭長袁雪華監誓完成就職",
+        "TVBS新聞：李四川就職新北市長 同仁夾道送行侯友宜｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
+          "url": "https://www.ettoday.net/news/20261225/3294479.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "桃園市議會第4屆成立大會 地院庭長袁雪華監誓完成就職",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683354"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "李四川就職新北市長 同仁夾道送行侯友宜｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JVFh0VTdZRWdabV9ZQXFqY1lXZ01odDdhZzl4a0Z4ZGVObzZHLTVhNE5mZVk0TTFVQ3BmN1VTZUV6dWtscWd4QW91Sk9IeWxyVVFqVTNB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "川普：很快會簽署晶片出口管制法案",
       "summary": [
         "自由時報：川普：很快會簽署晶片出口管制法案",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
       "summary": [
         "自由時報：新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
@@ -56,7 +83,34 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
+      "summary": [
+        "自由時報：紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
+        "經濟日報：紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
+        "科技新報：紐時：美超微是輝達最老盟友，如今疑成晶片走私中國後門"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5683380"
+        },
+        {
+          "source": "經濟日報",
+          "title": "紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
+          "url": "https://money.udn.com/money/story/5599/9961726"
+        },
+        {
+          "source": "科技新報",
+          "title": "紐時：美超微是輝達最老盟友，如今疑成晶片走私中國後門",
+          "url": "https://technews.tw/2026/12/25/how-nvidias-oldest-ally-became-a-back-door-for-chinese-chip-smuggling/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "川普將簽署晶片出口管制法案！稱與習近平關係很好、但不會否決",
       "summary": [
         "經濟日報：川普將簽署晶片出口管制法案！稱與習近平關係很好、但不會否決",
@@ -73,48 +127,6 @@
           "source": "自由時報",
           "title": "川普稱將簽署晶片出口管制法案　強調美中關係良好",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5683318"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "美晶片出口管制　分析：中國DUV製造技術仍遠落後",
-      "summary": [
-        "自由時報：美晶片出口管制　分析：中國DUV製造技術仍遠落後",
-        "科技新報：美晶片出口管制，分析：中國 DUV 製造技術仍遠落後"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美晶片出口管制　分析：中國DUV製造技術仍遠落後",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5683229"
-        },
-        {
-          "source": "科技新報",
-          "title": "美晶片出口管制，分析：中國 DUV 製造技術仍遠落後",
-          "url": "https://technews.tw/2026/12/25/us-chip-export-controls-china-duv-manufacturing-lag/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "耶誕老人送祝福　平安夜飛越臺灣上空",
-      "summary": [
-        "自由時報：耶誕老人送祝福　平安夜飛越臺灣上空",
-        "經濟日報：耶誕老人送祝福　平安夜飛越臺灣上空"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "耶誕老人送祝福　平安夜飛越臺灣上空",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683224"
-        },
-        {
-          "source": "經濟日報",
-          "title": "耶誕老人送祝福　平安夜飛越臺灣上空",
-          "url": "https://money.udn.com/money/story/5599/9961291"
         }
       ]
     },
@@ -162,27 +174,6 @@
     },
     {
       "rank": 8,
-      "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
-      "summary": [
-        "ETtoday：桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
-        "自由時報：桃園市議會第4屆成立大會 地院庭長袁雪華監誓完成就職"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "桃園市議會第4屆成立大會25日登場　8連霸議員舒翠玲擔任主持人",
-          "url": "https://www.ettoday.net/news/20261225/3294479.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "桃園市議會第4屆成立大會 地院庭長袁雪華監誓完成就職",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683354"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
       "summary": [
         "經濟日報：Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
@@ -203,7 +194,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
       "summary": [
         "自由時報：烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
@@ -220,6 +211,27 @@
           "source": "經濟日報",
           "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
           "url": "https://money.udn.com/money/story/5599/9961515"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
+      "summary": [
+        "自由時報：川普接受NBC訪問　稱數週內決定是否對古巴動武",
+        "經濟日報：川普接受NBC訪問　稱數週內決定是否對古巴動武"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5683276"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
+          "url": "https://money.udn.com/money/story/5599/9961551"
         }
       ]
     }
@@ -299,91 +311,91 @@
     },
     {
       "rank": 5,
-      "title": "馬克龍敦促伊朗停止對法敵對行動",
+      "title": "中國國家副主席及防長分別會晤到訪的沙特國防大臣",
       "summary": [
-        "法廣RFI：馬克龍敦促伊朗停止對法敵對行動"
+        "德國之聲：中國國家副主席及防長分別會晤到訪的沙特國防大臣"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "馬克龍敦促伊朗停止對法敵對行動",
-          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261224-%E9%A6%AC%E5%85%8B%E9%BE%8D%E6%95%A6%E4%BF%83%E4%BC%8A%E6%9C%97%E5%81%9C%E6%AD%A2%E5%B0%8D%E6%B3%95%E6%95%B5%E5%B0%8D%E8%A1%8C%E5%8B%95"
+          "source": "德國之聲",
+          "title": "中國國家副主席及防長分別會晤到訪的沙特國防大臣",
+          "url": "https://www.dw.com/zh/中国国家副主席及防长分别会晤到访的沙特国防大臣/a-80292939?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "日本海上保安廳因騙取每日津貼對包括船長在內的152人提出刑事指控",
+      "title": "新年「歌貝始」得獎者：仙台市國中生10名",
       "summary": [
-        "NHK新聞：日本海上保安廳因騙取每日津貼對包括船長在內的152人提出刑事指控"
+        "NHK新聞：新年「歌貝始」得獎者：仙台市國中生10名"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "日本海上保安廳因騙取每日津貼對包括船長在內的152人提出刑事指控",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97221"
+          "title": "新年「歌貝始」得獎者：仙台市國中生10名",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97235"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "尼泊爾泥石流：541名失蹤者宣告死亡；死亡人數超過4,400人",
+      "title": "巴基斯坦葬禮上發生自殺式爆炸事件 至少19人死亡",
       "summary": [
-        "NHK新聞：尼泊爾泥石流：541名失蹤者宣告死亡；死亡人數超過4,400人"
+        "BBC World：巴基斯坦葬禮上發生自殺式爆炸事件 至少19人死亡"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "尼泊爾泥石流：541名失蹤者宣告死亡；死亡人數超過4,400人",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97215"
+          "source": "BBC World",
+          "title": "巴基斯坦葬禮上發生自殺式爆炸事件 至少19人死亡",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "阿蘇混凝土工業公司回應稱“多名員工意識到存在不當行為”",
+      "title": "「我童年的一部分已經消失」：讀者記得克林伊斯威特",
       "summary": [
-        "NHK新聞：阿蘇混凝土工業公司回應稱“多名員工意識到存在不當行為”"
+        "The Guardian：「我童年的一部分已經消失」：讀者記得克林伊斯威特"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "阿蘇混凝土工業公司回應稱“多名員工意識到存在不當行為”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97232"
+          "source": "The Guardian",
+          "title": "「我童年的一部分已經消失」：讀者記得克林伊斯威特",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTGk5Q1ZhUE1VUFNFeVZWVzRfYkV0RU5FbVBWMXAybFN4ZHdfcUhPTzExd1lGdWZ5dERqSlJrT2l5YzBtb3diLTlZRUtJelFsX1lKenU1ZEZ4alFMWDJLdXlXdzAwdjNMdnhWSGk4NEdNRkVKNE83VHJMMmpkUVQ0cEl3?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "聖誕風暴帶來降雪和降雨，威脅美國度假遊客",
+      "title": "奇特的 Y 形火山石如何保護世界各地的海岸線",
       "summary": [
-        "The Guardian：聖誕風暴帶來降雪和降雨，威脅美國度假遊客"
+        "The Guardian：奇特的 Y 形火山石如何保護世界各地的海岸線"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "聖誕風暴帶來降雪和降雨，威脅美國度假遊客",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8ySllvN3BiallDOFdvLTNYdnlEdnRvTjRzRkpXYWJPRUNlUFZqSmFXUWJyUVJPOGVkNC1UdE5ReXRudG5TbGNkZk1xem9FZnNkeEY1WGYtb3RsaU9qaWtrOEJ0RE1KalVWY200ajNzU3VjLTBY?oc=5"
+          "title": "奇特的 Y 形火山石如何保護世界各地的海岸線",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaHIyTVVFaVFYaXdmMTYtcVppNXRqX29sdjU1dk5hNmNmQTdvWW1DbVUxb21jVFFuVDA5Ukc5NmVHNmtkZ1VoWklrb244WFoxM1dyRGxnMUJvcENZRGlnVkxydl9DcTZQZERWVlF5bEEyYmdnZm5hLTcwWUZEM014VENtNmtFakhoRkg5cmZ0bS1rT25uTlhuQlVHaDBBVmJtTkF0NmppbkV0N1U2c0E?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "2026 年精選：關於睡眠大腦的令人難以置信的科學 – 播客",
+      "title": "義大利當局稱美國農業法案允許食品身分盜竊",
       "summary": [
-        "The Guardian：2026 年精選：關於睡眠大腦的令人難以置信的科學 – 播客"
+        "Washington Post：義大利當局稱美國農業法案允許食品身分盜竊"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "2026 年精選：關於睡眠大腦的令人難以置信的科學 – 播客",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOE5yamE2R1JKRmV2UmExZXZhU0JfSy1CYzNrd29vZkJCYVZSOFZ1YUxtUk03eElnX0VHUHBJSWxzVU9lUjdjb0FLN0VtTDNHTWVXOHR5QUpXV25HeU9keVQwQTBSU1RRQVdvb3BaaTUtZ2FZSnczOHh4QWd4dDBhdERtUWhzVFZQN1FMY1Fiam1CUy1xcDQ0S0FUOWRjdFZTb3k4LUlWb2VxOTU4OVNGc3d5QU91U3lFZmhj?oc=5"
+          "source": "Washington Post",
+          "title": "義大利當局稱美國農業法案允許食品身分盜竊",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObkRBcEpGeDN6TUlsaFByUC16c1V4ZThFXzVFSnB0Sk9KNWc1VFVCbFhOU1lkdWNGNmRRQlU1bFNyNlE1SjRkeVFXQ2FtVHlnOUhHZFpkWUxFOWRObFk0Q1N3dFNzdnNDU085anNHNnJWRWVadG1DMklOSDhmY3BRcktpNkszZjF2WTB3TTloLUhoTnhBdXVvLW8yRmdkdHhoMW1PMVZwdGFMWTdWcm81ZEd3?oc=5"
         }
       ]
     }
