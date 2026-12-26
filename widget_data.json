@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 10:56",
+  "updated_at": "2026-12-26 11:26",
   "taiwan": [
     {
       "rank": 1,
@@ -35,33 +35,6 @@
     },
     {
       "rank": 2,
-      "title": "芬蘭領空遭入侵　芬總統曝「是俄巡弋飛彈」：事件嚴重且罕見",
-      "summary": [
-        "ETtoday：芬蘭領空遭入侵　芬總統曝「是俄巡弋飛彈」：事件嚴重且罕見",
-        "自由時報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
-        "經濟日報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "芬蘭領空遭入侵　芬總統曝「是俄巡弋飛彈」：事件嚴重且罕見",
-          "url": "https://www.ettoday.net/news/20261226/3294907.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684191"
-        },
-        {
-          "source": "經濟日報",
-          "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
-          "url": "https://money.udn.com/money/story/5599/9963109"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "奈及利亞耶誕節食物發放活動發生踩踏　至少19死12傷",
       "summary": [
         "自由時報：奈及利亞耶誕節食物發放活動發生踩踏　至少19死12傷",
@@ -88,7 +61,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "伊朗：美伊戰爭期間曾助中國船隻安全透過荷莫茲海峽",
       "summary": [
         "自由時報：伊朗：美伊戰爭期間曾助中國船隻安全透過荷莫茲海峽",
@@ -115,28 +88,34 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "快訊／18縣市低溫特報！寒流南下「急凍剩6度」時間點曝",
+      "rank": 4,
+      "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
       "summary": [
-        "ETtoday：快訊／18縣市低溫特報！寒流南下「急凍剩6度」時間點曝",
-        "TVBS新聞：天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」"
+        "自由時報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
+        "經濟日報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
+        "TVBS新聞：芬蘭擊落疑俄巡弋飛彈 北約喊話強化防禦｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "快訊／18縣市低溫特報！寒流南下「急凍剩6度」時間點曝",
-          "url": "https://www.ettoday.net/news/20261225/3294897.htm"
+          "source": "自由時報",
+          "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684191"
+        },
+        {
+          "source": "經濟日報",
+          "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
+          "url": "https://money.udn.com/money/story/5599/9963109"
         },
         {
           "source": "TVBS新聞",
-          "title": "天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVHFRN05YT1VmNjQtMVNJaGc5X0hQVzZtZHBlY3oyNDczODltbG1GX1hvVXpuSmcyQllUREFwb05KRGdXTEowMDAtWlpFQQ?oc=5"
+          "title": "芬蘭擊落疑俄巡弋飛彈 北約喊話強化防禦｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVMUdxOUw4MWZBRFpJOEE5dUdUUHRNbWM1Zm40b01VajJtelhYLXBwS3JnZWRXRXJxTDcybF9ncUlaLV9MY3hvYXlVeGZyNE9td0hnVnFn?oc=5"
         }
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "中國警告川普若簽法案「必將反制」！陸官媒稱美晶片管制將加速中國自主科技創新",
       "summary": [
         "鉅亨網：中國警告川普若簽法案「必將反制」！陸官媒稱美晶片管制將加速中國自主科技創新",
@@ -157,7 +136,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "AI發展掀憂　英王耶誕談話：勿讓新科技掩蓋人性",
       "summary": [
         "自由時報：AI發展掀憂　英王耶誕談話：勿讓新科技掩蓋人性",
@@ -178,7 +157,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美國防部發布新網路戰略　納入民間參與、考量AI及鎖定中國",
       "summary": [
         "自由時報：美國防部發布新網路戰略　納入民間參與、考量AI及鎖定中國",
@@ -199,7 +178,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "科威特指控無人機攻擊來自伊拉克境內　警告危險升級",
       "summary": [
         "自由時報：科威特指控無人機攻擊來自伊拉克境內　警告危險升級",
@@ -220,7 +199,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
       "summary": [
         "自由時報：俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
@@ -237,6 +216,27 @@
           "source": "經濟日報",
           "title": "俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
           "url": "https://money.udn.com/money/story/5599/9963005"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "日本5年砸754億開發深海稀土　力拚2031年度商業化",
+      "summary": [
+        "自由時報：日本5年砸754億開發深海稀土　力拚2031年度商業化",
+        "風傳媒：降低對中國關鍵礦產依賴！日本預計5年投入約3700億日圓開發南鳥島深海稀土，目標2031年度商業化生產| 國際中心| 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "日本5年砸754億開發深海稀土　力拚2031年度商業化",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5683964"
+        },
+        {
+          "source": "風傳媒",
+          "title": "降低對中國關鍵礦產依賴！日本預計5年投入約3700億日圓開發南鳥島深海稀土，目標2031年度商業化生產| 國際中心| 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03TjFWeWUwVzhIeWZYNnQ3c1daeGhPZ2dHWDZPamdUaXE1V0hDRi1VME1VRzcwdVlUOW9HbldWSHRoTUc2enVCSmFFNDFuUQ?oc=5"
         }
       ]
     }
@@ -276,27 +276,6 @@
     },
     {
       "rank": 2,
-      "title": "特斯拉第一位 Cyber​​cab 私人車主經歷了「激動人心」的首次駕駛",
-      "summary": [
-        "Yahoo Finance：特斯拉第一位 Cyber​​cab 私人車主經歷了「激動人心」的首次駕駛",
-        "TechCrunch：特斯拉向私人客戶交付第一輛 Cyber​​cab"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "特斯拉第一位 Cyber​​cab 私人車主經歷了「激動人心」的首次駕駛",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0x3cDVQRTA3a1ZjeWxQZGtsTmw5bTdraW1xWWxsMGVGMkQzRkFjX25GU1JtZThJdkxmV1BMZ3BaYVJiZUpuV1FXaG1lSVdvUDlXTmpsOGhlem9BOXExbl9iT2ZNNnFRb1lwNklobGRXT0lmSnJiVFZ2YjR6b1BjZE1OR3d2N2FyZFRpTWtHRDc4UFJHNDhPSl95VnV6RURJV1pGbWxoT2F5bHAzZGVESmx6UEphWUE?oc=5"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "特斯拉向私人客戶交付第一輛 Cyber​​cab",
-          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "Ameriprise Financial Inc. 股票在強勁交易日表現優於競爭對手",
       "summary": [
         "MarketWatch：Ameriprise Financial Inc. 股票在強勁交易日表現優於競爭對手"
@@ -311,7 +290,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Ichibanya Co 9-Mos Net Y2.05B 與 Net Y2.26B",
       "summary": [
         "MarketWatch：Ichibanya Co 9-Mos Net Y2.05B 與 Net Y2.26B"
@@ -326,7 +305,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "下載ALVAN資料| Vantiva S.A. 價格資料",
       "summary": [
         "MarketWatch：下載ALVAN資料| Vantiva S.A. 價格資料"
@@ -341,77 +320,92 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "伊朗無人機裡驚現NVIDIA晶片",
+      "rank": 5,
+      "title": "特朗普稱將簽署管制晶片出口中國法案 中國預言“混亂”承諾“堅決反制”",
       "summary": [
-        "德國之聲：伊朗無人機裡驚現NVIDIA晶片"
+        "法廣RFI：特朗普稱將簽署管制晶片出口中國法案 中國預言“混亂”承諾“堅決反制”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "德國之聲",
-          "title": "伊朗無人機裡驚現NVIDIA晶片",
-          "url": "https://www.dw.com/zh/伊朗无人机里惊现nvidia芯片/a-80296213?maca=chi-rss-chi-all-1127-rdf"
+          "source": "法廣RFI",
+          "title": "特朗普稱將簽署管制晶片出口中國法案 中國預言“混亂”承諾“堅決反制”",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261225-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%87%E7%B0%BD%E7%BD%B2%E7%AE%A1%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E4%B8%AD%E5%9C%8B%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9C%8B%E9%A0%90%E8%A8%80-%E6%B7%B7%E4%BA%82-%E6%89%BF%E8%AB%BE-%E5%A0%85%E6%B1%BA%E5%8F%8D%E5%88%B6"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "川普表示他將批准打擊中國取得先進人工智慧晶片",
+      "summary": [
+        "The Guardian：川普表示他將批准打擊中國取得先進人工智慧晶片"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "川普表示他將批准打擊中國取得先進人工智慧晶片",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUh4QXlUWWpwNkFrLXdpUWI5aE50TzFqRDMzbkFmNDNuT0ZYR280Y2NqNWJWalJSOUd2ZldJT1RxakVRNlNyYk9FZjJVUkE4R0ZDMERKLUhVOG5HMGtzcUNWT3RicFJ6cllwTVlHc3BzemJUT1FKdFNSaWhiNEtpUDgxclpmY2dhdFF2WVZfMTliZw?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "美國強風暴導致數十萬人斷電",
+      "title": "「事後開啟窗戶」：節慶蠟燭與薰香如何危害健康",
       "summary": [
-        "The Guardian：美國強風暴導致數十萬人斷電"
+        "The Guardian：「事後開啟窗戶」：節慶蠟燭與薰香如何危害健康"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "美國強風暴導致數十萬人斷電",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZbE1XWHdKOXBDYmQ1Z2N1VUlXNWRxRUZqdG4ySmxCMXdKQW5hSEtwb3ZNTzVFd1ZycEwtRWJVbUNpbHdJM3lSVEhHUnhBaHVlSUhoTUVrSlowVnVXNDhocE5BVE1PZFRkemZEZzZtdzAtakYySUIyNVVla1ZuUQ?oc=5"
+          "title": "「事後開啟窗戶」：節慶蠟燭與薰香如何危害健康",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb3Q1SnNNZkliX2laQm1uMVQzamRDaEQ4TU5NWXBsRXhhUzlxSWkySktHcENrNVE5QjBnbTZZQ0pNa3NkaTlLT2FaSE1MSTRoUE16TC03SnZaS0R5UjJpOHhWS3dkWk9LSGVwOGZUU1pqYm5lcGUwcGF1dFlQRWYtWExtTzZkOXhaUDRXN2NUWHRTU0Uyd25qVG5VbE90S3U3WkhYVm9tenJ3QzF3cEl4TWxja2Q2eVlCSEE?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "伊朗戰爭期間西方石油公司今年獲利可能突破2,000億美元",
+      "title": "阿聯酋「間諜謝赫」在民主黨掌權幾週前放棄了 49% 的川普加密貨幣股份",
       "summary": [
-        "The Guardian：伊朗戰爭期間西方石油公司今年獲利可能突破2,000億美元"
+        "CNBC：阿聯酋「間諜謝赫」在民主黨掌權幾週前放棄了 49% 的川普加密貨幣股份"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "伊朗戰爭期間西方石油公司今年獲利可能突破2,000億美元",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUs4S05YcHdOSUdNSzFLUVczN3VLOGIyWXpZcW9WRFB6aVVxOWV3Y0VydXBvZlQ1VzUxZ2hjcTBIeXdBbUdneHRoaUMtTXIxSGhfSTZKYVpIUmRRNFhadXV6N0ljTW9RWVNnbmFGT3hGaTVBX2RFeW9NdTNhRmk0SkFQRmhHNFV1azgyNjl0V1E5MF9iM2lTUzg3Nm5CVVE?oc=5"
+          "source": "CNBC",
+          "title": "阿聯酋「間諜謝赫」在民主黨掌權幾週前放棄了 49% 的川普加密貨幣股份",
+          "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "意見 |美國機場早該進行自由市場改造",
+      "title": "UNH 股票價格 |聯合健康集團公司股票行情（美國：紐約證券交易所）",
       "summary": [
-        "Washington Post：意見 |美國機場早該進行自由市場改造"
+        "MarketWatch：UNH 股票價格 |聯合健康集團公司股票行情（美國：紐約證券交易所）"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "意見 |美國機場早該進行自由市場改造",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMV83QURsYWwxanhvTHJxaGhGWm1memlITnZHVkNwaDViTFpCcjc4RHJxREF6dmhJR3lWSFZJM3RrYzZsak91bmhBSWlFdlY5WXEyNHUzLThmdTZCa3hXZnFvRXoxbGdCNUg2MEU0aHBncWRWSUUyUXR4Qm1MTUZkY0FLeDlHamVmcVBXaDFRTDAyMXdMb1RkbUVqSG1Tc0tyZDJSbjRNOG8zXzluOV9uSWlOYU02b0tJ?oc=5"
+          "source": "MarketWatch",
+          "title": "UNH 股票價格 |聯合健康集團公司股票行情（美國：紐約證券交易所）",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13YVpmWDZ4OXVMMjkxYmJGdHNKcnlJRzVaNGtnZmI2Zng1Qkc3a2xYX3BISFJsM3liREhTd3d1aDJSVzFDaWprRmRhS3gwbnNWVV84elZtUk9NOHM?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "高階卡大戰即將到來，美國運通的價格將大幅上漲",
+      "title": "eBay 股票價格 | eBay Inc. 股票行情（美國：納斯達克）",
       "summary": [
-        "WSJ Markets：高階卡大戰即將到來，美國運通的價格將大幅上漲"
+        "MarketWatch：eBay 股票價格 | eBay Inc. 股票行情（美國：納斯達克）"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "WSJ Markets",
-          "title": "高階卡大戰即將到來，美國運通的價格將大幅上漲",
-          "url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main"
+          "source": "MarketWatch",
+          "title": "eBay 股票價格 | eBay Inc. 股票行情（美國：納斯達克）",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tSnl2SzdjU2VVVjZ2M1duUHF0ZkNPRlFGN2drSTlvVmJLMHd0MHFKendkV0g1OXR3Z1FhdllnZGozZFk4WmJ6V0NnSnNtcHhCY3BBR3BOZ3pHZTdH?oc=5"
         }
       ]
     }
