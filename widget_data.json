@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 21:56",
+  "updated_at": "2026-12-26 22:26",
   "taiwan": [
     {
       "rank": 1,
@@ -84,6 +84,27 @@
     },
     {
       "rank": 4,
+      "title": "俄烏耶誕停火結束逾1小時後　俄羅斯發射飛彈攻擊基輔",
+      "summary": [
+        "自由時報：俄烏耶誕停火結束逾1小時後　俄羅斯發射飛彈攻擊基輔",
+        "經濟日報：俄烏耶誕停火結束逾1小時後　俄羅斯發射飛彈攻擊基輔"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "俄烏耶誕停火結束逾1小時後　俄羅斯發射飛彈攻擊基輔",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684228"
+        },
+        {
+          "source": "經濟日報",
+          "title": "俄烏耶誕停火結束逾1小時後　俄羅斯發射飛彈攻擊基輔",
+          "url": "https://money.udn.com/money/story/5599/9963221"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "快訊／雄獅發布資安重訊：部分系統遭異常存取",
       "summary": [
         "ETtoday：快訊／雄獅發布資安重訊：部分系統遭異常存取",
@@ -104,7 +125,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "守護飛安！桃機強化無人機聯防 違規最高罰150萬",
       "summary": [
         "自由時報：守護飛安！桃機強化無人機聯防 違規最高罰150萬",
@@ -125,7 +146,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "寒流凍到下週一「低溫探6度」　元旦迎冷氣團",
       "summary": [
         "ETtoday：寒流凍到下週一「低溫探6度」　元旦迎冷氣團",
@@ -146,7 +167,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "新北豪宅市場洗牌！　1區擊退板橋「均價111萬稱王」",
       "summary": [
         "ETtoday：新北豪宅市場洗牌！　1區擊退板橋「均價111萬稱王」",
@@ -167,7 +188,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
       "summary": [
         "自由時報：金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
@@ -188,7 +209,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "盧秀燕啟動「聽臺灣之旅」　綠委：應先留一天聽臺中市民心聲",
       "summary": [
         "ETtoday：盧秀燕啟動「聽臺灣之旅」　綠委：應先留一天聽臺中市民心聲",
@@ -207,32 +228,38 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ud2pVVEFSRFBMdkVTb0Q2Yll1aWxCNmFBYnBUU0plR3VNd0wwN1dvcV9CMzRYaWRrOXd3VmlmdVgtTjRpSG1kNkQ3MTZ6Q1NuMDE3QVNn?oc=5"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "19縣市低溫特報！18縣市「非常寒冷」",
-      "summary": [
-        "自由時報：19縣市低溫特報！18縣市「非常寒冷」",
-        "TVBS新聞：天氣/警戒擴大! 19縣市「非常冷」今晚明晨恐跌破6度 下週一回暖 元旦又有冷氣團｜TVBS新聞 @TVBSNEWS01"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "19縣市低溫特報！18縣市「非常寒冷」",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5684532"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "天氣/警戒擴大! 19縣市「非常冷」今晚明晨恐跌破6度 下週一回暖 元旦又有冷氣團｜TVBS新聞 @TVBSNEWS01",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16SzhnRWxmU3ZVb1RVRHlSdnljMmo1bV9oYWt1R2s3emJwQmZSbGxsQ2V1NTkzZTJwN2JYOXdBTkJoRWVfSG9TcUZVSHhEYkFqTVg1LV9B?oc=5"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
+      "title": "荷蘭禁止銷售 Meta 智慧眼鏡",
+      "summary": [
+        "BBC World：荷蘭禁止銷售 Meta 智慧眼鏡",
+        "The Verge：Meta被勒令停止在荷蘭銷售智慧眼鏡",
+        "TechCrunch：荷蘭法院以公共隱私風險為由禁止銷售 Meta“變態眼鏡”"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "荷蘭禁止銷售 Meta 智慧眼鏡",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Verge",
+          "title": "Meta被勒令停止在荷蘭銷售智慧眼鏡",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "荷蘭法院以公共隱私風險為由禁止銷售 Meta“變態眼鏡”",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "巴西南部養老院火災 至少14名老人喪生",
       "summary": [
         "BBC World：巴西南部養老院火災 至少14名老人喪生",
@@ -253,7 +280,28 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "芬蘭擊落疑似俄導彈　兩天後通報領空再次遭侵",
+      "summary": [
+        "德國之聲：芬蘭擊落疑似俄導彈　兩天後通報領空再次遭侵",
+        "BBC World：芬蘭在擊落可疑飛彈幾天後指控俄羅斯侵犯領空"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "德國之聲",
+          "title": "芬蘭擊落疑似俄導彈　兩天後通報領空再次遭侵",
+          "url": "https://www.dw.com/zh/芬兰击落疑似俄导弹　两天后通报领空再次遭侵/a-80297649?maca=chi-rss-chi-all-1127-rdf"
+        },
+        {
+          "source": "BBC World",
+          "title": "芬蘭在擊落可疑飛彈幾天後指控俄羅斯侵犯領空",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "聖誕兩日停火結束，基輔遭導彈襲擊致11人受傷",
       "summary": [
         "德國之聲：聖誕兩日停火結束，基輔遭導彈襲擊致11人受傷",
@@ -274,28 +322,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "荷蘭禁止銷售 Meta 智慧眼鏡",
-      "summary": [
-        "BBC World：荷蘭禁止銷售 Meta 智慧眼鏡",
-        "The Verge：Meta被勒令停止在荷蘭銷售智慧眼鏡"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "荷蘭禁止銷售 Meta 智慧眼鏡",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "The Verge",
-          "title": "Meta被勒令停止在荷蘭銷售智慧眼鏡",
-          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
-        }
-      ]
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "title": "線上線下 | Supernova Digital Assets PLC 進階圖表",
       "summary": [
         "MarketWatch：線上線下 | Supernova Digital Assets PLC 進階圖表"
@@ -310,67 +337,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "日本健康保險協會明年全國平均保險費率維持9.9%不變",
-      "summary": [
-        "NHK新聞：日本健康保險協會明年全國平均保險費率維持9.9%不變"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "日本健康保險協會明年全國平均保險費率維持9.9%不變",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261226de98022"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "title": "意見 | 2026 年很艱難。但這裡有個好訊息。",
-      "summary": [
-        "Washington Post：意見 | 2026 年很艱難。但這裡有個好訊息。"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "意見 | 2026 年很艱難。但這裡有個好訊息。",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEhITGVJNG5tMmFSSTBtZlE1ZFF6T19vS09TV2FqMThNZjJndDNrYVBVc19Td3NNcjM1YU9wRDNrYlNZbUxheEJVQ1V1aU45c3RQSXhrYmNOLXdjT2YyT0pGSXBTQmNkMi1yMzZJUFdVQkJZWkZrb1d6Zk83MUJOc0N2VVN3NERVSHpGc1lRX3ZOUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "泰國SET指數連續第二天上漲",
-      "summary": [
-        "MarketWatch：泰國SET指數連續第二天上漲"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "泰國SET指數連續第二天上漲",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkswS2laTmJaYlRJN2dPN1hOMVpNd1VZUS15VDV4S29YZzJFbENwVUdBME1ZLXA1Wkp0RVd5VEViRXI4WHNzNlZCWWMxLTR2OUhLR1VwZUFVcVBLTjdXMFh0b3l4Yk5tbHh4MVQycVFhVWt5QjkyQTlBSUVxN2hscEE3djhKbUJKWlJtcTY3c2hWME5Mc2IwbzZJZnVwQW1XaTlSZGFaSE1MMFpoSzRqSFJGQ2Q?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "由於中國港口擁擠，馬自達尋求通往東南亞的新海上航線",
-      "summary": [
-        "Nikkei Asia：由於中國港口擁擠，馬自達尋求通往東南亞的新海上航線"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "由於中國港口擁擠，馬自達尋求通往東南亞的新海上航線",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2pRbVROWjl3YzM1VUc4WktiMDlNSFJ6d3kyQUhXaTlDX2FGRDVwaGN4MlpUYlFOcXhvckk2UUJaRWs0LW5QM3cwQUNoVW01UVZfdzRPZW1GbXE2dVE3bG5ySlREQ0ZIUUpYbmxQVHo0T2xmSUtTclRyZTJUcWl3cVlvcmhjbG1IaFVrWmFzQUxHNWY5eTNVajVCZ3dVYndaLWo4ZmxQNzVTQWNMci1vbQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "富士山和雷尼爾山國家公園首次建立姊妹關係",
       "summary": [
         "NHK新聞：富士山和雷尼爾山國家公園首次建立姊妹關係"
@@ -385,7 +352,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "158908 |天弘平衡量化股票精選主動式管理股票ETF概述",
       "summary": [
         "MarketWatch：158908 |天弘平衡量化股票精選主動式管理股票ETF概述"
@@ -396,6 +363,51 @@
           "source": "MarketWatch",
           "title": "158908 |天弘平衡量化股票精選主動式管理股票ETF概述",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vcVRnbUZ2UHZlTGlqeVFVLTBxekZpM2hIWHA1N0ZFaUt1NHhZVXZSYXAwSWIzSVd2aGNFQUhFRFV1dDM2RG5KUlN0TE9sdjloRzdHbVEzMFpHX2xCMHlnaG0zenZOck9xNlhXNTRhM2YwUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "美國股市連續第二週上漲後，日本和中國股市下跌",
+      "summary": [
+        "Yahoo Finance：美國股市連續第二週上漲後，日本和中國股市下跌"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "美國股市連續第二週上漲後，日本和中國股市下跌",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdUk3UG5jZmd3clhtZXZuX3VkaWozRGc0NDVIeThRWWhYbDFXTmhTZGdkZGZwa0FPeDZ3OWkwVW00TDZHSlc0WlQ4b0lVVFlTbktIWUt4VHVJV09JRXpyTnVfNFRaanFrWGg5S05JeDkydmRKNTB4ZVVnNWZnRVh5aw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "名古屋：是否有計劃連續三天第二天搶劫同一個客戶？",
+      "summary": [
+        "NHK新聞：名古屋：是否有計劃連續三天第二天搶劫同一個客戶？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "名古屋：是否有計劃連續三天第二天搶劫同一個客戶？",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261226de98042"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "前中量級冠軍村田亮太將領導日本傳奇的帝拳拳擊館",
+      "summary": [
+        "Nikkei Asia：前中量級冠軍村田亮太將領導日本傳奇的帝拳拳擊館"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "前中量級冠軍村田亮太將領導日本傳奇的帝拳拳擊館",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlctNUloTVgtREVuQWtxVE1tZWxfLUc4M2hNV1JZNzVhWDRpaHcwTG9EaXBRYlpESFNiWnVoREw1VGZYZEdXNWhYd3NPRTloQ0JpbFdONl9TdkVRMnBXT1U5Vkh4ZnMtSWNQNEI2R1ZCTlhoWU11NmhOXzZnUmVFaHlHR3Vjc3VFUGlodFFDbWg1VFFwVllkNEVnZVZNTU80ZXBCU1BhaDlKSFVTQ3diRzJudEQ4Y3ZH?oc=5"
         }
       ]
     }
