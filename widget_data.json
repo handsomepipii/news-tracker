@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-26 20:27",
+  "updated_at": "2026-12-26 20:57",
   "taiwan": [
     {
       "rank": 1,
+      "title": "快訊／臺大住院醫師意外事件　搶救3天不治",
+      "summary": [
+        "ETtoday：快訊／臺大住院醫師意外事件　搶救3天不治",
+        "風傳媒：臺大住院醫師搶救3天不治！衛福部週一發函 臺大醫院回應曝光 | 社群中心 | 風生活",
+        "中時新聞：臺大醫院住院醫師意外事件搶救3天不治- 生活"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／臺大住院醫師意外事件　搶救3天不治",
+          "url": "https://www.ettoday.net/news/20261226/3295061.htm"
+        },
+        {
+          "source": "風傳媒",
+          "title": "臺大住院醫師搶救3天不治！衛福部週一發函 臺大醫院回應曝光 | 社群中心 | 風生活",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SdVFJX2djUE5uSlNmRXkzalNHcWRpRjVSQ05xVEhoa3FuY0FZNzc1Rm0wZkhhRHdMU09MYjdYYl9keXZmZUwzOE01Nm5DS3dJ?oc=5"
+        },
+        {
+          "source": "中時新聞",
+          "title": "臺大醫院住院醫師意外事件搶救3天不治- 生活",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qTWJaNlFZbGlnNmk5VFlELUp2ZWFXUURucmtoZnFaQzhwaWEySzRVM1FlcXNWREktQm5STnIyQTRyNGM4R0pYMVVZS1lUOWs1WjhIN04yMkw2Z05EazZqZWt1ei1SVzEyaGlNZlBn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "孟加拉前總理「被判死刑」逃亡2年！　雜湊納擬週一返國",
       "summary": [
         "ETtoday：孟加拉前總理「被判死刑」逃亡2年！　雜湊納擬週一返國",
@@ -29,7 +56,34 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "臺88線萬丹段3車追撞11傷！遊覽車撞砂石車 駕駛送醫不治",
+      "summary": [
+        "自由時報：臺88線萬丹段3車追撞11傷！遊覽車撞砂石車 駕駛送醫不治",
+        "公視新聞：臺88萬丹段遊覽車追撞砂石車 駕駛送醫不治8乘客輕傷",
+        "TVBS新聞：臺88嚴重事故！遊覽車猛撞砂石車「貫穿駕駛座」司機命危、9乘客送醫"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺88線萬丹段3車追撞11傷！遊覽車撞砂石車 駕駛送醫不治",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5684489"
+        },
+        {
+          "source": "公視新聞",
+          "title": "臺88萬丹段遊覽車追撞砂石車 駕駛送醫不治8乘客輕傷",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vS3didE5KSktMX2hZUDhjQzE2eTJCMGdaUTNqalY4X0JxWDY3SjNXSU9WLXloYXFnV0UwVXYzWkNFOHMxYWVtUU5mcFVNYjg?oc=5"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "臺88嚴重事故！遊覽車猛撞砂石車「貫穿駕駛座」司機命危、9乘客送醫",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vMVMyalkxVExCczZsR2syZWhZR2hKWWtIc1dEcjBkaXA1VklFdVg5UzJNeENUdVZibGM1VjdBcjc5NHNFa3BpOE1hUVpKNGc?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "快訊／雄獅發布資安重訊：部分系統遭異常存取",
       "summary": [
         "ETtoday：快訊／雄獅發布資安重訊：部分系統遭異常存取",
@@ -50,7 +104,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
       "summary": [
         "自由時報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
@@ -71,7 +125,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "守護飛安！桃機強化無人機聯防 違規最高罰150萬",
       "summary": [
         "自由時報：守護飛安！桃機強化無人機聯防 違規最高罰150萬",
@@ -92,7 +146,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "寒流凍到下週一「低溫探6度」　元旦迎冷氣團",
       "summary": [
         "ETtoday：寒流凍到下週一「低溫探6度」　元旦迎冷氣團",
@@ -113,7 +167,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
       "summary": [
         "自由時報：金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
@@ -134,28 +188,28 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」",
+      "rank": 9,
+      "title": "19縣市低溫特報！18縣市「非常寒冷」",
       "summary": [
-        "TVBS新聞：天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」",
-        "自由時報：今晚到明晨最冷！低溫下探6度 下週一陽光露臉回暖"
+        "自由時報：19縣市低溫特報！18縣市「非常寒冷」",
+        "TVBS新聞：天氣/警戒擴大! 19縣市「非常冷」今晚明晨恐跌破6度 下週一回暖 元旦又有冷氣團｜TVBS新聞 @TVBSNEWS01"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "TVBS新聞",
-          "title": "天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVHFRN05YT1VmNjQtMVNJaGc5X0hQVzZtZHBlY3oyNDczODltbG1GX1hvVXpuSmcyQllUREFwb05KRGdXTEowMDAtWlpFQQ?oc=5"
+          "source": "自由時報",
+          "title": "19縣市低溫特報！18縣市「非常寒冷」",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5684532"
         },
         {
-          "source": "自由時報",
-          "title": "今晚到明晨最冷！低溫下探6度 下週一陽光露臉回暖",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5684571"
+          "source": "TVBS新聞",
+          "title": "天氣/警戒擴大! 19縣市「非常冷」今晚明晨恐跌破6度 下週一回暖 元旦又有冷氣團｜TVBS新聞 @TVBSNEWS01",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16SzhnRWxmU3ZVb1RVRHlSdnljMmo1bV9oYWt1R2s3emJwQmZSbGxsQ2V1NTkzZTJwN2JYOXdBTkJoRWVfSG9TcUZVSHhEYkFqTVg1LV9B?oc=5"
         }
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "跑票被民眾黨放話除名！創黨元老張雪如：承擔一切後果",
       "summary": [
         "自由時報：跑票被民眾黨放話除名！創黨元老張雪如：承擔一切後果",
@@ -172,48 +226,6 @@
           "source": "TVBS新聞",
           "title": "多地議長選舉爆跑票！國民黨撂狠話 鄭麗文下令「一律開除黨籍」",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lRk10cDNGRV9hblpwVHhSZkFVdm16MzdvMng2ZkVLOEhSbkwyVmduMDhTOFp5YWl0U1dqRF9YbnFBUmdGZ1haVUcwckdEZE03eHk0?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "對岸如何竊取臺灣晶片技術？紐時揭三管齊下 新竹7年逾60案",
-      "summary": [
-        "中時新聞：對岸如何竊取臺灣晶片技術？紐時揭三管齊下 新竹7年逾60案",
-        "今周刊：中國如何竊取臺灣晶片？紐時曝3大手法、臺積電列首要目標…新竹7年逾60案，檢憂心產業鏈遭「複製貼上」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "對岸如何竊取臺灣晶片技術？紐時揭三管齊下 新竹7年逾60案",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PaHJ0Vmg4U28tT2FyTERoREMxWGU1eTFURXZkREpweXB0dFVqNTlFVFE0aHJURzhkQTBLY2owRjB0RkRKS2ttZ2p6TXBxdkdYU210QUhPczlyNnMxR1dGVndGMHZBSXpEMXVxR293?oc=5"
-        },
-        {
-          "source": "今周刊",
-          "title": "中國如何竊取臺灣晶片？紐時曝3大手法、臺積電列首要目標…新竹7年逾60案，檢憂心產業鏈遭「複製貼上」",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZVJuc2dIR216N1AyVmxxLTVuaHktaTN6aG1aaHR4WmlWbHFRUlo0c1A3M3YwYVptTFFMc0FGaG9iWGtxNWJnMnpmaTZva241WERYM2twSWRpa3RISVoxc1FwRm1jZGgzNDY5eXZia0tuNnN2WU5FMk1BRUdMclhCZA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "【LIVE】新任新北市長李四川 今日正式宣誓就職",
-      "summary": [
-        "TVBS新聞：【LIVE】新任新北市長李四川 今日正式宣誓就職",
-        "ETtoday：新北豪宅市場洗牌！　1區擊退板橋「均價111萬稱王」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TVBS新聞",
-          "title": "【LIVE】新任新北市長李四川 今日正式宣誓就職",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12dDVGa2NUdVRfcWF1NDZyUEcyd3hscEttTkd5ZEdGY2NIRDUyV1lfUXRWdUE0V3pYWjBYWXZXR1BGcnJZdU1iV3AwdmlPNGV6a04wRFVR?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "新北豪宅市場洗牌！　1區擊退板橋「均價111萬稱王」",
-          "url": "https://house.ettoday.net/news/3293746"
         }
       ]
     }
@@ -299,36 +311,6 @@
     },
     {
       "rank": 5,
-      "title": "東京和華盛頓考慮搬遷駐日美軍總部",
-      "summary": [
-        "Nikkei Asia：東京和華盛頓考慮搬遷駐日美軍總部"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "東京和華盛頓考慮搬遷駐日美軍總部",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTZ5WW40RWZIRGREWFZhdHZnU1NuWHZWUkdrU1lNbHlQakdCbWNxY1BQMXY0NUpwOUdZUE95TjFPUUpVT2lTLVk1cC1CRmFFZzZ6ZUt1ZUV3NkRXNnZiS0pRay1CNUtUQWRpbFN2aXIya3plRU9Pd2J5X3Q1M3RfeVhvekMwRERNQ1Jqd2JENm9WVkdpU0dHZkdkZG5RejhUN0hz?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Grand Theft Auto VI 的非官方 PC 埠 VIPT 光線重建進行路徑追蹤，改善了本已令人驚嘆的罪惡都市的照明（但似乎恢復了 40%）",
-      "summary": [
-        "Wccftech：Grand Theft Auto VI 的非官方 PC 埠 VIPT 光線重建進行路徑追蹤，改善了本已令人驚嘆的罪惡都市的照明（但似乎恢復了 40%）"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Wccftech",
-          "title": "Grand Theft Auto VI 的非官方 PC 埠 VIPT 光線重建進行路徑追蹤，改善了本已令人驚嘆的罪惡都市的照明（但似乎恢復了 40%）",
-          "url": "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "京成電鐵押上線部分割槽間恢復運作；脫軌現場的恢復工作仍在持續",
       "summary": [
         "NHK新聞：京成電鐵押上線部分割槽間恢復運作；脫軌現場的恢復工作仍在持續"
@@ -343,7 +325,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "湯姆李 (Tom Lee) 維護位元礦1.88億美元的薪酬方案，因為股票和以太坊遭受了巨大損失",
       "summary": [
         "CNBC：湯姆李 (Tom Lee) 維護位元礦1.88億美元的薪酬方案，因為股票和以太坊遭受了巨大損失"
@@ -358,7 +340,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "我們可以成為英雄：2026 年我們在世界各地遇到的鼓舞人心的人",
       "summary": [
         "The Guardian：我們可以成為英雄：2026 年我們在世界各地遇到的鼓舞人心的人"
@@ -373,7 +355,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "我的女兒 39 歲，收入 115,000 美元，免租金居住，並有 30,000 美元用於退休。追趕還來得及嗎？",
       "summary": [
         "MarketWatch：我的女兒 39 歲，收入 115,000 美元，免租金居住，並有 30,000 美元用於退休。追趕還來得及嗎？"
@@ -384,6 +366,36 @@
           "source": "MarketWatch",
           "title": "我的女兒 39 歲，收入 115,000 美元，免租金居住，並有 30,000 美元用於退休。追趕還來得及嗎？",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdGd1OXhLVkZ0WVpqTmhrck9ja2lrTHF6MGVaUlJlZmZCcVpuRjF5R1JJdU9heGs4WG1mUGVmeGpEUGZhc3NLZFU5eDZRMmNtMVVtdWFQNlB2VkFVbVVYekRLUUxlQkRiWVh6dV9MTG5FWkpxYWI3NXQ4aFZFaTdMNHBJMHJpOVJmYnhfeG5KRmU5NWFGeGc4QmhMbGYyVm9CMEd1YW5vY2VUU1g2XzJSVlAweTN6Nm83a1JqcHY5Y0VyR0VQLXpsSV9fT2RoN2QxOC1YT0puR0o1dVhqQlFFN0RQYlBKSXVVZHU0alRCVURvTE5ySGtNczN6WDdXUVNO?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "下載ALVAN資料| Vantiva S.A. 價格資料",
+      "summary": [
+        "MarketWatch：下載ALVAN資料| Vantiva S.A. 價格資料"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "MarketWatch",
+          "title": "下載ALVAN資料| Vantiva S.A. 價格資料",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeUlMck0tSUEyWVZvYWUwYzBVR2pLUC1xUXJlVUhzeGJNcjlaLTFOQ3VoMXYzUzlGaE9wZzVGM0lNMEsya0pFVmlqQjJiYjRBMnkyRy1VMUxibkRvWV9uemp3dG9yeWpJNlV4NGVFb3pBT3VuOWJQU0c2OGY4d1Y0Tms0VzE?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中國實驗室培育鑽石繁榮，需求下降擠壓全球產業",
+      "summary": [
+        "Investing.com：中國實驗室培育鑽石繁榮，需求下降擠壓全球產業"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "中國實驗室培育鑽石繁榮，需求下降擠壓全球產業",
+          "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127"
         }
       ]
     }
