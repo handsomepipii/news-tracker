@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-27 07:25",
+  "updated_at": "2026-12-27 07:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "健身網紅臺北半馬「鬼切」作弊！南韓跑者向臺灣道歉",
-      "summary": [
-        "自由時報：健身網紅臺北半馬「鬼切」作弊！南韓跑者向臺灣道歉",
-        "ETtoday：「向臺灣人低頭道歉」！南韓跑者公開發文　痛批同鄉臺北馬作弊",
-        "中時新聞：韓網紅臺北馬鬼切騙獎牌！同鄉跑者寫信「向臺灣人低頭致歉」"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "健身網紅臺北半馬「鬼切」作弊！南韓跑者向臺灣道歉",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684414"
-        },
-        {
-          "source": "ETtoday",
-          "title": "「向臺灣人低頭道歉」！南韓跑者公開發文　痛批同鄉臺北馬作弊",
-          "url": "https://www.ettoday.net/news/20261226/3295271.htm"
-        },
-        {
-          "source": "中時新聞",
-          "title": "韓網紅臺北馬鬼切騙獎牌！同鄉跑者寫信「向臺灣人低頭致歉」",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wTDhZbmNWX3lDSXMtbk02b3FXX2FlaEZrbGcyUVNMSTN1Tll1ODlaamlnRzdDbldMYldSOEIzOHdxdGRDQW1pT3B4bzRhMlVFWmp1TkdjMVhjTjRpai1Ma0lRVVRIaWtPalh0Ukh3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "南蘇丹軍用直升機墜毀　機上15人全數罹難",
       "summary": [
         "自由時報：南蘇丹軍用直升機墜毀　機上15人全數罹難",
@@ -56,28 +29,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "天氣/警戒擴大! 19縣市「非常冷」今晚明晨恐跌破6度 下週一回暖 元旦又有冷氣團｜TVBS新聞 @TVBSNEWS01",
-      "summary": [
-        "TVBS新聞：天氣/警戒擴大! 19縣市「非常冷」今晚明晨恐跌破6度 下週一回暖 元旦又有冷氣團｜TVBS新聞 @TVBSNEWS01",
-        "ETtoday：17縣市低溫特報！氣象署示警「非常寒冷」　回暖時間軸曝"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TVBS新聞",
-          "title": "天氣/警戒擴大! 19縣市「非常冷」今晚明晨恐跌破6度 下週一回暖 元旦又有冷氣團｜TVBS新聞 @TVBSNEWS01",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16SzhnRWxmU3ZVb1RVRHlSdnljMmo1bV9oYWt1R2s3emJwQmZSbGxsQ2V1NTkzZTJwN2JYOXdBTkJoRWVfSG9TcUZVSHhEYkFqTVg1LV9B?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "17縣市低溫特報！氣象署示警「非常寒冷」　回暖時間軸曝",
-          "url": "https://www.ettoday.net/news/20261226/3295285.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
+      "rank": 2,
       "title": "北海道暴雪交通癱瘓　新千歲機場管制抵達航班數量",
       "summary": [
         "自由時報：北海道暴雪交通癱瘓　新千歲機場管制抵達航班數量",
@@ -98,7 +50,28 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
+      "title": "川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州",
+      "summary": [
+        "自由時報：川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州",
+        "經濟日報：川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684734"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州",
+          "url": "https://money.udn.com/money/story/5599/9964095"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "臺88萬丹段遊覽車追撞砂石車 駕駛送醫不治8乘客輕傷",
       "summary": [
         "公視新聞：臺88萬丹段遊覽車追撞砂石車 駕駛送醫不治8乘客輕傷",
@@ -119,7 +92,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "馬來西亞移民通關系統一度故障  數萬旅客排長龍",
       "summary": [
         "自由時報：馬來西亞移民通關系統一度故障  數萬旅客排長龍",
@@ -140,7 +113,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "印度克什米爾地區雪崩落石釀災　至少7死多人受傷",
       "summary": [
         "經濟日報：印度克什米爾地區雪崩落石釀災　至少7死多人受傷",
@@ -161,7 +134,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "捷克百年吹製玻璃耶誕飾品　工藝繁複經7雙手才完成",
       "summary": [
         "自由時報：捷克百年吹製玻璃耶誕飾品　工藝繁複經7雙手才完成",
@@ -178,6 +151,27 @@
           "source": "經濟日報",
           "title": "捷克百年吹製玻璃耶誕飾品　工藝繁複經7雙手才完成",
           "url": "https://money.udn.com/money/story/5599/9963854"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "天氣/警戒擴大! 19縣市「非常冷」今晚明晨恐跌破6度 下週一回暖 元旦又有冷氣團｜TVBS新聞 @TVBSNEWS01",
+      "summary": [
+        "TVBS新聞：天氣/警戒擴大! 19縣市「非常冷」今晚明晨恐跌破6度 下週一回暖 元旦又有冷氣團｜TVBS新聞 @TVBSNEWS01",
+        "ETtoday：17縣市低溫特報！氣象署示警「非常寒冷」　回暖時間軸曝"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TVBS新聞",
+          "title": "天氣/警戒擴大! 19縣市「非常冷」今晚明晨恐跌破6度 下週一回暖 元旦又有冷氣團｜TVBS新聞 @TVBSNEWS01",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sREVGb2FnUW55MVh0bzM2NHFfbV9zRThJdGdqRXNmRDd5cFkxV2hObllkOWpWUTVJZ05zRmhTY0hmei1MclJGRUViNlN4X2xsNnp1M1R3?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "17縣市低溫特報！氣象署示警「非常寒冷」　回暖時間軸曝",
+          "url": "https://www.ettoday.net/news/20261226/3295285.htm"
         }
       ]
     },
@@ -326,76 +320,76 @@
     },
     {
       "rank": 6,
-      "title": "聖誕停火剛結束 俄羅斯導彈轟炸了基輔和文尼察等地 已知11人受傷",
+      "title": "《沙丘3》設計師靈感來自達賴喇嘛服裝踩紅線 中國首映無預警取消",
       "summary": [
-        "法廣RFI：聖誕停火剛結束 俄羅斯導彈轟炸了基輔和文尼察等地 已知11人受傷"
+        "法廣RFI：《沙丘3》設計師靈感來自達賴喇嘛服裝踩紅線 中國首映無預警取消"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "法廣RFI",
-          "title": "聖誕停火剛結束 俄羅斯導彈轟炸了基輔和文尼察等地 已知11人受傷",
-          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261226-%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E5%89%9B%E7%B5%90%E6%9D%9F-%E4%BF%84%E7%BE%85%E6%96%AF%E5%B0%8E%E5%BD%88%E8%BD%9F%E7%82%B8%E4%BA%86%E5%9F%BA%E8%BC%94%E5%92%8C%E6%96%87%E5%B0%BC%E5%AF%9F%E7%AD%89%E5%9C%B0-%E5%B7%B2%E7%9F%A511%E4%BA%BA%E5%8F%97%E5%82%B7"
+          "title": "《沙丘3》設計師靈感來自達賴喇嘛服裝踩紅線 中國首映無預警取消",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AA%9E/20261226-%E6%B2%99%E4%B8%983-%E8%A8%AD%E8%A8%88%E5%B8%AB%E9%9D%88%E6%84%9F%E4%BE%86%E8%87%AA%E9%81%94%E8%B3%B4%E5%96%87%E5%98%9B%E6%9C%8D%E8%A3%9D%E8%B8%A9%E7%B4%85%E7%B7%9A-%E4%B8%AD%E5%9C%8B%E9%A6%96%E6%98%A0%E7%84%A1%E9%A0%90%E8%AD%A6%E5%8F%96%E6%B6%88"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "為旅行社提供預訂系統的公司洩露約235萬條個人資訊",
+      "title": "費加羅報：“一場徒勞的革命....前紅衛兵丁學良的自白”",
       "summary": [
-        "NHK新聞：為旅行社提供預訂系統的公司洩露約235萬條個人資訊"
+        "法廣RFI：費加羅報：“一場徒勞的革命....前紅衛兵丁學良的自白”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "為旅行社提供預訂系統的公司洩露約235萬條個人資訊",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261226de98257"
+          "source": "法廣RFI",
+          "title": "費加羅報：“一場徒勞的革命....前紅衛兵丁學良的自白”",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E5%A0%B1%E7%B4%99%E6%91%98%E8%A6%81/20261226-%E4%B8%80%E5%A0%B4%E5%BE%92%E5%8B%9E%E7%9A%84%E9%9D%A9%E5%91%BD-%E5%89%8D%E7%B4%85%E8%A1%9B%E5%85%B5%E4%B8%81%E5%AD%B8%E8%89%AF%E7%9A%84%E8%87%AA%E7%99%BD"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "李在明召開對美事宜會議 或商討李特會後續措施",
+      "title": "全日本手辦錦標賽 中井亞美奪得女單首勝",
       "summary": [
-        "韓聯社：李在明召開對美事宜會議 或商討李特會後續措施"
+        "NHK新聞：全日本手辦錦標賽 中井亞美奪得女單首勝"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "韓聯社",
-          "title": "李在明召開對美事宜會議 或商討李特會後續措施",
-          "url": "https://cn.yna.co.kr/view/ACK20261224003600881"
+          "source": "NHK新聞",
+          "title": "全日本手辦錦標賽 中井亞美奪得女單首勝",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261226de98272"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "忘掉七年之癢吧：20年才是婚姻真正的危險區。但這個建議可能會有所幫助 |菲利帕·佩裡",
+      "title": "LG Display前員工向中企洩露核心技術二審獲刑8年",
       "summary": [
-        "The Guardian：忘掉七年之癢吧：20年才是婚姻真正的危險區。但這個建議可能會有所幫助 |菲利帕·佩裡"
+        "韓聯社：LG Display前員工向中企洩露核心技術二審獲刑8年"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "忘掉七年之癢吧：20年才是婚姻真正的危險區。但這個建議可能會有所幫助 |菲利帕·佩裡",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGF0bFNTdVRlYVgySXJiSEJRQ09Za3N4bHZhVk5pNmVoUnNuYjJuMGMzRldIc045UGJxcHV1UmlKZnBMVUNDYi1nYm1vaExHVDgzMThDVlA2ME1jX01tVW9VdGRGeW5UTGZ4aW1yZVRlb2hnWENXNV8wbHk2TWxyeDJ3TnZzVVhKSVowN200VlNOZE5pWWpqZzhNMWdFY2c?oc=5"
+          "source": "韓聯社",
+          "title": "LG Display前員工向中企洩露核心技術二審獲刑8年",
+          "url": "https://cn.yna.co.kr/view/ACK20261224003700881"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "聖誕節的除塵",
+      "title": "默多克初選：大亨的攻擊威脅萬斯接替川普",
       "summary": [
-        "Washington Post：聖誕節的除塵"
+        "The Guardian：默多克初選：大亨的攻擊威脅萬斯接替川普"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "聖誕節的除塵",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWnFxdVItWndSWTkwc2w0N0VHTHVJZWNDb0ZNdzN3cE9qaFZReXA4dUZNVmw5N3V6NEVuT3E3MnExYVRJbnM3Y2lHeVl6Mkh3NFBobVROa1FqTkxqZ1R2UU04YXB0U05OcGVtTmdLdjVnNnFRUG9wYUF5WkJLUzRxcHlvXzJHZmlLQmxlTFl4UjQwX1BvRld3dU1pOFQ?oc=5"
+          "source": "The Guardian",
+          "title": "默多克初選：大亨的攻擊威脅萬斯接替川普",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OdnFLMlEyQUswZVNjcG83amRGZ00wS0ktQ1VQMHpTVzRQOEtBYVhNZE9tMkZJZ3RKNURvaUpWOC01QTdwMElKa0JPMnZvejNxd3owVGdsRkFLOGd3QmZOLVJQa3FRSlNDdjFsQVhyQU16RENxQUR0N2dzNGRqbTQ?oc=5"
         }
       ]
     }
