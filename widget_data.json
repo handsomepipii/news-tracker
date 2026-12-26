@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 17:26",
+  "updated_at": "2026-12-26 17:56",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "寒流發威！ 北東整天溼寒 入夜到明晨最低溫「北宜剩8度」",
+      "summary": [
+        "自由時報：寒流發威！ 北東整天溼寒 入夜到明晨最低溫「北宜剩8度」",
+        "ETtoday：寒流急凍18縣市！今晨剩8℃　回溫時間曝",
+        "TVBS新聞：天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "寒流發威！ 北東整天溼寒 入夜到明晨最低溫「北宜剩8度」",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5684121"
+        },
+        {
+          "source": "ETtoday",
+          "title": "寒流急凍18縣市！今晨剩8℃　回溫時間曝",
+          "url": "https://www.ettoday.net/news/20261226/3294920.htm"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVHFRN05YT1VmNjQtMVNJaGc5X0hQVzZtZHBlY3oyNDczODltbG1GX1hvVXpuSmcyQllUREFwb05KRGdXTEowMDAtWlpFQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "民主剛果首都暴雨　至少115人死亡、12人失蹤",
       "summary": [
         "ETtoday：民主剛果首都暴雨　至少115人死亡、12人失蹤",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
       "summary": [
         "自由時報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "快訊／雄獅發布資安重訊：部分系統遭異常存取",
       "summary": [
         "ETtoday：快訊／雄獅發布資安重訊：部分系統遭異常存取",
@@ -104,7 +131,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "守護飛安！桃機強化無人機聯防 違規最高罰150萬",
       "summary": [
         "自由時報：守護飛安！桃機強化無人機聯防 違規最高罰150萬",
@@ -125,7 +152,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
       "summary": [
         "自由時報：金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
@@ -146,7 +173,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
       "summary": [
         "鉅亨網：川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
@@ -167,7 +194,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
       "summary": [
         "自由時報：俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
@@ -184,27 +211,6 @@
           "source": "經濟日報",
           "title": "俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
           "url": "https://money.udn.com/money/story/5599/9963005"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "寒流急凍18縣市！今晨剩8℃　回溫時間曝",
-      "summary": [
-        "ETtoday：寒流急凍18縣市！今晨剩8℃　回溫時間曝",
-        "TVBS新聞：天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "寒流急凍18縣市！今晨剩8℃　回溫時間曝",
-          "url": "https://www.ettoday.net/news/20261226/3294920.htm"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVHFRN05YT1VmNjQtMVNJaGc5X0hQVzZtZHBlY3oyNDczODltbG1GX1hvVXpuSmcyQllUREFwb05KRGdXTEowMDAtWlpFQQ?oc=5"
         }
       ]
     },
@@ -320,76 +326,76 @@
     },
     {
       "rank": 6,
-      "title": "芬蘭國防部稱俄羅斯軍機涉嫌在聖誕節當晚侵犯芬蘭領空",
+      "title": "2026 年 10 張最佳實驗專輯",
       "summary": [
-        "法廣RFI：芬蘭國防部稱俄羅斯軍機涉嫌在聖誕節當晚侵犯芬蘭領空"
+        "The Guardian：2026 年 10 張最佳實驗專輯"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "芬蘭國防部稱俄羅斯軍機涉嫌在聖誕節當晚侵犯芬蘭領空",
-          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261225-%E8%8A%AC%E8%98%AD%E5%9C%8B%E9%98%B2%E9%83%A8%E7%A8%B1%E4%BF%84%E7%BE%85%E6%96%AF%E8%BB%8D%E6%A9%9F%E6%B6%89%E5%AB%8C%E5%9C%A8%E8%81%96%E8%AA%95%E7%AF%80%E7%95%B6%E6%99%9A%E4%BE%B5%E7%8A%AF%E8%8A%AC%E8%98%AD%E9%A0%98%E7%A9%BA"
+          "source": "The Guardian",
+          "title": "2026 年 10 張最佳實驗專輯",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMW51RUZNa0FwOTJhLXFqSUJwUXRzc09ac09zQlZZS2RRTk91SFFhZFZsb1FEUjgyRUpfU3dGMGdLa3Jfa1VpLTBGemZIeXotcG5qelZYM1QwVnd3Y2d6ajhZVFNLM2I5R2tNYlYtYkVFQUgzTWVsUU1XT0dsZWs2ZXpGT1pNNVp5T3NETktn?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "美國發布新版網路戰略：引入私營企業、強化人工智慧應用並聚焦中國",
+      "title": "富有的地主在這場歷史之戰中爭奪一個失落的印度村莊",
       "summary": [
-        "法廣RFI：美國發布新版網路戰略：引入私營企業、強化人工智慧應用並聚焦中國"
+        "Washington Post：富有的地主在這場歷史之戰中爭奪一個失落的印度村莊"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "美國發布新版網路戰略：引入私營企業、強化人工智慧應用並聚焦中國",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261225-%E7%BE%8E%E5%9C%8B%E7%99%BC%E5%B8%83%E6%96%B0%E7%89%88%E7%B6%B2%E7%B5%A1%E6%88%B0%E7%95%A5-%E5%BC%95%E5%85%A5%E7%A7%81%E7%87%9F%E4%BC%81%E6%A5%AD-%E5%BC%B7%E5%8C%96%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%87%89%E7%94%A8%E4%B8%A6%E8%81%9A%E7%84%A6%E4%B8%AD%E5%9C%8B"
+          "source": "Washington Post",
+          "title": "富有的地主在這場歷史之戰中爭奪一個失落的印度村莊",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm1udHF4TDhUY1h2WHhjVFRMdTNyNU9BbURWLV9tenFlbVRscjhVTkNXRER5UVJxRk5jNFhCYWxPUEhRTjRIeEE0YUtFckF5bUNqTEo0QWhwdUNzcmlsT1ZkeWVSZV9OZjBJdnl4Q05SSERlOEZxdjctMk9nNi1oNzhLZXUwOHNIVGExOERvSFI1NnRxVzlzNHJUd25la1h4QUhmU3lnOGZaUU5pczBjWk0tc2d1VEFxSVRZdWxBaVI?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "伊朗稱在美國封鎖下仍允許中國船隻透過霍爾木茲海峽",
+      "title": "查理·艾利斯論複利的力量",
       "summary": [
-        "法廣RFI：伊朗稱在美國封鎖下仍允許中國船隻透過霍爾木茲海峽"
+        "Bloomberg Markets：查理·艾利斯論複利的力量"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "伊朗稱在美國封鎖下仍允許中國船隻透過霍爾木茲海峽",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261225-%E4%BC%8A%E6%9C%97%E7%A8%B1%E5%9C%A8%E7%BE%8E%E5%9C%8B%E5%B0%81%E9%8E%96%E4%B8%8B%E4%BB%8D%E5%85%81%E8%A8%B1%E4%B8%AD%E5%9C%8B%E8%88%B9%E9%9A%BB%E9%80%9A%E9%81%8E%E9%9C%8D%E7%88%BE%E6%9C%A8%E8%8C%B2%E6%B5%B7%E5%B3%BD"
+          "source": "Bloomberg Markets",
+          "title": "查理·艾利斯論複利的力量",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "英國國王查爾斯三世聖誕致辭呼籲不要讓科技掩蓋人性",
+      "title": "ERI Holdings 1H 淨值 Y1.21B 與淨值 Y1.27B",
       "summary": [
-        "法廣RFI：英國國王查爾斯三世聖誕致辭呼籲不要讓科技掩蓋人性"
+        "MarketWatch：ERI Holdings 1H 淨值 Y1.21B 與淨值 Y1.27B"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "英國國王查爾斯三世聖誕致辭呼籲不要讓科技掩蓋人性",
-          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261225-%E8%8B%B1%E5%9C%8B%E5%9C%8B%E7%8E%8B%E6%9F%A5%E7%88%BE%E6%96%AF%E4%B8%89%E4%B8%96%E8%81%96%E8%AA%95%E8%87%B4%E8%BE%AD%E5%91%BC%E7%B1%B2%E4%B8%8D%E8%A6%81%E8%AE%93%E7%A7%91%E6%8A%80%E6%8E%A9%E8%93%8B%E4%BA%BA%E6%80%A7"
+          "source": "MarketWatch",
+          "title": "ERI Holdings 1H 淨值 Y1.21B 與淨值 Y1.27B",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWNKaHRXOVNUMHNyN1BZajhrTGE4RFdVTjBYNHRDX0dJNFlzbDFBZ0pOdld3QmNlQWZtMG50a0RtR0ZwRk52QThvc091VXZabzF3cEpOT3A0bi1FUGRpV0RjV3BrZDFDdnExRVJFdkYyMTQxTGpEZHVxY0RYNDFKaExhWU0xa2dnUENudHpOTEFCcXZPRnFNVTJIZw?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "暴雪強風洪水持續侵襲美國 聖誕假期出行嚴重受阻",
+      "title": "Pool Corp. 股票在強勁的交易日表現優於競爭對手",
       "summary": [
-        "法廣RFI：暴雪強風洪水持續侵襲美國 聖誕假期出行嚴重受阻"
+        "MarketWatch：Pool Corp. 股票在強勁的交易日表現優於競爭對手"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "暴雪強風洪水持續侵襲美國 聖誕假期出行嚴重受阻",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261225-%E6%9A%B4%E9%9B%AA%E5%BC%B7%E9%A2%A8%E6%B4%AA%E6%B0%B4%E6%8C%81%E7%BA%8C%E4%BE%B5%E8%A5%B2%E7%BE%8E%E5%9C%8B-%E8%81%96%E8%AA%95%E5%81%87%E6%9C%9F%E5%87%BA%E8%A1%8C%E5%9A%B4%E9%87%8D%E5%8F%97%E9%98%BB"
+          "source": "MarketWatch",
+          "title": "Pool Corp. 股票在強勁的交易日表現優於競爭對手",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVl9YZGtMVVJDZ3FTZ1NybXJBQW9QbnNFOXRzTl9Ka2Rad3ZaRnNDSmM4WFJtbFc0NnBaR3J4c3VvTXpUQUNWN3hwdjY1OWU4U29wNmJIUF82VlVhRFhSRU5ZcTJ1Q09uMUhtV0J5eTYxWWNJanphLWNCRUhMelB4UzJFbHMwR2lBNEVOODlnYXdQRmRjZlZ0SjVTQk1nNENHd3J5V1hiYzVzbGRPX0RzekZGVkxfT2JGYUppQ1NB?oc=5"
         }
       ]
     }
