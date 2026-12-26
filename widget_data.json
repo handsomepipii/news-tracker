@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 14:56",
+  "updated_at": "2026-12-26 15:26",
   "taiwan": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
         "經濟日報：民主剛果首都金夏沙暴雨成災　至少115人死亡、12人失蹤",
         "ETtoday：民主剛果首都暴雨　至少115人死亡、12人失蹤"
       ],
-      "media_count": 4,
+      "media_count": 5,
       "links": [
         {
           "source": "自由時報",
@@ -30,6 +30,11 @@
           "source": "風傳媒",
           "title": "至少115人死亡！民主剛果首都金夏沙連日暴雨引發洪災與山崩，國家氣象局警告強降雨預計至少持續到2月",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NYXktYXJ5NjZZUzdqSEcwakJFUUZla1ZCNkRHWGNzYXpIMjlTajNDTER6ZWh4cnBfcWJUM2dmLUFhdWlHUnluRmJsbDZ2QQ?oc=5"
+        },
+        {
+          "source": "公視新聞",
+          "title": "非洲民主剛果暴雨引發洪災 釀115死12失蹤",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92SkpvUS0wM2FpUzgzbFU4eXFpd05FUThLRGdWWXFWNk9zZUtsTExEdGl0UWxqSFRBMjU3UnNuWEhOcmxGcjcyZW1SR1lqNWc?oc=5"
         }
       ]
     },
@@ -89,48 +94,6 @@
     },
     {
       "rank": 4,
-      "title": "快訊／雄獅發布資安重訊：部分系統遭異常存取",
-      "summary": [
-        "ETtoday：快訊／雄獅發布資安重訊：部分系統遭異常存取",
-        "公開資訊觀測站重訊：快訊／雄獅旅遊爆資安事件 重訊證實：部分系統遭「異常存取」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／雄獅發布資安重訊：部分系統遭異常存取",
-          "url": "https://travel.ettoday.net/article/3295113.htm"
-        },
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "快訊／雄獅旅遊爆資安事件 重訊證實：部分系統遭「異常存取」",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTd1BBQWUzSHZoUXRmNEEzdk5mMjFGRlhnZm5ocTR2bTJFdVpVM1Jzd1d1eW42Q00xdmhUT1BFUTF1dEs4VjFGVnM5X1YwOGM?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "中國警告川普若簽法案「必將反制」！陸官媒稱美晶片管制將加速中國自主科技創新",
-      "summary": [
-        "鉅亨網：中國警告川普若簽法案「必將反制」！陸官媒稱美晶片管制將加速中國自主科技創新",
-        "公視新聞：川普承諾簽AI晶片出口管制法案中國警告將採取反制措施｜20261225 公視午間新聞｜ 公視新聞PNN"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "鉅亨網",
-          "title": "中國警告川普若簽法案「必將反制」！陸官媒稱美晶片管制將加速中國自主科技創新",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBT3U3Vjc0SGJoRzBvM3BwSkdEbzRlQUpIMGFpQ1pOS1JxQ2xOUUhDZjBOS09ORHVnbE1VZm1YdnVMalVldmFRQ2RWd0ZKY2M?oc=5"
-        },
-        {
-          "source": "公視新聞",
-          "title": "川普承諾簽AI晶片出口管制法案中國警告將採取反制措施｜20261225 公視午間新聞｜ 公視新聞PNN",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IV1lYX3dhYUlHYXdta09OeHMyR3pEZy16UnpmckttYS01Y2wwU3NVYVZkN3Z1eHJHOFZFLU1wMUdqTDBNV1lzVDQ0VQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "守護飛安！桃機強化無人機聯防 違規最高罰150萬",
       "summary": [
         "自由時報：守護飛安！桃機強化無人機聯防 違規最高罰150萬",
@@ -151,7 +114,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
       "summary": [
         "自由時報：金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
@@ -172,7 +135,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "土耳其自製KAAN原型機首飛成功！預計2028年底交付空軍，降低外來武器依賴 | 李靖棠 | 新聞",
       "summary": [
         "風傳媒：土耳其自製KAAN原型機首飛成功！預計2028年底交付空軍，降低外來武器依賴 | 李靖棠 | 新聞",
@@ -193,7 +156,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "科威特指控無人機攻擊來自伊拉克境內　警告危險升級",
       "summary": [
         "自由時報：科威特指控無人機攻擊來自伊拉克境內　警告危險升級",
@@ -214,7 +177,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "title": "川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
+      "summary": [
+        "鉅亨網：川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
+        "公視新聞：川普承諾簽AI晶片出口管制法案中國警告將採取反制措施｜20261225 公視午間新聞｜ 公視新聞PNN"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "鉅亨網",
+          "title": "川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDaFdQczFid1ZZNkthTDZ3MW8wU1Jub3ZHZ2lEeFhheTV5V0g1TU1PX0FWaGlvcXNvMFFtZ3Q5djV6cFd0eFNXSnptQmc0Y1E?oc=5"
+        },
+        {
+          "source": "公視新聞",
+          "title": "川普承諾簽AI晶片出口管制法案中國警告將採取反制措施｜20261225 公視午間新聞｜ 公視新聞PNN",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IV1lYX3dhYUlHYXdta09OeHMyR3pEZy16UnpmckttYS01Y2wwU3NVYVZkN3Z1eHJHOFZFLU1wMUdqTDBNV1lzVDQ0VQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
       "summary": [
         "自由時報：俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
@@ -231,6 +215,27 @@
           "source": "經濟日報",
           "title": "俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
           "url": "https://money.udn.com/money/story/5599/9963005"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "寒流急凍18縣市！今晨剩8℃　回溫時間曝",
+      "summary": [
+        "ETtoday：寒流急凍18縣市！今晨剩8℃　回溫時間曝",
+        "TVBS新聞：天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "寒流急凍18縣市！今晨剩8℃　回溫時間曝",
+          "url": "https://www.ettoday.net/news/20261226/3294920.htm"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVHFRN05YT1VmNjQtMVNJaGc5X0hQVzZtZHBlY3oyNDczODltbG1GX1hvVXpuSmcyQllUREFwb05KRGdXTEowMDAtWlpFQQ?oc=5"
         }
       ]
     }
@@ -307,21 +312,6 @@
     },
     {
       "rank": 4,
-      "title": "Ameriprise Financial Inc. 股票在強勁交易日表現優於競爭對手",
-      "summary": [
-        "MarketWatch：Ameriprise Financial Inc. 股票在強勁交易日表現優於競爭對手"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "Ameriprise Financial Inc. 股票在強勁交易日表現優於競爭對手",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON21kc0IzRUtPZE9YanAweW9RSDY5WnkycGo5WGFabE81SXVYRVhWRC1YRGZTcUFDUjMwUzUxM0h1OTlIVUNrSXk0MFRNeEpheFBoS3VhWHJEUnhxV3FBSXZ3Q09SbHhXQ1RiOVlQV1h4OVJ4YUtrREtteV9UNGhRNVQzQVVkTVRmVFpPNXFTSjdYUzMzRVhMSTdOTnBWZjR5endyTERLcDVWWWtCME9KNDRCeTlvMlE5RDJ1OXBzdHdPUFNERk5EelZqWDJfa0NBMmVVZFhBeHFFSWwyWDVqNFVYelRsMUYzOHc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "Ichibanya Co 9-Mos Net Y2.05B 與 Net Y2.26B",
       "summary": [
         "MarketWatch：Ichibanya Co 9-Mos Net Y2.05B 與 Net Y2.26B"
@@ -336,7 +326,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "下載ALVAN資料| Vantiva S.A. 價格資料",
       "summary": [
         "MarketWatch：下載ALVAN資料| Vantiva S.A. 價格資料"
@@ -351,62 +341,77 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "英國幾乎所有醫院信託機構都未能實現關鍵目標，10萬名癌症患者仍在等待",
+      "rank": 6,
+      "title": "「被蒙在鼓裡」：被俄勒岡州警方槍殺的婦女家人要求答案",
       "summary": [
-        "The Guardian：英國幾乎所有醫院信託機構都未能實現關鍵目標，10萬名癌症患者仍在等待"
+        "The Guardian：「被蒙在鼓裡」：被俄勒岡州警方槍殺的婦女家人要求答案"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "英國幾乎所有醫院信託機構都未能實現關鍵目標，10萬名癌症患者仍在等待",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWld6dUtWWXViTjlkRVNMRE45NXpDVFlxMkd0Yk00TE1Dc2NpZEhlT2c5Sy13ZEo2YWI2bVRoYVE4OWVqcjZJT3F3ZV9lVXBxZ2JQYklzWHZ0eC1kY3BJOHZ3dms5Q1Y3WXBQc3p2TlRnSFBydEdYQ3BDbjl1X0ZKNUd5VlpqU1NQTmJ4SXpnb25wM0t5ZVE?oc=5"
+          "title": "「被蒙在鼓裡」：被俄勒岡州警方槍殺的婦女家人要求答案",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93MnJveTA5amRiNlg3dDQycUxWR25OWndtZDlEdWtjSGRwMko5VnNJV0ZBWDhqRDlXTzFDYnd3eWNyUEpVZWlweGwtYjlLcVBMVzVqMDRlY2xEVDVMWTFfbHBmejRWcThnY3NaaE90a1A0bllWYVlMeE1R?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "兒童和青少年綜述—最好的新圖畫書和小說",
+      "summary": [
+        "The Guardian：兒童和青少年綜述—最好的新圖畫書和小說"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "兒童和青少年綜述—最好的新圖畫書和小說",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYk5TNEhiVy1GeUI3enpvWWoyOHJoeEl6UTZCcTdoNGFwckVmbjV0R09hQ1lldWs2bkFfV2JobUhBdUl1U0VxWDliOXBKbUQ4Rm9QOEVjNC00dEZ5WG9XbTJzQTN5N3BMMDdWbmV4T1NqYUVoYmNOS0JyM1BCdF9fZWEzeEVFYlpjM0ZJSkJPZ1JPaHpsVVQxSkZqT0FHS3FWSXhJZHVLa1VqbXpNM09FVA?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "由於經濟緊縮，英國稅務海關總署今年秋天欠稅 270 億英鎊",
+      "title": "Ameren Corp. 股票在強勁的交易日表現優於競爭對手",
       "summary": [
-        "The Guardian：由於經濟緊縮，英國稅務海關總署今年秋天欠稅 270 億英鎊"
+        "MarketWatch：Ameren Corp. 股票在強勁的交易日表現優於競爭對手"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "由於經濟緊縮，英國稅務海關總署今年秋天欠稅 270 億英鎊",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13WXQ1dm9lWTlFMlNWX0RuTVNnNU0zRWtuU1NoRTl5cGRkcWdVeVFiQ0ZWSlBTbVl0U0J5dnoySWZhN2FrR2lPLWtzYzl2LTQxQTAyVFNzOUw1cnU3bnN6TmdkRDBuOTZvT1ZfRms5ZFdacDhLVVJWSFNLU0pYLUE?oc=5"
+          "source": "MarketWatch",
+          "title": "Ameren Corp. 股票在強勁的交易日表現優於競爭對手",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOE9Rd3JYekh4cld6RkUyU0d3aDNlOUdtbzJ6bHBiNmRJdUEyVE45YUZ3V3ZBSHhOWEVhaVQzMFBvbWNrSGNLZUNXUUtadWt5NXJCeXlRYnFia25vOEZlaHVNNVFHajdNTTJydXYwTzdYMFdING13enpIZlpKdERFMEdmVThCWENmMmpOTVdHNHg4cldqa0pKNjlfZUFaVXprODVlVHBuY0VBS2hNU0dWbWVfcXQ4Nmk0Z29wNkhUY1lfeUJGcWFqNUVJSmFEbjAzN3hPMXd3X00?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "教宗良在聖誕節演講中呼籲銘記受難的兒童",
+      "title": "Apple 的 iPhone 支付新方式可能會在 2027 年繼續升級",
       "summary": [
-        "Washington Post：教宗良在聖誕節演講中呼籲銘記受難的兒童"
+        "Yahoo Finance：Apple 的 iPhone 支付新方式可能會在 2027 年繼續升級"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "教宗良在聖誕節演講中呼籲銘記受難的兒童",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUjhoalJqeE50ZkZzdFhjMkJSSTdqSHBhNklhYndCLXlHS1JnTzAydmlzRHBCT2R0WjNndHRQb2FfeDZmckg4bnY5am9pMFBLS1FOYkdBTHFIV3BWSDJlUldfNGVheVBlUV94bzBSU3ZjcGZOcER1S1lZRlRpdGVhQUowVVdXMUYtYTFuQWZadHBJWlFBbzZ5M0VaajFWOXhZa2VXZG5Ialc5eFB5aUE?oc=5"
+          "source": "Yahoo Finance",
+          "title": "Apple 的 iPhone 支付新方式可能會在 2027 年繼續升級",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUlUtczNrT0JhYnVIWGRfYkVVaXotcTBSVTVlQ0VzNmM2dWMxZnp5OGV0WW1jNjlldkQ2MGxMWVVBc0h0ZmNMZ0FleWpTa25qS2JMbXM3Z3ZuV0thUlBQS2h0RUt2RW14bnpDVndfWXBRVWZ1SU40XzUtdW1pS3lBSThMUWJvSlNwTWkxenN4VWZmVHVTYmJN?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "川普如何試圖廢除加州的汙染規定",
+      "title": "有史以來最複雜的行星任務之一因其自身的複雜性而受到刺痛",
       "summary": [
-        "Washington Post：川普如何試圖廢除加州的汙染規定"
+        "Ars Technica：有史以來最複雜的行星任務之一因其自身的複雜性而受到刺痛"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "川普如何試圖廢除加州的汙染規定",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSl9kRWUxRUNnbVdla2ltZHVYaExsY3ZRMDZDVHl3Z2pYZllaV0pPQTFqWHlQSGV0bUhDd2dVWWxKMVBxTDBKcG5kLVlrbVhKOUJNSUx2UGJramxRQmVSVzFXRUNIc0c3N3ZYT3A1UUZZYURRR1FJWG5sU2p2QVEza3EwdzhpWHJ1TzRqUEtHSUtLdjFxWlRyU2NEWXliY0pzX3dzQ3FUMk1GNFVJbXRtUmFaaHdBVTFDNW9kUw?oc=5"
+          "source": "Ars Technica",
+          "title": "有史以來最複雜的行星任務之一因其自身的複雜性而受到刺痛",
+          "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
         }
       ]
     }
