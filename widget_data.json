@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 03:58",
+  "updated_at": "2026-12-27 04:27",
   "taiwan": [
     {
       "rank": 1,
@@ -84,27 +84,6 @@
     },
     {
       "rank": 4,
-      "title": "美媒：北韓駭客利用美國AI　竊取人臉資料、檔案及加密貨幣",
-      "summary": [
-        "自由時報：美媒：北韓駭客利用美國AI　竊取人臉資料、檔案及加密貨幣",
-        "經濟日報：美媒：北韓駭客利用美國AI　竊取人臉資料、檔案及加密貨幣"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美媒：北韓駭客利用美國AI　竊取人臉資料、檔案及加密貨幣",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684458"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美媒：北韓駭客利用美國AI　竊取人臉資料、檔案及加密貨幣",
-          "url": "https://money.udn.com/money/story/5599/9963640"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "臺灣山茶新品系！南投信義「雙龍山茶」亮相 原鄉經濟新商機",
       "summary": [
         "自由時報：臺灣山茶新品系！南投信義「雙龍山茶」亮相 原鄉經濟新商機",
@@ -125,7 +104,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "今晚起兩波低溫　「跌破6度」最凍時間點曝",
       "summary": [
         "ETtoday：今晚起兩波低溫　「跌破6度」最凍時間點曝",
@@ -146,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "北海道暴雪交通癱瘓　新千歲機場管制抵達航班數量",
       "summary": [
         "自由時報：北海道暴雪交通癱瘓　新千歲機場管制抵達航班數量",
@@ -163,6 +142,27 @@
           "source": "經濟日報",
           "title": "北海道暴雪交通癱瘓　新千歲機場管制抵達航班數量",
           "url": "https://money.udn.com/money/story/5599/9963829"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "美媒：北韓駭客利用美國AI　竊取人臉資料、檔案及加密貨幣",
+      "summary": [
+        "經濟日報：美媒：北韓駭客利用美國AI　竊取人臉資料、檔案及加密貨幣",
+        "自由時報：北韓駭客利用美國AI狂詐4億美元 「竊臉者」作案手法曝"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美媒：北韓駭客利用美國AI　竊取人臉資料、檔案及加密貨幣",
+          "url": "https://money.udn.com/money/story/5599/9963640"
+        },
+        {
+          "source": "自由時報",
+          "title": "北韓駭客利用美國AI狂詐4億美元 「竊臉者」作案手法曝",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5684681"
         }
       ]
     },
@@ -338,76 +338,76 @@
     },
     {
       "rank": 6,
-      "title": "【雪 交通影響】空の便117便欠航 圏央道一部通行止め",
+      "title": "軍方稱博科聖地在尼日邊境附近殺死了 56 名查德士兵",
       "summary": [
-        "NHK新聞：【雪 交通影響】空の便117便欠航 圏央道一部通行止め"
+        "BBC World：軍方稱博科聖地在尼日邊境附近殺死了 56 名查德士兵"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "【雪 交通影響】空の便117便欠航 圏央道一部通行止め",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261226de98176"
+          "source": "BBC World",
+          "title": "軍方稱博科聖地在尼日邊境附近殺死了 56 名查德士兵",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "title": "美光科技 (MU) 承諾斥資 30 億美元確保稀土供應",
       "summary": [
-        "The Guardian：Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70"
+        "Yahoo Finance：美光科技 (MU) 承諾斥資 30 億美元確保稀土供應"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR3JlTlpvSHNydHV2RWs5NGEtOHdvU3U3TzNycE5jb3BPRUowRDR4M0N4TXU2VDZuSlB4eUZMSHVCWndkQW1sREJobHlxR1pjTTMyMXFDMktHZVJtdHRCNGZSekx1Y2FQTFVwMlpzNW9oUkpocGV3UXRNb3VCNENFdHp3dnJRUjJZUTZjQi10WHZPZ1BIVnUwYWFoM3Vxa1k?oc=5"
+          "source": "Yahoo Finance",
+          "title": "美光科技 (MU) 承諾斥資 30 億美元確保稀土供應",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNU1MRFFNNDJLY0ZLcXhVdGNJdE05bldJRFo3cWNpUjdNQWc3UGR1ZXl4ejRFV2hFSTBUcEJUV0IwbGtfMEhDWkRYaDlfM0Viay1sa3JQTEJleUVCWW1fb00zQ0NpN0t5LTZPUTNyNUwzLXozQmJOR3E2TVJNYzVhaUZLZzNlNmZjZEk3UG9CdjdHRlh5T2c?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "title": "日本航空、全日空航空因日本暴風雪取消117個航班",
       "summary": [
-        "The Guardian：King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’"
+        "Investing.com：日本航空、全日空航空因日本暴風雪取消117個航班"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU0Y3RFg2QUN0LUVLbDdzbEJUbVNBbW92TVQzZnBvdTVVZWttYkhFTXFvN0laSVpUNm5kN2hnQVo4QkV5UGR6aXpkVWZ3QzV6TjNOMXNPT3oxc1NHNDVsaDJjbzlZeFFFT21GOGQ4Wk1FckZPZDVtcEFtTW5PbEZsbkVMRDFHZ1VTN2hkUi1mQTBQc0hHSnlhV1ByaTg1RV84M1NmUDFVQjRHaWtmZlJaNkdmMUZaOHBZLUxhUUl3T2ExS05LSjlKN2pSV2s2dnZxUFE?oc=5"
+          "source": "Investing.com",
+          "title": "日本航空、全日空航空因日本暴風雪取消117個航班",
+          "url": "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Column | Miss Manners: Brother replaced our paper plates with his own dishes",
+      "title": "施工延誤削弱信心，緬甸房地產繁榮正處於十字路口",
       "summary": [
-        "Washington Post：Column | Miss Manners: Brother replaced our paper plates with his own dishes"
+        "Nikkei Asia：施工延誤削弱信心，緬甸房地產繁榮正處於十字路口"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "Column | Miss Manners: Brother replaced our paper plates with his own dishes",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTlRTHh4REZYWTMwQnptLXZteUdPbmczUWhTcFlGQTZqRzBxdmljdTNka3puYjdtUy1QRFJURlYyRnA4MzZuc1hzV0R5SG96VVNwbW9SRlZiYUtqWWRSVGlEcTlsQUFnYVA0OGNPYllzQXVsTHJsRENJNTdEdkdkMEJnNWc2Qk1LcWpRWEh5Z2NwMlpfVTZ3bDRDVjZNUjY3MWF2TE9tVnJUeDRYQjd0U3F3V2JMTlk?oc=5"
+          "source": "Nikkei Asia",
+          "title": "施工延誤削弱信心，緬甸房地產繁榮正處於十字路口",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNWRfd0ZtMWFyNWdMOGxrd3BEWWFMV0Yzem9EbGtKZmk5MVR6YkdCdVZPR2lJQmJBU1ZQaWZtX3V3OTY4OXJobmxmc3htR1lERXpJRzdhc1JIaG9DbTlBcHFVbGlWV2JMOG83UEFickMwdS11bHRwNHJfTTV3MTBicDZDR1hCaTFlVWVPSVRpTHY5TEZlZkJsVXF1RWhBLWI3TEJxaWMwcDY4a2NZV0JNOFdQRktZZjI2N1ctTVZSNS0?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "每週時事分析：李在明支援率跌破30%的啟示",
+      "title": "金正恩攜妻女出席滑雪度假村開幕  贊度假村證明瞭朝鮮“革命建設”的成功",
       "summary": [
-        "FT中文網：每週時事分析：李在明支援率跌破30%的啟示"
+        "法廣RFI：金正恩攜妻女出席滑雪度假村開幕  贊度假村證明瞭朝鮮“革命建設”的成功"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "FT中文網",
-          "title": "每週時事分析：李在明支援率跌破30%的啟示",
-          "url": "https://www.ftchinese.com/story/d2256e84-59b5-431d-89ed-24502e941592"
+          "source": "法廣RFI",
+          "title": "金正恩攜妻女出席滑雪度假村開幕  贊度假村證明瞭朝鮮“革命建設”的成功",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261226-%E9%87%91%E6%AD%A3%E6%81%A9%E6%94%9C%E5%A6%BB%E5%A5%B3%E5%87%BA%E5%B8%AD%E6%BB%91%E9%9B%AA%E5%BA%A6%E5%81%87%E6%9D%91%E9%96%8B%E5%B9%95-%E8%B4%8A%E5%BA%A6%E5%81%87%E6%9D%91%E8%AD%89%E6%98%8E%E4%BA%86%E6%9C%9D%E9%AE%AE-%E9%9D%A9%E5%91%BD%E5%BB%BA%E8%A8%AD-%E7%9A%84%E6%88%90%E5%8A%9F"
         }
       ]
     }
