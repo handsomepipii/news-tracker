@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 15:57",
+  "updated_at": "2026-12-26 16:27",
   "taiwan": [
     {
       "rank": 1,
@@ -94,48 +94,6 @@
     },
     {
       "rank": 4,
-      "title": "守護飛安！桃機強化無人機聯防 違規最高罰150萬",
-      "summary": [
-        "自由時報：守護飛安！桃機強化無人機聯防 違規最高罰150萬",
-        "ETtoday：無人機沒起飛也會被桃機盯上　違規飛行最高罰150萬"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "守護飛安！桃機強化無人機聯防 違規最高罰150萬",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5684232"
-        },
-        {
-          "source": "ETtoday",
-          "title": "無人機沒起飛也會被桃機盯上　違規飛行最高罰150萬",
-          "url": "https://www.ettoday.net/news/20261226/3295068.htm"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
-      "summary": [
-        "自由時報：金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
-        "經濟日報：金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684355"
-        },
-        {
-          "source": "經濟日報",
-          "title": "金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
-          "url": "https://money.udn.com/money/story/5599/9963476"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "快訊／雄獅發布資安重訊：部分系統遭異常存取",
       "summary": [
         "ETtoday：快訊／雄獅發布資安重訊：部分系統遭異常存取",
@@ -156,28 +114,49 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "科威特指控無人機攻擊來自伊拉克境內　警告危險升級",
+      "rank": 5,
+      "title": "守護飛安！桃機強化無人機聯防 違規最高罰150萬",
       "summary": [
-        "自由時報：科威特指控無人機攻擊來自伊拉克境內　警告危險升級",
-        "經濟日報：科威特指控無人機攻擊來自伊拉克境內　警告危險升級"
+        "自由時報：守護飛安！桃機強化無人機聯防 違規最高罰150萬",
+        "ETtoday：無人機沒起飛也會被桃機盯上　違規飛行最高罰150萬"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "科威特指控無人機攻擊來自伊拉克境內　警告危險升級",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684117"
+          "title": "守護飛安！桃機強化無人機聯防 違規最高罰150萬",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5684232"
         },
         {
-          "source": "經濟日報",
-          "title": "科威特指控無人機攻擊來自伊拉克境內　警告危險升級",
-          "url": "https://money.udn.com/money/story/5599/9962957"
+          "source": "ETtoday",
+          "title": "無人機沒起飛也會被桃機盯上　違規飛行最高罰150萬",
+          "url": "https://www.ettoday.net/news/20261226/3295068.htm"
         }
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
+      "summary": [
+        "自由時報：金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
+        "經濟日報：金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684355"
+        },
+        {
+          "source": "經濟日報",
+          "title": "金正恩偕妻女出席滑雪場開幕　愛女現場大秀美技",
+          "url": "https://money.udn.com/money/story/5599/9963476"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
       "summary": [
         "鉅亨網：川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
@@ -198,7 +177,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
       "summary": [
         "自由時報：俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
@@ -219,7 +198,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "寒流急凍18縣市！今晨剩8℃　回溫時間曝",
       "summary": [
         "ETtoday：寒流急凍18縣市！今晨剩8℃　回溫時間曝",
@@ -238,32 +217,32 @@
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVHFRN05YT1VmNjQtMVNJaGc5X0hQVzZtZHBlY3oyNDczODltbG1GX1hvVXpuSmcyQllUREFwb05KRGdXTEowMDAtWlpFQQ?oc=5"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "日本5年砸754億開發深海稀土　力拚2031年度商業化",
+      "summary": [
+        "自由時報：日本5年砸754億開發深海稀土　力拚2031年度商業化",
+        "風傳媒：降低對中國關鍵礦產依賴！日本預計5年投入約3700億日圓開發南鳥島深海稀土，目標2031年度商業化生產| 國際中心| 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "日本5年砸754億開發深海稀土　力拚2031年度商業化",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5683964"
+        },
+        {
+          "source": "風傳媒",
+          "title": "降低對中國關鍵礦產依賴！日本預計5年投入約3700億日圓開發南鳥島深海稀土，目標2031年度商業化生產| 國際中心| 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03TjFWeWUwVzhIeWZYNnQ3c1daeGhPZ2dHWDZPamdUaXE1V0hDRi1VME1VRzcwdVlUOW9HbldWSHRoTUc2enVCSmFFNDFuUQ?oc=5"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "芬蘭稱墜落物體可能是俄羅斯巡弋飛彈",
-      "summary": [
-        "Financial Times：芬蘭稱墜落物體可能是俄羅斯巡弋飛彈",
-        "NHK新聞：芬蘭總統：俄羅斯巡弋飛彈可能入侵領空"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "芬蘭稱墜落物體可能是俄羅斯巡弋飛彈",
-          "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "芬蘭總統：俄羅斯巡弋飛彈可能入侵領空",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261226de97945"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "聖誕節休戰後基輔遭受彈道飛彈攻擊",
       "summary": [
         "Bloomberg Markets：聖誕節休戰後基輔遭受彈道飛彈攻擊",
@@ -284,7 +263,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "巴西南部養老院火災 至少14名老人喪生",
       "summary": [
         "BBC World：巴西南部養老院火災 至少14名老人喪生",
@@ -305,7 +284,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Ichibanya Co 9-Mos Net Y2.05B 與 Net Y2.26B",
       "summary": [
         "MarketWatch：Ichibanya Co 9-Mos Net Y2.05B 與 Net Y2.26B"
@@ -320,7 +299,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "下載ALVAN資料| Vantiva S.A. 價格資料",
       "summary": [
         "MarketWatch：下載ALVAN資料| Vantiva S.A. 價格資料"
@@ -335,77 +314,92 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "預計26日起年末年初返鄉壅塞狀況如何？",
+      "rank": 5,
+      "title": "專欄 |卡洛琳·哈克斯：剛開始在家工作，丈夫不斷追求“優質時間”",
       "summary": [
-        "NHK新聞：預計26日起年末年初返鄉壅塞狀況如何？"
+        "Washington Post：專欄 |卡洛琳·哈克斯：剛開始在家工作，丈夫不斷追求“優質時間”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "預計26日起年末年初返鄉壅塞狀況如何？",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97894"
+          "source": "Washington Post",
+          "title": "專欄 |卡洛琳·哈克斯：剛開始在家工作，丈夫不斷追求“優質時間”",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDViV2pVZ283T1N4SzlxczZWSmN3NnV1MHAwc2taMGE1VFlxejBxb1NDWmVIZzlVU1M1eXpnRVNVcWxCWmlFV0l1QWpCZm5BVzE3U1NOU0lqOFpzQmRUbElxVVFZaUZuemRHcGRONmUtY3ZORDdoWFBDR01HSWw3RS12SjlTb05DZzVRekw5YTB6UW16eGFNWjhpNFVmRUlFbkIxbzQzUlVNeDhy?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "「我不是華倫巴菲特」：我剛剛以 250 萬美元的價格出售了一處房產。我該如何取代每年15萬美元的租金收入？",
+      "summary": [
+        "MarketWatch：「我不是華倫巴菲特」：我剛剛以 250 萬美元的價格出售了一處房產。我該如何取代每年15萬美元的租金收入？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "MarketWatch",
+          "title": "「我不是華倫巴菲特」：我剛剛以 250 萬美元的價格出售了一處房產。我該如何取代每年15萬美元的租金收入？",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa29sbGEwNUJwaFJzcEFKV3ZHMU4yaHhwdVpOWnRsTTFBVkpHTnBEaWFuUk5rSTk5aGNCV3lkTmkzb1NMRkk5NjZDOVBJbWw4b01WY2ZseXh5aFVWYUVmb1V0UU45NTNQdUJuTU0xek1xQ3VwMThQc3BnTW50UGlzWXJadm1TcDd3SlFRZlcyZExyNm5lNFJXdDE2QXFvRkpEeGczY2luYktFTTA0UUZGNUlVTnBXc3ZnSU9lbFltQTZtRDFTUjZUMWpDQnBVSnpha0V2WWo4dG5scjNLRUZmLWtsR0YxM1E?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "防衛省政策：針對陸上自衛隊事件，採取可能措施防止再次發生",
+      "title": "新南希·佩洛西？一位國會女議員剛剛一次披露了 3,013 筆股票交易",
       "summary": [
-        "NHK新聞：防衛省政策：針對陸上自衛隊事件，採取可能措施防止再次發生"
+        "Yahoo Finance：新南希·佩洛西？一位國會女議員剛剛一次披露了 3,013 筆股票交易"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "防衛省政策：針對陸上自衛隊事件，採取可能措施防止再次發生",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97912"
+          "source": "Yahoo Finance",
+          "title": "新南希·佩洛西？一位國會女議員剛剛一次披露了 3,013 筆股票交易",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVDlDMWhxWWxEVmx6WVE5aGYtVDQwVktuQW5Pc19WM0ZQR0hDaWpoMkoxdTFIQm9VM09uN0tuejFBMGNJUXZqMlU1REVOM2hYaTZEZDVTRmFNak5KVFNxLXZndmhhc3loeWI5NGNHYW5idExJYnBldXZLUXg5MllKczkwWV9vVUx4SjM5TnZjbERta2RjS2pyNmx0TkhFUWVwU1VpQnNOZ09WZw?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "確定明年預算；有效性側重於能否實現成長",
+      "title": "真主黨旅宣佈襲擊了科威特境內美軍基地， 以回應美國針對伊拉克的侵略行徑",
       "summary": [
-        "NHK新聞：確定明年預算；有效性側重於能否實現成長"
+        "法廣RFI：真主黨旅宣佈襲擊了科威特境內美軍基地， 以回應美國針對伊拉克的侵略行徑"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "確定明年預算；有效性側重於能否實現成長",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903"
+          "source": "法廣RFI",
+          "title": "真主黨旅宣佈襲擊了科威特境內美軍基地， 以回應美國針對伊拉克的侵略行徑",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261225-%E7%9C%9F%E4%B8%BB%E9%BB%A8%E6%97%85%E5%AE%A3%E5%B8%83%E8%A5%B2%E6%93%8A%E4%BA%86%E7%A7%91%E5%A8%81%E7%89%B9%E5%A2%83%E5%85%A7%E7%BE%8E%E8%BB%8D%E5%9F%BA%E5%9C%B0%EF%BC%8C-%E4%BB%A5%E5%9B%9E%E6%87%89%E7%BE%8E%E5%9C%8B%E9%87%9D%E5%B0%8D%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E4%BE%B5%E7%95%A5%E8%A1%8C%E5%BE%91"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "明年預算案：執政黨“力爭財年內透過” 反對黨“仔細審查內容”",
+      "title": "經濟學家呼籲歐盟對中國採取更強硬立場",
       "summary": [
-        "NHK新聞：明年預算案：執政黨“力爭財年內透過” 反對黨“仔細審查內容”"
+        "法廣RFI：經濟學家呼籲歐盟對中國採取更強硬立場"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "明年預算案：執政黨“力爭財年內透過” 反對黨“仔細審查內容”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911"
+          "source": "法廣RFI",
+          "title": "經濟學家呼籲歐盟對中國採取更強硬立場",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261225-%E7%B6%93%E6%BF%9F%E5%AD%B8%E5%AE%B6%E5%91%BC%E7%B1%B2%E6%AD%90%E7%9B%9F%E5%B0%8D%E4%B8%AD%E5%9C%8B%E6%8E%A1%E5%8F%96%E6%9B%B4%E5%BC%B7%E7%A1%AC%E7%AB%8B%E5%A0%B4"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "「聖誕節停火」即將結束，擔心重新爆發激烈戰鬥",
+      "title": "在中國張掖，兔猻和大型風電專案的鬥爭有進展了",
       "summary": [
-        "NHK新聞：「聖誕節停火」即將結束，擔心重新爆發激烈戰鬥"
+        "法廣RFI：在中國張掖，兔猻和大型風電專案的鬥爭有進展了"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "「聖誕節停火」即將結束，擔心重新爆發激烈戰鬥",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261226de97922"
+          "source": "法廣RFI",
+          "title": "在中國張掖，兔猻和大型風電專案的鬥爭有進展了",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E4%B8%96%E7%95%8C%E5%A0%B1/20261225-%E5%9C%A8%E4%B8%AD%E5%9C%8B%E5%BC%B5%E6%8E%96%EF%BC%8C%E5%85%94%E7%8C%BB%E5%92%8C%E5%A4%A7%E5%9E%8B%E9%A2%A8%E9%9B%BB%E9%A0%85%E7%9B%AE%E7%9A%84%E9%AC%A5%E7%88%AD%E6%9C%89%E9%80%B2%E5%B1%95%E4%BA%86"
         }
       ]
     }
