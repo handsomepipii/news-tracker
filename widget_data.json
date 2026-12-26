@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 17:56",
+  "updated_at": "2026-12-26 18:29",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "寒流發威！ 北東整天溼寒 入夜到明晨最低溫「北宜剩8度」",
-      "summary": [
-        "自由時報：寒流發威！ 北東整天溼寒 入夜到明晨最低溫「北宜剩8度」",
-        "ETtoday：寒流急凍18縣市！今晨剩8℃　回溫時間曝",
-        "TVBS新聞：天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "寒流發威！ 北東整天溼寒 入夜到明晨最低溫「北宜剩8度」",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5684121"
-        },
-        {
-          "source": "ETtoday",
-          "title": "寒流急凍18縣市！今晨剩8℃　回溫時間曝",
-          "url": "https://www.ettoday.net/news/20261226/3294920.htm"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVHFRN05YT1VmNjQtMVNJaGc5X0hQVzZtZHBlY3oyNDczODltbG1GX1hvVXpuSmcyQllUREFwb05KRGdXTEowMDAtWlpFQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "民主剛果首都暴雨　至少115人死亡、12人失蹤",
       "summary": [
         "ETtoday：民主剛果首都暴雨　至少115人死亡、12人失蹤",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
       "summary": [
         "自由時報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "快訊／雄獅發布資安重訊：部分系統遭異常存取",
       "summary": [
         "ETtoday：快訊／雄獅發布資安重訊：部分系統遭異常存取",
@@ -131,7 +104,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "守護飛安！桃機強化無人機聯防 違規最高罰150萬",
       "summary": [
         "自由時報：守護飛安！桃機強化無人機聯防 違規最高罰150萬",
@@ -148,6 +121,27 @@
           "source": "ETtoday",
           "title": "無人機沒起飛也會被桃機盯上　違規飛行最高罰150萬",
           "url": "https://www.ettoday.net/news/20261226/3295068.htm"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "寒流凍到下週一「低溫探6度」　元旦迎冷氣團",
+      "summary": [
+        "ETtoday：寒流凍到下週一「低溫探6度」　元旦迎冷氣團",
+        "自由時報：寒流影響到28日清晨、低溫下探6度　元旦又有冷空氣"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "寒流凍到下週一「低溫探6度」　元旦迎冷氣團",
+          "url": "https://www.ettoday.net/news/20261226/3295047.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "寒流影響到28日清晨、低溫下探6度　元旦又有冷空氣",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5684543"
         }
       ]
     },
@@ -174,27 +168,6 @@
     },
     {
       "rank": 8,
-      "title": "川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
-      "summary": [
-        "鉅亨網：川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
-        "公視新聞：川普承諾簽AI晶片出口管制法案中國警告將採取反制措施｜20261225 公視午間新聞｜ 公視新聞PNN"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "鉅亨網",
-          "title": "川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDaFdQczFid1ZZNkthTDZ3MW8wU1Jub3ZHZ2lEeFhheTV5V0g1TU1PX0FWaGlvcXNvMFFtZ3Q5djV6cFd0eFNXSnptQmc0Y1E?oc=5"
-        },
-        {
-          "source": "公視新聞",
-          "title": "川普承諾簽AI晶片出口管制法案中國警告將採取反制措施｜20261225 公視午間新聞｜ 公視新聞PNN",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IV1lYX3dhYUlHYXdta09OeHMyR3pEZy16UnpmckttYS01Y2wwU3NVYVZkN3Z1eHJHOFZFLU1wMUdqTDBNV1lzVDQ0VQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
       "summary": [
         "自由時報：俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
@@ -211,6 +184,27 @@
           "source": "經濟日報",
           "title": "俄烏48小時耶誕節停火落幕　和平談判仍陷僵局",
           "url": "https://money.udn.com/money/story/5599/9963005"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "寒流急凍18縣市！今晨剩8℃　回溫時間曝",
+      "summary": [
+        "ETtoday：寒流急凍18縣市！今晨剩8℃　回溫時間曝",
+        "TVBS新聞：天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "寒流急凍18縣市！今晨剩8℃　回溫時間曝",
+          "url": "https://www.ettoday.net/news/20261226/3294920.htm"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVHFRN05YT1VmNjQtMVNJaGc5X0hQVzZtZHBlY3oyNDczODltbG1GX1hvVXpuSmcyQllUREFwb05KRGdXTEowMDAtWlpFQQ?oc=5"
         }
       ]
     },
@@ -326,76 +320,76 @@
     },
     {
       "rank": 6,
-      "title": "2026 年 10 張最佳實驗專輯",
+      "title": "[影片]天氣預報員解釋本週末的天氣",
       "summary": [
-        "The Guardian：2026 年 10 張最佳實驗專輯"
+        "NHK新聞：[影片]天氣預報員解釋本週末的天氣"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "2026 年 10 張最佳實驗專輯",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMW51RUZNa0FwOTJhLXFqSUJwUXRzc09ac09zQlZZS2RRTk91SFFhZFZsb1FEUjgyRUpfU3dGMGdLa3Jfa1VpLTBGemZIeXotcG5qelZYM1QwVnd3Y2d6ajhZVFNLM2I5R2tNYlYtYkVFQUgzTWVsUU1XT0dsZWs2ZXpGT1pNNVp5T3NETktn?oc=5"
+          "source": "NHK新聞",
+          "title": "[影片]天氣預報員解釋本週末的天氣",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261226de97940"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "富有的地主在這場歷史之戰中爭奪一個失落的印度村莊",
+      "title": "複利與長期博弈：查理·艾利斯的商業碩士",
       "summary": [
-        "Washington Post：富有的地主在這場歷史之戰中爭奪一個失落的印度村莊"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "富有的地主在這場歷史之戰中爭奪一個失落的印度村莊",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm1udHF4TDhUY1h2WHhjVFRMdTNyNU9BbURWLV9tenFlbVRscjhVTkNXRER5UVJxRk5jNFhCYWxPUEhRTjRIeEE0YUtFckF5bUNqTEo0QWhwdUNzcmlsT1ZkeWVSZV9OZjBJdnl4Q05SSERlOEZxdjctMk9nNi1oNzhLZXUwOHNIVGExOERvSFI1NnRxVzlzNHJUd25la1h4QUhmU3lnOGZaUU5pczBjWk0tc2d1VEFxSVRZdWxBaVI?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "查理·艾利斯論複利的力量",
-      "summary": [
-        "Bloomberg Markets：查理·艾利斯論複利的力量"
+        "Bloomberg Markets：複利與長期博弈：查理·艾利斯的商業碩士"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "查理·艾利斯論複利的力量",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video"
+          "title": "複利與長期博弈：查理·艾利斯的商業碩士",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "下載BTCM28資料 | CME 比特幣（美元）2028 年 6 月價格資料",
+      "summary": [
+        "MarketWatch：下載BTCM28資料 | CME 比特幣（美元）2028 年 6 月價格資料"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "MarketWatch",
+          "title": "下載BTCM28資料 | CME 比特幣（美元）2028 年 6 月價格資料",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HNXFMcUFvdERkUkJ2bEZnNnBtUDJSY0M3amRiekxucmtibkE4eEhIV0JMV1JKWjVDem5QUGJJMi0ybjRiT2w0TlVacUdua2hfNFhabU0zRmpRZDh0Ml9KZ2g2bWJ6NGM4bXJuUUFKMHo3Yjg?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "ERI Holdings 1H 淨值 Y1.21B 與淨值 Y1.27B",
+      "title": "下載FFM資料 | Fairmount Biotech Opportunities Corp. Cl。價格資料",
       "summary": [
-        "MarketWatch：ERI Holdings 1H 淨值 Y1.21B 與淨值 Y1.27B"
+        "MarketWatch：下載FFM資料 | Fairmount Biotech Opportunities Corp. Cl。價格資料"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "MarketWatch",
-          "title": "ERI Holdings 1H 淨值 Y1.21B 與淨值 Y1.27B",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWNKaHRXOVNUMHNyN1BZajhrTGE4RFdVTjBYNHRDX0dJNFlzbDFBZ0pOdld3QmNlQWZtMG50a0RtR0ZwRk52QThvc091VXZabzF3cEpOT3A0bi1FUGRpV0RjV3BrZDFDdnExRVJFdkYyMTQxTGpEZHVxY0RYNDFKaExhWU0xa2dnUENudHpOTEFCcXZPRnFNVTJIZw?oc=5"
+          "title": "下載FFM資料 | Fairmount Biotech Opportunities Corp. Cl。價格資料",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkFWVURERktsZU05MTMtZDg2djE2WDRuRVJwaXRiNzRFemljZE5HLXBneGdMMFBSZV9iVkFTMGF0Q1dCR0UtNTNTVGs2aFZ0aEY4WW1OclJteW1jNlg0WnBfS3hyeXlRMGNybS0wLXFfZi1wcHY2YWxRc0tLTGxaTVdTd2c?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Pool Corp. 股票在強勁的交易日表現優於競爭對手",
+      "title": "薩姆·奧爾特曼提議成立一個新的聯邦機構，稱人工智慧安全“需要聯邦政府的關注”",
       "summary": [
-        "MarketWatch：Pool Corp. 股票在強勁的交易日表現優於競爭對手"
+        "TechCrunch：薩姆·奧爾特曼提議成立一個新的聯邦機構，稱人工智慧安全“需要聯邦政府的關注”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "Pool Corp. 股票在強勁的交易日表現優於競爭對手",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVl9YZGtMVVJDZ3FTZ1NybXJBQW9QbnNFOXRzTl9Ka2Rad3ZaRnNDSmM4WFJtbFc0NnBaR3J4c3VvTXpUQUNWN3hwdjY1OWU4U29wNmJIUF82VlVhRFhSRU5ZcTJ1Q09uMUhtV0J5eTYxWWNJanphLWNCRUhMelB4UzJFbHMwR2lBNEVOODlnYXdQRmRjZlZ0SjVTQk1nNENHd3J5V1hiYzVzbGRPX0RzekZGVkxfT2JGYUppQ1NB?oc=5"
+          "source": "TechCrunch",
+          "title": "薩姆·奧爾特曼提議成立一個新的聯邦機構，稱人工智慧安全“需要聯邦政府的關注”",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
         }
       ]
     }
