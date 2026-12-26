@@ -1,8 +1,94 @@
 {
-  "updated_at": "2026-12-26 09:26",
+  "updated_at": "2026-12-26 09:56",
   "taiwan": [
     {
       "rank": 1,
+      "title": "民主剛果首都金夏沙暴雨成災　至少115人死亡、12人失蹤",
+      "summary": [
+        "自由時報：民主剛果首都金夏沙暴雨成災　至少115人死亡、12人失蹤",
+        "經濟日報：民主剛果首都金夏沙暴雨成災　至少115人死亡、12人失蹤",
+        "ETtoday：民主剛果首都暴雨　至少115人死亡、12人失蹤"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "民主剛果首都金夏沙暴雨成災　至少115人死亡、12人失蹤",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684118"
+        },
+        {
+          "source": "經濟日報",
+          "title": "民主剛果首都金夏沙暴雨成災　至少115人死亡、12人失蹤",
+          "url": "https://money.udn.com/money/story/5599/9962964"
+        },
+        {
+          "source": "ETtoday",
+          "title": "民主剛果首都暴雨　至少115人死亡、12人失蹤",
+          "url": "https://www.ettoday.net/news/20261226/3294929.htm"
+        },
+        {
+          "source": "風傳媒",
+          "title": "至少115人死亡！民主剛果首都金夏沙連日暴雨引發洪災與山崩，國家氣象局警告強降雨預計至少持續到2月",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NYXktYXJ5NjZZUzdqSEcwakJFUUZla1ZCNkRHWGNzYXpIMjlTajNDTER6ZWh4cnBfcWJUM2dmLUFhdWlHUnluRmJsbDZ2QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "監誓金門縣議員就職 吳金芳：秉持從政初心與法治精神專業監督",
+      "summary": [
+        "自由時報：監誓金門縣議員就職 吳金芳：秉持從政初心與法治精神專業監督",
+        "TVBS新聞：【LIVE】新任臺南市長陳亭妃 今日正式宣誓就職",
+        "中時新聞：花蓮縣長交接 主持人口誤稱徐榛蔚政績「罄竹難書」"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "監誓金門縣議員就職 吳金芳：秉持從政初心與法治精神專業監督",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5684084"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "【LIVE】新任臺南市長陳亭妃 今日正式宣誓就職",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1abS1IWHdEanBLS1N1bWtVbGZKT2tMVzRTckZjMzBRYWNzdXhnYmZ2czZJNGYtbDBacllRUUNXdGJXVThmWE54dUsxd05SUGtwV21sT0tn?oc=5"
+        },
+        {
+          "source": "中時新聞",
+          "title": "花蓮縣長交接 主持人口誤稱徐榛蔚政績「罄竹難書」",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0TU9XX0ozajd3VkhfRWRVRklYLTU4RXpRa0hxYUpEMkd1Q3kwZHpnTm1lQ3VBblByOF9sTXRocHhkOXZ2cDdtOXFJZUswYWdHZndaaWE3N2VSRmFHWjdlWnVMWDc3eHByQkdKYmdn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "芬蘭領空遭入侵　芬總統曝「是俄巡弋飛彈」：事件嚴重且罕見",
+      "summary": [
+        "ETtoday：芬蘭領空遭入侵　芬總統曝「是俄巡弋飛彈」：事件嚴重且罕見",
+        "自由時報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
+        "經濟日報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "芬蘭領空遭入侵　芬總統曝「是俄巡弋飛彈」：事件嚴重且罕見",
+          "url": "https://www.ettoday.net/news/20261226/3294907.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684191"
+        },
+        {
+          "source": "經濟日報",
+          "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
+          "url": "https://money.udn.com/money/story/5599/9963109"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "奈及利亞耶誕節食物發放活動發生踩踏　至少19死12傷",
       "summary": [
         "自由時報：奈及利亞耶誕節食物發放活動發生踩踏　至少19死12傷",
@@ -29,34 +115,34 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "民主剛果首都金夏沙暴雨成災　至少115人死亡、12人失蹤",
+      "rank": 5,
+      "title": "伊朗：美伊戰爭期間曾助中國船隻安全透過荷莫茲海峽",
       "summary": [
-        "自由時報：民主剛果首都金夏沙暴雨成災　至少115人死亡、12人失蹤",
-        "經濟日報：民主剛果首都金夏沙暴雨成災　至少115人死亡、12人失蹤",
-        "ETtoday：民主剛果首都暴雨　至少115人死亡、12人失蹤"
+        "自由時報：伊朗：美伊戰爭期間曾助中國船隻安全透過荷莫茲海峽",
+        "經濟日報：伊朗：美伊戰爭期間曾助中國船隻安全透過荷莫茲海峽",
+        "風傳媒：美伊交戰期間伊朗封鎖荷莫茲海峽，國會議長卻說曾協助大量中國相關船隻安全通行！他指出物件還包括中國船員駕駛或載運中國貨物的船| 國際中心| 新聞"
       ],
       "media_count": 3,
       "links": [
         {
           "source": "自由時報",
-          "title": "民主剛果首都金夏沙暴雨成災　至少115人死亡、12人失蹤",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684118"
+          "title": "伊朗：美伊戰爭期間曾助中國船隻安全透過荷莫茲海峽",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684115"
         },
         {
           "source": "經濟日報",
-          "title": "民主剛果首都金夏沙暴雨成災　至少115人死亡、12人失蹤",
-          "url": "https://money.udn.com/money/story/5599/9962964"
+          "title": "伊朗：美伊戰爭期間曾助中國船隻安全透過荷莫茲海峽",
+          "url": "https://money.udn.com/money/story/5599/9962951"
         },
         {
-          "source": "ETtoday",
-          "title": "民主剛果首都暴雨　至少115人死亡、12人失蹤",
-          "url": "https://www.ettoday.net/news/20261226/3294929.htm"
+          "source": "風傳媒",
+          "title": "美伊交戰期間伊朗封鎖荷莫茲海峽，國會議長卻說曾協助大量中國相關船隻安全通行！他指出物件還包括中國船員駕駛或載運中國貨物的船| 國際中心| 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rUEFfQjdlOW84SGIwQUpVYm1lS3NlREpPUXlXcGt0cnZzYzhWeEhtTWd4eGU2SlpFeW41NVN3M2VCVDhObVBQU083QkxhQQ?oc=5"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 6,
       "title": "快訊／18縣市低溫特報！寒流南下「急凍剩6度」時間點曝",
       "summary": [
         "ETtoday：快訊／18縣市低溫特報！寒流南下「急凍剩6度」時間點曝",
@@ -77,70 +163,28 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "布達佩斯區政府禁公部門用AI製圖　盼保障創意工作者",
-      "summary": [
-        "自由時報：布達佩斯區政府禁公部門用AI製圖　盼保障創意工作者",
-        "經濟日報：布達佩斯區政府禁公部門用AI製圖　盼保障創意工作者"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "布達佩斯區政府禁公部門用AI製圖　盼保障創意工作者",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684070"
-        },
-        {
-          "source": "經濟日報",
-          "title": "布達佩斯區政府禁公部門用AI製圖　盼保障創意工作者",
-          "url": "https://money.udn.com/money/story/5599/9962725"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "雅加達連假逾122萬車出城　總統府前首設耶誕樹",
-      "summary": [
-        "自由時報：雅加達連假逾122萬車出城　總統府前首設耶誕樹",
-        "經濟日報：雅加達連假逾122萬車出城　總統府前首設耶誕樹"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "雅加達連假逾122萬車出城　總統府前首設耶誕樹",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684068"
-        },
-        {
-          "source": "經濟日報",
-          "title": "雅加達連假逾122萬車出城　總統府前首設耶誕樹",
-          "url": "https://money.udn.com/money/story/5599/9962723"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "日自衛隊員虐死案通報失靈　防相下令病故外一律直接上報",
-      "summary": [
-        "自由時報：日自衛隊員虐死案通報失靈　防相下令病故外一律直接上報",
-        "經濟日報：日自衛隊員虐死案通報失靈　防相下令病故外一律直接上報"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "日自衛隊員虐死案通報失靈　防相下令病故外一律直接上報",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684066"
-        },
-        {
-          "source": "經濟日報",
-          "title": "日自衛隊員虐死案通報失靈　防相下令病故外一律直接上報",
-          "url": "https://money.udn.com/money/story/5599/9962722"
-        }
-      ]
-    },
-    {
       "rank": 7,
+      "title": "中國警告川普若簽法案「必將反制」！陸官媒稱美晶片管制將加速中國自主科技創新",
+      "summary": [
+        "鉅亨網：中國警告川普若簽法案「必將反制」！陸官媒稱美晶片管制將加速中國自主科技創新",
+        "公視新聞：川普承諾簽AI晶片出口管制法案中國警告將採取反制措施｜20261225 公視午間新聞｜ 公視新聞PNN"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "鉅亨網",
+          "title": "中國警告川普若簽法案「必將反制」！陸官媒稱美晶片管制將加速中國自主科技創新",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBT3U3Vjc0SGJoRzBvM3BwSkdEbzRlQUpIMGFpQ1pOS1JxQ2xOUUhDZjBOS09ORHVnbE1VZm1YdnVMalVldmFRQ2RWd0ZKY2M?oc=5"
+        },
+        {
+          "source": "公視新聞",
+          "title": "川普承諾簽AI晶片出口管制法案中國警告將採取反制措施｜20261225 公視午間新聞｜ 公視新聞PNN",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IV1lYX3dhYUlHYXdta09OeHMyR3pEZy16UnpmckttYS01Y2wwU3NVYVZkN3Z1eHJHOFZFLU1wMUdqTDBNV1lzVDQ0VQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "AI發展掀憂　英王耶誕談話：勿讓新科技掩蓋人性",
       "summary": [
         "自由時報：AI發展掀憂　英王耶誕談話：勿讓新科技掩蓋人性",
@@ -161,7 +205,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "美國防部發布新網路戰略　納入民間參與、考量AI及鎖定中國",
       "summary": [
         "自由時報：美國防部發布新網路戰略　納入民間參與、考量AI及鎖定中國",
@@ -178,27 +222,6 @@
           "source": "經濟日報",
           "title": "美國防部發布新網路戰略　納入民間參與、考量AI及鎖定中國",
           "url": "https://money.udn.com/money/story/5599/9962914"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "伊朗：美伊戰爭期間曾助中國船隻安全透過荷莫茲海峽",
-      "summary": [
-        "自由時報：伊朗：美伊戰爭期間曾助中國船隻安全透過荷莫茲海峽",
-        "經濟日報：伊朗：美伊戰爭期間曾助中國船隻安全透過荷莫茲海峽"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "伊朗：美伊戰爭期間曾助中國船隻安全透過荷莫茲海峽",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684115"
-        },
-        {
-          "source": "經濟日報",
-          "title": "伊朗：美伊戰爭期間曾助中國船隻安全透過荷莫茲海峽",
-          "url": "https://money.udn.com/money/story/5599/9962951"
         }
       ]
     },
@@ -331,76 +354,76 @@
     },
     {
       "rank": 6,
-      "title": "震後預警電話已結束；繼續做好日常準備",
+      "title": "下載ALVAN資料| Vantiva S.A. 價格資料",
       "summary": [
-        "NHK新聞：震後預警電話已結束；繼續做好日常準備"
+        "MarketWatch：下載ALVAN資料| Vantiva S.A. 價格資料"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "震後預警電話已結束；繼續做好日常準備",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97897"
+          "source": "MarketWatch",
+          "title": "下載ALVAN資料| Vantiva S.A. 價格資料",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVI4dkpvNGpDZURqR3FkSGs1ZnBtblpkQXB5cjF2U0t3bXRJSnZhWmdFNTFVbXBXRkFRWlc2eUJySDBSRTZ0R29tSVlLYmc3dndNb3lUMmQzUWo0MjRTdUs1WXRkTEtqcmdDbEpSdkdFU2dub0tVUlQ2OXFXbzRKQU9NTlIyY1FibjFhYzZtUWpkc2xNWXhUOWVXcw?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "各州在中斷後推出家庭能源回扣——一些消費者可以獲得 14,000 美元或更多",
+      "title": "出示了同一人名下的駕駛執照。名古屋關係調查",
       "summary": [
-        "CNBC：各州在中斷後推出家庭能源回扣——一些消費者可以獲得 14,000 美元或更多"
+        "NHK新聞：出示了同一人名下的駕駛執照。名古屋關係調查"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNBC",
-          "title": "各州在中斷後推出家庭能源回扣——一些消費者可以獲得 14,000 美元或更多",
-          "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html"
+          "source": "NHK新聞",
+          "title": "出示了同一人名下的駕駛執照。名古屋關係調查",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97889"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "調查顯示共和黨人對川普領導下的經濟失去信心",
+      "title": "中國警告美國晶片法可能導致全球經濟混亂",
       "summary": [
-        "CNBC：調查顯示共和黨人對川普領導下的經濟失去信心"
+        "BBC World：中國警告美國晶片法可能導致全球經濟混亂"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNBC",
-          "title": "調查顯示共和黨人對川普領導下的經濟失去信心",
-          "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html"
+          "source": "BBC World",
+          "title": "中國警告美國晶片法可能導致全球經濟混亂",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Streamer 在 20 分鐘內克隆了 Claude 未發行的獨立遊戲，引發了強烈反對——“如果我偷了這個傢伙的遊戲怎麼辦？”，開發者擔心更多的 AI 模仿者會效仿",
+      "title": "美國聖誕節當天遭遇暴風雨，造成超過 20 萬人停電，出遊中斷",
       "summary": [
-        "Tom's Hardware：Streamer 在 20 分鐘內克隆了 Claude 未發行的獨立遊戲，引發了強烈反對——“如果我偷了這個傢伙的遊戲怎麼辦？”，開發者擔心更多的 AI 模仿者會效仿"
+        "BBC World：美國聖誕節當天遭遇暴風雨，造成超過 20 萬人停電，出遊中斷"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Tom's Hardware",
-          "title": "Streamer 在 20 分鐘內克隆了 Claude 未發行的獨立遊戲，引發了強烈反對——“如果我偷了這個傢伙的遊戲怎麼辦？”，開發者擔心更多的 AI 模仿者會效仿",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow"
+          "source": "BBC World",
+          "title": "美國聖誕節當天遭遇暴風雨，造成超過 20 萬人停電，出遊中斷",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Wccftech 2026 年最佳動作遊戲－開放世界、新 IP 和重製遊戲主導了這一年",
+      "title": "國王評論——沙魯克汗在輝煌的節日季爸爸剝削中一如既往地有趣迷人",
       "summary": [
-        "Wccftech：Wccftech 2026 年最佳動作遊戲－開放世界、新 IP 和重製遊戲主導了這一年"
+        "The Guardian：國王評論——沙魯克汗在輝煌的節日季爸爸剝削中一如既往地有趣迷人"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Wccftech",
-          "title": "Wccftech 2026 年最佳動作遊戲－開放世界、新 IP 和重製遊戲主導了這一年",
-          "url": "https://wccftech.com/wccftechs-best-action-games-of-2026-open-world-new-ips-and-remakes-dominate-a-stacked-year/"
+          "source": "The Guardian",
+          "title": "國王評論——沙魯克汗在輝煌的節日季爸爸剝削中一如既往地有趣迷人",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUtyV0RhSkZCYUhZVXlINHBIY1FmWV9Fa01LMjhpS0J3MWJmbThKUTlwRndha2xWdTI3dHQ5TjQ3VktmZXRNTHNmaENOd2J0QzlkZFhPTDN4a3hyODAtS2VLc0VRWEpNQ2NvNlVVYnpyQ1JCSzY2NlRBekl1OGdSSE14aVJXcHF2VU5lWkFIV0Zjbnk0Vy1nTVNPdWFpeW8zRk9BZExZWTNvblE?oc=5"
         }
       ]
     }
