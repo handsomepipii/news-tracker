@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-26 19:57",
+  "updated_at": "2026-12-26 20:27",
   "taiwan": [
     {
       "rank": 1,
-      "title": "孟加拉前總理雜湊納擬週一返國 血腥鎮壓示威面臨死刑",
+      "title": "孟加拉前總理「被判死刑」逃亡2年！　雜湊納擬週一返國",
       "summary": [
-        "自由時報：孟加拉前總理雜湊納擬週一返國 血腥鎮壓示威面臨死刑",
         "ETtoday：孟加拉前總理「被判死刑」逃亡2年！　雜湊納擬週一返國",
+        "自由時報：孟加拉前總理雜湊納計劃返國　面臨死刑執行及動亂風險",
         "經濟日報：孟加拉前總理雜湊納計劃返國　面臨死刑執行及動亂風險"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "自由時報",
-          "title": "孟加拉前總理雜湊納擬週一返國 血腥鎮壓示威面臨死刑",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684138"
-        },
-        {
           "source": "ETtoday",
           "title": "孟加拉前總理「被判死刑」逃亡2年！　雜湊納擬週一返國",
           "url": "https://www.ettoday.net/news/20261226/3295048.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "孟加拉前總理雜湊納計劃返國　面臨死刑執行及動亂風險",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684349"
         },
         {
           "source": "經濟日報",
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
-      "summary": [
-        "自由時報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
-        "經濟日報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
-        "TVBS新聞：芬蘭擊落疑俄巡弋飛彈 北約喊話強化防禦｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684191"
-        },
-        {
-          "source": "經濟日報",
-          "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
-          "url": "https://money.udn.com/money/story/5599/9963109"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "芬蘭擊落疑俄巡弋飛彈 北約喊話強化防禦｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVMUdxOUw4MWZBRFpJOEE5dUdUUHRNbWM1Zm40b01VajJtelhYLXBwS3JnZWRXRXJxTDcybF9ncUlaLV9MY3hvYXlVeGZyNE9td0hnVnFn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "快訊／雄獅發布資安重訊：部分系統遭異常存取",
       "summary": [
         "ETtoday：快訊／雄獅發布資安重訊：部分系統遭異常存取",
@@ -73,6 +46,27 @@
           "source": "公開資訊觀測站重訊",
           "title": "快訊／雄獅旅遊下午突發重訊：部分系統遭受異常存取",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03WVhheGRTSUVVSFhnSTZSQ3FUaXVhZ3VFbVJES2x1U0RSMXUtVkRTOWNsblVNRXlhZUlRa0tFbjlMU3BkYm8xQ1JWNA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
+      "summary": [
+        "自由時報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
+        "經濟日報：芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684191"
+        },
+        {
+          "source": "經濟日報",
+          "title": "芬蘭稱擊落物極可能俄巡弋飛彈　再傳俄軍機侵領空",
+          "url": "https://money.udn.com/money/story/5599/9963109"
         }
       ]
     },
@@ -141,48 +135,6 @@
     },
     {
       "rank": 7,
-      "title": "日本5年砸754億開發深海稀土　力拚2031年度商業化",
-      "summary": [
-        "自由時報：日本5年砸754億開發深海稀土　力拚2031年度商業化",
-        "風傳媒：降低對中國關鍵礦產依賴！日本預計5年投入約3700億日圓開發南鳥島深海稀土，目標2031年度商業化生產| 國際中心| 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "日本5年砸754億開發深海稀土　力拚2031年度商業化",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5683964"
-        },
-        {
-          "source": "風傳媒",
-          "title": "降低對中國關鍵礦產依賴！日本預計5年投入約3700億日圓開發南鳥島深海稀土，目標2031年度商業化生產| 國際中心| 新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03TjFWeWUwVzhIeWZYNnQ3c1daeGhPZ2dHWDZPamdUaXE1V0hDRi1VME1VRzcwdVlUOW9HbldWSHRoTUc2enVCSmFFNDFuUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "苗博雅遭「殺警案逃死」洗版　賈永婕發聲力挺",
-      "summary": [
-        "ETtoday：苗博雅遭「殺警案逃死」洗版　賈永婕發聲力挺",
-        "自由時報：苗博雅連任發文遭灌爆！網狂問臺南殺警案 賈永婕現身留「4字」暖挺"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "苗博雅遭「殺警案逃死」洗版　賈永婕發聲力挺",
-          "url": "https://www.ettoday.net/news/20261226/3294961.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "苗博雅連任發文遭灌爆！網狂問臺南殺警案 賈永婕現身留「4字」暖挺",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5684205"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」",
       "summary": [
         "TVBS新聞：天氣／創入冬低溫紀錄！今晨剩8℃ 全臺急凍「回溫時間曝」",
@@ -203,7 +155,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "跑票被民眾黨放話除名！創黨元老張雪如：承擔一切後果",
       "summary": [
         "自由時報：跑票被民眾黨放話除名！創黨元老張雪如：承擔一切後果",
@@ -220,6 +172,48 @@
           "source": "TVBS新聞",
           "title": "多地議長選舉爆跑票！國民黨撂狠話 鄭麗文下令「一律開除黨籍」",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lRk10cDNGRV9hblpwVHhSZkFVdm16MzdvMng2ZkVLOEhSbkwyVmduMDhTOFp5YWl0U1dqRF9YbnFBUmdGZ1haVUcwckdEZE03eHk0?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "對岸如何竊取臺灣晶片技術？紐時揭三管齊下 新竹7年逾60案",
+      "summary": [
+        "中時新聞：對岸如何竊取臺灣晶片技術？紐時揭三管齊下 新竹7年逾60案",
+        "今周刊：中國如何竊取臺灣晶片？紐時曝3大手法、臺積電列首要目標…新竹7年逾60案，檢憂心產業鏈遭「複製貼上」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "中時新聞",
+          "title": "對岸如何竊取臺灣晶片技術？紐時揭三管齊下 新竹7年逾60案",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PaHJ0Vmg4U28tT2FyTERoREMxWGU1eTFURXZkREpweXB0dFVqNTlFVFE0aHJURzhkQTBLY2owRjB0RkRKS2ttZ2p6TXBxdkdYU210QUhPczlyNnMxR1dGVndGMHZBSXpEMXVxR293?oc=5"
+        },
+        {
+          "source": "今周刊",
+          "title": "中國如何竊取臺灣晶片？紐時曝3大手法、臺積電列首要目標…新竹7年逾60案，檢憂心產業鏈遭「複製貼上」",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZVJuc2dIR216N1AyVmxxLTVuaHktaTN6aG1aaHR4WmlWbHFRUlo0c1A3M3YwYVptTFFMc0FGaG9iWGtxNWJnMnpmaTZva241WERYM2twSWRpa3RISVoxc1FwRm1jZGgzNDY5eXZia0tuNnN2WU5FMk1BRUdMclhCZA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "【LIVE】新任新北市長李四川 今日正式宣誓就職",
+      "summary": [
+        "TVBS新聞：【LIVE】新任新北市長李四川 今日正式宣誓就職",
+        "ETtoday：新北豪宅市場洗牌！　1區擊退板橋「均價111萬稱王」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "TVBS新聞",
+          "title": "【LIVE】新任新北市長李四川 今日正式宣誓就職",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12dDVGa2NUdVRfcWF1NDZyUEcyd3hscEttTkd5ZEdGY2NIRDUyV1lfUXRWdUE0V3pYWjBYWXZXR1BGcnJZdU1iV3AwdmlPNGV6a04wRFVR?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "新北豪宅市場洗牌！　1區擊退板橋「均價111萬稱王」",
+          "url": "https://house.ettoday.net/news/3293746"
         }
       ]
     }
@@ -305,91 +299,91 @@
     },
     {
       "rank": 5,
-      "title": "囊中羞澀的英國人轉向節禮日銷售必需品",
+      "title": "東京和華盛頓考慮搬遷駐日美軍總部",
       "summary": [
-        "Bloomberg Markets：囊中羞澀的英國人轉向節禮日銷售必需品"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "囊中羞澀的英國人轉向節禮日銷售必需品",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "BMNR 股票價格 | BitMine Immersion Technologies Inc. 股票行情（美國：紐約證券交易所）",
-      "summary": [
-        "MarketWatch：BMNR 股票價格 | BitMine Immersion Technologies Inc. 股票行情（美國：紐約證券交易所）"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "BMNR 股票價格 | BitMine Immersion Technologies Inc. 股票行情（美國：紐約證券交易所）",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByRXUxb0FjNy1DNHVBdVlJTnlmdkh6MmtYaUhGUExSQmQ5Y0tpWDMtX1N4QUg1UklTTGd1ZU1OOTlzSmhoLUlodHN1TDR5bHZNT1EyZlZrMzVPa0hI?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "SPBO |道富 SPDR 投資組合公司債指數 ETF 向 SEC 提交的檔案",
-      "summary": [
-        "MarketWatch：SPBO |道富 SPDR 投資組合公司債指數 ETF 向 SEC 提交的檔案"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "SPBO |道富 SPDR 投資組合公司債指數 ETF 向 SEC 提交的檔案",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOemNiaUNpTkE4VUkzLXNpbm9kTmYyZkVjbUVyZzA0b1hIR0wwSzhWcktPN3gwUzNGUWp0UTdnblZob0VCUmpsTzNkT3Voc0JwTzZ2US1KYWhsOFg3bkQ1cFNiYzZSb2FZdm1ad2tTZXJ1d0dpcnFaRXdiZzFGcmNZZnZidDdZYzVmYWNzZg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "FCQVJX控股",
-      "summary": [
-        "MarketWatch：FCQVJX控股"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "MarketWatch",
-          "title": "FCQVJX控股",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yYjdVT19TaVFMNEZ0TE96YmR6YXZBa3FJUkgwTmJpQ1RoUzljRGN6ZTF1MEUtdV9MSzRwZE8wVTFWTC1VU0x1RlYzN1BqdndVSG05V3ZLVG9yZE1ud294ME03cm5uRUlRR3c?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "新年前最值得買的三隻股票",
-      "summary": [
-        "Yahoo Finance：新年前最值得買的三隻股票"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "新年前最值得買的三隻股票",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOS16YTNWYVIwUWdJNW51WlVjRS11ZXJDeUYwQVlORW1KcGFVZTNuRHJZckN5N1RVd0NhMDRLb3d4QVpvZm4zWW0zeTB5bjlpOGJ5M042bFEteXYtOVAwSjB0aVpYaktweUoyNENsRXhZVWp6SGs3TExfTzVpZVBLS2lNY2FuWG5tZFE?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "京都「暖簾」窗簾製造商瞄準富有的海外客戶",
-      "summary": [
-        "Nikkei Asia：京都「暖簾」窗簾製造商瞄準富有的海外客戶"
+        "Nikkei Asia：東京和華盛頓考慮搬遷駐日美軍總部"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Nikkei Asia",
-          "title": "京都「暖簾」窗簾製造商瞄準富有的海外客戶",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUdvNjRSZmxxU0pWLXhIdldTN242WllwdGVCQmJRRUpZZkw1QzBXcXdxNGpuX1BuTlBydDRVWEc3a0JRTGtYZi1aNi1uX2RCR0dnVUlVdG9UU3EySzRDNFBKRk8tV25hMEFyMTJBblJ1NjRlMXdRcG9hTnVRXzA1VU9uOW9kckR2WFV6SWVNd3RHb2lHZ0I0dGdjREdndnJBOFZySlMyaGtiUVk?oc=5"
+          "title": "東京和華盛頓考慮搬遷駐日美軍總部",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTZ5WW40RWZIRGREWFZhdHZnU1NuWHZWUkdrU1lNbHlQakdCbWNxY1BQMXY0NUpwOUdZUE95TjFPUUpVT2lTLVk1cC1CRmFFZzZ6ZUt1ZUV3NkRXNnZiS0pRay1CNUtUQWRpbFN2aXIya3plRU9Pd2J5X3Q1M3RfeVhvekMwRERNQ1Jqd2JENm9WVkdpU0dHZkdkZG5RejhUN0hz?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Grand Theft Auto VI 的非官方 PC 埠 VIPT 光線重建進行路徑追蹤，改善了本已令人驚嘆的罪惡都市的照明（但似乎恢復了 40%）",
+      "summary": [
+        "Wccftech：Grand Theft Auto VI 的非官方 PC 埠 VIPT 光線重建進行路徑追蹤，改善了本已令人驚嘆的罪惡都市的照明（但似乎恢復了 40%）"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Wccftech",
+          "title": "Grand Theft Auto VI 的非官方 PC 埠 VIPT 光線重建進行路徑追蹤，改善了本已令人驚嘆的罪惡都市的照明（但似乎恢復了 40%）",
+          "url": "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "京成電鐵押上線部分割槽間恢復運作；脫軌現場的恢復工作仍在持續",
+      "summary": [
+        "NHK新聞：京成電鐵押上線部分割槽間恢復運作；脫軌現場的恢復工作仍在持續"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "京成電鐵押上線部分割槽間恢復運作；脫軌現場的恢復工作仍在持續",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261226de98011"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "湯姆李 (Tom Lee) 維護位元礦1.88億美元的薪酬方案，因為股票和以太坊遭受了巨大損失",
+      "summary": [
+        "CNBC：湯姆李 (Tom Lee) 維護位元礦1.88億美元的薪酬方案，因為股票和以太坊遭受了巨大損失"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "湯姆李 (Tom Lee) 維護位元礦1.88億美元的薪酬方案，因為股票和以太坊遭受了巨大損失",
+          "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "我們可以成為英雄：2026 年我們在世界各地遇到的鼓舞人心的人",
+      "summary": [
+        "The Guardian：我們可以成為英雄：2026 年我們在世界各地遇到的鼓舞人心的人"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "我們可以成為英雄：2026 年我們在世界各地遇到的鼓舞人心的人",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZlpMbE1hLXBTSlpxa0VhVjlQOTFBS0xKMVJlTGVpMTUwdVBqVXYteTdTQjFxYmdMeHZTYWp6SnloSVJmMHBJYUR2eU9uMVk2NkJIX2hqWGZVZkhVcG05MngzY1huSUVUQUpNaDFOQjgwQWlvVm55RENndzZIZGNlRzVRbnB3MDRqLVVEZnp6RlpUTzY3ZGxHOUVwbWg3RFJWMzNGZ29n?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "我的女兒 39 歲，收入 115,000 美元，免租金居住，並有 30,000 美元用於退休。追趕還來得及嗎？",
+      "summary": [
+        "MarketWatch：我的女兒 39 歲，收入 115,000 美元，免租金居住，並有 30,000 美元用於退休。追趕還來得及嗎？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "MarketWatch",
+          "title": "我的女兒 39 歲，收入 115,000 美元，免租金居住，並有 30,000 美元用於退休。追趕還來得及嗎？",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdGd1OXhLVkZ0WVpqTmhrck9ja2lrTHF6MGVaUlJlZmZCcVpuRjF5R1JJdU9heGs4WG1mUGVmeGpEUGZhc3NLZFU5eDZRMmNtMVVtdWFQNlB2VkFVbVVYekRLUUxlQkRiWVh6dV9MTG5FWkpxYWI3NXQ4aFZFaTdMNHBJMHJpOVJmYnhfeG5KRmU5NWFGeGc4QmhMbGYyVm9CMEd1YW5vY2VUU1g2XzJSVlAweTN6Nm83a1JqcHY5Y0VyR0VQLXpsSV9fT2RoN2QxOC1YT0puR0o1dVhqQlFFN0RQYlBKSXVVZHU0alRCVURvTE5ySGtNczN6WDdXUVNO?oc=5"
         }
       ]
     }
