@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 09:56",
+  "updated_at": "2026-12-26 10:26",
   "taiwan": [
     {
       "rank": 1,
@@ -282,27 +282,6 @@
     },
     {
       "rank": 2,
-      "title": "剛果民主共和國金沙薩洪水造成至少 115 人死亡",
-      "summary": [
-        "BBC World：剛果民主共和國金沙薩洪水造成至少 115 人死亡",
-        "法廣RFI：剛果（金）首都金沙薩致命洪災 百餘人遇難"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "剛果民主共和國金沙薩洪水造成至少 115 人死亡",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "剛果（金）首都金沙薩致命洪災 百餘人遇難",
-          "url": "https://www.rfi.fr/tw/%E9%9D%9E%E6%B4%B2/20261225-%E5%89%9B%E6%9E%9C-%E9%87%91-%E9%A6%96%E9%83%BD%E9%87%91%E6%B2%99%E8%96%A9%E8%87%B4%E5%91%BD%E6%B4%AA%E7%81%BD-%E7%99%BE%E9%A4%98%E4%BA%BA%E9%81%87%E9%9B%A3"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "特斯拉第一位 Cyber​​cab 私人車主經歷了「激動人心」的首次駕駛",
       "summary": [
         "Yahoo Finance：特斯拉第一位 Cyber​​cab 私人車主經歷了「激動人心」的首次駕駛",
@@ -323,7 +302,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Ameriprise Financial Inc. 股票在強勁交易日表現優於競爭對手",
       "summary": [
         "MarketWatch：Ameriprise Financial Inc. 股票在強勁交易日表現優於競爭對手"
@@ -338,7 +317,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Ichibanya Co 9-Mos Net Y2.05B 與 Net Y2.26B",
       "summary": [
         "MarketWatch：Ichibanya Co 9-Mos Net Y2.05B 與 Net Y2.26B"
@@ -353,7 +332,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "下載ALVAN資料| Vantiva S.A. 價格資料",
       "summary": [
         "MarketWatch：下載ALVAN資料| Vantiva S.A. 價格資料"
@@ -368,62 +347,77 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "出示了同一人名下的駕駛執照。名古屋關係調查",
+      "rank": 6,
+      "title": "教皇良十四在祝福“城市與世界”前夜祈禱“聖誕和平”",
       "summary": [
-        "NHK新聞：出示了同一人名下的駕駛執照。名古屋關係調查"
+        "法廣RFI：教皇良十四在祝福“城市與世界”前夜祈禱“聖誕和平”"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "教皇良十四在祝福“城市與世界”前夜祈禱“聖誕和平”",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261225-%E8%89%AF%E5%8D%81%E5%9B%9B%E5%9C%A8%E5%90%91-%E5%9F%8E%E5%B8%82%E8%88%87%E4%B8%96%E7%95%8C-%E7%A5%9D%E7%A6%8F%E5%89%8D%E5%A4%9C%E7%A5%88%E7%A6%B1-%E8%81%96%E8%AA%95%E5%92%8C%E5%B9%B3"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "八月，一名嬰兒在港區一家無證設施內死亡，而該區未能進行政府授權的調查。",
+      "summary": [
+        "NHK新聞：八月，一名嬰兒在港區一家無證設施內死亡，而該區未能進行政府授權的調查。"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "出示了同一人名下的駕駛執照。名古屋關係調查",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97889"
+          "title": "八月，一名嬰兒在港區一家無證設施內死亡，而該區未能進行政府授權的調查。",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97895"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "中國警告美國晶片法可能導致全球經濟混亂",
+      "title": "在人工智慧因病患的反對而放棄醫療建議後，醫生們感到恐懼",
       "summary": [
-        "BBC World：中國警告美國晶片法可能導致全球經濟混亂"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "中國警告美國晶片法可能導致全球經濟混亂",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美國聖誕節當天遭遇暴風雨，造成超過 20 萬人停電，出遊中斷",
-      "summary": [
-        "BBC World：美國聖誕節當天遭遇暴風雨，造成超過 20 萬人停電，出遊中斷"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "美國聖誕節當天遭遇暴風雨，造成超過 20 萬人停電，出遊中斷",
-          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "國王評論——沙魯克汗在輝煌的節日季爸爸剝削中一如既往地有趣迷人",
-      "summary": [
-        "The Guardian：國王評論——沙魯克汗在輝煌的節日季爸爸剝削中一如既往地有趣迷人"
+        "The Guardian：在人工智慧因病患的反對而放棄醫療建議後，醫生們感到恐懼"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "國王評論——沙魯克汗在輝煌的節日季爸爸剝削中一如既往地有趣迷人",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUtyV0RhSkZCYUhZVXlINHBIY1FmWV9Fa01LMjhpS0J3MWJmbThKUTlwRndha2xWdTI3dHQ5TjQ3VktmZXRNTHNmaENOd2J0QzlkZFhPTDN4a3hyODAtS2VLc0VRWEpNQ2NvNlVVYnpyQ1JCSzY2NlRBekl1OGdSSE14aVJXcHF2VU5lWkFIV0Zjbnk0Vy1nTVNPdWFpeW8zRk9BZExZWTNvblE?oc=5"
+          "title": "在人工智慧因病患的反對而放棄醫療建議後，醫生們感到恐懼",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Uber 創辦人向伊隆馬斯克傳送了一條罕見的訊息",
+      "summary": [
+        "Yahoo Finance：Uber 創辦人向伊隆馬斯克傳送了一條罕見的訊息"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "Uber 創辦人向伊隆馬斯克傳送了一條罕見的訊息",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdnlNdkdCZnA0aXF4c01FVVZhME0zVGdtNXdXc09lR2U2aklpVVdrMTE1U1d6VDZVcE8xcjlpMk5kRjU2Rjc5OVlkVUhPRUluYWRvT0pVbjlPbnVqVjR6bUViUlppRi1wSjEyZzhRTFFUb21XQ3JsUWUtNlRwQkVFeF9ibjNjZnZrN3Z4MG1YZXY0NDA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "隨著人工智慧挑戰的增加，東南亞的考試成績逆勢下降",
+      "summary": [
+        "Nikkei Asia：隨著人工智慧挑戰的增加，東南亞的考試成績逆勢下降"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "隨著人工智慧挑戰的增加，東南亞的考試成績逆勢下降",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU0M1QllVUDduREF3VUZhdjRlY0JPVnY0eEZyUF9uMzh4Vk95RmJzMnJjaVFfZkVoZ3ZhcEJkbFg1c1UyeFBrV3dmZk0wcDg1U1VwYkZCM3FoUU9Hb0RObjhyWWVKRUVUaUhuWDFhelVYeFpVUXMtZ1dsTHJOSkN2M3VVSFFJdTJFRk5RbVRHNlUxZTZtTHRsRk9SeGptVmhBZXZRaTZwV1EtYktKajhXWjM5WFR0T3lw?oc=5"
         }
       ]
     }
