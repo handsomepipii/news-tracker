@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 06:26",
+  "updated_at": "2026-12-27 06:56",
   "taiwan": [
     {
       "rank": 1,
@@ -99,27 +99,6 @@
     },
     {
       "rank": 5,
-      "title": "秘魯東南部豪雨釀土石流災情　死亡數增至73人",
-      "summary": [
-        "自由時報：秘魯東南部豪雨釀土石流災情　死亡數增至73人",
-        "經濟日報：秘魯東南部豪雨釀土石流災情　死亡數增至73人"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "秘魯東南部豪雨釀土石流災情　死亡數增至73人",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684585"
-        },
-        {
-          "source": "經濟日報",
-          "title": "秘魯東南部豪雨釀土石流災情　死亡數增至73人",
-          "url": "https://money.udn.com/money/story/5599/9963781"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "以為要死了！新自強號出軌 出事車廂乘客現場恐怖畫面曝光",
       "summary": [
         "自由時報：以為要死了！新自強號出軌 出事車廂乘客現場恐怖畫面曝光",
@@ -140,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "紐西蘭南島野火燒毀19棟民宅　耶誕節數百人撤離",
       "summary": [
         "自由時報：紐西蘭南島野火燒毀19棟民宅　耶誕節數百人撤離",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "臺大住院醫師搶救3天不治！衛福部週一發函 臺大醫院回應曝光 | 社群中心 | 風生活",
       "summary": [
         "風傳媒：臺大住院醫師搶救3天不治！衛福部週一發函 臺大醫院回應曝光 | 社群中心 | 風生活",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "新加坡醫療機構遭AI網攻 專家籲加快跨體系聯防",
       "summary": [
         "經濟日報：新加坡醫療機構遭AI網攻 專家籲加快跨體系聯防",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "馬來西亞移民通關系統一度故障  數萬旅客排長龍",
       "summary": [
         "自由時報：馬來西亞移民通關系統一度故障  數萬旅客排長龍",
@@ -220,6 +199,27 @@
           "source": "經濟日報",
           "title": "馬來西亞移民通關系統一度故障 數萬旅客排長龍",
           "url": "https://money.udn.com/money/story/5599/9963826"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "印度克什米爾地區雪崩落石釀災　至少7死多人受傷",
+      "summary": [
+        "經濟日報：印度克什米爾地區雪崩落石釀災　至少7死多人受傷",
+        "自由時報：印度克什米爾地區雪崩落石釀災　至少7死多人受傷"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "印度克什米爾地區雪崩落石釀災　至少7死多人受傷",
+          "url": "https://money.udn.com/money/story/5599/9963845"
+        },
+        {
+          "source": "自由時報",
+          "title": "印度克什米爾地區雪崩落石釀災　至少7死多人受傷",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684647"
         }
       ]
     }
@@ -254,27 +254,6 @@
     },
     {
       "rank": 2,
-      "title": "聖誕兩日停火結束，基輔遭導彈襲擊致11人受傷",
-      "summary": [
-        "德國之聲：聖誕兩日停火結束，基輔遭導彈襲擊致11人受傷",
-        "法廣RFI：聖誕停火剛結束 俄羅斯導彈轟炸了基輔和文尼察等地 已知11人受傷"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "德國之聲",
-          "title": "聖誕兩日停火結束，基輔遭導彈襲擊致11人受傷",
-          "url": "https://www.dw.com/zh/圣诞两日停火结束，基辅遭导弹袭击致11人受伤/a-80297644?maca=chi-rss-chi-all-1127-rdf"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "聖誕停火剛結束 俄羅斯導彈轟炸了基輔和文尼察等地 已知11人受傷",
-          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261226-%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E5%89%9B%E7%B5%90%E6%9D%9F-%E4%BF%84%E7%BE%85%E6%96%AF%E5%B0%8E%E5%BD%88%E8%BD%9F%E7%82%B8%E4%BA%86%E5%9F%BA%E8%BC%94%E5%92%8C%E6%96%87%E5%B0%BC%E5%AF%9F%E7%AD%89%E5%9C%B0-%E5%B7%B2%E7%9F%A511%E4%BA%BA%E5%8F%97%E5%82%B7"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "奈及利亞南部聖誕節慈善活動中發生擠壓事件，造成至少 19 人死亡",
       "summary": [
         "Washington Post：奈及利亞南部聖誕節慈善活動中發生擠壓事件，造成至少 19 人死亡",
@@ -295,7 +274,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "芬蘭在擊落可疑飛彈幾天後指控俄羅斯侵犯領空",
       "summary": [
         "BBC World：芬蘭在擊落可疑飛彈幾天後指控俄羅斯侵犯領空",
@@ -316,82 +295,22 @@
       ]
     },
     {
+      "rank": 4,
+      "title": "【影片】氣象預報員講解大雪預報要注意什麼（26日21:00）",
+      "summary": [
+        "NHK新聞：【影片】氣象預報員講解大雪預報要注意什麼（26日21:00）"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "【影片】氣象預報員講解大雪預報要注意什麼（26日21:00）",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261226de98285"
+        }
+      ]
+    },
+    {
       "rank": 5,
-      "title": "獨家：軍情六處頂尖女間諜的秘密生活",
-      "summary": [
-        "Financial Times：獨家：軍情六處頂尖女間諜的秘密生活"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "獨家：軍情六處頂尖女間諜的秘密生活",
-          "url": "https://www.ft.com/content/741772c0-ee76-4d3d-bfcd-4fabc1fb405d?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "英國羅斯班克油田爭議凸顯全球能源緊張局勢",
-      "summary": [
-        "CNBC：英國羅斯班克油田爭議凸顯全球能源緊張局勢"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "英國羅斯班克油田爭議凸顯全球能源緊張局勢",
-          "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "她幫助降低了烏幹達的孕產婦死亡率。然後是氣候變化",
-      "summary": [
-        "Wired：她幫助降低了烏幹達的孕產婦死亡率。然後是氣候變化"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Wired",
-          "title": "她幫助降低了烏幹達的孕產婦死亡率。然後是氣候變化",
-          "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Google Gemini AI Gems 正在開發中，並且免費提供所有權使用",
-      "summary": [
-        "Wired：Google Gemini AI Gems 正在開發中，並且免費提供語音使用"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Wired",
-          "title": "Google Gemini AI Gems 正在開發中，並且免費提供語音使用",
-          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "無需電池的節日賀卡僅使用手機的 NFC 即可點亮 21 個 Charlieplexed LED，並配有隱藏的 Android 復活節彩蛋和自定義網路訊息",
-      "summary": [
-        "Tom's Hardware：無需電池的節日賀卡僅使用手機的 NFC 即可點亮 21 個 Charlieplexed LED，並配有隱藏的 Android 復活節彩蛋和自定義網路訊息"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Tom's Hardware",
-          "title": "無需電池的節日賀卡僅使用手機的 NFC 即可點亮 21 個 Charlieplexed LED，並配有隱藏的 Android 復活節彩蛋和自定義網路訊息",
-          "url": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "韓國高校學生會要求政界就曹喜大彈劾案作出回應",
       "summary": [
         "韓聯社：韓國高校學生會要求政界就曹喜大彈劾案作出回應"
@@ -402,6 +321,81 @@
           "source": "韓聯社",
           "title": "韓國高校學生會要求政界就曹喜大彈劾案作出回應",
           "url": "https://cn.yna.co.kr/view/ACK20261224003500881"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "由於家庭擁擠，預計英國大街上節禮日銷售的購物者將會減少",
+      "summary": [
+        "The Guardian：由於家庭擁擠，預計英國大街上節禮日銷售的購物者將會減少"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "由於家庭擁擠，預計英國大街上節禮日銷售的購物者將會減少",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdGJMVzlOR2JRTFRVX050dGtEUURHMDdZTnk3QmF3WXNLeFpKMUFPcjkyREFqR1ZfTUVzdWQzUkYzRnZlSWFVeGhzb0hQZjEtU2V2ckZ3ZzNiTm1OOUpwT2FkMkE1YWhBWG5pUUN0TEhxWUtGMC01NEhpZVF0U1VncXdhTkh0emZBcWYwQ2FqcnNXS2FIMG9RVThuSWZjckZHT0E3UENGdm8xVURBYk9mOHpSOXpkMm0xQ1Mwc3p1NkpUZTVUZmhrOElfTGZlMk1F?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "「被野生動物研究是一種奇怪的感覺」：南極洲偏遠企鵝研究站的生活",
+      "summary": [
+        "The Guardian：「被野生動物研究是一種奇怪的感覺」：南極洲偏遠企鵝研究站的生活"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "「被野生動物研究是一種奇怪的感覺」：南極洲偏遠企鵝研究站的生活",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmd6OHpuLWQzS2o1LW5pZ1RLWVJSVGd6RC1rX2xqWnpKMG5qRmsyU2syVk45Ymd3Umg0SlJKbXFmUF9YY2FiSFAyMElJTHM2UDBuWnZuS3ZmTmFWbU03UUVFVlFuYlVmcUxxdGZhd1NERy1aZFRsdVczNEs1NDFjS054WjNxLXJENFhYQm5GUHJuNEJWaVB5aXpxdmFieFNnYVo1MjdoT2MycDFr?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "意見 |我和我的妻子幫助奠定了人工智慧的基礎。這就是我擔心的事情。",
+      "summary": [
+        "Washington Post：意見 |我和我的妻子幫助奠定了人工智慧的基礎。這就是我擔心的事情。"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "意見 |我和我的妻子幫助奠定了人工智慧的基礎。這就是我擔心的事情。",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRXFYcmN4b1gtcUo5b2huR0o4UnFRT2JhQWRXSnh5ZEc1WWhtcmx2TEdYeGhHRnpTQTBKNlFQSEY5UlFMQWhETWpfTVBueU9xZmtXYk1yZDFRY2FHdl8xZ2RpQ3JPeEEzbjh5NmNFLUZOYUkzZTJfX21BM2p4TEctM2p1alZKZU83eXBCd2VsdWNabWFvbnFfUmE0ZkF3aC1Ga3lsNFFqdnlBalRvejJ1NGVHcGVLQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "赫格斯吹捧了招募熱潮。事實證明，向所有人付款是很困難的。",
+      "summary": [
+        "Washington Post：赫格斯吹捧了招募熱潮。事實證明，向所有人付款是很困難的。"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "赫格斯吹捧了招募熱潮。事實證明，向所有人付款是很困難的。",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVllPS1pHOXoxOTNaenpId2JOT0ZHNFFWQ3BhMjdCN29lZ3RVaC1ZdndqX2k1SDh2SlI3NkdRcWhYbHJqcWhveTVQOHZQeVdQZXBGNXpTN3ppUDNxMHRjejZYbjBSZUl4NHB3eDZvd0xjemZtR3JUNkk4Z0JNMzRKc1NiTzhrZVJ0Rktza21HRThjS19pMlVaUm1CUU9hV1lyWFJFeFRDWDY1cW9vNDNLQ2hHVFZ2SkRDRlBmN01GZmZGcDMzaVdz?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "一位愛好者稱他解開了俄羅斯「末日廣播電臺」的神秘面紗",
+      "summary": [
+        "Washington Post：一位愛好者稱他解開了俄羅斯「末日廣播電臺」的神秘面紗"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "一位愛好者稱他解開了俄羅斯「末日廣播電臺」的神秘面紗",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS3RCR0tfZVZUQXpNTVpnaXNHWFFNQkctZXd6WGVoVjdKd2xvY2pidTIzN2RpeGg5dWplNlBvLWd3cEw1V0NzbVE4R21FaW5IWDYxWFgzaHlvLTlOV1RTMGJWb2tvTTJ2ejdHQlQyNmhpdFVPdWlPcktYMkk3eU9LVDZHTmQzVEpyYWg1X0hrNGFYS21jSWxGX1NoeE1oUXY5WWtYQ0lZRUlvbEplSkpFTw?oc=5"
         }
       ]
     }
