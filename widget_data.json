@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 18:55",
+  "updated_at": "2026-12-27 19:25",
   "taiwan": [
     {
       "rank": 1,
@@ -281,27 +281,6 @@
     },
     {
       "rank": 3,
-      "title": "Coinbase 稱駭客利用漏洞竊取公司現金",
-      "summary": [
-        "Investing.com：Coinbase 稱駭客利用漏洞竊取公司現金",
-        "Yahoo Finance：駭客竊取「少量」企業現金，Coinbase 遭受重創"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "Coinbase 稱駭客利用漏洞竊取公司現金",
-          "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "駭客竊取「少量」企業現金，Coinbase 遭受重創",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "SK海力士開始量產下一代HBM4E晶片",
       "summary": [
         "Investing.com：SK海力士開始量產下一代HBM4E晶片",
@@ -322,7 +301,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "以色列在貝魯特附近殺死真主黨軍事指揮官",
       "summary": [
         "Investing.com：以色列在貝魯特附近殺死真主黨軍事指揮官",
@@ -343,7 +322,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "韓國青少年集會遊行譴責國會彈劾最高院院長",
       "summary": [
         "韓聯社：韓國青少年集會遊行譴責國會彈劾最高院院長",
@@ -364,22 +343,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "中國經濟未來的需求結構",
-      "summary": [
-        "FT中文網：中國經濟未來的需求結構"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "FT中文網",
-          "title": "中國經濟未來的需求結構",
-          "url": "https://www.ftchinese.com/story/7f5f2e32-633a-450b-b83a-8210bb6202e7"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "title": "韓國西南部海域兩船相撞致重油洩漏",
       "summary": [
         "韓聯社：韓國西南部海域兩船相撞致重油洩漏"
@@ -394,7 +358,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "馬斯克稱 SpaceX 將把兩股股份轉入已認領的美國兒童帳戶",
       "summary": [
         "Investing.com：馬斯克稱 SpaceX 將把兩股股份轉入已認領的美國兒童帳戶"
@@ -409,17 +373,47 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "石川能登：震前60%遊客湧入與倉溫泉 力求提升溫泉小鎮吸引力",
+      "rank": 8,
+      "title": "新措施開始為受藥物過量影響的人提供長期支援",
       "summary": [
-        "NHK新聞：石川能登：震前60%遊客湧入與倉溫泉 力求提升溫泉小鎮吸引力"
+        "NHK新聞：新措施開始為受藥物過量影響的人提供長期支援"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "石川能登：震前60%遊客湧入與倉溫泉 力求提升溫泉小鎮吸引力",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98371"
+          "title": "新措施開始為受藥物過量影響的人提供長期支援",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261226de98304"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "支援內塔尼亞胡的抗議者與以色列警察發生衝突，造成 31 名警察受傷",
+      "summary": [
+        "BBC World：支援內塔尼亞胡的抗議者與以色列警察發生衝突，造成 31 名警察受傷"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "支援內塔尼亞胡的抗議者與以色列警察發生衝突，造成 31 名警察受傷",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "兩名花旗集團員工如何推動銀行參與 10 億美元的俄羅斯計劃",
+      "summary": [
+        "WSJ Markets：兩名花旗集團員工如何推動銀行參與 10 億美元的俄羅斯計劃"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "兩名花旗集團員工如何推動銀行參與 10 億美元的俄羅斯計劃",
+          "url": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_markets_main"
         }
       ]
     }
