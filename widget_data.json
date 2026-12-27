@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 02:26",
+  "updated_at": "2026-12-28 02:56",
   "taiwan": [
     {
       "rank": 1,
@@ -233,48 +233,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "韓國青少年集會遊行譴責國會彈劾最高院院長",
-      "summary": [
-        "韓聯社：韓國青少年集會遊行譴責國會彈劾最高院院長",
-        "NHK新聞：韓國2000多名初高中生示威抗議彈劾最高法院院長動議透過"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "韓聯社",
-          "title": "韓國青少年集會遊行譴責國會彈劾最高院院長",
-          "url": "https://cn.yna.co.kr/view/ACK20261227000600881"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "韓國2000多名初高中生示威抗議彈劾最高法院院長動議透過",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98616"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
-      "summary": [
-        "法廣RFI：中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
-        "德國之聲：AI駭客襲擊中國逾50家支付機構"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261227-%E4%B8%AD%E5%9C%8B50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E6%A5%AD%E6%90%8D%E5%A4%B1%E6%95%B8%E7%99%BE%E8%90%AC%E5%85%83"
-        },
-        {
-          "source": "德國之聲",
-          "title": "AI駭客襲擊中國逾50家支付機構",
-          "url": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "巴黎標誌性百貨商店BHV在營業170年後永久關門",
       "summary": [
         "法廣RFI：巴黎標誌性百貨商店BHV在營業170年後永久關門",
@@ -295,6 +253,48 @@
       ]
     },
     {
+      "rank": 2,
+      "title": "韓國青少年集會遊行譴責國會彈劾最高院院長",
+      "summary": [
+        "韓聯社：韓國青少年集會遊行譴責國會彈劾最高院院長",
+        "NHK新聞：韓國2000多名初高中生示威抗議彈劾最高法院院長動議透過"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "韓聯社",
+          "title": "韓國青少年集會遊行譴責國會彈劾最高院院長",
+          "url": "https://cn.yna.co.kr/view/ACK20261227000600881"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "韓國2000多名初高中生示威抗議彈劾最高法院院長動議透過",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98616"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
+      "summary": [
+        "法廣RFI：中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
+        "德國之聲：AI駭客襲擊中國逾50家支付機構"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261227-%E4%B8%AD%E5%9C%8B50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E6%A5%AD%E6%90%8D%E5%A4%B1%E6%95%B8%E7%99%BE%E8%90%AC%E5%85%83"
+        },
+        {
+          "source": "德國之聲",
+          "title": "AI駭客襲擊中國逾50家支付機構",
+          "url": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
       "rank": 4,
       "title": "【地震快報】熊本縣地震強度3級，不用擔心海嘯",
       "summary": [
@@ -311,51 +311,6 @@
     },
     {
       "rank": 5,
-      "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
-      "summary": [
-        "BBC中文：「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
-          "url": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "韓政府上調寒潮災難危機預警至第二級別",
-      "summary": [
-        "韓聯社：韓政府上調寒潮災難危機預警至第二級別"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "韓聯社",
-          "title": "韓政府上調寒潮災難危機預警至第二級別",
-          "url": "https://cn.yna.co.kr/view/ACK20261225001200881"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "日本汽車製造商在國內銷售的外國製造汽車雙陣容",
-      "summary": [
-        "Nikkei Asia：日本汽車製造商在國內銷售的外國製造汽車雙陣容"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "日本汽車製造商在國內銷售的外國製造汽車雙陣容",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUTBDX20wSURmNTktRTNjM3RONWZoZVpjMjFLdnVWbDRzOW5Sb20tSzJFY2ZOU3ptZTQ4LWtaeVRxVEV6ZmdZOVFQRXJPdUM4bFBIR0hkWk5MZ1RTNkE5Z1VYX0FQX0U4R1dmYnhCRmFyVjZBc2hvc2o0LTYxV1JYMFBLZXZ0U3pJMjQxdkwzdDdGeE1ReVlwc0VLR0t2dDRYSUE0aVdSRnlyVWhGQWpB?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "「很冷，或者說很痛苦」北海道陸別市-32.1度",
       "summary": [
         "NHK新聞：「很冷，或者說很痛苦」北海道陸別市-32.1度"
@@ -370,7 +325,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "圖全日本冰舞 木平莉香和西山慎吾奪得首個冠軍",
       "summary": [
         "NHK新聞：圖全日本冰舞 木平莉香和西山慎吾奪得首個冠軍"
@@ -385,7 +340,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "Arima Kinen Croix du Nord 贏得賽馬比賽",
       "summary": [
         "NHK新聞：Arima Kinen Croix du Nord 贏得賽馬比賽"
@@ -396,6 +351,51 @@
           "source": "NHK新聞",
           "title": "Arima Kinen Croix du Nord 贏得賽馬比賽",
           "url": "https://news.web.nhk/newsweb/na/nd-20261227de98558"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "詳訊：韓國西南部海域兩船相撞漏油 大規模汙染風險較低",
+      "summary": [
+        "韓聯社：詳訊：韓國西南部海域兩船相撞漏油 大規模汙染風險較低"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "韓聯社",
+          "title": "詳訊：韓國西南部海域兩船相撞漏油 大規模汙染風險較低",
+          "url": "https://cn.yna.co.kr/view/ACK20261225001300881"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美國大使稱古巴政權“搖搖欲墜”，軍事活動引起關注",
+      "summary": [
+        "BBC World：美國大使稱古巴政權“搖搖欲墜”，軍事活動引起關注"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "美國大使稱古巴政權“搖搖欲墜”，軍事活動引起關注",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中信建投集團：協調支援穩定股市",
+      "summary": [
+        "Investing.com：中信建投集團：協調支援穩定股市"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "中信建投集團：協調支援穩定股市",
+          "url": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185"
         }
       ]
     }
