@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 13:26",
+  "updated_at": "2026-12-27 13:56",
   "taiwan": [
     {
       "rank": 1,
@@ -105,27 +105,6 @@
     },
     {
       "rank": 5,
-      "title": "臺新新光金融控股股份有限公司",
-      "summary": [
-        "MoneyDJ理財網：臺新新光金融控股股份有限公司",
-        "工商時報：籌碼沉澱臺股首季贏面大- 日報"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "MoneyDJ理財網",
-          "title": "臺新新光金融控股股份有限公司",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQS03MDBjb3BKQ01wTkgwX1JXMlNpRE10b1lEVjY0b05IVXlUV1YzWTFtTUd4bVZfbUt2ZUdlMVNtdUlOMUFWNGdFYXJQU2dHeTdNNjhyTmNxYmZiZmtNRlhRVUF1WGpjUlgxMEhNd2xMX3FNbmh3QWZCSGdKQmZTVlJNMFVoSFlWWmN0ZG9kYnFQZ1p1VEcwMFVtUVB0bF82c3lSeDJlQm5sYnlJcWpQSDZRVFFYZ0dHUGhWclNJeFF5bmtOZG1JY1JXRk94OVEta1J5RmJoY2wxRk1vSnVaZHpORHd0RmtnSnJBbVFpM0tPbFpaX1ZwV1ZGSUJQSlUyTUxMa0hOTUpyMXdsRkFGUGhtNWFpUFhQcWxRS1dCNDlJRlltaEtSdjN3M1U?oc=5"
-        },
-        {
-          "source": "工商時報",
-          "title": "籌碼沉澱臺股首季贏面大- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBROUhUd3VKU2hIUnZ5MUU3aGJMZnVkbjRVcjlhTTdMYUw5amRoNEVCRmcteHo0S242SF9tVVFYOWgtcTZNOHZ4cTl2ZU1wdWVKb1lIUkJmYU96MktRLVBn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "俄無人機闖波蘭空域　北約東翼遭入侵事件頻傳",
       "summary": [
         "自由時報：俄無人機闖波蘭空域　北約東翼遭入侵事件頻傳",
@@ -146,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "跛鴨川普任期剩2年 川習還有什麼利益交換空間？專家點出4大方向",
       "summary": [
         "經濟日報：跛鴨川普任期剩2年 川習還有什麼利益交換空間？專家點出4大方向",
@@ -167,7 +146,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "基輔數千棟公寓斷暖　澤倫斯基示警俄軍跨年前恐大規模攻擊",
       "summary": [
         "自由時報：基輔數千棟公寓斷暖　澤倫斯基示警俄軍跨年前恐大規模攻擊",
@@ -188,7 +167,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
       "summary": [
         "自由時報：真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
@@ -209,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "親伊朗民兵要求美使館周邊居民撤離　伊拉克部隊最高戒備",
       "summary": [
         "自由時報：親伊朗民兵要求美使館周邊居民撤離　伊拉克部隊最高戒備",
@@ -226,6 +205,27 @@
           "source": "經濟日報",
           "title": "親伊朗民兵要求美使館周邊居民撤離　伊拉克部隊最高戒備",
           "url": "https://money.udn.com/money/story/5599/9964112"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
+      "summary": [
+        "自由時報：美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
+        "經濟日報：美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684745"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
+          "url": "https://money.udn.com/money/story/5599/9964125"
         }
       ]
     }
@@ -317,91 +317,91 @@
     },
     {
       "rank": 5,
-      "title": "大雪影響 航班取消的旅客在新千歲機場過夜",
+      "title": "奈及利亞等待食物和聖誕禮物的21人被人群壓死",
       "summary": [
-        "NHK新聞：大雪影響 航班取消的旅客在新千歲機場過夜"
+        "BBC World：奈及利亞等待食物和聖誕禮物的21人被人群壓死"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "大雪影響 航班取消的旅客在新千歲機場過夜",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98348"
+          "source": "BBC World",
+          "title": "奈及利亞等待食物和聖誕禮物的21人被人群壓死",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "西洋棋：生病的卡爾森在伊斯坦堡面臨世界快棋和世界閃電戰冠軍測試",
+      "title": "曼聯陷入困境：另一家英力士俱樂部洛桑為何也陷入谷底",
       "summary": [
-        "The Guardian：西洋棋：生病的卡爾森在伊斯坦堡面臨世界快棋和世界閃電戰冠軍測試"
+        "The Guardian：曼聯陷入困境：另一家英力士俱樂部洛桑為何也陷入谷底"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "西洋棋：生病的卡爾森在伊斯坦堡面臨世界快棋和世界閃電戰冠軍測試",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNWUxM1hxSks2dHRXVzl5aVByWUdkUmFKUjNhZnJOWHV6djdkZFJtUjI0R1lnSXRfSWNGMEVoRGpiWEhRYVdYMEhZQm5CUmFzWXZGOXVyUXVCbHNVSk41TENtaWJ5bkdObmQyYUxqWWNLZ3NRR2Y4TXNuNXRQa2twdVZ3SVpPZWdSQWpidE5nNHF1b3VLOXBaOWVwaGVkblBNTVRhSHpuam5aWWRsZkZOTkNneExOTWdCUzAwY0k4RQ?oc=5"
+          "title": "曼聯陷入困境：另一家英力士俱樂部洛桑為何也陷入谷底",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa2djdlkySzBGeG8wcURBalctWWp5SUFiVGZuc0p2Q0RSNVUycTRVOEZGTW56Wnp6UDU4M3o2Rnh1QmlERFkwU05BZ091ckpITXpWZWQtOW1sRmFqTnBGWXVSR0ZTZ3JhUXh4TDROOU11NkkzVFdFZGFrOUtZYV8xaVBFMFhuYWdEU0xXSHBHRHRxOUlBNmRmNHJwaGx2eTh4X2dEcFVydllzcU40em5DbVh6Tm5pekRMT3Rlcw?oc=5"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "這項新的 2,000 美元慈善稅收減免是在 12 月 31 日之前捐款的另一個重要理由",
+      "title": "我 15 歲的孩子剛剛在他的川普帳戶中獲得了 SpaceX 的股票。為他的未來發揮這份股票禮物的最佳方式是什麼？",
       "summary": [
-        "MarketWatch：這項新的 2,000 美元慈善稅收減免是在 12 月 31 日之前捐款的另一個重要理由"
+        "Yahoo Finance：我 15 歲的孩子剛剛在他的川普帳戶中獲得了 SpaceX 的股票。為他的未來發揮這份股票禮物的最佳方式是什麼？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "這項新的 2,000 美元慈善稅收減免是在 12 月 31 日之前捐款的另一個重要理由",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaHVZcFB3MzRaNlFuVy1ibHQ2eXphZ3NwU2hvWWhQQWtNR3pZQ2dpZGFReUhqWHc5LV9PTDFHNV80QXVxcENFXy1JVmJfbGtWTE1zOXc2aTVDWkFqcDVQSzdWYVRqYS1EQnpCU3o3ckdGWmNBQTUzTVZ6TjUwY3piaDVSTkw3aEFFQ1NCMjJ3NDktZ1RhR2FocU5pcGk1ZmdNcjdkTC1NOGRFeDN4Y2ZTZjVWRHRtTXhvTk5QRjBmb0pSRjk4ZXJBSmln?oc=5"
+          "source": "Yahoo Finance",
+          "title": "我 15 歲的孩子剛剛在他的川普帳戶中獲得了 SpaceX 的股票。為他的未來發揮這份股票禮物的最佳方式是什麼？",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0l0SWl5d1NrQlU4bFo3dG0zbzNWa2taS292YUw0cWlzRExjYTViam4tYUgtY3h1dXBNcWRuRjlnZHFVLWtSbW11NUYyeVpmVTZpUDR6Z0RCbm5GblZzVFZaeGtpTm01RHc4djdiYXpNREZtb0Rrd2ZBSDg1azdhQVZuN1BTX3VPSlUxNHJLVm8?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "馬斯克斥資 6,000 萬美元為新興的德州中部公司城提供便利設施",
+      "title": "傑夫貝佐斯 (Jeff Bezos) 的親生父親在亞利桑那州經營一家小型腳踏車店，直到 2012 年才知道他的兒子創立了亞馬遜",
       "summary": [
-        "Yahoo Finance：馬斯克斥資 6,000 萬美元為新興的德州中部公司城提供便利設施"
+        "Yahoo Finance：傑夫貝佐斯 (Jeff Bezos) 的親生父親在亞利桑那州經營一家小型腳踏車店，直到 2012 年才知道他的兒子創立了亞馬遜"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Yahoo Finance",
-          "title": "馬斯克斥資 6,000 萬美元為新興的德州中部公司城提供便利設施",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeGZfV013WEFEejhaT0ZpZi1EcUd0VFdITnllQUs2eTdSRUNVVVBkSUtBTjdxZF9HZzlyLWhiNFdwSHFtenQ1UlNHNWMwTTR6Z25md2hlVGt5djlfYzZnN18zZkwxMDdRTmJlYlM4SDAwUm9PVWdfNDV0YUFrMnJfYlNQd3ZicEx1ZlpsbVlrNmNFUDgwdlk0?oc=5"
+          "title": "傑夫貝佐斯 (Jeff Bezos) 的親生父親在亞利桑那州經營一家小型腳踏車店，直到 2012 年才知道他的兒子創立了亞馬遜",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTlhHaFVhcGRyYmxsbXBSQ1g4ZEtlcWhEOHRMc3EzSS1ZbHBxX054S0szQTNQeVp5OVZmNUl6cDhFZHk1Wk9scTFmVWo1MDd3Nm56cWlhLTEzSmVhbkduZjR1WEdEUDlVc0pQLUpmSlVIaW5NSGVmTlNEZm1ZYnctSGxxVG96SkR1S2VidEFtWGJfaFY2UWxkbDZNaE44QQ?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "英偉達股票：華爾街分析師正在下調價格目標。是時候出售了嗎？",
+      "title": "億萬富翁亞歷克斯·卡普表示，美國人“不喜歡五個億萬富翁”，儘管他們不賺錢",
       "summary": [
-        "Yahoo Finance：英偉達股票：華爾街分析師正在下調價格目標。是時候出售了嗎？"
+        "Yahoo Finance：億萬富翁亞歷克斯·卡普表示，美國人“不喜歡五個億萬富翁”，儘管他們不賺錢"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Yahoo Finance",
-          "title": "英偉達股票：華爾街分析師正在下調價格目標。是時候出售了嗎？",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXdHOWI3NUJFTUhTN2FicENSRlFzY0JSS2owdXNjb19NQ2lwWGx5ZUVMSm9yYS1LNTV0aGZhTWYtcWZBZXBUVTVHZk5ueWJHYTFLSU5QUWtaN1JuZ09TYXpMNmlOeDFWd3NQR2t3UDk5dk9iSHo5N2liTUJqZUswMWd5T2gtTHdMZUVwRnZqT29meDRhT3QtZGQ5ckdwYms?oc=5"
+          "title": "億萬富翁亞歷克斯·卡普表示，美國人“不喜歡五個億萬富翁”，儘管他們不賺錢",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYk1XWHFZN0FnOUJybkpsb05KOTlUeEhGUXp1M05Hajd0MlA0MERYQWFNZkRESTRCSzBjRm01Vy0tLWJEcEY3NmFSTkdSM3JlbGxxS0FPZl9FZzJWSllRMlBIU0FId2ZMeWhjRnBGTUZETjJSUHF6VUpYRU9PNmdyWldBSl9vSVZvN2VhSUFzcloxaVFfYTVUV3VhZUhhSmN2Ync?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Thermalright 的新型 GPU 支撐支架配備 4.58 吋 LCD — 價值 60 美元的防下垂配件，可在支撐顯示卡的同時顯示系統統計資料和 GIF",
+      "title": "顧問推薦的 3 種精明策略：從富人那裡偷東西——你是否在偷偷地剝奪自己的未來？",
       "summary": [
-        "Tom's Hardware：Thermalright 的新型 GPU 支撐支架配備 4.58 吋 LCD — 價值 60 美元的防下垂配件，可在支撐顯示卡的同時顯示系統統計資料和 GIF"
+        "Yahoo Finance：顧問推薦的 3 種精明策略：從富人那裡偷東西——你是否在偷偷地剝奪自己的未來？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Tom's Hardware",
-          "title": "Thermalright 的新型 GPU 支撐支架配備 4.58 吋 LCD — 價值 60 美元的防下垂配件，可在支撐顯示卡的同時顯示系統統計資料和 GIF",
-          "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+          "source": "Yahoo Finance",
+          "title": "顧問推薦的 3 種精明策略：從富人那裡偷東西——你是否在偷偷地剝奪自己的未來？",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWWJnLXB1bFREZldBYVN2YmRhSUxkRU9Ja0tFeVI1Y2h0b2RRd0dpZjFPWW92eHRXREJOWDVOenBUOVgxOVBpdU5hUm9BcEMxcjdsUXBqMUdjb2lvTWVvb1VzZHppaFBOMVZadThjWFRScEx4S0Zpc0xEbUhBb19KZEtvbGx5ckdiNFluVzFhY3MxU1VEaU9UYmNQcw?oc=5"
         }
       ]
     }
