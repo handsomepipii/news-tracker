@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-27 17:56",
+  "updated_at": "2026-12-27 18:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "臺新新光金融控股股份有限公司",
-      "summary": [
-        "MoneyDJ理財網：臺新新光金融控股股份有限公司",
-        "工商時報：籌碼沉澱臺股首季贏面大- 日報",
-        "自由時報：黃國昌、鄭麗文零互動 李四川：新北藍白合不變"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "MoneyDJ理財網",
-          "title": "臺新新光金融控股股份有限公司",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPblFIcGJsMlFMY2thTHhyTkRCZGZwRm9ScUxfTWI2TWZmYUdnMW50U19SZGlPU0ZqWXduRUZ1RG9KdkY4VHJBc09NalRlbjU0NnhEQjRqMGh4SlJ1MDc5Z0hYa2RKTWtpcUhHM0VzQW1NSktKVU5UQ0EyVW03SGdOcU5nd3JXR0VqdmxQUmQwNXFuVDRJMk16dGtoQTF2dEVvOEVTbmdYb2E5dHRJaVF5VHRfamNCcHZ2ZTFwODdGYlJ5UWZyT1hiTU9Ybzk1U0dYM1VDLWlOVWVpZEV1R3NFbW1lS0xrZlh0UzI0bWV0U1A2YWo5eHlyUXRRanBpZkRrMUVlS2FfeVVmWmxuTzluLXZwOXgzTXFWRkpQd2tweVY2aVVTVXBGNHQ4cXE?oc=5"
-        },
-        {
-          "source": "工商時報",
-          "title": "籌碼沉澱臺股首季贏面大- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBROUhUd3VKU2hIUnZ5MUU3aGJMZnVkbjRVcjlhTTdMYUw5amRoNEVCRmcteHo0S242SF9tVVFYOWgtcTZNOHZ4cTl2ZU1wdWVKb1lIUkJmYU96MktRLVBn?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "黃國昌、鄭麗文零互動 李四川：新北藍白合不變",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685120"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
       "summary": [
         "自由時報：青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "臺灣超越中國成美國第3大進口來源　近一年達9.7兆元",
       "summary": [
         "自由時報：臺灣超越中國成美國第3大進口來源　近一年達9.7兆元",
@@ -79,6 +52,33 @@
           "source": "今周刊",
           "title": "「臺灣超越中國」躍美國第3大進口來源、34年首見！總額高達9.7兆原來贏在這，一圖看臺灣勝出點",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTkwyWFVNLVotWVU4d1FrTDRMcW5SUDM2NVBWUjA2dkJBelRzTDM3UXFUc0xtS1EzUTY2eTFQa21DYVhwV1JKbG9ERV9MRDJlTnc1elN4SDEtdVl1Q3UtOTFoaWdBYTd1N0FZazA5dDFnV1h3RnNBMVIxcEktRU5qUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "失智新藥2件死亡通報　食藥署：尚無法判定用藥關聯性",
+      "summary": [
+        "自由時報：失智新藥2件死亡通報　食藥署：尚無法判定用藥關聯性",
+        "公視新聞：失智症新藥2件死亡通報 食藥署：需釐清是否與用藥有關",
+        "ETtoday：失智症新藥通報2例死亡　食藥署：須釐清是否和用藥有關"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "失智新藥2件死亡通報　食藥署：尚無法判定用藥關聯性",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5684909"
+        },
+        {
+          "source": "公視新聞",
+          "title": "失智症新藥2件死亡通報 食藥署：需釐清是否與用藥有關",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mM05yN0RyRW5DQ3dnemlneTBRZjNGSk81M0xiUXFtRUxVNTU4elcxMHJCN19xOUhHMmlWMmJiM0NnY1pnN3owbUUtd215UkE?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "失智症新藥通報2例死亡　食藥署：須釐清是否和用藥有關",
+          "url": "https://health.ettoday.net/news/3295573"
         }
       ]
     },
@@ -147,6 +147,48 @@
     },
     {
       "rank": 7,
+      "title": "金色早報丨Coinbase重申使用者資產未受影響 德媒：幣安創始人CZ身家超越中本聰",
+      "summary": [
+        "鉅亨網：金色早報丨Coinbase重申使用者資產未受影響 德媒：幣安創始人CZ身家超越中本聰",
+        "自由時報：韓職》王彥程、費爾柴德聯手 韓媒看好臺灣轉播商機"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "鉅亨網",
+          "title": "金色早報丨Coinbase重申使用者資產未受影響 德媒：幣安創始人CZ身家超越中本聰",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OM19hSXktM2FmYnpudVNwYUhJX2kyU3JXWmp3b1ZwQ3IxRjVWUDdXaG9hRW1UMUIxTlgzUHJVS0Y4dUxmTWlzWVBFSjhKWVk?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "韓職》王彥程、費爾柴德聯手 韓媒看好臺灣轉播商機",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5685024"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "寒流發威！今20縣市低溫特報 富貴角、嘉義僅7.8度",
+      "summary": [
+        "自由時報：寒流發威！今20縣市低溫特報 富貴角、嘉義僅7.8度",
+        "今周刊：天氣／18縣市低溫特報「下探6度」！這天回暖重返26度後、冷氣團再報到又急凍…元旦天氣10日報先看"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "寒流發威！今20縣市低溫特報 富貴角、嘉義僅7.8度",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5684746"
+        },
+        {
+          "source": "今周刊",
+          "title": "天氣／18縣市低溫特報「下探6度」！這天回暖重返26度後、冷氣團再報到又急凍…元旦天氣10日報先看",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMGU4V3JpaWdNaEY1NFBaRy1fa3VJVWJHNU9xbWp1c2xuMUJicWdrd1FfVXk2X25QQVNiSVhreEhyS1p0UmRPUllCekN6cmJVa2RBUndxWHVfT1RSZ0swZ2tQME92bU11QVZGd0l0T1AtVmhFSXJuVXp6Y08wQXVRUg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "以軍空襲貝魯特鎖定真主黨參謀長　死訊尚待確認",
       "summary": [
         "自由時報：以軍空襲貝魯特鎖定真主黨參謀長　死訊尚待確認",
@@ -167,7 +209,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "羅馬抗通膨觀光熱度不減  耶誕跨年預計吸客逾81萬人",
       "summary": [
         "自由時報：羅馬抗通膨觀光熱度不減  耶誕跨年預計吸客逾81萬人",
@@ -184,48 +226,6 @@
           "source": "經濟日報",
           "title": "羅馬抗通膨觀光熱度不減 耶誕跨年預計吸客逾81萬人",
           "url": "https://money.udn.com/money/story/5599/9964165"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
-      "summary": [
-        "自由時報：美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
-        "經濟日報：美大批軍機船艦逼近古巴　外界揣測動武可能性增加"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684772"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
-          "url": "https://money.udn.com/money/story/5599/9964175"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "俄烏戰爭意見分歧　歐安組織未來4年主席國終敲定",
-      "summary": [
-        "自由時報：俄烏戰爭意見分歧　歐安組織未來4年主席國終敲定",
-        "經濟日報：俄烏戰爭意見分歧　歐安組織未來4年主席國終敲定"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "俄烏戰爭意見分歧　歐安組織未來4年主席國終敲定",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684804"
-        },
-        {
-          "source": "經濟日報",
-          "title": "俄烏戰爭意見分歧　歐安組織未來4年主席國終敲定",
-          "url": "https://money.udn.com/money/story/5599/9964206"
         }
       ]
     }
@@ -350,6 +350,27 @@
     },
     {
       "rank": 6,
+      "title": "韓國青少年集會遊行譴責國會彈劾最高院院長",
+      "summary": [
+        "韓聯社：韓國青少年集會遊行譴責國會彈劾最高院院長",
+        "NHK新聞：韓國2000多名初高中生示威抗議彈劾最高法院院長動議透過"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "韓聯社",
+          "title": "韓國青少年集會遊行譴責國會彈劾最高院院長",
+          "url": "https://cn.yna.co.kr/view/ACK20261227000600881"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "韓國2000多名初高中生示威抗議彈劾最高法院院長動議透過",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98616"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "中國經濟未來的需求結構",
       "summary": [
         "FT中文網：中國經濟未來的需求結構"
@@ -364,7 +385,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "韓國西南部海域兩船相撞致重油洩漏",
       "summary": [
         "韓聯社：韓國西南部海域兩船相撞致重油洩漏"
@@ -375,21 +396,6 @@
           "source": "韓聯社",
           "title": "韓國西南部海域兩船相撞致重油洩漏",
           "url": "https://cn.yna.co.kr/view/ACK20261225000300881"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "韓國共22所高校學生會透過決議反對彈劾最高院長",
-      "summary": [
-        "韓聯社：韓國共22所高校學生會透過決議反對彈劾最高院長"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "韓聯社",
-          "title": "韓國共22所高校學生會透過決議反對彈劾最高院長",
-          "url": "https://cn.yna.co.kr/view/ACK20261227000300881"
         }
       ]
     },
@@ -410,16 +416,16 @@
     },
     {
       "rank": 10,
-      "title": "JR橫須賀線全線停止運營",
+      "title": "【交通影響】北海道、關西鐵路持續停駛、晚點",
       "summary": [
-        "NHK新聞：JR橫須賀線全線停止運營"
+        "NHK新聞：【交通影響】北海道、關西鐵路持續停駛、晚點"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "JR橫須賀線全線停止運營",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98389"
+          "title": "【交通影響】北海道、關西鐵路持續停駛、晚點",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98377"
         }
       ]
     }
