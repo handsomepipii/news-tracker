@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 16:56",
+  "updated_at": "2026-12-27 17:26",
   "taiwan": [
     {
       "rank": 1,
@@ -302,6 +302,27 @@
     },
     {
       "rank": 4,
+      "title": "根據財新報道，人工智慧驅動的駭客攻擊超過 50 家中國支付公司",
+      "summary": [
+        "Investing.com：根據財新報道，人工智慧驅動的駭客攻擊超過 50 家中國支付公司",
+        "法廣RFI：中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "根據財新報道，人工智慧驅動的駭客攻擊超過 50 家中國支付公司",
+          "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261227-%E4%B8%AD%E5%9C%8B50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E6%A5%AD%E6%90%8D%E5%A4%B1%E6%95%B8%E7%99%BE%E8%90%AC%E5%85%83"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "中國經濟未來的需求結構",
       "summary": [
         "FT中文網：中國經濟未來的需求結構"
@@ -316,7 +337,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "韓國西南部海域兩船相撞致重油洩漏",
       "summary": [
         "韓聯社：韓國西南部海域兩船相撞致重油洩漏"
@@ -331,7 +352,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "韓國共22所高校學生會透過決議反對彈劾最高院長",
       "summary": [
         "韓聯社：韓國共22所高校學生會透過決議反對彈劾最高院長"
@@ -346,7 +367,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "馬斯克稱 SpaceX 將把兩股股份轉入已認領的美國兒童帳戶",
       "summary": [
         "Investing.com：馬斯克稱 SpaceX 將把兩股股份轉入已認領的美國兒童帳戶"
@@ -361,47 +382,32 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "福岡縣議會將向原口議員和松本議員提出建議辭職的決議",
-      "summary": [
-        "NHK新聞：福岡縣議會將向原口議員和松本議員提出建議辭職的決議"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "福岡縣議會將向原口議員和松本議員提出建議辭職的決議",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98336"
-        }
-      ]
-    },
-    {
       "rank": 9,
-      "title": "什葉派民兵威脅美國駐巴格達大使館和伊拉克總理的商業帝國",
+      "title": "特朗普考慮對古巴動武 美軍近20架空中加油機向佛羅裡達州集結",
       "summary": [
-        "Financial Times：什葉派民兵威脅美國駐巴格達大使館和伊拉克總理的商業帝國"
+        "法廣RFI：特朗普考慮對古巴動武 美軍近20架空中加油機向佛羅裡達州集結"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Financial Times",
-          "title": "什葉派民兵威脅美國駐巴格達大使館和伊拉克總理的商業帝國",
-          "url": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363?syn-25a6b1a6=1"
+          "source": "法廣RFI",
+          "title": "特朗普考慮對古巴動武 美軍近20架空中加油機向佛羅裡達州集結",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261226-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E6%85%AE%E5%B0%8D%E5%8F%A4%E5%B7%B4%E5%8B%95%E6%AD%A6-%E7%BE%8E%E8%BB%8D%E8%BF%9120%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%A9%9F%E5%90%91%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%E9%9B%86%E7%B5%90"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "卡車司機一直在等待電動拖車的出現。現在特斯拉已準備就緒。",
+      "title": "波蘭稱一架俄羅斯無人機侵犯其領空並墜毀",
       "summary": [
-        "Yahoo Finance：卡車司機一直在等待電動拖車的出現。現在特斯拉已準備就緒。"
+        "法廣RFI：波蘭稱一架俄羅斯無人機侵犯其領空並墜毀"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "卡車司機一直在等待電動拖車的出現。現在特斯拉已準備就緒。",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDY2VmxnUlNTeXJVcDJuNDhMRTlEcTF2bnB1N2pKSkxOSmd6UGE0cHhrODY2NVZhWndwTGJzNmYxTVExaWlXRHRiNkpzRWU0aXhWamhvX3pLZFJucUVlcmNIMTdDSXlmT05qd1NVZEgweTh4cUJySUFESE9XR2xrbmdDSGZadDd1eGFpZg?oc=5"
+          "source": "法廣RFI",
+          "title": "波蘭稱一架俄羅斯無人機侵犯其領空並墜毀",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261226-%E6%B3%A2%E8%98%AD%E7%A8%B1%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BE%85%E6%96%AF%E7%84%A1%E4%BA%BA%E6%A9%9F%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A0%98%E7%A9%BA%E4%B8%A6%E5%A2%9C%E6%AF%80"
         }
       ]
     }
