@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-27 18:26",
+  "updated_at": "2026-12-27 18:55",
   "taiwan": [
     {
       "rank": 1,
-      "title": "青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
-      "summary": [
-        "自由時報：青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
-        "經濟日報：青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
-        "ETtoday：沙烏地攔截「青年運動」飛彈！殘骸仍墜落首都利雅德　釀2死24傷"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684748"
-        },
-        {
-          "source": "經濟日報",
-          "title": "青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
-          "url": "https://money.udn.com/money/story/5599/9964146"
-        },
-        {
-          "source": "ETtoday",
-          "title": "沙烏地攔截「青年運動」飛彈！殘骸仍墜落首都利雅德　釀2死24傷",
-          "url": "https://www.ettoday.net/news/20261227/3295345.htm"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "臺灣超越中國成美國第3大進口來源　近一年達9.7兆元",
       "summary": [
         "自由時報：臺灣超越中國成美國第3大進口來源　近一年達9.7兆元",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "失智新藥2件死亡通報　食藥署：尚無法判定用藥關聯性",
       "summary": [
         "自由時報：失智新藥2件死亡通報　食藥署：尚無法判定用藥關聯性",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "以色列空襲貝魯特　真主黨證實參謀長身亡",
       "summary": [
         "自由時報：以色列空襲貝魯特　真主黨證實參謀長身亡",
@@ -104,7 +77,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "俄無人機闖波蘭空域　北約東翼遭入侵事件頻傳",
       "summary": [
         "自由時報：俄無人機闖波蘭空域　北約東翼遭入侵事件頻傳",
@@ -121,6 +94,27 @@
           "source": "經濟日報",
           "title": "俄無人機闖波蘭空域　北約東翼遭入侵事件頻傳",
           "url": "https://money.udn.com/money/story/5599/9964171"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Coinbase證實遭駭竊企業資金　但客戶資產無損",
+      "summary": [
+        "經濟日報：Coinbase證實遭駭竊企業資金　但客戶資產無損",
+        "鉅亨網：Coinbase遭駭客攻擊！約8000萬美元加密資產遭竊 官方：未涉及客戶資金"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "Coinbase證實遭駭竊企業資金　但客戶資產無損",
+          "url": "https://money.udn.com/money/story/123398/9964227"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "Coinbase遭駭客攻擊！約8000萬美元加密資產遭竊 官方：未涉及客戶資金",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiemJMazRNTDhWT2NnWU1Qb3lTajhuQlB6bmQxN29WN1R4ck5WcEhTWW9qdEpBaUtXR1lCSmVNZjk2b1cxSm94MmI5bEdhYzg?oc=5"
         }
       ]
     },
@@ -168,27 +162,6 @@
     },
     {
       "rank": 8,
-      "title": "寒流發威！今20縣市低溫特報 富貴角、嘉義僅7.8度",
-      "summary": [
-        "自由時報：寒流發威！今20縣市低溫特報 富貴角、嘉義僅7.8度",
-        "今周刊：天氣／18縣市低溫特報「下探6度」！這天回暖重返26度後、冷氣團再報到又急凍…元旦天氣10日報先看"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "寒流發威！今20縣市低溫特報 富貴角、嘉義僅7.8度",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5684746"
-        },
-        {
-          "source": "今周刊",
-          "title": "天氣／18縣市低溫特報「下探6度」！這天回暖重返26度後、冷氣團再報到又急凍…元旦天氣10日報先看",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMGU4V3JpaWdNaEY1NFBaRy1fa3VJVWJHNU9xbWp1c2xuMUJicWdrd1FfVXk2X25QQVNiSVhreEhyS1p0UmRPUllCekN6cmJVa2RBUndxWHVfT1RSZ0swZ2tQME92bU11QVZGd0l0T1AtVmhFSXJuVXp6Y08wQXVRUg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "以軍空襲貝魯特鎖定真主黨參謀長　死訊尚待確認",
       "summary": [
         "自由時報：以軍空襲貝魯特鎖定真主黨參謀長　死訊尚待確認",
@@ -209,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "羅馬抗通膨觀光熱度不減  耶誕跨年預計吸客逾81萬人",
       "summary": [
         "自由時報：羅馬抗通膨觀光熱度不減  耶誕跨年預計吸客逾81萬人",
@@ -226,6 +199,27 @@
           "source": "經濟日報",
           "title": "羅馬抗通膨觀光熱度不減 耶誕跨年預計吸客逾81萬人",
           "url": "https://money.udn.com/money/story/5599/9964165"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
+      "summary": [
+        "自由時報：美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
+        "經濟日報：美大批軍機船艦逼近古巴　外界揣測動武可能性增加"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684772"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
+          "url": "https://money.udn.com/money/story/5599/9964175"
         }
       ]
     }
@@ -416,16 +410,16 @@
     },
     {
       "rank": 10,
-      "title": "【交通影響】北海道、關西鐵路持續停駛、晚點",
+      "title": "石川能登：震前60%遊客湧入與倉溫泉 力求提升溫泉小鎮吸引力",
       "summary": [
-        "NHK新聞：【交通影響】北海道、關西鐵路持續停駛、晚點"
+        "NHK新聞：石川能登：震前60%遊客湧入與倉溫泉 力求提升溫泉小鎮吸引力"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "【交通影響】北海道、關西鐵路持續停駛、晚點",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98377"
+          "title": "石川能登：震前60%遊客湧入與倉溫泉 力求提升溫泉小鎮吸引力",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98371"
         }
       ]
     }
