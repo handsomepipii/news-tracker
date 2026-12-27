@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 00:56",
+  "updated_at": "2026-12-28 01:26",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "天氣／18縣市低溫特報「下探6度」！這天回暖重返26度後、冷氣團再報到又急凍…元旦天氣10日報先看",
+      "summary": [
+        "今周刊：天氣／18縣市低溫特報「下探6度」！這天回暖重返26度後、冷氣團再報到又急凍…元旦天氣10日報先看",
+        "商業周刊：寒流發威、低溫恐破6度！最冷時間曝光、一週及跨年天氣預報",
+        "ETtoday：快訊／18縣市低溫特報！　「急凍剩6度」時間點曝"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "今周刊",
+          "title": "天氣／18縣市低溫特報「下探6度」！這天回暖重返26度後、冷氣團再報到又急凍…元旦天氣10日報先看",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMGU4V3JpaWdNaEY1NFBaRy1fa3VJVWJHNU9xbWp1c2xuMUJicWdrd1FfVXk2X25QQVNiSVhreEhyS1p0UmRPUllCekN6cmJVa2RBUndxWHVfT1RSZ0swZ2tQME92bU11QVZGd0l0T1AtVmhFSXJuVXp6Y08wQXVRUg?oc=5"
+        },
+        {
+          "source": "商業周刊",
+          "title": "寒流發威、低溫恐破6度！最冷時間曝光、一週及跨年天氣預報",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mM1E2OFdDb3kwVmxtUmk3MmJqcEdZU0xNYWlmdjhMWEtxVUtXaFJwbGxwaEx0NllwektDdmlkTU1BZFQxakJQVTF2UWd3V1QtMjgwQ096dmRROF9hN3V4MVlB?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／18縣市低溫特報！　「急凍剩6度」時間點曝",
+          "url": "https://www.ettoday.net/news/20261227/3295616.htm"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "韓職》王彥程、費爾柴德聯手 韓媒看好臺灣轉播商機",
       "summary": [
         "自由時報：韓職》王彥程、費爾柴德聯手 韓媒看好臺灣轉播商機",
@@ -50,7 +77,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "怕嚇跑觀光客？馬爾地夫急撤回耶誕新年禁令",
       "summary": [
         "自由時報：怕嚇跑觀光客？馬爾地夫急撤回耶誕新年禁令",
@@ -71,7 +98,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "分析師：川普任期剩2年　美中靠政治互利維持關係",
       "summary": [
         "自由時報：分析師：川普任期剩2年　美中靠政治互利維持關係",
@@ -92,7 +119,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "失智症新藥2件死亡通報 食藥署：需釐清是否與用藥有關",
       "summary": [
         "公視新聞：失智症新藥2件死亡通報 食藥署：需釐清是否與用藥有關",
@@ -113,7 +140,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "AI攻擊央行、減重藥衝擊食品業　Syz列2027年意外情境",
       "summary": [
         "自由時報：AI攻擊央行、減重藥衝擊食品業　Syz列2027年意外情境",
@@ -134,7 +161,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "2027大預測》AI硬體漲3年後的「泡沫防線」 下一代主角竟是它- 產業",
       "summary": [
         "工商時報：2027大預測》AI硬體漲3年後的「泡沫防線」 下一代主角竟是它- 產業",
@@ -155,7 +182,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "川普要對古巴動手了？美國軍艦逼近海岸12公里、逾12架空中加油機進駐佛州",
       "summary": [
         "鉅亨網：川普要對古巴動手了？美國軍艦逼近海岸12公里、逾12架空中加油機進駐佛州",
@@ -176,7 +203,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "快訊》大陸首例AI駭客入侵支付系統！逾50家第三方支付淪陷- 國際",
       "summary": [
         "中時新聞：快訊》大陸首例AI駭客入侵支付系統！逾50家第三方支付淪陷- 國際",
@@ -193,27 +220,6 @@
           "source": "工商時報",
           "title": "陸首見AI駭客入侵金融系統50多家支付機構受害- 兩岸",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMa1dsZ3JaYmNnNHJCTWFVNko1NVp6cGdpaFVuVFptWWJtRGRiZHRWV0kxQ242NE1veWc3cnVETm50NW9mejJLT09wSWE3aklfemU0RlJpUXpkaGc1eDEw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "全球實質房價連跌16季創紀錄  中國慘況也曝光",
-      "summary": [
-        "自由時報：全球實質房價連跌16季創紀錄  中國慘況也曝光",
-        "經濟日報：房市低潮、全球住宅實質房價 寫有紀錄以來最長跌勢"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "全球實質房價連跌16季創紀錄  中國慘況也曝光",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5685079"
-        },
-        {
-          "source": "經濟日報",
-          "title": "房市低潮、全球住宅實質房價 寫有紀錄以來最長跌勢",
-          "url": "https://money.udn.com/money/story/5599/9965081"
         }
       ]
     }
@@ -326,76 +332,76 @@
     },
     {
       "rank": 6,
-      "title": "美國國務院：韓美外長通話討論同盟現代化等",
+      "title": "銀元：為什麼50多位影響者是時尚和美容最熱門的門票 |社群媒體",
       "summary": [
-        "韓聯社：美國國務院：韓美外長通話討論同盟現代化等"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "韓聯社",
-          "title": "美國國務院：韓美外長通話討論同盟現代化等",
-          "url": "https://cn.yna.co.kr/view/ACK20261225001000881"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "年度荷葉邊？ Keir – 這是我們的 2026 年另類政治獎 |約翰‧克雷斯",
-      "summary": [
-        "The Guardian：年度荷葉邊？ Keir – 這是我們的 2026 年另類政治獎 |約翰‧克雷斯"
+        "The Guardian：銀元：為什麼50多位影響者是時尚和美容最熱門的門票 |社群媒體"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "年度荷葉邊？ Keir – 這是我們的 2026 年另類政治獎 |約翰‧克雷斯",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUw2Q2JhS3NXd2twbzJkekVjOG5lckFzVGc3UWtJTThpc2xlMjBldXFvdzNhRWoxdFlBTEdZaFFyemxIYXNTZjY3czZqXzhGeDlNSzZBRXk4ejZqMkJBdHRqSEEzVWVpZFlYaWh4N0xLcEtsUGwyQXM2WVNqckVKajVzdV9pTno2SHd4U3hMRHBzdkFsa0Vn?oc=5"
+          "title": "銀元：為什麼50多位影響者是時尚和美容最熱門的門票 |社群媒體",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRy0xbm1YMFRVcDhZMVNZN1AwX2VQaUlHQ3hRMTViTTcxYnprcjdvWDYwTkZSYUVleHh2OWpfUUVMeXk1UnM1RF9mbXkzRVdhQXZ4enhXYTJUdTE5WEF3WHFHcUlIWFlkVlI0NnpaSDdOYmhlSlhGR0xBaWoxMnY4MnhxT3JKY0ltT1B4cGtjc2x5SWdEM3d5b25OeTlUaXpLRkpYOVJsa3ZvQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "指揮官們齊心協力擊敗維京人隊，保住季後賽微弱的希望",
+      "summary": [
+        "Washington Post：指揮官們齊心協力擊敗維京人隊，保住季後賽微弱的希望"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "指揮官們齊心協力擊敗維京人隊，保住季後賽微弱的希望",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdHFnNXRkNUpjSXI2bWplV1QwOUdTNXI0WW8tOHVZSU9rQ09weWJGOVRGX2JpcE94d3hEbGxWWl9KcG9nZlYyb3FOd3E1SE5RWFdNY1QwSWoyUEYwX1d5Yy15Sk9nMzZGeUx1a25XZXI1YVBvcWNid2tJbmpjSllQcUs3cmJDdkZSeUlIeDROWDZvRmk2YURHZ0syczVYd0loWk9kbGF2S0pMY1JQeWZz?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "波札那部長談戴比爾斯和鑽石前景",
+      "title": "紐約的環保雄心與普通業主的生存賬單",
       "summary": [
-        "Bloomberg Markets：波札那部長談戴比爾斯和鑽石前景"
+        "FT中文網：紐約的環保雄心與普通業主的生存賬單"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "波札那部長談戴比爾斯和鑽石前景",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook"
+          "source": "FT中文網",
+          "title": "紐約的環保雄心與普通業主的生存賬單",
+          "url": "https://www.ftchinese.com/story/bbd9e40c-5ab2-424b-bb40-19b3442d5061"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "報告：中國股市集團呼籲協調支援",
+      "title": "工黨兌現了多少宣言承諾？",
       "summary": [
-        "Bloomberg Markets：報告：中國股市集團呼籲協調支援"
+        "Financial Times：工黨兌現了多少宣言承諾？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "報告：中國股市集團呼籲協調支援",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report"
+          "source": "Financial Times",
+          "title": "工黨兌現了多少宣言承諾？",
+          "url": "https://www.ft.com/content/7de0540f-86bc-4c0f-adbe-8d46a61273ab?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "土耳其的韓國流行音樂風格 Manifest 面臨政府打壓",
+      "title": "隨著川普的監管機構退後，雄心勃勃的總檢察長挺身而出",
       "summary": [
-        "Nikkei Asia：土耳其的韓國流行音樂風格 Manifest 面臨政府打壓"
+        "Financial Times：隨著川普的監管機構退後，雄心勃勃的總檢察長挺身而出"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Nikkei Asia",
-          "title": "土耳其的韓國流行音樂風格 Manifest 面臨政府打壓",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUU9kbnVoUkpWdnVVc0dra2dRVnBpb1JjQ0JiSVhYOWZTeGdkLXZaQnRiX0ZWOFB1UnBQSXY2NkxhZHRUbndzbjExNUJkSVBselNDWlVfRnZkUEtFM0ZXNG5CSWpJSThMbEhPLXhJazk0NU9VelMtaXhqa3NDblVsd1A0ZHFBMzEzUVdreTNfYThWSzlNeWV2aWtqYm1iaF83Qll1ZWRLTjZlbmx2MExaX0VMZzBQLTctdXhz?oc=5"
+          "source": "Financial Times",
+          "title": "隨著川普的監管機構退後，雄心勃勃的總檢察長挺身而出",
+          "url": "https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1"
         }
       ]
     }
