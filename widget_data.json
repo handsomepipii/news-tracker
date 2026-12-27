@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 14:56",
+  "updated_at": "2026-12-27 15:26",
   "taiwan": [
     {
       "rank": 1,
@@ -84,6 +84,27 @@
     },
     {
       "rank": 4,
+      "title": "以色列空襲貝魯特　真主黨證實參謀長身亡",
+      "summary": [
+        "自由時報：以色列空襲貝魯特　真主黨證實參謀長身亡",
+        "經濟日報：以色列空襲貝魯特　真主黨證實參謀長身亡"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "以色列空襲貝魯特　真主黨證實參謀長身亡",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684979"
+        },
+        {
+          "source": "經濟日報",
+          "title": "以色列空襲貝魯特　真主黨證實參謀長身亡",
+          "url": "https://money.udn.com/money/story/5599/9964547"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "俄無人機闖波蘭空域　北約東翼遭入侵事件頻傳",
       "summary": [
         "自由時報：俄無人機闖波蘭空域　北約東翼遭入侵事件頻傳",
@@ -104,7 +125,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "跛鴨川普任期剩2年 川習還有什麼利益交換空間？專家點出4大方向",
       "summary": [
         "經濟日報：跛鴨川普任期剩2年 川習還有什麼利益交換空間？專家點出4大方向",
@@ -121,27 +142,6 @@
           "source": "自由時報",
           "title": "分析師：川普任期剩2年　美中靠政治互利維持關係",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5684993"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
-      "summary": [
-        "自由時報：真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
-        "經濟日報：真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684738"
-        },
-        {
-          "source": "經濟日報",
-          "title": "真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
-          "url": "https://money.udn.com/money/story/5599/9964104"
         }
       ]
     },
@@ -317,6 +317,21 @@
     },
     {
       "rank": 5,
+      "title": "韓國西南部海域兩船相撞致重油洩漏",
+      "summary": [
+        "韓聯社：韓國西南部海域兩船相撞致重油洩漏"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "韓聯社",
+          "title": "韓國西南部海域兩船相撞致重油洩漏",
+          "url": "https://cn.yna.co.kr/view/ACK20261225000300881"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "馬斯克稱 SpaceX 將把兩股股份轉入已認領的美國兒童帳戶",
       "summary": [
         "Investing.com：馬斯克稱 SpaceX 將把兩股股份轉入已認領的美國兒童帳戶"
@@ -331,77 +346,62 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "參議員表示中國汽車禁令賦予美國製造商重大責任 喬羅根批中國車更好更便宜",
-      "summary": [
-        "法廣RFI：參議員表示中國汽車禁令賦予美國製造商重大責任 喬羅根批中國車更好更便宜"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "參議員表示中國汽車禁令賦予美國製造商重大責任 喬羅根批中國車更好更便宜",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261226-%E5%8F%83%E8%AD%B0%E5%93%A1%E8%A1%A8%E7%A4%BA%E4%B8%AD%E5%9C%8B%E6%B1%BD%E8%BB%8A%E7%A6%81%E4%BB%A4%E8%B3%A6%E4%BA%88%E7%BE%8E%E5%9C%8B%E8%A3%BD%E9%80%A0%E5%95%86%E9%87%8D%E5%A4%A7%E8%B2%AC%E4%BB%BB-%E5%96%AC%E7%BE%85%E6%A0%B9%E6%89%B9%E4%B8%AD%E5%9C%8B%E8%BB%8A%E6%9B%B4%E5%A5%BD%E6%9B%B4%E4%BE%BF%E5%AE%9C"
-        }
-      ]
-    },
-    {
       "rank": 7,
-      "title": "德國數字化部長警告在人工智慧領域依賴美國和中國",
+      "title": "福島磐城房屋火災2人喪生，無法聯絡70多歲的兄弟姊妹",
       "summary": [
-        "法廣RFI：德國數字化部長警告在人工智慧領域依賴美國和中國"
+        "NHK新聞：福島磐城房屋火災2人喪生，無法聯絡70多歲的兄弟姊妹"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "德國數字化部長警告在人工智慧領域依賴美國和中國",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261226-%E5%BE%B7%E5%9C%8B%E6%95%B8%E5%AD%97%E5%8C%96%E9%83%A8%E9%95%B7%E8%AD%A6%E5%91%8A%E5%9C%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A0%98%E5%9F%9F%E4%BE%9D%E8%B3%B4%E7%BE%8E%E5%9C%8B%E5%92%8C%E4%B8%AD%E5%9C%8B"
+          "source": "NHK新聞",
+          "title": "福島磐城房屋火災2人喪生，無法聯絡70多歲的兄弟姊妹",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98357"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "巴勒斯坦官員告訴 BBC，土耳其因擔心以色列遭到暗殺而將哈馬斯領導人置於保護之下",
+      "title": "意見 |政府兩次為 160 萬退伍軍人支付醫療費用",
       "summary": [
-        "BBC World：巴勒斯坦官員告訴 BBC，土耳其因擔心以色列遭到暗殺而將哈馬斯領導人置於保護之下"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "巴勒斯坦官員告訴 BBC，土耳其因擔心以色列遭到暗殺而將哈馬斯領導人置於保護之下",
-          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美國稱軍事行動為例行公事，川普助手加強對古巴的攻擊力度",
-      "summary": [
-        "Washington Post：美國稱軍事行動為例行公事，川普助手加強對古巴的攻擊力度"
+        "Washington Post：意見 |政府兩次為 160 萬退伍軍人支付醫療費用"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Washington Post",
-          "title": "美國稱軍事行動為例行公事，川普助手加強對古巴的攻擊力度",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZU5zbVIyT3VrRDgwc1Z1c3c0dXN4TkEyelpIakEyUnFGZU1rQVVzUkRGU0hiUHFFY0Q3V0gta1J1VDZmTkZxM3Zxc1BZUnJabkxWOXJfSmRCZjlVY0d2OGRSTVhSNFRRQi00RnZNVU5sN096dzlNVlFXOE9sdlMxVXZXT19nWHIwRV9nWFBYQUxtZlVwOWx4S2NEcVpwQ3dJMThQQmFXMlowWHNlOEpXRW1Lb0trMUw5UXRlb2U3cV85d2FZU1FPMw?oc=5"
+          "title": "意見 |政府兩次為 160 萬退伍軍人支付醫療費用",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZlYThfNUZpM09WZEtRamFCNUd0NGk0aU8zV2M4RlV6d2U3Z3lMd25RLUNNZW5UOGxaYkhrc3hqUXRXZDhDT2pZQlNCUTBLMUpHSkV0dks1cFYwUUc5TFVDWXd3MnlEZ1l6ZjRlczh0ZzNTeGFIeVRheVdXQmRSYzROYUN5ckkyTUUxMFFZZXVNUkVYTFNwcFJVOWRydzY2YjRsbkpycw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "我 45 歲退休，擁有 500 萬美元，沒有任何債務。為什麼我只能證明花錢買商務艙旅行是合理的？",
+      "summary": [
+        "MarketWatch：我 45 歲退休，擁有 500 萬美元，沒有任何債務。為什麼我只能證明花錢買商務艙旅行是合理的？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "MarketWatch",
+          "title": "我 45 歲退休，擁有 500 萬美元，沒有任何債務。為什麼我只能證明花錢買商務艙旅行是合理的？",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMDc2b1V4VXNKSW1ZNHZ6LUFoajhXcnRFWmdKRVBJZkhTcGQwekhGSVN6bFRaSjZwMS04RE1jZWhycEFSM1h6aS1YdkEybUhQZHZpOWxPeHhfSjJnTW02UER4SGMtR0gwSnhXT3VQNVNIdnlMNjVRVjIzMG1NbE5WUW1yZDRReHdiZHVqNzZfd2JWMFZGNU5FZ3hQRFFUalg3OFdneTZhVXhON2t1dWVBUFVPZXJTZk02VU93eWUtcmIwQ1F3XzVKNDcxY05jT2lQTHg1QWd6aGtuRkd1ZUkxQ0hJZ2dlcjVCRjNrV3Z1VUhEcG1sdVN1ZC12WQ?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Anthropic的19%浮動資產被賣空，是SpaceX的六倍",
+      "title": "預測：這就是 SpaceX 股票 2 年後交易的地方",
       "summary": [
-        "Yahoo Finance：Anthropic的19%浮動資產被賣空，是SpaceX的六倍"
+        "Yahoo Finance：預測：這就是 SpaceX 股票 2 年後交易的地方"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Yahoo Finance",
-          "title": "Anthropic的19%浮動資產被賣空，是SpaceX的六倍",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONk9NZkFVbmhzZzFwOTNyQ0txek5tc0VpRkFFUUt1RjBfVmUteFlSWWRQMC1kZmtTNF9UaERfVWF6NnJ6eDRkVGtmODZHMFZYZFhycFl1eXJpeHpVQkhwMnF0ckVRc1pZYzJBYUtNUXdhSXNsVm5abFY3Y3JCY05xaUJOT2JaZXNaV0NDSlJ0UnFQUmtFcE1GczN3?oc=5"
+          "title": "預測：這就是 SpaceX 股票 2 年後交易的地方",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWGlTNzRjRDk3RzVQZFZKM3ZOdUFKR0RxREIxSnBJOFYxUmJiTGszTXpPWGlwYTBIM0pLRDVDQzB2RlY0YkJhUklCem4tdzd0blBjOXJxdkxXQ2hOMnNwVmpJSFNZdjREenZPdTF6RTZkVjJuZVRPbWdiR0lHM2IzT2V3VXF1NDlCaWdHRk56ZmxQNWo1V1BpQXNnYkYyU1IzWHBN?oc=5"
         }
       ]
     }
