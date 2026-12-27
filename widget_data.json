@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 13:56",
+  "updated_at": "2026-12-27 14:26",
   "taiwan": [
     {
       "rank": 1,
@@ -84,27 +84,6 @@
     },
     {
       "rank": 4,
-      "title": "川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州",
-      "summary": [
-        "自由時報：川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州",
-        "經濟日報：川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684734"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州",
-          "url": "https://money.udn.com/money/story/5599/9964095"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "俄無人機闖波蘭空域　北約東翼遭入侵事件頻傳",
       "summary": [
         "自由時報：俄無人機闖波蘭空域　北約東翼遭入侵事件頻傳",
@@ -125,7 +104,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "跛鴨川普任期剩2年 川習還有什麼利益交換空間？專家點出4大方向",
       "summary": [
         "經濟日報：跛鴨川普任期剩2年 川習還有什麼利益交換空間？專家點出4大方向",
@@ -146,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "基輔數千棟公寓斷暖　澤倫斯基示警俄軍跨年前恐大規模攻擊",
       "summary": [
         "自由時報：基輔數千棟公寓斷暖　澤倫斯基示警俄軍跨年前恐大規模攻擊",
@@ -167,7 +146,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
       "summary": [
         "自由時報：真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
@@ -188,7 +167,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "親伊朗民兵要求美使館周邊居民撤離　伊拉克部隊最高戒備",
       "summary": [
         "自由時報：親伊朗民兵要求美使館周邊居民撤離　伊拉克部隊最高戒備",
@@ -209,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
       "summary": [
         "自由時報：美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
@@ -226,6 +205,27 @@
           "source": "經濟日報",
           "title": "美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
           "url": "https://money.udn.com/money/story/5599/9964125"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
+      "summary": [
+        "自由時報：音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
+        "經濟日報：音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684744"
+        },
+        {
+          "source": "經濟日報",
+          "title": "音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
+          "url": "https://money.udn.com/money/story/5599/9964122"
         }
       ]
     }
@@ -302,6 +302,21 @@
     },
     {
       "rank": 4,
+      "title": "中國經濟未來的需求結構",
+      "summary": [
+        "FT中文網：中國經濟未來的需求結構"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "FT中文網",
+          "title": "中國經濟未來的需求結構",
+          "url": "https://www.ftchinese.com/story/7f5f2e32-633a-450b-b83a-8210bb6202e7"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "馬斯克稱 SpaceX 將把兩股股份轉入已認領的美國兒童帳戶",
       "summary": [
         "Investing.com：馬斯克稱 SpaceX 將把兩股股份轉入已認領的美國兒童帳戶"
@@ -316,92 +331,77 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "奈及利亞等待食物和聖誕禮物的21人被人群壓死",
-      "summary": [
-        "BBC World：奈及利亞等待食物和聖誕禮物的21人被人群壓死"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "奈及利亞等待食物和聖誕禮物的21人被人群壓死",
-          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "title": "曼聯陷入困境：另一家英力士俱樂部洛桑為何也陷入谷底",
+      "title": "全球實際房價連續16個季度下跌，中國房價較2021年峰值跌26%",
       "summary": [
-        "The Guardian：曼聯陷入困境：另一家英力士俱樂部洛桑為何也陷入谷底"
+        "法廣RFI：全球實際房價連續16個季度下跌，中國房價較2021年峰值跌26%"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "曼聯陷入困境：另一家英力士俱樂部洛桑為何也陷入谷底",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa2djdlkySzBGeG8wcURBalctWWp5SUFiVGZuc0p2Q0RSNVUycTRVOEZGTW56Wnp6UDU4M3o2Rnh1QmlERFkwU05BZ091ckpITXpWZWQtOW1sRmFqTnBGWXVSR0ZTZ3JhUXh4TDROOU11NkkzVFdFZGFrOUtZYV8xaVBFMFhuYWdEU0xXSHBHRHRxOUlBNmRmNHJwaGx2eTh4X2dEcFVydllzcU40em5DbVh6Tm5pekRMT3Rlcw?oc=5"
+          "source": "法廣RFI",
+          "title": "全球實際房價連續16個季度下跌，中國房價較2021年峰值跌26%",
+          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261226-%E5%85%A8%E7%90%83%E5%AF%A6%E9%9A%9B%E6%88%BF%E5%83%B9%E9%80%A3%E7%BA%8C16%E5%80%8B%E5%AD%A3%E5%BA%A6%E4%B8%8B%E8%B7%8C%EF%BC%8C%E4%B8%AD%E5%9C%8B%E6%88%BF%E5%83%B9%E8%BC%832021%E5%B9%B4%E5%B3%B0%E5%80%BC%E8%B7%8C26"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "我 15 歲的孩子剛剛在他的川普帳戶中獲得了 SpaceX 的股票。為他的未來發揮這份股票禮物的最佳方式是什麼？",
+      "title": "貝魯特聖誕節暫停後真主黨抗議活動再次襲擊機場",
       "summary": [
-        "Yahoo Finance：我 15 歲的孩子剛剛在他的川普帳戶中獲得了 SpaceX 的股票。為他的未來發揮這份股票禮物的最佳方式是什麼？"
+        "BBC World：貝魯特聖誕節暫停後真主黨抗議活動再次襲擊機場"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "我 15 歲的孩子剛剛在他的川普帳戶中獲得了 SpaceX 的股票。為他的未來發揮這份股票禮物的最佳方式是什麼？",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0l0SWl5d1NrQlU4bFo3dG0zbzNWa2taS292YUw0cWlzRExjYTViam4tYUgtY3h1dXBNcWRuRjlnZHFVLWtSbW11NUYyeVpmVTZpUDR6Z0RCbm5GblZzVFZaeGtpTm01RHc4djdiYXpNREZtb0Rrd2ZBSDg1azdhQVZuN1BTX3VPSlUxNHJLVm8?oc=5"
+          "source": "BBC World",
+          "title": "貝魯特聖誕節暫停後真主黨抗議活動再次襲擊機場",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "傑夫貝佐斯 (Jeff Bezos) 的親生父親在亞利桑那州經營一家小型腳踏車店，直到 2012 年才知道他的兒子創立了亞馬遜",
+      "title": "埃弗頓球迷對莫耶斯感到痛苦，薩迪基確保桑德蘭獲勝",
       "summary": [
-        "Yahoo Finance：傑夫貝佐斯 (Jeff Bezos) 的親生父親在亞利桑那州經營一家小型腳踏車店，直到 2012 年才知道他的兒子創立了亞馬遜"
+        "The Guardian：埃弗頓球迷對莫耶斯感到痛苦，薩迪基確保桑德蘭獲勝"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "傑夫貝佐斯 (Jeff Bezos) 的親生父親在亞利桑那州經營一家小型腳踏車店，直到 2012 年才知道他的兒子創立了亞馬遜",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTlhHaFVhcGRyYmxsbXBSQ1g4ZEtlcWhEOHRMc3EzSS1ZbHBxX054S0szQTNQeVp5OVZmNUl6cDhFZHk1Wk9scTFmVWo1MDd3Nm56cWlhLTEzSmVhbkduZjR1WEdEUDlVc0pQLUpmSlVIaW5NSGVmTlNEZm1ZYnctSGxxVG96SkR1S2VidEFtWGJfaFY2UWxkbDZNaE44QQ?oc=5"
+          "source": "The Guardian",
+          "title": "埃弗頓球迷對莫耶斯感到痛苦，薩迪基確保桑德蘭獲勝",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXZZUXF3RDZwY2dvbEdlazlSUlBacU5fSDRqUm5ydTBjOGpQOFY0TzUyX3E4dW9Oemo5OXhrT2dQcnM0cGhTTG9fU0R1YW5NRmFoNzBEZC1yRmIwaTZyblNRRWpVTFhDb3F0NmZlLTJUSGRScGZpcHdUX2VYbk9ZempQM2RHRnlqYnBVMm5TV3FObFh2VFVTOEtZdw?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "億萬富翁亞歷克斯·卡普表示，美國人“不喜歡五個億萬富翁”，儘管他們不賺錢",
+      "title": "軍方稱，明顯的俄羅斯飛彈正飛向芬蘭的軍火庫",
       "summary": [
-        "Yahoo Finance：億萬富翁亞歷克斯·卡普表示，美國人“不喜歡五個億萬富翁”，儘管他們不賺錢"
+        "Washington Post：軍方稱，明顯的俄羅斯飛彈正飛向芬蘭的軍火庫"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "億萬富翁亞歷克斯·卡普表示，美國人“不喜歡五個億萬富翁”，儘管他們不賺錢",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYk1XWHFZN0FnOUJybkpsb05KOTlUeEhGUXp1M05Hajd0MlA0MERYQWFNZkRESTRCSzBjRm01Vy0tLWJEcEY3NmFSTkdSM3JlbGxxS0FPZl9FZzJWSllRMlBIU0FId2ZMeWhjRnBGTUZETjJSUHF6VUpYRU9PNmdyWldBSl9vSVZvN2VhSUFzcloxaVFfYTVUV3VhZUhhSmN2Ync?oc=5"
+          "source": "Washington Post",
+          "title": "軍方稱，明顯的俄羅斯飛彈正飛向芬蘭的軍火庫",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcG9BVnFuTjNzb09ScmxPSW40UmNGdkVzeWxnVXFCcUhhcFpCMm1oYmFzM3BlNUdUSDl0dTdyXzdqQl82aVBGLWQ0bUo2VFBZMlhJQXllQnc0VmNXSkR5MWljNzNUdlhCTUZ5MTJoSWZybjhzSzBxQnZhdi1BTFotbHd4Y1E1YjJlVXpreWVnaHc2aU1tOHNfd1hURlpnWG1CNFNwdkd4Zk5RRVQwTzVwN3NONUxmSTZXay1YNDJGczBDdw?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "顧問推薦的 3 種精明策略：從富人那裡偷東西——你是否在偷偷地剝奪自己的未來？",
+      "title": "聖誕節週六特別優惠",
       "summary": [
-        "Yahoo Finance：顧問推薦的 3 種精明策略：從富人那裡偷東西——你是否在偷偷地剝奪自己的未來？"
+        "Bloomberg Markets：聖誕節週六特別優惠"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "顧問推薦的 3 種精明策略：從富人那裡偷東西——你是否在偷偷地剝奪自己的未來？",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWWJnLXB1bFREZldBYVN2YmRhSUxkRU9Ja0tFeVI1Y2h0b2RRd0dpZjFPWW92eHRXREJOWDVOenBUOVgxOVBpdU5hUm9BcEMxcjdsUXBqMUdjb2lvTWVvb1VzZHppaFBOMVZadThjWFRScEx4S0Zpc0xEbUhBb19KZEtvbGx5ckdiNFluVzFhY3MxU1VEaU9UYmNQcw?oc=5"
+          "source": "Bloomberg Markets",
+          "title": "聖誕節週六特別優惠",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video"
         }
       ]
     }
