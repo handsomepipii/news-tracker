@@ -1,62 +1,8 @@
 {
-  "updated_at": "2026-12-27 23:26",
+  "updated_at": "2026-12-27 23:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "失智新藥2件死亡通報　食藥署：尚無法判定用藥關聯性",
-      "summary": [
-        "自由時報：失智新藥2件死亡通報　食藥署：尚無法判定用藥關聯性",
-        "公視新聞：失智症新藥2件死亡通報 食藥署：需釐清是否與用藥有關",
-        "ETtoday：失智症新藥通報2例死亡　食藥署：須釐清是否和用藥有關"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "失智新藥2件死亡通報　食藥署：尚無法判定用藥關聯性",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5684909"
-        },
-        {
-          "source": "公視新聞",
-          "title": "失智症新藥2件死亡通報 食藥署：需釐清是否與用藥有關",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mM05yN0RyRW5DQ3dnemlneTBRZjNGSk81M0xiUXFtRUxVNTU4elcxMHJCN19xOUhHMmlWMmJiM0NnY1pnN3owbUUtd215UkE?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "失智症新藥通報2例死亡　食藥署：須釐清是否和用藥有關",
-          "url": "https://health.ettoday.net/news/3295573"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "國際大毒梟滲透輝達！高層疑收賄給晶片外媒爆最新內幕- 財經",
-      "summary": [
-        "中時新聞：國際大毒梟滲透輝達！高層疑收賄給晶片外媒爆最新內幕- 財經",
-        "自由時報：英媒：輝達中東供應鏈疑遭滲透　犯罪集團行賄員工換晶片",
-        "經濟日報：英媒：輝達中東供應鏈疑遭滲透　犯罪集團行賄員工換晶片"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "國際大毒梟滲透輝達！高層疑收賄給晶片外媒爆最新內幕- 財經",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHYWdncUhvREp4d0V6bVdLc2w4NmxXRUVjSEhPdG91ZVdmR19IWkU1Nk9KSjJhVHVRUHVVRXlRLUlfekYyZk1VYS1CaVFmS2k4bGlrbXdqbEhfM2pqUFFja0w5SW1zYnV3NFp2dmRB?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "英媒：輝達中東供應鏈疑遭滲透　犯罪集團行賄員工換晶片",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685290"
-        },
-        {
-          "source": "經濟日報",
-          "title": "英媒：輝達中東供應鏈疑遭滲透　犯罪集團行賄員工換晶片",
-          "url": "https://money.udn.com/money/story/5599/9965025"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "寒流持續發威！「今天最低溫6度」晚上依然冷　回溫時間曝",
       "summary": [
         "ETtoday：寒流持續發威！「今天最低溫6度」晚上依然冷　回溫時間曝",
@@ -83,7 +29,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "以色列空襲貝魯特　真主黨證實參謀長身亡",
       "summary": [
         "自由時報：以色列空襲貝魯特　真主黨證實參謀長身亡",
@@ -104,7 +50,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "韓職》王彥程、費爾柴德聯手 韓媒看好臺灣轉播商機",
       "summary": [
         "自由時報：韓職》王彥程、費爾柴德聯手 韓媒看好臺灣轉播商機",
@@ -125,7 +71,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "怕嚇跑觀光客？馬爾地夫急撤回耶誕新年禁令",
       "summary": [
         "自由時報：怕嚇跑觀光客？馬爾地夫急撤回耶誕新年禁令",
@@ -146,7 +92,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "以色列新政府連日打擊真主黨　擊斃參謀長後再空襲黎巴嫩",
       "summary": [
         "自由時報：以色列新政府連日打擊真主黨　擊斃參謀長後再空襲黎巴嫩",
@@ -167,28 +113,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "真主黨支持者封路抗議  貝魯特機場上午暫停航班起降",
-      "summary": [
-        "自由時報：真主黨支持者封路抗議  貝魯特機場上午暫停航班起降",
-        "經濟日報：真主黨支持者封路抗議 貝魯特機場上午暫停航班起降"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "真主黨支持者封路抗議  貝魯特機場上午暫停航班起降",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684925"
-        },
-        {
-          "source": "經濟日報",
-          "title": "真主黨支持者封路抗議 貝魯特機場上午暫停航班起降",
-          "url": "https://money.udn.com/money/story/5599/9964438"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 6,
       "title": "韓國大法院長彈劾案延燒　已22所大學透過譴責決議",
       "summary": [
         "自由時報：韓國大法院長彈劾案延燒　已22所大學透過譴責決議",
@@ -209,7 +134,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "沈伯洋看人神準？網挖出10年前10字評論陶晶瑩驚呼神預言",
       "summary": [
         "自由時報：沈伯洋看人神準？網挖出10年前10字評論陶晶瑩驚呼神預言",
@@ -226,6 +151,69 @@
           "source": "TVBS新聞",
           "title": "沈伯洋10年前早痛批陶晶瑩！昔逼柯瑞「重賽5秒」 網封：最神準預言家",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DaGNhNGRCZ2tEblhabFJ5S2ZzS2V3ZGdkLXZCQ3daZlNOYXE3LWFKMmZ2LTItU1Zxc1lDbHdET0lxRnA3WjU4V3VWMXV6LUpZTm9rRUNiREVOUVRFU0JtTkg4Mm8?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "劉涵竹裸辭主播收入飆逾4倍！驚收「酒店小姐」邀約 一聽大咖名字怕了",
+      "summary": [
+        "自由時報：劉涵竹裸辭主播收入飆逾4倍！驚收「酒店小姐」邀約 一聽大咖名字怕了",
+        "ETtoday：劉涵竹裸辭主播收入飆破昔日4倍！竟被相中演酒店小姐　婉拒原因曝光"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "劉涵竹裸辭主播收入飆逾4倍！驚收「酒店小姐」邀約 一聽大咖名字怕了",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5684965"
+        },
+        {
+          "source": "ETtoday",
+          "title": "劉涵竹裸辭主播收入飆破昔日4倍！竟被相中演酒店小姐　婉拒原因曝光",
+          "url": "https://star.ettoday.net/news/3295451"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "寒流報到！壽山動物園猩猩披毛毯趴趴走　狐獴抱團取暖萌翻遊客",
+      "summary": [
+        "ETtoday：寒流報到！壽山動物園猩猩披毛毯趴趴走　狐獴抱團取暖萌翻遊客",
+        "自由時報：圖輯》冷颼颼！木柵動物園禦寒大作戰 紅毛猩猩抱緊處理  遊客前「放閃」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "寒流報到！壽山動物園猩猩披毛毯趴趴走　狐獴抱團取暖萌翻遊客",
+          "url": "https://pets.ettoday.net/news/3295420"
+        },
+        {
+          "source": "自由時報",
+          "title": "圖輯》冷颼颼！木柵動物園禦寒大作戰 紅毛猩猩抱緊處理  遊客前「放閃」",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5685251"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "影/日本神戶公車爆衝撞大樓！車頭陷進牆內釀15傷 現場畫面曝光",
+      "summary": [
+        "經濟日報：影/日本神戶公車爆衝撞大樓！車頭陷進牆內釀15傷 現場畫面曝光",
+        "自由時報：日本神戶公車撞建物外牆 釀15人受傷"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "影/日本神戶公車爆衝撞大樓！車頭陷進牆內釀15傷 現場畫面曝光",
+          "url": "https://money.udn.com/money/story/5599/9964525"
+        },
+        {
+          "source": "自由時報",
+          "title": "日本神戶公車撞建物外牆 釀15人受傷",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684972"
         }
       ]
     }
@@ -317,91 +305,91 @@
     },
     {
       "rank": 5,
-      "title": "TWICE小分隊MISAMO明年將在日本舉辦8場巡演",
+      "title": "蒂亞科拉音樂會前，喀麥隆體育場發生碾壓，多人死亡",
       "summary": [
-        "韓聯社：TWICE小分隊MISAMO明年將在日本舉辦8場巡演"
+        "BBC World：蒂亞科拉音樂會前，喀麥隆體育場發生碾壓，多人死亡"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "韓聯社",
-          "title": "TWICE小分隊MISAMO明年將在日本舉辦8場巡演",
-          "url": "https://cn.yna.co.kr/view/ACK20261225000900881"
+          "source": "BBC World",
+          "title": "蒂亞科拉音樂會前，喀麥隆體育場發生碾壓，多人死亡",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "指南#275：別聽我們的——這些是 2026 年你最喜歡的電影、音樂和電視",
+      "title": "韓國延世大學稱駭客攻擊暴露了銀行詳細資訊",
       "summary": [
-        "The Guardian：指南#275：別聽我們的——這些是 2026 年你最喜歡的電影、音樂和電視"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "指南#275：別聽我們的——這些是 2026 年你最喜歡的電影、音樂和電視",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMlJpeGk4VVJjR1gyZ0VnVFJ2dm1kb1U1bGU1Q0xLN2NwMm5kQ1p3NDRBaHRqXzVQb1NDV2NERllnMV9kSjY1OEphRXFxMXg5RXFzR0JjM2JpTy14bEpMNEg2MlJGZmlubTNobTZFSENXUUJGbUhoLWhtd2pUTUN2eGtyVXB3Zm8xQy1KamxwYzcyNGlfbWFsT1BQYUQ4LUJidWRUNERJbUNra05zOXNPaXRQYzJYUmtq?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "日本基礎設施“定時炸彈”",
-      "summary": [
-        "Financial Times：日本基礎設施“定時炸彈”"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "日本基礎設施“定時炸彈”",
-          "url": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "日本機器人老闆表示，忘記在工廠的日常工作中使用人形機器人吧",
-      "summary": [
-        "Financial Times：日本機器人老闆表示，忘記在工廠的日常工作中使用人形機器人吧"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "日本機器人老闆表示，忘記在工廠的日常工作中使用人形機器人吧",
-          "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "中國支付帳戶在平安夜遭受網路攻擊：財新",
-      "summary": [
-        "Bloomberg Tech：中國支付帳戶在平安夜遭受網路攻擊：財新"
+        "Bloomberg Tech：韓國延世大學稱駭客攻擊暴露了銀行詳細資訊"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Bloomberg Tech",
-          "title": "中國支付帳戶在平安夜遭受網路攻擊：財新",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+          "title": "韓國延世大學稱駭客攻擊暴露了銀行詳細資訊",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "華爾街銀行正從亞洲市場的劇烈波動中獲利",
+      "summary": [
+        "WSJ Markets：華爾街銀行正從亞洲市場的劇烈波動中獲利"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "華爾街銀行正從亞洲市場的劇烈波動中獲利",
+          "url": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "歷史悠久的百貨公司在 170 年後關閉",
+      "summary": [
+        "Yahoo Finance：歷史悠久的百貨公司在 170 年後關閉"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "歷史悠久的百貨公司在 170 年後關閉",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR1FmTVZNOVFIZFJXdFlTRjdNSXdNV3FpMG1ocFJ5YXFXclM3SEtPeTFOUVR2b3FMYWU4VDRjV1BxVXZfcU9fTTI0QmlfVThfaGU3ZDZMUDZwTUIydm95dmo1ZC1oSElIcHcyWHRDSGx6aUNzbGVBWXhzSm5EeGRJWlpDSFg0WjJtdXdxT28tQmp2dWNuNURjT1VhdGJGa0k?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "中日成為韓國人歲末年初出境遊熱門目的地",
+      "summary": [
+        "韓聯社：中日成為韓國人歲末年初出境遊熱門目的地"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "韓聯社",
+          "title": "中日成為韓國人歲末年初出境遊熱門目的地",
+          "url": "https://cn.yna.co.kr/view/ACK20261227000400881"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "11月份中國工業獲利成長放緩至3個月低點",
+      "title": "近期動盪後市場正在消化銀行獲利",
       "summary": [
-        "Nikkei Asia：11月份中國工業獲利成長放緩至3個月低點"
+        "CNN World：近期動盪後市場正在消化銀行獲利"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Nikkei Asia",
-          "title": "11月份中國工業獲利成長放緩至3個月低點",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelBldFNjT3lqM25FSjgtV0RXNi1yMmVKeTMxWEdyLTZpbDNXN28xYnJMWDZrY2RrNlQ2dlpjcUpKekZnd0U5TDFYM1RqcF9TRXJLdF82NFpfMFdheWdHV3dmbnNhRFBnM1pOODBWUnNGS2lZWmlKN095b090SFk1M1h6RlU5QWJ3cTBrUzN2bVVFWG1yMURZcFpkNVZ0QQ?oc=5"
+          "source": "CNN World",
+          "title": "近期動盪後市場正在消化銀行獲利",
+          "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html"
         }
       ]
     }
