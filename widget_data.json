@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 01:56",
+  "updated_at": "2026-12-28 02:26",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "黃國昌、鄭麗文零互動 李四川：新北藍白合不變",
+      "summary": [
+        "自由時報：黃國昌、鄭麗文零互動 李四川：新北藍白合不變",
+        "關鍵評論網：沈呂百《臺北暗流》：為什麼臺北人記憶中的水路，最後都只叫「瑠公圳」？",
+        "中時新聞：陳明義「跑票」投兒子被送考紀會 李四川緩頰：新北狀況不一樣"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "黃國昌、鄭麗文零互動 李四川：新北藍白合不變",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685120"
+        },
+        {
+          "source": "關鍵評論網",
+          "title": "沈呂百《臺北暗流》：為什麼臺北人記憶中的水路，最後都只叫「瑠公圳」？",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xR3dvU3dmaEw4bGgwOFpGelBlMzM4ZVdSWm9meGpQZGVTTC0yX3k2ekhIbGltT2NmMTgwdURWVU1pNVB4VU12S3VpX21UQnZadzVueg?oc=5"
+        },
+        {
+          "source": "中時新聞",
+          "title": "陳明義「跑票」投兒子被送考紀會 李四川緩頰：新北狀況不一樣",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jNzhqaElyQUJQZDBKLTdsd2NVdUNjQkN4TEdoX1J6bFBidTNEVFZTR0d3ZkliVk9aeC00TzNyWTRFaU1rZFBjWHhHNDRuSEJsRVRHZnpuc19iNzI3Vi0tT2lrRVk1X0I3VU5GQXRB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "天氣／18縣市低溫特報「下探6度」！這天回暖重返26度後、冷氣團再報到又急凍…元旦天氣10日報先看",
       "summary": [
         "今周刊：天氣／18縣市低溫特報「下探6度」！這天回暖重返26度後、冷氣團再報到又急凍…元旦天氣10日報先看",
@@ -56,27 +83,6 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "韓職》王彥程、費爾柴德聯手 韓媒看好臺灣轉播商機",
-      "summary": [
-        "自由時報：韓職》王彥程、費爾柴德聯手 韓媒看好臺灣轉播商機",
-        "ETtoday：李灝宇登大聯盟證明「臺灣人也可以！」　韓媒讚臺灣棒球新驕傲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "韓職》王彥程、費爾柴德聯手 韓媒看好臺灣轉播商機",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5685024"
-        },
-        {
-          "source": "ETtoday",
-          "title": "李灝宇登大聯盟證明「臺灣人也可以！」　韓媒讚臺灣棒球新驕傲",
-          "url": "https://sports.ettoday.net/news/3295456"
-        }
-      ]
-    },
-    {
       "rank": 4,
       "title": "怕嚇跑觀光客？馬爾地夫急撤回耶誕新年禁令",
       "summary": [
@@ -99,90 +105,6 @@
     },
     {
       "rank": 5,
-      "title": "失智症新藥2件死亡通報 食藥署：需釐清是否與用藥有關",
-      "summary": [
-        "公視新聞：失智症新藥2件死亡通報 食藥署：需釐清是否與用藥有關",
-        "ETtoday：失智症新藥通報2例死亡　食藥署：須釐清是否和用藥有關"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公視新聞",
-          "title": "失智症新藥2件死亡通報 食藥署：需釐清是否與用藥有關",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mM05yN0RyRW5DQ3dnemlneTBRZjNGSk81M0xiUXFtRUxVNTU4elcxMHJCN19xOUhHMmlWMmJiM0NnY1pnN3owbUUtd215UkE?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "失智症新藥通報2例死亡　食藥署：須釐清是否和用藥有關",
-          "url": "https://health.ettoday.net/news/3295573"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "AI攻擊央行、減重藥衝擊食品業　Syz列2027年意外情境",
-      "summary": [
-        "自由時報：AI攻擊央行、減重藥衝擊食品業　Syz列2027年意外情境",
-        "經濟日報：AI攻擊央行、減重藥衝擊食品業　Syz列2027年意外情境"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "AI攻擊央行、減重藥衝擊食品業　Syz列2027年意外情境",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685020"
-        },
-        {
-          "source": "經濟日報",
-          "title": "AI攻擊央行、減重藥衝擊食品業　Syz列2027年意外情境",
-          "url": "https://money.udn.com/money/story/5599/9964610"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "2027大預測》AI硬體漲3年後的「泡沫防線」 下一代主角竟是它- 產業",
-      "summary": [
-        "工商時報：2027大預測》AI硬體漲3年後的「泡沫防線」 下一代主角竟是它- 產業",
-        "風傳媒：AI泡沫將在2027年破裂？郭正亮曝3大警訊：美股7巨頭的願景不可能實現 | 林子靖 | 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "2027大預測》AI硬體漲3年後的「泡沫防線」 下一代主角竟是它- 產業",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjWUpDTzd1dzBqSUFlSkxOanpla1F2OVEwSThuRTJVSjZTSVBJcWdMaVptbzBkZHFnamRPVzNudEw4dmZxTEJsU0M0ZlJvQkF4cmRYcHlXb0lZWVFUTmhJ?oc=5"
-        },
-        {
-          "source": "風傳媒",
-          "title": "AI泡沫將在2027年破裂？郭正亮曝3大警訊：美股7巨頭的願景不可能實現 | 林子靖 | 新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TbWF0YmhTWWFzRGhZTHE0d0RQNFJ1b2RwazR5WGpIOEtmZjY4UXlub3RkTDZGNi1XZjJ1YjlXdHRNNkowNEwxVlZnX1BFUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "川普要對古巴動手了？美國軍艦逼近海岸12公里、逾12架空中加油機進駐佛州",
-      "summary": [
-        "鉅亨網：川普要對古巴動手了？美國軍艦逼近海岸12公里、逾12架空中加油機進駐佛州",
-        "風傳媒：川普又準備打仗？稱「未來幾週」決定是否對古巴動武，至少22架加油機進駐佛州| 國際中心| 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "鉅亨網",
-          "title": "川普要對古巴動手了？美國軍艦逼近海岸12公里、逾12架空中加油機進駐佛州",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Xa0tfdXhDZlg0cHpPT1phU3lvaUNPTUktLS1oXzJJRjFxMDA2TmFHQ3hHNHdtZWI4UGpnOHpkS0RKMkNnaTc5YUNWR1FjUGs?oc=5"
-        },
-        {
-          "source": "風傳媒",
-          "title": "川普又準備打仗？稱「未來幾週」決定是否對古巴動武，至少22架加油機進駐佛州| 國際中心| 新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfVnQ5LWI0V1pZVTRSTS1ydzJuOE83NGQ1aUU2czF0ekphUEh4cklOOTFHLUhXWlg1d0hsMFgtX3JKLUlfcHdUSUdqcjAwZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "快訊》大陸首例AI駭客入侵支付系統！逾50家第三方支付淪陷- 國際",
       "summary": [
         "中時新聞：快訊》大陸首例AI駭客入侵支付系統！逾50家第三方支付淪陷- 國際",
@@ -203,7 +125,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 6,
       "title": "全球實質房價連跌16季創紀錄  中國慘況也曝光",
       "summary": [
         "自由時報：全球實質房價連跌16季創紀錄  中國慘況也曝光",
@@ -222,38 +144,95 @@
           "url": "https://money.udn.com/money/story/5599/9965081"
         }
       ]
+    },
+    {
+      "rank": 7,
+      "title": "柯美蘭無法就任黨代表  又遭查2年前政治獻金",
+      "summary": [
+        "自由時報：柯美蘭無法就任黨代表  又遭查2年前政治獻金",
+        "中時新聞：柯美蘭黨代表無法就任 又遭查2年前政治獻金"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "柯美蘭無法就任黨代表  又遭查2年前政治獻金",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5685074"
+        },
+        {
+          "source": "中時新聞",
+          "title": "柯美蘭黨代表無法就任 又遭查2年前政治獻金",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZREdOM1IxblNxclRoaC1sWm1HQTJ6bXk1WHF2Xzk2TlZ4Um1HQU9GZjFQMVQ3bl9CdmlsWU4wUy10RF9DQk5haE5hWC1IcVNMVWVGVGcwZ1ZMcFNTMG5yRFhMYW44ak5xMjVaMk1n?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "華晨宇驚爆肋骨斷裂  忍痛登臺照飆高音 親曝最新傷勢",
+      "summary": [
+        "自由時報：華晨宇驚爆肋骨斷裂  忍痛登臺照飆高音 親曝最新傷勢",
+        "中時新聞：陸歌手華晨宇摔斷肋骨！「需休養3月」全身包緊緊登臺曝現況- 娛樂"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "華晨宇驚爆肋骨斷裂  忍痛登臺照飆高音 親曝最新傷勢",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5685107"
+        },
+        {
+          "source": "中時新聞",
+          "title": "陸歌手華晨宇摔斷肋骨！「需休養3月」全身包緊緊登臺曝現況- 娛樂",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9STkxvWkYyOEFlbVJFOUYzZVdhSDBjNzVRVmtDRGY4MzJyNzh3c3RCSFBTOTg2RHZ0b2ZMdkJKSXFFV0NUTGpTaGJ5TGVsSzc3d2V0dGxZSlVLMEl0d2ktS1kwVktsVkFJV3dnZ0tB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "熱帶氣旋澳洲東北部外海成形　估28日登陸昆士蘭州",
+      "summary": [
+        "自由時報：熱帶氣旋澳洲東北部外海成形　估28日登陸昆士蘭州",
+        "經濟日報：熱帶氣旋澳洲東北部外海成形　估28日登陸昆士蘭州"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "熱帶氣旋澳洲東北部外海成形　估28日登陸昆士蘭州",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685112"
+        },
+        {
+          "source": "經濟日報",
+          "title": "熱帶氣旋澳洲東北部外海成形　估28日登陸昆士蘭州",
+          "url": "https://money.udn.com/money/story/5599/9964789"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "北海道陸別町下探-32度　遊客鼻毛凍得硬邦邦",
+      "summary": [
+        "自由時報：北海道陸別町下探-32度　遊客鼻毛凍得硬邦邦",
+        "經濟日報：北海道陸別町下探-32度　遊客鼻毛凍得硬邦邦"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "北海道陸別町下探-32度　遊客鼻毛凍得硬邦邦",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685142"
+        },
+        {
+          "source": "經濟日報",
+          "title": "北海道陸別町下探-32度　遊客鼻毛凍得硬邦邦",
+          "url": "https://money.udn.com/money/story/5599/9964822"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "根據財新報道，人工智慧驅動的駭客攻擊超過 50 家中國支付公司",
-      "summary": [
-        "Investing.com：根據財新報道，人工智慧驅動的駭客攻擊超過 50 家中國支付公司",
-        "法廣RFI：中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
-        "德國之聲：AI駭客襲擊中國逾50家支付機構"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "根據財新報道，人工智慧驅動的駭客攻擊超過 50 家中國支付公司",
-          "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261227-%E4%B8%AD%E5%9C%8B50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E6%A5%AD%E6%90%8D%E5%A4%B1%E6%95%B8%E7%99%BE%E8%90%AC%E5%85%83"
-        },
-        {
-          "source": "德國之聲",
-          "title": "AI駭客襲擊中國逾50家支付機構",
-          "url": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "韓國青少年集會遊行譴責國會彈劾最高院院長",
       "summary": [
         "韓聯社：韓國青少年集會遊行譴責國會彈劾最高院院長",
@@ -270,6 +249,27 @@
           "source": "NHK新聞",
           "title": "韓國2000多名初高中生示威抗議彈劾最高法院院長動議透過",
           "url": "https://news.web.nhk/newsweb/na/nd-20261227de98616"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
+      "summary": [
+        "法廣RFI：中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
+        "德國之聲：AI駭客襲擊中國逾50家支付機構"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261227-%E4%B8%AD%E5%9C%8B50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E6%A5%AD%E6%90%8D%E5%A4%B1%E6%95%B8%E7%99%BE%E8%90%AC%E5%85%83"
+        },
+        {
+          "source": "德國之聲",
+          "title": "AI駭客襲擊中國逾50家支付機構",
+          "url": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
@@ -311,91 +311,91 @@
     },
     {
       "rank": 5,
-      "title": "日本溫泉：走進「地獄」，體驗延續數百年的養生傳統",
+      "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
       "summary": [
-        "BBC中文：日本溫泉：走進「地獄」，體驗延續數百年的養生傳統"
+        "BBC中文：「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "BBC中文",
-          "title": "日本溫泉：走進「地獄」，體驗延續數百年的養生傳統",
-          "url": "https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad?at_medium=RSS&at_campaign=rss"
+          "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
+          "url": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "韓國新年演出市場精彩紛呈‌ 國內外歌手扎堆開唱",
+      "title": "韓政府上調寒潮災難危機預警至第二級別",
       "summary": [
-        "韓聯社：韓國新年演出市場精彩紛呈‌ 國內外歌手扎堆開唱"
+        "韓聯社：韓政府上調寒潮災難危機預警至第二級別"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "韓聯社",
-          "title": "韓國新年演出市場精彩紛呈‌ 國內外歌手扎堆開唱",
-          "url": "https://cn.yna.co.kr/view/ACK20261227000500881"
+          "title": "韓政府上調寒潮災難危機預警至第二級別",
+          "url": "https://cn.yna.co.kr/view/ACK20261225001200881"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "韓日外長通電話 商定推動下月穿梭外交順利開展",
+      "title": "日本汽車製造商在國內銷售的外國製造汽車雙陣容",
       "summary": [
-        "韓聯社：韓日外長通電話 商定推動下月穿梭外交順利開展"
+        "Nikkei Asia：日本汽車製造商在國內銷售的外國製造汽車雙陣容"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "韓聯社",
-          "title": "韓日外長通電話 商定推動下月穿梭外交順利開展",
-          "url": "https://cn.yna.co.kr/view/ACK20261225001100881"
+          "source": "Nikkei Asia",
+          "title": "日本汽車製造商在國內銷售的外國製造汽車雙陣容",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUTBDX20wSURmNTktRTNjM3RONWZoZVpjMjFLdnVWbDRzOW5Sb20tSzJFY2ZOU3ptZTQ4LWtaeVRxVEV6ZmdZOVFQRXJPdUM4bFBIR0hkWk5MZ1RTNkE5Z1VYX0FQX0U4R1dmYnhCRmFyVjZBc2hvc2o0LTYxV1JYMFBLZXZ0U3pJMjQxdkwzdDdGeE1ReVlwc0VLR0t2dDRYSUE0aVdSRnlyVWhGQWpB?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "終極流口水指南：40 部值得追看的新舊電影和電視節目",
+      "title": "「很冷，或者說很痛苦」北海道陸別市-32.1度",
       "summary": [
-        "The Guardian：終極流口水指南：40 部值得追看的新舊電影和電視節目"
+        "NHK新聞：「很冷，或者說很痛苦」北海道陸別市-32.1度"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "終極流口水指南：40 部值得追看的新舊電影和電視節目",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3MwYTRtQ2pvMTl6ckloZWFJUVppb3M4eGRieEsxWGZGVVdCNkc2RS1SMV9MOEk4dTdoN08zcGF3Qm02VXM2WmpQZE5nU18yakRCUTNLOVV4NWNSY1NwenVFMFpIaXkxUkduNTBSbjhiczJHQXFyUW44VmlPSzk2ZjBKanBhcDN1WG9yaEtoOEJOdVNoT2FFSGtvVnN1NnN0SmM3YWw5NGo1cVBESDdtbGRB?oc=5"
+          "source": "NHK新聞",
+          "title": "「很冷，或者說很痛苦」北海道陸別市-32.1度",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98548"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "2026年中國時政大事盤點",
+      "title": "圖全日本冰舞 木平莉香和西山慎吾奪得首個冠軍",
       "summary": [
-        "FT中文網：2026年中國時政大事盤點"
+        "NHK新聞：圖全日本冰舞 木平莉香和西山慎吾奪得首個冠軍"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "FT中文網",
-          "title": "2026年中國時政大事盤點",
-          "url": "https://www.ftchinese.com/story/953418c3-f769-4fbd-9ca3-e582d56c7291"
+          "source": "NHK新聞",
+          "title": "圖全日本冰舞 木平莉香和西山慎吾奪得首個冠軍",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98562"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "抗議運動擴大權力，塞爾維亞投票選出總統",
+      "title": "Arima Kinen Croix du Nord 贏得賽馬比賽",
       "summary": [
-        "Bloomberg Markets：抗議運動擴大權力，塞爾維亞投票選出總統"
+        "NHK新聞：Arima Kinen Croix du Nord 贏得賽馬比賽"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "抗議運動擴大權力，塞爾維亞投票選出總統",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/serbia-votes-to-pick-president-as-protest-movement-extends-power"
+          "source": "NHK新聞",
+          "title": "Arima Kinen Croix du Nord 贏得賽馬比賽",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98558"
         }
       ]
     }
