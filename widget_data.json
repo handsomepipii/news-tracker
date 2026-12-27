@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 21:26",
+  "updated_at": "2026-12-27 21:56",
   "taiwan": [
     {
       "rank": 1,
@@ -78,27 +78,6 @@
     },
     {
       "rank": 4,
-      "title": "Coinbase證實遭駭竊企業資金　但客戶資產無損",
-      "summary": [
-        "經濟日報：Coinbase證實遭駭竊企業資金　但客戶資產無損",
-        "鉅亨網：Coinbase遭駭客攻擊！約8000萬美元加密資產遭竊 官方：未涉及客戶資金"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "Coinbase證實遭駭竊企業資金　但客戶資產無損",
-          "url": "https://money.udn.com/money/story/123398/9964227"
-        },
-        {
-          "source": "鉅亨網",
-          "title": "Coinbase遭駭客攻擊！約8000萬美元加密資產遭竊 官方：未涉及客戶資金",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiemJMazRNTDhWT2NnWU1Qb3lTajhuQlB6bmQxN29WN1R4ck5WcEhTWW9qdEpBaUtXR1lCSmVNZjk2b1cxSm94MmI5bEdhYzg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "跛鴨川普任期剩2年 川習還有什麼利益交換空間？專家點出4大方向",
       "summary": [
         "經濟日報：跛鴨川普任期剩2年 川習還有什麼利益交換空間？專家點出4大方向",
@@ -119,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "金色早報丨Coinbase重申使用者資產未受影響 德媒：幣安創始人CZ身家超越中本聰",
       "summary": [
         "鉅亨網：金色早報丨Coinbase重申使用者資產未受影響 德媒：幣安創始人CZ身家超越中本聰",
@@ -140,28 +119,28 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "快訊／三重大都會公園旁車禍！男騎士逆騎遭撞噴　車斷兩截送醫不治",
+      "rank": 6,
+      "title": "怕嚇跑觀光客？馬爾地夫急撤回耶誕新年禁令",
       "summary": [
-        "ETtoday：快訊／三重大都會公園旁車禍！男騎士逆騎遭撞噴　車斷兩截送醫不治",
-        "TVBS新聞：三重大都會公園旁嚴重車禍！男騎士逆向撞小黃「口鼻大量出血」送醫亡"
+        "自由時報：怕嚇跑觀光客？馬爾地夫急撤回耶誕新年禁令",
+        "經濟日報：禁慶祝耶誕和新年遭美官員批影響觀光　馬爾地夫撤銷禁令"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "快訊／三重大都會公園旁車禍！男騎士逆騎遭撞噴　車斷兩截送醫不治",
-          "url": "https://www.ettoday.net/news/20261227/3295342.htm"
+          "source": "自由時報",
+          "title": "怕嚇跑觀光客？馬爾地夫急撤回耶誕新年禁令",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685153"
         },
         {
-          "source": "TVBS新聞",
-          "title": "三重大都會公園旁嚴重車禍！男騎士逆向撞小黃「口鼻大量出血」送醫亡",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SNHEzZU5TbE9lYWtJa1EtaHZuMV91cTJXQVMzRUNGaExRYUlIcDJqdERSMS1wTFVjOFZOV21KdlNTaWk4UzQxb2NQa0EyNkE?oc=5"
+          "source": "經濟日報",
+          "title": "禁慶祝耶誕和新年遭美官員批影響觀光　馬爾地夫撤銷禁令",
+          "url": "https://money.udn.com/money/story/5599/9965099"
         }
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美國協助多明尼加扣押運油船　阻止燃料運往古巴",
       "summary": [
         "自由時報：美國協助多明尼加扣押運油船　阻止燃料運往古巴",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "七王爺靈籤紅到中國！「準到不敢再測」怕爆：所有東西都靈驗",
       "summary": [
         "ETtoday：七王爺靈籤紅到中國！「準到不敢再測」怕爆：所有東西都靈驗",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "高雄路竹透天厝陷火海 4人受困救出 屋主痛哭｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
       "summary": [
         "TVBS新聞：高雄路竹透天厝陷火海 4人受困救出 屋主痛哭｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
@@ -220,6 +199,27 @@
           "source": "自由時報",
           "title": "高雄路竹區透天厝起火　4人受困獲救其中1人送醫",
           "url": "https://news.ltn.com.tw/news/society/breakingnews/5684855"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "真主黨支持者封路抗議  貝魯特機場上午暫停航班起降",
+      "summary": [
+        "自由時報：真主黨支持者封路抗議  貝魯特機場上午暫停航班起降",
+        "經濟日報：真主黨支持者封路抗議 貝魯特機場上午暫停航班起降"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "真主黨支持者封路抗議  貝魯特機場上午暫停航班起降",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684925"
+        },
+        {
+          "source": "經濟日報",
+          "title": "真主黨支持者封路抗議 貝魯特機場上午暫停航班起降",
+          "url": "https://money.udn.com/money/story/5599/9964438"
         }
       ]
     }
@@ -317,21 +317,6 @@
     },
     {
       "rank": 5,
-      "title": "當地巴士撞上公寓外牆 神戶多人受傷",
-      "summary": [
-        "NHK新聞：當地巴士撞上公寓外牆 神戶多人受傷"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "當地巴士撞上公寓外牆 神戶多人受傷",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98440"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
       "summary": [
         "BBC中文：從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？"
@@ -346,7 +331,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "韓國共22所高校學生會透過決議反對彈劾最高院長",
       "summary": [
         "韓聯社：韓國共22所高校學生會透過決議反對彈劾最高院長"
@@ -361,7 +346,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "倫敦數百條街道被淹沒，聖誕節當天騎車高峰期——圖片中",
       "summary": [
         "The Guardian：倫敦數百條街道被淹沒，聖誕節當天騎車高峰期——圖片中"
@@ -376,7 +361,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "您的家庭保險索賠被拒絕。這是下一步該做什麼。",
       "summary": [
         "WSJ Markets：您的家庭保險索賠被拒絕。這是下一步該做什麼。"
@@ -391,7 +376,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "忘記七俠吧。華爾街將人工智慧巨頭捧為 2027 年科技領域冠軍。",
       "summary": [
         "WSJ Markets：忘記七俠吧。華爾街將人工智慧巨頭捧為 2027 年科技領域冠軍。"
@@ -402,6 +387,21 @@
           "source": "WSJ Markets",
           "title": "忘記七俠吧。華爾街將人工智慧巨頭捧為 2027 年科技領域冠軍。",
           "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "熱愛風險的雷曼校友席捲倫敦金融界",
+      "summary": [
+        "WSJ Markets：熱愛風險的雷曼校友席捲倫敦金融界"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "熱愛風險的雷曼校友席捲倫敦金融界",
+          "url": "https://www.wsj.com/finance/investing/the-risk-loving-lehman-alums-taking-london-finance-by-storm-3aa6df21?mod=rss_markets_main"
         }
       ]
     }
