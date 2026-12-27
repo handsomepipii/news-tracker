@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 09:58",
+  "updated_at": "2026-12-27 10:25",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
+      "summary": [
+        "自由時報：青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
+        "經濟日報：青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
+        "ETtoday：沙烏地攔截「青年運動」飛彈！殘骸仍墜落首都利雅德　釀2死24傷"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684748"
+        },
+        {
+          "source": "經濟日報",
+          "title": "青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
+          "url": "https://money.udn.com/money/story/5599/9964146"
+        },
+        {
+          "source": "ETtoday",
+          "title": "沙烏地攔截「青年運動」飛彈！殘骸仍墜落首都利雅德　釀2死24傷",
+          "url": "https://www.ettoday.net/news/20261227/3295345.htm"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州",
       "summary": [
         "自由時報：川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州",
@@ -50,7 +77,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "俄無人機闖波蘭空域　北約東翼遭入侵事件頻傳",
       "summary": [
         "自由時報：俄無人機闖波蘭空域　北約東翼遭入侵事件頻傳",
@@ -71,91 +98,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "日本最強寒流擾亂歲末交通　逾200航班取消、北海道鐵路大亂",
-      "summary": [
-        "自由時報：日本最強寒流擾亂歲末交通　逾200航班取消、北海道鐵路大亂",
-        "經濟日報：日本最強寒流擾亂歲末交通　逾200航班取消、北海道鐵路大亂"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "日本最強寒流擾亂歲末交通　逾200航班取消、北海道鐵路大亂",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684687"
-        },
-        {
-          "source": "經濟日報",
-          "title": "日本最強寒流擾亂歲末交通　逾200航班取消、北海道鐵路大亂",
-          "url": "https://money.udn.com/money/story/5599/9963912"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "俄烏耶誕停火結束　俄羅斯發射飛彈襲基輔釀1死",
-      "summary": [
-        "自由時報：俄烏耶誕停火結束　俄羅斯發射飛彈襲基輔釀1死",
-        "經濟日報：俄烏耶誕停火結束　俄羅斯發射飛彈襲基輔釀1死"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "俄烏耶誕停火結束　俄羅斯發射飛彈襲基輔釀1死",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684682"
-        },
-        {
-          "source": "經濟日報",
-          "title": "俄烏耶誕停火結束　俄羅斯發射飛彈襲基輔釀1死",
-          "url": "https://money.udn.com/money/story/5599/9963902"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "「向臺灣人低頭道歉」！南韓跑者公開發文　痛批同鄉臺北馬作弊",
-      "summary": [
-        "ETtoday：「向臺灣人低頭道歉」！南韓跑者公開發文　痛批同鄉臺北馬作弊",
-        "中時新聞：韓網紅臺北馬鬼切騙獎牌！同鄉跑者寫信「向臺灣人低頭致歉」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "「向臺灣人低頭道歉」！南韓跑者公開發文　痛批同鄉臺北馬作弊",
-          "url": "https://www.ettoday.net/news/20261226/3295271.htm"
-        },
-        {
-          "source": "中時新聞",
-          "title": "韓網紅臺北馬鬼切騙獎牌！同鄉跑者寫信「向臺灣人低頭致歉」",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wTDhZbmNWX3lDSXMtbk02b3FXX2FlaEZrbGcyUVNMSTN1Tll1ODlaamlnRzdDbldMYldSOEIzOHdxdGRDQW1pT3B4bzRhMlVFWmp1TkdjMVhjTjRpai1Ma0lRVVRIaWtPalh0Ukh3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "寒流冰封東亞！「綿延數千公里」震撼畫面曝　明將轉乾冷",
-      "summary": [
-        "ETtoday：寒流冰封東亞！「綿延數千公里」震撼畫面曝　明將轉乾冷",
-        "自由時報：《臺北時報》 寒流持續，太平山積雪"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "寒流冰封東亞！「綿延數千公里」震撼畫面曝　明將轉乾冷",
-          "url": "https://www.ettoday.net/news/20261226/3295266.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "《臺北時報》 寒流持續，太平山積雪",
-          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684693"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "奈及利亞耶誕節食物發放再傳踩踏　至少20名婦女喪生",
       "summary": [
         "自由時報：奈及利亞耶誕節食物發放再傳踩踏　至少20名婦女喪生",
@@ -176,7 +119,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "基輔數千棟公寓斷暖　澤倫斯基示警俄軍跨年前恐大規模攻擊",
       "summary": [
         "自由時報：基輔數千棟公寓斷暖　澤倫斯基示警俄軍跨年前恐大規模攻擊",
@@ -197,7 +140,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
       "summary": [
         "自由時報：真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
@@ -216,27 +159,90 @@
           "url": "https://money.udn.com/money/story/5599/9964104"
         }
       ]
+    },
+    {
+      "rank": 8,
+      "title": "親伊朗民兵要求美使館周邊居民撤離　伊拉克部隊最高戒備",
+      "summary": [
+        "自由時報：親伊朗民兵要求美使館周邊居民撤離　伊拉克部隊最高戒備",
+        "經濟日報：親伊朗民兵要求美使館周邊居民撤離　伊拉克部隊最高戒備"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "親伊朗民兵要求美使館周邊居民撤離　伊拉克部隊最高戒備",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684742"
+        },
+        {
+          "source": "經濟日報",
+          "title": "親伊朗民兵要求美使館周邊居民撤離　伊拉克部隊最高戒備",
+          "url": "https://money.udn.com/money/story/5599/9964112"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
+      "summary": [
+        "自由時報：美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
+        "經濟日報：美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684745"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
+          "url": "https://money.udn.com/money/story/5599/9964125"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
+      "summary": [
+        "自由時報：音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
+        "經濟日報：音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684744"
+        },
+        {
+          "source": "經濟日報",
+          "title": "音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
+          "url": "https://money.udn.com/money/story/5599/9964122"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "芬蘭在擊落可疑飛彈幾天後指控俄羅斯侵犯領空",
+      "title": "Coinbase 稱駭客利用漏洞竊取公司現金",
       "summary": [
-        "BBC World：芬蘭在擊落可疑飛彈幾天後指控俄羅斯侵犯領空",
-        "Washington Post：軍方稱，明顯的俄羅斯飛彈正飛向芬蘭的軍火庫"
+        "Investing.com：Coinbase 稱駭客利用漏洞竊取公司現金",
+        "Yahoo Finance：駭客竊取「少量」企業現金，Coinbase 遭受重創"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "BBC World",
-          "title": "芬蘭在擊落可疑飛彈幾天後指控俄羅斯侵犯領空",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+          "source": "Investing.com",
+          "title": "Coinbase 稱駭客利用漏洞竊取公司現金",
+          "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169"
         },
         {
-          "source": "Washington Post",
-          "title": "軍方稱，明顯的俄羅斯飛彈正飛向芬蘭的軍火庫",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcG9BVnFuTjNzb09ScmxPSW40UmNGdkVzeWxnVXFCcUhhcFpCMm1oYmFzM3BlNUdUSDl0dTdyXzdqQl82aVBGLWQ0bUo2VFBZMlhJQXllQnc0VmNXSkR5MWljNzNUdlhCTUZ5MTJoSWZybjhzSzBxQnZhdi1BTFotbHd4Y1E1YjJlVXpreWVnaHc2aU1tOHNfd1hURlpnWG1CNFNwdkd4Zk5RRVQwTzVwN3NONUxmSTZXay1YNDJGczBDdw?oc=5"
+          "source": "Yahoo Finance",
+          "title": "駭客竊取「少量」企業現金，Coinbase 遭受重創",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5"
         }
       ]
     },
@@ -299,91 +305,91 @@
     },
     {
       "rank": 5,
-      "title": "SpaceX：烏克蘭無人機未獲得使用Starlink和Starshield服務的許可權",
+      "title": "從削減經費到施壓媒體 AfD上臺後公民社會如何抵抗？",
       "summary": [
-        "德國之聲：SpaceX：烏克蘭無人機未獲得使用Starlink和Starshield服務的許可權"
+        "德國之聲：從削減經費到施壓媒體 AfD上臺後公民社會如何抵抗？"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "德國之聲",
-          "title": "SpaceX：烏克蘭無人機未獲得使用Starlink和Starshield服務的許可權",
-          "url": "https://www.dw.com/zh/spacex：乌克兰无人机未获得使用starlink和starshield服务的权限/a-80292515?maca=chi-rss-chi-all-1127-rdf"
+          "title": "從削減經費到施壓媒體 AfD上臺後公民社會如何抵抗？",
+          "url": "https://www.dw.com/zh/从削减经费到施压媒体-afd上台后公民社会如何抵抗？/a-80298303?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "愛情是盲目的 南非引發關於支付聘金的爭論",
+      "title": "荷蘭法院下令停售Meta智慧眼鏡",
       "summary": [
-        "BBC World：愛情是盲目的 南非引發關於支付聘金的爭論"
+        "德國之聲：荷蘭法院下令停售Meta智慧眼鏡"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC World",
-          "title": "愛情是盲目的 南非引發關於支付聘金的爭論",
-          "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss"
+          "source": "德國之聲",
+          "title": "荷蘭法院下令停售Meta智慧眼鏡",
+          "url": "https://www.dw.com/zh/荷兰法院下令停售meta智能眼镜/a-80292584?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "父權制的一年：令人髮指的龍蝦沙拉、難以捉摸的愛潑斯坦檔案以及普遍存在的厭女症 |阿爾瓦·馬哈達維",
+      "title": "大雪專家：“有被困在幾釐米厚的壓實雪路上的風險。”",
       "summary": [
-        "The Guardian：父權制的一年：令人髮指的龍蝦沙拉、難以捉摸的愛潑斯坦檔案以及普遍存在的厭女症 |阿爾瓦·馬哈達維"
+        "NHK新聞：大雪專家：“有被困在幾釐米厚的壓實雪路上的風險。”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "父權制的一年：令人髮指的龍蝦沙拉、難以捉摸的愛潑斯坦檔案以及普遍存在的厭女症 |阿爾瓦·馬哈達維",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbjVyVWJUSGw3YXFpbHBNdm84aTlmQW5EMXVtNVFtUnczV0lVRDVBZjQ3OFVpbGp2RnYydlZBOFF2bTl2M3RoQ3B5N3N0eGlkQUQyVTJXQUMtbDdaMEFwWjJwQ2JEYmdkSThIS254cDYxRWNVN3F4SjMzZ296bnZDemoxMA?oc=5"
+          "source": "NHK新聞",
+          "title": "大雪專家：“有被困在幾釐米厚的壓實雪路上的風險。”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261226de98299"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "完美聖誕剩菜三明治的藝術|廚房幫手",
+      "title": "如果人工智慧這麼好，為什麼沒有人使用它？ |愛德華多·波特",
       "summary": [
-        "The Guardian：完美聖誕剩菜三明治的藝術|廚房幫手"
+        "The Guardian：如果人工智慧這麼好，為什麼沒有人使用它？ |愛德華多·波特"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "完美聖誕剩菜三明治的藝術|廚房幫手",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamhJOXhpaTQxMmh4aVg4bEpLZ2pwUTU5TWoyMEJlOVl0QXIwWVdmTlBqTXRFanExbTN1VUtrT0p3M201V2poRlVZRUc5WXg5eTZMUHhITDA5WFN2NFZndFlIYlg5WDBvbEJjelZHellXWDQyQ0F4VzlHS24wbG5Id1RnaHdEdFNBc1hGTXNieWVjZjdBRzlaOVFYc2Q?oc=5"
+          "title": "如果人工智慧這麼好，為什麼沒有人使用它？ |愛德華多·波特",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "一名大規模槍擊倖存者將就任內華達州全州辦公室",
+      "title": "從人工智慧崩潰到厄爾尼諾現象：2027 年全球經濟面臨的五種威脅",
       "summary": [
-        "Washington Post：一名大規模槍擊倖存者將就任內華達州全州辦公室"
+        "The Guardian：從人工智慧崩潰到厄爾尼諾現象：2027 年全球經濟面臨的五種威脅"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "一名大規模槍擊倖存者將就任內華達州全州辦公室",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdzZtdGhoUjNKQzFNaGhLNnhSODZUQjU0ZkY0Wk1TUzgtRzVLVURwSmdrdUdYSVM0SHBpbmZRSWY2ZXJiZ19naFlvMWJPZHd6azMyVWpmMnNYNGNFSVhDX1NnU2p0a2ZtUWpBYmhGd2hBM1IxY0h3U2F3WnEwU0cxSlpIX2dvTS1HVUVMNGNaMklNZmNXc3FGa2loU3lKU0o3ZWlpUDA5Y2doOE9aWU96QWRla0lpcGJGZnJIMmZhcmFmVzBy?oc=5"
+          "source": "The Guardian",
+          "title": "從人工智慧崩潰到厄爾尼諾現象：2027 年全球經濟面臨的五種威脅",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelJwX29GU0Z6UVhLSE9SXzZNLXJUM0lIUFM2NFVwTFIxelljUTBDUzFwM0JRWGRFSk5JYXZTeXVDRzk4QVZ4dS1RdUtBUWRhOGRFOGlQM2pMMTBnLUFLckhOTkZmekVuS3labExrNlkwWUwtMEdJekNEcF9fUXlDamx0RVF2OHJWSTNIcUNYd2hvd1FGVFFaOQ?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "這事就由我決定吧！我們應該帶著兩個孩子離開紐約到鄉村生活嗎？",
+      "title": "MLB 勞資糾紛威脅 2027 年棒球賽季",
       "summary": [
-        "CNBC：這事就由我決定吧！我們應該帶著兩個孩子離開紐約到鄉村生活嗎？"
+        "Bloomberg Markets：MLB 勞資糾紛威脅 2027 年棒球賽季"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "CNBC",
-          "title": "這事就由我決定吧！我們應該帶著兩個孩子離開紐約到鄉村生活嗎？",
-          "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html"
+          "source": "Bloomberg Markets",
+          "title": "MLB 勞資糾紛威脅 2027 年棒球賽季",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video"
         }
       ]
     }
