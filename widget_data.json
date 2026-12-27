@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 17:26",
+  "updated_at": "2026-12-27 17:56",
   "taiwan": [
     {
       "rank": 1,
@@ -147,48 +147,6 @@
     },
     {
       "rank": 7,
-      "title": "美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
-      "summary": [
-        "自由時報：美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
-        "經濟日報：美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684745"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事幹預",
-          "url": "https://money.udn.com/money/story/5599/9964125"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
-      "summary": [
-        "自由時報：音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
-        "經濟日報：音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684744"
-        },
-        {
-          "source": "經濟日報",
-          "title": "音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
-          "url": "https://money.udn.com/money/story/5599/9964122"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "以軍空襲貝魯特鎖定真主黨參謀長　死訊尚待確認",
       "summary": [
         "自由時報：以軍空襲貝魯特鎖定真主黨參謀長　死訊尚待確認",
@@ -209,7 +167,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "羅馬抗通膨觀光熱度不減  耶誕跨年預計吸客逾81萬人",
       "summary": [
         "自由時報：羅馬抗通膨觀光熱度不減  耶誕跨年預計吸客逾81萬人",
@@ -226,6 +184,48 @@
           "source": "經濟日報",
           "title": "羅馬抗通膨觀光熱度不減 耶誕跨年預計吸客逾81萬人",
           "url": "https://money.udn.com/money/story/5599/9964165"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
+      "summary": [
+        "自由時報：美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
+        "經濟日報：美大批軍機船艦逼近古巴　外界揣測動武可能性增加"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684772"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美大批軍機船艦逼近古巴　外界揣測動武可能性增加",
+          "url": "https://money.udn.com/money/story/5599/9964175"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "俄烏戰爭意見分歧　歐安組織未來4年主席國終敲定",
+      "summary": [
+        "自由時報：俄烏戰爭意見分歧　歐安組織未來4年主席國終敲定",
+        "經濟日報：俄烏戰爭意見分歧　歐安組織未來4年主席國終敲定"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "俄烏戰爭意見分歧　歐安組織未來4年主席國終敲定",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5684804"
+        },
+        {
+          "source": "經濟日報",
+          "title": "俄烏戰爭意見分歧　歐安組織未來4年主席國終敲定",
+          "url": "https://money.udn.com/money/story/5599/9964206"
         }
       ]
     }
@@ -260,6 +260,33 @@
     },
     {
       "rank": 2,
+      "title": "根據財新報道，人工智慧驅動的駭客攻擊超過 50 家中國支付公司",
+      "summary": [
+        "Investing.com：根據財新報道，人工智慧驅動的駭客攻擊超過 50 家中國支付公司",
+        "法廣RFI：中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
+        "德國之聲：AI駭客襲擊中國逾50家支付機構"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "根據財新報道，人工智慧驅動的駭客攻擊超過 50 家中國支付公司",
+          "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261227-%E4%B8%AD%E5%9C%8B50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E6%A5%AD%E6%90%8D%E5%A4%B1%E6%95%B8%E7%99%BE%E8%90%AC%E5%85%83"
+        },
+        {
+          "source": "德國之聲",
+          "title": "AI駭客襲擊中國逾50家支付機構",
+          "url": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "Coinbase 稱駭客利用漏洞竊取公司現金",
       "summary": [
         "Investing.com：Coinbase 稱駭客利用漏洞竊取公司現金",
@@ -280,7 +307,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "SK海力士開始量產下一代HBM4E晶片",
       "summary": [
         "Investing.com：SK海力士開始量產下一代HBM4E晶片",
@@ -301,28 +328,28 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "根據財新報道，人工智慧驅動的駭客攻擊超過 50 家中國支付公司",
+      "rank": 5,
+      "title": "以色列在貝魯特附近殺死真主黨軍事指揮官",
       "summary": [
-        "Investing.com：根據財新報道，人工智慧驅動的駭客攻擊超過 50 家中國支付公司",
-        "法廣RFI：中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元"
+        "Investing.com：以色列在貝魯特附近殺死真主黨軍事指揮官",
+        "Financial Times：隨著針對艾森科特政府的抗議活動爆發，以色列殺死了真主黨指揮官"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Investing.com",
-          "title": "根據財新報道，人工智慧驅動的駭客攻擊超過 50 家中國支付公司",
-          "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
+          "title": "以色列在貝魯特附近殺死真主黨軍事指揮官",
+          "url": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182"
         },
         {
-          "source": "法廣RFI",
-          "title": "中國50多家第三方支付機構遭駭客AI入侵，有企業損失數百萬元",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261227-%E4%B8%AD%E5%9C%8B50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E6%A5%AD%E6%90%8D%E5%A4%B1%E6%95%B8%E7%99%BE%E8%90%AC%E5%85%83"
+          "source": "Financial Times",
+          "title": "隨著針對艾森科特政府的抗議活動爆發，以色列殺死了真主黨指揮官",
+          "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "中國經濟未來的需求結構",
       "summary": [
         "FT中文網：中國經濟未來的需求結構"
@@ -337,7 +364,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "韓國西南部海域兩船相撞致重油洩漏",
       "summary": [
         "韓聯社：韓國西南部海域兩船相撞致重油洩漏"
@@ -352,7 +379,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "韓國共22所高校學生會透過決議反對彈劾最高院長",
       "summary": [
         "韓聯社：韓國共22所高校學生會透過決議反對彈劾最高院長"
@@ -367,7 +394,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "馬斯克稱 SpaceX 將把兩股股份轉入已認領的美國兒童帳戶",
       "summary": [
         "Investing.com：馬斯克稱 SpaceX 將把兩股股份轉入已認領的美國兒童帳戶"
@@ -382,32 +409,17 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "特朗普考慮對古巴動武 美軍近20架空中加油機向佛羅裡達州集結",
-      "summary": [
-        "法廣RFI：特朗普考慮對古巴動武 美軍近20架空中加油機向佛羅裡達州集結"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "特朗普考慮對古巴動武 美軍近20架空中加油機向佛羅裡達州集結",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261226-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E6%85%AE%E5%B0%8D%E5%8F%A4%E5%B7%B4%E5%8B%95%E6%AD%A6-%E7%BE%8E%E8%BB%8D%E8%BF%9120%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%A9%9F%E5%90%91%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%E9%9B%86%E7%B5%90"
-        }
-      ]
-    },
-    {
       "rank": 10,
-      "title": "波蘭稱一架俄羅斯無人機侵犯其領空並墜毀",
+      "title": "JR橫須賀線全線停止運營",
       "summary": [
-        "法廣RFI：波蘭稱一架俄羅斯無人機侵犯其領空並墜毀"
+        "NHK新聞：JR橫須賀線全線停止運營"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "波蘭稱一架俄羅斯無人機侵犯其領空並墜毀",
-          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261226-%E6%B3%A2%E8%98%AD%E7%A8%B1%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BE%85%E6%96%AF%E7%84%A1%E4%BA%BA%E6%A9%9F%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A0%98%E7%A9%BA%E4%B8%A6%E5%A2%9C%E6%AF%80"
+          "source": "NHK新聞",
+          "title": "JR橫須賀線全線停止運營",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261227de98389"
         }
       ]
     }
