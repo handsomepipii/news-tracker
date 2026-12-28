@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 04:56",
+  "updated_at": "2026-12-29 05:26",
   "taiwan": [
     {
       "rank": 1,
@@ -67,28 +67,28 @@
     },
     {
       "rank": 3,
-      "title": "川普：美預計不再攻擊古巴　若遭報復另當別論",
+      "title": "美軍攻擊古巴　川普：確保美國在西半球不受威脅",
       "summary": [
-        "自由時報：川普：美預計不再攻擊古巴　若遭報復另當別論",
-        "經濟日報：川普：美預計不再攻擊古巴　若遭報復另當別論",
-        "ETtoday：川普自豪空襲古巴「無懈可擊」！遭追問有無攻擊證據認了：沒有"
+        "自由時報：美軍攻擊古巴　川普：確保美國在西半球不受威脅",
+        "ETtoday：川普自豪空襲古巴「無懈可擊」！遭追問有無攻擊證據認了：沒有",
+        "經濟日報：美軍攻擊古巴　川普：確保美國在西半球不受威脅"
       ],
       "media_count": 3,
       "links": [
         {
           "source": "自由時報",
-          "title": "川普：美預計不再攻擊古巴　若遭報復另當別論",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686028"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普：美預計不再攻擊古巴　若遭報復另當別論",
-          "url": "https://money.udn.com/money/story/5599/9966716"
+          "title": "美軍攻擊古巴　川普：確保美國在西半球不受威脅",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686358"
         },
         {
           "source": "ETtoday",
           "title": "川普自豪空襲古巴「無懈可擊」！遭追問有無攻擊證據認了：沒有",
           "url": "https://www.ettoday.net/news/20261228/3296184.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美軍攻擊古巴　川普：確保美國在西半球不受威脅",
+          "url": "https://money.udn.com/money/story/5599/9967439"
         }
       ]
     },
@@ -175,27 +175,6 @@
     },
     {
       "rank": 7,
-      "title": "美軍襲古巴照片曝光 哈瓦那民眾：被多次爆炸聲驚醒",
-      "summary": [
-        "經濟日報：美軍襲古巴照片曝光 哈瓦那民眾：被多次爆炸聲驚醒",
-        "自由時報：美國攻擊哈瓦那　古巴官媒首度證實"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美軍襲古巴照片曝光 哈瓦那民眾：被多次爆炸聲驚醒",
-          "url": "https://money.udn.com/money/story/5599/9966689"
-        },
-        {
-          "source": "自由時報",
-          "title": "美國攻擊哈瓦那　古巴官媒首度證實",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686198"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "古巴總統駁斥美國動武正當性 願避免軍事情勢升級",
       "summary": [
         "自由時報：古巴總統駁斥美國動武正當性 願避免軍事情勢升級",
@@ -216,7 +195,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "美攻擊哈瓦那軍事設施　古巴宣佈與美斷交",
       "summary": [
         "自由時報：美攻擊哈瓦那軍事設施　古巴宣佈與美斷交",
@@ -237,23 +216,44 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "美軍精準打擊古巴軍事設施 魯比歐陪同川普坐鎮佛州督戰",
+      "rank": 9,
+      "title": "川普下令襲擊古巴 美議員抨擊",
       "summary": [
-        "自由時報：美軍精準打擊古巴軍事設施 魯比歐陪同川普坐鎮佛州督戰",
-        "經濟日報：美摧毀哈瓦那軍事設施　古巴裔眾議員稱完全支援川普"
+        "經濟日報：川普下令襲擊古巴 美議員抨擊",
+        "自由時報：川普攻擊古巴凸顯「唐羅主義」決心 中國西半球影響力再受挫"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普下令襲擊古巴 美議員抨擊",
+          "url": "https://money.udn.com/money/story/5599/9966867"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普攻擊古巴凸顯「唐羅主義」決心 中國西半球影響力再受挫",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686313"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "消基會籲叫車平臺動態計價納監理　交通部：納入機制審議",
+      "summary": [
+        "自由時報：消基會籲叫車平臺動態計價納監理　交通部：納入機制審議",
+        "ETtoday：消基會籲強化叫車平臺動態費率審查　交通部將納入審議"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "美軍精準打擊古巴軍事設施 魯比歐陪同川普坐鎮佛州督戰",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685994"
+          "title": "消基會籲叫車平臺動態計價納監理　交通部：納入機制審議",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5686168"
         },
         {
-          "source": "經濟日報",
-          "title": "美摧毀哈瓦那軍事設施　古巴裔眾議員稱完全支援川普",
-          "url": "https://money.udn.com/money/story/5599/9966774"
+          "source": "ETtoday",
+          "title": "消基會籲強化叫車平臺動態費率審查　交通部將納入審議",
+          "url": "https://www.ettoday.net/news/20261228/3296078.htm"
         }
       ]
     }
@@ -298,33 +298,6 @@
     },
     {
       "rank": 2,
-      "title": "美國打擊古巴，股市期貨下跌，美元上漲",
-      "summary": [
-        "Bloomberg Markets：美國打擊古巴，股市期貨下跌，美元上漲",
-        "WSJ Markets：今日股市：美國攻擊古巴後股票期貨下跌",
-        "Yahoo Finance：美國對古巴發動「精準打擊」 股指期貨下跌"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "美國打擊古巴，股市期貨下跌，美元上漲",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-28/equity-futures-fall-dollar-gains-as-us-hits-cuba-video"
-        },
-        {
-          "source": "WSJ Markets",
-          "title": "今日股市：美國攻擊古巴後股票期貨下跌",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "美國對古巴發動「精準打擊」 股指期貨下跌",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWTdiTHhtaUlYNjVISm16bEh3WWlyVk9ELU1sY1h3am9aREc0eGVVaTJITDdHRkNXVU5DcjdTeUNiWktCa3BfakZjQVI1QWZUZmU0WUp3WDdodTY1dWw2elMxV1FPVlNjSHJCaWg0M0R4cV9JY21IaTJsbktlWlVvV2c4LV9XTVBRaXpnT3RmbWh5Qy01aDBCVEQ2d3p2N1cyU2Jic1hWZ3ZudHI3RmxJaVUwMXZnTDhf?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "美國對古巴造船廠發動“精確打擊”",
       "summary": [
         "Bloomberg Markets：美國對古巴造船廠發動“精確打擊”",
@@ -351,7 +324,61 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "今日股市：美國攻擊古巴後股票期貨下跌",
+      "summary": [
+        "WSJ Markets：今日股市：美國攻擊古巴後股票期貨下跌",
+        "Bloomberg Markets：美國對古巴的打擊導緻美元走高，股市期貨走低",
+        "Yahoo Finance：美國對古巴發動「精準打擊」 股指期貨下跌"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "今日股市：美國攻擊古巴後股票期貨下跌",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "美國對古巴的打擊導緻美元走高，股市期貨走低",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "美國對古巴發動「精準打擊」 股指期貨下跌",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWTdiTHhtaUlYNjVISm16bEh3WWlyVk9ELU1sY1h3am9aREc0eGVVaTJITDdHRkNXVU5DcjdTeUNiWktCa3BfakZjQVI1QWZUZmU0WUp3WDdodTY1dWw2elMxV1FPVlNjSHJCaWg0M0R4cV9JY21IaTJsbktlWlVvV2c4LV9XTVBRaXpnT3RmbWh5Qy01aDBCVEQ2d3p2N1cyU2Jic1hWZ3ZudHI3RmxJaVUwMXZnTDhf?oc=5"
+        }
+      ]
+    },
+    {
       "rank": 4,
+      "title": "涉走私英偉達晶片到中國  新加坡對Megaspeed提刑事起訴",
+      "summary": [
+        "法廣RFI：涉走私英偉達晶片到中國  新加坡對Megaspeed提刑事起訴",
+        "德國之聲：涉轉運英偉達晶片：Megaspeed在新加坡被起訴",
+        "TechCrunch：Megaspeed 現在在新加坡面臨刑事指控"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "涉走私英偉達晶片到中國  新加坡對Megaspeed提刑事起訴",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261228-%E6%B6%89%E8%B5%B0%E7%A7%81%E8%8B%B1%E5%81%89%E9%81%94%E8%8A%AF%E7%89%87%E5%88%B0%E4%B8%AD%E5%9C%8B-%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%B0%8Dmegaspeed%E6%8F%90%E5%88%91%E4%BA%8B%E8%B5%B7%E8%A8%B4"
+        },
+        {
+          "source": "德國之聲",
+          "title": "涉轉運英偉達晶片：Megaspeed在新加坡被起訴",
+          "url": "https://www.dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Megaspeed 現在在新加坡面臨刑事指控",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "中國遏制古巴罷工打擊市場情緒，美國股指期貨下跌",
       "summary": [
         "Bloomberg Markets：中國遏制古巴罷工打擊市場情緒，美國股指期貨下跌",
@@ -378,7 +405,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "美國分享的古巴無人機照片「平淡無奇」—分析師",
       "summary": [
         "BBC World：美國分享的古巴無人機照片「平淡無奇」—分析師",
@@ -405,27 +432,6 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "對古巴的攻擊：川普政府的目標與未來重點【解說】",
-      "summary": [
-        "NHK新聞：對古巴的攻擊：川普政府的目標與未來重點【解說】",
-        "Bloomberg Markets：美國襲擊古巴軍事地點：接下來會發生什麼事？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "對古巴的攻擊：川普政府的目標與未來重點【解說】",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261228de98995"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "美國襲擊古巴軍事地點：接下來會發生什麼事？",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-28/us-strikes-cuban-military-sites-what-comes-next-video"
-        }
-      ]
-    },
-    {
       "rank": 7,
       "title": "美國空襲古巴後漢莎航空暫停哈瓦那飛越航班",
       "summary": [
@@ -448,48 +454,6 @@
     },
     {
       "rank": 8,
-      "title": "為什麼我們還要向佩裡·梅林學習（1959-2026）",
-      "summary": [
-        "Bloomberg Markets：為什麼我們還要向佩裡·梅林學習（1959-2026）",
-        "Bloomberg Tech：為什麼我們還要向佩裡·梅林學習（1959-2026）"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "為什麼我們還要向佩裡·梅林學習（1959-2026）",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/why-we-re-still-learning-from-perry-mehrling-1959-2026"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "為什麼我們還要向佩裡·梅林學習（1959-2026）",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-28/why-we-re-still-learning-from-perry-mehrling-1959-2026-video"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "涉走私英偉達晶片到中國  新加坡對Megaspeed提刑事起訴",
-      "summary": [
-        "法廣RFI：涉走私英偉達晶片到中國  新加坡對Megaspeed提刑事起訴",
-        "德國之聲：涉轉運英偉達晶片：Megaspeed在新加坡被起訴"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "涉走私英偉達晶片到中國  新加坡對Megaspeed提刑事起訴",
-          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261228-%E6%B6%89%E8%B5%B0%E7%A7%81%E8%8B%B1%E5%81%89%E9%81%94%E8%8A%AF%E7%89%87%E5%88%B0%E4%B8%AD%E5%9C%8B-%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%B0%8Dmegaspeed%E6%8F%90%E5%88%91%E4%BA%8B%E8%B5%B7%E8%A8%B4"
-        },
-        {
-          "source": "德國之聲",
-          "title": "涉轉運英偉達晶片：Megaspeed在新加坡被起訴",
-          "url": "https://www.dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "Megaspeed 在新加坡調查 Nvidia 轉移事件中被指控",
       "summary": [
         "Bloomberg Markets：Megaspeed 在新加坡調查 Nvidia 轉移事件中被指控",
@@ -506,6 +470,48 @@
           "source": "The Guardian",
           "title": "新加坡指控 Megaspeed 涉嫌走私 Nvidia AI 晶片",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0lJMUZ2OFZWcEhxV09tNXpUamhmUl9MU21pT2dFa2R3cURqY0Q1U256bFRPV0V4cEdsOTBXTVpRd25HSXVuQ19telY1NnNaaUwxZjV5dkRjTlpGZXpYUWZ0a0tjYWg3VjQySC1sNHpvV1VOV1pnemJneXBFenFvSFdZQlU3TUxGZ0EyMnBxWm5DWGxKX3A4MzRCRDN4OTQ3WTZsSjF1ZFBzMEllQ2c?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美國攻擊古巴後，航空公司和遊輪股盤前下跌",
+      "summary": [
+        "Investing.com：美國攻擊古巴後，航空公司和遊輪股盤前下跌",
+        "MarketWatch：美國空襲古巴。為什麼科技股已經下跌。"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "美國攻擊古巴後，航空公司和遊輪股盤前下跌",
+          "url": "https://www.investing.com/news/stock-market-news/airline-cruise-stocks-fall-premarket-after-us-attacks-cuba-5104302"
+        },
+        {
+          "source": "MarketWatch",
+          "title": "美國空襲古巴。為什麼科技股已經下跌。",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbV96STRLR0ZKSGFtUnFueFdveVllUjZqWjZTY2pGcmxJdXZDeDRMbEFna2Zmd0xjdFI4Sk5Sc1RndDlrTmZjUG9acDR1bnM0YjN4MDlTMExKVmRSYXZCUTZOUWVlU0Z6Z0NPQWJ1U2tac05ucHpqUTB0WXpPRThSUUxCTUc1bzZ0V2pweHBvc1luSWhoTU1PRy1EdXE?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "弗蘭克·加德納：古巴罷工“並非憑空而來”",
+      "summary": [
+        "BBC World：弗蘭克·加德納：古巴罷工“並非憑空而來”",
+        "Bloomberg Markets：古巴罷工出現操作問題"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "弗蘭克·加德納：古巴罷工“並非憑空而來”",
+          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "古巴罷工出現操作問題",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-28/operational-questions-emerge-on-cuba-strike-video"
         }
       ]
     }
