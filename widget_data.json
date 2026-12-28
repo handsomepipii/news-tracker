@@ -1,8 +1,45 @@
 {
-  "updated_at": "2026-12-28 15:57",
+  "updated_at": "2026-12-28 16:26",
   "taiwan": [
     {
       "rank": 1,
+      "title": "又開戰！川普：已對古巴展開精準打擊 警告更猛烈行動在後頭",
+      "summary": [
+        "經濟日報：又開戰！川普：已對古巴展開精準打擊 警告更猛烈行動在後頭",
+        "財訊：快訊／川普宣佈：美國軍方已對古巴發動精準打擊",
+        "ETtoday：快訊／川普宣佈美軍打擊古巴！　臺指期夜盤翻黑殺348點"
+      ],
+      "media_count": 5,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "又開戰！川普：已對古巴展開精準打擊 警告更猛烈行動在後頭",
+          "url": "https://money.udn.com/money/story/5599/9966481"
+        },
+        {
+          "source": "財訊",
+          "title": "快訊／川普宣佈：美國軍方已對古巴發動精準打擊",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45MjFzeEx3czE4djdXQ2V6c1hjRjVuSUJCM2hYQ18za1hleENubnpCTzYxRXJWVER6LVBwams2WE91RTJtNng2TTJGTndnM0RudGVrWUJOQ1QyX3JkSjdXd0JjTkpoN1BhR1V5VkNHRzlqQnZWa2VZZEJCNA?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／川普宣佈美軍打擊古巴！　臺指期夜盤翻黑殺348點",
+          "url": "https://finance.ettoday.net/news/3296002"
+        },
+        {
+          "source": "風傳媒",
+          "title": "快訊／美軍對古巴發動突襲！摧毀首都軍事設施與造船廠 川普：「子彈上膛」 隨時可以出動",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RM2NSRHkzWndDUkc2X0VFQU4tNkk5bGVENEI1a29Hd1hCemxzd0FIbkJwYUFQRXNNaXgwbTVWbVdOS01fZ3V2aHRuWWxYTG5m?oc=5"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "川普證實打古巴了!美軍精準打擊 細節待公開｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QaFBwZTc2aEtqU2Ntc082WXVXdlYyUDNuSk9FVnNrNmZES2pJT1kzZ3R5N3I4MGc5Y1d4NVZyc3NPd1dycVhfVVJZakxyRlZ3ZVVLZndB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "防堵AI加速破解加密！Google為Gemini新模型加入「密碼分析防護」",
       "summary": [
         "自由時報：防堵AI加速破解加密！Google為Gemini新模型加入「密碼分析防護」",
@@ -34,7 +71,39 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "駭客鎖定供應鏈漏洞 三星1600筆員工資料外洩",
+      "summary": [
+        "自由時報：駭客鎖定供應鏈漏洞 三星1600筆員工資料外洩",
+        "TVBS新聞：三星驚傳遭駭客入侵！逾1600筆員工個資外流 破口竟是供應商",
+        "經濟日報：三星電子遭駭！供應商被攻破牽連雲端 半導體部門逾1600員工個資被竊"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "駭客鎖定供應鏈漏洞 三星1600筆員工資料外洩",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685526"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "三星驚傳遭駭客入侵！逾1600筆員工個資外流 破口竟是供應商",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vODRTRlE4YTR2TkRDSHcwTXNUQXFtV2pLeUpUOF9sdzdKQmVoclhIcE5NajQtWGxKRGFrUUI2c0lSZ0s1cDVlVTd4bW5EMzg?oc=5"
+        },
+        {
+          "source": "經濟日報",
+          "title": "三星電子遭駭！供應商被攻破牽連雲端 半導體部門逾1600員工個資被竊",
+          "url": "https://money.udn.com/money/story/5599/9966271"
+        },
+        {
+          "source": "科技新報",
+          "title": "三星半導體部門 1,625 筆個資外洩，駭客從合作夥伴下手",
+          "url": "https://infosecu.technews.tw/2026/12/28/samsungs-chip-division-suffers-data-breach-after-external-partner-hack/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "華邦電資訊系統遭駭　資料是否外洩在調查評估中",
       "summary": [
         "自由時報：華邦電資訊系統遭駭　資料是否外洩在調查評估中",
@@ -61,7 +130,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "川普改口拒簽晶片管制法案　稱傷美中關係與美農民",
       "summary": [
         "自由時報：川普改口拒簽晶片管制法案　稱傷美中關係與美農民",
@@ -88,7 +157,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "川普簡訊內容流出！稱臺灣是中國一部分 晶片法案讓北京攻臺無可避免",
       "summary": [
         "經濟日報：川普簡訊內容流出！稱臺灣是中國一部分 晶片法案讓北京攻臺無可避免",
@@ -115,7 +184,34 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
+      "title": "川普大轉彎拒簽晶片管制法案 仍將自動成法",
+      "summary": [
+        "MoneyDJ理財網：川普大轉彎拒簽晶片管制法案 仍將自動成法",
+        "財訊：川普拒絕簽署 但同意讓晶片管制法案自動生效",
+        "商業周刊：川普拒簽卻不否決！晶片管制法案為何仍能生效？－中央社"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "MoneyDJ理財網",
+          "title": "川普大轉彎拒簽晶片管制法案 仍將自動成法",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQm15NEV2MkVILXFGeHY4U1ROem9pajUwaGg3bEhZRHF0b1pzV0U4Y2pLQ0t0YTRoMExLOU1sRUstS0s4bU1OZ0Q5dEVUWFdrbDFNYklvZkJtZ2k1YTVDR2RIZWxsck1KNGx3OFJQazRiNzZNVE1reWkzd0RPNEtBbXlaM0tTRzU4ZjlUSm9HYUprQQ?oc=5"
+        },
+        {
+          "source": "財訊",
+          "title": "川普拒絕簽署 但同意讓晶片管制法案自動生效",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5icXlEU2hoY3lMRWVpaThFOThUXzBjQlVLUEN5NkhlVjk2a3FKTmVleXJOSDViZmd6QnB3UEIzaEZmZUlQbHVQNzdxOGg2SDZJRC1pcHJOZ011NXdRaWVmOGZxekJlRHFQbWI5aTVBT0hNcjI0b09RUVpzcw?oc=5"
+        },
+        {
+          "source": "商業周刊",
+          "title": "川普拒簽卻不否決！晶片管制法案為何仍能生效？－中央社",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDWlh5YmRsa1RTdG42ZUp4MUNvUkJ4NUJIRV9pWUpwT2RFemVBbzIydVdQQS1ZcDlGNkwzbl9sU2Job0JJLTFRX0NtRlpyVWVidDh2dFNhNHUwVENicklMVFFn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "快訊／日本今早執行死刑！2名死囚「正式伏法」　衝安養院屠殺19人",
       "summary": [
         "ETtoday：快訊／日本今早執行死刑！2名死囚「正式伏法」　衝安養院屠殺19人",
@@ -142,7 +238,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "川普政府考慮對古巴動武　民主黨議員齊聲反對",
       "summary": [
         "自由時報：川普政府考慮對古巴動武　民主黨議員齊聲反對",
@@ -169,7 +265,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "川普拒簽晶片出口管制法案 再稱晶片都在「中國（臺灣）」製造",
       "summary": [
         "經濟日報：川普拒簽晶片出口管制法案 再稱晶片都在「中國（臺灣）」製造",
@@ -192,87 +288,6 @@
           "source": "TVBS新聞",
           "title": "川普拒簽晶片管制法案 再提臺灣晶片「中國製」｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjTVpOR21VUmVhYV9LR1poYUxJOEpwaW81amViNkxsS3k5NG1OZ19EOUN1R2tEMi0zbWxnek5ScmY1ZnA1eGdDOWt4bXd2MmxjYWNReEdn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "川普不簽也不否決　AI晶片管制法案元月生效",
-      "summary": [
-        "自由時報：川普不簽也不否決　AI晶片管制法案元月生效",
-        "經濟日報：川普不簽也不否決　AI晶片管制法案元月生效",
-        "科技新報：川普不簽署也不否決，AI 晶片管制法案仍將於 1/2 生效"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普不簽也不否決　AI晶片管制法案元月生效",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685417"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普不簽也不否決　AI晶片管制法案元月生效",
-          "url": "https://money.udn.com/money/story/5599/9965454"
-        },
-        {
-          "source": "科技新報",
-          "title": "川普不簽署也不否決，AI 晶片管制法案仍將於 1/2 生效",
-          "url": "https://technews.tw/2026/12/28/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "川普要打古巴？美國會掀反對聲浪 準眾院議長：出兵就是侵略",
-      "summary": [
-        "自由時報：川普要打古巴？美國會掀反對聲浪 準眾院議長：出兵就是侵略",
-        "經濟日報：又開戰！川普：已對古巴展開精準打擊 警告更猛烈行動在後頭",
-        "財訊：快訊／川普宣佈：美國軍方已對古巴發動精準打擊"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普要打古巴？美國會掀反對聲浪 準眾院議長：出兵就是侵略",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685398"
-        },
-        {
-          "source": "經濟日報",
-          "title": "又開戰！川普：已對古巴展開精準打擊 警告更猛烈行動在後頭",
-          "url": "https://money.udn.com/money/story/5599/9966481"
-        },
-        {
-          "source": "財訊",
-          "title": "快訊／川普宣佈：美國軍方已對古巴發動精準打擊",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45MjFzeEx3czE4djdXQ2V6c1hjRjVuSUJCM2hYQ18za1hleENubnpCTzYxRXJWVER6LVBwams2WE91RTJtNng2TTJGTndnM0RudGVrWUJOQ1QyX3JkSjdXd0JjTkpoN1BhR1V5VkNHRzlqQnZWa2VZZEJCNA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "駭客鎖定供應鏈漏洞 三星1600筆員工資料外洩",
-      "summary": [
-        "自由時報：駭客鎖定供應鏈漏洞 三星1600筆員工資料外洩",
-        "TVBS新聞：三星驚傳遭駭客入侵！逾1600筆員工個資外流 破口竟是供應商",
-        "經濟日報：三星電子遭駭！供應商被攻破牽連雲端 半導體部門逾1600員工個資被竊"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "駭客鎖定供應鏈漏洞 三星1600筆員工資料外洩",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685526"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "三星驚傳遭駭客入侵！逾1600筆員工個資外流 破口竟是供應商",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vODRTRlE4YTR2TkRDSHcwTXNUQXFtV2pLeUpUOF9sdzdKQmVoclhIcE5NajQtWGxKRGFrUUI2c0lSZ0s1cDVlVTd4bW5EMzg?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "三星電子遭駭！供應商被攻破牽連雲端 半導體部門逾1600員工個資被竊",
-          "url": "https://money.udn.com/money/story/5599/9966271"
         }
       ]
     }
