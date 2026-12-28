@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 14:26",
+  "updated_at": "2026-12-28 14:57",
   "taiwan": [
     {
       "rank": 1,
@@ -116,33 +116,6 @@
     },
     {
       "rank": 5,
-      "title": "川普宣佈將下令　全面禁止美國匯款至索馬利亞",
-      "summary": [
-        "自由時報：川普宣佈將下令　全面禁止美國匯款至索馬利亞",
-        "經濟日報：川普宣佈將下令　全面禁止美國匯款至索馬利亞",
-        "ETtoday：川普宣佈：將全面禁止美國匯款至索馬利亞"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普宣佈將下令　全面禁止美國匯款至索馬利亞",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685377"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普宣佈將下令　全面禁止美國匯款至索馬利亞",
-          "url": "https://money.udn.com/money/story/5599/9965355"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川普宣佈：將全面禁止美國匯款至索馬利亞",
-          "url": "https://www.ettoday.net/news/20261228/3295640.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "川普政府考慮對古巴動武　民主黨議員齊聲反對",
       "summary": [
         "自由時報：川普政府考慮對古巴動武　民主黨議員齊聲反對",
@@ -169,7 +142,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "川普拒簽晶片出口管制法案 再稱晶片都在「中國（臺灣）」製造",
       "summary": [
         "經濟日報：川普拒簽晶片出口管制法案 再稱晶片都在「中國（臺灣）」製造",
@@ -196,7 +169,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "川普不簽也不否決　AI晶片管制法案元月生效",
       "summary": [
         "自由時報：川普不簽也不否決　AI晶片管制法案元月生效",
@@ -223,7 +196,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "快訊／日本今早執行死刑！2名死囚「正式伏法」　衝安養院屠殺19人",
       "summary": [
         "ETtoday：快訊／日本今早執行死刑！2名死囚「正式伏法」　衝安養院屠殺19人",
@@ -250,7 +223,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "駭客鎖定供應鏈漏洞 三星1600筆員工資料外洩",
       "summary": [
         "自由時報：駭客鎖定供應鏈漏洞 三星1600筆員工資料外洩",
@@ -273,6 +246,27 @@
           "source": "經濟日報",
           "title": "三星電子遭駭！供應商被攻破牽連雲端 半導體部門逾1600員工個資被竊",
           "url": "https://money.udn.com/money/story/5599/9966271"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "華邦電凌晨重訊證實遭駭！系統被未經授權存取 資料是否外洩待查 | 產業動態 | 財經",
+      "summary": [
+        "公開資訊觀測站重訊：華邦電凌晨重訊證實遭駭！系統被未經授權存取 資料是否外洩待查 | 產業動態 | 財經",
+        "財訊：華邦電凌晨重訊證實遭駭！系統被未經授權存取 資料是否外洩待查"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "華邦電凌晨重訊證實遭駭！系統被未經授權存取 資料是否外洩待查 | 產業動態 | 財經",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rX2NoRjJEWXItNzlnaHhEeFB5dXJqelFNM01manRwc2hqclI3RWwxdC1MZ0JrcXpFZXRSREVaRHdOQ1A0a2hiWVM2V0c?oc=5"
+        },
+        {
+          "source": "財訊",
+          "title": "華邦電凌晨重訊證實遭駭！系統被未經授權存取 資料是否外洩待查",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vbUFadGV0dkZXeDFpVVBBeHE2MERfZTFQZWhfY0FZRUJFT1B4SEJFOVFCT1pvc1FDUnczcDd3V0llOXduQ3I3dFNZNmJEc2I5cGYzWVc3RV9hRWE3MTRDc1hsR1ZBOERRSlRRd3l5RVg3Y1JXYTVPVkkzUQ?oc=5"
         }
       ]
     }
@@ -317,6 +311,38 @@
     },
     {
       "rank": 2,
+      "title": "新加坡成為第一個就 Nvidia 晶片醜聞指控 Megaspeed 的國家",
+      "summary": [
+        "BBC World：新加坡成為第一個就 Nvidia 晶片醜聞指控 Megaspeed 的國家",
+        "CNBC：新加坡指控 Nvidia 前客戶 Megaspeed 涉嫌犯罪所得逾 1.62 億美元",
+        "Financial Times：新加坡就 Nvidia 晶片轉移向 Megaspeed 提起訴訟"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "新加坡成為第一個就 Nvidia 晶片醜聞指控 Megaspeed 的國家",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "CNBC",
+          "title": "新加坡指控 Nvidia 前客戶 Megaspeed 涉嫌犯罪所得逾 1.62 億美元",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+        },
+        {
+          "source": "Financial Times",
+          "title": "新加坡就 Nvidia 晶片轉移向 Megaspeed 提起訴訟",
+          "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Investing.com",
+          "title": "新加坡檢察官指控 Megaspeed 涉嫌與 Nvidia 晶片相關的案件",
+          "url": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "日本文部科學大臣辭職為高市帶來新的打擊",
       "summary": [
         "Bloomberg Markets：日本文部科學大臣辭職為高市帶來新的打擊",
@@ -343,7 +369,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "川普表示他不會簽署中國晶片法案，但會讓它成為法律",
       "summary": [
         "Investing.com：川普表示他不會簽署中國晶片法案，但會讓它成為法律",
@@ -370,7 +396,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
       "summary": [
         "TechCrunch：谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
@@ -391,7 +417,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "法新社稱，法國 Mistral AI 在 11 月遭受網路攻擊",
       "summary": [
         "Bloomberg Tech：法新社稱，法國 Mistral AI 在 11 月遭受網路攻擊",
@@ -412,7 +438,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "塞爾維亞總統選舉：學生團體推舉的候選人薩伊契奇首輪勝出",
       "summary": [
         "法廣RFI：塞爾維亞總統選舉：學生團體推舉的候選人薩伊契奇首輪勝出",
@@ -433,7 +459,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "美國晶片出口限制下 中國AI企業加快採用華為晶片",
       "summary": [
         "法廣RFI：美國晶片出口限制下 中國AI企業加快採用華為晶片",
@@ -454,7 +480,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "特朗普宣佈擬全面禁止從美國向索馬利亞匯款",
       "summary": [
         "法廣RFI：特朗普宣佈擬全面禁止從美國向索馬利亞匯款",
@@ -475,7 +501,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "川普不會簽署晶片出口管制法案，稱這對美中關係“造成嚴重損害”",
       "summary": [
         "Yahoo Finance：川普不會簽署晶片出口管制法案，稱這對美中關係“造成嚴重損害”",
@@ -492,27 +518,6 @@
           "source": "BBC中文",
           "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
           "url": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "馬來亞銀行新加坡網路攻擊引發未經授權的轉賬",
-      "summary": [
-        "Bloomberg Tech：馬來亞銀行新加坡網路攻擊引發未經授權的轉賬",
-        "Investing.com：馬來亞銀行新加坡網路事件導致未經授權的轉賬"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "馬來亞銀行新加坡網路攻擊引發未經授權的轉賬",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers"
-        },
-        {
-          "source": "Investing.com",
-          "title": "馬來亞銀行新加坡網路事件導致未經授權的轉賬",
-          "url": "https://www.investing.com/news/stock-market-news/maybank-singapore-cyber-incident-leads-to-unauthorised-transfers-5104227"
         }
       ]
     }
