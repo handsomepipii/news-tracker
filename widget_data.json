@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 12:56",
+  "updated_at": "2026-12-28 13:26",
   "taiwan": [
     {
       "rank": 1,
@@ -84,33 +84,6 @@
     },
     {
       "rank": 4,
-      "title": "紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
-      "summary": [
-        "自由時報：紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
-        "經濟日報：紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
-        "ETtoday：美軍機密報告揭伊朗戰爭重大失誤　警告不改善恐難贏中國"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685368"
-        },
-        {
-          "source": "經濟日報",
-          "title": "紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
-          "url": "https://money.udn.com/money/story/5599/9965346"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美軍機密報告揭伊朗戰爭重大失誤　警告不改善恐難贏中國",
-          "url": "https://www.ettoday.net/news/20261228/3295636.htm"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "川普宣佈將下令　全面禁止美國匯款至索馬利亞",
       "summary": [
         "自由時報：川普宣佈將下令　全面禁止美國匯款至索馬利亞",
@@ -137,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "川普政府考慮對古巴動武　民主黨議員齊聲反對",
       "summary": [
         "自由時報：川普政府考慮對古巴動武　民主黨議員齊聲反對",
@@ -164,7 +137,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "川普拒簽晶片出口管制法案 再稱晶片都在「中國（臺灣）」製造",
       "summary": [
         "經濟日報：川普拒簽晶片出口管制法案 再稱晶片都在「中國（臺灣）」製造",
@@ -191,7 +164,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "川普不簽也不否決　AI晶片管制法案元月生效",
       "summary": [
         "自由時報：川普不簽也不否決　AI晶片管制法案元月生效",
@@ -218,7 +191,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "資安升級力旺、中磊權證熱- 日報",
       "summary": [
         "工商時報：資安升級力旺、中磊權證熱- 日報",
@@ -239,7 +212,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普喊「我們有機會解放古巴」說他對古巴擴大無人機與飛彈感到不滿",
       "summary": [
         "經濟日報：川普喊「我們有機會解放古巴」說他對古巴擴大無人機與飛彈感到不滿",
@@ -256,6 +229,27 @@
           "source": "鉅亨網",
           "title": "川普表態：古巴增加飛彈、無人機數量 美國有機會解放古巴",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pVUUzRDF0b3FySnhYcFRBdzR5Q2IzRkdOb0M2cFBSR18yekthZ3RYVFRmcHFlaTVLTzFKNE80cUE3Rko4RDJVS1FqLUlHcDg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普大轉彎拒簽晶片管制法案 仍將自動成法",
+      "summary": [
+        "MoneyDJ理財網：川普大轉彎拒簽晶片管制法案 仍將自動成法",
+        "財訊：川普拒絕簽署 但同意讓晶片管制法案自動生效"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "MoneyDJ理財網",
+          "title": "川普大轉彎拒簽晶片管制法案 仍將自動成法",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQm15NEV2MkVILXFGeHY4U1ROem9pajUwaGg3bEhZRHF0b1pzV0U4Y2pLQ0t0YTRoMExLOU1sRUstS0s4bU1OZ0Q5dEVUWFdrbDFNYklvZkJtZ2k1YTVDR2RIZWxsck1KNGx3OFJQazRiNzZNVE1reWkzd0RPNEtBbXlaM0tTRzU4ZjlUSm9HYUprQQ?oc=5"
+        },
+        {
+          "source": "財訊",
+          "title": "川普拒絕簽署 但同意讓晶片管制法案自動生效",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5icXlEU2hoY3lMRWVpaThFOThUXzBjQlVLUEN5NkhlVjk2a3FKTmVleXJOSDViZmd6QnB3UEIzaEZmZUlQbHVQNzdxOGg2SDZJRC1pcHJOZ011NXdRaWVmOGZxekJlRHFQbWI5aTVBT0hNcjI0b09RUVpzcw?oc=5"
         }
       ]
     }
@@ -391,6 +385,27 @@
     },
     {
       "rank": 6,
+      "title": "塞爾維亞總統選舉：學生團體推舉的候選人薩伊契奇首輪勝出",
+      "summary": [
+        "法廣RFI：塞爾維亞總統選舉：學生團體推舉的候選人薩伊契奇首輪勝出",
+        "NHK新聞：支援「學生名單」的大學教授宣佈塞爾維亞總統選舉獲勝"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "塞爾維亞總統選舉：學生團體推舉的候選人薩伊契奇首輪勝出",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261227-%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%B8%BD%E7%B5%B1%E9%81%B8%E8%88%89-%E5%AD%B8%E7%94%9F%E5%9C%98%E9%AB%94%E6%8E%A8%E8%88%89%E7%9A%84%E5%80%99%E9%81%B8%E4%BA%BA%E8%96%A9%E4%BC%8A%E5%A5%91%E5%A5%87%E9%A6%96%E8%BC%AA%E5%8B%9D%E5%87%BA"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "支援「學生名單」的大學教授宣佈塞爾維亞總統選舉獲勝",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261228de98746"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "美國晶片出口限制下 中國AI企業加快採用華為晶片",
       "summary": [
         "法廣RFI：美國晶片出口限制下 中國AI企業加快採用華為晶片",
@@ -411,7 +426,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "特朗普宣佈擬全面禁止從美國向索馬利亞匯款",
       "summary": [
         "法廣RFI：特朗普宣佈擬全面禁止從美國向索馬利亞匯款",
@@ -432,7 +447,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "川普不會簽署晶片出口管制法案，稱這對美中關係“造成嚴重損害”",
       "summary": [
         "Yahoo Finance：川普不會簽署晶片出口管制法案，稱這對美中關係“造成嚴重損害”",
@@ -453,7 +468,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "馬來亞銀行新加坡網路攻擊引發未經授權的轉賬",
       "summary": [
         "Bloomberg Tech：馬來亞銀行新加坡網路攻擊引發未經授權的轉賬",
@@ -470,27 +485,6 @@
           "source": "Investing.com",
           "title": "馬來亞銀行新加坡網路事件導致未經授權的轉賬",
           "url": "https://www.investing.com/news/stock-market-news/maybank-singapore-cyber-incident-leads-to-unauthorised-transfers-5104227"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "川普表示他不會否決加強人工智慧晶片出口管制的法案",
-      "summary": [
-        "The Guardian：川普表示他不會否決加強人工智慧晶片出口管制的法案",
-        "BBC World：川普表示他不會簽署嚴格限制人工智慧晶片出口的法案"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "川普表示他不會否決加強人工智慧晶片出口管制的法案",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlFhMU9LZGY1dDlXakFYaENiT1JYVzk2SHd6Y3h1ekt1ejFkVHB5R1V1NkNRRGNwTDFXbUV6M0pxRFBwWWYxeWpvbVRfM2NOX3dPWEJlMTRUMExPS2U4LU9iaUpnVlZXcms4dURKNjJ4RUpiVG40NzRGR2FvWTRIVk5ERWlidEVUcW53dGN0dmhzVTQ?oc=5"
-        },
-        {
-          "source": "BBC World",
-          "title": "川普表示他不會簽署嚴格限制人工智慧晶片出口的法案",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
