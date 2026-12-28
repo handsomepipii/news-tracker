@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 00:27",
+  "updated_at": "2026-12-29 00:57",
   "taiwan": [
     {
       "rank": 1,
@@ -121,60 +121,6 @@
     },
     {
       "rank": 5,
-      "title": "新加坡再傳資安事件  馬來亞銀行138客戶遭未授權轉帳",
-      "summary": [
-        "自由時報：新加坡再傳資安事件  馬來亞銀行138客戶遭未授權轉帳",
-        "經濟日報：新加坡再傳資安事件 馬來亞銀行138客戶遭未授權轉帳",
-        "iThome：新加坡網銀發生資安事件，138名客戶資金遭盜轉"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "新加坡再傳資安事件  馬來亞銀行138客戶遭未授權轉帳",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685720"
-        },
-        {
-          "source": "經濟日報",
-          "title": "新加坡再傳資安事件 馬來亞銀行138客戶遭未授權轉帳",
-          "url": "https://money.udn.com/money/story/5599/9966094"
-        },
-        {
-          "source": "iThome",
-          "title": "新加坡網銀發生資安事件，138名客戶資金遭盜轉",
-          "url": "https://www.ithome.com.tw/news/181721"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "三星驚傳遭駭客入侵！逾1600筆員工個資外流 破口竟是供應商",
-      "summary": [
-        "TVBS新聞：三星驚傳遭駭客入侵！逾1600筆員工個資外流 破口竟是供應商",
-        "經濟日報：三星電子遭駭！供應商被攻破牽連雲端 半導體部門逾1600員工個資被竊",
-        "科技新報：三星半導體部門 1,625 筆個資外洩，駭客從合作夥伴下手"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "TVBS新聞",
-          "title": "三星驚傳遭駭客入侵！逾1600筆員工個資外流 破口竟是供應商",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vODRTRlE4YTR2TkRDSHcwTXNUQXFtV2pLeUpUOF9sdzdKQmVoclhIcE5NajQtWGxKRGFrUUI2c0lSZ0s1cDVlVTd4bW5EMzg?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "三星電子遭駭！供應商被攻破牽連雲端 半導體部門逾1600員工個資被竊",
-          "url": "https://money.udn.com/money/story/5599/9966271"
-        },
-        {
-          "source": "科技新報",
-          "title": "三星半導體部門 1,625 筆個資外洩，駭客從合作夥伴下手",
-          "url": "https://infosecu.technews.tw/2026/12/28/samsungs-chip-division-suffers-data-breach-after-external-partner-hack/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "血濺平安夜！ 中國西安驚傳計程車「狂撞人群」 疑釀39死77傷",
       "summary": [
         "自由時報：血濺平安夜！ 中國西安驚傳計程車「狂撞人群」 疑釀39死77傷",
@@ -201,7 +147,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "鎖定無人機和飛彈計畫，川普宣佈美軍攻擊古巴海軍造船廠",
       "summary": [
         "科技新報：鎖定無人機和飛彈計畫，川普宣佈美軍攻擊古巴海軍造船廠",
@@ -228,7 +174,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "美襲哈瓦那軍事設施　邁阿密古巴裔民眾聚集街頭慶祝",
       "summary": [
         "自由時報：美襲哈瓦那軍事設施　邁阿密古巴裔民眾聚集街頭慶祝",
@@ -255,7 +201,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "美防長稱已摧毀古巴攻擊性武器　美官員：無進一步打擊計畫",
       "summary": [
         "自由時報：美防長稱已摧毀古巴攻擊性武器　美官員：無進一步打擊計畫",
@@ -272,6 +218,48 @@
           "source": "經濟日報",
           "title": "美防長稱已摧毀古巴攻擊性武器　美官員：無進一步打擊計畫",
           "url": "https://money.udn.com/money/story/5599/9966648"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "哈瓦那爆炸火光劃破夜空畫面曝！ 美軍空襲古巴點燃加勒比海戰火",
+      "summary": [
+        "自由時報：哈瓦那爆炸火光劃破夜空畫面曝！ 美軍空襲古巴點燃加勒比海戰火",
+        "經濟日報：美軍襲古巴照片曝光 哈瓦那民眾：被多次爆炸聲驚醒"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "哈瓦那爆炸火光劃破夜空畫面曝！ 美軍空襲古巴點燃加勒比海戰火",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685915"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美軍襲古巴照片曝光 哈瓦那民眾：被多次爆炸聲驚醒",
+          "url": "https://money.udn.com/money/story/5599/9966689"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "古巴總統駁斥美國動武正當性 願避免軍事情勢升級",
+      "summary": [
+        "自由時報：古巴總統駁斥美國動武正當性 願避免軍事情勢升級",
+        "經濟日報：古巴總統駁斥美國動武正當性 願避免軍事情勢升級"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "古巴總統駁斥美國動武正當性 願避免軍事情勢升級",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686249"
+        },
+        {
+          "source": "經濟日報",
+          "title": "古巴總統駁斥美國動武正當性 願避免軍事情勢升級",
+          "url": "https://money.udn.com/money/story/5599/9967059"
         }
       ]
     }
@@ -519,16 +507,16 @@
     },
     {
       "rank": 10,
-      "title": "Intel Nova Lake Core Ultra 9 4970K BFC「28核心和144 MB」CPU售價約為550英鎊，而Core Ultra 7 4870K BFC「24核心和144 MB」CPU售價約為390英鎊",
+      "title": "Intel Nova Lake Core Ultra 9 4970K BFC「28核心和144 MB」CPU售價約550英鎊，而Core Ultra 7 4870K BFC「24核心和144 MB」CPU售價約390英鎊",
       "summary": [
-        "Wccftech：Intel Nova Lake Core Ultra 9 4970K BFC「28核心和144 MB」CPU售價約為550英鎊，而Core Ultra 7 4870K BFC「24核心和144 MB」CPU售價約為390英鎊",
+        "Wccftech：Intel Nova Lake Core Ultra 9 4970K BFC「28核心和144 MB」CPU售價約550英鎊，而Core Ultra 7 4870K BFC「24核心和144 MB」CPU售價約390英鎊",
         "Tom's Hardware：早期在英國上市的Intel 144MB快取Nova Lake BFC CPU價格為500至713美元－Core Ultra 9 4970K和Core Ultra 7 4870K暗示價格類似"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Wccftech",
-          "title": "Intel Nova Lake Core Ultra 9 4970K BFC「28核心和144 MB」CPU售價約為550英鎊，而Core Ultra 7 4870K BFC「24核心和144 MB」CPU售價約為390英鎊",
+          "title": "Intel Nova Lake Core Ultra 9 4970K BFC「28核心和144 MB」CPU售價約550英鎊，而Core Ultra 7 4870K BFC「24核心和144 MB」CPU售價約390英鎊",
           "url": "https://wccftech.com/intel-nova-lake-core-ultra-9-4970k-bfc-28-core-core-ultra-7-4870k-bfc-24-core-listed/"
         },
         {
