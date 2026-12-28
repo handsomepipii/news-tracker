@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 20:27",
+  "updated_at": "2026-12-28 20:57",
   "taiwan": [
     {
       "rank": 1,
@@ -131,23 +131,23 @@
     },
     {
       "rank": 5,
-      "title": "華邦電資訊系統遭駭　資料是否外洩在調查評估中",
+      "title": "華邦電資訊系統遭駭，資料是否外洩在調查評估中",
       "summary": [
-        "自由時報：華邦電資訊系統遭駭　資料是否外洩在調查評估中",
         "科技新報：華邦電資訊系統遭駭，資料是否外洩在調查評估中",
+        "自由時報：華邦電資訊系統遭駭 資料是否外洩仍待調查",
         "公開資訊觀測站重訊：華邦電也爆資安事件！部分資訊系統遭不明人士入侵 是否涉及資料外洩仍待調查"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "自由時報",
-          "title": "華邦電資訊系統遭駭　資料是否外洩在調查評估中",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5685428"
-        },
-        {
           "source": "科技新報",
           "title": "華邦電資訊系統遭駭，資料是否外洩在調查評估中",
           "url": "https://infosecu.technews.tw/2026/12/28/winbond-systems-hacked-data-breach-investigation/"
+        },
+        {
+          "source": "自由時報",
+          "title": "華邦電資訊系統遭駭 資料是否外洩仍待調查",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5685512"
         },
         {
           "source": "公開資訊觀測站重訊",
@@ -158,33 +158,6 @@
     },
     {
       "rank": 6,
-      "title": "川普大轉彎拒簽晶片管制法案 仍將自動成法",
-      "summary": [
-        "MoneyDJ理財網：川普大轉彎拒簽晶片管制法案 仍將自動成法",
-        "財訊：川普拒絕簽署 但同意讓晶片管制法案自動生效",
-        "商業周刊：川普拒簽卻不否決！晶片管制法案為何仍能生效？－中央社"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "MoneyDJ理財網",
-          "title": "川普大轉彎拒簽晶片管制法案 仍將自動成法",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQm15NEV2MkVILXFGeHY4U1ROem9pajUwaGg3bEhZRHF0b1pzV0U4Y2pLQ0t0YTRoMExLOU1sRUstS0s4bU1OZ0Q5dEVUWFdrbDFNYklvZkJtZ2k1YTVDR2RIZWxsck1KNGx3OFJQazRiNzZNVE1reWkzd0RPNEtBbXlaM0tTRzU4ZjlUSm9HYUprQQ?oc=5"
-        },
-        {
-          "source": "財訊",
-          "title": "川普拒絕簽署 但同意讓晶片管制法案自動生效",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5icXlEU2hoY3lMRWVpaThFOThUXzBjQlVLUEN5NkhlVjk2a3FKTmVleXJOSDViZmd6QnB3UEIzaEZmZUlQbHVQNzdxOGg2SDZJRC1pcHJOZ011NXdRaWVmOGZxekJlRHFQbWI5aTVBT0hNcjI0b09RUVpzcw?oc=5"
-        },
-        {
-          "source": "商業周刊",
-          "title": "川普拒簽卻不否決！晶片管制法案為何仍能生效？－中央社",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDWlh5YmRsa1RTdG42ZUp4MUNvUkJ4NUJIRV9pWUpwT2RFemVBbzIydVdQQS1ZcDlGNkwzbl9sU2Job0JJLTFRX0NtRlpyVWVidDh2dFNhNHUwVENicklMVFFn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "快訊／日本今早執行死刑！2名死囚「正式伏法」　衝安養院屠殺19人",
       "summary": [
         "ETtoday：快訊／日本今早執行死刑！2名死囚「正式伏法」　衝安養院屠殺19人",
@@ -211,61 +184,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "川普暗示可能對古巴動武！跨黨派議員反對開戰、警告恐釀軍民傷亡",
-      "summary": [
-        "鉅亨網：川普暗示可能對古巴動武！跨黨派議員反對開戰、警告恐釀軍民傷亡",
-        "自由時報：川普：美預計不再攻擊古巴　若遭報復另當別論",
-        "經濟日報：川普：美預計不再攻擊古巴　若遭報復另當別論"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "鉅亨網",
-          "title": "川普暗示可能對古巴動武！跨黨派議員反對開戰、警告恐釀軍民傷亡",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40TDUzNDh5akZUTUd0RnJOdG9ZUFpfaVJEanlTcFd0LXpqNnRMb3BXOFhzUmxFeGRUWVB6MzhLbTlxcnJFd1dTZG1HeEljS3c?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "川普：美預計不再攻擊古巴　若遭報復另當別論",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686028"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普：美預計不再攻擊古巴　若遭報復另當別論",
-          "url": "https://money.udn.com/money/story/5599/9966716"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美軍突襲古巴！從石油制裁到動武，川普為何出手？",
-      "summary": [
-        "商業周刊：美軍突襲古巴！從石油制裁到動武，川普為何出手？",
-        "ETtoday：從斷油封鎖到精準打擊　「川普施壓古巴」關鍵時間軸一次看",
-        "財訊：川普為何對古巴採取軍事行動？4個QA一次掌握兩國緊張情勢升級現況"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "商業周刊",
-          "title": "美軍突襲古巴！從石油制裁到動武，川普為何出手？",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nRk9GNFRiNzlwRlBGRkpIRmNRaUZpYlNXQW85OHhxbjJzaGdsellKcWhPdzFJMnJ3Vm5EdU5ZRGw1ODFnMkoxNU4wclk5WlBkNjIwODJSeUlValJLei1OSHBB?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "從斷油封鎖到精準打擊　「川普施壓古巴」關鍵時間軸一次看",
-          "url": "https://www.ettoday.net/news/20261228/3296047.htm"
-        },
-        {
-          "source": "財訊",
-          "title": "川普為何對古巴採取軍事行動？4個QA一次掌握兩國緊張情勢升級現況",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HUkdOLTRBZmtBVDZQZDRDOWIyWnBnRWJpdDhjakJvdVBtS1pZbUZVZ0x1VHRSUm1QVUhaX2FZNkpJU0I4eVp5TVc1eHZ1dWJGSG1QZF9jZVdpTVhtT0s2SXA5Mm4xeTJnLTNZSk1Jdk5YQ29EYjZsaTlaTQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 7,
       "title": "川普說對了嗎？一文揭開臺灣晶片霸權的真實版圖",
       "summary": [
         "自由時報：川普說對了嗎？一文揭開臺灣晶片霸權的真實版圖",
@@ -288,6 +207,81 @@
           "source": "商業周刊",
           "title": "川普私訊稱「臺灣是中國的一部分」！抗中10年竟大逆轉？2劇本看臺灣風險",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXeGkyN2V3OWtCaURTODY3WmdaYm42TUJOVVlCLVlEaElSdlJ5MEF2cU9INTJrd0tJbHFCcFNoaW00aEdTSWtIcUlPWG1nZThQMjRSY2ZPWDZCZmZ4c2xxUDBn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "川崎重工社長：人形機器人難取代專用裝置　量產效益有限",
+      "summary": [
+        "自由時報：川崎重工社長：人形機器人難取代專用裝置　量產效益有限",
+        "經濟日報：川崎重工社長：人形機器人難取代專用裝置　量產效益有限",
+        "科技報橘：川崎重工執行長：美中競逐人形機器人進量產線「幾乎沒有意義」，自家人形機器人瞄準裝置維護"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川崎重工社長：人形機器人難取代專用裝置　量產效益有限",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5685647"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川崎重工社長：人形機器人難取代專用裝置　量產效益有限",
+          "url": "https://money.udn.com/money/story/5599/9965898"
+        },
+        {
+          "source": "科技報橘",
+          "title": "川崎重工執行長：美中競逐人形機器人進量產線「幾乎沒有意義」，自家人形機器人瞄準裝置維護",
+          "url": "https://techorange.com/2026/12/28/kawasaki-ceo-humanoids-mass-production/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "新加坡再傳資安事件  馬來亞銀行138客戶遭未授權轉帳",
+      "summary": [
+        "自由時報：新加坡再傳資安事件  馬來亞銀行138客戶遭未授權轉帳",
+        "經濟日報：新加坡再傳資安事件 馬來亞銀行138客戶遭未授權轉帳",
+        "iThome：新加坡網銀發生資安事件，138名客戶資金遭盜轉"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "新加坡再傳資安事件  馬來亞銀行138客戶遭未授權轉帳",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685720"
+        },
+        {
+          "source": "經濟日報",
+          "title": "新加坡再傳資安事件 馬來亞銀行138客戶遭未授權轉帳",
+          "url": "https://money.udn.com/money/story/5599/9966094"
+        },
+        {
+          "source": "iThome",
+          "title": "新加坡網銀發生資安事件，138名客戶資金遭盜轉",
+          "url": "https://www.ithome.com.tw/news/181721"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美軍突襲古巴！川普宣佈摧毀哈瓦那軍事設施 隨時準備再出擊",
+      "summary": [
+        "經濟日報：美軍突襲古巴！川普宣佈摧毀哈瓦那軍事設施 隨時準備再出擊",
+        "自由時報：美摧毀哈瓦那軍事設施　古巴裔眾議員稱完全支援川普"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美軍突襲古巴！川普宣佈摧毀哈瓦那軍事設施 隨時準備再出擊",
+          "url": "https://money.udn.com/money/story/5599/9966453"
+        },
+        {
+          "source": "自由時報",
+          "title": "美摧毀哈瓦那軍事設施　古巴裔眾議員稱完全支援川普",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686075"
         }
       ]
     }
@@ -401,33 +395,6 @@
     },
     {
       "rank": 4,
-      "title": "日本文部科學大臣辭職為高市帶來新的打擊",
-      "summary": [
-        "Bloomberg Markets：日本文部科學大臣辭職為高市帶來新的打擊",
-        "Nikkei Asia：日本文部科學大臣關因政治募款醜聞辭職",
-        "Investing.com：日本文部科學部長因募款醜聞辭職"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "日本文部科學大臣辭職為高市帶來新的打擊",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "日本文部科學大臣關因政治募款醜聞辭職",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnFfazJsOVM0Ti1Gb1VOczZCVWN2amtLNWtaZDNqUVFIbkhMenRrUWFBcHJhQ3lhNTdPUTNDNnJqZXpRSXQwYWpGRlFXbU8xWi1DR0UwLXJWVVJwRk15Ylg2SjVCeE9qQ1l4TmtWT3ZjaEdUZnpJSmR3MmxpRmJoLWt6a0c1T0NPMzBmNzltRXRjb09IS2V2SWVobGRiRVF0NVIybGJuUWk?oc=5"
-        },
-        {
-          "source": "Investing.com",
-          "title": "日本文部科學部長因募款醜聞辭職",
-          "url": "https://www.investing.com/news/stock-market-news/japanese-education-minister-resigns-over-fundraising-scandal-5104229"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
       "summary": [
         "BBC中文：特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
@@ -454,7 +421,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "川普稱美國襲擊了古巴無人機和飛彈基地",
       "summary": [
         "Washington Post：川普稱美國襲擊了古巴無人機和飛彈基地",
@@ -481,6 +448,27 @@
       ]
     },
     {
+      "rank": 6,
+      "title": "日本文部科學大臣關因政治募款醜聞辭職",
+      "summary": [
+        "Nikkei Asia：日本文部科學大臣關因政治募款醜聞辭職",
+        "Investing.com：日本文部科學部長因募款醜聞辭職"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "日本文部科學大臣關因政治募款醜聞辭職",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnFfazJsOVM0Ti1Gb1VOczZCVWN2amtLNWtaZDNqUVFIbkhMenRrUWFBcHJhQ3lhNTdPUTNDNnJqZXpRSXQwYWpGRlFXbU8xWi1DR0UwLXJWVVJwRk15Ylg2SjVCeE9qQ1l4TmtWT3ZjaEdUZnpJSmR3MmxpRmJoLWt6a0c1T0NPMzBmNzltRXRjb09IS2V2SWVobGRiRVF0NVIybGJuUWk?oc=5"
+        },
+        {
+          "source": "Investing.com",
+          "title": "日本文部科學部長因募款醜聞辭職",
+          "url": "https://www.investing.com/news/stock-market-news/japanese-education-minister-resigns-over-fundraising-scandal-5104229"
+        }
+      ]
+    },
+    {
       "rank": 7,
       "title": "美國打擊古巴，股市期貨下跌，美元上漲",
       "summary": [
@@ -503,17 +491,17 @@
     },
     {
       "rank": 8,
-      "title": "美國攻擊古巴後，航空公司和遊輪股盤前下跌",
+      "title": "美國空襲古巴後漢莎航空暫停哈瓦那飛越航班",
       "summary": [
-        "Investing.com：美國攻擊古巴後，航空公司和遊輪股盤前下跌",
+        "Investing.com：美國空襲古巴後漢莎航空暫停哈瓦那飛越航班",
         "CNBC：攻擊後美國對古巴商業航班關閉領空"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Investing.com",
-          "title": "美國攻擊古巴後，航空公司和遊輪股盤前下跌",
-          "url": "https://www.investing.com/news/stock-market-news/airline-cruise-stocks-fall-premarket-after-us-attacks-cuba-5104302"
+          "title": "美國空襲古巴後漢莎航空暫停哈瓦那飛越航班",
+          "url": "https://www.investing.com/news/stock-market-news/lufthansa-suspends-havana-overflights-after-us-strikes-cuba-93CH-5104339"
         },
         {
           "source": "CNBC",
