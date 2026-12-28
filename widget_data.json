@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 18:57",
+  "updated_at": "2026-12-28 19:27",
   "taiwan": [
     {
       "rank": 1,
@@ -27,14 +27,14 @@
           "url": "https://finance.ettoday.net/news/3296002"
         },
         {
+          "source": "風傳媒",
+          "title": "快訊／美軍對古巴發動突襲！摧毀首都軍事設施與造船廠 川普：「子彈上膛」 隨時可以出動",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RM2NSRHkzWndDUkc2X0VFQU4tNkk5bGVENEI1a29Hd1hCemxzd0FIbkJwYUFQRXNNaXgwbTVWbVdOS01fZ3V2aHRuWWxYTG5m?oc=5"
+        },
+        {
           "source": "TVBS新聞",
           "title": "川普證實打古巴了!美軍精準打擊 細節待公開｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QaFBwZTc2aEtqU2Ntc082WXVXdlYyUDNuSk9FVnNrNmZES2pJT1kzZ3R5N3I4MGc5Y1d4NVZyc3NPd1dycVhfVVJZakxyRlZ3ZVVLZndB?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "美軍精準打擊古巴軍事設施 魯比歐陪同川普坐鎮佛州督戰",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685994"
         }
       ]
     },
@@ -77,38 +77,6 @@
     },
     {
       "rank": 3,
-      "title": "美軍突襲古巴！川普宣佈摧毀哈瓦那軍事設施 隨時準備再出擊",
-      "summary": [
-        "經濟日報：美軍突襲古巴！川普宣佈摧毀哈瓦那軍事設施 隨時準備再出擊",
-        "風傳媒：快訊／美軍對古巴發動突襲！摧毀首都軍事設施與造船廠 川普：「子彈上膛」 隨時可以出動",
-        "轉角國際：Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美軍突襲古巴！川普宣佈摧毀哈瓦那軍事設施 隨時準備再出擊",
-          "url": "https://money.udn.com/money/story/5599/9966453"
-        },
-        {
-          "source": "風傳媒",
-          "title": "快訊／美軍對古巴發動突襲！摧毀首都軍事設施與造船廠 川普：「子彈上膛」 隨時可以出動",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RM2NSRHkzWndDUkc2X0VFQU4tNkk5bGVENEI1a29Hd1hCemxzd0FIbkJwYUFQRXNNaXgwbTVWbVdOS01fZ3V2aHRuWWxYTG5m?oc=5"
-        },
-        {
-          "source": "轉角國際",
-          "title": "Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yTmgtZ3ZSWnJmdl9zTTRMZEUtdmR5V2E2NklNbnF3bVNPSXdibk92Ni1HY3E1NVVsQV9KTjdIQ2FnWDR5VjBIcHNOLTlmWGVicGJ5NExlaDd0U2xUYjZSU3E5S1c1akNzSkow0gFrQVVfeXFMTTJOaC1ndlJacmZ2X3NNNExkRS12ZHlXYTY2SU1ucXdtU09Jd2JuT3Y2LUdjcTU1VWxBX0pON0hDYWdYNHlWMEhwc04tOWZYZWJwYnk0TGVoN3RTbFRiNlJTcTlLVzVqQ3NKSjA?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "美摧毀哈瓦那軍事設施　古巴裔眾議員稱完全支援川普",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686075"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "防堵AI加速破解加密！Google為Gemini新模型加入「密碼分析防護」",
       "summary": [
         "自由時報：防堵AI加速破解加密！Google為Gemini新模型加入「密碼分析防護」",
@@ -140,7 +108,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "駭客鎖定供應鏈漏洞 三星1600筆員工資料外洩",
       "summary": [
         "自由時報：駭客鎖定供應鏈漏洞 三星1600筆員工資料外洩",
@@ -172,7 +140,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "華邦電資訊系統遭駭　資料是否外洩在調查評估中",
       "summary": [
         "自由時報：華邦電資訊系統遭駭　資料是否外洩在調查評估中",
@@ -199,7 +167,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "川普要打古巴？美國會掀反對聲浪 準眾院議長：出兵就是侵略",
       "summary": [
         "自由時報：川普要打古巴？美國會掀反對聲浪 準眾院議長：出兵就是侵略",
@@ -226,34 +194,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "大聯盟112勝名投傳加盟味全龍！韓媒關注與鋼龍組前韓職洋投搭檔",
-      "summary": [
-        "ETtoday：大聯盟112勝名投傳加盟味全龍！韓媒關注與鋼龍組前韓職洋投搭檔",
-        "工商時報：生技業13傑在美捷報連發- 日報",
-        "自由時報：新北17名學子赴加拿大交流 拓展國民外交"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "大聯盟112勝名投傳加盟味全龍！韓媒關注與鋼龍組前韓職洋投搭檔",
-          "url": "https://sports.ettoday.net/news/3295614"
-        },
-        {
-          "source": "工商時報",
-          "title": "生技業13傑在美捷報連發- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IYmE5WjU1ckplNUFoOFFQRGMxdGpfbzFMMUxmanZUYUdtbkhmVWFFWkV3WnZYdVg2T0ZlVlpyOFRIUDNWSlNtX0stMFpjZ3dlYmJJQmNVRmFEZ2k5eXNB?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "新北17名學子赴加拿大交流 拓展國民外交",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5685598"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "title": "川普大轉彎拒簽晶片管制法案 仍將自動成法",
       "summary": [
         "MoneyDJ理財網：川普大轉彎拒簽晶片管制法案 仍將自動成法",
@@ -280,7 +221,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "快訊／日本今早執行死刑！2名死囚「正式伏法」　衝安養院屠殺19人",
       "summary": [
         "ETtoday：快訊／日本今早執行死刑！2名死囚「正式伏法」　衝安養院屠殺19人",
@@ -303,6 +244,60 @@
           "source": "轉角國際",
           "title": "日本「相模原殺傷事件」死刑執行：植松聖殺害身心障礙者19人，毫無懺悔的惡之盡頭",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NeHNLVEUzcDdOUDJCb1FkcVdidk4zb2NYQ2RCWlVpejhMZ3BUU3g3NkxGRV9kVlhQWWtnX010X1lISTlGemtrdVRqZW1vLVZaOHIzRnhySDJUVnhWa1pGNzR6VFFRUGlVUzJN0gFrQVVfeXFMTk14c0tURTNwN05QMkJvUWRxV2J2TjNvY1hDZEJaVWl6OExncFRTeDc2TEZFX2RWWFBZa2dfTXRfWUhJOUZ6a2t1VGplbW8tVlo4cjNGeHJIMlRWeFZrWkY3NHpUUVFQaVVTMk0?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美軍突襲古巴！從石油制裁到動武，川普為何出手？",
+      "summary": [
+        "商業周刊：美軍突襲古巴！從石油制裁到動武，川普為何出手？",
+        "ETtoday：從斷油封鎖到精準打擊　「川普施壓古巴」關鍵時間軸一次看",
+        "財訊：川普為何對古巴採取軍事行動？4個QA一次掌握兩國緊張情勢升級現況"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "商業周刊",
+          "title": "美軍突襲古巴！從石油制裁到動武，川普為何出手？",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nRk9GNFRiNzlwRlBGRkpIRmNRaUZpYlNXQW85OHhxbjJzaGdsellKcWhPdzFJMnJ3Vm5EdU5ZRGw1ODFnMkoxNU4wclk5WlBkNjIwODJSeUlValJLei1OSHBB?oc=5"
+        },
+        {
+          "source": "ETtoday",
+          "title": "從斷油封鎖到精準打擊　「川普施壓古巴」關鍵時間軸一次看",
+          "url": "https://www.ettoday.net/news/20261228/3296047.htm"
+        },
+        {
+          "source": "財訊",
+          "title": "川普為何對古巴採取軍事行動？4個QA一次掌握兩國緊張情勢升級現況",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HUkdOLTRBZmtBVDZQZDRDOWIyWnBnRWJpdDhjakJvdVBtS1pZbUZVZ0x1VHRSUm1QVUhaX2FZNkpJU0I4eVp5TVc1eHZ1dWJGSG1QZF9jZVdpTVhtT0s2SXA5Mm4xeTJnLTNZSk1Jdk5YQ29EYjZsaTlaTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普拒簽晶片出口管制法案 再稱晶片都在「中國（臺灣）」製造",
+      "summary": [
+        "經濟日報：川普拒簽晶片出口管制法案 再稱晶片都在「中國（臺灣）」製造",
+        "自由時報：拒簽AI晶片管制法案！川普貼文又稱晶片都在「中國（臺灣！）」製造",
+        "TVBS新聞：川普拒簽晶片管制法案 再提臺灣晶片「中國製」｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普拒簽晶片出口管制法案 再稱晶片都在「中國（臺灣）」製造",
+          "url": "https://money.udn.com/money/story/5599/9965431"
+        },
+        {
+          "source": "自由時報",
+          "title": "拒簽AI晶片管制法案！川普貼文又稱晶片都在「中國（臺灣！）」製造",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5685476"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "川普拒簽晶片管制法案 再提臺灣晶片「中國製」｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjTVpOR21VUmVhYV9LR1poYUxJOEpwaW81amViNkxsS3k5NG1OZ19EOUN1R2tEMi0zbWxnek5ScmY1ZnA1eGdDOWt4bXd2MmxjYWNReEdn?oc=5"
         }
       ]
     }
