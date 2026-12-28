@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28 14:57",
+  "updated_at": "2026-12-28 15:27",
   "taiwan": [
     {
       "rank": 1,
       "title": "防堵AI加速破解加密！Google為Gemini新模型加入「密碼分析防護」",
       "summary": [
         "自由時報：防堵AI加速破解加密！Google為Gemini新模型加入「密碼分析防護」",
-        "iThome：Google繼續Anthropic及OpenAI，禁止使用Gemini破解主流密碼學技術",
+        "iThome：Google繼續Anthropic及OpenAI，禁止利用Gemini破解主流密碼學技術",
         "科技報橘：破解常用加密成AI新禁區：繼Anthropic、OpenAI後，Google也為Gemini設防"
       ],
       "media_count": 4,
@@ -18,7 +18,7 @@
         },
         {
           "source": "iThome",
-          "title": "Google繼續Anthropic及OpenAI，禁止使用Gemini破解主流密碼學技術",
+          "title": "Google繼續Anthropic及OpenAI，禁止利用Gemini破解主流密碼學技術",
           "url": "https://www.ithome.com.tw/news/181686"
         },
         {
@@ -315,7 +315,7 @@
       "summary": [
         "BBC World：新加坡成為第一個就 Nvidia 晶片醜聞指控 Megaspeed 的國家",
         "CNBC：新加坡指控 Nvidia 前客戶 Megaspeed 涉嫌犯罪所得逾 1.62 億美元",
-        "Financial Times：新加坡就 Nvidia 晶片轉移向 Megaspeed 提起訴訟"
+        "Financial Times：新加坡就 Nvidia 晶片轉讓向 Megaspeed 提起訴訟"
       ],
       "media_count": 4,
       "links": [
@@ -331,7 +331,7 @@
         },
         {
           "source": "Financial Times",
-          "title": "新加坡就 Nvidia 晶片轉移向 Megaspeed 提起訴訟",
+          "title": "新加坡就 Nvidia 晶片轉讓向 Megaspeed 提起訴訟",
           "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1"
         },
         {
@@ -343,6 +343,33 @@
     },
     {
       "rank": 3,
+      "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
+      "summary": [
+        "TechCrunch：谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
+        "Investing.com：Google推出 Gemini 保護措施以遏止加密風險",
+        "Yahoo Finance：Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "TechCrunch",
+          "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Google推出 Gemini 保護措施以遏止加密風險",
+          "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObXpiYnVZZXpxaWh5bkRVT3RIWUlHckhVTGVXanh5M0l2eURmaUZkNGdIU2ZNaUxlMmEzal9RX19EaDV3UThpcllYUXJ1TjFxNHFEeHEyaGxrQkFQZXI4M0xna1hSYTZYTzh6cHZkb21fNVREZl9xN19FYk5aOUluQ2xMblZQUXdWejdJQ29DWi04eTctWGlWNWVsNWdSZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "日本文部科學大臣辭職為高市帶來新的打擊",
       "summary": [
         "Bloomberg Markets：日本文部科學大臣辭職為高市帶來新的打擊",
@@ -369,7 +396,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "川普表示他不會簽署中國晶片法案，但會讓它成為法律",
       "summary": [
         "Investing.com：川普表示他不會簽署中國晶片法案，但會讓它成為法律",
@@ -392,27 +419,6 @@
           "source": "Bloomberg Markets",
           "title": "川普暗示他將允許中國晶片限製成為法律",
           "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
-      "summary": [
-        "TechCrunch：谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
-        "Investing.com：Google推出 Gemini 保護措施以遏止加密風險"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TechCrunch",
-          "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
-          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-        },
-        {
-          "source": "Investing.com",
-          "title": "Google推出 Gemini 保護措施以遏止加密風險",
-          "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213"
         }
       ]
     },
