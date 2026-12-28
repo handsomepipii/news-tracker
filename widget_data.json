@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 09:56",
+  "updated_at": "2026-12-28 10:26",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "華邦電資訊系統遭駭　資料是否外洩在調查評估中",
+      "summary": [
+        "自由時報：華邦電資訊系統遭駭　資料是否外洩在調查評估中",
+        "科技新報：華邦電資訊系統遭駭，資料是否外洩在調查評估中",
+        "公開資訊觀測站重訊：華邦電也爆資安事件！部分資訊系統遭不明人士入侵 是否涉及資料外洩仍待調查"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "華邦電資訊系統遭駭　資料是否外洩在調查評估中",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5685428"
+        },
+        {
+          "source": "科技新報",
+          "title": "華邦電資訊系統遭駭，資料是否外洩在調查評估中",
+          "url": "https://infosecu.technews.tw/2026/12/28/winbond-systems-hacked-data-breach-investigation/"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "華邦電也爆資安事件！部分資訊系統遭不明人士入侵 是否涉及資料外洩仍待調查",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VQThXeXlDZGt6U2ZsRkdzZUhjN2dSTVNkVHBVWkdESEpEMDBNYldGaGRwMzV4dml1WVpJZm1lMW0xdTlzNHRRY3BXYjN5bVM3N0k2X1c2OERWM0ZXTi0zTkZyYU5tQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
       "summary": [
         "自由時報：紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "川普宣佈將下令　全面禁止美國匯款至索馬利亞",
       "summary": [
         "自由時報：川普宣佈將下令　全面禁止美國匯款至索馬利亞",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "川普拒簽晶片出口管制法案 再稱晶片都在「中國（臺灣）」製造",
       "summary": [
         "經濟日報：川普拒簽晶片出口管制法案 再稱晶片都在「中國（臺灣）」製造",
@@ -110,7 +137,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "川普不簽也不否決　AI晶片管制法案元月生效",
       "summary": [
         "自由時報：川普不簽也不否決　AI晶片管制法案元月生效",
@@ -137,7 +164,28 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "title": "資安升級力旺、中磊權證熱- 日報",
+      "summary": [
+        "工商時報：資安升級力旺、中磊權證熱- 日報",
+        "自由時報：劉世芳稱陳其邁功績「罄竹難書」 黃越綏緩頰"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "資安升級力旺、中磊權證熱- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uVFFyVXJLNEI0R01qNlRwNU03YkxXdExVeWZVR0FwbDI0cWVCWFk0MUJOeFZEX3hzcUFEN1ZGZWlleDFPV1RBREJiTWZ0c2ZRd0FhSFVwX3JDazZWSFZ3?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "劉世芳稱陳其邁功績「罄竹難書」 黃越綏緩頰",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5685404"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "川普簡訊內容流出！稱臺灣是中國一部分 晶片法案讓北京攻臺無可避免",
       "summary": [
         "經濟日報：川普簡訊內容流出！稱臺灣是中國一部分 晶片法案讓北京攻臺無可避免",
@@ -154,48 +202,6 @@
           "source": "ETtoday",
           "title": "川普稱「臺灣就是中國」！警告晶片管制恐讓中國犯臺難以避免",
           "url": "https://www.ettoday.net/news/20261228/3295669.htm"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "黎巴嫩真主黨高層遭炸死 背後靠山伊朗怒轟以色列",
-      "summary": [
-        "自由時報：黎巴嫩真主黨高層遭炸死 背後靠山伊朗怒轟以色列",
-        "MoneyDJ理財網：黎巴嫩遭以色列空襲 真主黨證實參謀長喪生"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "黎巴嫩真主黨高層遭炸死 背後靠山伊朗怒轟以色列",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685315"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "黎巴嫩遭以色列空襲 真主黨證實參謀長喪生",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWxxdmF4WHBsZjZZQ2w0QlRIaWlCMTB4LWFnV3hvY2FDSWJ5a2tpeDVGVFRKRWxGak5nUk53ckNFV1FYbWI0dVdJOVFoRFNSejVMSUpUamE2b191d2NYbWtiN2lxZ1JSWlNlWFNiNmFkOWVYaURkeUdOcWhHeWNlZnhwcEw4bXFRTnBkNXFjVUJEZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "川普想對古巴動武？美軍部署異動加劇緊張關係外媒如此分析- 國際",
-      "summary": [
-        "工商時報：川普想對古巴動武？美軍部署異動加劇緊張關係外媒如此分析- 國際",
-        "自由時報：川普要打古巴？美國會掀反對聲浪 準眾院議長：出兵就是侵略"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "工商時報",
-          "title": "川普想對古巴動武？美軍部署異動加劇緊張關係外媒如此分析- 國際",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xdHM3VTlvM3JrM0F6VEx2MTBaMk12ZnRJRmg0VWVKREFwU0RHM3A1REp5MFZiT0xsWnB1T1FrUGpJU1FlaUlsSWJ0Vm5seXZUSzU4Z012ZUkyLWp1azhV?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "川普要打古巴？美國會掀反對聲浪 準眾院議長：出兵就是侵略",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5685398"
         }
       ]
     },
@@ -245,6 +251,38 @@
   "global": [
     {
       "rank": 1,
+      "title": "川普表示，他將讓出口管制法案在沒有他簽署的情況下成為法律",
+      "summary": [
+        "Nikkei Asia：川普表示，他將讓出口管制法案在沒有他簽署的情況下成為法律",
+        "CNBC：川普表示，他將讓出口管制法案在沒有他簽署的情況下成為法律",
+        "Washington Post：川普將讓晶片出口限制在未經他簽署的情況下成為法律"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "川普表示，他將讓出口管制法案在沒有他簽署的情況下成為法律",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNHpRT3ZBVUsxQ3A4cmRpNXduY1QyUE9BclBuQ0JycXk1T2NTeW44eGZzaHVGR2ZJUGR5cUNxQnJyaXVkWEhKMk1hYUxRUHY2TFFfNFh3eFcxWVdDVFJWZFNvWjROSjdIY1o2NUJGZDBwMTlIN0VaekFxdXpHQ2MwczlycXY4M0pmRHJIMFhiSlZHbDUtUmdfZ3BQM2N1cDBXemdOa1dPWEd2UXFkMmRNUExMLUZzb0M0aDdqa28ydDBUOE9IdXl0N25yVUF3WUVnMzBPOHh1WnlBVlltUElaOWRR?oc=5"
+        },
+        {
+          "source": "CNBC",
+          "title": "川普表示，他將讓出口管制法案在沒有他簽署的情況下成為法律",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
+        {
+          "source": "Washington Post",
+          "title": "川普將讓晶片出口限制在未經他簽署的情況下成為法律",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS0t3RmZ3V1poNTE4Wk9SU3c4eFV2LW1EeTlVMmpxczBwSng5YzVJNzNpVTQzckJxYU81WC1QX0ljYjF1N1JCVmFOWjJjSTh1b2pldGxRakZQT2FTZExEUVlKUmdUVG9xaWJscDFpTUVEZENJR3VucDJwbzREOVFQWjBTS3F4TVV3bHY1LW1jQlJjT2gtVzMwSlYzSmxzR3RFNC02TGZLckNlbHFseG1Qa3Jhejl4QW9jeXVr?oc=5"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "美國半導體出口監管收緊法案無需川普總統簽署即可成為法律",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261228de98735"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "日本文部科學大臣辭職為高市帶來新的打擊",
       "summary": [
         "Bloomberg Markets：日本文部科學大臣辭職為高市帶來新的打擊",
@@ -267,33 +305,6 @@
           "source": "Investing.com",
           "title": "日本文部科學部長因募款醜聞辭職",
           "url": "https://www.investing.com/news/stock-market-news/japanese-education-minister-resigns-over-fundraising-scandal-5104229"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "川普表示，他將讓出口管制法案在沒有他簽署的情況下成為法律",
-      "summary": [
-        "Nikkei Asia：川普表示，他將讓出口管制法案在沒有他簽署的情況下成為法律",
-        "CNBC：川普表示，他將讓出口管制法案在沒有他簽署的情況下成為法律",
-        "Washington Post：川普將讓晶片出口限制在未經他簽署的情況下成為法律"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "川普表示，他將讓出口管制法案在沒有他簽署的情況下成為法律",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNHpRT3ZBVUsxQ3A4cmRpNXduY1QyUE9BclBuQ0JycXk1T2NTeW44eGZzaHVGR2ZJUGR5cUNxQnJyaXVkWEhKMk1hYUxRUHY2TFFfNFh3eFcxWVdDVFJWZFNvWjROSjdIY1o2NUJGZDBwMTlIN0VaekFxdXpHQ2MwczlycXY4M0pmRHJIMFhiSlZHbDUtUmdfZ3BQM2N1cDBXemdOa1dPWEd2UXFkMmRNUExMLUZzb0M0aDdqa28ydDBUOE9IdXl0N25yVUF3WUVnMzBPOHh1WnlBVlltUElaOWRR?oc=5"
-        },
-        {
-          "source": "CNBC",
-          "title": "川普表示，他將讓出口管制法案在沒有他簽署的情況下成為法律",
-          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-        },
-        {
-          "source": "Washington Post",
-          "title": "川普將讓晶片出口限制在未經他簽署的情況下成為法律",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS0t3RmZ3V1poNTE4Wk9SU3c4eFV2LW1EeTlVMmpxczBwSng5YzVJNzNpVTQzckJxYU81WC1QX0ljYjF1N1JCVmFOWjJjSTh1b2pldGxRakZQT2FTZExEUVlKUmdUVG9xaWJscDFpTUVEZENJR3VucDJwbzREOVFQWjBTS3F4TVV3bHY1LW1jQlJjT2gtVzMwSlYzSmxzR3RFNC02TGZLckNlbHFseG1Qa3Jhejl4QW9jeXVr?oc=5"
         }
       ]
     },
@@ -440,16 +451,16 @@
     },
     {
       "rank": 10,
-      "title": "盧秀燕展開「聽臺灣之旅」啟動2028總統大選佈局 強調唯有在野藍白整合才有機會",
+      "title": "第十名的貓災難？伯納姆的寵物狗計畫帶給員工思考",
       "summary": [
-        "法廣RFI：盧秀燕展開「聽臺灣之旅」啟動2028總統大選佈局 強調唯有在野藍白整合才有機會"
+        "The Guardian：第十名的貓災難？伯納姆的寵物狗計畫帶給員工思考"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "盧秀燕展開「聽臺灣之旅」啟動2028總統大選佈局 強調唯有在野藍白整合才有機會",
-          "url": "https://www.rfi.fr/tw/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261227-%E7%9B%A7%E7%A7%80%E7%87%95%E5%B1%95%E9%96%8B-%E8%81%BD%E5%8F%B0%E7%81%A3%E4%B9%8B%E6%97%85-%E5%95%9F%E5%8B%952028%E7%B8%BD%E7%B5%B1%E5%A4%A7%E9%81%B8%E5%B8%83%E5%B1%80-%E5%BC%B7%E8%AA%BF%E5%94%AF%E6%9C%89%E5%9C%A8%E9%87%8E%E8%97%8D%E7%99%BD%E6%95%B4%E5%90%88%E6%89%8D%E6%9C%89%E6%A9%9F%E6%9C%83"
+          "source": "The Guardian",
+          "title": "第十名的貓災難？伯納姆的寵物狗計畫帶給員工思考",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2FsZUFkeDdRZ1lERTNPNkk0eHhFZkVpVjBWYWtwNGlTSUhfcjNBWGx6SVNpVWx2YTdsV2NqZmMxRzRpaEx1WFkzcEtDeklteHdYQXlpbFNlLTBvbkd3aGhjbkNMQUFacm5kRXpqUkt2WFlVRWxqMGtEdGl2TzB4X2dqUE1ndGE2?oc=5"
         }
       ]
     }
