@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29 19:26",
+  "updated_at": "2026-12-29 19:57",
   "taiwan": [
     {
       "rank": 1,
-      "title": "影／為何說臺灣是中國的一部分？川普遭記者追問 轉身就走",
+      "title": "川普兩度直言「臺灣就是中國」！《紐時》警告美近半世紀對臺政策恐迎重大轉變",
       "summary": [
-        "經濟日報：影／為何說臺灣是中國的一部分？川普遭記者追問 轉身就走",
         "自由時報：川普兩度直言「臺灣就是中國」！《紐時》警告美近半世紀對臺政策恐迎重大轉變",
+        "經濟日報：對臺政策大變？川普稱臺灣是中國一部分 美前官員批：走向戰略荒謬",
         "鉅亨網：《紐時》：川普直言「臺灣就是中國」美近半世紀對臺政策恐迎重大轉變"
       ],
       "media_count": 5,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "影／為何說臺灣是中國的一部分？川普遭記者追問 轉身就走",
-          "url": "https://money.udn.com/money/story/5599/9967559"
-        },
-        {
           "source": "自由時報",
           "title": "川普兩度直言「臺灣就是中國」！《紐時》警告美近半世紀對臺政策恐迎重大轉變",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5686407"
+        },
+        {
+          "source": "經濟日報",
+          "title": "對臺政策大變？川普稱臺灣是中國一部分 美前官員批：走向戰略荒謬",
+          "url": "https://money.udn.com/money/story/5599/9967681"
         },
         {
           "source": "鉅亨網",
@@ -126,33 +126,6 @@
     },
     {
       "rank": 5,
-      "title": "空襲哈瓦那為「第一階段」  川普警告古巴當局勿報復",
-      "summary": [
-        "自由時報：空襲哈瓦那為「第一階段」  川普警告古巴當局勿報復",
-        "ETtoday：川普稱空襲前已通知古巴高層　警告勿報復",
-        "公視新聞：美國空襲哈瓦那警告勿報復 古巴駁斥和談宣佈與美斷交"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "空襲哈瓦那為「第一階段」  川普警告古巴當局勿報復",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686394"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川普稱空襲前已通知古巴高層　警告勿報復",
-          "url": "https://www.ettoday.net/news/20261229/3296209.htm"
-        },
-        {
-          "source": "公視新聞",
-          "title": "美國空襲哈瓦那警告勿報復 古巴駁斥和談宣佈與美斷交",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lMWJQWUl1Mjh3NjVZZ25BZFU1UmpfVHpkS1luaS01Z0NPQ0ZIT2wwaC1CVFhPNXFVcFdGZnAwSGRmUWcwUG1QYV9fZ2ZyWDA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "川普擬祭晶片禁令！中國手握「3張報復王牌」曝光",
       "summary": [
         "自由時報：川普擬祭晶片禁令！中國手握「3張報復王牌」曝光",
@@ -179,7 +152,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "今晨國際頭條一次看／川普稱美空襲古巴只是第一階段 多國譴責美國",
       "summary": [
         "經濟日報：今晨國際頭條一次看／川普稱美空襲古巴只是第一階段 多國譴責美國",
@@ -206,7 +179,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "新加坡起訴Megaspeed！涉非法轉移1.6億美元輝達晶片伺服器- 國際",
       "summary": [
         "中時新聞：新加坡起訴Megaspeed！涉非法轉移1.6億美元輝達晶片伺服器- 國際",
@@ -233,7 +206,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "AI 網攻激增  美銀行業者祭出「無上限」防駭預算",
       "summary": [
         "科技新報：AI 網攻激增  美銀行業者祭出「無上限」防駭預算",
@@ -260,7 +233,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "整理包／川普為何對古巴動武？推翻共黨政權的背後盤算與風險",
       "summary": [
         "經濟日報：整理包／川普為何對古巴動武？推翻共黨政權的背後盤算與風險",
@@ -277,6 +250,27 @@
           "source": "公視新聞",
           "title": "美國空襲古巴引發民意分歧分析：川普想複製「委國模式」｜20261229 公視午間新聞｜ 公視新聞PNN",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UWGVRVjdncVRJMDhwUlZ3c1I4Z09MVUtINmJXQTRZWW5BME16RE9zRHRaMk95Q09GTzdpdVRfRUZsSnBKb2JfdlpzTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美軍攻擊古巴　巴西總統憂衝突波及拉美擬致函聯合國",
+      "summary": [
+        "自由時報：美軍攻擊古巴　巴西總統憂衝突波及拉美擬致函聯合國",
+        "經濟日報：美軍攻擊古巴　巴西總統憂衝突波及拉美擬致函聯合國"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美軍攻擊古巴　巴西總統憂衝突波及拉美擬致函聯合國",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686410"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美軍攻擊古巴　巴西總統憂衝突波及拉美擬致函聯合國",
+          "url": "https://money.udn.com/money/story/5599/9967572"
         }
       ]
     }
@@ -448,6 +442,27 @@
     },
     {
       "rank": 8,
+      "title": "韓最高院長曹喜大彈劾審判首次庭前會議舉行",
+      "summary": [
+        "韓聯社：韓最高院長曹喜大彈劾審判首次庭前會議舉行",
+        "NHK新聞：韓國最高法院院長彈劾審判程式開始"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "韓聯社",
+          "title": "韓最高院長曹喜大彈劾審判首次庭前會議舉行",
+          "url": "https://cn.yna.co.kr/view/ACK20261229002500881"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "韓國最高法院院長彈劾審判程式開始",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261229de99304"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "川普為空襲辯護稱古巴對美國構成“直接威脅”",
       "summary": [
         "The Guardian：川普為空襲辯護稱古巴對美國構成“直接威脅”",
@@ -468,7 +483,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "艾德·米利班德表示，英國「不能支援」美國對古巴的打擊",
       "summary": [
         "The Guardian：艾德·米利班德表示，英國「不能支援」美國對古巴的打擊",
@@ -485,21 +500,6 @@
           "source": "Financial Times",
           "title": "米利班德表示英國不能支援美國對古巴的打擊",
           "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "為什麼SK海力士股票今天上漲？",
-      "summary": [
-        "Investing.com：為什麼SK海力士股票今天上漲？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼SK海力士股票今天上漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-rallying-today-93CH-5105771"
         }
       ]
     }
