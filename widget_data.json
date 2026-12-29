@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 09:27",
+  "updated_at": "2026-12-29 09:56",
   "taiwan": [
     {
       "rank": 1,
@@ -35,6 +35,38 @@
     },
     {
       "rank": 2,
+      "title": "川普稱攻擊古巴前不久「國會才受通知」！議員質疑未授權便攻擊",
+      "summary": [
+        "ETtoday：川普稱攻擊古巴前不久「國會才受通知」！議員質疑未授權便攻擊",
+        "自由時報：川普：攻擊哈瓦那前告知古巴當局　行動無涉地面部隊",
+        "經濟日報：川普：攻擊哈瓦那前告知古巴當局　行動無涉地面部隊"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "川普稱攻擊古巴前不久「國會才受通知」！議員質疑未授權便攻擊",
+          "url": "https://www.ettoday.net/news/20261228/3296183.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普：攻擊哈瓦那前告知古巴當局　行動無涉地面部隊",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686371"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普：攻擊哈瓦那前告知古巴當局　行動無涉地面部隊",
+          "url": "https://money.udn.com/money/story/5599/9967472"
+        },
+        {
+          "source": "公視新聞",
+          "title": "美國空襲哈瓦那警告勿報復 古巴駁斥和談宣佈與美斷交",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lMWJQWUl1Mjh3NjVZZ25BZFU1UmpfVHpkS1luaS01Z0NPQ0ZIT2wwaC1CVFhPNXFVcFdGZnAwSGRmUWcwUG1QYV9fZ2ZyWDA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "中國DRAM大廠長鑫儲存　被美國防部移出黑名單",
       "summary": [
         "自由時報：中國DRAM大廠長鑫儲存　被美國防部移出黑名單",
@@ -62,33 +94,6 @@
           "source": "科技新報",
           "title": "中國 DRAM 大廠長鑫儲存，被美國防部移出黑名單",
           "url": "https://technews.tw/2026/12/29/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "川普稱攻擊古巴前不久「國會才受通知」！議員質疑未授權便攻擊",
-      "summary": [
-        "ETtoday：川普稱攻擊古巴前不久「國會才受通知」！議員質疑未授權便攻擊",
-        "自由時報：川普：攻擊哈瓦那前告知古巴當局　行動無涉地面部隊",
-        "經濟日報：川普：攻擊哈瓦那前告知古巴當局　行動無涉地面部隊"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "川普稱攻擊古巴前不久「國會才受通知」！議員質疑未授權便攻擊",
-          "url": "https://www.ettoday.net/news/20261228/3296183.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "川普：攻擊哈瓦那前告知古巴當局　行動無涉地面部隊",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686371"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普：攻擊哈瓦那前告知古巴當局　行動無涉地面部隊",
-          "url": "https://money.udn.com/money/story/5599/9967472"
         }
       ]
     },
@@ -430,27 +435,6 @@
     },
     {
       "rank": 6,
-      "title": "陷入困境的前 Nvidia 客戶 Megaspeed 因 AI 伺服器行動索賠 1.62 億美元而被新加坡指控",
-      "summary": [
-        "Tom's Hardware：陷入困境的前 Nvidia 客戶 Megaspeed 因 AI 伺服器行動索賠 1.62 億美元而被新加坡指控",
-        "Nikkei Asia：新加坡向 Megaspeed 收取 1.61 億美元 Nvidia 晶片伺服器傳輸費用"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Tom's Hardware",
-          "title": "陷入困境的前 Nvidia 客戶 Megaspeed 因 AI 伺服器行動索賠 1.62 億美元而被新加坡指控",
-          "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "新加坡向 Megaspeed 收取 1.61 億美元 Nvidia 晶片伺服器傳輸費用",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTDRPclRRTnQ4ek9WTWpiU3ZveHpOOFowZ2QwYWRycnVhS01XREY5Y1lrWFd2VmNwWmZYazZWNTdoLU0tNXpEODN0ZVNYTVNqZFRGOXp3QXAweDAzS29PX0U5ZmM3RGRyVXYxNGs5X2g4UGd6VUlJeklSSmlyTmUxSWJfdHdDTUdVdmRJdWN3ZWlYSDZ2UXhlcllYU2l3UDVtUGkwR3VUTUNJckhXNGhtOGpNVUlhZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "中國晶片法案和古巴罷工影響華爾街開盤走低",
       "summary": [
         "Investing.com：中國晶片法案和古巴罷工影響華爾街開盤走低",
@@ -471,7 +455,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "古巴總統表示美國的任何襲擊都是“沒有道理的”",
       "summary": [
         "Washington Post：古巴總統表示美國的任何襲擊都是“沒有道理的”",
@@ -492,7 +476,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "川普稱古巴攻擊成功，警告不要報復",
       "summary": [
         "Bloomberg Markets：川普稱古巴攻擊成功，警告不要報復",
@@ -513,7 +497,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "解釋者-這是川普將讓中國晶片限制法案成為法律的內容",
       "summary": [
         "Investing.com：解釋者-這是川普將讓中國晶片限制法案成為法律的內容",
@@ -530,6 +514,27 @@
           "source": "Yahoo Finance",
           "title": "川普允許對中國的人工智慧晶片出口限製成為法律，晶片股下跌",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMndWX3pFMFNyVTFxd0lnc19ocGlZMmxLRmFIc3lScUQ0eGVFNXRtNThfUlpXemcxOWdCckJJVE5MSGIxRU5VcnkxSzdRbFltTUFPOXpaSmlaQ0k2ejJjTWxwOVpwRDZUMFRkdndaR1d3U3daal9pd3UwV1ZoOThkRUVYaV9lZVdaTnFZTG1TYVpDdmxsUzREMjdzVWY1a2ZyanV5MlYxWkxDS054dW5UTE5OVFhiYUFwbzk4MEdBSFEycFhleEkwbUZXeURMMDd0YXc?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "普丁承認俄羅斯飛彈誤入芬蘭領空",
+      "summary": [
+        "Financial Times：普丁承認俄羅斯飛彈誤入芬蘭領空",
+        "NHK新聞：普丁稱俄羅斯飛彈因「技術故障」侵犯領空"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "普丁承認俄羅斯飛彈誤入芬蘭領空",
+          "url": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "普丁稱俄羅斯飛彈因「技術故障」侵犯領空",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261229de99160"
         }
       ]
     }
