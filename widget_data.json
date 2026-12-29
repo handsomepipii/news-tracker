@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 15:26",
+  "updated_at": "2026-12-29 15:56",
   "taiwan": [
     {
       "rank": 1,
@@ -401,27 +401,6 @@
     },
     {
       "rank": 5,
-      "title": "對古巴的攻擊引起美國議員的憤怒",
-      "summary": [
-        "Financial Times：對古巴的攻擊引起美國議員的憤怒",
-        "Nikkei Asia：美國對古巴的襲擊招致法國和俄羅斯的批評"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "對古巴的攻擊引起美國議員的憤怒",
-          "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "美國對古巴的襲擊招致法國和俄羅斯的批評",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzJjM0RfVEdvLU5mZEJ4NVU2T0hyWkpuX2oyaWQ1LXlFTnFNTm4xVW0ycUYwaGh3dk1CUkxnVm5xXzVKbm80Mm82YWpOekZvdHNfc29NbWtRMWwyZU1hNC1QeWVaQ0RoWHpvZDgxREZjQ2xKWWxkNlhCQlBxTUdaeEtFQjBwVUpXZVgzWnk3ZHRMeVg1d3JHSDFZdTROR2lORjBJTU1ycFJmcS1LTUFlNFR3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "古巴「危險」無人機計畫的真相",
       "summary": [
         "Wired：古巴「危險」無人機計畫的真相",
@@ -442,7 +421,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Megaspeed 現在在新加坡面臨刑事指控",
       "summary": [
         "TechCrunch：Megaspeed 現在在新加坡面臨刑事指控",
@@ -463,7 +442,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Nextdc 拒絕 Goodman 和 Digital Realty 收購董事會席位的競標",
       "summary": [
         "Bloomberg Tech：Nextdc 拒絕 Goodman 和 Digital Realty 收購董事會席位的競標",
@@ -484,7 +463,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "隨著古巴擔憂消退，亞洲股市將上漲：市場結束",
       "summary": [
         "Bloomberg Markets：隨著古巴擔憂消退，亞洲股市將上漲：市場結束",
@@ -505,7 +484,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普警告古巴他“還沒有結束”，警告不要進行報復",
       "summary": [
         "Washington Post：川普警告古巴他“還沒有結束”，警告不要進行報復",
@@ -522,6 +501,27 @@
           "source": "Bloomberg Markets",
           "title": "古巴總統警告不要被拖入戰爭",
           "url": "https://www.bloomberg.com/news/videos/2026-12-29/cuban-president-warns-of-being-dragged-into-war-video"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普對臺言論引發對美國政策轉變的擔憂",
+      "summary": [
+        "Investing.com：川普對臺言論引發對美國政策轉變的擔憂",
+        "紐約時報中文：川普涉臺言論暗示重大政策轉變？"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "川普對臺言論引發對美國政策轉變的擔憂",
+          "url": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728"
+        },
+        {
+          "source": "紐約時報中文",
+          "title": "川普涉臺言論暗示重大政策轉變？",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vb0VoQ0JMVWN1QnF3ZHJCUmI1VzVyLTVNQW5hMGJ4ZjZvTnhwdFI4OVRVaHhEVTZLUy12UlB4bmpqUWNoQkw0WVQ0ZW1PZEdOc1M1eUlSNUlCSU5waW9Da0lRaXhRTGZXQkxwRUxzWkc?oc=5"
         }
       ]
     }
