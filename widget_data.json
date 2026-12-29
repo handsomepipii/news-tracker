@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 06:27",
+  "updated_at": "2026-12-30 06:56",
   "taiwan": [
     {
       "rank": 1,
@@ -412,6 +412,27 @@
     },
     {
       "rank": 9,
+      "title": "馬斯克、奧特曼、皮查伊等科技執行長將在美國眾議院人工智慧聽證會上作證",
+      "summary": [
+        "Bloomberg Tech：馬斯克、奧特曼、皮查伊等科技執行長將在美國眾議院人工智慧聽證會上作證",
+        "The Guardian：馬斯克、祖克柏、奧特曼、阿莫代將出席美國國會人工智慧聽證會"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "馬斯克、奧特曼、皮查伊等科技執行長將在美國眾議院人工智慧聽證會上作證",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+        },
+        {
+          "source": "The Guardian",
+          "title": "馬斯克、祖克柏、奧特曼、阿莫代將出席美國國會人工智慧聽證會",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "SpaceX 要求啟動月球通訊衛星網路",
       "summary": [
         "Bloomberg Tech：SpaceX 要求啟動月球通訊衛星網路",
@@ -428,27 +449,6 @@
           "source": "Investing.com",
           "title": "SpaceX 尋求美國批准圍繞月球建立 Lunarlink 衛星網路",
           "url": "https://www.investing.com/news/stock-market-news/spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon-5106346"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "法院暫停 Kalshi 和 Coinbase 上的單一股票永續交易",
-      "summary": [
-        "Bloomberg Markets：法院暫停 Kalshi 和 Coinbase 上的單一股票永續交易",
-        "Investing.com：美國法官禁止 Kalshi 和 Coinnbase 股票永續合約"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "法院暫停 Kalshi 和 Coinbase 上的單一股票永續交易",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美國法官禁止 Kalshi 和 Coinnbase 股票永續合約",
-          "url": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441"
         }
       ]
     }
