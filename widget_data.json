@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-29 08:56",
+  "updated_at": "2026-12-29 09:27",
   "taiwan": [
     {
       "rank": 1,
+      "title": "快訊／美國突襲古巴！川普宣佈發動精準打擊：摧毀軍事設施",
+      "summary": [
+        "TVBS新聞：快訊／美國突襲古巴！川普宣佈發動精準打擊：摧毀軍事設施",
+        "自由時報：美軍空襲哈瓦那　川普：古巴遭外國勢力利用作為基地",
+        "經濟日報：川普：可能有更多對古巴的軍事打擊"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "TVBS新聞",
+          "title": "快訊／美國突襲古巴！川普宣佈發動精準打擊：摧毀軍事設施",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12c1hnZl9kOThCaDViYndrSmxxWm84Z2k3dm9OS1VEckNweEpVcU4ybVFfam41ME01WG1JRWNteTBpNWc0anF3Z2U0VVpvdW8?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "美軍空襲哈瓦那　川普：古巴遭外國勢力利用作為基地",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686346"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普：可能有更多對古巴的軍事打擊",
+          "url": "https://money.udn.com/money/story/5599/9967398"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美軍襲古巴　川普「強化版門羅主義」：確保美國在西半球不受威脅",
+          "url": "https://www.ettoday.net/news/20261229/3296205.htm"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "中國DRAM大廠長鑫儲存　被美國防部移出黑名單",
       "summary": [
         "自由時報：中國DRAM大廠長鑫儲存　被美國防部移出黑名單",
@@ -30,33 +62,6 @@
           "source": "科技新報",
           "title": "中國 DRAM 大廠長鑫儲存，被美國防部移出黑名單",
           "url": "https://technews.tw/2026/12/29/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies/"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "美國攻擊古巴　英法德齊提國際法表關切",
-      "summary": [
-        "自由時報：美國攻擊古巴　英法德齊提國際法表關切",
-        "經濟日報：美國攻擊古巴　英法德齊提國際法表關切",
-        "ETtoday：美國對古巴發動攻擊！　聯合國秘書長：違反國際法"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美國攻擊古巴　英法德齊提國際法表關切",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686282"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美國攻擊古巴　英法德齊提國際法表關切",
-          "url": "https://money.udn.com/money/story/5599/9967116"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美國對古巴發動攻擊！　聯合國秘書長：違反國際法",
-          "url": "https://www.ettoday.net/news/20261229/3296195.htm"
         }
       ]
     },
@@ -89,33 +94,6 @@
     },
     {
       "rank": 4,
-      "title": "美國打擊哈瓦那軍事設施　川普將召開記者會",
-      "summary": [
-        "自由時報：美國打擊哈瓦那軍事設施　川普將召開記者會",
-        "ETtoday：快訊／美國突襲古巴！川普今晚10點半召開記者會",
-        "經濟日報：美國對古巴動武 川普即將召開記者會說明"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美國打擊哈瓦那軍事設施　川普將召開記者會",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686307"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／美國突襲古巴！川普今晚10點半召開記者會",
-          "url": "https://www.ettoday.net/news/20261228/3296166.htm"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美國對古巴動武 川普即將召開記者會說明",
-          "url": "https://money.udn.com/money/story/5599/9967176"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "美軍空襲古巴 川普晚間10點半開記者會說分明",
       "summary": [
         "自由時報：美軍空襲古巴 川普晚間10點半開記者會說分明",
@@ -142,7 +120,61 @@
       ]
     },
     {
+      "rank": 5,
+      "title": "美國攻擊古巴　聯合國秘書長：違反國際法",
+      "summary": [
+        "自由時報：美國攻擊古巴　聯合國秘書長：違反國際法",
+        "經濟日報：美國攻擊古巴　聯合國秘書長：違反國際法",
+        "ETtoday：美國對古巴發動攻擊！　聯合國秘書長：違反國際法"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美國攻擊古巴　聯合國秘書長：違反國際法",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686348"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美國攻擊古巴　聯合國秘書長：違反國際法",
+          "url": "https://money.udn.com/money/story/5599/9967379"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美國對古巴發動攻擊！　聯合國秘書長：違反國際法",
+          "url": "https://www.ettoday.net/news/20261229/3296195.htm"
+        }
+      ]
+    },
+    {
       "rank": 6,
+      "title": "美國打擊哈瓦那軍事設施　川普將召開記者會",
+      "summary": [
+        "自由時報：美國打擊哈瓦那軍事設施　川普將召開記者會",
+        "ETtoday：快訊／美國突襲古巴！川普今晚10點半召開記者會",
+        "經濟日報：美國對古巴動武 川普即將召開記者會說明"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美國打擊哈瓦那軍事設施　川普將召開記者會",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686307"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／美國突襲古巴！川普今晚10點半召開記者會",
+          "url": "https://www.ettoday.net/news/20261228/3296166.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美國對古巴動武 川普即將召開記者會說明",
+          "url": "https://money.udn.com/money/story/5599/9967176"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "快訊／古巴宣佈：與美國斷絕外交關係",
       "summary": [
         "ETtoday：快訊／古巴宣佈：與美國斷絕外交關係",
@@ -169,7 +201,34 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "title": "川普私下稱臺灣「就是中國」、警告攻臺「不可避免」！是否放行晶片管制法，牽動AI供應鏈與美臺關係| 李忠謙 | 新聞",
+      "summary": [
+        "風傳媒：川普私下稱臺灣「就是中國」、警告攻臺「不可避免」！是否放行晶片管制法，牽動AI供應鏈與美臺關係| 李忠謙 | 新聞",
+        "經濟日報：川普發出簡訊抨擊晶片管制法 直言臺灣是中國",
+        "自由時報：川普兩度直言「臺灣就是中國」！《紐時》警告美近半世紀對臺政策恐迎重大轉變"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "風傳媒",
+          "title": "川普私下稱臺灣「就是中國」、警告攻臺「不可避免」！是否放行晶片管制法，牽動AI供應鏈與美臺關係| 李忠謙 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ydDdqcFlMRTNKMVlab09BTy1UN3kwMFBnN3FNSWNZWDJiZ3BGUGk3TTJEWk1NN1gydmVlVHBMT3VPb1pld1lWMEQ2c2paQQ?oc=5"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普發出簡訊抨擊晶片管制法 直言臺灣是中國",
+          "url": "https://money.udn.com/money/story/5599/9967336"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普兩度直言「臺灣就是中國」！《紐時》警告美近半世紀對臺政策恐迎重大轉變",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5686407"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "美軍空襲哈瓦那　古巴要求聯合國安理會開緊急會議",
       "summary": [
         "自由時報：美軍空襲哈瓦那　古巴要求聯合國安理會開緊急會議",
@@ -196,34 +255,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "美襲哈瓦那軍事設施　邁阿密古巴裔民眾聚集街頭慶祝",
-      "summary": [
-        "自由時報：美襲哈瓦那軍事設施　邁阿密古巴裔民眾聚集街頭慶祝",
-        "經濟日報：美襲哈瓦那軍事設施　邁阿密古巴裔民眾聚集街頭慶祝",
-        "ETtoday：美軍炸古巴！邁阿密古巴裔居民上街歡慶　高舉2國國旗喊「自由」"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "美襲哈瓦那軍事設施　邁阿密古巴裔民眾聚集街頭慶祝",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686270"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美襲哈瓦那軍事設施　邁阿密古巴裔民眾聚集街頭慶祝",
-          "url": "https://money.udn.com/money/story/5599/9967087"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美軍炸古巴！邁阿密古巴裔居民上街歡慶　高舉2國國旗喊「自由」",
-          "url": "https://www.ettoday.net/news/20261228/3296179.htm"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "title": "美國精準打擊古巴升高雙邊緊張　衝突背景一次看",
       "summary": [
         "自由時報：美國精準打擊古巴升高雙邊緊張　衝突背景一次看",
@@ -248,33 +280,6 @@
           "url": "https://technews.tw/2026/12/29/us-precision-strikes-cuba-escalate-tensions-conflict-background/"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "為何發動空襲？ 川普曝古巴暗中研發武器 警告願對話但耐心有限",
-      "summary": [
-        "自由時報：為何發動空襲？ 川普曝古巴暗中研發武器 警告願對話但耐心有限",
-        "經濟日報：川普記者會為空襲辯護 指控古巴發展致命無人武器威脅美國",
-        "ETtoday：川普自豪空襲古巴「無懈可擊」！遭追問有無攻擊證據認了：沒有"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "為何發動空襲？ 川普曝古巴暗中研發武器 警告願對話但耐心有限",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686347"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普記者會為空襲辯護 指控古巴發展致命無人武器威脅美國",
-          "url": "https://money.udn.com/money/story/5599/9967338"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川普自豪空襲古巴「無懈可擊」！遭追問有無攻擊證據認了：沒有",
-          "url": "https://www.ettoday.net/news/20261228/3296184.htm"
-        }
-      ]
     }
   ],
   "global": [
@@ -284,7 +289,7 @@
       "summary": [
         "BBC World：美國為何對古巴發動攻擊？",
         "Bloomberg Markets：邁阿密小哈瓦那對美國襲擊古巴的反應",
-        "Financial Times：對古巴的攻擊引起美國議員的憤怒"
+        "Yahoo Finance：美國對古巴發動攻擊，導致股市開盤走低"
       ],
       "media_count": 5,
       "links": [
@@ -299,6 +304,11 @@
           "url": "https://www.bloomberg.com/news/videos/2026-12-28/miami-s-little-havana-reacts-to-us-strikes-on-cuba-video-my7cfu3p"
         },
         {
+          "source": "Yahoo Finance",
+          "title": "美國對古巴發動攻擊，導致股市開盤走低",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMHFaVzNIdkFfVUc0TzhPeWZVVkhDMXFSbzdfVkhuX2ZFUmM1bnNhM1NNUzlYVmRnem96TnRXUjBzSmIwQjRSZUsyZndSUGJraDQxZzllcWxzb01ERzJhUURjX1pUQUNnSDhGZXpuYTB6UHdXeE1oY0VER1BtUFJPOEllRUJNSU1wczl6YUFBa1lNdElHeFZ4cTVIcXgtQWpiT29ucGpCTVRtTEZKeU9GeHozelRUTWs?oc=5"
+        },
+        {
           "source": "Financial Times",
           "title": "對古巴的攻擊引起美國議員的憤怒",
           "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1"
@@ -307,11 +317,6 @@
           "source": "The Guardian",
           "title": "美國對古巴進行「無端」攻擊：現在怎麼辦？",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEM2dGRBRGNaUnNodFFGVE1Xeko5TlM5UWl1OUtBdmM2YWxQdndfZHVPNVpFSjFMZ2ZkVF9mNlNjLUpiQUNidFB1emF1Ulg5aDViY2hzWUROYjl0U01DdjdTVVgwZWk2aVcxRGRGN3p3MW1udWVIeWZKZjIza251YTlFak85ejRuVVRZOFJnR2cwd1ZCRHhheERpMlJkVnBOM1FCZGxJSDZxaDNZ?oc=5"
-        },
-        {
-          "source": "BBC中文",
-          "title": "美國對古巴策動「精準打擊」後 會發生甚麼事？",
-          "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -425,48 +430,6 @@
     },
     {
       "rank": 6,
-      "title": "美國對古巴發動「精準打擊」 股指期貨下跌",
-      "summary": [
-        "Yahoo Finance：美國對古巴發動「精準打擊」 股指期貨下跌",
-        "Investing.com：古巴罷工、人工智慧晶片限制令美國股指期貨下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "美國對古巴發動「精準打擊」 股指期貨下跌",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWTdiTHhtaUlYNjVISm16bEh3WWlyVk9ELU1sY1h3am9aREc0eGVVaTJITDdHRkNXVU5DcjdTeUNiWktCa3BfakZjQVI1QWZUZmU0WUp3WDdodTY1dWw2elMxV1FPVlNjSHJCaWg0M0R4cV9JY21IaTJsbktlWlVvV2c4LV9XTVBRaXpnT3RmbWh5Qy01aDBCVEQ2d3p2N1cyU2Jic1hWZ3ZudHI3RmxJaVUwMXZnTDhf?oc=5"
-        },
-        {
-          "source": "Investing.com",
-          "title": "古巴罷工、人工智慧晶片限制令美國股指期貨下跌",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "由於比特幣因晶片限制恐慌而下跌，加密貨幣股票在盤前下滑",
-      "summary": [
-        "Investing.com：由於比特幣因晶片限制恐慌而下跌，加密貨幣股票在盤前下滑",
-        "Yahoo Finance：由於比特幣因晶片限制恐慌而下跌，加密貨幣股票在盤前下滑"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "由於比特幣因晶片限制恐慌而下跌，加密貨幣股票在盤前下滑",
-          "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "由於比特幣因晶片限制恐慌而下跌，加密貨幣股票在盤前下滑",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd01VbVloVWhnRFlsOG90Q2lYekxxb0hpOTFWeHIyaUFtN0MtbGRKV3JjazVPWnVKaEtsWXRTUDROLVZKaWhvckZNUDVxZVpXVW5YT1Ewb2NCWFhuWnJueDUyRk9ud0V0TFgtdG11UXBEQnFmSnM0d2dZSk5MbnlPZVZ2YlVFWHdfNGpCLXNrZFJ2QmdlemZrVXZVc2hOUWNGYks1Wg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "陷入困境的前 Nvidia 客戶 Megaspeed 因 AI 伺服器行動索賠 1.62 億美元而被新加坡指控",
       "summary": [
         "Tom's Hardware：陷入困境的前 Nvidia 客戶 Megaspeed 因 AI 伺服器行動索賠 1.62 億美元而被新加坡指控",
@@ -487,7 +450,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "中國晶片法案和古巴罷工影響華爾街開盤走低",
       "summary": [
         "Investing.com：中國晶片法案和古巴罷工影響華爾街開盤走低",
@@ -508,7 +471,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "古巴總統表示美國的任何襲擊都是“沒有道理的”",
       "summary": [
         "Washington Post：古巴總統表示美國的任何襲擊都是“沒有道理的”",
@@ -525,6 +488,48 @@
           "source": "The Guardian",
           "title": "古巴總統指責美國「無理」攻擊，世界領導人譴責攻擊",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRWMyclZ6YVdCYnVTVllxSXpSUWsyaU8xT29ZdzY3VWs2Z1FLV2U3Y09hUXNxWTlyLWlUMFdoN082TDY0VjlYaVVsdUIwemhFQWJBOWZSZ0lERDBCbDFtSEE0T04wNE82V24zNnluMnQwOHRGckRqWXByS0g4X1RPRUhvZ3gwdUZzb3JyTXItc0hmcENXSWJkbDVBUGJCdVBOaUJrY2JUS2pNRFlzem0tVUxBUmRIX0owZENLR0t1MFIxVThlQVIyQ2s0N1E4REcxWU53?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "川普稱古巴攻擊成功，警告不要報復",
+      "summary": [
+        "Bloomberg Markets：川普稱古巴攻擊成功，警告不要報復",
+        "Nikkei Asia：川普稱美國對古巴軍事設施的打擊“取得圓滿成功”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "川普稱古巴攻擊成功，警告不要報復",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-calls-cuba-a-strike-success-video"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "川普稱美國對古巴軍事設施的打擊“取得圓滿成功”",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPXzd6aDlyNnkyLUl5Rkp4RVpxU3cyWmZXMEtzQ2lEbFAxbEZjUnoyYUlNZlFLZkdnOEFTM0xuS0JkUGdRa21TOVV0akNsLUZZQ0pPeXV2ellSZkZpNnZ1OS1VMVpSM1RkUzNJUzN1bUw1RUtta002XzZsV2tQb290S1ZxeTNQYThZUDhmaWZYU3BnZ1RoYUZhU3hiUEFTdWVLUmF1NGJWTjM3VTQ0M0Q0bXE2ZUpLSVBzV2gwOVNR?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "解釋者-這是川普將讓中國晶片限制法案成為法律的內容",
+      "summary": [
+        "Investing.com：解釋者-這是川普將讓中國晶片限制法案成為法律的內容",
+        "Yahoo Finance：川普允許對中國的人工智慧晶片出口限製成為法律，晶片股下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "解釋者-這是川普將讓中國晶片限制法案成為法律的內容",
+          "url": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law-5104868"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "川普允許對中國的人工智慧晶片出口限製成為法律，晶片股下跌",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMndWX3pFMFNyVTFxd0lnc19ocGlZMmxLRmFIc3lScUQ0eGVFNXRtNThfUlpXemcxOWdCckJJVE5MSGIxRU5VcnkxSzdRbFltTUFPOXpaSmlaQ0k2ejJjTWxwOVpwRDZUMFRkdndaR1d3U3daal9pd3UwV1ZoOThkRUVYaV9lZVdaTnFZTG1TYVpDdmxsUzREMjdzVWY1a2ZyanV5MlYxWkxDS054dW5UTE5OVFhiYUFwbzk4MEdBSFEycFhleEkwbUZXeURMMDd0YXc?oc=5"
         }
       ]
     }
