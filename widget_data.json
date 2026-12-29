@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29 10:56",
+  "updated_at": "2026-12-29 11:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "川普稱攻擊古巴前不久「國會才受通知」！議員質疑未授權便攻擊",
+      "title": "川普自豪空襲古巴「無懈可擊」！遭追問有無攻擊證據認了：沒有",
       "summary": [
-        "ETtoday：川普稱攻擊古巴前不久「國會才受通知」！議員質疑未授權便攻擊",
+        "ETtoday：川普自豪空襲古巴「無懈可擊」！遭追問有無攻擊證據認了：沒有",
         "自由時報：川普：攻擊哈瓦那前告知古巴當局　行動無涉地面部隊",
         "經濟日報：川普：攻擊哈瓦那前告知古巴當局　行動無涉地面部隊"
       ],
@@ -13,8 +13,8 @@
       "links": [
         {
           "source": "ETtoday",
-          "title": "川普稱攻擊古巴前不久「國會才受通知」！議員質疑未授權便攻擊",
-          "url": "https://www.ettoday.net/news/20261228/3296183.htm"
+          "title": "川普自豪空襲古巴「無懈可擊」！遭追問有無攻擊證據認了：沒有",
+          "url": "https://www.ettoday.net/news/20261228/3296184.htm"
         },
         {
           "source": "自由時報",
@@ -35,6 +35,38 @@
     },
     {
       "rank": 2,
+      "title": "美軍攻擊古巴　川普：確保美國在西半球不受威脅",
+      "summary": [
+        "自由時報：美軍攻擊古巴　川普：確保美國在西半球不受威脅",
+        "經濟日報：美軍攻擊古巴　川普：確保美國在西半球不受威脅",
+        "ETtoday：美國對古巴發動攻擊！　聯合國秘書長：違反國際法"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美軍攻擊古巴　川普：確保美國在西半球不受威脅",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686358"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美軍攻擊古巴　川普：確保美國在西半球不受威脅",
+          "url": "https://money.udn.com/money/story/5599/9967439"
+        },
+        {
+          "source": "ETtoday",
+          "title": "美國對古巴發動攻擊！　聯合國秘書長：違反國際法",
+          "url": "https://www.ettoday.net/news/20261229/3296195.htm"
+        },
+        {
+          "source": "商業周刊",
+          "title": "川普說打就打！美襲古巴引爆國際法爭議，誰有權阻止美國動武？－中央社",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MWWJWcG5Rb0pYMGhKbTFXeDRLNXUtR1l5RWRwanlIVkhFcTA4MWZ0SUZMUDFlTkFFT3dYY0p0T1NRUmw2dkNPOHBJZU54QXdkcFJaNjNEZktSQnlndml1aHNtdWJmSXZtWnJpTA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "中國DRAM大廠長鑫儲存　被美國防部移出黑名單",
       "summary": [
         "自由時報：中國DRAM大廠長鑫儲存　被美國防部移出黑名單",
@@ -66,34 +98,39 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "美國攻擊古巴　聯合國秘書長：違反國際法",
+      "rank": 4,
+      "title": "美軍空襲古巴美郵輪、航空股同步嚇跌- 國際",
       "summary": [
-        "自由時報：美國攻擊古巴　聯合國秘書長：違反國際法",
-        "經濟日報：美國攻擊古巴　聯合國秘書長：違反國際法",
-        "ETtoday：美國對古巴發動攻擊！　聯合國秘書長：違反國際法"
+        "工商時報：美軍空襲古巴美郵輪、航空股同步嚇跌- 國際",
+        "自由時報：美軍空襲古巴　菲律賓表關切籲遵守國際法",
+        "經濟日報：美軍空襲古巴　菲律賓表關切籲遵守國際法"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
+          "source": "工商時報",
+          "title": "美軍空襲古巴美郵輪、航空股同步嚇跌- 國際",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wSFp0QTBucUhGZENmS3lQMTNfY0lSZnVwMjIyREV3T0JIbEN5RWpJQnA3WmVFUkhMZ1dpbFFUQUVNRmVwNHpVNVdIak5WeW9jcDVlQV9FS0hHN0xDVFZJ?oc=5"
+        },
+        {
           "source": "自由時報",
-          "title": "美國攻擊古巴　聯合國秘書長：違反國際法",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686348"
+          "title": "美軍空襲古巴　菲律賓表關切籲遵守國際法",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686548"
         },
         {
           "source": "經濟日報",
-          "title": "美國攻擊古巴　聯合國秘書長：違反國際法",
-          "url": "https://money.udn.com/money/story/5599/9967379"
+          "title": "美軍空襲古巴　菲律賓表關切籲遵守國際法",
+          "url": "https://money.udn.com/money/story/5599/9967900"
         },
         {
-          "source": "ETtoday",
-          "title": "美國對古巴發動攻擊！　聯合國秘書長：違反國際法",
-          "url": "https://www.ettoday.net/news/20261229/3296195.htm"
+          "source": "科技新報",
+          "title": "美軍空襲古巴  美郵輪、航空股同步嚇跌",
+          "url": "https://finance.technews.tw/2026/12/29/us-airstrikes-cuba-cruise-airline-stocks-plummet/"
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "川普稱空襲哈瓦那為首階段　未設古巴政權更迭期限",
       "summary": [
         "自由時報：川普稱空襲哈瓦那為首階段　未設古巴政權更迭期限",
@@ -120,7 +157,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "美軍空襲哈瓦那　古巴要求聯合國安理會開緊急會議",
       "summary": [
         "自由時報：美軍空襲哈瓦那　古巴要求聯合國安理會開緊急會議",
@@ -143,33 +180,6 @@
           "source": "ETtoday",
           "title": "美軍空襲哈瓦那　古巴要求聯合國安理會開緊急會議",
           "url": "https://www.ettoday.net/news/20261229/3296200.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "為何發動空襲？ 川普曝古巴暗中研發武器 警告願對話但耐心有限",
-      "summary": [
-        "自由時報：為何發動空襲？ 川普曝古巴暗中研發武器 警告願對話但耐心有限",
-        "經濟日報：川普記者會為空襲辯護 指控古巴發展致命無人武器威脅美國",
-        "ETtoday：川普自豪空襲古巴「無懈可擊」！遭追問有無攻擊證據認了：沒有"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "為何發動空襲？ 川普曝古巴暗中研發武器 警告願對話但耐心有限",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686347"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普記者會為空襲辯護 指控古巴發展致命無人武器威脅美國",
-          "url": "https://money.udn.com/money/story/5599/9967338"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川普自豪空襲古巴「無懈可擊」！遭追問有無攻擊證據認了：沒有",
-          "url": "https://www.ettoday.net/news/20261228/3296184.htm"
         }
       ]
     },
@@ -202,49 +212,49 @@
     },
     {
       "rank": 8,
-      "title": "美軍空襲古巴美郵輪、航空股同步嚇跌- 國際",
+      "title": "川普擬祭晶片禁令！中國手握「3張報復王牌」曝光",
       "summary": [
-        "工商時報：美軍空襲古巴美郵輪、航空股同步嚇跌- 國際",
-        "自由時報：美軍空襲古巴　菲律賓表關切籲遵守國際法",
-        "經濟日報：美軍空襲古巴　菲律賓表關切籲遵守國際法"
+        "自由時報：川普擬祭晶片禁令！中國手握「3張報復王牌」曝光",
+        "鉅亨網：川普擬放行晶片禁令 中國怎麼反擊？《彭博》點名北京3張報復牌",
+        "數位時代：川普擬擴大對中AI晶片禁令，中國如何反擊？《彭博》揭北京手握3張報復牌"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "工商時報",
-          "title": "美軍空襲古巴美郵輪、航空股同步嚇跌- 國際",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wSFp0QTBucUhGZENmS3lQMTNfY0lSZnVwMjIyREV3T0JIbEN5RWpJQnA3WmVFUkhMZ1dpbFFUQUVNRmVwNHpVNVdIak5WeW9jcDVlQV9FS0hHN0xDVFZJ?oc=5"
-        },
-        {
           "source": "自由時報",
-          "title": "美軍空襲古巴　菲律賓表關切籲遵守國際法",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686548"
+          "title": "川普擬祭晶片禁令！中國手握「3張報復王牌」曝光",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5686406"
         },
         {
-          "source": "經濟日報",
-          "title": "美軍空襲古巴　菲律賓表關切籲遵守國際法",
-          "url": "https://money.udn.com/money/story/5599/9967900"
+          "source": "鉅亨網",
+          "title": "川普擬放行晶片禁令 中國怎麼反擊？《彭博》點名北京3張報復牌",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LbVZBZ25PVGQtRmViWGxSVUhJd0pJOTZ3MGxWWHFXREFLZEJvcWNzSlQxWDI0c2dOdWo0dExYb0l5MW5KLVc3TGRYUzRmanM?oc=5"
+        },
+        {
+          "source": "數位時代",
+          "title": "川普擬擴大對中AI晶片禁令，中國如何反擊？《彭博》揭北京手握3張報復牌",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRFdLM2J0VGhmWkhPaTM4RkNUQzFQUnJ5c3pIazhCYU1RY3BhZFZjeE8wUU9PTXgxRDNiSkR5UGQ5TXFlSFBQNzZfQzlkWkRpT25fZzRQVTB4cGtzdmMxV3k3elEzcm9IQmg1VV9XQ21IeG1pcmU2M2YySjhTRHZSanVMYzRzd3NTLVhN?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "川普：願與古巴對話　但美方耐心並非無限",
+      "title": "「精準打擊」古巴無人機、飛彈 川普：摧毀哈瓦那軍事設施",
       "summary": [
-        "自由時報：川普：願與古巴對話　但美方耐心並非無限",
-        "經濟日報：川普：願與古巴對話　但美方耐心並非無限"
+        "自由時報：「精準打擊」古巴無人機、飛彈 川普：摧毀哈瓦那軍事設施",
+        "經濟日報：美國空襲古巴 捷克外長：願以自家經驗助哈瓦那民主轉型"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "川普：願與古巴對話　但美方耐心並非無限",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686350"
+          "title": "「精準打擊」古巴無人機、飛彈 川普：摧毀哈瓦那軍事設施",
+          "url": "https://news.ltn.com.tw/news/world/paper/1784020"
         },
         {
           "source": "經濟日報",
-          "title": "川普：願與古巴對話　但美方耐心並非無限",
-          "url": "https://money.udn.com/money/story/5599/9967395"
+          "title": "美國空襲古巴 捷克外長：願以自家經驗助哈瓦那民主轉型",
+          "url": "https://money.udn.com/money/story/5599/9967643"
         }
       ]
     },
@@ -273,18 +283,23 @@
   "global": [
     {
       "rank": 1,
-      "title": "川普稱美國襲擊島嶼後古巴對我們的祖國構成“直接威脅”",
+      "title": "古巴總統指責美國「無理」攻擊，世界領導人譴責攻擊",
       "summary": [
-        "CNBC：川普稱美國襲擊島嶼後古巴對我們的祖國構成“直接威脅”",
-        "NHK新聞：美國聲稱「直接威脅」攻擊古巴；古巴宣佈斷絕外交關係",
-        "法廣RFI：特朗普空襲古巴後威脅採取進一步軍事行動 哈瓦那宣佈與美國斷交"
+        "The Guardian：古巴總統指責美國「無理」攻擊，世界領導人譴責攻擊",
+        "Bloomberg Markets：美國對哈瓦那發動新一輪攻擊瞄準古巴",
+        "NHK新聞：美國聲稱「直接威脅」攻擊古巴；古巴宣佈斷絕外交關係"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
-          "source": "CNBC",
-          "title": "川普稱美國襲擊島嶼後古巴對我們的祖國構成“直接威脅”",
-          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+          "source": "The Guardian",
+          "title": "古巴總統指責美國「無理」攻擊，世界領導人譴責攻擊",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRWMyclZ6YVdCYnVTVllxSXpSUWsyaU8xT29ZdzY3VWs2Z1FLV2U3Y09hUXNxWTlyLWlUMFdoN082TDY0VjlYaVVsdUIwemhFQWJBOWZSZ0lERDBCbDFtSEE0T04wNE82V24zNnluMnQwOHRGckRqWXByS0g4X1RPRUhvZ3gwdUZzb3JyTXItc0hmcENXSWJkbDVBUGJCdVBOaUJrY2JUS2pNRFlzem0tVUxBUmRIX0owZENLR0t1MFIxVThlQVIyQ2s0N1E4REcxWU53?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "美國對哈瓦那發動新一輪攻擊瞄準古巴",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-28/bloomberg-surveillance-12-28-2026-video"
         },
         {
           "source": "NHK新聞",
@@ -300,60 +315,6 @@
     },
     {
       "rank": 2,
-      "title": "川普聲稱威脅美國的古巴無人機",
-      "summary": [
-        "Financial Times：川普聲稱威脅美國的古巴無人機",
-        "The Guardian：川普聲稱古巴無人機對美國構成威脅。並非所有人都相信",
-        "Washington Post：專家稱古巴的無人機可能不會對美國構成直接威脅"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "川普聲稱威脅美國的古巴無人機",
-          "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1"
-        },
-        {
-          "source": "The Guardian",
-          "title": "川普聲稱古巴無人機對美國構成威脅。並非所有人都相信",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU0dORGRUMXN3T3lXeS1Nd3h2OUstaEUwTnFpRXl5RVd0U2FWUVRDNU1aU3FsSW1kbmYxSVFGc0NSY3VkNUlteDFQMmRYa3ZtUWJ0MWhBNVlKQkRJUnhpTmpaSFNSR3NLTEJ1N1lUMmV2c2J1S09jLXBVeDRweG1UWndQazJPSmFaaTQzcnZlUVdwUlR6Nlc4bWRreFk?oc=5"
-        },
-        {
-          "source": "Washington Post",
-          "title": "專家稱古巴的無人機可能不會對美國構成直接威脅",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2x2S2Nkb3Fwdl8ySUFINjZiVHhuUTI2bVE4TG1SR0s3U1pENi04Ql93bk5SUjdhNkJTd19Sb292UWRsNVpZcjJqWWVpYXk0ZnhNNWxHUVV5MXlIUzczdGNBdThZTW5EM0pXZG5MRmUxVTNwUzFSeTRzTEI0a1oxSlloaHlfZkFSclhBa0RFQXRMNkRFQmd3dVdKZEpnbXhYYnZ6NFhYT01fY3lyWUZmTUtHWHR5ZTh2RjgtZlZFcm5wQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "美國對哈瓦那發動新一輪攻擊瞄準古巴",
-      "summary": [
-        "Bloomberg Markets：美國對哈瓦那發動新一輪攻擊瞄準古巴",
-        "Yahoo Finance：美國對古巴發動攻擊，導致股市開盤走低",
-        "Financial Times：對古巴的攻擊引起美國議員的憤怒"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "美國對哈瓦那發動新一輪攻擊瞄準古巴",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-28/bloomberg-surveillance-12-28-2026-video"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "美國對古巴發動攻擊，導致股市開盤走低",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMHFaVzNIdkFfVUc0TzhPeWZVVkhDMXFSbzdfVkhuX2ZFUmM1bnNhM1NNUzlYVmRnem96TnRXUjBzSmIwQjRSZUsyZndSUGJraDQxZzllcWxzb01ERzJhUURjX1pUQUNnSDhGZXpuYTB6UHdXeE1oY0VER1BtUFJPOEllRUJNSU1wczl6YUFBa1lNdElHeFZ4cTVIcXgtQWpiT29ucGpCTVRtTEZKeU9GeHozelRUTWs?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "對古巴的攻擊引起美國議員的憤怒",
-          "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "通知顯示，美國將長鑫儲存從五角大廈中國軍工企業名單中刪除",
       "summary": [
         "Investing.com：通知顯示，美國將長鑫儲存從五角大廈中國軍工企業名單中刪除",
@@ -380,7 +341,34 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
+      "title": "川普對古巴的戰爭是衝動的、考慮不周的、災難性的莫伊拉·多尼根",
+      "summary": [
+        "The Guardian：川普對古巴的戰爭是衝動的、考慮不周的、災難性的莫伊拉·多尼根",
+        "Financial Times：FirstFT：川普對古巴的打擊是如何展開的",
+        "Nikkei Asia：川普將焦點轉向古巴，以期從伊朗挫折中反彈"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "川普對古巴的戰爭是衝動的、考慮不周的、災難性的莫伊拉·多尼根",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xM2xxbkhxQk5vcEFBSW5MMDkzZnJmUVZjdS1pcXNkRTFVVXZISUE4dVhfa1pNUFQyRUtXVTZqREFBbS1HWWU0T1NTNTBTUVd6WGZQa20tSGdGMUhLSTFreFdVUU1UTjlUeFlLdlZuV1VaeXRxOE1J?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "FirstFT：川普對古巴的打擊是如何展開的",
+          "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "川普將焦點轉向古巴，以期從伊朗挫折中反彈",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOFBIS2tocTRnMnN4V2tLSUlLZ1B5RjhZRGQtbEZMUHVmT0F6QmtNSldFaXc4bUxoT015anN2QUJJMjBCRGRZNWVneEhNSTVpenJSNWREOW1BWEVTeEJScFp0MDZfNG9aOVBkV2d3RlJYT3dEb0NGYzQ0RVBQbkgweDlwYW1yRy1Ra2hEWHdkN3FqVUdPbG5vLTFZMFo2WlRRRUJGSGR5ZUZESzJJS1JvYnp5djZmQXRsUEE?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "川普稱古巴攻擊成功，警告不要報復",
       "summary": [
         "Bloomberg Markets：川普稱古巴攻擊成功，警告不要報復",
@@ -401,28 +389,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "古巴總統表示美國的任何襲擊都是“沒有道理的”",
-      "summary": [
-        "Washington Post：古巴總統表示美國的任何襲擊都是“沒有道理的”",
-        "The Guardian：古巴總統指責美國「無理」攻擊，世界領導人譴責攻擊"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "古巴總統表示美國的任何襲擊都是“沒有道理的”",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSEJ6SFlPTkFMUmJFZUcwTmtWQ0FybTIyRklQMUxXQ1JJNXpIVm5vN0pyMTktaU5wQmJHYmUzem5McjNRZzRfRDhvSlJrbEJUU09VN1FkVlQycXg4YV8zYWF6MWEyc2NkQkxhQUhoUUtYQi02Y2tXM0gwTEt1Sy1Gc3ZvYURGMUl5Wk45YjAzNFc4Sk5BdkdhWnFtc3FmWFJxTHVzRWhmV3VwQQ?oc=5"
-        },
-        {
-          "source": "The Guardian",
-          "title": "古巴總統指責美國「無理」攻擊，世界領導人譴責攻擊",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRWMyclZ6YVdCYnVTVllxSXpSUWsyaU8xT29ZdzY3VWs2Z1FLV2U3Y09hUXNxWTlyLWlUMFdoN082TDY0VjlYaVVsdUIwemhFQWJBOWZSZ0lERDBCbDFtSEE0T04wNE82V24zNnluMnQwOHRGckRqWXByS0g4X1RPRUhvZ3gwdUZzb3JyTXItc0hmcENXSWJkbDVBUGJCdVBOaUJrY2JUS2pNRFlzem0tVUxBUmRIX0owZENLR0t1MFIxVThlQVIyQ2s0N1E4REcxWU53?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "title": "解釋者-這是川普將讓中國晶片限制法案成為法律的內容",
       "summary": [
         "Investing.com：解釋者-這是川普將讓中國晶片限制法案成為法律的內容",
@@ -443,7 +410,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "美國空襲古巴：關於美國所稱的“無人機專案”知多少？",
       "summary": [
         "法廣RFI：美國空襲古巴：關於美國所稱的“無人機專案”知多少？",
@@ -464,7 +431,28 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
+      "title": "川普聲稱古巴無人機對美國構成威脅。並非所有人都相信",
+      "summary": [
+        "The Guardian：川普聲稱古巴無人機對美國構成威脅。並非所有人都相信",
+        "Washington Post：專家稱古巴的無人機可能不會對美國構成直接威脅"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "川普聲稱古巴無人機對美國構成威脅。並非所有人都相信",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU0dORGRUMXN3T3lXeS1Nd3h2OUstaEUwTnFpRXl5RVd0U2FWUVRDNU1aU3FsSW1kbmYxSVFGc0NSY3VkNUlteDFQMmRYa3ZtUWJ0MWhBNVlKQkRJUnhpTmpaSFNSR3NLTEJ1N1lUMmV2c2J1S09jLXBVeDRweG1UWndQazJPSmFaaTQzcnZlUVdwUlR6Nlc4bWRreFk?oc=5"
+        },
+        {
+          "source": "Washington Post",
+          "title": "專家稱古巴的無人機可能不會對美國構成直接威脅",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2x2S2Nkb3Fwdl8ySUFINjZiVHhuUTI2bVE4TG1SR0s3U1pENi04Ql93bk5SUjdhNkJTd19Sb292UWRsNVpZcjJqWWVpYXk0ZnhNNWxHUVV5MXlIUzczdGNBdThZTW5EM0pXZG5MRmUxVTNwUzFSeTRzTEI0a1oxSlloaHlfZkFSclhBa0RFQXRMNkRFQmd3dVdKZEpnbXhYYnZ6NFhYT01fY3lyWUZmTUtHWHR5ZTh2RjgtZlZFcm5wQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "普丁承認俄羅斯飛彈誤入芬蘭領空",
       "summary": [
         "Financial Times：普丁承認俄羅斯飛彈誤入芬蘭領空",
@@ -481,6 +469,27 @@
           "source": "NHK新聞",
           "title": "普丁稱俄羅斯飛彈因「技術故障」侵犯領空",
           "url": "https://news.web.nhk/newsweb/na/nd-20261229de99160"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美國對古巴發動攻擊，導致股市開盤走低",
+      "summary": [
+        "Yahoo Finance：美國對古巴發動攻擊，導致股市開盤走低",
+        "Financial Times：對古巴的攻擊引起美國議員的憤怒"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "美國對古巴發動攻擊，導致股市開盤走低",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMHFaVzNIdkFfVUc0TzhPeWZVVkhDMXFSbzdfVkhuX2ZFUmM1bnNhM1NNUzlYVmRnem96TnRXUjBzSmIwQjRSZUsyZndSUGJraDQxZzllcWxzb01ERzJhUURjX1pUQUNnSDhGZXpuYTB6UHdXeE1oY0VER1BtUFJPOEllRUJNSU1wczl6YUFBa1lNdElHeFZ4cTVIcXgtQWpiT29ucGpCTVRtTEZKeU9GeHozelRUTWs?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "對古巴的攻擊引起美國議員的憤怒",
+          "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1"
         }
       ]
     },
