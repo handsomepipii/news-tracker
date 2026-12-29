@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 07:58",
+  "updated_at": "2026-12-29 08:26",
   "taiwan": [
     {
       "rank": 1,
@@ -7,7 +7,7 @@
       "summary": [
         "中時新聞：美襲古巴》川普下令空襲古巴！炸毀哈瓦那港軍事設施怒嗆：若反擊打更狠- 國際",
         "公視新聞：20261228 8點新世界 完整版（無網路版權內容除外）｜川普宣佈對古巴發動精準打擊、摧毀哈瓦那軍事設施，隨時再出擊",
-        "自由時報：美國攻擊古巴　英法德齊提國際法表關切"
+        "TVBS新聞：快訊／美國突襲古巴！川普宣佈發動精準打擊：摧毀軍事設施"
       ],
       "media_count": 5,
       "links": [
@@ -22,6 +22,33 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QQ2FYeG1wSUQzTFloWk5OSjNoSTVCYzdjbnprX0x0VG83bEtJcHAwTC05VThMYjluTkJUNGdQdHdRLUFwY1pyV1RqMA?oc=5"
         },
         {
+          "source": "TVBS新聞",
+          "title": "快訊／美國突襲古巴！川普宣佈發動精準打擊：摧毀軍事設施",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12c1hnZl9kOThCaDViYndrSmxxWm84Z2k3dm9OS1VEckNweEpVcU4ybVFfam41ME01WG1JRWNteTBpNWc0anF3Z2U0VVpvdW8?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "美軍空襲哈瓦那　川普：古巴遭外國勢力利用作為基地",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686346"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普：可能有更多對古巴的軍事打擊",
+          "url": "https://money.udn.com/money/story/5599/9967398"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "美國攻擊古巴　英法德齊提國際法表關切",
+      "summary": [
+        "自由時報：美國攻擊古巴　英法德齊提國際法表關切",
+        "經濟日報：美國攻擊古巴　英法德齊提國際法表關切",
+        "ETtoday：美國對古巴發動攻擊！　聯合國秘書長：違反國際法"
+      ],
+      "media_count": 3,
+      "links": [
+        {
           "source": "自由時報",
           "title": "美國攻擊古巴　英法德齊提國際法表關切",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5686282"
@@ -32,14 +59,14 @@
           "url": "https://money.udn.com/money/story/5599/9967116"
         },
         {
-          "source": "TVBS新聞",
-          "title": "快訊／美國突襲古巴！川普宣佈發動精準打擊：摧毀軍事設施",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12c1hnZl9kOThCaDViYndrSmxxWm84Z2k3dm9OS1VEckNweEpVcU4ybVFfam41ME01WG1JRWNteTBpNWc0anF3Z2U0VVpvdW8?oc=5"
+          "source": "ETtoday",
+          "title": "美國對古巴發動攻擊！　聯合國秘書長：違反國際法",
+          "url": "https://www.ettoday.net/news/20261229/3296195.htm"
         }
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "川普稱攻擊古巴前不久「國會才受通知」！議員質疑未授權便攻擊",
       "summary": [
         "ETtoday：川普稱攻擊古巴前不久「國會才受通知」！議員質疑未授權便攻擊",
@@ -66,7 +93,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "美國打擊哈瓦那軍事設施　川普將召開記者會",
       "summary": [
         "自由時報：美國打擊哈瓦那軍事設施　川普將召開記者會",
@@ -93,7 +120,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "美軍空襲古巴 川普晚間10點半開記者會說分明",
       "summary": [
         "自由時報：美軍空襲古巴 川普晚間10點半開記者會說分明",
@@ -120,7 +147,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "快訊／古巴宣佈：與美國斷絕外交關係",
       "summary": [
         "ETtoday：快訊／古巴宣佈：與美國斷絕外交關係",
@@ -147,7 +174,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "美軍空襲哈瓦那　古巴要求聯合國安理會開緊急會議",
       "summary": [
         "自由時報：美軍空襲哈瓦那　古巴要求聯合國安理會開緊急會議",
@@ -174,7 +201,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "美襲哈瓦那軍事設施　邁阿密古巴裔民眾聚集街頭慶祝",
       "summary": [
         "自由時報：美襲哈瓦那軍事設施　邁阿密古巴裔民眾聚集街頭慶祝",
@@ -201,7 +228,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "為何發動空襲？ 川普曝古巴暗中研發武器 警告願對話但耐心有限",
       "summary": [
         "自由時報：為何發動空襲？ 川普曝古巴暗中研發武器 警告願對話但耐心有限",
@@ -228,7 +255,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "川普私下稱臺灣「就是中國」、警告攻臺「不可避免」！是否放行晶片管制法，牽動AI供應鏈與美臺關係| 李忠謙 | 新聞",
       "summary": [
         "風傳媒：川普私下稱臺灣「就是中國」、警告攻臺「不可避免」！是否放行晶片管制法，牽動AI供應鏈與美臺關係| 李忠謙 | 新聞",
@@ -253,33 +280,6 @@
           "url": "https://money.udn.com/money/story/5599/9967336"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "中國DRAM大廠長鑫儲存　被美國防部移出黑名單",
-      "summary": [
-        "自由時報：中國DRAM大廠長鑫儲存　被美國防部移出黑名單",
-        "經濟日報：中國DRAM大廠長鑫儲存　被美國防部移出黑名單",
-        "ETtoday：美國防部：中國DRAM大廠長鑫儲存移出黑名單"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "中國DRAM大廠長鑫儲存　被美國防部移出黑名單",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686380"
-        },
-        {
-          "source": "經濟日報",
-          "title": "中國DRAM大廠長鑫儲存　被美國防部移出黑名單",
-          "url": "https://money.udn.com/money/story/5599/9967502"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美國防部：中國DRAM大廠長鑫儲存移出黑名單",
-          "url": "https://www.ettoday.net/news/20261229/3296207.htm"
-        }
-      ]
     }
   ],
   "global": [
@@ -291,7 +291,7 @@
         "BBC World：美國為何對古巴發動攻擊？",
         "Financial Times：對古巴的攻擊引起美國議員的憤怒"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "Bloomberg Markets",
@@ -307,6 +307,11 @@
           "source": "Financial Times",
           "title": "對古巴的攻擊引起美國議員的憤怒",
           "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1"
+        },
+        {
+          "source": "The Guardian",
+          "title": "美國對古巴進行「無端」攻擊：現在怎麼辦？",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEM2dGRBRGNaUnNodFFGVE1Xeko5TlM5UWl1OUtBdmM2YWxQdndfZHVPNVpFSjFMZ2ZkVF9mNlNjLUpiQUNidFB1emF1Ulg5aDViY2hzWUROYjl0U01DdjdTVVgwZWk2aVcxRGRGN3p3MW1udWVIeWZKZjIza251YTlFak85ejRuVVRZOFJnR2cwd1ZCRHhheERpMlJkVnBOM1FCZGxJSDZxaDNZ?oc=5"
         }
       ]
     },
@@ -420,27 +425,6 @@
     },
     {
       "rank": 6,
-      "title": "涉轉運英偉達晶片：Megaspeed在新加坡被起訴",
-      "summary": [
-        "德國之聲：涉轉運英偉達晶片：Megaspeed在新加坡被起訴",
-        "TechCrunch：Megaspeed 現在在新加坡面臨刑事指控"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "德國之聲",
-          "title": "涉轉運英偉達晶片：Megaspeed在新加坡被起訴",
-          "url": "https://www.dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf"
-        },
-        {
-          "source": "TechCrunch",
-          "title": "Megaspeed 現在在新加坡面臨刑事指控",
-          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "微軟執行長薩蒂亞納德拉質疑人工智慧是否真的讓人們的生活變得更好——警告「黃金時代」需要代理",
       "summary": [
         "Yahoo Finance：微軟執行長薩蒂亞納德拉質疑人工智慧是否真的讓人們的生活變得更好——警告「黃金時代」需要代理",
@@ -461,7 +445,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "盤前走勢：英偉達、美光下跌；美國稀土躍升",
       "summary": [
         "Investing.com：盤前走勢：英偉達、美光下跌；美國稀土躍升",
@@ -482,7 +466,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "被趕下臺的前孟加拉國總理哈西娜試圖回國受阻",
       "summary": [
         "Nikkei Asia：被趕下臺的前孟加拉國總理哈西娜試圖回國受阻",
@@ -503,7 +487,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "由於比特幣因晶片限制恐慌而下跌，加密貨幣股票在盤前下滑",
       "summary": [
         "Investing.com：由於比特幣因晶片限制恐慌而下跌，加密貨幣股票在盤前下滑",
@@ -520,6 +504,27 @@
           "source": "Yahoo Finance",
           "title": "由於比特幣因晶片限制恐慌而下跌，加密貨幣股票在盤前下滑",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd01VbVloVWhnRFlsOG90Q2lYekxxb0hpOTFWeHIyaUFtN0MtbGRKV3JjazVPWnVKaEtsWXRTUDROLVZKaWhvckZNUDVxZVpXVW5YT1Ewb2NCWFhuWnJueDUyRk9ud0V0TFgtdG11UXBEQnFmSnM0d2dZSk5MbnlPZVZ2YlVFWHdfNGpCLXNrZFJ2QmdlemZrVXZVc2hOUWNGYks1Wg?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "陷入困境的前 Nvidia 客戶 Megaspeed 因 AI 伺服器行動索賠 1.62 億美元而被新加坡指控",
+      "summary": [
+        "Tom's Hardware：陷入困境的前 Nvidia 客戶 Megaspeed 因 AI 伺服器行動索賠 1.62 億美元而被新加坡指控",
+        "Nikkei Asia：新加坡向 Megaspeed 收取 1.61 億美元 Nvidia 晶片伺服器傳輸費用"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Tom's Hardware",
+          "title": "陷入困境的前 Nvidia 客戶 Megaspeed 因 AI 伺服器行動索賠 1.62 億美元而被新加坡指控",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "新加坡向 Megaspeed 收取 1.61 億美元 Nvidia 晶片伺服器傳輸費用",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTDRPclRRTnQ4ek9WTWpiU3ZveHpOOFowZ2QwYWRycnVhS01XREY5Y1lrWFd2VmNwWmZYazZWNTdoLU0tNXpEODN0ZVNYTVNqZFRGOXp3QXAweDAzS29PX0U5ZmM3RGRyVXYxNGs5X2g4UGd6VUlJeklSSmlyTmUxSWJfdHdDTUdVdmRJdWN3ZWlYSDZ2UXhlcllYU2l3UDVtUGkwR3VUTUNJckhXNGhtOGpNVUlhZw?oc=5"
         }
       ]
     }
