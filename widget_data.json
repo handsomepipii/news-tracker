@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 13:56",
+  "updated_at": "2026-12-29 14:25",
   "taiwan": [
     {
       "rank": 1,
@@ -363,6 +363,27 @@
     },
     {
       "rank": 4,
+      "title": "法國政府和政治界方方面面紛紛譴責美國武力襲擊古巴",
+      "summary": [
+        "法廣RFI：法國政府和政治界方方面面紛紛譴責美國武力襲擊古巴",
+        "Nikkei Asia：美國對古巴的襲擊招致法國和俄羅斯的批評"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "法國政府和政治界方方面面紛紛譴責美國武力襲擊古巴",
+          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261228-%E6%B3%95%E5%9C%8B%E6%94%BF%E5%BA%9C%E5%92%8C%E6%94%BF%E6%B2%BB%E7%95%8C%E6%96%B9%E6%96%B9%E9%9D%A2%E9%9D%A2%E7%B4%9B%E7%B4%9B%E8%AD%B4%E8%B2%AC%E7%BE%8E%E5%9C%8B%E6%AD%A6%E5%8A%9B%E8%A5%B2%E6%93%8A%E5%8F%A4%E5%B7%B4"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "美國對古巴的襲擊招致法國和俄羅斯的批評",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzJjM0RfVEdvLU5mZEJ4NVU2T0hyWkpuX2oyaWQ1LXlFTnFNTm4xVW0ycUYwaGh3dk1CUkxnVm5xXzVKbm80Mm82YWpOekZvdHNfc29NbWtRMWwyZU1hNC1QeWVaQ0RoWHpvZDgxREZjQ2xKWWxkNlhCQlBxTUdaeEtFQjBwVUpXZVgzWnk3ZHRMeVg1d3JHSDFZdTROR2lORjBJTU1ycFJmcS1LTUFlNFR3?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "美國對古巴發動攻擊，導致股市開盤走低",
       "summary": [
         "Yahoo Finance：美國對古巴發動攻擊，導致股市開盤走低",
@@ -383,7 +404,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "川普稱美聯儲是美國“最大、最危險的敵人”",
       "summary": [
         "Yahoo Finance：川普稱美聯儲是美國“最大、最危險的敵人”",
@@ -404,7 +425,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "美國聲稱「直接威脅」攻擊古巴；古巴宣佈斷絕外交關係",
       "summary": [
         "NHK新聞：美國聲稱「直接威脅」攻擊古巴；古巴宣佈斷絕外交關係",
@@ -425,7 +446,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "古巴「危險」無人機計畫的真相",
       "summary": [
         "Wired：古巴「危險」無人機計畫的真相",
@@ -446,7 +467,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Megaspeed 現在在新加坡面臨刑事指控",
       "summary": [
         "TechCrunch：Megaspeed 現在在新加坡面臨刑事指控",
@@ -467,7 +488,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "Nextdc 拒絕 Goodman 和 Digital Realty 收購董事會席位的競標",
       "summary": [
         "Bloomberg Tech：Nextdc 拒絕 Goodman 和 Digital Realty 收購董事會席位的競標",
@@ -484,27 +505,6 @@
           "source": "Investing.com",
           "title": "NEXTDC因控制權問題而拒絕Goodman和Digital Realty計劃",
           "url": "https://www.investing.com/news/stock-market-news/nextdc-rejects-goodman-digital-realty-plan-over-control-concerns-5105675"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "隨著古巴擔憂消退，亞洲股市將上漲：市場結束",
-      "summary": [
-        "Bloomberg Markets：隨著古巴擔憂消退，亞洲股市將上漲：市場結束",
-        "Investing.com：亞洲股市上漲，因希望古巴緊張局勢將短暫"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "隨著古巴擔憂消退，亞洲股市將上漲：市場結束",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates"
-        },
-        {
-          "source": "Investing.com",
-          "title": "亞洲股市上漲，因希望古巴緊張局勢將短暫",
-          "url": "https://www.investing.com/news/stock-market-news/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief-5105614"
         }
       ]
     }
