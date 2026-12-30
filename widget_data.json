@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-31 06:56",
+  "updated_at": "2026-12-31 07:27",
   "taiwan": [
     {
       "rank": 1,
+      "title": "古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
+      "summary": [
+        "自由時報：古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
+        "經濟日報：古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
+        "ETtoday：古巴局勢成契機　共和黨金主勸進盧比歐角逐2028總統大位"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688503"
+        },
+        {
+          "source": "經濟日報",
+          "title": "古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
+          "url": "https://money.udn.com/money/story/5599/9972100"
+        },
+        {
+          "source": "ETtoday",
+          "title": "古巴局勢成契機　共和黨金主勸進盧比歐角逐2028總統大位",
+          "url": "https://www.ettoday.net/news/20261231/3297462.htm"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施",
       "summary": [
         "轉角國際：Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施",
@@ -23,7 +50,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "林姿妙羈押禁見確定　2子及楊吉雄交保撤銷發回",
       "summary": [
         "自由時報：林姿妙羈押禁見確定　2子及楊吉雄交保撤銷發回",
@@ -40,27 +67,6 @@
           "source": "ETtoday",
           "title": "快訊／林姿妙抗告遭駁回續押2個月！高院撤銷2兒、楊吉雄交保",
           "url": "https://www.ettoday.net/news/20261231/3297439.htm"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
-      "summary": [
-        "自由時報：臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
-        "經濟日報：臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688342"
-        },
-        {
-          "source": "經濟日報",
-          "title": "臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
-          "url": "https://money.udn.com/money/story/5599/9971606"
         }
       ]
     },
@@ -416,16 +422,22 @@
     },
     {
       "rank": 10,
-      "title": "為什麼今天SharonAI的股票大漲？",
+      "title": "付費提前訪問川普的貼文可能違反憲法和法官規則",
       "summary": [
-        "Investing.com：為什麼今天SharonAI的股票大漲？"
+        "Washington Post：付費提前訪問川普的貼文可能違反憲法和法官規則",
+        "法廣RFI：美國聯邦法官認為特朗普旗下Truth Social付費訪問服務可能違憲"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "為什麼今天SharonAI的股票大漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-sharonai-stock-surging-today-93CH-5107308"
+          "source": "Washington Post",
+          "title": "付費提前訪問川普的貼文可能違反憲法和法官規則",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmg1SzJkTy1tNk5fTnppUE1DOTdHWGtXakNxeEFXVkZoVkd4OGcycDdmZlFmNGpoYTM1Rlp2WUxjcndtWG5lRzA1VzVsTDg5TmE1clBMb1d6OW9XNGE5REI4U3Q5bXhpMFN5WXZSUUY3TUdvZ0VzSXdCMXVSQlFGRHVfc25aM1d3OFM5YkFtYVhYbTN5Uzhzakt0WjgwQzZWSXJZOE5zbUdCMl96QVhhNFJHbUlGVDlN?oc=5"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "美國聯邦法官認為特朗普旗下Truth Social付費訪問服務可能違憲",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261230-%E7%BE%8E%E5%9C%8B%E8%81%AF%E9%82%A6%E6%B3%95%E5%AE%98%E8%AA%8D%E7%82%BA%E7%89%B9%E6%9C%97%E6%99%AE%E6%97%97%E4%B8%8Btruth-social%E4%BB%98%E8%B2%BB%E8%A8%AA%E5%95%8F%E6%9C%8D%E5%8B%99%E5%8F%AF%E8%83%BD%E9%81%95%E6%86%B2"
         }
       ]
     }
