@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 18:26",
+  "updated_at": "2026-12-30 18:56",
   "taiwan": [
     {
       "rank": 1,
@@ -99,28 +99,28 @@
     },
     {
       "rank": 4,
-      "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
+      "title": "川普打古巴 臺灣為何不安？紐時：恐讓北京對美軍協防少了顧忌",
       "summary": [
-        "自由時報：烏克蘭與多國達協議　將取得新型防空攔截飛彈",
-        "經濟日報：烏克蘭與多國達協議　將取得新型防空攔截飛彈",
-        "ETtoday：烏克蘭與多國達協議　將取得新型防空攔截飛彈"
+        "經濟日報：川普打古巴 臺灣為何不安？紐時：恐讓北京對美軍協防少了顧忌",
+        "關鍵評論網：打伊朗、炸古巴都是為了對付中國？從臺海警告到哈瓦那空襲，看川普談判難題",
+        "自由時報：川普空襲古巴牽動臺海！專家揭中國盤算 檯面臨2大隱憂"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "自由時報",
-          "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5687424"
-        },
-        {
           "source": "經濟日報",
-          "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
-          "url": "https://money.udn.com/money/story/5599/9969895"
+          "title": "川普打古巴 臺灣為何不安？紐時：恐讓北京對美軍協防少了顧忌",
+          "url": "https://money.udn.com/money/story/5599/9969918"
         },
         {
-          "source": "ETtoday",
-          "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
-          "url": "https://www.ettoday.net/news/20261230/3296845.htm"
+          "source": "關鍵評論網",
+          "title": "打伊朗、炸古巴都是為了對付中國？從臺海警告到哈瓦那空襲，看川普談判難題",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mMTA0RGFOaXN3d19LUlZON3ZIY2ZiN1paWEF5X2Fsb1dEcTRDQ0lyc0FoekJscF9TWDNCOUo1Q3hvQ00ybDhvbUpmelVfTUFGQmlEZQ?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普空襲古巴牽動臺海！專家揭中國盤算 檯面臨2大隱憂",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5687445"
         }
       ]
     },
@@ -338,6 +338,27 @@
     },
     {
       "rank": 3,
+      "title": "谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
+      "summary": [
+        "Nikkei Asia：谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
+        "The Guardian：網路攻擊者竊取與Google Gemini AI 模型相關的程式碼"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTi1Dc2dPMTdtT2t3eEpMTF91MjUxajI4ZUR5ODJUc3lTN2dCQjBOSGtJUlRnT3RieGZoUHhjTFhKd1BkXzV4NzRGRTlHN0V1d2dsYUF0cmN0d1BuYXNCTU1LOXJIU2g1LUZhaXpNSGRRRUFMRlVGc1NiNlpJRHVDUS00dWNLTXFUYTlqRkhUQVctUmo4b3BUUTNJRXVZUjdUbnE5UFRKTGEyTkpUalFCZU84VnlCX2xWZk5ReHNmb0xXM2I0T3dRdld0cm8zREp6aHc?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "title": "網路攻擊者竊取與Google Gemini AI 模型相關的程式碼",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "日本股市遭遇十多年來上市最糟糕的一年",
       "summary": [
         "Financial Times：日本股市遭遇十多年來上市最糟糕的一年",
@@ -358,7 +379,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
       "summary": [
         "CNBC：聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
@@ -379,7 +400,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
       "summary": [
         "Investing.com：甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
@@ -400,7 +421,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
       "summary": [
         "BBC中文：蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
@@ -421,7 +442,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
       "summary": [
         "The Guardian：聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
@@ -442,7 +463,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "印度頂級煉油廠將所有美元購買轉向公開市場",
       "summary": [
         "Bloomberg Markets：印度頂級煉油廠將所有美元購買轉向公開市場",
@@ -463,7 +484,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
       "summary": [
         "Investing.com：利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
@@ -480,27 +501,6 @@
           "source": "Bloomberg Markets",
           "title": "利潔時以高達 4.25 億美元和解大部分嬰兒配方奶粉索賠",
           "url": "https://www.bloomberg.com/news/articles/2026-12-30/reckitt-settles-most-baby-formula-claims-for-up-to-425-million"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
-      "summary": [
-        "Bloomberg Tech：SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
-        "Investing.com：SK 海力士將在 2028 年之前購買價值 69 億美元的 ASML DUV 掃描器"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear"
-        },
-        {
-          "source": "Investing.com",
-          "title": "SK 海力士將在 2028 年之前購買價值 69 億美元的 ASML DUV 掃描器",
-          "url": "https://www.investing.com/news/stock-market-news/sk-hynix-to-buy-69-billion-of-asml-duv-scanners-through-2028-5107144"
         }
       ]
     }
