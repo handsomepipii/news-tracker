@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 22:27",
+  "updated_at": "2026-12-30 22:56",
   "taiwan": [
     {
       "rank": 1,
@@ -170,27 +170,6 @@
     },
     {
       "rank": 7,
-      "title": "川普稱臺灣是中國一部分 李四川：我們國家就是中華民國",
-      "summary": [
-        "自由時報：川普稱臺灣是中國一部分 李四川：我們國家就是中華民國",
-        "ETtoday：川普稱臺灣就是中國　李四川：我們的國家是中華民國"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普稱臺灣是中國一部分 李四川：我們國家就是中華民國",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687618"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川普稱臺灣就是中國　李四川：我們的國家是中華民國",
-          "url": "https://www.ettoday.net/news/20261230/3296987.htm"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "讓輝達心驚？傳甲骨文向博通融資157億美元 買OpenAI自研晶片用於出租",
       "summary": [
         "經濟日報：讓輝達心驚？傳甲骨文向博通融資157億美元 買OpenAI自研晶片用於出租",
@@ -211,44 +190,65 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "記憶體飆漲、日本 PC 出貨量暴減 3 成  僅蘋果增長",
+      "rank": 8,
+      "title": "MyData近46萬戶個資外洩！10點開放查詢　查法一次看",
       "summary": [
-        "科技新報：記憶體飆漲、日本 PC 出貨量暴減 3 成  僅蘋果增長",
-        "MoneyDJ理財網：記憶體飆漲、日本PC出貨量暴減3成 僅蘋果增長"
+        "ETtoday：MyData近46萬戶個資外洩！10點開放查詢　查法一次看",
+        "商業周刊：MyData爆資安事件！近46萬戶受影響，如何查自己是否中招？－中央社｜商周"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "科技新報",
-          "title": "記憶體飆漲、日本 PC 出貨量暴減 3 成  僅蘋果增長",
-          "url": "https://technews.tw/2026/12/30/japan-pc-shipments-plunge-30-percent-with-apple-the-only-brand-to-grow/"
+          "source": "ETtoday",
+          "title": "MyData近46萬戶個資外洩！10點開放查詢　查法一次看",
+          "url": "https://finance.ettoday.net/news/3297005"
         },
         {
-          "source": "MoneyDJ理財網",
-          "title": "記憶體飆漲、日本PC出貨量暴減3成 僅蘋果增長",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWdDZTFrTXFhOWtUVWdhOW9CLVp2a1pfeEpQdHVGT0J4V1gtX0pueFN5UTh2U0xrWHoxd2NNTVcwSlpiZDlUMHI0Q1AxYVdZbG5JT2tJbkRxRHNKY3l4QUlrREswZFhXdlQ5ZzlvQ0swRnQ0dnRoTklCZU5QWG9QYzgtMklpYjFuUUpUWkhkSktjdw?oc=5"
+          "source": "商業周刊",
+          "title": "MyData爆資安事件！近46萬戶受影響，如何查自己是否中招？－中央社｜商周",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3SmE1dGVValhpQTZTY1BTOThYZU9Samxwa1A5TGZUcVAxNWlEU2lSZHVVVFYyd3lTT0RlLXJidi10Q2c2NDRVNF9OZXJnUF9tSUc2WTJHd1A2YUx1NHhfZkdn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "川普稱臺灣就是中國　李四川：我們的國家是中華民國",
+      "summary": [
+        "ETtoday：川普稱臺灣就是中國　李四川：我們的國家是中華民國",
+        "自由時報：川普稱臺灣是中國一部分！陳珮騏籲臺人團結「自己的臺灣自己顧」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "川普稱臺灣就是中國　李四川：我們的國家是中華民國",
+          "url": "https://www.ettoday.net/news/20261230/3296987.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普稱臺灣是中國一部分！陳珮騏籲臺人團結「自己的臺灣自己顧」",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5688407"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "川普警告美國對古巴獨裁政權耐心有限！稱自由終將到來",
+      "title": "川普空襲古巴，是給中國侵臺開綠燈嗎？「唐羅主義」對臺海的雙面衝擊",
       "summary": [
-        "經濟日報：川普警告美國對古巴獨裁政權耐心有限！稱自由終將到來",
-        "公視新聞：川普稱對古巴獨裁政權耐心有限 召開美洲之盾會議重申動武理由"
+        "關鍵評論網：川普空襲古巴，是給中國侵臺開綠燈嗎？「唐羅主義」對臺海的雙面衝擊",
+        "經濟日報：川普攻擊古巴助長中國野心？專家：北京恐「做筆記」評估攻打臺灣風險"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "川普警告美國對古巴獨裁政權耐心有限！稱自由終將到來",
-          "url": "https://money.udn.com/money/story/5599/9970199"
+          "source": "關鍵評論網",
+          "title": "川普空襲古巴，是給中國侵臺開綠燈嗎？「唐羅主義」對臺海的雙面衝擊",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zXzRYU2YyMWNSVGhZU2hZN2stbDFHU1JHYVZpRDJ2S19qQjJ2N1dvZDRLdHp2SFVweDlLbmlzU1VhUUE4MDNHZmlIeHp2QklPVTh3aA?oc=5"
         },
         {
-          "source": "公視新聞",
-          "title": "川普稱對古巴獨裁政權耐心有限 召開美洲之盾會議重申動武理由",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41RER4TEpfU0lOYUpPcXJvQndiVXlOQ2E3bk5WLXQ5aExObW04b0pENkRwdVFmT2I4YzFxbC0xZkx0b0dzdmxTY2FCdVZoSlU?oc=5"
+          "source": "經濟日報",
+          "title": "川普攻擊古巴助長中國野心？專家：北京恐「做筆記」評估攻打臺灣風險",
+          "url": "https://money.udn.com/money/story/5599/9970442"
         }
       ]
     }
@@ -283,33 +283,6 @@
     },
     {
       "rank": 2,
-      "title": "北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
-      "summary": [
-        "NHK新聞：北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
-        "Nikkei Asia：金正恩譴責美國對古巴的打擊，但對川普有“好感”",
-        "Financial Times：北韓金正恩在譴責古巴襲擊時承認對川普“有好感”"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261230de99404"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "金正恩譴責美國對古巴的打擊，但對川普有“好感”",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeW5SdEZEb0tmOTdfRERUWlZRdUhYVmR0TE1nWXdVd3dtbGliSEMtWkdZdk9haVFmdDB4QTBoOEpWS1U5ekNYTmU3d0tXV2FOSUNIcE5aMzBCVXIwaVhENHdkRHpmb0NVQ3cwZW9WS1ZyY2loRjlLMHhRN2k2eUtURVJHWk1nMVoweDdtVHVWM1ZGc25mLUtOTHpPdTFiYVZFX0hJRzlxTlZtNVdRR1I3RWtnQ09fZlJMMGpsUm40UmZUUkNBN3c?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "北韓金正恩在譴責古巴襲擊時承認對川普“有好感”",
-          "url": "https://www.ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
       "summary": [
         "The Guardian：聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
@@ -330,28 +303,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "川普稱美國與古巴的談判“非常順利”",
-      "summary": [
-        "Financial Times：川普稱美國與古巴的談判“非常順利”",
-        "Investing.com：川普稱古巴談判“非常好”，美國國防股盤前下跌"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "川普稱美國與古巴的談判“非常順利”",
-          "url": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Investing.com",
-          "title": "川普稱古巴談判“非常好”，美國國防股盤前下跌",
-          "url": "https://www.investing.com/news/stock-market-news/us-defense-stocks-slip-premarket-as-trump-notes-extremely-good-cuba-talks-5107316"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "title": "聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
       "summary": [
         "CNBC：聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
@@ -372,7 +324,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
       "summary": [
         "Investing.com：甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
@@ -393,7 +345,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
       "summary": [
         "BBC中文：蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
@@ -414,7 +366,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "三星股價因 AI 疑慮將錄得 26 年來最爛季度表現",
       "summary": [
         "Bloomberg Markets：三星股價因 AI 疑慮將錄得 26 年來最爛季度表現",
@@ -435,7 +387,28 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
+      "title": "金正恩譴責美國對古巴的打擊，但對川普有“好感”",
+      "summary": [
+        "Nikkei Asia：金正恩譴責美國對古巴的打擊，但對川普有“好感”",
+        "Financial Times：北韓金正恩在譴責古巴襲擊時承認對川普“有好感”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "金正恩譴責美國對古巴的打擊，但對川普有“好感”",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeW5SdEZEb0tmOTdfRERUWlZRdUhYVmR0TE1nWXdVd3dtbGliSEMtWkdZdk9haVFmdDB4QTBoOEpWS1U5ekNYTmU3d0tXV2FOSUNIcE5aMzBCVXIwaVhENHdkRHpmb0NVQ3cwZW9WS1ZyY2loRjlLMHhRN2k2eUtURVJHWk1nMVoweDdtVHVWM1ZGc25mLUtOTHpPdTFiYVZFX0hJRzlxTlZtNVdRR1I3RWtnQ09fZlJMMGpsUm40UmZUUkNBN3c?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "北韓金正恩在譴責古巴襲擊時承認對川普“有好感”",
+          "url": "https://www.ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "印度頂級煉油廠將所有美元購買轉向公開市場",
       "summary": [
         "Bloomberg Markets：印度頂級煉油廠將所有美元購買轉向公開市場",
@@ -456,7 +429,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
       "summary": [
         "Investing.com：利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
@@ -473,6 +446,27 @@
           "source": "Bloomberg Markets",
           "title": "利潔時以高達 4.25 億美元和解大部分嬰兒配方奶粉索賠",
           "url": "https://www.bloomberg.com/news/articles/2026-12-30/reckitt-settles-most-baby-formula-claims-for-up-to-425-million"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
+      "summary": [
+        "Bloomberg Tech：SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
+        "Investing.com：SK 海力士將在 2028 年之前購買價值 69 億美元的 ASML DUV 掃描器"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear"
+        },
+        {
+          "source": "Investing.com",
+          "title": "SK 海力士將在 2028 年之前購買價值 69 億美元的 ASML DUV 掃描器",
+          "url": "https://www.investing.com/news/stock-market-news/sk-hynix-to-buy-69-billion-of-asml-duv-scanners-through-2028-5107144"
         }
       ]
     }
