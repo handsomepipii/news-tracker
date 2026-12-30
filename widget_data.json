@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 03:57",
+  "updated_at": "2026-12-31 04:27",
   "taiwan": [
     {
       "rank": 1,
@@ -77,27 +77,6 @@
     },
     {
       "rank": 4,
-      "title": "2449 京元電子 - 公開資訊觀測站重大訊息公告 (2449)京元電子-公告本公...",
-      "summary": [
-        "公開資訊觀測站重訊：2449 京元電子 - 公開資訊觀測站重大訊息公告 (2449)京元電子-公告本公...",
-        "自由時報：日職》軟銀砸15億日圓簽臺灣至寶！徐若熙首季僅2勝 日媒：補強成果兩樣情"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "2449 京元電子 - 公開資訊觀測站重大訊息公告 (2449)京元電子-公告本公...",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ubzllV1VwdWdCTE1MZnJ2YTQySnktaFRPYmMyLUpqbHpMSVMtUnYxWVZUekV0bWd5ZnFfaXhTR25TaE5wSFBqbEZiX1RFeWlTUHEzeDNpWWg?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "日職》軟銀砸15億日圓簽臺灣至寶！徐若熙首季僅2勝 日媒：補強成果兩樣情",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5688156"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "《國際產業》月球版「星鏈」！SpaceX申請發射605顆衛星- 國際",
       "summary": [
         "中時新聞：《國際產業》月球版「星鏈」！SpaceX申請發射605顆衛星- 國際",
@@ -118,7 +97,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "川普讚美古會談順利　稱古巴武器技術可能來自伊朗",
       "summary": [
         "自由時報：川普讚美古會談順利　稱古巴武器技術可能來自伊朗",
@@ -139,7 +118,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "小米發布新一代通用機器人模型，擬近期全面開源",
       "summary": [
         "科技新報：小米發布新一代通用機器人模型，擬近期全面開源",
@@ -160,7 +139,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
       "summary": [
         "經濟日報：金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
@@ -181,7 +160,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "日中外交人事角力　雙方互卡新任總領事上任",
       "summary": [
         "自由時報：日中外交人事角力　雙方互卡新任總領事上任",
@@ -202,7 +181,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "「小水滴」敲碗成功！吳音寧出戰彰化立委補選 請辭拚了",
       "summary": [
         "自由時報：「小水滴」敲碗成功！吳音寧出戰彰化立委補選 請辭拚了",
@@ -219,6 +198,27 @@
           "source": "ETtoday",
           "title": "快訊／濁水溪女兒回來了！吳音寧火速辭官　接棒陳素月立委補選",
           "url": "https://www.ettoday.net/news/20261230/3297384.htm"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
+      "summary": [
+        "自由時報：臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
+        "經濟日報：臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688342"
+        },
+        {
+          "source": "經濟日報",
+          "title": "臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
+          "url": "https://money.udn.com/money/story/5599/9971606"
         }
       ]
     }
@@ -400,6 +400,27 @@
     },
     {
       "rank": 9,
+      "title": "古馳母公司執行長為稱顧客「瘋子」道歉",
+      "summary": [
+        "Bloomberg Markets：古馳母公司執行長為稱顧客「瘋子」道歉",
+        "法廣RFI：因將古馳頂級客戶比作“可不斷擠奶的奶牛”，開雲集團CEO公開道歉"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "古馳母公司執行長為稱顧客「瘋子」道歉",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "因將古馳頂級客戶比作“可不斷擠奶的奶牛”，開雲集團CEO公開道歉",
+          "url": "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20261230-%E5%9B%A0%E5%B0%87%E5%8F%A4%E9%A6%B3%E9%A0%82%E7%B4%9A%E5%AE%A2%E6%88%B6%E6%AF%94%E4%BD%9C-%E5%8F%AF%E4%B8%8D%E6%96%B7%E6%93%A0%E5%A5%B6%E7%9A%84%E5%A5%B6%E7%89%9B-%EF%BC%8C%E9%96%8B%E9%9B%B2%E9%9B%86%E5%9C%98ceo%E5%85%AC%E9%96%8B%E9%81%93%E6%AD%89"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
       "summary": [
         "Investing.com：根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
@@ -416,21 +437,6 @@
           "source": "Yahoo Finance",
           "title": "根據《紐約時報》報道，SpaceX 在被抓後停止使用 Anthropic 的人工智慧來訓練 Grok",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkVObThZazRSTzI4YmYyY2ZhdmI0Ny1OS2QtMlF4MWthRXYyMXJ1SlZPU2llU3pXc05waGhaOXhSRURSUzhRTjh0SXdaYk15SFFPSFhKN2RTa1E1YTZYakJvSlpmZ19FN3FfeVgzcmUxaVRCY01temRnNUg1U0VJb2xUWEstZ3RhaHFqRUU4NHhZS09ncElWal9ycExuVVRVejNBUURVTUNsU2tyZUtTYXVwajQ3VnNMNzl3cUVtTUd4bFY2YkhiTmpVTU9vZ1BOcUxtZmhURWU?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "為什麼Stellantis股價今天上漲？",
-      "summary": [
-        "Investing.com：為什麼Stellantis股價今天上漲？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼Stellantis股價今天上漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-stellantis-stock-climbing-today-93CH-5107139"
         }
       ]
     }
