@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 04:58",
+  "updated_at": "2026-12-31 05:27",
   "taiwan": [
     {
       "rank": 1,
@@ -72,48 +72,6 @@
     },
     {
       "rank": 4,
-      "title": "川普讚美古會談順利　稱古巴武器技術可能來自伊朗",
-      "summary": [
-        "自由時報：川普讚美古會談順利　稱古巴武器技術可能來自伊朗",
-        "經濟日報：川普讚美古會談順利　稱古巴武器技術可能來自伊朗"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普讚美古會談順利　稱古巴武器技術可能來自伊朗",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688214"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普讚美古會談順利　稱古巴武器技術可能來自伊朗",
-          "url": "https://money.udn.com/money/story/5599/9971419"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "小米發布新一代通用機器人模型，擬近期全面開源",
-      "summary": [
-        "科技新報：小米發布新一代通用機器人模型，擬近期全面開源",
-        "MoneyDJ理財網：小米發布新一代通用機器人模型，擬近期全面開源"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "小米發布新一代通用機器人模型，擬近期全面開源",
-          "url": "https://technews.tw/2026/12/30/xiaomi-unveils-next-generation-general-purpose-robotics-model/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "小米發布新一代通用機器人模型，擬近期全面開源",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQTBUdW1wQ1U1cFRUS2pWRVQzTGI0aFFMeGJxVW9sdGxBcDJBcERwOTV3YXBMOU5UY1NlbkNjTGNiYktPeTJmcDEwdnVtUEFodWdqc2NHSUlJVDJTM2VtSU1Pb2JyX0RjM2ZfdFhpczRVWnFybXhLZm5sVW1vSTJYLTFheHItOEZkY0lGRkF2dnBDdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "何欣純公佈新人事　交通局長林大傑、財政局長遊孟樫",
       "summary": [
         "自由時報：何欣純公佈新人事　交通局長林大傑、財政局長遊孟樫",
@@ -134,7 +92,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
       "summary": [
         "經濟日報：金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
@@ -155,7 +113,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "日中外交人事角力　雙方互卡新任總領事上任",
       "summary": [
         "自由時報：日中外交人事角力　雙方互卡新任總領事上任",
@@ -176,7 +134,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "「小水滴」敲碗成功！吳音寧出戰彰化立委補選 請辭拚了",
       "summary": [
         "自由時報：「小水滴」敲碗成功！吳音寧出戰彰化立委補選 請辭拚了",
@@ -197,7 +155,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
       "summary": [
         "自由時報：臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
@@ -214,6 +172,48 @@
           "source": "經濟日報",
           "title": "臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
           "url": "https://money.udn.com/money/story/5599/9971606"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "歐盟停購俄羅斯天然氣考驗適應韌性　俄轉向亞洲市場",
+      "summary": [
+        "經濟日報：歐盟停購俄羅斯天然氣考驗適應韌性　俄轉向亞洲市場",
+        "自由時報：歐盟停購俄羅斯天然氣考驗適應韌性　俄轉向亞洲市場"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "歐盟停購俄羅斯天然氣考驗適應韌性　俄轉向亞洲市場",
+          "url": "https://money.udn.com/money/story/5599/9971631"
+        },
+        {
+          "source": "自由時報",
+          "title": "歐盟停購俄羅斯天然氣考驗適應韌性　俄轉向亞洲市場",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5688355"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "土耳其撤出俄製防空系統　重返美F-35戰機計畫露曙光",
+      "summary": [
+        "自由時報：土耳其撤出俄製防空系統　重返美F-35戰機計畫露曙光",
+        "經濟日報：土耳其撤出俄製防空系統　重返美F-35戰機計畫露曙光"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "土耳其撤出俄製防空系統　重返美F-35戰機計畫露曙光",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688392"
+        },
+        {
+          "source": "經濟日報",
+          "title": "土耳其撤出俄製防空系統　重返美F-35戰機計畫露曙光",
+          "url": "https://money.udn.com/money/story/5599/9971711"
         }
       ]
     }
