@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-30 20:26",
+  "updated_at": "2026-12-30 20:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
+      "title": "SpaceX佈局月球通訊網　605枚衛星支援未來太空任務",
       "summary": [
-        "經濟日報：SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
         "自由時報：SpaceX佈局月球通訊網　605枚衛星支援未來太空任務",
+        "經濟日報：SpaceX佈局月球通訊網　605枚衛星支援未來太空任務",
         "iThome：SpaceX申請部署605顆Lunarlink衛星，打造地球與月球間的高速通訊網路"
       ],
       "media_count": 4,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
-          "url": "https://money.udn.com/money/story/5599/9969972"
-        },
-        {
           "source": "自由時報",
           "title": "SpaceX佈局月球通訊網　605枚衛星支援未來太空任務",
           "url": "https://news.ltn.com.tw/news/life/breakingnews/5687813"
+        },
+        {
+          "source": "經濟日報",
+          "title": "SpaceX佈局月球通訊網　605枚衛星支援未來太空任務",
+          "url": "https://money.udn.com/money/story/5599/9970694"
         },
         {
           "source": "iThome",
@@ -126,45 +126,18 @@
     },
     {
       "rank": 5,
-      "title": "川普空襲古巴牽動臺海！專家揭中國盤算 檯面臨2大隱憂",
+      "title": "快訊／美國亞利桑那2架F-16戰機相撞起火！為我國空軍所有",
       "summary": [
-        "自由時報：川普空襲古巴牽動臺海！專家揭中國盤算 檯面臨2大隱憂",
-        "經濟日報：川普攻古巴恐助長北京併臺灣！學者：像是告訴中國「臺灣是你的地盤」",
-        "關鍵評論網：川普空襲古巴，是給中國侵臺開綠燈嗎？「唐羅主義」對臺海的雙面衝擊"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普空襲古巴牽動臺海！專家揭中國盤算 檯面臨2大隱憂",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5687445"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普攻古巴恐助長北京併臺灣！學者：像是告訴中國「臺灣是你的地盤」",
-          "url": "https://money.udn.com/money/story/5599/9970083"
-        },
-        {
-          "source": "關鍵評論網",
-          "title": "川普空襲古巴，是給中國侵臺開綠燈嗎？「唐羅主義」對臺海的雙面衝擊",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zXzRYU2YyMWNSVGhZU2hZN2stbDFHU1JHYVZpRDJ2S19qQjJ2N1dvZDRLdHp2SFVweDlLbmlzU1VhUUE4MDNHZmlIeHp2QklPVTh3aA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
-      "summary": [
-        "自由時報：空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
+        "TVBS新聞：快訊／美國亞利桑那2架F-16戰機相撞起火！為我國空軍所有",
         "ETtoday：國軍2架F-16戰機在美碰撞火燒機　空軍：機體受損、人員均安",
         "科技新報：臺灣空軍兩架 F-16 在美國土桑機場滑行追撞起火，機體受損、人員均安"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "自由時報",
-          "title": "空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687485"
+          "source": "TVBS新聞",
+          "title": "快訊／美國亞利桑那2架F-16戰機相撞起火！為我國空軍所有",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51MzA0Skd3d0tYeUctNmxTcXNGZDRkZExXRHhITzg4d21SbjBlQkgwYlVrS1JNNXk4dTJHQWNNVnVHeFMyeWN3TEdJdERlNms?oc=5"
         },
         {
           "source": "ETtoday",
@@ -179,7 +152,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
       "summary": [
         "科技新報：黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
@@ -206,7 +179,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "「如果我是臺灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
       "summary": [
         "自由時報：「如果我是臺灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
@@ -233,7 +206,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
       "summary": [
         "自由時報：日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
@@ -260,7 +233,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "MyData個資外洩開放民眾查詢若外洩可改身分證字號- 要聞",
       "summary": [
         "工商時報：MyData個資外洩開放民眾查詢若外洩可改身分證字號- 要聞",
@@ -283,6 +256,27 @@
           "source": "科技新報",
           "title": "MyData 資安事件，內政部：個資外洩民眾可變更身分證字號",
           "url": "https://infosecu.technews.tw/2026/12/30/mydata-security-incident-moe-id-change-leak/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Meta AI 長汪滔罵人類「愚蠢弱智」遲早被 AI 取代！急道歉仍喊斷章取義",
+      "summary": [
+        "經濟日報：Meta AI 長汪滔罵人類「愚蠢弱智」遲早被 AI 取代！急道歉仍喊斷章取義",
+        "科技新報：狂言 AI 終將超越人類、狠批自家團隊「一團糟」，Meta 首席 AI 長私下錄音曝光急致歉"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "Meta AI 長汪滔罵人類「愚蠢弱智」遲早被 AI 取代！急道歉仍喊斷章取義",
+          "url": "https://money.udn.com/money/story/5599/9970084"
+        },
+        {
+          "source": "科技新報",
+          "title": "狂言 AI 終將超越人類、狠批自家團隊「一團糟」，Meta 首席 AI 長私下錄音曝光急致歉",
+          "url": "https://technews.tw/2026/12/30/frank-wang-slaps-mark-zuckerberg/"
         }
       ]
     }
@@ -344,27 +338,6 @@
     },
     {
       "rank": 3,
-      "title": "谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
-      "summary": [
-        "Nikkei Asia：谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
-        "The Guardian：網路攻擊者竊取與Google Gemini AI 模型相關的程式碼"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTi1Dc2dPMTdtT2t3eEpMTF91MjUxajI4ZUR5ODJUc3lTN2dCQjBOSGtJUlRnT3RieGZoUHhjTFhKd1BkXzV4NzRGRTlHN0V1d2dsYUF0cmN0d1BuYXNCTU1LOXJIU2g1LUZhaXpNSGRRRUFMRlVGc1NiNlpJRHVDUS00dWNLTXFUYTlqRkhUQVctUmo4b3BUUTNJRXVZUjdUbnE5UFRKTGEyTkpUalFCZU84VnlCX2xWZk5ReHNmb0xXM2I0T3dRdld0cm8zREp6aHc?oc=5"
-        },
-        {
-          "source": "The Guardian",
-          "title": "網路攻擊者竊取與Google Gemini AI 模型相關的程式碼",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "谷歌稱尖端人工智慧程式碼在聖誕節駭客攻擊中被盜",
       "summary": [
         "BBC World：谷歌稱尖端人工智慧程式碼在聖誕節駭客攻擊中被盜",
@@ -385,7 +358,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "日本股市遭遇十多年來上市最糟糕的一年",
       "summary": [
         "Financial Times：日本股市遭遇十多年來上市最糟糕的一年",
@@ -406,7 +379,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
       "summary": [
         "CNBC：聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
@@ -427,7 +400,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
       "summary": [
         "Investing.com：甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
@@ -448,7 +421,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
       "summary": [
         "BBC中文：蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
@@ -469,7 +442,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
       "summary": [
         "The Guardian：聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
@@ -486,6 +459,27 @@
           "source": "BBC中文",
           "title": "中俄在聯合國譴責美國空襲古巴，美方為行動辯護",
           "url": "https://www.bbc.com/zhongwen/articles/cmvggezz7wn5o/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "三星股價因 AI 疑慮將錄得 26 年來最爛季度表現",
+      "summary": [
+        "Bloomberg Markets：三星股價因 AI 疑慮將錄得 26 年來最爛季度表現",
+        "Yahoo Finance：三星股價因 AI 疑慮將錄得 26 年來最爛季度表現"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "三星股價因 AI 疑慮將錄得 26 年來最爛季度表現",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "三星股價因 AI 疑慮將錄得 26 年來最爛季度表現",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUg4c2ZUUi1faGp0S3RrbDg0ckNoYXJJLVRWbUtQUXBlcXNWaFNvd0JTcDBCazJpRnlHRzYxZjJOdW9PcGJTUEphSXpqdDdjckQxbG53UUlwazRIdmJZdGlIbkxwM0lwVzdBM1dzdkFGVW5xYS04SDBKVkhwaWxLTHBfNVcwcURfZ1R4WmFabDVWNW5kVF9ldXEzaks5ZzRUdnc?oc=5"
         }
       ]
     },
