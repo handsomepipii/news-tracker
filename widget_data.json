@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 19:57",
+  "updated_at": "2026-12-30 20:26",
   "taiwan": [
     {
       "rank": 1,
@@ -35,9 +35,9 @@
     },
     {
       "rank": 2,
-      "title": "Google證實遭駭！耶誕假期兩款Gemini 4模型程式碼副本遭竊",
+      "title": "Google遭駭！2款Gemini 4程式碼被偷　官方回應使用者個資是否外洩",
       "summary": [
-        "自由時報：Google證實遭駭！耶誕假期兩款Gemini 4模型程式碼副本遭竊",
+        "自由時報：Google遭駭！2款Gemini 4程式碼被偷　官方回應使用者個資是否外洩",
         "INSIDE硬塞：Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
         "數位時代：Google遭駭！2款Gemini 4模型程式碼被偷，關鍵在「皇冠寶石」是否失守？"
       ],
@@ -45,8 +45,8 @@
       "links": [
         {
           "source": "自由時報",
-          "title": "Google證實遭駭！耶誕假期兩款Gemini 4模型程式碼副本遭竊",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5687423"
+          "title": "Google遭駭！2款Gemini 4程式碼被偷　官方回應使用者個資是否外洩",
+          "url": "https://3c.ltn.com.tw/news/68853"
         },
         {
           "source": "INSIDE硬塞",
@@ -67,19 +67,14 @@
     },
     {
       "rank": 3,
-      "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+      "title": "MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
       "summary": [
-        "科技新報：MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
         "ETtoday：MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
-        "數位時代：MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中"
+        "數位時代：MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中",
+        "科技新報：MyData 近 46 萬戶籍資料恐被不當下載，數發部公佈查詢方式"
       ],
       "media_count": 4,
       "links": [
-        {
-          "source": "科技新報",
-          "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
-          "url": "https://infosecu.technews.tw/2026/12/29/mydata-security-breach-moda-household-records-downloaded/"
-        },
         {
           "source": "ETtoday",
           "title": "MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
@@ -89,6 +84,11 @@
           "source": "數位時代",
           "title": "MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQck1fRXZYTWxlSW40RVRLTmJJSUVOcmJhVGJBYm1Bbmd4UjEybFlRWFpfb2xQNVFLRGZrRTNWOU5JMmlZel9QSGFzcGN4TnVjUTYyQ1BMQ1YxQktjS1YzRW9mTlhyYTJkNGVDWjdCSGctQkE5WnhNbzBNZmZidFdMWXJfZlI?oc=5"
+        },
+        {
+          "source": "科技新報",
+          "title": "MyData 近 46 萬戶籍資料恐被不當下載，數發部公佈查詢方式",
+          "url": "https://infosecu.technews.tw/2026/12/30/mydata-household-records-improper-download-moda-query/"
         },
         {
           "source": "iThome",
@@ -126,87 +126,33 @@
     },
     {
       "rank": 5,
-      "title": "美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
+      "title": "川普空襲古巴牽動臺海！專家揭中國盤算 檯面臨2大隱憂",
       "summary": [
-        "自由時報：美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
-        "經濟日報：美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
-        "科技新報：美媒回顧 2026 憤怒經濟，網友越罵貼文者越賺"
+        "自由時報：川普空襲古巴牽動臺海！專家揭中國盤算 檯面臨2大隱憂",
+        "經濟日報：川普攻古巴恐助長北京併臺灣！學者：像是告訴中國「臺灣是你的地盤」",
+        "關鍵評論網：川普空襲古巴，是給中國侵臺開綠燈嗎？「唐羅主義」對臺海的雙面衝擊"
       ],
       "media_count": 3,
       "links": [
         {
           "source": "自由時報",
-          "title": "美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687452"
+          "title": "川普空襲古巴牽動臺海！專家揭中國盤算 檯面臨2大隱憂",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5687445"
         },
         {
           "source": "經濟日報",
-          "title": "美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
-          "url": "https://money.udn.com/money/story/5599/9969940"
+          "title": "川普攻古巴恐助長北京併臺灣！學者：像是告訴中國「臺灣是你的地盤」",
+          "url": "https://money.udn.com/money/story/5599/9970083"
         },
         {
-          "source": "科技新報",
-          "title": "美媒回顧 2026 憤怒經濟，網友越罵貼文者越賺",
-          "url": "https://technews.tw/2026/12/30/us-media-2026-economy-anger-netizens-complain-posters-profit/"
+          "source": "關鍵評論網",
+          "title": "川普空襲古巴，是給中國侵臺開綠燈嗎？「唐羅主義」對臺海的雙面衝擊",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zXzRYU2YyMWNSVGhZU2hZN2stbDFHU1JHYVZpRDJ2S19qQjJ2N1dvZDRLdHp2SFVweDlLbmlzU1VhUUE4MDNHZmlIeHp2QklPVTh3aA?oc=5"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
-      "summary": [
-        "自由時報：金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
-        "經濟日報：金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
-        "ETtoday：稱對川普仍有好感！金正恩痛批美軍「流氓野獸」　譴責空襲古巴"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5687450"
-        },
-        {
-          "source": "經濟日報",
-          "title": "金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
-          "url": "https://money.udn.com/money/story/5599/9969938"
-        },
-        {
-          "source": "ETtoday",
-          "title": "稱對川普仍有好感！金正恩痛批美軍「流氓野獸」　譴責空襲古巴",
-          "url": "https://www.ettoday.net/news/20261230/3296982.htm"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
-      "summary": [
-        "經濟日報：德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
-        "科技新報：德國多家金融機構聖誕遭駭，歐洲央行年度資安通報翻倍",
-        "工商時報：德國多家金融機構耶誕遭駭歐洲央行年度資安通報翻倍- 國際"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
-          "url": "https://money.udn.com/money/story/5599/9969930"
-        },
-        {
-          "source": "科技新報",
-          "title": "德國多家金融機構聖誕遭駭，歐洲央行年度資安通報翻倍",
-          "url": "https://infosecu.technews.tw/2026/12/30/german-financial-institutions-hacked-christmas-ecb-cybersecurity-reports-double/"
-        },
-        {
-          "source": "工商時報",
-          "title": "德國多家金融機構耶誕遭駭歐洲央行年度資安通報翻倍- 國際",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxM1FHN2xudGhUendEU2NJaWJ5dkhhQVJ5NHQwekllQTk4VHV3YTJoZHZwc1NpU2Y3Wm9CdHRTaG9wMG5BdFBPbm52YTlqMlp6RXpuSUxtVXd4NUFMZ3FF?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
       "summary": [
         "自由時報：空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
@@ -233,7 +179,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
       "summary": [
         "科技新報：黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
@@ -260,7 +206,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "「如果我是臺灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
       "summary": [
         "自由時報：「如果我是臺灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
@@ -283,6 +229,60 @@
           "source": "轉角國際",
           "title": "Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04R3NqR2FtOC1LeFpDQjE5RC1oeDNnR3RkTzF2WjB6amZORE5meDdiMkc2elZ5OFBCT21wYW5FZ2VqaFZ0eUxnYzBvbk82UHZYYnVWTTkxRnhuMjBoN0V2T0FIb2UtQdIBa0FVX3lxTE0yTmgtZ3ZSWnJmdl9zTTRMZEUtdmR5V2E2NklNbnF3bVNPSXdibk92Ni1HY3E1NVVsQV9KTjdIQ2FnWDR5VjBIcHNOLTlmWGVicGJ5NExlaDd0U2xUYjZSU3E5S1c1akNzSkow?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
+      "summary": [
+        "自由時報：日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
+        "經濟日報：日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
+        "科技新報：日本動物咖啡廳遭調查，水獺、貓頭鷹成焦點"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688077"
+        },
+        {
+          "source": "經濟日報",
+          "title": "日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
+          "url": "https://money.udn.com/money/story/5599/9971167"
+        },
+        {
+          "source": "科技新報",
+          "title": "日本動物咖啡廳遭調查，水獺、貓頭鷹成焦點",
+          "url": "https://technews.tw/2026/12/30/japan-animal-cafes-investigated-otters-owls/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "MyData個資外洩開放民眾查詢若外洩可改身分證字號- 要聞",
+      "summary": [
+        "工商時報：MyData個資外洩開放民眾查詢若外洩可改身分證字號- 要聞",
+        "自由時報：MyData逾45萬筆戶籍資料外洩 內政部：可申請變更身分證字號",
+        "科技新報：MyData 資安事件，內政部：個資外洩民眾可變更身分證字號"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "工商時報",
+          "title": "MyData個資外洩開放民眾查詢若外洩可改身分證字號- 要聞",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aNG9BMll4dk9oUzdJNXNpek9WYkltVUNBT0dUYTBxM3BUTlNoMXFybmtvWXlHbFhtdVhrS2t6LXRNMV8zVjNmWkM4X3BlUE41VXVjeVI0aUFzcU01Rjl3?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "MyData逾45萬筆戶籍資料外洩 內政部：可申請變更身分證字號",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688236"
+        },
+        {
+          "source": "科技新報",
+          "title": "MyData 資安事件，內政部：個資外洩民眾可變更身分證字號",
+          "url": "https://infosecu.technews.tw/2026/12/30/mydata-security-incident-moe-id-change-leak/"
         }
       ]
     }
