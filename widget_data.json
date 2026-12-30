@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 07:56",
+  "updated_at": "2026-12-30 08:24",
   "taiwan": [
     {
       "rank": 1,
@@ -99,6 +99,27 @@
     },
     {
       "rank": 5,
+      "title": "MyData爆資安事件　數發部：45萬戶籍資料恐被不當下載",
+      "summary": [
+        "科技新報：MyData爆資安事件　數發部：45萬戶籍資料恐被不當下載",
+        "公視新聞：數發部MyData平臺遭入侵 全臺逾45萬戶個資疑似外洩"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "MyData爆資安事件　數發部：45萬戶籍資料恐被不當下載",
+          "url": "https://infosecu.technews.tw/2026/12/29/mydata-data-breach-security-incident-ministry-of-information-and-communications-450000-household-registration-data-may-be-improperly-downloaded/"
+        },
+        {
+          "source": "公視新聞",
+          "title": "數發部MyData平臺遭入侵 全臺逾45萬戶個資疑似外洩",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNd2FWUFY3TnQwbUFZZTBHVHF0MkhyLW02RmxDZ0x1ZDRxQWNIMHI3YlAxbV9TbVRuUUhNekpPX29qUWs5QnljbjJuOE9FUkk?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "川普對古巴動武引爭議 考驗下週將掌控美國國會的民主黨",
       "summary": [
         "經濟日報：川普對古巴動武引爭議 考驗下週將掌控美國國會的民主黨",
@@ -119,7 +140,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "美軍空襲後　古巴知名異議人士遭拘留",
       "summary": [
         "經濟日報：美軍空襲後　古巴知名異議人士遭拘留",
@@ -140,7 +161,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "古巴前總統勞爾卡斯楚傳指示家人　若美軍欲活捉便殺死他",
       "summary": [
         "自由時報：古巴前總統勞爾卡斯楚傳指示家人　若美軍欲活捉便殺死他",
@@ -161,7 +182,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "行李轉盤等嘸行李「旅客苦等逾2小時」 桃機：地勤人力吃緊",
       "summary": [
         "自由時報：行李轉盤等嘸行李「旅客苦等逾2小時」 桃機：地勤人力吃緊",
@@ -182,44 +203,23 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "美國攻擊古巴　能源專家示警：恐危及油氣運輸",
+      "rank": 10,
+      "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
       "summary": [
-        "自由時報：美國攻擊古巴　能源專家示警：恐危及油氣運輸",
-        "經濟日報：美國攻擊古巴　能源專家示警：恐危及油氣運輸"
+        "自由時報：Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+        "經濟日報：Google資料外洩　駭客竊取兩款Gemini模型程式碼"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "美國攻擊古巴　能源專家示警：恐危及油氣運輸",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5687257"
+          "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687407"
         },
         {
           "source": "經濟日報",
-          "title": "美國攻擊古巴　能源專家示警：恐危及油氣運輸",
-          "url": "https://money.udn.com/money/story/5599/9969359"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "菅田將暉、小松菜奈宣佈二寶出生！　「報喜信字跡」成亮點",
-      "summary": [
-        "ETtoday：菅田將暉、小松菜奈宣佈二寶出生！　「報喜信字跡」成亮點",
-        "自由時報：小松菜奈又生了！菅田將暉榮升二寶爸 簽名字跡藏亮點"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "菅田將暉、小松菜奈宣佈二寶出生！　「報喜信字跡」成亮點",
-          "url": "https://star.ettoday.net/news/3296742"
-        },
-        {
-          "source": "自由時報",
-          "title": "小松菜奈又生了！菅田將暉榮升二寶爸 簽名字跡藏亮點",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5687270"
+          "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+          "url": "https://money.udn.com/money/story/5599/9969795"
         }
       ]
     }
