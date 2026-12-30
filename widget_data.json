@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 13:27",
+  "updated_at": "2026-12-30 13:56",
   "taiwan": [
     {
       "rank": 1,
@@ -40,6 +40,33 @@
     },
     {
       "rank": 2,
+      "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+      "summary": [
+        "科技新報：MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+        "ETtoday：MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
+        "數位時代：MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+          "url": "https://infosecu.technews.tw/2026/12/29/mydata-security-breach-moda-household-records-downloaded/"
+        },
+        {
+          "source": "ETtoday",
+          "title": "MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
+          "url": "https://www.ettoday.net/news/20261230/3296930.htm"
+        },
+        {
+          "source": "數位時代",
+          "title": "MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQck1fRXZYTWxlSW40RVRLTmJJSUVOcmJhVGJBYm1Bbmd4UjEybFlRWFpfb2xQNVFLRGZrRTNWOU5JMmlZel9QSGFzcGN4TnVjUTYyQ1BMQ1YxQktjS1YzRW9mTlhyYTJkNGVDWjdCSGctQkE5WnhNbzBNZmZidFdMWXJfZlI?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "國際太空站更換冷卻泵　兩太空人成功完成任務",
       "summary": [
         "自由時報：國際太空站更換冷卻泵　兩太空人成功完成任務",
@@ -66,7 +93,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
       "summary": [
         "自由時報：烏克蘭與多國達協議　將取得新型防空攔截飛彈",
@@ -93,7 +120,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
       "summary": [
         "自由時報：美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
@@ -120,7 +147,34 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
+      "summary": [
+        "自由時報：金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
+        "經濟日報：金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
+        "ETtoday：稱對川普仍有好感！金正恩痛批美軍「流氓野獸」　譴責空襲古巴"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5687450"
+        },
+        {
+          "source": "經濟日報",
+          "title": "金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
+          "url": "https://money.udn.com/money/story/5599/9969938"
+        },
+        {
+          "source": "ETtoday",
+          "title": "稱對川普仍有好感！金正恩痛批美軍「流氓野獸」　譴責空襲古巴",
+          "url": "https://www.ettoday.net/news/20261230/3296982.htm"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
       "summary": [
         "經濟日報：德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
@@ -147,7 +201,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
       "summary": [
         "自由時報：空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
@@ -174,7 +228,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
       "summary": [
         "科技新報：黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
@@ -201,7 +255,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
       "summary": [
         "自由時報：SpaceX申請美國核准　部署605枚月球通訊衛星",
@@ -218,48 +272,6 @@
           "source": "經濟日報",
           "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
           "url": "https://money.udn.com/money/story/5599/9969812"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "《臺北時報》川普傳簡訊後黎智英為臺灣辯護",
-      "summary": [
-        "自由時報：《臺北時報》川普傳簡訊後黎智英為臺灣辯護",
-        "ETtoday：川普稱臺灣就是中國　李四川：我們的國家是中華民國"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "《臺北時報》川普傳簡訊後黎智英為臺灣辯護",
-          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5687338"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川普稱臺灣就是中國　李四川：我們的國家是中華民國",
-          "url": "https://www.ettoday.net/news/20261230/3296987.htm"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "「臺灣坊主」現蹤！　對臺影響曝光",
-      "summary": [
-        "ETtoday：「臺灣坊主」現蹤！　對臺影響曝光",
-        "自由時報：中職》稱霸臺灣業餘棒壇  日籍投手中田優鬥尋求職棒入場券"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "「臺灣坊主」現蹤！　對臺影響曝光",
-          "url": "https://www.ettoday.net/news/20261230/3296849.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "中職》稱霸臺灣業餘棒壇  日籍投手中田優鬥尋求職棒入場券",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5687711"
         }
       ]
     }
