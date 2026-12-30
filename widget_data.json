@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 01:27",
+  "updated_at": "2026-12-31 01:57",
   "taiwan": [
     {
       "rank": 1,
@@ -110,27 +110,48 @@
     },
     {
       "rank": 5,
-      "title": "何小鵬：小鵬機器人 3-4 年內獲利將超越汽車業務",
+      "title": "Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施",
       "summary": [
-        "科技新報：何小鵬：小鵬機器人 3-4 年內獲利將超越汽車業務",
-        "MoneyDJ理財網：何小鵬：小鵬機器人3-4年內獲利將超越汽車業務"
+        "轉角國際：Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施",
+        "自由時報：川普空襲古巴成籌碼？共和黨大金主：助攻魯比歐角逐2028"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "科技新報",
-          "title": "何小鵬：小鵬機器人 3-4 年內獲利將超越汽車業務",
-          "url": "https://technews.tw/2026/12/30/xpeng-robotics-profit-expected-to-surpass-auto-business-in-3-to-4-years/"
+          "source": "轉角國際",
+          "title": "Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04R3NqR2FtOC1LeFpDQjE5RC1oeDNnR3RkTzF2WjB6amZORE5meDdiMkc2elZ5OFBCT21wYW5FZ2VqaFZ0eUxnYzBvbk82UHZYYnVWTTkxRnhuMjBoN0V2T0FIb2UtQdIBa0FVX3lxTE0yTmgtZ3ZSWnJmdl9zTTRMZEUtdmR5V2E2NklNbnF3bVNPSXdibk92Ni1HY3E1NVVsQV9KTjdIQ2FnWDR5VjBIcHNOLTlmWGVicGJ5NExlaDd0U2xUYjZSU3E5S1c1akNzSkow?oc=5"
         },
         {
-          "source": "MoneyDJ理財網",
-          "title": "何小鵬：小鵬機器人3-4年內獲利將超越汽車業務",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZjhyWDN0UDRzNXBScXBiR2tjMUhnZERJM2tNYzdpcC10V1JQY2c0MWJpQ3ZZQ0ZZSEJQaks5bHRHY21DRnJadW5ZQ2ZxMEx1bUhPc0FLeUZDM1daa2FSS3JVSzlIQVEybXgyQjNhdkhKYW04b0pHMV91V0lGVjVGVHFUem9uN3BfZW4xajBGeGw3QQ?oc=5"
+          "source": "自由時報",
+          "title": "川普空襲古巴成籌碼？共和黨大金主：助攻魯比歐角逐2028",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688426"
         }
       ]
     },
     {
       "rank": 6,
+      "title": "林姿妙羈押禁見確定　2子及楊吉雄交保撤銷發回",
+      "summary": [
+        "自由時報：林姿妙羈押禁見確定　2子及楊吉雄交保撤銷發回",
+        "ETtoday：快訊／林姿妙抗告遭駁回續押2個月！高院撤銷2兒、楊吉雄交保"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "林姿妙羈押禁見確定　2子及楊吉雄交保撤銷發回",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5688497"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／林姿妙抗告遭駁回續押2個月！高院撤銷2兒、楊吉雄交保",
+          "url": "https://www.ettoday.net/news/20261231/3297439.htm"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "先進晶片出貨受阻恐衝擊AI投資　泰國擬與美方磋商",
       "summary": [
         "經濟日報：先進晶片出貨受阻恐衝擊AI投資　泰國擬與美方磋商",
@@ -151,7 +172,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "跨年停火前數小時　俄羅斯飛彈再襲烏克蘭",
       "summary": [
         "經濟日報：跨年停火前數小時　俄羅斯飛彈再襲烏克蘭",
@@ -172,7 +193,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "美記者揭川普「臺灣真心話」 認：離臺太遠、北京動手也無能為力",
       "summary": [
         "TVBS新聞：美記者揭川普「臺灣真心話」 認：離臺太遠、北京動手也無能為力",
@@ -193,7 +214,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "古巴軍方經濟命脈受重創  共產政權面臨考驗",
       "summary": [
         "科技新報：古巴軍方經濟命脈受重創  共產政權面臨考驗",
@@ -210,27 +231,6 @@
           "source": "MoneyDJ理財網",
           "title": "古巴軍方經濟命脈受重創 共產政權面臨考驗",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYkxWYlQycTNvM2lRbHczb3BBdklkeHpZdnVacHo0SVhmLS05blNpYU9JVVZlZkxDbHMyUmlXWkpXaURnQnB6RlBaaDdpcWFFYlUwOUp3NWdSems1Y2gyekVTdkZleTV2LVZORkh6ckNjbE5IbGUzWFpVWjJTSDFGMksxU3hHYTMtTDZrb1kyN0ZfQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "美價值股大勝成長股  明年難重演？癥結在編製法",
-      "summary": [
-        "科技新報：美價值股大勝成長股  明年難重演？癥結在編製法",
-        "MoneyDJ理財網：美價值股大勝成長股 明年難重演？癥結在編製法"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "美價值股大勝成長股  明年難重演？癥結在編製法",
-          "url": "https://finance.technews.tw/2026/12/30/us-value-stocks-growth-stocks-index-methodology/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "美價值股大勝成長股 明年難重演？癥結在編製法",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdTlNYVJpbDY3V3pqdWx2SDVkNHpjalFMc28xRFlzNjJ4VDgxdTB3dFd2b2ZBOU9naURuYk0wR1VOaHFYZHZ5OUFDVVNBWVYyNXhfWFZNejBIOGNISXVObXJFTUVMRFpUNmIzRm5yU05HamdYVHBTN1FKZm81T2lRQXh2OXFhdm53c0JmNHZBVVNfUQ?oc=5"
         }
       ]
     }
@@ -412,6 +412,27 @@
     },
     {
       "rank": 9,
+      "title": "根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
+      "summary": [
+        "Investing.com：根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
+        "Yahoo Finance：根據《紐約時報》報道，SpaceX 在被抓後停止使用 Anthropic 的人工智慧來訓練 Grok"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
+          "url": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "根據《紐約時報》報道，SpaceX 在被抓後停止使用 Anthropic 的人工智慧來訓練 Grok",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkVObThZazRSTzI4YmYyY2ZhdmI0Ny1OS2QtMlF4MWthRXYyMXJ1SlZPU2llU3pXc05waGhaOXhSRURSUzhRTjh0SXdaYk15SFFPSFhKN2RTa1E1YTZYakJvSlpmZ19FN3FfeVgzcmUxaVRCY01temRnNUg1U0VJb2xUWEstZ3RhaHFqRUU4NHhZS09ncElWal9ycExuVVRVejNBUURVTUNsU2tyZUtTYXVwajQ3VnNMNzl3cUVtTUd4bFY2YkhiTmpVTU9vZ1BOcUxtZmhURWU?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "為什麼Stellantis股價今天上漲？",
       "summary": [
         "Investing.com：為什麼Stellantis股價今天上漲？"
@@ -422,21 +443,6 @@
           "source": "Investing.com",
           "title": "為什麼Stellantis股價今天上漲？",
           "url": "https://www.investing.com/news/stock-market-news/why-is-stellantis-stock-climbing-today-93CH-5107139"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "為什麼奧倫能源股票今天激增？",
-      "summary": [
-        "Investing.com：為什麼奧倫能源股票今天激增？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼奧倫能源股票今天激增？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-orron-energy-stock-surging-today-93CH-5107146"
         }
       ]
     }
