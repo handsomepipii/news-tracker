@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 17:56",
+  "updated_at": "2026-12-30 18:26",
   "taiwan": [
     {
       "rank": 1,
@@ -35,6 +35,38 @@
     },
     {
       "rank": 2,
+      "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+      "summary": [
+        "科技新報：MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+        "ETtoday：MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
+        "數位時代：MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+          "url": "https://infosecu.technews.tw/2026/12/29/mydata-security-breach-moda-household-records-downloaded/"
+        },
+        {
+          "source": "ETtoday",
+          "title": "MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
+          "url": "https://www.ettoday.net/news/20261230/3296930.htm"
+        },
+        {
+          "source": "數位時代",
+          "title": "MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQck1fRXZYTWxlSW40RVRLTmJJSUVOcmJhVGJBYm1Bbmd4UjEybFlRWFpfb2xQNVFLRGZrRTNWOU5JMmlZel9QSGFzcGN4TnVjUTYyQ1BMQ1YxQktjS1YzRW9mTlhyYTJkNGVDWjdCSGctQkE5WnhNbzBNZmZidFdMWXJfZlI?oc=5"
+        },
+        {
+          "source": "iThome",
+          "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+          "url": "https://www.ithome.com.tw/news/181805"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
       "summary": [
         "經濟日報：SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
@@ -62,38 +94,6 @@
           "source": "中時新聞",
           "title": "《國際產業》月球版「星鏈」！SpaceX申請發射605顆衛星- 國際",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XT0FVSVpYQnB5TzRXWjBOVUlMTWF2VllKQmhuWnF1SkpqaHM1UExTUDFLZnUyM3ZUUkNJNU9WeXhLQzZNRzY5b3huNjFvakpSVTNNYjNwTDNnelZIdV81WHlhOVB0VElvNUE?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
-      "summary": [
-        "ETtoday：MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
-        "數位時代：MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中",
-        "自由時報：MyData逾45萬筆戶籍資料外洩 內政部：可申請變更身分證字號"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
-          "url": "https://www.ettoday.net/news/20261230/3296930.htm"
-        },
-        {
-          "source": "數位時代",
-          "title": "MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQck1fRXZYTWxlSW40RVRLTmJJSUVOcmJhVGJBYm1Bbmd4UjEybFlRWFpfb2xQNVFLRGZrRTNWOU5JMmlZel9QSGFzcGN4TnVjUTYyQ1BMQ1YxQktjS1YzRW9mTlhyYTJkNGVDWjdCSGctQkE5WnhNbzBNZmZidFdMWXJfZlI?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "MyData逾45萬筆戶籍資料外洩 內政部：可申請變更身分證字號",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688236"
-        },
-        {
-          "source": "iThome",
-          "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
-          "url": "https://www.ithome.com.tw/news/181805"
         }
       ]
     },
