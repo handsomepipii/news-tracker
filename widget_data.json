@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 10:57",
+  "updated_at": "2026-12-30 11:26",
   "taiwan": [
     {
       "rank": 1,
@@ -138,28 +138,28 @@
     },
     {
       "rank": 6,
-      "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+      "title": "空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
       "summary": [
-        "科技新報：MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
-        "ETtoday：MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
-        "數位時代：MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中"
+        "自由時報：空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
+        "ETtoday：國軍2架F-16戰機在美碰撞火燒機　空軍：機體受損、人員均安",
+        "科技新報：臺灣空軍兩架 F-16 在美國土桑機場滑行追撞起火，機體受損、人員均安"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "科技新報",
-          "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
-          "url": "https://infosecu.technews.tw/2026/12/29/mydata-security-breach-moda-household-records-downloaded/"
+          "source": "自由時報",
+          "title": "空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687485"
         },
         {
           "source": "ETtoday",
-          "title": "MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
-          "url": "https://www.ettoday.net/news/20261230/3296930.htm"
+          "title": "國軍2架F-16戰機在美碰撞火燒機　空軍：機體受損、人員均安",
+          "url": "https://www.ettoday.net/news/20261230/3296931.htm"
         },
         {
-          "source": "數位時代",
-          "title": "MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQck1fRXZYTWxlSW40RVRLTmJJSUVOcmJhVGJBYm1Bbmd4UjEybFlRWFpfb2xQNVFLRGZrRTNWOU5JMmlZel9QSGFzcGN4TnVjUTYyQ1BMQ1YxQktjS1YzRW9mTlhyYTJkNGVDWjdCSGctQkE5WnhNbzBNZmZidFdMWXJfZlI?oc=5"
+          "source": "科技新報",
+          "title": "臺灣空軍兩架 F-16 在美國土桑機場滑行追撞起火，機體受損、人員均安",
+          "url": "https://technews.tw/2026/12/30/f-16-fighter-jets-catch-fire-after-colliding-on-ground-at-us-airport/"
         }
       ]
     },
@@ -192,6 +192,27 @@
     },
     {
       "rank": 8,
+      "title": "《臺北時報》川普傳簡訊後黎智英為臺灣辯護",
+      "summary": [
+        "自由時報：《臺北時報》川普傳簡訊後黎智英為臺灣辯護",
+        "ETtoday：川普稱臺灣就是中國　李四川：我們的國家是中華民國"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "《臺北時報》川普傳簡訊後黎智英為臺灣辯護",
+          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5687338"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川普稱臺灣就是中國　李四川：我們的國家是中華民國",
+          "url": "https://www.ettoday.net/news/20261230/3296987.htm"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
       "summary": [
         "自由時報：Google資料外洩　駭客竊取兩款Gemini模型程式碼",
@@ -212,7 +233,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "行李轉盤等嘸行李「旅客苦等逾2小時」 桃機：地勤人力吃緊",
       "summary": [
         "自由時報：行李轉盤等嘸行李「旅客苦等逾2小時」 桃機：地勤人力吃緊",
@@ -231,45 +252,19 @@
           "url": "https://www.ettoday.net/news/20261229/3296796.htm"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
-      "summary": [
-        "自由時報：SpaceX申請美國核准　部署605枚月球通訊衛星",
-        "經濟日報：SpaceX申請美國核准　部署605枚月球通訊衛星"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687410"
-        },
-        {
-          "source": "經濟日報",
-          "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
-          "url": "https://money.udn.com/money/story/5599/9969812"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "谷歌稱駭客竊取了 2 個 Gemini AI 模型的程式碼",
+      "title": "谷歌系統被駭客竊取 Gemini AI 模型程式碼",
       "summary": [
-        "Yahoo Finance：谷歌稱駭客竊取了 2 個 Gemini AI 模型的程式碼",
         "Bloomberg Tech：谷歌系統被駭客竊取 Gemini AI 模型程式碼",
-        "CNBC：谷歌稱攻擊者在網路漏洞中竊取了 Gemini AI 模型的程式碼"
+        "CNBC：谷歌稱攻擊者在網路漏洞中竊取了 Gemini AI 模型的程式碼",
+        "Nikkei Asia：谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "谷歌稱駭客竊取了 2 個 Gemini AI 模型的程式碼",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTzRsTm5lVkp1SndjclNLMDdsUEl2aHF6TWstaFJIN1dDQnFQSXMtbUtkVFpua3lNdHhscjV0bGhzQUFKMGhzSk1hbTdsUmVncGNvWjZTY3IxY3RkSFFETmRQUEhkVm44MENZU2RYa1gtcWJLWnJBUEhsSmdjU2NhU0pCX2VjNHBLMzVJVjNNaHpWSlA0SFMzWGZJcUZydFFJNzVEemI0NTdid0hSaW5KeHRxVQ?oc=5"
-        },
         {
           "source": "Bloomberg Tech",
           "title": "谷歌系統被駭客竊取 Gemini AI 模型程式碼",
@@ -289,48 +284,6 @@
     },
     {
       "rank": 2,
-      "title": "當局稱，被俄勒岡州警察槍殺的婦女手無寸鐵",
-      "summary": [
-        "The Guardian：當局稱，被俄勒岡州警察槍殺的婦女手無寸鐵",
-        "Washington Post：調查人員稱，被俄勒岡州警察槍殺的女子手無寸鐵"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "當局稱，被俄勒岡州警察槍殺的婦女手無寸鐵",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdk00RE9vZlRqUU5POWdLazB6UkVjZ1J1VXBnZ1JQYmRnN3ZZVlVuaXF2QWxZanBvT0tZeUFDQURidHNWeGprek5UaThtcThGb0ZmdERuYWgzZzJETGRFc1ZJUGFkUW9VekVmOWRINl9DakhvZ0xad3U1VDNGMEdMODJJVGo1NHhpMUl2SGtQcmsyUQ?oc=5"
-        },
-        {
-          "source": "Washington Post",
-          "title": "調查人員稱，被俄勒岡州警察槍殺的女子手無寸鐵",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbjdMcnh6dzFTVU5hR3daeXMwZ0lDY0xDN0JnRExHTTE3elRraFE3MGYwcnNfYXRIUFlYVUQ5Wmc3cHFDOEJRWDl4cHJhMVY0WTd1ekRSWkNBVFhEZkdTMG9xcGNKNFZYNGZNaGJKZXdtVFg1ZDdhZXJBNUNndWZIZk0xb3dIdFZkX1V4ZnFqbXZpeTFvdEI4bUZBWVFZQ0tUSHpMa1RSelpTM1ZVMmd5ZFVXVm41QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "在隱私強烈反對後，Anthropic 終止了桌面上的克勞德資料收集測試",
-      "summary": [
-        "CNBC：在隱私強烈反對後，Anthropic 終止了桌面上的克勞德資料收集測試",
-        "Yahoo Finance：在隱私批評中，人性化工具取消了克勞德桌面“欺詐預防測試”"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "在隱私強烈反對後，Anthropic 終止了桌面上的克勞德資料收集測試",
-          "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "在隱私批評中，人性化工具取消了克勞德桌面“欺詐預防測試”",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOalVwYUtCeEJ3d0ltWDJDeWlldjdUVzRKaWl5STU3b2JKMi04bl96bDVNQ1R4dC1xZ193RThtdGhvbXBZVmFaZGUtQlZzanMxWEdJLUhISjg5TW1PcGhiamU5WXdKOVZOZXM2SVV5aVRTdUhNN1JkZnFJd0JkbHNXTllRQ3Z3ejZ4bzNyYlRpOHpmZzd0OXFUa29PSUhsMlp6cmtJUlBERVU2STJHSUdORzVvcWptUkNPdWU3VmpDbnV6emh5UVVMdzlKdVc1WVU?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "馬斯克、奧特曼、皮查伊等科技執行長將在美國眾議院人工智慧聽證會上作證",
       "summary": [
         "Bloomberg Tech：馬斯克、奧特曼、皮查伊等科技執行長將在美國眾議院人工智慧聽證會上作證",
@@ -351,7 +304,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "美國東北部暴風雨造成三人死亡，西岸準備迎接更惡劣的天氣",
       "summary": [
         "BBC World：美國東北部暴風雨造成三人死亡，西岸準備迎接更惡劣的天氣",
@@ -372,7 +325,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "SpaceX 要求啟動月球通訊衛星網路",
       "summary": [
         "Bloomberg Tech：SpaceX 要求啟動月球通訊衛星網路",
@@ -393,7 +346,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "法院暫停 Kalshi 和 Coinbase 上的單一股票永續交易",
       "summary": [
         "Bloomberg Markets：法院暫停 Kalshi 和 Coinbase 上的單一股票永續交易",
@@ -414,7 +367,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
       "summary": [
         "Investing.com：SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
@@ -435,7 +388,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "聯合國秘書長、美國盟友和競爭對手在緊急會議上批評古巴攻擊",
       "summary": [
         "Washington Post：聯合國秘書長、美國盟友和競爭對手在緊急會議上批評古巴攻擊",
@@ -456,7 +409,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "俄羅斯和中國譴責美國對古巴的攻擊",
       "summary": [
         "Nikkei Asia：俄羅斯和中國譴責美國對古巴的攻擊",
@@ -473,6 +426,48 @@
           "source": "Financial Times",
           "title": "第一財經：俄羅斯和中國在聯合國緊急會議上譴責川普對古巴的攻擊",
           "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "伊隆馬斯克否認 SpaceXSI 在人工智慧硬體方面從 Nvidia 獲得折扣——執行長表示，“我們支付的價格與其他公司相同”，但沒有提及其他可能的福利",
+      "summary": [
+        "Tom's Hardware：伊隆馬斯克否認 SpaceXSI 在人工智慧硬體方面從 Nvidia 獲得折扣——執行長表示，“我們支付的價格與其他公司相同”，但沒有提及其他可能的福利",
+        "Yahoo Finance：伊隆馬斯克表示 SpaceX 為 Nvidia 晶片支付“與其他公司相同的價格”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Tom's Hardware",
+          "title": "伊隆馬斯克否認 SpaceXSI 在人工智慧硬體方面從 Nvidia 獲得折扣——執行長表示，“我們支付的價格與其他公司相同”，但沒有提及其他可能的福利",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "伊隆馬斯克表示 SpaceX 為 Nvidia 晶片支付“與其他公司相同的價格”",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普的古巴襲擊對中國的臺灣計畫意味著什麼",
+      "summary": [
+        "CNBC：川普的古巴襲擊對中國的臺灣計畫意味著什麼",
+        "BBC中文：美國轟炸古巴如何影響中國在拉美戰略部署？"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "川普的古巴襲擊對中國的臺灣計畫意味著什麼",
+          "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
+        },
+        {
+          "source": "BBC中文",
+          "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
+          "url": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
