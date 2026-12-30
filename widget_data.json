@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 15:57",
+  "updated_at": "2026-12-30 16:26",
   "taiwan": [
     {
       "rank": 1,
@@ -89,33 +89,6 @@
     },
     {
       "rank": 4,
-      "title": "國際太空站更換冷卻泵　兩太空人成功完成任務",
-      "summary": [
-        "自由時報：國際太空站更換冷卻泵　兩太空人成功完成任務",
-        "經濟日報：國際太空站更換冷卻泵　兩太空人成功完成任務",
-        "科技新報：國際太空站更換冷卻泵，2 太空人成功完成任務"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "國際太空站更換冷卻泵　兩太空人成功完成任務",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687411"
-        },
-        {
-          "source": "經濟日報",
-          "title": "國際太空站更換冷卻泵　兩太空人成功完成任務",
-          "url": "https://money.udn.com/money/story/5599/9969821"
-        },
-        {
-          "source": "科技新報",
-          "title": "國際太空站更換冷卻泵，2 太空人成功完成任務",
-          "url": "https://technews.tw/2026/12/30/spacewalk-begins-to-complete-pump-module-installation-on-station/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
       "summary": [
         "自由時報：烏克蘭與多國達協議　將取得新型防空攔截飛彈",
@@ -142,7 +115,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
       "summary": [
         "自由時報：美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
@@ -169,7 +142,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
       "summary": [
         "自由時報：金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
@@ -196,7 +169,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
       "summary": [
         "經濟日報：德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
@@ -223,7 +196,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
       "summary": [
         "自由時報：空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
@@ -250,7 +223,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
       "summary": [
         "科技新報：黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
@@ -275,43 +248,32 @@
           "url": "https://ec.ltn.com.tw/article/breakingnews/5687455"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "駁川普稱「臺灣是中國一部分」 賴蕭強調：臺灣就是臺灣",
+      "summary": [
+        "自由時報：駁川普稱「臺灣是中國一部分」 賴蕭強調：臺灣就是臺灣",
+        "ETtoday：川普稱臺灣就是中國　李四川：我們的國家是中華民國"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "駁川普稱「臺灣是中國一部分」 賴蕭強調：臺灣就是臺灣",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1784180"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川普稱臺灣就是中國　李四川：我們的國家是中華民國",
+          "url": "https://www.ettoday.net/news/20261230/3296987.htm"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "在聯合國緊急會議上遭到中國和俄羅斯的猛烈批評後，美國為對古巴的攻擊辯護",
-      "summary": [
-        "BBC World：在聯合國緊急會議上遭到中國和俄羅斯的猛烈批評後，美國為對古巴的攻擊辯護",
-        "Nikkei Asia：俄羅斯和中國譴責美國對古巴的攻擊",
-        "Financial Times：第一財經：俄羅斯和中國在聯合國緊急會議上譴責川普對古巴的攻擊"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "在聯合國緊急會議上遭到中國和俄羅斯的猛烈批評後，美國為對古巴的攻擊辯護",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "俄羅斯和中國譴責美國對古巴的攻擊",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclg2UUw3dWUxb3J0WkpDdWpua28zZ3FHa1ZabFJRbTFFUkdONHhybUgwMGZabWY2dE5VM2hKWTBTQzQwSHFCbktEaFpOazRKeG5UVGlNLWItMUdXWjdUenFfVTIzT01QaDFrVjNycndBbXBqT3dncml1RVV1ZGRid3pPUDJXd3JraVhxU1V4bWZmY3JVZFJsY0RpUE4wRkQzN1E?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "第一財經：俄羅斯和中國在聯合國緊急會議上譴責川普對古巴的攻擊",
-          "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1"
-        },
-        {
-          "source": "BBC中文",
-          "title": "中俄在聯合國譴責美國空襲古巴，美方為行動辯護",
-          "url": "https://www.bbc.com/zhongwen/articles/cmvggezz7wn5o/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
       "summary": [
         "NHK新聞：北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
@@ -338,7 +300,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
       "summary": [
         "Bloomberg Tech：韓國阻止 Naver 收購頂級加密貨幣交易所",
@@ -355,6 +317,27 @@
           "source": "Investing.com",
           "title": "韓國阻止 Naver 以 110 億美元收購加密貨幣交易所營運商",
           "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "俄羅斯和中國譴責美國對古巴的攻擊",
+      "summary": [
+        "Nikkei Asia：俄羅斯和中國譴責美國對古巴的攻擊",
+        "BBC中文：中俄在聯合國譴責美國空襲古巴，美方為行動辯護"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "俄羅斯和中國譴責美國對古巴的攻擊",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclg2UUw3dWUxb3J0WkpDdWpua28zZ3FHa1ZabFJRbTFFUkdONHhybUgwMGZabWY2dE5VM2hKWTBTQzQwSHFCbktEaFpOazRKeG5UVGlNLWItMUdXWjdUenFfVTIzT01QaDFrVjNycndBbXBqT3dncml1RVV1ZGRid3pPUDJXd3JraVhxU1V4bWZmY3JVZFJsY0RpUE4wRkQzN1E?oc=5"
+        },
+        {
+          "source": "BBC中文",
+          "title": "中俄在聯合國譴責美國空襲古巴，美方為行動辯護",
+          "url": "https://www.bbc.com/zhongwen/articles/cmvggezz7wn5o/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
