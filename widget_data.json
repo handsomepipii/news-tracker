@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 22:56",
+  "updated_at": "2026-12-30 23:27",
   "taiwan": [
     {
       "rank": 1,
@@ -62,33 +62,6 @@
     },
     {
       "rank": 3,
-      "title": "「如果我是臺灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
-      "summary": [
-        "自由時報：「如果我是臺灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
-        "經濟日報：攻擊古巴是川普的魯莽之舉？美國將帶給世界巨大的戰爭風險",
-        "轉角國際：Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "「如果我是臺灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5687599"
-        },
-        {
-          "source": "經濟日報",
-          "title": "攻擊古巴是川普的魯莽之舉？美國將帶給世界巨大的戰爭風險",
-          "url": "https://money.udn.com/money/story/120769/9970304"
-        },
-        {
-          "source": "轉角國際",
-          "title": "Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04R3NqR2FtOC1LeFpDQjE5RC1oeDNnR3RkTzF2WjB6amZORE5meDdiMkc2elZ5OFBCT21wYW5FZ2VqaFZ0eUxnYzBvbk82UHZYYnVWTTkxRnhuMjBoN0V2T0FIb2UtQdIBa0FVX3lxTE0yTmgtZ3ZSWnJmdl9zTTRMZEUtdmR5V2E2NklNbnF3bVNPSXdibk92Ni1HY3E1NVVsQV9KTjdIQ2FnWDR5VjBIcHNOLTlmWGVicGJ5NExlaDd0U2xUYjZSU3E5S1c1akNzSkow?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
       "summary": [
         "INSIDE硬塞：Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
@@ -111,6 +84,33 @@
           "source": "科技報橘",
           "title": "Google 證實測試環境遭駭！兩款 Gemini 4 模型程式碼遭竊，「模型權重」是否外流成關鍵",
           "url": "https://techorange.com/2026/12/30/google-gemini-4-code-stolen-in-hack/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "攻擊古巴是川普的魯莽之舉？美國將帶給世界巨大的戰爭風險",
+      "summary": [
+        "經濟日報：攻擊古巴是川普的魯莽之舉？美國將帶給世界巨大的戰爭風險",
+        "轉角國際：Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施",
+        "自由時報：川普空襲古巴成籌碼？共和黨大金主：助攻魯比歐角逐2028"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "攻擊古巴是川普的魯莽之舉？美國將帶給世界巨大的戰爭風險",
+          "url": "https://money.udn.com/money/story/120769/9970304"
+        },
+        {
+          "source": "轉角國際",
+          "title": "Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04R3NqR2FtOC1LeFpDQjE5RC1oeDNnR3RkTzF2WjB6amZORE5meDdiMkc2elZ5OFBCT21wYW5FZ2VqaFZ0eUxnYzBvbk82UHZYYnVWTTkxRnhuMjBoN0V2T0FIb2UtQdIBa0FVX3lxTE0yTmgtZ3ZSWnJmdl9zTTRMZEUtdmR5V2E2NklNbnF3bVNPSXdibk92Ni1HY3E1NVVsQV9KTjdIQ2FnWDR5VjBIcHNOLTlmWGVicGJ5NExlaDd0U2xUYjZSU3E5S1c1akNzSkow?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普空襲古巴成籌碼？共和黨大金主：助攻魯比歐角逐2028",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688426"
         }
       ]
     },
@@ -191,64 +191,64 @@
     },
     {
       "rank": 8,
-      "title": "MyData近46萬戶個資外洩！10點開放查詢　查法一次看",
+      "title": "AI投資熱潮擴大　專家點名餐飲、旅遊業可望成下一波贏家",
       "summary": [
-        "ETtoday：MyData近46萬戶個資外洩！10點開放查詢　查法一次看",
-        "商業周刊：MyData爆資安事件！近46萬戶受影響，如何查自己是否中招？－中央社｜商周"
+        "經濟日報：AI投資熱潮擴大　專家點名餐飲、旅遊業可望成下一波贏家",
+        "科技新報：AI 投資熱潮擴大，專家點名餐飲、旅遊業可望成下一波贏家"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "MyData近46萬戶個資外洩！10點開放查詢　查法一次看",
-          "url": "https://finance.ettoday.net/news/3297005"
+          "source": "經濟日報",
+          "title": "AI投資熱潮擴大　專家點名餐飲、旅遊業可望成下一波贏家",
+          "url": "https://money.udn.com/money/story/5599/9970480"
         },
         {
-          "source": "商業周刊",
-          "title": "MyData爆資安事件！近46萬戶受影響，如何查自己是否中招？－中央社｜商周",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3SmE1dGVValhpQTZTY1BTOThYZU9Samxwa1A5TGZUcVAxNWlEU2lSZHVVVFYyd3lTT0RlLXJidi10Q2c2NDRVNF9OZXJnUF9tSUc2WTJHd1A2YUx1NHhfZkdn?oc=5"
+          "source": "科技新報",
+          "title": "AI 投資熱潮擴大，專家點名餐飲、旅遊業可望成下一波贏家",
+          "url": "https://technews.tw/2026/12/30/ai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027/"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "川普稱臺灣就是中國　李四川：我們的國家是中華民國",
+      "title": "聯準會會議紀要將出爐　市場估1月再升息機率達85%",
       "summary": [
-        "ETtoday：川普稱臺灣就是中國　李四川：我們的國家是中華民國",
-        "自由時報：川普稱臺灣是中國一部分！陳珮騏籲臺人團結「自己的臺灣自己顧」"
+        "經濟日報：聯準會會議紀要將出爐　市場估1月再升息機率達85%",
+        "科技新報：聯準會會議紀要將出爐，市場估 1 月再升息機率達 85%"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "川普稱臺灣就是中國　李四川：我們的國家是中華民國",
-          "url": "https://www.ettoday.net/news/20261230/3296987.htm"
+          "source": "經濟日報",
+          "title": "聯準會會議紀要將出爐　市場估1月再升息機率達85%",
+          "url": "https://money.udn.com/money/story/5599/9970439"
         },
         {
-          "source": "自由時報",
-          "title": "川普稱臺灣是中國一部分！陳珮騏籲臺人團結「自己的臺灣自己顧」",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5688407"
+          "source": "科技新報",
+          "title": "聯準會會議紀要將出爐，市場估 1 月再升息機率達 85%",
+          "url": "https://finance.technews.tw/2026/12/30/fed-minutes-release-market-expects-85-percent-january-rate-hike/"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "川普空襲古巴，是給中國侵臺開綠燈嗎？「唐羅主義」對臺海的雙面衝擊",
+      "title": "45歲工程師加班猝死電腦前　為拚生子竟「自行停藥」",
       "summary": [
-        "關鍵評論網：川普空襲古巴，是給中國侵臺開綠燈嗎？「唐羅主義」對臺海的雙面衝擊",
-        "經濟日報：川普攻擊古巴助長中國野心？專家：北京恐「做筆記」評估攻打臺灣風險"
+        "ETtoday：45歲工程師加班猝死電腦前　為拚生子竟「自行停藥」",
+        "中時新聞：45歲工程師拚生子 寒夜猝死辦公桌 醫嘆：做錯1事"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "關鍵評論網",
-          "title": "川普空襲古巴，是給中國侵臺開綠燈嗎？「唐羅主義」對臺海的雙面衝擊",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zXzRYU2YyMWNSVGhZU2hZN2stbDFHU1JHYVZpRDJ2S19qQjJ2N1dvZDRLdHp2SFVweDlLbmlzU1VhUUE4MDNHZmlIeHp2QklPVTh3aA?oc=5"
+          "source": "ETtoday",
+          "title": "45歲工程師加班猝死電腦前　為拚生子竟「自行停藥」",
+          "url": "https://health.ettoday.net/news/3297009"
         },
         {
-          "source": "經濟日報",
-          "title": "川普攻擊古巴助長中國野心？專家：北京恐「做筆記」評估攻打臺灣風險",
-          "url": "https://money.udn.com/money/story/5599/9970442"
+          "source": "中時新聞",
+          "title": "45歲工程師拚生子 寒夜猝死辦公桌 醫嘆：做錯1事",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IRVphaGpSMndlbnlLb1pnQld1RGk2Q2U5enl4N0tMWFdYTDlSVEVQNkpSa1JqNUtNeGwxeUVaX3Zhc2RnSmRydHZuVWZ0NDlmczl4NkI2dWRZeVpvVm55TFFISlZkbENBd0JJRUd3?oc=5"
         }
       ]
     }
@@ -256,33 +256,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
-      "summary": [
-        "Bloomberg Tech：韓國阻止 Naver 收購頂級加密貨幣交易所",
-        "Investing.com：韓國阻止 Naver 以 110 億美元收購加密貨幣交易所營運商",
-        "Yahoo Finance：韓國阻止 Naver 收購頂級加密貨幣交易所"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange"
-        },
-        {
-          "source": "Investing.com",
-          "title": "韓國阻止 Naver 以 110 億美元收購加密貨幣交易所營運商",
-          "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmFTZ2VKVUFoYmpGVmpEX1JsMVNtWWVrTWwyLW1HUEg1bHRoLTltR1NRV01zenNoVnVXN0xFaGJaVVdQX3lINGVvb3FNMGpnOE9zSjhtdVhvaHBsNmpVN2t4MEpaVWxUWGdTd2ZhX0d5RzhpN0dQQ3FKbVI4b3JCdkdSUkdIbUswbnNlanlYUVJKZTFBTXVUNG1mNkJicWs?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
       "summary": [
         "The Guardian：聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
@@ -303,49 +276,28 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
+      "rank": 2,
+      "title": "韓國阻止 Naver 以 110 億美元收購加密貨幣交易所營運商",
       "summary": [
-        "CNBC：聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
-        "法廣RFI：特朗普稱美古保持密切接觸　安理會幾乎一致譴責美軍空襲古巴"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
-          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "特朗普稱美古保持密切接觸　安理會幾乎一致譴責美軍空襲古巴",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261230-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E7%BE%8E%E5%8F%A4%E4%BF%9D%E6%8C%81%E5%AF%86%E5%88%87%E6%8E%A5%E8%A7%B8-%E5%AE%89%E7%90%86%E6%9C%83%E5%B9%BE%E4%B9%8E%E4%B8%80%E8%87%B4%E8%AD%B4%E8%B2%AC%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
-      "summary": [
-        "Investing.com：甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
-        "CNBC：報導稱，甲骨文準備從博通斥資 157 億美元購買 OpenAI 晶片"
+        "Investing.com：韓國阻止 Naver 以 110 億美元收購加密貨幣交易所營運商",
+        "Yahoo Finance：韓國阻止 Naver 收購頂級加密貨幣交易所"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Investing.com",
-          "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
-          "url": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068"
+          "title": "韓國阻止 Naver 以 110 億美元收購加密貨幣交易所營運商",
+          "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081"
         },
         {
-          "source": "CNBC",
-          "title": "報導稱，甲骨文準備從博通斥資 157 億美元購買 OpenAI 晶片",
-          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+          "source": "Yahoo Finance",
+          "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmFTZ2VKVUFoYmpGVmpEX1JsMVNtWWVrTWwyLW1HUEg1bHRoLTltR1NRV01zenNoVnVXN0xFaGJaVVdQX3lINGVvb3FNMGpnOE9zSjhtdVhvaHBsNmpVN2t4MEpaVWxUWGdTd2ZhX0d5RzhpN0dQQ3FKbVI4b3JCdkdSUkdIbUswbnNlanlYUVJKZTFBTXVUNG1mNkJicWs?oc=5"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
       "summary": [
         "BBC中文：蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
@@ -366,7 +318,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "三星股價因 AI 疑慮將錄得 26 年來最爛季度表現",
       "summary": [
         "Bloomberg Markets：三星股價因 AI 疑慮將錄得 26 年來最爛季度表現",
@@ -387,7 +339,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "金正恩譴責美國對古巴的打擊，但對川普有“好感”",
       "summary": [
         "Nikkei Asia：金正恩譴責美國對古巴的打擊，但對川普有“好感”",
@@ -408,7 +360,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "印度頂級煉油廠將所有美元購買轉向公開市場",
       "summary": [
         "Bloomberg Markets：印度頂級煉油廠將所有美元購買轉向公開市場",
@@ -429,7 +381,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
       "summary": [
         "Investing.com：利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
@@ -450,7 +402,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
       "summary": [
         "Bloomberg Tech：SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
@@ -467,6 +419,48 @@
           "source": "Investing.com",
           "title": "SK 海力士將在 2028 年之前購買價值 69 億美元的 ASML DUV 掃描器",
           "url": "https://www.investing.com/news/stock-market-news/sk-hynix-to-buy-69-billion-of-asml-duv-scanners-through-2028-5107144"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "網路攻擊者竊取與Google Gemini AI 模型相關的程式碼",
+      "summary": [
+        "The Guardian：網路攻擊者竊取與Google Gemini AI 模型相關的程式碼",
+        "Tom's Hardware：駭客竊取 Google Gemini 4 氫和碳模型的“程式碼副本”——該公司向 SEC 提交 8K 表格，警告“重大網路安全事件”"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "網路攻擊者竊取與Google Gemini AI 模型相關的程式碼",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "駭客竊取 Google Gemini 4 氫和碳模型的“程式碼副本”——該公司向 SEC 提交 8K 表格，警告“重大網路安全事件”",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "法國總理稱遭遇前所未有網路攻擊浪潮　加速強化政府資安防護",
+      "summary": [
+        "法廣RFI：法國總理稱遭遇前所未有網路攻擊浪潮　加速強化政府資安防護",
+        "Bloomberg Tech：法國總理表示，前所未有的網路攻擊浪潮襲擊了該國"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "法國總理稱遭遇前所未有網路攻擊浪潮　加速強化政府資安防護",
+          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261230-%E6%B3%95%E5%9C%8B%E7%B8%BD%E7%90%86%E7%A8%B1%E9%81%AD%E9%81%87%E5%89%8D%E6%89%80%E6%9C%AA%E6%9C%89%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E6%B5%AA%E6%BD%AE-%E5%8A%A0%E9%80%9F%E5%BC%B7%E5%8C%96%E6%94%BF%E5%BA%9C%E8%B3%87%E5%AE%89%E9%98%B2%E8%AD%B7"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "法國總理表示，前所未有的網路攻擊浪潮襲擊了該國",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country"
         }
       ]
     }
