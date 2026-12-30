@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-30 11:26",
+  "updated_at": "2026-12-30 11:56",
   "taiwan": [
     {
       "rank": 1,
+      "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+      "summary": [
+        "自由時報：Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+        "經濟日報：Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+        "INSIDE硬塞：Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687407"
+        },
+        {
+          "source": "經濟日報",
+          "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+          "url": "https://money.udn.com/money/story/5599/9969795"
+        },
+        {
+          "source": "INSIDE硬塞",
+          "title": "Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
+          "url": "https://www.inside.com.tw/article/43287-google-gemini-4-hydrogen-carbon-code-theft"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "iPhone空間莫名爆滿？元兇居然是AirPods Pro 3暫時自救法曝",
       "summary": [
         "TVBS新聞：iPhone空間莫名爆滿？元兇居然是AirPods Pro 3暫時自救法曝",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "美國攻擊古巴　聯合國秘書長籲停止軍事行動",
       "summary": [
         "經濟日報：美國攻擊古巴　聯合國秘書長籲停止軍事行動",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "國際太空站更換冷卻泵　兩太空人成功完成任務",
       "summary": [
         "自由時報：國際太空站更換冷卻泵　兩太空人成功完成任務",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
       "summary": [
         "自由時報：烏克蘭與多國達協議　將取得新型防空攔截飛彈",
@@ -110,7 +137,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
       "summary": [
         "自由時報：美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
@@ -137,7 +164,34 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "title": "德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
+      "summary": [
+        "經濟日報：德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
+        "科技新報：德國多家金融機構聖誕遭駭，歐洲央行年度資安通報翻倍",
+        "工商時報：德國多家金融機構耶誕遭駭歐洲央行年度資安通報翻倍- 國際"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
+          "url": "https://money.udn.com/money/story/5599/9969930"
+        },
+        {
+          "source": "科技新報",
+          "title": "德國多家金融機構聖誕遭駭，歐洲央行年度資安通報翻倍",
+          "url": "https://infosecu.technews.tw/2026/12/30/german-financial-institutions-hacked-christmas-ecb-cybersecurity-reports-double/"
+        },
+        {
+          "source": "工商時報",
+          "title": "德國多家金融機構耶誕遭駭歐洲央行年度資安通報翻倍- 國際",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxM1FHN2xudGhUendEU2NJaWJ5dkhhQVJ5NHQwekllQTk4VHV3YTJoZHZwc1NpU2Y3Wm9CdHRTaG9wMG5BdFBPbm52YTlqMlp6RXpuSUxtVXd4NUFMZ3FF?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
       "summary": [
         "自由時報：空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
@@ -164,7 +218,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
       "summary": [
         "科技新報：黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
@@ -191,7 +245,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "《臺北時報》川普傳簡訊後黎智英為臺灣辯護",
       "summary": [
         "自由時報：《臺北時報》川普傳簡訊後黎智英為臺灣辯護",
@@ -210,70 +264,28 @@
           "url": "https://www.ettoday.net/news/20261230/3296987.htm"
         }
       ]
-    },
-    {
-      "rank": 9,
-      "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
-      "summary": [
-        "自由時報：Google資料外洩　駭客竊取兩款Gemini模型程式碼",
-        "經濟日報：Google資料外洩　駭客竊取兩款Gemini模型程式碼"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687407"
-        },
-        {
-          "source": "經濟日報",
-          "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
-          "url": "https://money.udn.com/money/story/5599/9969795"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "行李轉盤等嘸行李「旅客苦等逾2小時」 桃機：地勤人力吃緊",
-      "summary": [
-        "自由時報：行李轉盤等嘸行李「旅客苦等逾2小時」 桃機：地勤人力吃緊",
-        "ETtoday：「行李塞車」旅客苦等2小時　桃機：地勤人力不足"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "行李轉盤等嘸行李「旅客苦等逾2小時」 桃機：地勤人力吃緊",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687375"
-        },
-        {
-          "source": "ETtoday",
-          "title": "「行李塞車」旅客苦等2小時　桃機：地勤人力不足",
-          "url": "https://www.ettoday.net/news/20261229/3296796.htm"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "谷歌系統被駭客竊取 Gemini AI 模型程式碼",
+      "title": "谷歌稱攻擊者在網路漏洞中竊取了 Gemini AI 模型的程式碼",
       "summary": [
-        "Bloomberg Tech：谷歌系統被駭客竊取 Gemini AI 模型程式碼",
         "CNBC：谷歌稱攻擊者在網路漏洞中竊取了 Gemini AI 模型的程式碼",
+        "Bloomberg Tech：竊客竊取了 Google Gemini AI 程式碼",
         "Nikkei Asia：谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "谷歌系統被駭客竊取 Gemini AI 模型程式碼",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
-        },
-        {
           "source": "CNBC",
           "title": "谷歌稱攻擊者在網路漏洞中竊取了 Gemini AI 模型的程式碼",
           "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "竊客竊取了 Google Gemini AI 程式碼",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video"
         },
         {
           "source": "Nikkei Asia",
@@ -368,16 +380,16 @@
     },
     {
       "rank": 6,
-      "title": "SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
+      "title": "SpaceX股價在FCC競標605衛星Lunarlink網路後上漲",
       "summary": [
-        "Investing.com：SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
+        "Investing.com：SpaceX股價在FCC競標605衛星Lunarlink網路後上漲",
         "Yahoo Finance：SpaceX 尋求批准將類似星鏈的網路帶上月球後股價上漲"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Investing.com",
-          "title": "SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
+          "title": "SpaceX股價在FCC競標605衛星Lunarlink網路後上漲",
           "url": "https://www.investing.com/news/stock-market-news/spacex-shares-climb-after-filing-fcc-bid-for-605satellite-lunarlink-network-5106353"
         },
         {
