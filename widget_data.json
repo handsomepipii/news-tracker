@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-30 13:56",
+  "updated_at": "2026-12-30 14:28",
   "taiwan": [
     {
       "rank": 1,
       "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
       "summary": [
-        "自由時報：Google資料外洩　駭客竊取兩款Gemini模型程式碼",
         "經濟日報：Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+        "自由時報：Google證實遭駭！耶誕假期兩款Gemini 4模型程式碼副本遭竊",
         "INSIDE硬塞：Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響"
       ],
       "media_count": 5,
       "links": [
         {
-          "source": "自由時報",
-          "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687407"
-        },
-        {
           "source": "經濟日報",
           "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
           "url": "https://money.udn.com/money/story/5599/9969795"
+        },
+        {
+          "source": "自由時報",
+          "title": "Google證實遭駭！耶誕假期兩款Gemini 4模型程式碼副本遭竊",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5687423"
         },
         {
           "source": "INSIDE硬塞",
@@ -279,6 +279,38 @@
   "global": [
     {
       "rank": 1,
+      "title": "在聯合國緊急會議上遭到中國和俄羅斯的猛烈批評後，美國為對古巴的攻擊辯護",
+      "summary": [
+        "BBC World：在聯合國緊急會議上遭到中國和俄羅斯的猛烈批評後，美國為對古巴的攻擊辯護",
+        "Nikkei Asia：俄羅斯和中國譴責美國對古巴的攻擊",
+        "Financial Times：第一財經：俄羅斯和中國在聯合國緊急會議上譴責川普對古巴的攻擊"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "在聯合國緊急會議上遭到中國和俄羅斯的猛烈批評後，美國為對古巴的攻擊辯護",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "俄羅斯和中國譴責美國對古巴的攻擊",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclg2UUw3dWUxb3J0WkpDdWpua28zZ3FHa1ZabFJRbTFFUkdONHhybUgwMGZabWY2dE5VM2hKWTBTQzQwSHFCbktEaFpOazRKeG5UVGlNLWItMUdXWjdUenFfVTIzT01QaDFrVjNycndBbXBqT3dncml1RVV1ZGRid3pPUDJXd3JraVhxU1V4bWZmY3JVZFJsY0RpUE4wRkQzN1E?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "第一財經：俄羅斯和中國在聯合國緊急會議上譴責川普對古巴的攻擊",
+          "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1"
+        },
+        {
+          "source": "BBC中文",
+          "title": "中俄在聯合國譴責美國空襲古巴，美方為行動辯護",
+          "url": "https://www.bbc.com/zhongwen/articles/cmvggezz7wn5o/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
       "summary": [
         "Bloomberg Tech：韓國阻止 Naver 收購頂級加密貨幣交易所",
@@ -299,91 +331,7 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "法院暫停 Kalshi 和 Coinbase 上的單一股票永續交易",
-      "summary": [
-        "Bloomberg Markets：法院暫停 Kalshi 和 Coinbase 上的單一股票永續交易",
-        "Investing.com：美國法官禁止 Kalshi 和 Coinnbase 股票永續合約"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "法院暫停 Kalshi 和 Coinbase 上的單一股票永續交易",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase"
-        },
-        {
-          "source": "Investing.com",
-          "title": "美國法官禁止 Kalshi 和 Coinnbase 股票永續合約",
-          "url": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441"
-        }
-      ]
-    },
-    {
       "rank": 3,
-      "title": "SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
-      "summary": [
-        "Investing.com：SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
-        "Yahoo Finance：SpaceX 尋求批准將類似星鏈的網路帶上月球後股價上漲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
-          "url": "https://www.investing.com/news/stock-market-news/spacex-shares-climb-after-filing-fcc-bid-for-605satellite-lunarlink-network-5106353"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "SpaceX 尋求批准將類似星鏈的網路帶上月球後股價上漲",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTC1YejJMWVE1djFJUzVRWC11Rkc2SWttMjEyWXJYNUNYV283NHdUeXJKR0JmMm4xMjFVVVo3SnFXNmdQQWgxME0yeHNxM01EUFRXY21Pdm5LZWZmMVBvTzc3VHc3MURIVDU3dnFfVi0wSlJYbnFSMDdxQUI0SEE4TTk4dTBveGJnaXcycjQzTVdodXJyOGtZSTR6Z2JBbk5od1RaVy11cURIaktHM0RZbk5MUjVUWW1UcS1EV01sSlYtek5nS21GN2tqM0doS0d6enAzN21FdnVQUmdY?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "聯合國秘書長、美國盟友和競爭對手在緊急會議上批評古巴攻擊",
-      "summary": [
-        "Washington Post：聯合國秘書長、美國盟友和競爭對手在緊急會議上批評古巴攻擊",
-        "BBC World：在聯合國緊急會議上遭到中國和俄羅斯的猛烈批評後，美國為對古巴的攻擊辯護"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "聯合國秘書長、美國盟友和競爭對手在緊急會議上批評古巴攻擊",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWWpmZXl3bDBGai1xTHktWXVjNUVMX3BOMlNPU0M4OFhQd0lwX2hZbEJQYTZObnZfYnJlc2tzSjIyeW9Eb3BZQllsLXo5R3A2MmF2OVY3cU9iOXZlSXhidmdsZTRPSzhvdHZ0Y2Z3cEtDRjJlQi0xTWRaZFBxOTVPTFBHdWpfaHNjbUkwbmpUZDRxaFNGZGF4OUladHJwcGlJN1RoVmhuNWUtVlBqaV9fQVdlNUdtLUktSlZHaVdVQ0RybWJ4XzZV?oc=5"
-        },
-        {
-          "source": "BBC World",
-          "title": "在聯合國緊急會議上遭到中國和俄羅斯的猛烈批評後，美國為對古巴的攻擊辯護",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "俄羅斯和中國譴責美國對古巴的攻擊",
-      "summary": [
-        "Nikkei Asia：俄羅斯和中國譴責美國對古巴的攻擊",
-        "BBC中文：中俄在聯合國譴責美國空襲古巴，美方為行動辯護"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "俄羅斯和中國譴責美國對古巴的攻擊",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclg2UUw3dWUxb3J0WkpDdWpua28zZ3FHa1ZabFJRbTFFUkdONHhybUgwMGZabWY2dE5VM2hKWTBTQzQwSHFCbktEaFpOazRKeG5UVGlNLWItMUdXWjdUenFfVTIzT01QaDFrVjNycndBbXBqT3dncml1RVV1ZGRid3pPUDJXd3JraVhxU1V4bWZmY3JVZFJsY0RpUE4wRkQzN1E?oc=5"
-        },
-        {
-          "source": "BBC中文",
-          "title": "中俄在聯合國譴責美國空襲古巴，美方為行動辯護",
-          "url": "https://www.bbc.com/zhongwen/articles/cmvggezz7wn5o/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "伊隆馬斯克否認 SpaceXSI 在人工智慧硬體方面從 Nvidia 獲得折扣——執行長表示，“我們支付的價格與其他公司相同”，但沒有提及其他可能的福利",
       "summary": [
         "Tom's Hardware：伊隆馬斯克否認 SpaceXSI 在人工智慧硬體方面從 Nvidia 獲得折扣——執行長表示，“我們支付的價格與其他公司相同”，但沒有提及其他可能的福利",
@@ -404,28 +352,28 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "竊客竊取了 Google Gemini AI 程式碼",
+      "rank": 4,
+      "title": "駭客竊取 Google Gemini AI 程式碼",
       "summary": [
-        "Bloomberg Tech：竊客竊取了 Google Gemini AI 程式碼",
-        "Nikkei Asia：谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼"
+        "Bloomberg Tech：駭客竊取 Google Gemini AI 程式碼",
+        "Nikkei Asia：Google says hacker stole code of two Gemini AI models in data breach"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Bloomberg Tech",
-          "title": "竊客竊取了 Google Gemini AI 程式碼",
+          "title": "駭客竊取 Google Gemini AI 程式碼",
           "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video"
         },
         {
           "source": "Nikkei Asia",
-          "title": "谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
+          "title": "Google says hacker stole code of two Gemini AI models in data breach",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTi1Dc2dPMTdtT2t3eEpMTF91MjUxajI4ZUR5ODJUc3lTN2dCQjBOSGtJUlRnT3RieGZoUHhjTFhKd1BkXzV4NzRGRTlHN0V1d2dsYUF0cmN0d1BuYXNCTU1LOXJIU2g1LUZhaXpNSGRRRUFMRlVGc1NiNlpJRHVDUS00dWNLTXFUYTlqRkhUQVctUmo4b3BUUTNJRXVZUjdUbnE5UFRKTGEyTkpUalFCZU84VnlCX2xWZk5ReHNmb0xXM2I0T3dRdld0cm8zREp6aHc?oc=5"
         }
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "川普的古巴襲擊對中國的臺灣計畫意味著什麼",
       "summary": [
         "CNBC：川普的古巴襲擊對中國的臺灣計畫意味著什麼",
@@ -446,7 +394,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "日本股市遭遇十多年來上市最糟糕的一年",
       "summary": [
         "Financial Times：日本股市遭遇十多年來上市最糟糕的一年",
@@ -467,7 +415,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
       "summary": [
         "NHK新聞：北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
@@ -484,6 +432,57 @@
           "source": "Nikkei Asia",
           "title": "金正恩譴責美國對古巴的打擊，但對川普有“好感”",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeW5SdEZEb0tmOTdfRERUWlZRdUhYVmR0TE1nWXdVd3dtbGliSEMtWkdZdk9haVFmdDB4QTBoOEpWS1U5ekNYTmU3d0tXV2FOSUNIcE5aMzBCVXIwaVhENHdkRHpmb0NVQ3cwZW9WS1ZyY2loRjlLMHhRN2k2eUtURVJHWk1nMVoweDdtVHVWM1ZGc25mLUtOTHpPdTFiYVZFX0hJRzlxTlZtNVdRR1I3RWtnQ09fZlJMMGpsUm40UmZUUkNBN3c?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
+      "summary": [
+        "BBC中文：蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
+        "Financial Times：中國警告蒙古11歲男孩被提升為佛教領袖"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
+          "url": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Financial Times",
+          "title": "中國警告蒙古11歲男孩被提升為佛教領袖",
+          "url": "https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "川普打擊古巴或助推北京對臺灣武力威懾- 紐約時報中文網",
+      "summary": [
+        "紐約時報中文：川普打擊古巴或助推北京對臺灣武力威懾- 紐約時報中文網"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "紐約時報中文",
+          "title": "川普打擊古巴或助推北京對臺灣武力威懾- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oTTM4VHh4a0o4aU1nSUNSRG1MQXFCZWpuVnJxMWNra095VjR4bklHd1FOZ0tURHJaVERsSzZZSEtJbXVoRkREZTIwVFBTdzhWS0N6NS1UNGpxbVlaQWl4ZGJnWUc3WHJ5SFp3UEtkTU1iXzZ2SC1wQjB3?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為什麼思科系統公司的股價今天飆升至歷史新高？",
+      "summary": [
+        "Investing.com：為什麼思科系統公司的股價今天飆升至歷史新高？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼思科系統公司的股價今天飆升至歷史新高？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-surging-to-an-alltime-high-today-93CH-5106392"
         }
       ]
     }
