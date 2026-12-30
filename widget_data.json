@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 09:57",
+  "updated_at": "2026-12-30 10:26",
   "taiwan": [
     {
       "rank": 1,
@@ -57,6 +57,33 @@
     },
     {
       "rank": 3,
+      "title": "國際太空站更換冷卻泵　兩太空人成功完成任務",
+      "summary": [
+        "自由時報：國際太空站更換冷卻泵　兩太空人成功完成任務",
+        "經濟日報：國際太空站更換冷卻泵　兩太空人成功完成任務",
+        "科技新報：國際太空站更換冷卻泵，2 太空人成功完成任務"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "國際太空站更換冷卻泵　兩太空人成功完成任務",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687411"
+        },
+        {
+          "source": "經濟日報",
+          "title": "國際太空站更換冷卻泵　兩太空人成功完成任務",
+          "url": "https://money.udn.com/money/story/5599/9969821"
+        },
+        {
+          "source": "科技新報",
+          "title": "國際太空站更換冷卻泵，2 太空人成功完成任務",
+          "url": "https://technews.tw/2026/12/30/spacewalk-begins-to-complete-pump-module-installation-on-station/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
       "summary": [
         "自由時報：烏克蘭與多國達協議　將取得新型防空攔截飛彈",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
       "summary": [
         "自由時報：美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
@@ -110,7 +137,61 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+      "summary": [
+        "科技新報：MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+        "ETtoday：MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
+        "數位時代：MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+          "url": "https://infosecu.technews.tw/2026/12/29/mydata-security-breach-moda-household-records-downloaded/"
+        },
+        {
+          "source": "ETtoday",
+          "title": "MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
+          "url": "https://www.ettoday.net/news/20261230/3296930.htm"
+        },
+        {
+          "source": "數位時代",
+          "title": "MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQck1fRXZYTWxlSW40RVRLTmJJSUVOcmJhVGJBYm1Bbmd4UjEybFlRWFpfb2xQNVFLRGZrRTNWOU5JMmlZel9QSGFzcGN4TnVjUTYyQ1BMQ1YxQktjS1YzRW9mTlhyYTJkNGVDWjdCSGctQkE5WnhNbzBNZmZidFdMWXJfZlI?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
+      "summary": [
+        "科技新報：黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
+        "經濟日報：黃仁勳風波未平　路透：輝達對AI市場掌控力鬆動",
+        "自由時報：黃仁勳困境持續發酵 輝達在AI市場主導地位逐漸減弱"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
+          "url": "https://technews.tw/2026/12/30/jensen-huang-controversy-nvidia-ai-market-grip-loosening/"
+        },
+        {
+          "source": "經濟日報",
+          "title": "黃仁勳風波未平　路透：輝達對AI市場掌控力鬆動",
+          "url": "https://money.udn.com/money/story/123398/9970058"
+        },
+        {
+          "source": "自由時報",
+          "title": "黃仁勳困境持續發酵 輝達在AI市場主導地位逐漸減弱",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5687455"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
       "summary": [
         "自由時報：Google資料外洩　駭客竊取兩款Gemini模型程式碼",
@@ -131,7 +212,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "川普9天2度把臺灣說成中國 民眾黨轟賴政府只會喊「臺灣就是臺灣」：該硬起來了 | 蕭宥宸 | 新聞",
       "summary": [
         "風傳媒：川普9天2度把臺灣說成中國 民眾黨轟賴政府只會喊「臺灣就是臺灣」：該硬起來了 | 蕭宥宸 | 新聞",
@@ -152,7 +233,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "行李轉盤等嘸行李「旅客苦等逾2小時」 桃機：地勤人力吃緊",
       "summary": [
         "自由時報：行李轉盤等嘸行李「旅客苦等逾2小時」 桃機：地勤人力吃緊",
@@ -169,69 +250,6 @@
           "source": "ETtoday",
           "title": "「行李塞車」旅客苦等2小時　桃機：地勤人力不足",
           "url": "https://www.ettoday.net/news/20261229/3296796.htm"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
-      "summary": [
-        "自由時報：SpaceX申請美國核准　部署605枚月球通訊衛星",
-        "經濟日報：SpaceX申請美國核准　部署605枚月球通訊衛星"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687410"
-        },
-        {
-          "source": "經濟日報",
-          "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
-          "url": "https://money.udn.com/money/story/5599/9969812"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "我空軍兩架F-16戰機 美國亞利桑那基地追撞｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-      "summary": [
-        "TVBS新聞：我空軍兩架F-16戰機 美國亞利桑那基地追撞｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-        "經濟日報：美亞利桑那2架F-16停機坪相撞起火　飛行員隸屬單位待查"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "TVBS新聞",
-          "title": "我空軍兩架F-16戰機 美國亞利桑那基地追撞｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFMDZ6aF9nLW1RTjVOaURMUDFSV0ZEek9pMUpFdUhRc1ZZY2JIYkZNREcxNFRNSnlWaGtxVGl6Rlg0QTdlaGRmczhlVDRaUVNSTTRoOHR3?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美亞利桑那2架F-16停機坪相撞起火　飛行員隸屬單位待查",
-          "url": "https://money.udn.com/money/story/5599/9969968"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "教宗良十四世寓所迎新成員　6個月大鬆獅犬毛茸茸超吸睛",
-      "summary": [
-        "自由時報：教宗良十四世寓所迎新成員　6個月大鬆獅犬毛茸茸超吸睛",
-        "經濟日報：教宗良十四世寓所迎新成員　6個月大鬆獅犬毛茸茸超吸睛"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "教宗良十四世寓所迎新成員　6個月大鬆獅犬毛茸茸超吸睛",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5687314"
-        },
-        {
-          "source": "經濟日報",
-          "title": "教宗良十四世寓所迎新成員　6個月大鬆獅犬毛茸茸超吸睛",
-          "url": "https://money.udn.com/money/story/5599/9969512"
         }
       ]
     }
