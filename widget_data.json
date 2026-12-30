@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 00:56",
+  "updated_at": "2026-12-31 01:27",
   "taiwan": [
     {
       "rank": 1,
@@ -89,69 +89,27 @@
     },
     {
       "rank": 4,
-      "title": "私人聚會中稱人類「智障」　Meta AI主管汪滔道歉",
+      "title": "美空襲古巴牽動共和黨接班佈局　盧比歐、範斯立場差異受矚",
       "summary": [
-        "自由時報：私人聚會中稱人類「智障」　Meta AI主管汪滔道歉",
-        "經濟日報：私人聚會中稱人類「智障」　Meta AI主管汪滔道歉"
+        "經濟日報：美空襲古巴牽動共和黨接班佈局　盧比歐、範斯立場差異受矚",
+        "自由時報：古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "私人聚會中稱人類「智障」　Meta AI主管汪滔道歉",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5687847"
+          "source": "經濟日報",
+          "title": "美空襲古巴牽動共和黨接班佈局　盧比歐、範斯立場差異受矚",
+          "url": "https://money.udn.com/money/story/5599/9971146"
         },
         {
-          "source": "經濟日報",
-          "title": "私人聚會中稱人類「智障」　Meta AI主管汪滔道歉",
-          "url": "https://money.udn.com/money/story/5599/9970763"
+          "source": "自由時報",
+          "title": "古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688503"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "資訊報：甲骨文向博通借款157億美元　買OpenAI自研晶片",
-      "summary": [
-        "經濟日報：資訊報：甲骨文向博通借款157億美元　買OpenAI自研晶片",
-        "科技新報：資訊報：甲骨文向博通借款 157 億美元，買 OpenAI 自研晶片"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "資訊報：甲骨文向博通借款157億美元　買OpenAI自研晶片",
-          "url": "https://money.udn.com/money/story/5599/9970762"
-        },
-        {
-          "source": "科技新報",
-          "title": "資訊報：甲骨文向博通借款 157 億美元，買 OpenAI 自研晶片",
-          "url": "https://technews.tw/2026/12/30/oracle-borrows-15-7-billion-broadcom-buy-openai-chips/"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "競爭與募資管道增　日本IPO市場逾10年來最冷清",
-      "summary": [
-        "經濟日報：競爭與募資管道增　日本IPO市場逾10年來最冷清",
-        "科技新報：競爭與募資管道增，日本 IPO 市場逾十年來最冷清"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "競爭與募資管道增　日本IPO市場逾10年來最冷清",
-          "url": "https://money.udn.com/money/story/5599/9970696"
-        },
-        {
-          "source": "科技新報",
-          "title": "競爭與募資管道增，日本 IPO 市場逾十年來最冷清",
-          "url": "https://finance.technews.tw/2026/12/30/japan-ipo-market-slowest-decade-competition-funding/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "何小鵬：小鵬機器人 3-4 年內獲利將超越汽車業務",
       "summary": [
         "科技新報：何小鵬：小鵬機器人 3-4 年內獲利將超越汽車業務",
@@ -172,7 +130,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "先進晶片出貨受阻恐衝擊AI投資　泰國擬與美方磋商",
       "summary": [
         "經濟日報：先進晶片出貨受阻恐衝擊AI投資　泰國擬與美方磋商",
@@ -193,7 +151,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "跨年停火前數小時　俄羅斯飛彈再襲烏克蘭",
       "summary": [
         "經濟日報：跨年停火前數小時　俄羅斯飛彈再襲烏克蘭",
@@ -214,7 +172,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "美記者揭川普「臺灣真心話」 認：離臺太遠、北京動手也無能為力",
       "summary": [
         "TVBS新聞：美記者揭川普「臺灣真心話」 認：離臺太遠、北京動手也無能為力",
@@ -233,53 +191,80 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10RTlXZzVFXzVrc1A2LWdnbnVXdzAzRkM1enZ6V0hZa3Vfc0E5a3diemxiU1NlNEdTdktRRGdURjNZZmhUV2UzOUZSMWtBc3FSbDBwV0hJQ0pURXBSd21KdnZ5QTdqOS1TODMtVjNn?oc=5"
         }
       ]
+    },
+    {
+      "rank": 9,
+      "title": "古巴軍方經濟命脈受重創  共產政權面臨考驗",
+      "summary": [
+        "科技新報：古巴軍方經濟命脈受重創  共產政權面臨考驗",
+        "MoneyDJ理財網：古巴軍方經濟命脈受重創 共產政權面臨考驗"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "古巴軍方經濟命脈受重創  共產政權面臨考驗",
+          "url": "https://technews.tw/2026/12/30/cuba-military-economy-takes-a-major-hit-as-communist-regime-faces-challenges/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "古巴軍方經濟命脈受重創 共產政權面臨考驗",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYkxWYlQycTNvM2lRbHczb3BBdklkeHpZdnVacHo0SVhmLS05blNpYU9JVVZlZkxDbHMyUmlXWkpXaURnQnB6RlBaaDdpcWFFYlUwOUp3NWdSems1Y2gyekVTdkZleTV2LVZORkh6ckNjbE5IbGUzWFpVWjJTSDFGMksxU3hHYTMtTDZrb1kyN0ZfQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美價值股大勝成長股  明年難重演？癥結在編製法",
+      "summary": [
+        "科技新報：美價值股大勝成長股  明年難重演？癥結在編製法",
+        "MoneyDJ理財網：美價值股大勝成長股 明年難重演？癥結在編製法"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "美價值股大勝成長股  明年難重演？癥結在編製法",
+          "url": "https://finance.technews.tw/2026/12/30/us-value-stocks-growth-stocks-index-methodology/"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "美價值股大勝成長股 明年難重演？癥結在編製法",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdTlNYVJpbDY3V3pqdWx2SDVkNHpjalFMc28xRFlzNjJ4VDgxdTB3dFd2b2ZBOU9naURuYk0wR1VOaHFYZHZ5OUFDVVNBWVYyNXhfWFZNejBIOGNISXVObXJFTUVMRFpUNmIzRm5yU05HamdYVHBTN1FKZm81T2lRQXh2OXFhdm53c0JmNHZBVVNfUQ?oc=5"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "韓國阻止 Naver 以 110 億美元收購頂級加密貨幣交易所營運商",
+      "title": "Snap 簽署協議，支付高達 5 億美元解決州青少年安全索賠問題",
       "summary": [
-        "Investing.com：韓國阻止 Naver 以 110 億美元收購頂級加密貨幣交易所營運商",
-        "Yahoo Finance：韓國阻止 Naver 收購頂級加密貨幣交易所"
+        "Investing.com：Snap 簽署協議，支付高達 5 億美元解決州青少年安全索賠問題",
+        "CNBC：Snap 同意就兒童社群媒體使用問題與州 AG 支付高達 5 億美元的和解金",
+        "BBC World：Snapchat 所有者同意支付高達 5 億美元的美國兒童安全和解金"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
           "source": "Investing.com",
-          "title": "韓國阻止 Naver 以 110 億美元收購頂級加密貨幣交易所營運商",
-          "url": "https://www.investing.com/news/stock-market-news/s-korea-blocks-navers-11-bln-takeover-of-top-crypto-exchange-operator-5107087"
+          "title": "Snap 簽署協議，支付高達 5 億美元解決州青少年安全索賠問題",
+          "url": "https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530"
         },
         {
-          "source": "Yahoo Finance",
-          "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmFTZ2VKVUFoYmpGVmpEX1JsMVNtWWVrTWwyLW1HUEg1bHRoLTltR1NRV01zenNoVnVXN0xFaGJaVVdQX3lINGVvb3FNMGpnOE9zSjhtdVhvaHBsNmpVN2t4MEpaVWxUWGdTd2ZhX0d5RzhpN0dQQ3FKbVI4b3JCdkdSUkdIbUswbnNlanlYUVJKZTFBTXVUNG1mNkJicWs?oc=5"
+          "source": "CNBC",
+          "title": "Snap 同意就兒童社群媒體使用問題與州 AG 支付高達 5 億美元的和解金",
+          "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+        },
+        {
+          "source": "BBC World",
+          "title": "Snapchat 所有者同意支付高達 5 億美元的美國兒童安全和解金",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "金正恩譴責美國對古巴的打擊，但對川普有“好感”",
-      "summary": [
-        "Nikkei Asia：金正恩譴責美國對古巴的打擊，但對川普有“好感”",
-        "Financial Times：北韓金正恩在譴責古巴襲擊時承認對川普“有好感”"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "金正恩譴責美國對古巴的打擊，但對川普有“好感”",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeW5SdEZEb0tmOTdfRERUWlZRdUhYVmR0TE1nWXdVd3dtbGliSEMtWkdZdk9haVFmdDB4QTBoOEpWS1U5ekNYTmU3d0tXV2FOSUNIcE5aMzBCVXIwaVhENHdkRHpmb0NVQ3cwZW9WS1ZyY2loRjlLMHhRN2k2eUtURVJHWk1nMVoweDdtVHVWM1ZGc25mLUtOTHpPdTFiYVZFX0hJRzlxTlZtNVdRR1I3RWtnQ09fZlJMMGpsUm40UmZUUkNBN3c?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "北韓金正恩在譴責古巴襲擊時承認對川普“有好感”",
-          "url": "https://www.ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "印度頂級煉油廠將所有美元購買轉向公開市場",
       "summary": [
         "Bloomberg Markets：印度頂級煉油廠將所有美元購買轉向公開市場",
@@ -300,7 +285,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
       "summary": [
         "Investing.com：利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
@@ -321,11 +306,11 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
       "summary": [
         "Bloomberg Tech：SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
-        "Investing.com：SK 海力士將在 2028 年之前購買價值 69 億美元的 ASML DUV 掃描器"
+        "Yahoo Finance：SK海力士斥資70億美元購買ASML光刻機，提升AI晶片產量"
       ],
       "media_count": 2,
       "links": [
@@ -335,14 +320,14 @@
           "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear"
         },
         {
-          "source": "Investing.com",
-          "title": "SK 海力士將在 2028 年之前購買價值 69 億美元的 ASML DUV 掃描器",
-          "url": "https://www.investing.com/news/stock-market-news/sk-hynix-to-buy-69-billion-of-asml-duv-scanners-through-2028-5107144"
+          "source": "Yahoo Finance",
+          "title": "SK海力士斥資70億美元購買ASML光刻機，提升AI晶片產量",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdmJDcnZ6SE9xVEtaSFZqOXNLLTV5Z0NSS0w0a2VkbTh4dXVGNGczdEJoMm5ZTDBHN2JiMW9IZ2MwRFI1S2I1WFNwbTlrWHZLSTB2UjR3YllzTXVxckxyOWlZYlp5SWFLSjBKc2pnMk5ZWXhpbW9NR2pKMm5XWHByNTU0aWIxMzhFSVJVa1Zud0VDY2Nra2hSdWI5VDh1ZkU0OEFOZUx0YkhWOHhMQU5pQ0JaT1pYempJVlFUVV9GNHhtbkVVVk1iblNHSkxQSFJlY2VCMkJ0bGl4QQ?oc=5"
         }
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "網路攻擊者竊取與Google Gemini AI 模型相關的程式碼",
       "summary": [
         "The Guardian：網路攻擊者竊取與Google Gemini AI 模型相關的程式碼",
@@ -363,7 +348,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "法國總理稱遭遇前所未有網路攻擊浪潮　加速強化政府資安防護",
       "summary": [
         "法廣RFI：法國總理稱遭遇前所未有網路攻擊浪潮　加速強化政府資安防護",
@@ -380,6 +365,27 @@
           "source": "Bloomberg Tech",
           "title": "法國總理表示，前所未有的網路攻擊浪潮襲擊了該國",
           "url": "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "意見 |川普可恥的掠奪委內瑞拉石油",
+      "summary": [
+        "Washington Post：意見 |川普可恥的掠奪委內瑞拉石油",
+        "CNBC：川普如何利用委內瑞拉的石油推動古巴政權更迭"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "意見 |川普可恥的掠奪委內瑞拉石油",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQME9xeFNyWHZSQjg0b1ZyemhqN0hNZ3R2VFd2ZUx0U1Q2OTk0T0tMVzVaQXBab29mMEhUUTdiTlhFVk0zSnM3dDBJaDJZcnBKTmVfSWVCSUdQWDM0N00wYzYwMXdFcVktWDB6dFBuTU16eF9SYzM1dUVJTG5zbDdCNXZUeENQdDBpRzhfQ1pxWjlzLWpTRVRweEQ1SDN4TlpFODhCdXlaNTFUSk9rZWxz?oc=5"
+        },
+        {
+          "source": "CNBC",
+          "title": "川普如何利用委內瑞拉的石油推動古巴政權更迭",
+          "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
         }
       ]
     },
@@ -406,27 +412,6 @@
     },
     {
       "rank": 9,
-      "title": "Snap 簽署協議，支付高達 5 億美元解決州青少年安全索賠問題",
-      "summary": [
-        "Investing.com：Snap 簽署協議，支付高達 5 億美元解決州青少年安全索賠問題",
-        "CNBC：Snap 同意就兒童社群媒體使用問題與州 AG 支付高達 5 億美元的和解金"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "Snap 簽署協議，支付高達 5 億美元解決州青少年安全索賠問題",
-          "url": "https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530"
-        },
-        {
-          "source": "CNBC",
-          "title": "Snap 同意就兒童社群媒體使用問題與州 AG 支付高達 5 億美元的和解金",
-          "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "為什麼Stellantis股價今天上漲？",
       "summary": [
         "Investing.com：為什麼Stellantis股價今天上漲？"
@@ -437,6 +422,21 @@
           "source": "Investing.com",
           "title": "為什麼Stellantis股價今天上漲？",
           "url": "https://www.investing.com/news/stock-market-news/why-is-stellantis-stock-climbing-today-93CH-5107139"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為什麼奧倫能源股票今天激增？",
+      "summary": [
+        "Investing.com：為什麼奧倫能源股票今天激增？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼奧倫能源股票今天激增？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-orron-energy-stock-surging-today-93CH-5107146"
         }
       ]
     }
