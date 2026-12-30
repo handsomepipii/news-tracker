@@ -1,21 +1,16 @@
 {
-  "updated_at": "2026-12-30 14:28",
+  "updated_at": "2026-12-30 14:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+      "title": "Google證實遭駭！耶誕假期兩款Gemini 4模型程式碼副本遭竊",
       "summary": [
-        "經濟日報：Google資料外洩　駭客竊取兩款Gemini模型程式碼",
         "自由時報：Google證實遭駭！耶誕假期兩款Gemini 4模型程式碼副本遭竊",
-        "INSIDE硬塞：Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響"
+        "INSIDE硬塞：Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
+        "數位時代：Google遭駭！2款Gemini 4模型程式碼被偷，關鍵在「皇冠寶石」是否失守？"
       ],
-      "media_count": 5,
+      "media_count": 4,
       "links": [
-        {
-          "source": "經濟日報",
-          "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
-          "url": "https://money.udn.com/money/story/5599/9969795"
-        },
         {
           "source": "自由時報",
           "title": "Google證實遭駭！耶誕假期兩款Gemini 4模型程式碼副本遭竊",
@@ -353,21 +348,21 @@
     },
     {
       "rank": 4,
-      "title": "駭客竊取 Google Gemini AI 程式碼",
+      "title": "竊客竊取了 Google Gemini AI 程式碼",
       "summary": [
-        "Bloomberg Tech：駭客竊取 Google Gemini AI 程式碼",
-        "Nikkei Asia：Google says hacker stole code of two Gemini AI models in data breach"
+        "Bloomberg Tech：竊客竊取了 Google Gemini AI 程式碼",
+        "Nikkei Asia：谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Bloomberg Tech",
-          "title": "駭客竊取 Google Gemini AI 程式碼",
+          "title": "竊客竊取了 Google Gemini AI 程式碼",
           "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video"
         },
         {
           "source": "Nikkei Asia",
-          "title": "Google says hacker stole code of two Gemini AI models in data breach",
+          "title": "谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTi1Dc2dPMTdtT2t3eEpMTF91MjUxajI4ZUR5ODJUc3lTN2dCQjBOSGtJUlRnT3RieGZoUHhjTFhKd1BkXzV4NzRGRTlHN0V1d2dsYUF0cmN0d1BuYXNCTU1LOXJIU2g1LUZhaXpNSGRRRUFMRlVGc1NiNlpJRHVDUS00dWNLTXFUYTlqRkhUQVctUmo4b3BUUTNJRXVZUjdUbnE5UFRKTGEyTkpUalFCZU84VnlCX2xWZk5ReHNmb0xXM2I0T3dRdld0cm8zREp6aHc?oc=5"
         }
       ]
@@ -437,6 +432,27 @@
     },
     {
       "rank": 8,
+      "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
+      "summary": [
+        "Investing.com：甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
+        "CNBC：報導稱，甲骨文準備從博通斥資 157 億美元購買 OpenAI 晶片"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
+          "url": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068"
+        },
+        {
+          "source": "CNBC",
+          "title": "報導稱，甲骨文準備從博通斥資 157 億美元購買 OpenAI 晶片",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
       "summary": [
         "BBC中文：蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
@@ -457,7 +473,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "川普打擊古巴或助推北京對臺灣武力威懾- 紐約時報中文網",
       "summary": [
         "紐約時報中文：川普打擊古巴或助推北京對臺灣武力威懾- 紐約時報中文網"
@@ -468,21 +484,6 @@
           "source": "紐約時報中文",
           "title": "川普打擊古巴或助推北京對臺灣武力威懾- 紐約時報中文網",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oTTM4VHh4a0o4aU1nSUNSRG1MQXFCZWpuVnJxMWNra095VjR4bklHd1FOZ0tURHJaVERsSzZZSEtJbXVoRkREZTIwVFBTdzhWS0N6NS1UNGpxbVlaQWl4ZGJnWUc3WHJ5SFp3UEtkTU1iXzZ2SC1wQjB3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "為什麼思科系統公司的股價今天飆升至歷史新高？",
-      "summary": [
-        "Investing.com：為什麼思科系統公司的股價今天飆升至歷史新高？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼思科系統公司的股價今天飆升至歷史新高？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-surging-to-an-alltime-high-today-93CH-5106392"
         }
       ]
     }
