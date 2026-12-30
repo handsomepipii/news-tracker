@@ -1,21 +1,16 @@
 {
-  "updated_at": "2026-12-31 04:27",
+  "updated_at": "2026-12-31 04:58",
   "taiwan": [
     {
       "rank": 1,
-      "title": "MyData個資外洩開放民眾查詢若外洩可改身分證字號- 要聞",
+      "title": "MyData逾45萬筆戶籍資料外洩 內政部：可申請變更身分證字號",
       "summary": [
-        "工商時報：MyData個資外洩開放民眾查詢若外洩可改身分證字號- 要聞",
         "自由時報：MyData逾45萬筆戶籍資料外洩 內政部：可申請變更身分證字號",
-        "科技新報：MyData 資安事件，內政部：個資外洩民眾可變更身分證字號"
+        "科技新報：MyData 資安事件，內政部：個資外洩民眾可變更身分證字號",
+        "中時新聞：MyData個資外洩怎補救？ 內政部：可免費變更身分證字號"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "工商時報",
-          "title": "MyData個資外洩開放民眾查詢若外洩可改身分證字號- 要聞",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aNG9BMll4dk9oUzdJNXNpek9WYkltVUNBT0dUYTBxM3BUTlNoMXFybmtvWXlHbFhtdVhrS2t6LXRNMV8zVjNmWkM4X3BlUE41VXVjeVI0aUFzcU01Rjl3?oc=5"
-        },
         {
           "source": "自由時報",
           "title": "MyData逾45萬筆戶籍資料外洩 內政部：可申請變更身分證字號",
@@ -77,27 +72,6 @@
     },
     {
       "rank": 4,
-      "title": "《國際產業》月球版「星鏈」！SpaceX申請發射605顆衛星- 國際",
-      "summary": [
-        "中時新聞：《國際產業》月球版「星鏈」！SpaceX申請發射605顆衛星- 國際",
-        "經濟日報：SpaceX 申請部署月球通訊網路 擬發射605顆衛星"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "《國際產業》月球版「星鏈」！SpaceX申請發射605顆衛星- 國際",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XT0FVSVpYQnB5TzRXWjBOVUlMTWF2VllKQmhuWnF1SkpqaHM1UExTUDFLZnUyM3ZUUkNJNU9WeXhLQzZNRzY5b3huNjFvakpSVTNNYjNwTDNnelZIdV81WHlhOVB0VElvNUE?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "SpaceX 申請部署月球通訊網路 擬發射605顆衛星",
-          "url": "https://money.udn.com/money/story/5599/9970892"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "川普讚美古會談順利　稱古巴武器技術可能來自伊朗",
       "summary": [
         "自由時報：川普讚美古會談順利　稱古巴武器技術可能來自伊朗",
@@ -118,7 +92,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "小米發布新一代通用機器人模型，擬近期全面開源",
       "summary": [
         "科技新報：小米發布新一代通用機器人模型，擬近期全面開源",
@@ -135,6 +109,27 @@
           "source": "MoneyDJ理財網",
           "title": "小米發布新一代通用機器人模型，擬近期全面開源",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQTBUdW1wQ1U1cFRUS2pWRVQzTGI0aFFMeGJxVW9sdGxBcDJBcERwOTV3YXBMOU5UY1NlbkNjTGNiYktPeTJmcDEwdnVtUEFodWdqc2NHSUlJVDJTM2VtSU1Pb2JyX0RjM2ZfdFhpczRVWnFybXhLZm5sVW1vSTJYLTFheHItOEZkY0lGRkF2dnBDdw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "何欣純公佈新人事　交通局長林大傑、財政局長遊孟樫",
+      "summary": [
+        "自由時報：何欣純公佈新人事　交通局長林大傑、財政局長遊孟樫",
+        "ETtoday：卸任刑事局長周幼偉任全聯顧問　攜手老東家打造零售金融防詐網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "何欣純公佈新人事　交通局長林大傑、財政局長遊孟樫",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5688242"
+        },
+        {
+          "source": "ETtoday",
+          "title": "卸任刑事局長周幼偉任全聯顧問　攜手老東家打造零售金融防詐網",
+          "url": "https://www.ettoday.net/news/20261230/3297358.htm"
         }
       ]
     },
@@ -253,22 +248,28 @@
     },
     {
       "rank": 2,
-      "title": "SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
+      "title": "根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
       "summary": [
-        "Bloomberg Tech：SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
-        "Yahoo Finance：SK海力士斥資70億美元購買ASML光刻機，提升AI晶片產量"
+        "Investing.com：根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
+        "Yahoo Finance：根據《紐約時報》報道，SpaceX 在被抓後停止使用 Anthropic 的人工智慧來訓練 Grok",
+        "法廣RFI：SpaceX 工程師秘密利用 Anthropic 人工智慧模型訓練 Grok"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "Bloomberg Tech",
-          "title": "SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear"
+          "source": "Investing.com",
+          "title": "根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
+          "url": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637"
         },
         {
           "source": "Yahoo Finance",
-          "title": "SK海力士斥資70億美元購買ASML光刻機，提升AI晶片產量",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdmJDcnZ6SE9xVEtaSFZqOXNLLTV5Z0NSS0w0a2VkbTh4dXVGNGczdEJoMm5ZTDBHN2JiMW9IZ2MwRFI1S2I1WFNwbTlrWHZLSTB2UjR3YllzTXVxckxyOWlZYlp5SWFLSjBKc2pnMk5ZWXhpbW9NR2pKMm5XWHByNTU0aWIxMzhFSVJVa1Zud0VDY2Nra2hSdWI5VDh1ZkU0OEFOZUx0YkhWOHhMQU5pQ0JaT1pYempJVlFUVV9GNHhtbkVVVk1iblNHSkxQSFJlY2VCMkJ0bGl4QQ?oc=5"
+          "title": "根據《紐約時報》報道，SpaceX 在被抓後停止使用 Anthropic 的人工智慧來訓練 Grok",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkVObThZazRSTzI4YmYyY2ZhdmI0Ny1OS2QtMlF4MWthRXYyMXJ1SlZPU2llU3pXc05waGhaOXhSRURSUzhRTjh0SXdaYk15SFFPSFhKN2RTa1E1YTZYakJvSlpmZ19FN3FfeVgzcmUxaVRCY01temRnNUg1U0VJb2xUWEstZ3RhaHFqRUU4NHhZS09ncElWal9ycExuVVRVejNBUURVTUNsU2tyZUtTYXVwajQ3VnNMNzl3cUVtTUd4bFY2YkhiTmpVTU9vZ1BOcUxtZmhURWU?oc=5"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "SpaceX 工程師秘密利用 Anthropic 人工智慧模型訓練 Grok",
+          "url": "https://www.rfi.fr/tw/%E7%A7%91%E6%8A%80%E8%88%87%E6%96%87%E5%8C%96/20261230-spacex%E5%B7%A5%E7%A8%8B%E5%B8%AB%E7%A7%98%E5%AF%86%E5%88%A9%E7%94%A8anthropic%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A8%A1%E5%9E%8B%E8%A8%93%E7%B7%B4grok"
         }
       ]
     },
@@ -277,7 +278,7 @@
       "title": "網路攻擊者竊取與Google Gemini AI 模型相關的程式碼",
       "summary": [
         "The Guardian：網路攻擊者竊取與Google Gemini AI 模型相關的程式碼",
-        "Tom's Hardware：駭客竊取 Google Gemini 4 氫和碳模型的“程式碼副本”——該公司向 SEC 提交 8K 表格，警告“重大網路安全事件”"
+        "Bloomberg Tech：駭客竊取 Gemini AI 程式碼，驚動安全專家"
       ],
       "media_count": 2,
       "links": [
@@ -287,9 +288,9 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5"
         },
         {
-          "source": "Tom's Hardware",
-          "title": "駭客竊取 Google Gemini 4 氫和碳模型的“程式碼副本”——該公司向 SEC 提交 8K 表格，警告“重大網路安全事件”",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen"
+          "source": "Bloomberg Tech",
+          "title": "駭客竊取 Gemini AI 程式碼，驚動安全專家",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video"
         }
       ]
     },
@@ -421,22 +422,22 @@
     },
     {
       "rank": 10,
-      "title": "根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
+      "title": "會議紀錄顯示，聯準會官員預計未來將有更多升息，其中一些官員願意採取更大幅度的舉措",
       "summary": [
-        "Investing.com：根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
-        "Yahoo Finance：根據《紐約時報》報道，SpaceX 在被抓後停止使用 Anthropic 的人工智慧來訓練 Grok"
+        "CNBC：會議紀錄顯示，聯準會官員預計未來將有更多升息，其中一些官員願意採取更大幅度的舉措",
+        "Yahoo Finance：聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
-          "url": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637"
+          "source": "CNBC",
+          "title": "會議紀錄顯示，聯準會官員預計未來將有更多升息，其中一些官員願意採取更大幅度的舉措",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
         },
         {
           "source": "Yahoo Finance",
-          "title": "根據《紐約時報》報道，SpaceX 在被抓後停止使用 Anthropic 的人工智慧來訓練 Grok",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkVObThZazRSTzI4YmYyY2ZhdmI0Ny1OS2QtMlF4MWthRXYyMXJ1SlZPU2llU3pXc05waGhaOXhSRURSUzhRTjh0SXdaYk15SFFPSFhKN2RTa1E1YTZYakJvSlpmZ19FN3FfeVgzcmUxaVRCY01temRnNUg1U0VJb2xUWEstZ3RhaHFqRUU4NHhZS09ncElWal9ycExuVVRVejNBUURVTUNsU2tyZUtTYXVwajQ3VnNMNzl3cUVtTUd4bFY2YkhiTmpVTU9vZ1BOcUxtZmhURWU?oc=5"
+          "title": "聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV0VzWE1ZWjh0OTFxYkd3S2UtbnVoZXJLbF9HZi1BVk0wS3BCRUFOM1RhSjlESi1QMjRRSl9FSnJJd25ZTzBJM2U1dTZxdWtYR1ZtMnQySF8yUmEtcWhqeVc2cVhyWGIxNl9reWpvQmNhNFJpc19WMFQ5R2hOQ3RkQ3hGb2w1bmhXYVhJbXotNFZyZkszQ09RUTVkMkJuSUtEYmF0U0NLS0VoVjZ1RGV6VzNwd0hiNlNjWlRQZDU4ZThJZVlWTVJGVFZxS25pWHZJ?oc=5"
         }
       ]
     }
