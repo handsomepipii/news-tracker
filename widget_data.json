@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:56",
+  "updated_at": "2026-12-30 15:27",
   "taiwan": [
     {
       "rank": 1,
@@ -62,6 +62,33 @@
     },
     {
       "rank": 3,
+      "title": "SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
+      "summary": [
+        "經濟日報：SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
+        "自由時報：SpaceX佈局月球通訊網　605枚衛星支援未來太空任務",
+        "iThome：SpaceX申請部署605顆Lunarlink衛星，打造地球與月球間的高速通訊網路"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
+          "url": "https://money.udn.com/money/story/5599/9969972"
+        },
+        {
+          "source": "自由時報",
+          "title": "SpaceX佈局月球通訊網　605枚衛星支援未來太空任務",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687813"
+        },
+        {
+          "source": "iThome",
+          "title": "SpaceX申請部署605顆Lunarlink衛星，打造地球與月球間的高速通訊網路",
+          "url": "https://www.ithome.com.tw/news/181807"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "國際太空站更換冷卻泵　兩太空人成功完成任務",
       "summary": [
         "自由時報：國際太空站更換冷卻泵　兩太空人成功完成任務",
@@ -88,7 +115,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
       "summary": [
         "自由時報：烏克蘭與多國達協議　將取得新型防空攔截飛彈",
@@ -115,7 +142,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
       "summary": [
         "自由時報：美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
@@ -142,7 +169,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
       "summary": [
         "自由時報：金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
@@ -169,7 +196,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
       "summary": [
         "經濟日報：德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
@@ -196,7 +223,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
       "summary": [
         "自由時報：空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
@@ -223,7 +250,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
       "summary": [
         "科技新報：黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
@@ -246,27 +273,6 @@
           "source": "自由時報",
           "title": "黃仁勳困境持續發酵 輝達在AI市場主導地位逐漸減弱",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5687455"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
-      "summary": [
-        "自由時報：SpaceX申請美國核准　部署605枚月球通訊衛星",
-        "經濟日報：SpaceX申請美國核准　部署605枚月球通訊衛星"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687410"
-        },
-        {
-          "source": "經濟日報",
-          "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
-          "url": "https://money.udn.com/money/story/5599/9969812"
         }
       ]
     }
@@ -306,6 +312,33 @@
     },
     {
       "rank": 2,
+      "title": "北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
+      "summary": [
+        "NHK新聞：北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
+        "Nikkei Asia：金正恩譴責美國對古巴的打擊，但對川普有“好感”",
+        "Financial Times：北韓金正恩在譴責古巴襲擊時承認對川普“有好感”"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261230de99404"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "金正恩譴責美國對古巴的打擊，但對川普有“好感”",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeW5SdEZEb0tmOTdfRERUWlZRdUhYVmR0TE1nWXdVd3dtbGliSEMtWkdZdk9haVFmdDB4QTBoOEpWS1U5ekNYTmU3d0tXV2FOSUNIcE5aMzBCVXIwaVhENHdkRHpmb0NVQ3cwZW9WS1ZyY2loRjlLMHhRN2k2eUtURVJHWk1nMVoweDdtVHVWM1ZGc25mLUtOTHpPdTFiYVZFX0hJRzlxTlZtNVdRR1I3RWtnQ09fZlJMMGpsUm40UmZUUkNBN3c?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "北韓金正恩在譴責古巴襲擊時承認對川普“有好感”",
+          "url": "https://www.ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
       "summary": [
         "Bloomberg Tech：韓國阻止 Naver 收購頂級加密貨幣交易所",
@@ -326,7 +359,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "伊隆馬斯克否認 SpaceXSI 在人工智慧硬體方面從 Nvidia 獲得折扣——執行長表示，“我們支付的價格與其他公司相同”，但沒有提及其他可能的福利",
       "summary": [
         "Tom's Hardware：伊隆馬斯克否認 SpaceXSI 在人工智慧硬體方面從 Nvidia 獲得折扣——執行長表示，“我們支付的價格與其他公司相同”，但沒有提及其他可能的福利",
@@ -347,7 +380,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "竊客竊取了 Google Gemini AI 程式碼",
       "summary": [
         "Bloomberg Tech：竊客竊取了 Google Gemini AI 程式碼",
@@ -368,7 +401,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "川普的古巴襲擊對中國的臺灣計畫意味著什麼",
       "summary": [
         "CNBC：川普的古巴襲擊對中國的臺灣計畫意味著什麼",
@@ -389,7 +422,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "日本股市遭遇十多年來上市最糟糕的一年",
       "summary": [
         "Financial Times：日本股市遭遇十多年來上市最糟糕的一年",
@@ -406,27 +439,6 @@
           "source": "Yahoo Finance",
           "title": "由於困境持續，日產股價將迎來 2008 年以來最糟糕的一年",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXFoMnhINmkxX3ZyOTJRZ1ZrRmVEQTJnM18wQmptUHpxV1BvQzhFN1ZjWE1XYXFvSHZlLXJkMEZCN2hhZVJad0dKSUlYMUtVZ3FOT1VHcjlBMDV2eVlZamcyam9iQnlDWHBZR29zTWtxbEx2RmVhdVFYYXVWNlJkRGtzY2ZWZ1hSdVNSRTYyVGhlNzE3TEItZ1MwZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
-      "summary": [
-        "NHK新聞：北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
-        "Nikkei Asia：金正恩譴責美國對古巴的打擊，但對川普有“好感”"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261230de99404"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "金正恩譴責美國對古巴的打擊，但對川普有“好感”",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeW5SdEZEb0tmOTdfRERUWlZRdUhYVmR0TE1nWXdVd3dtbGliSEMtWkdZdk9haVFmdDB4QTBoOEpWS1U5ekNYTmU3d0tXV2FOSUNIcE5aMzBCVXIwaVhENHdkRHpmb0NVQ3cwZW9WS1ZyY2loRjlLMHhRN2k2eUtURVJHWk1nMVoweDdtVHVWM1ZGc25mLUtOTHpPdTFiYVZFX0hJRzlxTlZtNVdRR1I3RWtnQ09fZlJMMGpsUm40UmZUUkNBN3c?oc=5"
         }
       ]
     },
@@ -474,16 +486,22 @@
     },
     {
       "rank": 10,
-      "title": "川普打擊古巴或助推北京對臺灣武力威懾- 紐約時報中文網",
+      "title": "印度頂級煉油廠將所有美元購買轉向公開市場",
       "summary": [
-        "紐約時報中文：川普打擊古巴或助推北京對臺灣武力威懾- 紐約時報中文網"
+        "Bloomberg Markets：印度頂級煉油廠將所有美元購買轉向公開市場",
+        "Investing.com：印度最大的國有煉油廠將所有美元購買轉向公開市場"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "紐約時報中文",
-          "title": "川普打擊古巴或助推北京對臺灣武力威懾- 紐約時報中文網",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oTTM4VHh4a0o4aU1nSUNSRG1MQXFCZWpuVnJxMWNra095VjR4bklHd1FOZ0tURHJaVERsSzZZSEtJbXVoRkREZTIwVFBTdzhWS0N6NS1UNGpxbVlaQWl4ZGJnWUc3WHJ5SFp3UEtkTU1iXzZ2SC1wQjB3?oc=5"
+          "source": "Bloomberg Markets",
+          "title": "印度頂級煉油廠將所有美元購買轉向公開市場",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/top-india-state-refiners-shift-all-dollar-buying-to-open-market"
+        },
+        {
+          "source": "Investing.com",
+          "title": "印度最大的國有煉油廠將所有美元購買轉向公開市場",
+          "url": "https://www.investing.com/news/stock-market-news/indias-top-state-refiners-shift-all-dollar-buying-to-open-market--bloomberg-5107113"
         }
       ]
     }
