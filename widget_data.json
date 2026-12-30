@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 12:27",
+  "updated_at": "2026-12-30 12:56",
   "taiwan": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
         "經濟日報：Google資料外洩　駭客竊取兩款Gemini模型程式碼",
         "INSIDE硬塞：Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響"
       ],
-      "media_count": 4,
+      "media_count": 5,
       "links": [
         {
           "source": "自由時報",
@@ -30,65 +30,16 @@
           "source": "數位時代",
           "title": "Google遭駭！2款Gemini 4模型程式碼被偷，關鍵在「皇冠寶石」是否失守？",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBONzI4TU5JSkR1ekp3bTdvMVRTWHlxVGZ2SnpXeS1BaEFFQUhSOW5oS0FyaHJyRkxuV0h0akxVcEtUc0Rhd3BKTmM4OWVFRUlIRlFLdl9kVW43NWU4elhjYWtyc3dsbGQ2eDZNR2ZsSzdVSjdWMFFDc1Z3?oc=5"
+        },
+        {
+          "source": "科技報橘",
+          "title": "Google 證實測試環境遭駭！兩款 Gemini 4 模型程式碼遭竊，「模型權重」是否外流成關鍵",
+          "url": "https://techorange.com/2026/12/30/google-gemini-4-code-stolen-in-hack/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "iPhone空間莫名爆滿？元兇居然是AirPods Pro 3暫時自救法曝",
-      "summary": [
-        "TVBS新聞：iPhone空間莫名爆滿？元兇居然是AirPods Pro 3暫時自救法曝",
-        "自由時報：iPhone容量莫名消失！兇手可能是AirPods Pro 3一招自查",
-        "科技新報：iPhone儲存空間莫名消失？元兇可能是AirPods Pro 3"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "TVBS新聞",
-          "title": "iPhone空間莫名爆滿？元兇居然是AirPods Pro 3暫時自救法曝",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WN2ZpQXpyQVVsS0JQZGtxRW85bmFIak1wZEg3Z2ZQYllaN24zRWZleFdSYkh0LUpTMFdZZWJ5bmxMZlVPQ2NVTmtKQ3o2QQ?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "iPhone容量莫名消失！兇手可能是AirPods Pro 3一招自查",
-          "url": "https://3c.ltn.com.tw/news/68844"
-        },
-        {
-          "source": "科技新報",
-          "title": "iPhone儲存空間莫名消失？元兇可能是AirPods Pro 3",
-          "url": "https://ccc.technews.tw/2026/12/30/airpods-pro-3-iphone-storage/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "美國攻擊古巴　聯合國秘書長籲停止軍事行動",
-      "summary": [
-        "經濟日報：美國攻擊古巴　聯合國秘書長籲停止軍事行動",
-        "自由時報：美國攻擊古巴　聯合國秘書長籲停止軍事行動",
-        "ETtoday：美空襲古巴　聯合國秘書長籲停止軍事行動"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美國攻擊古巴　聯合國秘書長籲停止軍事行動",
-          "url": "https://money.udn.com/money/story/5599/9969779"
-        },
-        {
-          "source": "自由時報",
-          "title": "美國攻擊古巴　聯合國秘書長籲停止軍事行動",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5687401"
-        },
-        {
-          "source": "ETtoday",
-          "title": "美空襲古巴　聯合國秘書長籲停止軍事行動",
-          "url": "https://www.ettoday.net/news/20261230/3296821.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "國際太空站更換冷卻泵　兩太空人成功完成任務",
       "summary": [
         "自由時報：國際太空站更換冷卻泵　兩太空人成功完成任務",
@@ -115,7 +66,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
       "summary": [
         "自由時報：烏克蘭與多國達協議　將取得新型防空攔截飛彈",
@@ -142,7 +93,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
       "summary": [
         "自由時報：美媒回顧2026憤怒經濟　網友越罵貼文者越賺",
@@ -169,7 +120,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
       "summary": [
         "經濟日報：德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
@@ -196,7 +147,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
       "summary": [
         "自由時報：空軍2架駐美F-16戰機地面滑行碰撞　機體受損人員均安",
@@ -223,7 +174,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
       "summary": [
         "科技新報：黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
@@ -250,7 +201,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
+      "summary": [
+        "自由時報：SpaceX申請美國核准　部署605枚月球通訊衛星",
+        "經濟日報：SpaceX申請美國核准　部署605枚月球通訊衛星"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687410"
+        },
+        {
+          "source": "經濟日報",
+          "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
+          "url": "https://money.udn.com/money/story/5599/9969812"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "《臺北時報》川普傳簡訊後黎智英為臺灣辯護",
       "summary": [
         "自由時報：《臺北時報》川普傳簡訊後黎智英為臺灣辯護",
@@ -269,59 +241,32 @@
           "url": "https://www.ettoday.net/news/20261230/3296987.htm"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "無緣箱根驛傳照樣驚豔！簡子傑帶傷拚出臺灣新紀錄日媒盛讚",
+      "summary": [
+        "ETtoday：無緣箱根驛傳照樣驚豔！簡子傑帶傷拚出臺灣新紀錄日媒盛讚",
+        "自由時報：中職》稱霸臺灣業餘棒壇  日籍投手中田優鬥尋求職棒入場券"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "無緣箱根驛傳照樣驚豔！簡子傑帶傷拚出臺灣新紀錄日媒盛讚",
+          "url": "https://sports.ettoday.net/news/3296736"
+        },
+        {
+          "source": "自由時報",
+          "title": "中職》稱霸臺灣業餘棒壇  日籍投手中田優鬥尋求職棒入場券",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5687711"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "谷歌稱攻擊者在網路漏洞中竊取了 Gemini AI 模型的程式碼",
-      "summary": [
-        "CNBC：谷歌稱攻擊者在網路漏洞中竊取了 Gemini AI 模型的程式碼",
-        "Bloomberg Tech：竊客竊取了 Google Gemini AI 程式碼",
-        "Nikkei Asia：谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "谷歌稱攻擊者在網路漏洞中竊取了 Gemini AI 模型的程式碼",
-          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "竊客竊取了 Google Gemini AI 程式碼",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTi1Dc2dPMTdtT2t3eEpMTF91MjUxajI4ZUR5ODJUc3lTN2dCQjBOSGtJUlRnT3RieGZoUHhjTFhKd1BkXzV4NzRGRTlHN0V1d2dsYUF0cmN0d1BuYXNCTU1LOXJIU2g1LUZhaXpNSGRRRUFMRlVGc1NiNlpJRHVDUS00dWNLTXFUYTlqRkhUQVctUmo4b3BUUTNJRXVZUjdUbnE5UFRKTGEyTkpUalFCZU84VnlCX2xWZk5ReHNmb0xXM2I0T3dRdld0cm8zREp6aHc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "美國眾議院專家小組將於 2 月與領先的人工智慧高層舉行聽證會",
-      "summary": [
-        "Investing.com：美國眾議院專家小組將於 2 月與領先的人工智慧高層舉行聽證會",
-        "The Guardian：馬斯克、祖克柏、奧特曼、阿莫代將出席美國國會人工智慧聽證會"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "美國眾議院專家小組將於 2 月與領先的人工智慧高層舉行聽證會",
-          "url": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260"
-        },
-        {
-          "source": "The Guardian",
-          "title": "馬斯克、祖克柏、奧特曼、阿莫代將出席美國國會人工智慧聽證會",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "美國東北部暴風雨造成三人死亡，西岸準備迎接更惡劣的天氣",
       "summary": [
         "BBC World：美國東北部暴風雨造成三人死亡，西岸準備迎接更惡劣的天氣",
@@ -342,7 +287,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "SpaceX 要求啟動月球通訊衛星網路",
       "summary": [
         "Bloomberg Tech：SpaceX 要求啟動月球通訊衛星網路",
@@ -363,7 +308,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "法院暫停 Kalshi 和 Coinbase 上的單一股票永續交易",
       "summary": [
         "Bloomberg Markets：法院暫停 Kalshi 和 Coinbase 上的單一股票永續交易",
@@ -384,17 +329,17 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
+      "rank": 4,
+      "title": "SpaceX股價在FCC競標605衛星Lunarlink網路後上漲",
       "summary": [
-        "Investing.com：SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
+        "Investing.com：SpaceX股價在FCC競標605衛星Lunarlink網路後上漲",
         "Yahoo Finance：SpaceX 尋求批准將類似星鏈的網路帶上月球後股價上漲"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Investing.com",
-          "title": "SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
+          "title": "SpaceX股價在FCC競標605衛星Lunarlink網路後上漲",
           "url": "https://www.investing.com/news/stock-market-news/spacex-shares-climb-after-filing-fcc-bid-for-605satellite-lunarlink-network-5106353"
         },
         {
@@ -405,7 +350,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "聯合國秘書長、美國盟友和競爭對手在緊急會議上批評古巴攻擊",
       "summary": [
         "Washington Post：聯合國秘書長、美國盟友和競爭對手在緊急會議上批評古巴攻擊",
@@ -426,7 +371,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "俄羅斯和中國譴責美國對古巴的攻擊",
       "summary": [
         "Nikkei Asia：俄羅斯和中國譴責美國對古巴的攻擊",
@@ -447,7 +392,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "伊隆馬斯克否認 SpaceXSI 在人工智慧硬體方面從 Nvidia 獲得折扣——執行長表示，“我們支付的價格與其他公司相同”，但沒有提及其他可能的福利",
       "summary": [
         "Tom's Hardware：伊隆馬斯克否認 SpaceXSI 在人工智慧硬體方面從 Nvidia 獲得折扣——執行長表示，“我們支付的價格與其他公司相同”，但沒有提及其他可能的福利",
@@ -468,7 +413,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "title": "竊客竊取了 Google Gemini AI 程式碼",
+      "summary": [
+        "Bloomberg Tech：竊客竊取了 Google Gemini AI 程式碼",
+        "Nikkei Asia：谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "竊客竊取了 Google Gemini AI 程式碼",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTi1Dc2dPMTdtT2t3eEpMTF91MjUxajI4ZUR5ODJUc3lTN2dCQjBOSGtJUlRnT3RieGZoUHhjTFhKd1BkXzV4NzRGRTlHN0V1d2dsYUF0cmN0d1BuYXNCTU1LOXJIU2g1LUZhaXpNSGRRRUFMRlVGc1NiNlpJRHVDUS00dWNLTXFUYTlqRkhUQVctUmo4b3BUUTNJRXVZUjdUbnE5UFRKTGEyTkpUalFCZU84VnlCX2xWZk5ReHNmb0xXM2I0T3dRdld0cm8zREp6aHc?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "川普的古巴襲擊對中國的臺灣計畫意味著什麼",
       "summary": [
         "CNBC：川普的古巴襲擊對中國的臺灣計畫意味著什麼",
@@ -485,6 +451,27 @@
           "source": "BBC中文",
           "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
           "url": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "臺灣問題：“特朗普不斷向中國讓步，習近平取得重要外交勝利”",
+      "summary": [
+        "法廣RFI：臺灣問題：“特朗普不斷向中國讓步，習近平取得重要外交勝利”",
+        "紐約時報中文：川普打擊古巴或助推北京對臺灣武力威懾- 紐約時報中文網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "臺灣問題：“特朗普不斷向中國讓步，習近平取得重要外交勝利”",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E4%B8%96%E7%95%8C%E5%A0%B1/20261229-%E5%8F%B0%E7%81%A3%E5%95%8F%E9%A1%8C-%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8D%E6%96%B7%E5%90%91%E4%B8%AD%E5%9C%8B%E8%AE%93%E6%AD%A5%EF%BC%8C%E7%BF%92%E8%BF%91%E5%B9%B3%E5%8F%96%E5%BE%97%E9%87%8D%E8%A6%81%E5%A4%96%E4%BA%A4%E5%8B%9D%E5%88%A9"
+        },
+        {
+          "source": "紐約時報中文",
+          "title": "川普打擊古巴或助推北京對臺灣武力威懾- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oTTM4VHh4a0o4aU1nSUNSRG1MQXFCZWpuVnJxMWNra095VjR4bklHd1FOZ0tURHJaVERsSzZZSEtJbXVoRkREZTIwVFBTdzhWS0N6NS1UNGpxbVlaQWl4ZGJnWUc3WHJ5SFp3UEtkTU1iXzZ2SC1wQjB3?oc=5"
         }
       ]
     }
