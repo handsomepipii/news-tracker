@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 17:26",
+  "updated_at": "2026-12-30 17:56",
   "taiwan": [
     {
       "rank": 1,
@@ -67,19 +67,14 @@
     },
     {
       "rank": 3,
-      "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+      "title": "MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
       "summary": [
-        "科技新報：MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
         "ETtoday：MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
-        "數位時代：MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中"
+        "數位時代：MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中",
+        "自由時報：MyData逾45萬筆戶籍資料外洩 內政部：可申請變更身分證字號"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
-        {
-          "source": "科技新報",
-          "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
-          "url": "https://infosecu.technews.tw/2026/12/29/mydata-security-breach-moda-household-records-downloaded/"
-        },
         {
           "source": "ETtoday",
           "title": "MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
@@ -89,6 +84,16 @@
           "source": "數位時代",
           "title": "MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQck1fRXZYTWxlSW40RVRLTmJJSUVOcmJhVGJBYm1Bbmd4UjEybFlRWFpfb2xQNVFLRGZrRTNWOU5JMmlZel9QSGFzcGN4TnVjUTYyQ1BMQ1YxQktjS1YzRW9mTlhyYTJkNGVDWjdCSGctQkE5WnhNbzBNZmZidFdMWXJfZlI?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "MyData逾45萬筆戶籍資料外洩 內政部：可申請變更身分證字號",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688236"
+        },
+        {
+          "source": "iThome",
+          "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+          "url": "https://www.ithome.com.tw/news/181805"
         }
       ]
     },
@@ -333,48 +338,6 @@
     },
     {
       "rank": 3,
-      "title": "竊客竊取了 Google Gemini AI 程式碼",
-      "summary": [
-        "Bloomberg Tech：竊客竊取了 Google Gemini AI 程式碼",
-        "Nikkei Asia：谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "竊客竊取了 Google Gemini AI 程式碼",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTi1Dc2dPMTdtT2t3eEpMTF91MjUxajI4ZUR5ODJUc3lTN2dCQjBOSGtJUlRnT3RieGZoUHhjTFhKd1BkXzV4NzRGRTlHN0V1d2dsYUF0cmN0d1BuYXNCTU1LOXJIU2g1LUZhaXpNSGRRRUFMRlVGc1NiNlpJRHVDUS00dWNLTXFUYTlqRkhUQVctUmo4b3BUUTNJRXVZUjdUbnE5UFRKTGEyTkpUalFCZU84VnlCX2xWZk5ReHNmb0xXM2I0T3dRdld0cm8zREp6aHc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "川普的古巴襲擊對中國的臺灣計畫意味著什麼",
-      "summary": [
-        "CNBC：川普的古巴襲擊對中國的臺灣計畫意味著什麼",
-        "BBC中文：美國轟炸古巴如何影響中國在拉美戰略部署？"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "川普的古巴襲擊對中國的臺灣計畫意味著什麼",
-          "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
-        },
-        {
-          "source": "BBC中文",
-          "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
-          "url": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "日本股市遭遇十多年來上市最糟糕的一年",
       "summary": [
         "Financial Times：日本股市遭遇十多年來上市最糟糕的一年",
@@ -395,7 +358,28 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "title": "聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
+      "summary": [
+        "CNBC：聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
+        "法廣RFI：特朗普稱美古保持密切接觸　安理會幾乎一致譴責美軍空襲古巴"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
+          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "特朗普稱美古保持密切接觸　安理會幾乎一致譴責美軍空襲古巴",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261230-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E7%BE%8E%E5%8F%A4%E4%BF%9D%E6%8C%81%E5%AF%86%E5%88%87%E6%8E%A5%E8%A7%B8-%E5%AE%89%E7%90%86%E6%9C%83%E5%B9%BE%E4%B9%8E%E4%B8%80%E8%87%B4%E8%AD%B4%E8%B2%AC%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
       "summary": [
         "Investing.com：甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
@@ -416,7 +400,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
       "summary": [
         "BBC中文：蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
@@ -437,7 +421,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
       "summary": [
         "The Guardian：聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
@@ -458,7 +442,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "印度頂級煉油廠將所有美元購買轉向公開市場",
       "summary": [
         "Bloomberg Markets：印度頂級煉油廠將所有美元購買轉向公開市場",
@@ -479,7 +463,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
       "summary": [
         "Investing.com：利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
@@ -496,6 +480,27 @@
           "source": "Bloomberg Markets",
           "title": "利潔時以高達 4.25 億美元和解大部分嬰兒配方奶粉索賠",
           "url": "https://www.bloomberg.com/news/articles/2026-12-30/reckitt-settles-most-baby-formula-claims-for-up-to-425-million"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
+      "summary": [
+        "Bloomberg Tech：SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
+        "Investing.com：SK 海力士將在 2028 年之前購買價值 69 億美元的 ASML DUV 掃描器"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "SK 海力士計畫斥資 70 億美元購買 ASML 晶片製造裝置",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear"
+        },
+        {
+          "source": "Investing.com",
+          "title": "SK 海力士將在 2028 年之前購買價值 69 億美元的 ASML DUV 掃描器",
+          "url": "https://www.investing.com/news/stock-market-news/sk-hynix-to-buy-69-billion-of-asml-duv-scanners-through-2028-5107144"
         }
       ]
     }
