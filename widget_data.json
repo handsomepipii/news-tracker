@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 06:28",
+  "updated_at": "2026-12-31 06:56",
   "taiwan": [
     {
       "rank": 1,
@@ -45,27 +45,6 @@
     },
     {
       "rank": 3,
-      "title": "「小水滴」敲碗成功！吳音寧出戰彰化立委補選 請辭拚了",
-      "summary": [
-        "自由時報：「小水滴」敲碗成功！吳音寧出戰彰化立委補選 請辭拚了",
-        "ETtoday：快訊／濁水溪女兒回來了！吳音寧火速辭官　接棒陳素月立委補選"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "「小水滴」敲碗成功！吳音寧出戰彰化立委補選 請辭拚了",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688298"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／濁水溪女兒回來了！吳音寧火速辭官　接棒陳素月立委補選",
-          "url": "https://www.ettoday.net/news/20261230/3297384.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
       "summary": [
         "自由時報：臺灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊",
@@ -86,7 +65,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "歐盟停購俄羅斯天然氣考驗適應韌性　俄轉向亞洲市場",
       "summary": [
         "經濟日報：歐盟停購俄羅斯天然氣考驗適應韌性　俄轉向亞洲市場",
@@ -103,6 +82,27 @@
           "source": "自由時報",
           "title": "歐盟停購俄羅斯天然氣考驗適應韌性　俄轉向亞洲市場",
           "url": "https://ec.ltn.com.tw/article/breakingnews/5688355"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Meta AI 負責人就貶低人類智力的言論道歉 坦承措辭愚蠢至極",
+      "summary": [
+        "經濟日報：Meta AI 負責人就貶低人類智力的言論道歉 坦承措辭愚蠢至極",
+        "財訊：Meta AI主管批人類「智障」！錄音外流急發文認「這1點」失當：非常愚蠢"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "Meta AI 負責人就貶低人類智力的言論道歉 坦承措辭愚蠢至極",
+          "url": "https://money.udn.com/money/story/5599/9970895"
+        },
+        {
+          "source": "財訊",
+          "title": "Meta AI主管批人類「智障」！錄音外流急發文認「這1點」失當：非常愚蠢",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zUlRTeWd0Wl9XbDY3UGl6amdlQUpqa29ZNHN1WHJpNnY1MGNNZW5UUFc5OXVvWXR2UXFUMlBrSmlBTzZnSHdWTFpSYU5qZ25HUkRQcTU4Vk16NXQzUFNKd2hpTWxSbW95dC1vblhCZUhRUGlNU0dlYmNzbw?oc=5"
         }
       ]
     },
@@ -129,6 +129,27 @@
     },
     {
       "rank": 7,
+      "title": "臺中立委補選綠營徵召劉方慈　何欣純：全力輔選",
+      "summary": [
+        "自由時報：臺中立委補選綠營徵召劉方慈　何欣純：全力輔選",
+        "ETtoday：快訊／濁水溪女兒回來了！吳音寧火速辭官　接棒陳素月立委補選"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺中立委補選綠營徵召劉方慈　何欣純：全力輔選",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5688390"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／濁水溪女兒回來了！吳音寧火速辭官　接棒陳素月立委補選",
+          "url": "https://www.ettoday.net/news/20261230/3297384.htm"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "蔡英文、蔡康永罕見合體！小英親喊「康永」 雙蔡同框了",
       "summary": [
         "自由時報：蔡英文、蔡康永罕見合體！小英親喊「康永」 雙蔡同框了",
@@ -149,7 +170,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "俄軍發射逾50枚飛彈攻烏　克利福洛停電數百礦工受困",
       "summary": [
         "自由時報：俄軍發射逾50枚飛彈攻烏　克利福洛停電數百礦工受困",
@@ -170,7 +191,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "知名經濟學家馬凱辭世  享壽83歲 告別式時間曝光",
       "summary": [
         "自由時報：知名經濟學家馬凱辭世  享壽83歲 告別式時間曝光",
@@ -187,27 +208,6 @@
           "source": "今周刊",
           "title": "經濟學家馬凱10天前辭世，享壽83歲…提倡「慈悲資本主義」、認企業毀壞世界的元兇：該讓員工感到幸福",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeW9lQWMyTGhYY3hnbGtYcl9UckRlZ3F4eEVUSzBTai1IMWU5bFpKNHVhQlExbS1oOUQ4XzF4UXpHcmlreFhjV25wOXNQUmtzLW83NDdzS1ZsakZRdjRLVW85YkZoRXhZckFwRG54WTI0WGJqcG53ZTJmTmwxNzJ6dg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "雅加達輕軌運量年增58%　2027年續推路線延伸工程",
-      "summary": [
-        "自由時報：雅加達輕軌運量年增58%　2027年續推路線延伸工程",
-        "經濟日報：雅加達輕軌運量年增58%　2027年續推路線延伸工程"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "雅加達輕軌運量年增58%　2027年續推路線延伸工程",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688434"
-        },
-        {
-          "source": "經濟日報",
-          "title": "雅加達輕軌運量年增58%　2027年續推路線延伸工程",
-          "url": "https://money.udn.com/money/story/5599/9971791"
         }
       ]
     }
@@ -269,27 +269,6 @@
     },
     {
       "rank": 3,
-      "title": "網路攻擊者竊取與Google Gemini AI 模型相關的程式碼",
-      "summary": [
-        "The Guardian：網路攻擊者竊取與Google Gemini AI 模型相關的程式碼",
-        "Bloomberg Tech：駭客竊取 Gemini AI 程式碼，驚動安全專家"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "網路攻擊者竊取與Google Gemini AI 模型相關的程式碼",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "駭客竊取 Gemini AI 程式碼，驚動安全專家",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "俄羅斯和烏克蘭在新年停火前發動致命攻擊",
       "summary": [
         "BBC World：俄羅斯和烏克蘭在新年停火前發動致命攻擊",
@@ -310,7 +289,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "法國總理稱遭遇前所未有網路攻擊浪潮　加速強化政府資安防護",
       "summary": [
         "法廣RFI：法國總理稱遭遇前所未有網路攻擊浪潮　加速強化政府資安防護",
@@ -331,7 +310,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "烏克蘭戰爭簡報：新年停火前俄羅斯空襲基輔",
       "summary": [
         "The Guardian：烏克蘭戰爭簡報：新年停火前俄羅斯空襲基輔",
@@ -352,7 +331,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "意見 |川普可恥的掠奪委內瑞拉石油",
       "summary": [
         "Washington Post：意見 |川普可恥的掠奪委內瑞拉石油",
@@ -373,7 +352,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "古巴總統表示，美國襲擊後他不會“跪在帝國面前”",
       "summary": [
         "Financial Times：古巴總統表示，美國襲擊後他不會“跪在帝國面前”",
@@ -394,7 +373,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "SpaceX股價下跌，先前有媒體該公司利用Anthropic的人工智慧Grok",
       "summary": [
         "Investing.com：SpaceX股價下跌，先前有媒體該公司利用Anthropic的人工智慧Grok",
@@ -415,7 +394,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "古馳母公司執行長為稱顧客「瘋子」道歉",
       "summary": [
         "Bloomberg Markets：古馳母公司執行長為稱顧客「瘋子」道歉",
@@ -432,6 +411,21 @@
           "source": "法廣RFI",
           "title": "因將古馳頂級客戶比作“可不斷擠奶的奶牛”，開雲集團CEO公開道歉",
           "url": "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20261230-%E5%9B%A0%E5%B0%87%E5%8F%A4%E9%A6%B3%E9%A0%82%E7%B4%9A%E5%AE%A2%E6%88%B6%E6%AF%94%E4%BD%9C-%E5%8F%AF%E4%B8%8D%E6%96%B7%E6%93%A0%E5%A5%B6%E7%9A%84%E5%A5%B6%E7%89%9B-%EF%BC%8C%E9%96%8B%E9%9B%B2%E9%9B%86%E5%9C%98ceo%E5%85%AC%E9%96%8B%E9%81%93%E6%AD%89"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "為什麼今天SharonAI的股票大漲？",
+      "summary": [
+        "Investing.com：為什麼今天SharonAI的股票大漲？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼今天SharonAI的股票大漲？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-sharonai-stock-surging-today-93CH-5107308"
         }
       ]
     }
