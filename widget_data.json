@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-30 19:27",
+  "updated_at": "2026-12-30 19:57",
   "taiwan": [
     {
       "rank": 1,
+      "title": "SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
+      "summary": [
+        "經濟日報：SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
+        "自由時報：SpaceX佈局月球通訊網　605枚衛星支援未來太空任務",
+        "iThome：SpaceX申請部署605顆Lunarlink衛星，打造地球與月球間的高速通訊網路"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
+          "url": "https://money.udn.com/money/story/5599/9969972"
+        },
+        {
+          "source": "自由時報",
+          "title": "SpaceX佈局月球通訊網　605枚衛星支援未來太空任務",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687813"
+        },
+        {
+          "source": "iThome",
+          "title": "SpaceX申請部署605顆Lunarlink衛星，打造地球與月球間的高速通訊網路",
+          "url": "https://www.ithome.com.tw/news/181807"
+        },
+        {
+          "source": "中時新聞",
+          "title": "《國際產業》月球版「星鏈」！SpaceX申請發射605顆衛星- 國際",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XT0FVSVpYQnB5TzRXWjBOVUlMTWF2VllKQmhuWnF1SkpqaHM1UExTUDFLZnUyM3ZUUkNJNU9WeXhLQzZNRzY5b3huNjFvakpSVTNNYjNwTDNnelZIdV81WHlhOVB0VElvNUE?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Google證實遭駭！耶誕假期兩款Gemini 4模型程式碼副本遭竊",
       "summary": [
         "自由時報：Google證實遭駭！耶誕假期兩款Gemini 4模型程式碼副本遭竊",
@@ -34,7 +66,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
       "summary": [
         "科技新報：MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
@@ -62,38 +94,6 @@
           "source": "iThome",
           "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
           "url": "https://www.ithome.com.tw/news/181805"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
-      "summary": [
-        "經濟日報：SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
-        "自由時報：SpaceX佈局月球通訊網　605枚衛星支援未來太空任務",
-        "iThome：SpaceX申請部署605顆Lunarlink衛星，打造地球與月球間的高速通訊網路"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "SpaceX 月球計畫曝光！605顆衛星之外 馬斯克還有更大野心",
-          "url": "https://money.udn.com/money/story/5599/9969972"
-        },
-        {
-          "source": "自由時報",
-          "title": "SpaceX佈局月球通訊網　605枚衛星支援未來太空任務",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687813"
-        },
-        {
-          "source": "iThome",
-          "title": "SpaceX申請部署605顆Lunarlink衛星，打造地球與月球間的高速通訊網路",
-          "url": "https://www.ithome.com.tw/news/181807"
-        },
-        {
-          "source": "中時新聞",
-          "title": "《國際產業》月球版「星鏈」！SpaceX申請發射605顆衛星- 國際",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XT0FVSVpYQnB5TzRXWjBOVUlMTWF2VllKQmhuWnF1SkpqaHM1UExTUDFLZnUyM3ZUUkNJNU9WeXhLQzZNRzY5b3huNjFvakpSVTNNYjNwTDNnelZIdV81WHlhOVB0VElvNUE?oc=5"
         }
       ]
     },
@@ -261,28 +261,28 @@
     },
     {
       "rank": 10,
-      "title": "日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
+      "title": "「如果我是臺灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
       "summary": [
-        "自由時報：日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
-        "經濟日報：日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
-        "科技新報：日本動物咖啡廳遭調查，水獺、貓頭鷹成焦點"
+        "自由時報：「如果我是臺灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
+        "經濟日報：攻擊古巴是川普的魯莽之舉？美國將帶給世界巨大的戰爭風險",
+        "轉角國際：Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施"
       ],
       "media_count": 3,
       "links": [
         {
           "source": "自由時報",
-          "title": "日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688077"
+          "title": "「如果我是臺灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5687599"
         },
         {
           "source": "經濟日報",
-          "title": "日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
-          "url": "https://money.udn.com/money/story/5599/9971167"
+          "title": "攻擊古巴是川普的魯莽之舉？美國將帶給世界巨大的戰爭風險",
+          "url": "https://money.udn.com/money/story/120769/9970304"
         },
         {
-          "source": "科技新報",
-          "title": "日本動物咖啡廳遭調查，水獺、貓頭鷹成焦點",
-          "url": "https://technews.tw/2026/12/30/japan-animal-cafes-investigated-otters-owls/"
+          "source": "轉角國際",
+          "title": "Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04R3NqR2FtOC1LeFpDQjE5RC1oeDNnR3RkTzF2WjB6amZORE5meDdiMkc2elZ5OFBCT21wYW5FZ2VqaFZ0eUxnYzBvbk82UHZYYnVWTTkxRnhuMjBoN0V2T0FIb2UtQdIBa0FVX3lxTE0yTmgtZ3ZSWnJmdl9zTTRMZEUtdmR5V2E2NklNbnF3bVNPSXdibk92Ni1HY3E1NVVsQV9KTjdIQ2FnWDR5VjBIcHNOLTlmWGVicGJ5NExlaDd0U2xUYjZSU3E5S1c1akNzSkow?oc=5"
         }
       ]
     }
@@ -290,6 +290,33 @@
   "global": [
     {
       "rank": 1,
+      "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
+      "summary": [
+        "Bloomberg Tech：韓國阻止 Naver 收購頂級加密貨幣交易所",
+        "Investing.com：韓國阻止 Naver 以 110 億美元收購加密貨幣交易所營運商",
+        "Yahoo Finance：韓國阻止 Naver 收購頂級加密貨幣交易所"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange"
+        },
+        {
+          "source": "Investing.com",
+          "title": "韓國阻止 Naver 以 110 億美元收購加密貨幣交易所營運商",
+          "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmFTZ2VKVUFoYmpGVmpEX1JsMVNtWWVrTWwyLW1HUEg1bHRoLTltR1NRV01zenNoVnVXN0xFaGJaVVdQX3lINGVvb3FNMGpnOE9zSjhtdVhvaHBsNmpVN2t4MEpaVWxUWGdTd2ZhX0d5RzhpN0dQQ3FKbVI4b3JCdkdSUkdIbUswbnNlanlYUVJKZTFBTXVUNG1mNkJicWs?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
       "summary": [
         "NHK新聞：北韓領導人金正恩批評對古巴的襲擊，但對美國總統有“好感”",
@@ -316,27 +343,6 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
-      "summary": [
-        "Bloomberg Tech：韓國阻止 Naver 收購頂級加密貨幣交易所",
-        "Investing.com：韓國阻止 Naver 以 110 億美元收購加密貨幣交易所營運商"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Tech",
-          "title": "韓國阻止 Naver 收購頂級加密貨幣交易所",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange"
-        },
-        {
-          "source": "Investing.com",
-          "title": "韓國阻止 Naver 以 110 億美元收購加密貨幣交易所營運商",
-          "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081"
-        }
-      ]
-    },
-    {
       "rank": 3,
       "title": "谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
       "summary": [
@@ -359,6 +365,27 @@
     },
     {
       "rank": 4,
+      "title": "谷歌稱尖端人工智慧程式碼在聖誕節駭客攻擊中被盜",
+      "summary": [
+        "BBC World：谷歌稱尖端人工智慧程式碼在聖誕節駭客攻擊中被盜",
+        "法廣RFI：谷歌兩款AI模型程式碼遭駭客竊取　專家憂技術外洩風險"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "谷歌稱尖端人工智慧程式碼在聖誕節駭客攻擊中被盜",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "谷歌兩款AI模型程式碼遭駭客竊取　專家憂技術外洩風險",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261230-%E8%B0%B7%E6%AD%8C%E5%85%A9%E6%AC%BEai%E6%A8%A1%E5%9E%8B%E4%BB%A3%E7%A2%BC%E9%81%AD%E9%BB%91%E5%AE%A2%E7%AB%8A%E5%8F%96-%E5%B0%88%E5%AE%B6%E6%86%82%E6%8A%80%E8%A1%93%E5%A4%96%E6%B3%84%E9%A2%A8%E9%9A%AA"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "日本股市遭遇十多年來上市最糟糕的一年",
       "summary": [
         "Financial Times：日本股市遭遇十多年來上市最糟糕的一年",
@@ -379,7 +406,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
       "summary": [
         "CNBC：聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
@@ -400,7 +427,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
       "summary": [
         "Investing.com：甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
@@ -421,7 +448,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
       "summary": [
         "BBC中文：蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
@@ -442,7 +469,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
       "summary": [
         "The Guardian：聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
@@ -463,7 +490,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "印度頂級煉油廠將所有美元購買轉向公開市場",
       "summary": [
         "Bloomberg Markets：印度頂級煉油廠將所有美元購買轉向公開市場",
@@ -480,27 +507,6 @@
           "source": "Investing.com",
           "title": "印度最大的國有煉油廠將所有美元購買轉向公開市場",
           "url": "https://www.investing.com/news/stock-market-news/indias-top-state-refiners-shift-all-dollar-buying-to-open-market--bloomberg-5107113"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
-      "summary": [
-        "Investing.com：利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
-        "Bloomberg Markets：利潔時以高達 4.25 億美元和解大部分嬰兒配方奶粉索賠"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "利潔時將支付高達 4.25 億美元以了結超過 15,000 起美國嬰兒配方奶粉索賠",
-          "url": "https://www.investing.com/news/stock-market-news/reckitt-to-pay-up-to-425-million-to-settle-major-us-baby-formula-claims-5107116"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "利潔時以高達 4.25 億美元和解大部分嬰兒配方奶粉索賠",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/reckitt-settles-most-baby-formula-claims-for-up-to-425-million"
         }
       ]
     }
