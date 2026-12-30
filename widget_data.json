@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-30 08:58",
+  "updated_at": "2026-12-30 09:26",
   "taiwan": [
     {
       "rank": 1,
+      "title": "從農民、K型經濟到Lisa　亞洲今年遭遇好壞排行榜",
+      "summary": [
+        "自由時報：從農民、K型經濟到Lisa　亞洲今年遭遇好壞排行榜",
+        "經濟日報：從農民、K型經濟到Lisa　亞洲今年遭遇好壞排行榜",
+        "科技新報：從農民、K 型經濟到 Lisa，亞洲今年遭遇好壞排行榜"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "從農民、K型經濟到Lisa　亞洲今年遭遇好壞排行榜",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5687343"
+        },
+        {
+          "source": "經濟日報",
+          "title": "從農民、K型經濟到Lisa　亞洲今年遭遇好壞排行榜",
+          "url": "https://money.udn.com/money/story/5599/9969559"
+        },
+        {
+          "source": "科技新報",
+          "title": "從農民、K 型經濟到 Lisa，亞洲今年遭遇好壞排行榜",
+          "url": "https://technews.tw/2026/12/30/asia-best-worst-ranking-farmers-k-shaped-economy-lisa/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "美國攻擊古巴　聯合國秘書長籲停止軍事行動",
       "summary": [
         "經濟日報：美國攻擊古巴　聯合國秘書長籲停止軍事行動",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
       "summary": [
         "自由時報：烏克蘭與多國達協議　將取得新型防空攔截飛彈",
@@ -56,44 +83,23 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "沈榮欽國際視野》川普貼文將臺灣置於中國之下",
+      "rank": 4,
+      "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
       "summary": [
-        "自由時報：沈榮欽國際視野》川普貼文將臺灣置於中國之下",
-        "風傳媒：川普9天2度把臺灣說成中國 民眾黨轟賴政府只會喊「臺灣就是臺灣」：該硬起來了 | 蕭宥宸 | 新聞"
+        "自由時報：Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+        "經濟日報：Google資料外洩　駭客竊取兩款Gemini模型程式碼"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "自由時報",
-          "title": "沈榮欽國際視野》川普貼文將臺灣置於中國之下",
-          "url": "https://talk.ltn.com.tw/article/breakingnews/5685831"
+          "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687407"
         },
-        {
-          "source": "風傳媒",
-          "title": "川普9天2度把臺灣說成中國 民眾黨轟賴政府只會喊「臺灣就是臺灣」：該硬起來了 | 蕭宥宸 | 新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hWUZCT1k3NWFDamFIeHllSEhCdVo0a1VJeWdRYV9CYUlsOG9GMW42enduZENJZlo1a0VnMFFubzNFSEpZWVlIQVVwUW5DZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "美軍空襲後　古巴知名異議人士遭拘留",
-      "summary": [
-        "經濟日報：美軍空襲後　古巴知名異議人士遭拘留",
-        "自由時報：古巴遭美軍空襲後火速逮人 異議人士奎斯塔下落不明"
-      ],
-      "media_count": 2,
-      "links": [
         {
           "source": "經濟日報",
-          "title": "美軍空襲後　古巴知名異議人士遭拘留",
-          "url": "https://money.udn.com/money/story/5599/9969468"
-        },
-        {
-          "source": "自由時報",
-          "title": "古巴遭美軍空襲後火速逮人 異議人士奎斯塔下落不明",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5687307"
+          "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+          "url": "https://money.udn.com/money/story/5599/9969795"
         }
       ]
     },
@@ -120,6 +126,27 @@
     },
     {
       "rank": 6,
+      "title": "川普9天2度把臺灣說成中國 民眾黨轟賴政府只會喊「臺灣就是臺灣」：該硬起來了 | 蕭宥宸 | 新聞",
+      "summary": [
+        "風傳媒：川普9天2度把臺灣說成中國 民眾黨轟賴政府只會喊「臺灣就是臺灣」：該硬起來了 | 蕭宥宸 | 新聞",
+        "自由時報：《臺北時報》川普傳簡訊後黎智英為臺灣辯護"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "風傳媒",
+          "title": "川普9天2度把臺灣說成中國 民眾黨轟賴政府只會喊「臺灣就是臺灣」：該硬起來了 | 蕭宥宸 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hWUZCT1k3NWFDamFIeHllSEhCdVo0a1VJeWdRYV9CYUlsOG9GMW42enduZENJZlo1a0VnMFFubzNFSEpZWVlIQVVwUW5DZw?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "《臺北時報》川普傳簡訊後黎智英為臺灣辯護",
+          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5687338"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "行李轉盤等嘸行李「旅客苦等逾2小時」 桃機：地勤人力吃緊",
       "summary": [
         "自由時報：行李轉盤等嘸行李「旅客苦等逾2小時」 桃機：地勤人力吃緊",
@@ -140,7 +167,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "「底線就是照我們說的做！」川普藉空襲古巴重啟砲艦外交",
       "summary": [
         "自由時報：「底線就是照我們說的做！」川普藉空襲古巴重啟砲艦外交",
@@ -157,27 +184,6 @@
           "source": "經濟日報",
           "title": "川普攻擊古巴陷外交孤立！美大使安理會強硬反駁：下令太對了",
           "url": "https://money.udn.com/money/story/5599/9969933"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
-      "summary": [
-        "自由時報：Google資料外洩　駭客竊取兩款Gemini模型程式碼",
-        "經濟日報：Google資料外洩　駭客竊取兩款Gemini模型程式碼"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5687407"
-        },
-        {
-          "source": "經濟日報",
-          "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
-          "url": "https://money.udn.com/money/story/5599/9969795"
         }
       ]
     },
@@ -204,22 +210,22 @@
     },
     {
       "rank": 10,
-      "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
+      "title": "我空軍兩架F-16戰機 美國亞利桑那基地追撞｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
       "summary": [
-        "自由時報：美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
-        "經濟日報：美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀"
+        "TVBS新聞：我空軍兩架F-16戰機 美國亞利桑那基地追撞｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+        "經濟日報：美亞利桑那2架F-16停機坪相撞起火　飛行員隸屬單位待查"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5687291"
+          "source": "TVBS新聞",
+          "title": "我空軍兩架F-16戰機 美國亞利桑那基地追撞｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFMDZ6aF9nLW1RTjVOaURMUDFSV0ZEek9pMUpFdUhRc1ZZY2JIYkZNREcxNFRNSnlWaGtxVGl6Rlg0QTdlaGRmczhlVDRaUVNSTTRoOHR3?oc=5"
         },
         {
           "source": "經濟日報",
-          "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
-          "url": "https://money.udn.com/money/story/5599/9969441"
+          "title": "美亞利桑那2架F-16停機坪相撞起火　飛行員隸屬單位待查",
+          "url": "https://money.udn.com/money/story/5599/9969968"
         }
       ]
     }
@@ -257,61 +263,13 @@
         },
         {
           "source": "Nikkei Asia",
-          "title": "Google says hacker stole code of two Gemini AI models in data breach",
+          "title": "谷歌稱駭客在資料外洩中竊取了兩個 Gemini AI 模型的程式碼",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTi1Dc2dPMTdtT2t3eEpMTF91MjUxajI4ZUR5ODJUc3lTN2dCQjBOSGtJUlRnT3RieGZoUHhjTFhKd1BkXzV4NzRGRTlHN0V1d2dsYUF0cmN0d1BuYXNCTU1LOXJIU2g1LUZhaXpNSGRRRUFMRlVGc1NiNlpJRHVDUS00dWNLTXFUYTlqRkhUQVctUmo4b3BUUTNJRXVZUjdUbnE5UFRKTGEyTkpUalFCZU84VnlCX2xWZk5ReHNmb0xXM2I0T3dRdld0cm8zREp6aHc?oc=5"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "在聯合國緊急會議上遭到中國和俄羅斯的猛烈批評後，美國為對古巴的攻擊辯護",
-      "summary": [
-        "BBC World：在聯合國緊急會議上遭到中國和俄羅斯的猛烈批評後，美國為對古巴的攻擊辯護",
-        "Nikkei Asia：俄羅斯和中國譴責美國對古巴的攻擊",
-        "Financial Times：第一財經：俄羅斯和中國在聯合國緊急會議上譴責川普對古巴的攻擊"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "在聯合國緊急會議上遭到中國和俄羅斯的猛烈批評後，美國為對古巴的攻擊辯護",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "俄羅斯和中國譴責美國對古巴的攻擊",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclg2UUw3dWUxb3J0WkpDdWpua28zZ3FHa1ZabFJRbTFFUkdONHhybUgwMGZabWY2dE5VM2hKWTBTQzQwSHFCbktEaFpOazRKeG5UVGlNLWItMUdXWjdUenFfVTIzT01QaDFrVjNycndBbXBqT3dncml1RVV1ZGRid3pPUDJXd3JraVhxU1V4bWZmY3JVZFJsY0RpUE4wRkQzN1E?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "第一財經：俄羅斯和中國在聯合國緊急會議上譴責川普對古巴的攻擊",
-          "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "強風暴襲擊美國東岸 至少三人死亡",
-      "summary": [
-        "The Guardian：強風暴襲擊美國東岸 至少三人死亡",
-        "BBC World：美國東北部暴風雨造成三人死亡，西岸準備迎接更惡劣的天氣"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "強風暴襲擊美國東岸 至少三人死亡",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVFNScGdnRG5CdzVpUkg3OHQySjBlTElHYjhham1LTlU0OGY5bldxZG0tX1p5R1BDVkhGQmZGSGN0cU5YU1NMWTZFQm02V090aURVSmRiU0NpZnpxWFlnSFNwSkk5dlhnMVZoRHN2ZmtablprUUdMYW9JRzh1blE?oc=5"
-        },
-        {
-          "source": "BBC World",
-          "title": "美國東北部暴風雨造成三人死亡，西岸準備迎接更惡劣的天氣",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "古巴政府下一步該怎麼辦？川普的攻擊是否會適得其反？你需要知道什麼",
       "summary": [
         "The Guardian：古巴政府下一步該怎麼辦？川普的攻擊是否會適得其反？你需要知道什麼",
@@ -332,7 +290,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "2026 年是預測市場的關鍵一年。 2027年等待著他們的是什麼",
       "summary": [
         "CNBC：2026 年是預測市場的關鍵一年。 2027年等待著他們的是什麼",
@@ -353,7 +311,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "當局稱，被俄勒岡州警察槍殺的婦女手無寸鐵",
       "summary": [
         "The Guardian：當局稱，被俄勒岡州警察槍殺的婦女手無寸鐵",
@@ -374,7 +332,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "在隱私強烈反對後，Anthropic 終止了桌面上的克勞德資料收集測試",
       "summary": [
         "CNBC：在隱私強烈反對後，Anthropic 終止了桌面上的克勞德資料收集測試",
@@ -391,6 +349,48 @@
           "source": "Yahoo Finance",
           "title": "在隱私批評中，人性化工具取消了克勞德桌面“欺詐預防測試”",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOalVwYUtCeEJ3d0ltWDJDeWlldjdUVzRKaWl5STU3b2JKMi04bl96bDVNQ1R4dC1xZ193RThtdGhvbXBZVmFaZGUtQlZzanMxWEdJLUhISjg5TW1PcGhiamU5WXdKOVZOZXM2SVV5aVRTdUhNN1JkZnFJd0JkbHNXTllRQ3Z3ejZ4bzNyYlRpOHpmZzd0OXFUa29PSUhsMlp6cmtJUlBERVU2STJHSUdORzVvcWptUkNPdWU3VmpDbnV6emh5UVVMdzlKdVc1WVU?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "馬斯克、奧特曼、皮查伊等科技執行長將在美國眾議院人工智慧聽證會上作證",
+      "summary": [
+        "Bloomberg Tech：馬斯克、奧特曼、皮查伊等科技執行長將在美國眾議院人工智慧聽證會上作證",
+        "The Guardian：馬斯克、祖克柏、奧特曼、阿莫代將出席美國國會人工智慧聽證會"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Tech",
+          "title": "馬斯克、奧特曼、皮查伊等科技執行長將在美國眾議院人工智慧聽證會上作證",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+        },
+        {
+          "source": "The Guardian",
+          "title": "馬斯克、祖克柏、奧特曼、阿莫代將出席美國國會人工智慧聽證會",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "美國東北部暴風雨造成三人死亡，西岸準備迎接更惡劣的天氣",
+      "summary": [
+        "BBC World：美國東北部暴風雨造成三人死亡，西岸準備迎接更惡劣的天氣",
+        "The Guardian：東北風暴襲擊美國東岸，強風暴襲擊西部，造成三人死亡"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "美國東北部暴風雨造成三人死亡，西岸準備迎接更惡劣的天氣",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian",
+          "title": "東北風暴襲擊美國東岸，強風暴襲擊西部，造成三人死亡",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTVkQTVhcDVjMFBHMG5GWEF3VHJsNWVLa3A2dHZYeUVtMi04ZUhNbUlTVS0zSzZXYVRYLXJVMDhpbFFFNTdBbFh5QzlWejVGby1HclpHSDE2dGVRclVvVGloeGRHckx6MW9Jdkh6bW81N0NKTC1MZEVuTWp5WjM2dDVlNHhnUmRranc0ZTdhNA?oc=5"
         }
       ]
     },
@@ -438,16 +438,16 @@
     },
     {
       "rank": 10,
-      "title": "SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
+      "title": "SpaceX股價在FCC競標605衛星Lunarlink網路後上漲",
       "summary": [
-        "Investing.com：SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
+        "Investing.com：SpaceX股價在FCC競標605衛星Lunarlink網路後上漲",
         "Yahoo Finance：SpaceX 尋求批准將類似星鏈的網路帶上月球後股價上漲"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Investing.com",
-          "title": "SpaceX 股價在 FCC 競標 605 衛星 Lunarlink 網路後上漲",
+          "title": "SpaceX股價在FCC競標605衛星Lunarlink網路後上漲",
           "url": "https://www.investing.com/news/stock-market-news/spacex-shares-climb-after-filing-fcc-bid-for-605satellite-lunarlink-network-5106353"
         },
         {
