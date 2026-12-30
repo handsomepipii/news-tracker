@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 20:56",
+  "updated_at": "2026-12-30 21:26",
   "taiwan": [
     {
       "rank": 1,
@@ -35,38 +35,6 @@
     },
     {
       "rank": 2,
-      "title": "Google遭駭！2款Gemini 4程式碼被偷　官方回應使用者個資是否外洩",
-      "summary": [
-        "自由時報：Google遭駭！2款Gemini 4程式碼被偷　官方回應使用者個資是否外洩",
-        "INSIDE硬塞：Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
-        "數位時代：Google遭駭！2款Gemini 4模型程式碼被偷，關鍵在「皇冠寶石」是否失守？"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "Google遭駭！2款Gemini 4程式碼被偷　官方回應使用者個資是否外洩",
-          "url": "https://3c.ltn.com.tw/news/68853"
-        },
-        {
-          "source": "INSIDE硬塞",
-          "title": "Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
-          "url": "https://www.inside.com.tw/article/43287-google-gemini-4-hydrogen-carbon-code-theft"
-        },
-        {
-          "source": "數位時代",
-          "title": "Google遭駭！2款Gemini 4模型程式碼被偷，關鍵在「皇冠寶石」是否失守？",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBONzI4TU5JSkR1ekp3bTdvMVRTWHlxVGZ2SnpXeS1BaEFFQUhSOW5oS0FyaHJyRkxuV0h0akxVcEtUc0Rhd3BKTmM4OWVFRUlIRlFLdl9kVW43NWU4elhjYWtyc3dsbGQ2eDZNR2ZsSzdVSjdWMFFDc1Z3?oc=5"
-        },
-        {
-          "source": "科技報橘",
-          "title": "Google 證實測試環境遭駭！兩款 Gemini 4 模型程式碼遭竊，「模型權重」是否外流成關鍵",
-          "url": "https://techorange.com/2026/12/30/google-gemini-4-code-stolen-in-hack/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
       "summary": [
         "ETtoday：MyData近46萬筆戶籍資料外洩　內政部：盤點調查中",
@@ -98,7 +66,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "臺北信義區精品虹吸咖啡廳　入座先請試飲聞乾香現挑豆子",
       "summary": [
         "ETtoday：臺北信義區精品虹吸咖啡廳　入座先請試飲聞乾香現挑豆子",
@@ -125,34 +93,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "快訊／美國亞利桑那2架F-16戰機相撞起火！為我國空軍所有",
-      "summary": [
-        "TVBS新聞：快訊／美國亞利桑那2架F-16戰機相撞起火！為我國空軍所有",
-        "ETtoday：國軍2架F-16戰機在美碰撞火燒機　空軍：機體受損、人員均安",
-        "科技新報：臺灣空軍兩架 F-16 在美國土桑機場滑行追撞起火，機體受損、人員均安"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "TVBS新聞",
-          "title": "快訊／美國亞利桑那2架F-16戰機相撞起火！為我國空軍所有",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51MzA0Skd3d0tYeUctNmxTcXNGZDRkZExXRHhITzg4d21SbjBlQkgwYlVrS1JNNXk4dTJHQWNNVnVHeFMyeWN3TEdJdERlNms?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "國軍2架F-16戰機在美碰撞火燒機　空軍：機體受損、人員均安",
-          "url": "https://www.ettoday.net/news/20261230/3296931.htm"
-        },
-        {
-          "source": "科技新報",
-          "title": "臺灣空軍兩架 F-16 在美國土桑機場滑行追撞起火，機體受損、人員均安",
-          "url": "https://technews.tw/2026/12/30/f-16-fighter-jets-catch-fire-after-colliding-on-ground-at-us-airport/"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
       "summary": [
         "科技新報：黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
@@ -179,7 +120,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "「如果我是臺灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
       "summary": [
         "自由時報：「如果我是臺灣人會非常擔心」！川普打古巴 英媒曝恐怖連鎖效應",
@@ -206,7 +147,34 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
+      "summary": [
+        "INSIDE硬塞：Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
+        "數位時代：Google遭駭！2款Gemini 4模型程式碼被偷，關鍵在「皇冠寶石」是否失守？",
+        "科技報橘：Google 證實測試環境遭駭！兩款 Gemini 4 模型程式碼遭竊，「模型權重」是否外流成關鍵"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "INSIDE硬塞",
+          "title": "Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
+          "url": "https://www.inside.com.tw/article/43287-google-gemini-4-hydrogen-carbon-code-theft"
+        },
+        {
+          "source": "數位時代",
+          "title": "Google遭駭！2款Gemini 4模型程式碼被偷，關鍵在「皇冠寶石」是否失守？",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBONzI4TU5JSkR1ekp3bTdvMVRTWHlxVGZ2SnpXeS1BaEFFQUhSOW5oS0FyaHJyRkxuV0h0akxVcEtUc0Rhd3BKTmM4OWVFRUlIRlFLdl9kVW43NWU4elhjYWtyc3dsbGQ2eDZNR2ZsSzdVSjdWMFFDc1Z3?oc=5"
+        },
+        {
+          "source": "科技報橘",
+          "title": "Google 證實測試環境遭駭！兩款 Gemini 4 模型程式碼遭竊，「模型權重」是否外流成關鍵",
+          "url": "https://techorange.com/2026/12/30/google-gemini-4-code-stolen-in-hack/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
       "summary": [
         "自由時報：日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
@@ -233,7 +201,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "MyData個資外洩開放民眾查詢若外洩可改身分證字號- 要聞",
       "summary": [
         "工商時報：MyData個資外洩開放民眾查詢若外洩可改身分證字號- 要聞",
@@ -260,7 +228,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Meta AI 長汪滔罵人類「愚蠢弱智」遲早被 AI 取代！急道歉仍喊斷章取義",
       "summary": [
         "經濟日報：Meta AI 長汪滔罵人類「愚蠢弱智」遲早被 AI 取代！急道歉仍喊斷章取義",
@@ -277,6 +245,27 @@
           "source": "科技新報",
           "title": "狂言 AI 終將超越人類、狠批自家團隊「一團糟」，Meta 首席 AI 長私下錄音曝光急致歉",
           "url": "https://technews.tw/2026/12/30/frank-wang-slaps-mark-zuckerberg/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普攻古巴恐助長北京併臺灣！學者：像是告訴中國「臺灣是你的地盤」",
+      "summary": [
+        "經濟日報：川普攻古巴恐助長北京併臺灣！學者：像是告訴中國「臺灣是你的地盤」",
+        "關鍵評論網：川普空襲古巴，是給中國侵臺開綠燈嗎？「唐羅主義」對臺海的雙面衝擊"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普攻古巴恐助長北京併臺灣！學者：像是告訴中國「臺灣是你的地盤」",
+          "url": "https://money.udn.com/money/story/5599/9970083"
+        },
+        {
+          "source": "關鍵評論網",
+          "title": "川普空襲古巴，是給中國侵臺開綠燈嗎？「唐羅主義」對臺海的雙面衝擊",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zXzRYU2YyMWNSVGhZU2hZN2stbDFHU1JHYVZpRDJ2S19qQjJ2N1dvZDRLdHp2SFVweDlLbmlzU1VhUUE4MDNHZmlIeHp2QklPVTh3aA?oc=5"
         }
       ]
     }
@@ -338,111 +327,6 @@
     },
     {
       "rank": 3,
-      "title": "谷歌稱尖端人工智慧程式碼在聖誕節駭客攻擊中被盜",
-      "summary": [
-        "BBC World：谷歌稱尖端人工智慧程式碼在聖誕節駭客攻擊中被盜",
-        "法廣RFI：谷歌兩款AI模型程式碼遭駭客竊取　專家憂技術外洩風險"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "谷歌稱尖端人工智慧程式碼在聖誕節駭客攻擊中被盜",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "谷歌兩款AI模型程式碼遭駭客竊取　專家憂技術外洩風險",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261230-%E8%B0%B7%E6%AD%8C%E5%85%A9%E6%AC%BEai%E6%A8%A1%E5%9E%8B%E4%BB%A3%E7%A2%BC%E9%81%AD%E9%BB%91%E5%AE%A2%E7%AB%8A%E5%8F%96-%E5%B0%88%E5%AE%B6%E6%86%82%E6%8A%80%E8%A1%93%E5%A4%96%E6%B3%84%E9%A2%A8%E9%9A%AA"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "日本股市遭遇十多年來上市最糟糕的一年",
-      "summary": [
-        "Financial Times：日本股市遭遇十多年來上市最糟糕的一年",
-        "Yahoo Finance：由於困境持續，日產股價將迎來 2008 年以來最糟糕的一年"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "日本股市遭遇十多年來上市最糟糕的一年",
-          "url": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "由於困境持續，日產股價將迎來 2008 年以來最糟糕的一年",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXFoMnhINmkxX3ZyOTJRZ1ZrRmVEQTJnM18wQmptUHpxV1BvQzhFN1ZjWE1XYXFvSHZlLXJkMEZCN2hhZVJad0dKSUlYMUtVZ3FOT1VHcjlBMDV2eVlZamcyam9iQnlDWHBZR29zTWtxbEx2RmVhdVFYYXVWNlJkRGtzY2ZWZ1hSdVNSRTYyVGhlNzE3TEItZ1MwZw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
-      "summary": [
-        "CNBC：聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
-        "法廣RFI：特朗普稱美古保持密切接觸　安理會幾乎一致譴責美軍空襲古巴"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
-          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "特朗普稱美古保持密切接觸　安理會幾乎一致譴責美軍空襲古巴",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261230-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E7%BE%8E%E5%8F%A4%E4%BF%9D%E6%8C%81%E5%AF%86%E5%88%87%E6%8E%A5%E8%A7%B8-%E5%AE%89%E7%90%86%E6%9C%83%E5%B9%BE%E4%B9%8E%E4%B8%80%E8%87%B4%E8%AD%B4%E8%B2%AC%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
-      "summary": [
-        "Investing.com：甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
-        "CNBC：報導稱，甲骨文準備從博通斥資 157 億美元購買 OpenAI 晶片"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
-          "url": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068"
-        },
-        {
-          "source": "CNBC",
-          "title": "報導稱，甲骨文準備從博通斥資 157 億美元購買 OpenAI 晶片",
-          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
-      "summary": [
-        "BBC中文：蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
-        "Financial Times：中國警告蒙古11歲男孩被提升為佛教領袖"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
-          "url": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Financial Times",
-          "title": "中國警告蒙古11歲男孩被提升為佛教領袖",
-          "url": "https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
       "summary": [
         "The Guardian：聯合國安理會成員譴責對古巴的攻擊，美國陷入孤立",
@@ -463,7 +347,133 @@
       ]
     },
     {
+      "rank": 4,
+      "title": "谷歌稱尖端人工智慧程式碼在聖誕節駭客攻擊中被盜",
+      "summary": [
+        "BBC World：谷歌稱尖端人工智慧程式碼在聖誕節駭客攻擊中被盜",
+        "法廣RFI：谷歌兩款AI模型程式碼遭駭客竊取　專家憂技術外洩風險"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "谷歌稱尖端人工智慧程式碼在聖誕節駭客攻擊中被盜",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "谷歌兩款AI模型程式碼遭駭客竊取　專家憂技術外洩風險",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261230-%E8%B0%B7%E6%AD%8C%E5%85%A9%E6%AC%BEai%E6%A8%A1%E5%9E%8B%E4%BB%A3%E7%A2%BC%E9%81%AD%E9%BB%91%E5%AE%A2%E7%AB%8A%E5%8F%96-%E5%B0%88%E5%AE%B6%E6%86%82%E6%8A%80%E8%A1%93%E5%A4%96%E6%B3%84%E9%A2%A8%E9%9A%AA"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "日本股市遭遇十多年來上市最糟糕的一年",
+      "summary": [
+        "Financial Times：日本股市遭遇十多年來上市最糟糕的一年",
+        "Yahoo Finance：由於困境持續，日產股價將迎來 2008 年以來最糟糕的一年"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "日本股市遭遇十多年來上市最糟糕的一年",
+          "url": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "由於困境持續，日產股價將迎來 2008 年以來最糟糕的一年",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXFoMnhINmkxX3ZyOTJRZ1ZrRmVEQTJnM18wQmptUHpxV1BvQzhFN1ZjWE1XYXFvSHZlLXJkMEZCN2hhZVJad0dKSUlYMUtVZ3FOT1VHcjlBMDV2eVlZamcyam9iQnlDWHBZR29zTWtxbEx2RmVhdVFYYXVWNlJkRGtzY2ZWZ1hSdVNSRTYyVGhlNzE3TEItZ1MwZw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "川普稱美國與古巴的談判“非常順利”",
+      "summary": [
+        "Financial Times：川普稱美國與古巴的談判“非常順利”",
+        "Investing.com：川普稱古巴談判“非常好”，美國國防股盤前下跌"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "川普稱美國與古巴的談判“非常順利”",
+          "url": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Investing.com",
+          "title": "川普稱古巴談判“非常好”，美國國防股盤前下跌",
+          "url": "https://www.investing.com/news/stock-market-news/us-defense-stocks-slip-premarket-as-trump-notes-extremely-good-cuba-talks-5107316"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
+      "summary": [
+        "CNBC：聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
+        "法廣RFI：特朗普稱美古保持密切接觸　安理會幾乎一致譴責美軍空襲古巴"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "聯合國譴責美國空襲，川普表示對“古巴獨裁政權的耐心不是無限的”",
+          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "特朗普稱美古保持密切接觸　安理會幾乎一致譴責美軍空襲古巴",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261230-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E7%BE%8E%E5%8F%A4%E4%BF%9D%E6%8C%81%E5%AF%86%E5%88%87%E6%8E%A5%E8%A7%B8-%E5%AE%89%E7%90%86%E6%9C%83%E5%B9%BE%E4%B9%8E%E4%B8%80%E8%87%B4%E8%AD%B4%E8%B2%AC%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
+      "summary": [
+        "Investing.com：甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
+        "CNBC：報導稱，甲骨文準備從博通斥資 157 億美元購買 OpenAI 晶片"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "甲骨文尋求借款最多 160 億美元購買 OpenAI 晶片",
+          "url": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068"
+        },
+        {
+          "source": "CNBC",
+          "title": "報導稱，甲骨文準備從博通斥資 157 億美元購買 OpenAI 晶片",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+        }
+      ]
+    },
+    {
       "rank": 9,
+      "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
+      "summary": [
+        "BBC中文：蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
+        "Financial Times：中國警告蒙古11歲男孩被提升為佛教領袖"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
+          "url": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Financial Times",
+          "title": "中國警告蒙古11歲男孩被提升為佛教領袖",
+          "url": "https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "三星股價因 AI 疑慮將錄得 26 年來最爛季度表現",
       "summary": [
         "Bloomberg Markets：三星股價因 AI 疑慮將錄得 26 年來最爛季度表現",
@@ -480,27 +490,6 @@
           "source": "Yahoo Finance",
           "title": "三星股價因 AI 疑慮將錄得 26 年來最爛季度表現",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUg4c2ZUUi1faGp0S3RrbDg0ckNoYXJJLVRWbUtQUXBlcXNWaFNvd0JTcDBCazJpRnlHRzYxZjJOdW9PcGJTUEphSXpqdDdjckQxbG53UUlwazRIdmJZdGlIbkxwM0lwVzdBM1dzdkFGVW5xYS04SDBKVkhwaWxLTHBfNVcwcURfZ1R4WmFabDVWNW5kVF9ldXEzaks5ZzRUdnc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "印度頂級煉油廠將所有美元購買轉向公開市場",
-      "summary": [
-        "Bloomberg Markets：印度頂級煉油廠將所有美元購買轉向公開市場",
-        "Investing.com：印度最大的國有煉油廠將所有美元購買轉向公開市場"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "印度頂級煉油廠將所有美元購買轉向公開市場",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/top-india-state-refiners-shift-all-dollar-buying-to-open-market"
-        },
-        {
-          "source": "Investing.com",
-          "title": "印度最大的國有煉油廠將所有美元購買轉向公開市場",
-          "url": "https://www.investing.com/news/stock-market-news/indias-top-state-refiners-shift-all-dollar-buying-to-open-market--bloomberg-5107113"
         }
       ]
     }
