@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 15:27",
+  "updated_at": "2026-12-31 15:56",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
+      "summary": [
+        "經濟日報：CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
+        "自由時報：CIA評估指古巴無人機無法飛抵美本土　川普攻擊正當性受挑戰",
+        "ETtoday：打臉川普？美媒揭CIA評估「古巴無人機打不到美國」"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
+          "url": "https://money.udn.com/money/story/5599/9972238"
+        },
+        {
+          "source": "自由時報",
+          "title": "CIA評估指古巴無人機無法飛抵美本土　川普攻擊正當性受挑戰",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688603"
+        },
+        {
+          "source": "ETtoday",
+          "title": "打臉川普？美媒揭CIA評估「古巴無人機打不到美國」",
+          "url": "https://www.ettoday.net/news/20261231/3297791.htm"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "中捷綠線延伸大坑彰化年前傳捷報 環評初審過關",
       "summary": [
         "自由時報：中捷綠線延伸大坑彰化年前傳捷報 環評初審過關",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
       "summary": [
         "自由時報：法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "96歲索羅斯規劃交棒　280億美元家族辦公室納基金會",
       "summary": [
         "自由時報：96歲索羅斯規劃交棒　280億美元家族辦公室納基金會",
@@ -110,7 +137,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "AI發現加密技術潛在弱點 美國催企業加快更新 首度點名汰換這些演演演演算法",
       "summary": [
         "經濟日報：AI發現加密技術潛在弱點 美國催企業加快更新 首度點名汰換這些演演演演算法",
@@ -137,7 +164,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "領先全球　斯里蘭卡預計開放空中計程車載客觀光",
       "summary": [
         "自由時報：領先全球　斯里蘭卡預計開放空中計程車載客觀光",
@@ -164,7 +191,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "川普又出手！新法案「禁止中國汽車進口」至少到2042年",
       "summary": [
         "ETtoday：川普又出手！新法案「禁止中國汽車進口」至少到2042年",
@@ -191,7 +218,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "臺達電創辦人鄭崇華辭世！享耆壽92歲，從30萬元創業到全球電源供應器龍頭| 下班經濟學| 財經",
       "summary": [
         "公開資訊觀測站重訊：臺達電創辦人鄭崇華辭世！享耆壽92歲，從30萬元創業到全球電源供應器龍頭| 下班經濟學| 財經",
@@ -218,7 +245,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "紐時：美人計疑雲　北京利用律師接近美外交官",
       "summary": [
         "自由時報：紐時：美人計疑雲　北京利用律師接近美外交官",
@@ -237,53 +264,11 @@
           "url": "https://money.udn.com/money/story/5599/9972151"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
-      "summary": [
-        "經濟日報：CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
-        "自由時報：CIA評估指古巴無人機無法飛抵美本土　川普攻擊正當性受挑戰"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
-          "url": "https://money.udn.com/money/story/5599/9972238"
-        },
-        {
-          "source": "自由時報",
-          "title": "CIA評估指古巴無人機無法飛抵美本土　川普攻擊正當性受挑戰",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688603"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "俄羅斯、烏克蘭：年底新年停火協議即將生效",
-      "summary": [
-        "NHK新聞：俄羅斯、烏克蘭：年底新年停火協議即將生效",
-        "法廣RFI：烏克蘭與俄羅斯新年停火協議生效前，互相發動致命襲擊"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "俄羅斯、烏克蘭：年底新年停火協議即將生效",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261231de99566"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "烏克蘭與俄羅斯新年停火協議生效前，互相發動致命襲擊",
-          "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261230-%E7%83%8F%E5%85%8B%E8%98%AD%E8%88%87%E4%BF%84%E7%BE%85%E6%96%AF%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E7%94%9F%E6%95%88%E5%89%8D%EF%BC%8C%E4%BA%92%E7%9B%B8%E7%99%BC%E5%8B%95%E8%87%B4%E5%91%BD%E8%A5%B2%E6%93%8A"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "紐時揭北京疑利用中國籍律師美人計接近駐京美國外交官",
       "summary": [
         "法廣RFI：紐時揭北京疑利用中國籍律師美人計接近駐京美國外交官",
@@ -304,28 +289,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "羅森格倫表示，2027 年聯準會升息三次的可能性高於兩次",
-      "summary": [
-        "Bloomberg Markets：羅森格倫表示，2027 年聯準會升息三次的可能性高於兩次",
-        "Yahoo Finance：聯準會會議紀要暗示 2027 年將進一步升息"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "羅森格倫表示，2027 年聯準會升息三次的可能性高於兩次",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "聯準會會議紀要暗示 2027 年將進一步升息",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRzI0VUNUbVRBbkJjM1JtQXRpWThuRmIwRnFOZ2Y2aEVGcEJLXzRZeGxEQXNTN0x3S2RDVTdWQkZBZGtfbTd4QVdHMEdIb1VEMWlHOE9YLVlTMnNBZlBITG5sNmNqbHd4NTNPSzlYSWRHcEloWGlndk1vNkpKV2ZoUTBmUmFBMjlQT0F2eDlIeU9NRjdxdFItTA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
+      "rank": 2,
       "title": "Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
       "summary": [
         "Investing.com：Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
@@ -346,7 +310,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "美國宣佈對金屬進口徵收關稅後銅價飆漲",
       "summary": [
         "Bloomberg Markets：美國宣佈對金屬進口徵收關稅後銅價飆漲",
@@ -367,7 +331,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "川普簽署立法禁止中國汽車進入美國市場",
       "summary": [
         "BBC World：川普簽署立法禁止中國汽車進入美國市場",
@@ -388,7 +352,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "快訊：韓國2026年CPI同比上漲2.7%",
       "summary": [
         "韓聯社：快訊：韓國2026年CPI同比上漲2.7%"
@@ -403,22 +367,22 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "聯邦公開市場委員會 (FOMC) 會議紀錄顯示，所有聯準會官員支援 12 月升息",
+      "rank": 6,
+      "title": "聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息",
       "summary": [
-        "Bloomberg Markets：聯邦公開市場委員會 (FOMC) 會議紀錄顯示，所有聯準會官員支援 12 月升息"
+        "Yahoo Finance：聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "聯邦公開市場委員會 (FOMC) 會議紀錄顯示，所有聯準會官員支援 12 月升息",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video"
+          "source": "Yahoo Finance",
+          "title": "聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV0VzWE1ZWjh0OTFxYkd3S2UtbnVoZXJLbF9HZi1BVk0wS3BCRUFOM1RhSjlESi1QMjRRSl9FSnJJd25ZTzBJM2U1dTZxdWtYR1ZtMnQySF8yUmEtcWhqeVc2cVhyWGIxNl9reWpvQmNhNFJpc19WMFQ5R2hOQ3RkQ3hGb2w1bmhXYVhJbXotNFZyZkszQ09RUTVkMkJuSUtEYmF0U0NLS0VoVjZ1RGV6VzNwd0hiNlNjWlRQZDU4ZThJZVlWTVJGVFZxS25pWHZJ?oc=5"
         }
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "微軟AI負責人預測重大流氓AI事件，2027年醫學突破",
       "summary": [
         "Investing.com：微軟AI負責人預測重大流氓AI事件，2027年醫學突破"
@@ -433,17 +397,47 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 遠遠甩在身後，CrowdStrike 和 Datadog 飆升：每日圖表",
+      "rank": 8,
+      "title": "SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 顯然甩在了一起，CrowdStrike 和 Datadog 抓取：每日圖表",
       "summary": [
-        "Yahoo Finance：SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 遠遠甩在身後，CrowdStrike 和 Datadog 飆升：每日圖表"
+        "Yahoo Finance：SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 顯然甩在了一起，CrowdStrike 和 Datadog 抓取：每日圖表"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Yahoo Finance",
-          "title": "SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 遠遠甩在身後，CrowdStrike 和 Datadog 飆升：每日圖表",
+          "title": "SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 顯然甩在了一起，CrowdStrike 和 Datadog 抓取：每日圖表",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFE3NUZqeHEzRThiUUZpN0JtelI4R0ZwN2dlZlZvd1BfSGU3RGRsejJycnVSSWNPa0ZFU1l6X3RweDBGenhHSmdVTlUwc2sxYTdQR0F5cDhnOXZhckppd1p6elRKSzdGdW5TSFZyNmFjLUFhbV84MjBVcTd5SjNOdHlzelM5V2RMd2wzcDF4Vi1Pci1ScHo1ckJ3bGFpbVRHdmlLUEJ0ZDkyOVQ3eHEyWVJwZVZVZFh2TWtFVXJiUFpXd2VUVWF3?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "法官駁回谷歌、Meta、TikTok 阻止加州青少年社交媒體法的提議",
+      "summary": [
+        "Investing.com：法官駁回谷歌、Meta、TikTok 阻止加州青少年社交媒體法的提議"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "法官駁回谷歌、Meta、TikTok 阻止加州青少年社交媒體法的提議",
+          "url": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "川普徵收新關稅後銅價上漲",
+      "summary": [
+        "Financial Times：川普徵收新關稅後銅價上漲"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "川普徵收新關稅後銅價上漲",
+          "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b"
         }
       ]
     }
