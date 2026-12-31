@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 07:56",
+  "updated_at": "2026-12-31 08:29",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
+      "summary": [
+        "自由時報：尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
+        "經濟日報：尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
+        "ETtoday：納坦雅胡拒搬離官邸　以色列新總理被迫住飯店"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688513"
+        },
+        {
+          "source": "經濟日報",
+          "title": "尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
+          "url": "https://money.udn.com/money/story/5599/9972120"
+        },
+        {
+          "source": "ETtoday",
+          "title": "納坦雅胡拒搬離官邸　以色列新總理被迫住飯店",
+          "url": "https://www.ettoday.net/news/20261231/3297479.htm"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "林姿妙羈押禁見確定　2子及楊吉雄交保撤銷發回",
       "summary": [
         "自由時報：林姿妙羈押禁見確定　2子及楊吉雄交保撤銷發回",
@@ -50,7 +77,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "紐時：SpaceX暗中用Anthropic AI訓練Grok",
       "summary": [
         "經濟日報：紐時：SpaceX暗中用Anthropic AI訓練Grok",
@@ -71,70 +98,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "土耳其撤出俄製防空系統　重返美F-35戰機計畫露曙光",
-      "summary": [
-        "自由時報：土耳其撤出俄製防空系統　重返美F-35戰機計畫露曙光",
-        "經濟日報：土耳其撤出俄製防空系統　重返美F-35戰機計畫露曙光"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "土耳其撤出俄製防空系統　重返美F-35戰機計畫露曙光",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688392"
-        },
-        {
-          "source": "經濟日報",
-          "title": "土耳其撤出俄製防空系統　重返美F-35戰機計畫露曙光",
-          "url": "https://money.udn.com/money/story/5599/9971711"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "臺中立委補選綠營徵召劉方慈　何欣純：全力輔選",
-      "summary": [
-        "自由時報：臺中立委補選綠營徵召劉方慈　何欣純：全力輔選",
-        "ETtoday：快訊／濁水溪女兒回來了！吳音寧火速辭官　接棒陳素月立委補選"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "臺中立委補選綠營徵召劉方慈　何欣純：全力輔選",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5688390"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／濁水溪女兒回來了！吳音寧火速辭官　接棒陳素月立委補選",
-          "url": "https://www.ettoday.net/news/20261230/3297384.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "蔡英文、蔡康永罕見合體！小英親喊「康永」 雙蔡同框了",
-      "summary": [
-        "自由時報：蔡英文、蔡康永罕見合體！小英親喊「康永」 雙蔡同框了",
-        "ETtoday：蔡英文、蔡康永罕見同框！昔政治風波暖心聲援　「雙蔡」親切互動全被拍"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "蔡英文、蔡康永罕見合體！小英親喊「康永」 雙蔡同框了",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5688384"
-        },
-        {
-          "source": "ETtoday",
-          "title": "蔡英文、蔡康永罕見同框！昔政治風波暖心聲援　「雙蔡」親切互動全被拍",
-          "url": "https://star.ettoday.net/news/3297397"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "俄軍發射逾50枚飛彈攻烏　克利福洛停電數百礦工受困",
       "summary": [
         "自由時報：俄軍發射逾50枚飛彈攻烏　克利福洛停電數百礦工受困",
@@ -155,7 +119,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "知名經濟學家馬凱辭世  享壽83歲 告別式時間曝光",
       "summary": [
         "自由時報：知名經濟學家馬凱辭世  享壽83歲 告別式時間曝光",
@@ -176,7 +140,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "蔡康永選後首現身！見臺下坐「大咖作家」罕怯場　自嘲：覺得自己沒讀過書",
       "summary": [
         "ETtoday：蔡康永選後首現身！見臺下坐「大咖作家」罕怯場　自嘲：覺得自己沒讀過書",
@@ -197,7 +161,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "川普空襲古巴成籌碼？共和黨大金主：助攻魯比歐角逐2028",
       "summary": [
         "自由時報：川普空襲古巴成籌碼？共和黨大金主：助攻魯比歐角逐2028",
@@ -214,6 +178,48 @@
           "source": "轉角國際",
           "title": "Breaking／美軍突發對古巴攻擊，川普：已精準打擊摧毀哈瓦那港軍事設施| 過去24小時",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04R3NqR2FtOC1LeFpDQjE5RC1oeDNnR3RkTzF2WjB6amZORE5meDdiMkc2elZ5OFBCT21wYW5FZ2VqaFZ0eUxnYzBvbk82UHZYYnVWTTkxRnhuMjBoN0V2T0FIb2UtQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美女主播劉方慈出戰立委補選 何欣純力挺：最接地氣的臺中女兒",
+      "summary": [
+        "自由時報：美女主播劉方慈出戰立委補選 何欣純力挺：最接地氣的臺中女兒",
+        "ETtoday：主播劉方慈參選臺中立委　親姊劉香慈：我也是被告知"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "美女主播劉方慈出戰立委補選 何欣純力挺：最接地氣的臺中女兒",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688377"
+        },
+        {
+          "source": "ETtoday",
+          "title": "主播劉方慈參選臺中立委　親姊劉香慈：我也是被告知",
+          "url": "https://star.ettoday.net/news/3297489"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "雅加達輕軌運量年增58%　2027年續推路線延伸工程",
+      "summary": [
+        "自由時報：雅加達輕軌運量年增58%　2027年續推路線延伸工程",
+        "經濟日報：雅加達輕軌運量年增58%　2027年續推路線延伸工程"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "雅加達輕軌運量年增58%　2027年續推路線延伸工程",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688434"
+        },
+        {
+          "source": "經濟日報",
+          "title": "雅加達輕軌運量年增58%　2027年續推路線延伸工程",
+          "url": "https://money.udn.com/money/story/5599/9971791"
         }
       ]
     }
@@ -275,27 +281,6 @@
     },
     {
       "rank": 3,
-      "title": "隨著人工智慧驅動的攻擊升級，網路安全股票盤前上漲",
-      "summary": [
-        "Investing.com：隨著人工智慧驅動的攻擊升級，網路安全股票盤前上漲",
-        "Yahoo Finance：人工智慧威脅導致 CrowdStrike、Okta 和其他網路安全股票走高"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "隨著人工智慧驅動的攻擊升級，網路安全股票盤前上漲",
-          "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "人工智慧威脅導致 CrowdStrike、Okta 和其他網路安全股票走高",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUk93VzRPeW1LMkZsaE1qRnZxTkZqU2p6TDJiTU12NzRwUmJjbUl4VFcxdktoR01BdDRjazRhSHg3amRORUtFa01aV3RIajU1YUw1V1NKcjVhLTNSWkNtWXRxbk9ub0Z6UVF5OTJZQmRxWTRyUUFBT0k4cUotTzJhYzViVTVobGQ2NjZ3U3BQZU9MN28xa19JMlJOMXQ1Y0VBR05QWFN6Ul9HTm5WbUdCZ3VrRHR2Qmk1SnVoLVhLMXhJemxqaHc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "法國總理稱遭遇前所未有網路攻擊浪潮　加速強化政府資安防護",
       "summary": [
         "法廣RFI：法國總理稱遭遇前所未有網路攻擊浪潮　加速強化政府資安防護",
@@ -316,7 +301,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "烏克蘭戰爭簡報：新年停火前俄羅斯空襲基輔",
       "summary": [
         "The Guardian：烏克蘭戰爭簡報：新年停火前俄羅斯空襲基輔",
@@ -337,7 +322,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "意見 |川普可恥的掠奪委內瑞拉石油",
       "summary": [
         "Washington Post：意見 |川普可恥的掠奪委內瑞拉石油",
@@ -358,7 +343,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "古巴總統表示，美國襲擊後他不會“跪在帝國面前”",
       "summary": [
         "Financial Times：古巴總統表示，美國襲擊後他不會“跪在帝國面前”",
@@ -375,6 +360,27 @@
           "source": "BBC World",
           "title": "古巴總統迪亞斯-卡內爾表示，古巴“不會在帝國面前下跪”",
           "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "FBI 正在調查谷歌 Gemini AI 程式碼洩漏事件",
+      "summary": [
+        "The Verge：FBI 正在調查谷歌 Gemini AI 程式碼洩漏事件",
+        "NHK新聞：谷歌生成式人工智慧「Gemini」程式碼因網路攻擊而洩露"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Verge",
+          "title": "FBI 正在調查谷歌 Gemini AI 程式碼洩漏事件",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "谷歌生成式人工智慧「Gemini」程式碼因網路攻擊而洩露",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261231de99599"
         }
       ]
     },
