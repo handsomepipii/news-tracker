@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 06:57",
+  "updated_at": "2027-01-01 07:26",
   "taiwan": [
     {
       "rank": 1,
@@ -280,27 +280,6 @@
     },
     {
       "rank": 3,
-      "title": "特朗普簽署法案 中國汽車至少15年進不了美國",
-      "summary": [
-        "德國之聲：特朗普簽署法案 中國汽車至少15年進不了美國",
-        "Bloomberg Markets：川普簽署15年禁止中國汽車進入美國市場的禁令"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "德國之聲",
-          "title": "特朗普簽署法案 中國汽車至少15年進不了美國",
-          "url": "https://www.dw.com/zh/特朗普签署法案-中国汽车至少15年进不了美国/a-80324777?maca=chi-rss-chi-all-1127-rdf"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "川普簽署15年禁止中國汽車進入美國市場的禁令",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-signs-15-year-ban-on-chinese-cars-in-us-market-video"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "這些市場領域預計將在 2027 年初跑贏大盤",
       "summary": [
         "Investing.com：這些市場領域預計將在 2027 年初跑贏大盤",
@@ -321,7 +300,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "川普稱將權衡新一輪對伊朗的重大打擊",
       "summary": [
         "Bloomberg Markets：川普稱將權衡新一輪對伊朗的重大打擊",
@@ -342,7 +321,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "致命空難後川普簽署美國航空安全法案",
       "summary": [
         "Investing.com：致命空難後川普簽署美國航空安全法案",
@@ -359,6 +338,27 @@
           "source": "Washington Post",
           "title": "川普簽署具有里程碑意義的航空安全法案成為法律",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHFBTXpuSWJHb21LTVZxSEd2ajdpUUlfTVd0dkhQWk51OU0tTHVFU1MwUEFUNDE0UkpqYWtRLUhZbzBHTE53US1HdWdwOXpEZmVLNzVrWDZuUWdIc0pXQWhvd1JpZ2NwUHpIVTY2d3RtX19CV3hyZThTOGRTNTRmMDFpUG9PWEdsU0ZiSVBNV2tmV3BHeFRxZXR0dHRYU01PTUE?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "川普簽署法案至少在2042年前禁止中國汽車在美國銷售",
+      "summary": [
+        "The Guardian：川普簽署法案至少在2042年前禁止中國汽車在美國銷售",
+        "Bloomberg Markets：川普簽署15年禁止中國汽車進入美國市場的禁令"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "川普簽署法案至少在2042年前禁止中國汽車在美國銷售",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjkwX015VV9RMW93aU9RSUZEamFnNnRMdzNJVDQzQ19lWEIwZDFoXzV5SS1RYzVmMTF4UG1RYU1iT1pXQVoyNThnRVBIUk50TUhSRmJ3SXN0N0ZSRkF1VnBaNFBWWllIRUVxTWdYR1lPM1p5SVBKWWZrakRjR1lXcFFKX09GVngtNVZQb2xUV2RIVy1yU0xZUTBOYjVaVFBwUkljVEFEVnR6M1RP?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "川普簽署15年禁止中國汽車進入美國市場的禁令",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-signs-15-year-ban-on-chinese-cars-in-us-market-video"
         }
       ]
     },
@@ -427,16 +427,22 @@
     },
     {
       "rank": 10,
-      "title": "2027如期而至 全球局勢波詭雲譎",
+      "title": "川普將加拿大汽車關稅提高至35%",
       "summary": [
-        "法廣RFI：2027如期而至 全球局勢波詭雲譎"
+        "CNBC：川普將加拿大汽車關稅提高至35%",
+        "BBC World：川普在貿易戰升級中提高美國對加拿大的汽車關稅"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "2027如期而至 全球局勢波詭雲譎",
-          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E5%B0%88%E6%AC%84/20261231-2027%E5%A6%82%E6%9C%9F%E8%80%8C%E8%87%B3-%E5%85%A8%E7%90%83%E5%B1%80%E5%8B%A2%E6%B3%A2%E8%A9%AD%E9%9B%B2%E8%AD%8E"
+          "source": "CNBC",
+          "title": "川普將加拿大汽車關稅提高至35%",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+        },
+        {
+          "source": "BBC World",
+          "title": "川普在貿易戰升級中提高美國對加拿大的汽車關稅",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
