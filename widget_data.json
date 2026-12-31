@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 10:26",
+  "updated_at": "2026-12-31 10:56",
   "taiwan": [
     {
       "rank": 1,
@@ -113,20 +113,20 @@
       "rank": 5,
       "title": "古巴總統駁川普空襲理由　稱無人機不構成美國威脅",
       "summary": [
-        "自由時報：古巴總統駁川普空襲理由　稱無人機不構成美國威脅",
-        "經濟日報：古巴總統駁川普空襲理由　稱無人機不構成美國威脅"
+        "經濟日報：古巴總統駁川普空襲理由　稱無人機不構成美國威脅",
+        "自由時報：CIA評估指古巴無人機無法飛抵美本土　川普攻擊正當性受挑戰"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "古巴總統駁川普空襲理由　稱無人機不構成美國威脅",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688469"
-        },
-        {
           "source": "經濟日報",
           "title": "古巴總統駁川普空襲理由　稱無人機不構成美國威脅",
           "url": "https://money.udn.com/money/story/5599/9971849"
+        },
+        {
+          "source": "自由時報",
+          "title": "CIA評估指古巴無人機無法飛抵美本土　川普攻擊正當性受挑戰",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688603"
         }
       ]
     },
@@ -195,27 +195,6 @@
     },
     {
       "rank": 9,
-      "title": "馬航2027年行動電源新規定　每人限帶2個禁機上使用",
-      "summary": [
-        "自由時報：馬航2027年行動電源新規定　每人限帶2個禁機上使用",
-        "經濟日報：馬航2027年行動電源新規定　每人限帶2個禁機上使用"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "馬航2027年行動電源新規定　每人限帶2個禁機上使用",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688459"
-        },
-        {
-          "source": "經濟日報",
-          "title": "馬航2027年行動電源新規定　每人限帶2個禁機上使用",
-          "url": "https://money.udn.com/money/story/5599/9971837"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "黃樂搭上黃仁勳拓展AI晶片輸中管道　紐時披露2年半交易內幕",
       "summary": [
         "自由時報：黃樂搭上黃仁勳拓展AI晶片輸中管道　紐時披露2年半交易內幕",
@@ -232,6 +211,27 @@
           "source": "經濟日報",
           "title": "黃樂搭上黃仁勳拓展AI晶片輸中管道　紐時披露2年半交易內幕",
           "url": "https://money.udn.com/money/story/5599/9971942"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "獨家》陰毛當材料創作「來吃奶」掀熱議 藝術家官振平全說了",
+      "summary": [
+        "自由時報：獨家》陰毛當材料創作「來吃奶」掀熱議 藝術家官振平全說了",
+        "ETtoday：「來吃奶」藝術家解釋用陰毛創作原因：13年前就有心理準備"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "獨家》陰毛當材料創作「來吃奶」掀熱議 藝術家官振平全說了",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5688488"
+        },
+        {
+          "source": "ETtoday",
+          "title": "「來吃奶」藝術家解釋用陰毛創作原因：13年前就有心理準備",
+          "url": "https://www.ettoday.net/news/20261231/3297463.htm"
         }
       ]
     }
@@ -293,27 +293,6 @@
     },
     {
       "rank": 3,
-      "title": "FBI 正在調查谷歌 Gemini AI 程式碼洩漏事件",
-      "summary": [
-        "The Verge：FBI 正在調查谷歌 Gemini AI 程式碼洩漏事件",
-        "NHK新聞：谷歌生成式人工智慧「Gemini」程式碼因網路攻擊而洩露"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Verge",
-          "title": "FBI 正在調查谷歌 Gemini AI 程式碼洩漏事件",
-          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "谷歌生成式人工智慧「Gemini」程式碼因網路攻擊而洩露",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261231de99599"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "SpaceX股價下跌，先前有媒體該公司利用Anthropic的人工智慧Grok",
       "summary": [
         "Investing.com：SpaceX股價下跌，先前有媒體該公司利用Anthropic的人工智慧Grok",
@@ -334,7 +313,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "古馳母公司執行長為稱顧客「瘋子」道歉",
       "summary": [
         "Bloomberg Markets：古馳母公司執行長為稱顧客「瘋子」道歉",
@@ -355,7 +334,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "付費提前訪問川普的貼文可能違反憲法和法官規則",
       "summary": [
         "Washington Post：付費提前訪問川普的貼文可能違反憲法和法官規則",
@@ -376,7 +355,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "俄羅斯、烏克蘭：年底新年停火協議即將生效",
       "summary": [
         "NHK新聞：俄羅斯、烏克蘭：年底新年停火協議即將生效",
@@ -393,6 +372,27 @@
           "source": "法廣RFI",
           "title": "烏克蘭與俄羅斯新年停火協議生效前，互相發動致命襲擊",
           "url": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261230-%E7%83%8F%E5%85%8B%E8%98%AD%E8%88%87%E4%BF%84%E7%BE%85%E6%96%AF%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E7%94%9F%E6%95%88%E5%89%8D%EF%BC%8C%E4%BA%92%E7%9B%B8%E7%99%BC%E5%8B%95%E8%87%B4%E5%91%BD%E8%A5%B2%E6%93%8A"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "紐時揭北京疑利用中國籍律師美人計接近駐京美國外交官",
+      "summary": [
+        "法廣RFI：紐時揭北京疑利用中國籍律師美人計接近駐京美國外交官",
+        "紐約時報中文：間諜美人計？女律師被指在北京授意下接近美駐華外交官- 紐約時報中文網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "紐時揭北京疑利用中國籍律師美人計接近駐京美國外交官",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261230-%E7%B4%90%E6%99%82%E6%8F%AD%E5%8C%97%E4%BA%AC%E7%96%91%E5%88%A9%E7%94%A8%E4%B8%AD%E5%9C%8B%E7%B1%8D%E5%BE%8B%E5%B8%AB%E7%BE%8E%E4%BA%BA%E8%A8%88%E6%8E%A5%E8%BF%91%E9%A7%90%E4%BA%AC%E7%BE%8E%E5%9C%8B%E5%A4%96%E4%BA%A4%E5%AE%98"
+        },
+        {
+          "source": "紐約時報中文",
+          "title": "間諜美人計？女律師被指在北京授意下接近美駐華外交官- 紐約時報中文網",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNclZSMnBlb2traG1KS1doT3VVVXIxS1pGWVFpdnhTejFnLTgwRFZfRTBMcjRrLWo1U3ZfalY5V0xNUzU0ZGx4T0V6bjJNQ0ZtWk5RU055dzRzZHVKdjdaRnI4Y3otNzM1NXdRZ2RTWFN4akJnR0tnbDRqSFR4SWtTSFRaNA?oc=5"
         }
       ]
     },
