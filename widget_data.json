@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 20:28",
+  "updated_at": "2026-12-31 20:56",
   "taiwan": [
     {
       "rank": 1,
@@ -312,7 +312,7 @@
         "The Guardian：據報川普正在考慮對伊朗發動新的攻擊",
         "Financial Times：川普考慮對伊朗實施新的打擊，油價上漲"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
         {
           "source": "CNBC",
@@ -328,11 +328,6 @@
           "source": "Financial Times",
           "title": "川普考慮對伊朗實施新的打擊，油價上漲",
           "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "川普稱將權衡新一輪對伊朗的重大打擊",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-said-to-weigh-fresh-round-of-major-iran-strikes-video"
         }
       ]
     },
@@ -359,48 +354,6 @@
     },
     {
       "rank": 4,
-      "title": "Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
-      "summary": [
-        "Investing.com：Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
-        "BBC World：澳洲超市巨頭 Woolworths 稱網路攻擊造成 6.47 億美元損失"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
-          "url": "https://www.investing.com/news/stock-market-news/woolworths-says-recent-cyberattacks-hit-sales-by-647-mln-5108397"
-        },
-        {
-          "source": "BBC World",
-          "title": "澳洲超市巨頭 Woolworths 稱網路攻擊造成 6.47 億美元損失",
-          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "華爾街連續第三次下跌後，美國股指期貨持穩",
-      "summary": [
-        "Investing.com：華爾街連續第三次下跌後，美國股指期貨持穩",
-        "Yahoo Finance：華爾街連續第三次下跌後，美國股指期貨持穩"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "華爾街連續第三次下跌後，美國股指期貨持穩",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "華爾街連續第三次下跌後，美國股指期貨持穩",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHdZSk9maUhETC1rSjh2cC14dUk4RHgxckltUFlVV05OMEs4dUMwTTFFSEl4bTdSSXhLMzhlTS1WT1VYYXcxODJvX2lPb29QVkpLOExoNkZvZGxLU3Y0dVBsRjU2SG10SU1jTmJOUlhXZWJaTl9jVUdKbHIzQUxWMjREdVdLaV9qby1rRi1XTVRpZldWNE5n?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "尖閣列島週邊海域 中國海警年航行天數創歷史新高",
       "summary": [
         "NHK新聞：尖閣列島週邊海域 中國海警年航行天數創歷史新高",
@@ -421,7 +374,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "美國宣佈對金屬進口徵收關稅後銅價飆漲",
       "summary": [
         "Bloomberg Markets：美國宣佈對金屬進口徵收關稅後銅價飆漲",
@@ -442,7 +395,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "川普簽署立法至少到2042年禁止中國汽車",
+      "summary": [
+        "Investing.com：川普簽署立法至少到2042年禁止中國汽車",
+        "The Guardian：川普簽署法案至少在2042年前禁止中國汽車在美國銷售"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "川普簽署立法至少到2042年禁止中國汽車",
+          "url": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445"
+        },
+        {
+          "source": "The Guardian",
+          "title": "川普簽署法案至少在2042年前禁止中國汽車在美國銷售",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjkwX015VV9RMW93aU9RSUZEamFnNnRMdzNJVDQzQ19lWEIwZDFoXzV5SS1RYzVmMTF4UG1RYU1iT1pXQVoyNThnRVBIUk50TUhSRmJ3SXN0N0ZSRkF1VnBaNFBWWllIRUVxTWdYR1lPM1p5SVBKWWZrakRjR1lXcFFKX09GVngtNVZQb2xUV2RIVy1yU0xZUTBOYjVaVFBwUkljVEFEVnR6M1RP?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "中國新的反間諜執法法規針對人工智慧和無人機的使用",
       "summary": [
         "NHK新聞：中國新的反間諜執法法規針對人工智慧和無人機的使用",
@@ -463,7 +437,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "對 2027 年世界的預測",
       "summary": [
         "Financial Times：對 2027 年世界的預測",
@@ -484,7 +458,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "美國領導層如何解釋對古巴的空襲？",
       "summary": [
         "BBC中文：美國領導層如何解釋對古巴的空襲？",
@@ -501,6 +475,27 @@
           "source": "德國之聲",
           "title": "古巴「直接威脅」美國國安？川普空襲理由遭質疑",
           "url": "https://www.dw.com/zh/古巴「直接威脅」美國國安？川普空襲理由遭質疑/a-80311534?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
+      "summary": [
+        "Bloomberg Markets：傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
+        "Bloomberg Tech：傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career"
+        },
+        {
+          "source": "Bloomberg Tech",
+          "title": "傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/what-fed-watcher-lou-crandall-learned-in-his-career-video"
         }
       ]
     }
