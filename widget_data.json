@@ -1,35 +1,8 @@
 {
-  "updated_at": "2027-01-01 03:27",
+  "updated_at": "2027-01-01 03:57",
   "taiwan": [
     {
       "rank": 1,
-      "title": "OpenAI 不排除自建晶圓廠：AI 改變晶片設計才起步",
-      "summary": [
-        "科技新報：OpenAI 不排除自建晶圓廠：AI 改變晶片設計才起步",
-        "MoneyDJ理財網：OpenAI不排除自建晶圓廠：AI改變晶片設計才起步",
-        "經濟日報：自己的晶圓自己造？OpenAI硬體副總：不排除自建晶圓廠"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "科技新報",
-          "title": "OpenAI 不排除自建晶圓廠：AI 改變晶片設計才起步",
-          "url": "https://technews.tw/2026/12/31/openai-fab-chip-design-ai/"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "OpenAI不排除自建晶圓廠：AI改變晶片設計才起步",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYTg0b2UwczdSZEt4ZjVrOFhrSG5XVENBNWVEWmktVVR0ZUNVMWJsTXVqUHdGS0VLMUdYTm1jdjRTNkg5bjE0NldEX1o5ZUZJUFZnX01QQ192R0U2UEEwRVcwS0ZCOEZKS1ZUdXlGNy03Wmx0RkNFZmVaMmtDLTBSMzNKMzMwLVhjZm5CLUUxUEhrdw?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "自己的晶圓自己造？OpenAI硬體副總：不排除自建晶圓廠",
-          "url": "https://money.udn.com/money/story/5599/9973990"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "南亞科投標取得屏東縣屏東市大武營段土地，計約10.44億元",
       "summary": [
         "公開資訊觀測站重訊：南亞科投標取得屏東縣屏東市大武營段土地，計約10.44億元",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "快訊／習近平2027新年賀詞談「統一大業」！　強調「兩岸和平發展」",
       "summary": [
         "ETtoday：快訊／習近平2027新年賀詞談「統一大業」！　強調「兩岸和平發展」",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "連江縣工務處長酒駕自撞  王忠銘震怒：記1大過調非主管職",
       "summary": [
         "自由時報：連江縣工務處長酒駕自撞  王忠銘震怒：記1大過調非主管職",
@@ -104,49 +77,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "土耳其巴士墜谷50公尺 釀至少23死25傷",
-      "summary": [
-        "自由時報：土耳其巴士墜谷50公尺 釀至少23死25傷",
-        "經濟日報：土耳其東部發生巴士墜谷事故　至少23死25傷"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "土耳其巴士墜谷50公尺 釀至少23死25傷",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5689059"
-        },
-        {
-          "source": "經濟日報",
-          "title": "土耳其東部發生巴士墜谷事故　至少23死25傷",
-          "url": "https://money.udn.com/money/story/5599/9973638"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "2026高股息ETF誰最賺？前5強報酬率全破4成，這檔打敗00918、00878奪冠",
-      "summary": [
-        "數位時代：2026高股息ETF誰最賺？前5強報酬率全破4成，這檔打敗00918、00878奪冠",
-        "財訊：百億高息ETF前五強出列！2026年以來績效全逾4成 00939以46.67％奪冠"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "數位時代",
-          "title": "2026高股息ETF誰最賺？前5強報酬率全破4成，這檔打敗00918、00878奪冠",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZS15OXN2bHhhbnl6M0JoRDdUVmtqYjFpNTNDdXhxMk9NRDNzT0tMbHBzSEUtVXNYcC1PSWJMSWJ4WENXVTktVWhocG0wNE00eThtS1hfeXpPRGdrNHk4VFpkS2xWRVNzQU9xb0dpcG10bTVHSzRaZlN6bkhfU2UxbnNBVTZIa2xF?oc=5"
-        },
-        {
-          "source": "財訊",
-          "title": "百億高息ETF前五強出列！2026年以來績效全逾4成 00939以46.67％奪冠",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4NmxLbjBxRVd0Q2xPUExpODc0WWZFZ1FsbEpfREsyeHBjejBmbzRIMmxjU1ZNdGpITzhkZTNXMmpkekMwTU1uNi0tb2VyZU9KaHNIcGxTanRleVlOd3VROGloVndja1RuUXhFcE5VN2x6aDZabi1neGtEMA?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 4,
       "title": "成長津貼1/4開放線上申請！從出生領到18歲「至少108萬」，領取資格、分流日期一次看",
       "summary": [
         "數位時代：成長津貼1/4開放線上申請！從出生領到18歲「至少108萬」，領取資格、分流日期一次看",
@@ -167,7 +98,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 5,
       "title": "日月光投控：矽品精密工業7/16~12/31向印能科技取得營業用機器裝置16批，計約11.9億元",
       "summary": [
         "公開資訊觀測站重訊：日月光投控：矽品精密工業7/16~12/31向印能科技取得營業用機器裝置16批，計約11.9億元",
@@ -188,7 +119,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "美晶片管制法將上路　路透揭中國晶片廠仰賴外國裝置面臨挑戰",
       "summary": [
         "經濟日報：美晶片管制法將上路　路透揭中國晶片廠仰賴外國裝置面臨挑戰",
@@ -209,7 +140,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 7,
       "title": "中國祭低價癌症標靶藥物惠臺 梁文傑：赴中買藥若出問題恐難救濟",
       "summary": [
         "自由時報：中國祭低價癌症標靶藥物惠臺 梁文傑：赴中買藥若出問題恐難救濟",
@@ -226,6 +157,69 @@
           "source": "風傳媒",
           "title": "圖解》福建最新惠臺措施，臺人享「醫保同等待遇」便宜買大陸抗癌新藥！梁文傑認了對岸有「這個」優勢， 臺灣回應措施曝光",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54d2VnSFY1YXhrUmxQVHpVcGFlS01CcExDMm1naUs1ZWl5c2txU1VpblVPRHVUaVVrcDRpNDQ2cVNoSk82bFplanhGaGFpUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "遭周玉蔻蔡玉真亂爆「晶華滾床女主角」 張淑娟一審獲判賠300萬元",
+      "summary": [
+        "自由時報：遭周玉蔻蔡玉真亂爆「晶華滾床女主角」 張淑娟一審獲判賠300萬元",
+        "中時新聞：誣指張淑娟滾床單 周玉蔻、蔡玉真及民視判賠3百萬"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "遭周玉蔻蔡玉真亂爆「晶華滾床女主角」 張淑娟一審獲判賠300萬元",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5689183"
+        },
+        {
+          "source": "中時新聞",
+          "title": "誣指張淑娟滾床單 周玉蔻、蔡玉真及民視判賠3百萬",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81S3I2SHItdUFKaS12WV9Jb1NPXzJUMFhfQkNMaWY0a21ybTlHd1lveUp5dXJuSFJHU1E1a1Vta3c3X2VnTjZudG9USHdHcmNVdDhUMlN1WWE4ekRhRnJPT2dCV040UU9MRm1ySVNR?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "日月光投控：環電董事會決議授權洽購南投市南崗工業區土地，上限16億元",
+      "summary": [
+        "公開資訊觀測站重訊：日月光投控：環電董事會決議授權洽購南投市南崗工業區土地，上限16億元",
+        "MoneyDJ理財網：日月光投控：環電董事會決議授權洽購南投市南崗工業區土地，上限16億元"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "日月光投控：環電董事會決議授權洽購南投市南崗工業區土地，上限16億元",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONllxMGZMM3FaNFRIdmVSMTM0dnFkMkR0VjMxUjc2SXVhUTBWWndFMzNaMUxfak95SFBpLVdVSXk0dTczMHZUbTc5Y0hULWd3ZHNwYkJKMTNWdjFJcEtMbkJMVHQ1WFZRWXZHOEtWYjlzRVdiWENqYmFQSF9qRWZ3MWx5TGVtWVFzQ0JLZjJ1RGJLUQ?oc=5"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "日月光投控：環電董事會決議授權洽購南投市南崗工業區土地，上限16億元",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXZ0YjI0SzQ3ZUs5cjlhNEY0alIyaXFNTk9iYVhjMEdGREdJUEY1T1BKY055NEFBTDlfU3p1WC1DNFVsdktWbEdPZm54b2h3T3VBNHB5T3Nhbk5WRXE4cjF5SkdnZjN1VmI3cWcyM2xyMERuazJYVnQwZzg2UFllOVIwZktpcExfNGtiZm9BdUhOUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "南亞擬3/12~12/31處分南亞科案，考量整體資金情況未予出售",
+      "summary": [
+        "公開資訊觀測站重訊：南亞擬3/12~12/31處分南亞科案，考量整體資金情況未予出售",
+        "MoneyDJ理財網：南亞擬3/12~12/31處分南亞科案，考量整體資金情況未予出售"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "南亞擬3/12~12/31處分南亞科案，考量整體資金情況未予出售",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObEJFbTcySm96RXJpTURISzAxZk4wUEtaSzhfQnFteUtSREcxQ2hNc1ZTcVVoa0xXZ3BWUVZpR1Bnb29ZMGM3a21VcUI3R1h0aFI0d2VsZjM0Wm1HTmltN0J4ZlJWS3pxUFRZV19rd2tuUXJ6SHdfVmxXQmNCUUZnQmZscTV3MzBKZEdaRFI5S2NxUQ?oc=5"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "南亞擬3/12~12/31處分南亞科案，考量整體資金情況未予出售",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQmtwNXk5NlVuekVUSk14a3Y3aF9iNEo5amJxdFdtYm9IT0Y1aDlycHh3MnVxOWdyRU5YallNeVF6NTlaT1ptaGJDcTRJNG4wWC0wVEtMaFdCNi1zVzhHdmNOWHl4Q3lHQjFSNWtTaTktd015aWZXMVczLVo0MDg3TjNyX0k2NXkwV3U1WHdqZXpnZw?oc=5"
         }
       ]
     }
@@ -270,6 +264,38 @@
     },
     {
       "rank": 2,
+      "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
+      "summary": [
+        "CNBC：川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
+        "The Guardian：據報川普正在考慮對伊朗發動新的攻擊",
+        "Financial Times：川普考慮對伊朗實施新的打擊，油價上漲"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "source": "The Guardian",
+          "title": "據報川普正在考慮對伊朗發動新的攻擊",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "川普考慮對伊朗實施新的打擊，油價上漲",
+          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "川普考慮對伊朗進行更多打擊",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "川普總統簽署禁止銷售中國汽車等法案。",
       "summary": [
         "NHK新聞：川普總統簽署禁止銷售中國汽車等法案。",
@@ -292,33 +318,6 @@
           "source": "Bloomberg Markets",
           "title": "川普簽署15年禁止中國汽車進入美國市場的禁令",
           "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-signs-15-year-ban-on-chinese-cars-in-us-market-video"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
-      "summary": [
-        "CNBC：川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
-        "The Guardian：據報川普正在考慮對伊朗發動新的攻擊",
-        "Financial Times：川普考慮對伊朗實施新的打擊，油價上漲"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-        },
-        {
-          "source": "The Guardian",
-          "title": "據報川普正在考慮對伊朗發動新的攻擊",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "川普考慮對伊朗實施新的打擊，油價上漲",
-          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
         }
       ]
     },
@@ -408,6 +407,27 @@
     },
     {
       "rank": 8,
+      "title": "人工智慧的故事變得奇怪",
+      "summary": [
+        "Bloomberg Markets：人工智慧的故事變得奇怪",
+        "TechCrunch：人工智慧正在提出連專家都覺得奇怪的數學"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "人工智慧的故事變得奇怪",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-ai-story-is-getting-weird"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "人工智慧正在提出連專家都覺得奇怪的數學",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "英國石油公司和康菲石油公司將重新加入美國西部石油遊說集團",
       "summary": [
         "Bloomberg Markets：英國石油公司和康菲石油公司將重新加入美國西部石油遊說集團",
@@ -428,7 +448,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "2026 年最後一天股市下跌 - 另外，我們的投資組合在 2027 年可能會發生什麼變化",
       "summary": [
         "CNBC：2026 年最後一天股市下跌 - 另外，我們的投資組合在 2027 年可能會發生什麼變化",
@@ -445,21 +465,6 @@
           "source": "Yahoo Finance",
           "title": "除夕元旦股市開市嗎？交易時間進入 2027 年。",
           "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbTVrTVFKWGI0U2ZBRWxoT3piTjZuaFU4TkVKWkV6QXNEalc3a0FPdUh3S2tsbE5BXzVoWnN6SFVFeHlBVnhRVGgyMHBxazVCaERzUTlfeDlHSm4zRmVYQjZGRWl4WEU1bXJyUXBSdEdnR1NtZzR0TWV1aFNrR3daTVFpU2M1WUtDYjZ6bzJNMmNpQ1ZSaWx2Q3BPNlpTTTFvUmEtZm92NEFnWklyZlY2Zlgzbmg2N2xUdEVaRWg1YnRVbzhhVlF3YzJlZ08xaExlUnIzbXJiQTlDMEdYZFJpdWhZYnAxX1RGUnZxYVlKQ1JOTk0yS1o5STgxdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "為什麼嘉能可股價今天飆漲？",
-      "summary": [
-        "Investing.com：為什麼嘉能可股價今天飆漲？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼嘉能可股價今天飆漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-glencore-stock-surging-today-93CH-5108528"
         }
       ]
     }
