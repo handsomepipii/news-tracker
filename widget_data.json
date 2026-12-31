@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 12:26",
+  "updated_at": "2026-12-31 12:57",
   "taiwan": [
     {
       "rank": 1,
@@ -168,27 +168,6 @@
     },
     {
       "rank": 8,
-      "title": "川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
-      "summary": [
-        "自由時報：川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
-        "經濟日報：川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688498"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
-          "url": "https://money.udn.com/money/story/5599/9972086"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "川普下令攻擊古巴　華郵民調：近6成美國人反對",
       "summary": [
         "自由時報：川普下令攻擊古巴　華郵民調：近6成美國人反對",
@@ -209,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "美空襲古巴前獲無人機情資　傳為政權內部異議者提供",
       "summary": [
         "自由時報：美空襲古巴前獲無人機情資　傳為政權內部異議者提供",
@@ -226,6 +205,27 @@
           "source": "經濟日報",
           "title": "美空襲古巴前獲無人機情資　傳為政權內部異議者提供",
           "url": "https://money.udn.com/money/story/5599/9972138"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "烏克蘭戰俘遭囚逾2年獲釋　鏡頭前向家鄉女友求婚",
+      "summary": [
+        "自由時報：烏克蘭戰俘遭囚逾2年獲釋　鏡頭前向家鄉女友求婚",
+        "經濟日報：烏克蘭戰俘遭囚逾2年獲釋　鏡頭前向家鄉女友求婚"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "烏克蘭戰俘遭囚逾2年獲釋　鏡頭前向家鄉女友求婚",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688520"
+        },
+        {
+          "source": "經濟日報",
+          "title": "烏克蘭戰俘遭囚逾2年獲釋　鏡頭前向家鄉女友求婚",
+          "url": "https://money.udn.com/money/story/5599/9972139"
         }
       ]
     }
@@ -260,48 +260,6 @@
     },
     {
       "rank": 2,
-      "title": "古馳母公司執行長為稱顧客「瘋子」道歉",
-      "summary": [
-        "Bloomberg Markets：古馳母公司執行長為稱顧客「瘋子」道歉",
-        "法廣RFI：因將古馳頂級客戶比作“可不斷擠奶的奶牛”，開雲集團CEO公開道歉"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "古馳母公司執行長為稱顧客「瘋子」道歉",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "因將古馳頂級客戶比作“可不斷擠奶的奶牛”，開雲集團CEO公開道歉",
-          "url": "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20261230-%E5%9B%A0%E5%B0%87%E5%8F%A4%E9%A6%B3%E9%A0%82%E7%B4%9A%E5%AE%A2%E6%88%B6%E6%AF%94%E4%BD%9C-%E5%8F%AF%E4%B8%8D%E6%96%B7%E6%93%A0%E5%A5%B6%E7%9A%84%E5%A5%B6%E7%89%9B-%EF%BC%8C%E9%96%8B%E9%9B%B2%E9%9B%86%E5%9C%98ceo%E5%85%AC%E9%96%8B%E9%81%93%E6%AD%89"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Snap 同意就兒童社群媒體使用問題與州 AG 支付高達 5 億美元的和解金",
-      "summary": [
-        "CNBC：Snap 同意就兒童社群媒體使用問題與州 AG 支付高達 5 億美元的和解金",
-        "BBC World：Snapchat 所有者同意支付高達 5 億美元的美國兒童安全和解金"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "Snap 同意就兒童社群媒體使用問題與州 AG 支付高達 5 億美元的和解金",
-          "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
-        },
-        {
-          "source": "BBC World",
-          "title": "Snapchat 所有者同意支付高達 5 億美元的美國兒童安全和解金",
-          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "付費提前訪問川普的貼文可能違反憲法和法官規則",
       "summary": [
         "Washington Post：付費提前訪問川普的貼文可能違反憲法和法官規則",
@@ -322,7 +280,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "俄羅斯、烏克蘭：年底新年停火協議即將生效",
       "summary": [
         "NHK新聞：俄羅斯、烏克蘭：年底新年停火協議即將生效",
@@ -343,7 +301,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "紐時揭北京疑利用中國籍律師美人計接近駐京美國外交官",
       "summary": [
         "法廣RFI：紐時揭北京疑利用中國籍律師美人計接近駐京美國外交官",
@@ -364,7 +322,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
       "summary": [
         "Investing.com：Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
@@ -385,7 +343,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "快訊：韓國2026年CPI同比上漲2.7%",
       "summary": [
         "韓聯社：快訊：韓國2026年CPI同比上漲2.7%"
@@ -400,22 +358,7 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "為什麼林研股票今天會下跌？",
-      "summary": [
-        "Investing.com：為什麼林研股票今天會下跌？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼林研股票今天會下跌？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-lam-research-stock-sliding-today-93CH-5107603"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 7,
       "title": "英國股市收盤走高； Investing.com英國100指數上漲0.06%",
       "summary": [
         "Investing.com：英國股市收盤走高； Investing.com英國100指數上漲0.06%"
@@ -426,6 +369,51 @@
           "source": "Investing.com",
           "title": "英國股市收盤走高； Investing.com英國100指數上漲0.06%",
           "url": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-006-5107648"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "聯邦公開市場委員會 (FOMC) 會議紀錄顯示，所有聯準會官員支援 12 月升息",
+      "summary": [
+        "Bloomberg Markets：聯邦公開市場委員會 (FOMC) 會議紀錄顯示，所有聯準會官員支援 12 月升息"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "聯邦公開市場委員會 (FOMC) 會議紀錄顯示，所有聯準會官員支援 12 月升息",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息",
+      "summary": [
+        "Yahoo Finance：聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV0VzWE1ZWjh0OTFxYkd3S2UtbnVoZXJLbF9HZi1BVk0wS3BCRUFOM1RhSjlESi1QMjRRSl9FSnJJd25ZTzBJM2U1dTZxdWtYR1ZtMnQySF8yUmEtcWhqeVc2cVhyWGIxNl9reWpvQmNhNFJpc19WMFQ5R2hOQ3RkQ3hGb2w1bmhXYVhJbXotNFZyZkszQ09RUTVkMkJuSUtEYmF0U0NLS0VoVjZ1RGV6VzNwd0hiNlNjWlRQZDU4ZThJZVlWTVJGVFZxS25pWHZJ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "微軟AI負責人預測重大流氓AI事件，2027年醫學突破",
+      "summary": [
+        "Investing.com：微軟AI負責人預測重大流氓AI事件，2027年醫學突破"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "微軟AI負責人預測重大流氓AI事件，2027年醫學突破",
+          "url": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027-5107819"
         }
       ]
     }
