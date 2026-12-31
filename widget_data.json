@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 04:27",
+  "updated_at": "2027-01-01 04:57",
   "taiwan": [
     {
       "rank": 1,
@@ -264,19 +264,14 @@
     },
     {
       "rank": 2,
-      "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
+      "title": "據報川普正在考慮對伊朗發動新的攻擊",
       "summary": [
-        "CNBC：川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
         "The Guardian：據報川普正在考慮對伊朗發動新的攻擊",
-        "Financial Times：川普考慮對伊朗實施新的打擊，油價上漲"
+        "Financial Times：川普考慮對伊朗實施新的打擊，油價上漲",
+        "Bloomberg Markets：川普考慮對伊朗進行更多打擊"
       ],
-      "media_count": 4,
+      "media_count": 3,
       "links": [
-        {
-          "source": "CNBC",
-          "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-        },
         {
           "source": "The Guardian",
           "title": "據報川普正在考慮對伊朗發動新的攻擊",
@@ -401,6 +396,27 @@
     },
     {
       "rank": 8,
+      "title": "致命空難後川普簽署美國航空安全法案",
+      "summary": [
+        "Investing.com：致命空難後川普簽署美國航空安全法案",
+        "Washington Post：川普簽署具有里程碑意義的航空安全法案成為法律"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "致命空難後川普簽署美國航空安全法案",
+          "url": "https://www.investing.com/news/stock-market-news/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-5108681"
+        },
+        {
+          "source": "Washington Post",
+          "title": "川普簽署具有里程碑意義的航空安全法案成為法律",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHFBTXpuSWJHb21LTVZxSEd2ajdpUUlfTVd0dkhQWk51OU0tTHVFU1MwUEFUNDE0UkpqYWtRLUhZbzBHTE53US1HdWdwOXpEZmVLNzVrWDZuUWdIc0pXQWhvd1JpZ2NwUHpIVTY2d3RtX19CV3hyZThTOGRTNTRmMDFpUG9PWEdsU0ZiSVBNV2tmV3BHeFRxZXR0dHRYU01PTUE?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "人工智慧的故事變得奇怪",
       "summary": [
         "Bloomberg Markets：人工智慧的故事變得奇怪",
@@ -421,7 +437,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "英國石油公司和康菲石油公司將重新加入美國西部石油遊說集團",
       "summary": [
         "Bloomberg Markets：英國石油公司和康菲石油公司將重新加入美國西部石油遊說集團",
@@ -438,27 +454,6 @@
           "source": "Investing.com",
           "title": "英國石油公司和康菲石油公司重新加入美國西岸石油遊說團體",
           "url": "https://www.investing.com/news/stock-market-news/bp-and-conocophillips-to-rejoin-us-west-coast-oil-lobby-group-5108905"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "2026 年最後一天股市下跌 - 另外，我們的投資組合在 2027 年可能會發生什麼變化",
-      "summary": [
-        "CNBC：2026 年最後一天股市下跌 - 另外，我們的投資組合在 2027 年可能會發生什麼變化",
-        "Yahoo Finance：除夕元旦股市開市嗎？交易時間進入 2027 年。"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "2026 年最後一天股市下跌 - 另外，我們的投資組合在 2027 年可能會發生什麼變化",
-          "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "除夕元旦股市開市嗎？交易時間進入 2027 年。",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbTVrTVFKWGI0U2ZBRWxoT3piTjZuaFU4TkVKWkV6QXNEalc3a0FPdUh3S2tsbE5BXzVoWnN6SFVFeHlBVnhRVGgyMHBxazVCaERzUTlfeDlHSm4zRmVYQjZGRWl4WEU1bXJyUXBSdEdnR1NtZzR0TWV1aFNrR3daTVFpU2M1WUtDYjZ6bzJNMmNpQ1ZSaWx2Q3BPNlpTTTFvUmEtZm92NEFnWklyZlY2Zlgzbmg2N2xUdEVaRWg1YnRVbzhhVlF3YzJlZ08xaExlUnIzbXJiQTlDMEdYZFJpdWhZYnAxX1RGUnZxYVlKQ1JOTk0yS1o5STgxdw?oc=5"
         }
       ]
     }
