@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 19:26",
+  "updated_at": "2026-12-31 19:56",
   "taiwan": [
     {
       "rank": 1,
@@ -301,6 +301,33 @@
     },
     {
       "rank": 2,
+      "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
+      "summary": [
+        "CNBC：川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
+        "The Guardian：據報川普正在考慮對伊朗發動新的攻擊",
+        "Financial Times：川普考慮對伊朗實施新的打擊，油價上漲"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "source": "The Guardian",
+          "title": "據報川普正在考慮對伊朗發動新的攻擊",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "川普考慮對伊朗實施新的打擊，油價上漲",
+          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "川普徵收新關稅後銅價上漲",
       "summary": [
         "Financial Times：川普徵收新關稅後銅價上漲",
@@ -321,7 +348,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
       "summary": [
         "Investing.com：Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
@@ -342,7 +369,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "華爾街連續第三次下跌後，美國股指期貨持穩",
       "summary": [
         "Investing.com：華爾街連續第三次下跌後，美國股指期貨持穩",
@@ -363,7 +390,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "尖閣列島週邊海域 中國海警年航行天數創歷史新高",
       "summary": [
         "NHK新聞：尖閣列島週邊海域 中國海警年航行天數創歷史新高",
@@ -384,7 +411,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "美國宣佈對金屬進口徵收關稅後銅價飆漲",
       "summary": [
         "Bloomberg Markets：美國宣佈對金屬進口徵收關稅後銅價飆漲",
@@ -405,7 +432,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "中國新的反間諜執法法規針對人工智慧和無人機的使用",
       "summary": [
         "NHK新聞：中國新的反間諜執法法規針對人工智慧和無人機的使用",
@@ -426,7 +453,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "title": "對 2027 年世界的預測",
+      "summary": [
+        "Financial Times：對 2027 年世界的預測",
+        "法廣RFI：2027如期而至 全球局勢波詭雲譎"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "對 2027 年世界的預測",
+          "url": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "2027如期而至 全球局勢波詭雲譎",
+          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E5%B0%88%E6%AC%84/20261231-2027%E5%A6%82%E6%9C%9F%E8%80%8C%E8%87%B3-%E5%85%A8%E7%90%83%E5%B1%80%E5%8B%A2%E6%B3%A2%E8%A9%AD%E9%9B%B2%E8%AD%8E"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "美國領導層如何解釋對古巴的空襲？",
       "summary": [
         "BBC中文：美國領導層如何解釋對古巴的空襲？",
@@ -443,48 +491,6 @@
           "source": "德國之聲",
           "title": "古巴「直接威脅」美國國安？川普空襲理由遭質疑",
           "url": "https://www.dw.com/zh/古巴「直接威脅」美國國安？川普空襲理由遭質疑/a-80311534?maca=chi-rss-chi-all-1127-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
-      "summary": [
-        "CNBC：川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
-        "The Guardian：據報川普正在考慮對伊朗發動新的攻擊"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-        },
-        {
-          "source": "The Guardian",
-          "title": "據報川普正在考慮對伊朗發動新的攻擊",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
-      "summary": [
-        "Bloomberg Markets：傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
-        "Bloomberg Tech：傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career"
-        },
-        {
-          "source": "Bloomberg Tech",
-          "title": "傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/what-fed-watcher-lou-crandall-learned-in-his-career-video"
         }
       ]
     }
