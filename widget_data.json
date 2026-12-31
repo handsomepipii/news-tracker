@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-31 12:57",
+  "updated_at": "2026-12-31 13:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
-      "summary": [
-        "自由時報：古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
-        "經濟日報：古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
-        "ETtoday：古巴局勢成契機　共和黨金主勸進盧比歐角逐2028總統大位"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688503"
-        },
-        {
-          "source": "經濟日報",
-          "title": "古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
-          "url": "https://money.udn.com/money/story/5599/9972100"
-        },
-        {
-          "source": "ETtoday",
-          "title": "古巴局勢成契機　共和黨金主勸進盧比歐角逐2028總統大位",
-          "url": "https://www.ettoday.net/news/20261231/3297462.htm"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
       "summary": [
         "自由時報：尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
       "summary": [
         "自由時報：法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "紐時：美人計疑雲　北京利用律師接近美外交官",
       "summary": [
         "自由時報：紐時：美人計疑雲　北京利用律師接近美外交官",
@@ -104,7 +77,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "川普簽署豪豬法案　加速對臺軍售流程",
       "summary": [
         "自由時報：川普簽署豪豬法案　加速對臺軍售流程",
@@ -125,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "紐時：SpaceX暗中用Anthropic AI訓練Grok",
       "summary": [
         "經濟日報：紐時：SpaceX暗中用Anthropic AI訓練Grok",
@@ -146,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
       "summary": [
         "經濟日報：CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
@@ -167,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "川普下令攻擊古巴　華郵民調：近6成美國人反對",
       "summary": [
         "自由時報：川普下令攻擊古巴　華郵民調：近6成美國人反對",
@@ -188,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "美空襲古巴前獲無人機情資　傳為政權內部異議者提供",
       "summary": [
         "自由時報：美空襲古巴前獲無人機情資　傳為政權內部異議者提供",
@@ -209,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "烏克蘭戰俘遭囚逾2年獲釋　鏡頭前向家鄉女友求婚",
       "summary": [
         "自由時報：烏克蘭戰俘遭囚逾2年獲釋　鏡頭前向家鄉女友求婚",
@@ -228,38 +201,32 @@
           "url": "https://money.udn.com/money/story/5599/9972139"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件",
+      "summary": [
+        "自由時報：微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件",
+        "經濟日報：微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5688522"
+        },
+        {
+          "source": "經濟日報",
+          "title": "微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件",
+          "url": "https://money.udn.com/money/story/5599/9972150"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
-      "summary": [
-        "Investing.com：根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
-        "Yahoo Finance：根據《紐約時報》報道，SpaceX 在被抓後停止使用 Anthropic 的人工智慧來訓練 Grok",
-        "法廣RFI：SpaceX 工程師秘密利用 Anthropic 人工智慧模型訓練 Grok"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "根據《紐約時報》報道，SpaceX 秘密使用 Anthropic AI 來訓練 Grok",
-          "url": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "根據《紐約時報》報道，SpaceX 在被抓後停止使用 Anthropic 的人工智慧來訓練 Grok",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkVObThZazRSTzI4YmYyY2ZhdmI0Ny1OS2QtMlF4MWthRXYyMXJ1SlZPU2llU3pXc05waGhaOXhSRURSUzhRTjh0SXdaYk15SFFPSFhKN2RTa1E1YTZYakJvSlpmZ19FN3FfeVgzcmUxaVRCY01temRnNUg1U0VJb2xUWEstZ3RhaHFqRUU4NHhZS09ncElWal9ycExuVVRVejNBUURVTUNsU2tyZUtTYXVwajQ3VnNMNzl3cUVtTUd4bFY2YkhiTmpVTU9vZ1BOcUxtZmhURWU?oc=5"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "SpaceX 工程師秘密利用 Anthropic 人工智慧模型訓練 Grok",
-          "url": "https://www.rfi.fr/tw/%E7%A7%91%E6%8A%80%E8%88%87%E6%96%87%E5%8C%96/20261230-spacex%E5%B7%A5%E7%A8%8B%E5%B8%AB%E7%A7%98%E5%AF%86%E5%88%A9%E7%94%A8anthropic%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A8%A1%E5%9E%8B%E8%A8%93%E7%B7%B4grok"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "付費提前訪問川普的貼文可能違反憲法和法官規則",
       "summary": [
         "Washington Post：付費提前訪問川普的貼文可能違反憲法和法官規則",
@@ -280,7 +247,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "俄羅斯、烏克蘭：年底新年停火協議即將生效",
       "summary": [
         "NHK新聞：俄羅斯、烏克蘭：年底新年停火協議即將生效",
@@ -301,7 +268,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "紐時揭北京疑利用中國籍律師美人計接近駐京美國外交官",
       "summary": [
         "法廣RFI：紐時揭北京疑利用中國籍律師美人計接近駐京美國外交官",
@@ -322,7 +289,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
       "summary": [
         "Investing.com：Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
@@ -343,7 +310,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "快訊：韓國2026年CPI同比上漲2.7%",
       "summary": [
         "韓聯社：快訊：韓國2026年CPI同比上漲2.7%"
@@ -358,22 +325,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "英國股市收盤走高； Investing.com英國100指數上漲0.06%",
-      "summary": [
-        "Investing.com：英國股市收盤走高； Investing.com英國100指數上漲0.06%"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "英國股市收盤走高； Investing.com英國100指數上漲0.06%",
-          "url": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-006-5107648"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "title": "聯邦公開市場委員會 (FOMC) 會議紀錄顯示，所有聯準會官員支援 12 月升息",
       "summary": [
         "Bloomberg Markets：聯邦公開市場委員會 (FOMC) 會議紀錄顯示，所有聯準會官員支援 12 月升息"
@@ -388,7 +340,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息",
       "summary": [
         "Yahoo Finance：聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息"
@@ -403,7 +355,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "微軟AI負責人預測重大流氓AI事件，2027年醫學突破",
       "summary": [
         "Investing.com：微軟AI負責人預測重大流氓AI事件，2027年醫學突破"
@@ -414,6 +366,36 @@
           "source": "Investing.com",
           "title": "微軟AI負責人預測重大流氓AI事件，2027年醫學突破",
           "url": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027-5107819"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 顯然甩在了一起，CrowdStrike 和 Datadog 抓取：每日圖表",
+      "summary": [
+        "Yahoo Finance：SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 顯然甩在了一起，CrowdStrike 和 Datadog 抓取：每日圖表"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 顯然甩在了一起，CrowdStrike 和 Datadog 抓取：每日圖表",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFE3NUZqeHEzRThiUUZpN0JtelI4R0ZwN2dlZlZvd1BfSGU3RGRsejJycnVSSWNPa0ZFU1l6X3RweDBGenhHSmdVTlUwc2sxYTdQR0F5cDhnOXZhckppd1p6elRKSzdGdW5TSFZyNmFjLUFhbV84MjBVcTd5SjNOdHlzelM5V2RMd2wzcDF4Vi1Pci1ScHo1ckJ3bGFpbVRHdmlLUEJ0ZDkyOVQ3eHEyWVJwZVZVZFh2TWtFVXJiUFpXd2VUVWF3?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "法官駁回谷歌、Meta、TikTok 阻止加州青少年社交媒體法的提議",
+      "summary": [
+        "Investing.com：法官駁回谷歌、Meta、TikTok 阻止加州青少年社交媒體法的提議"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "法官駁回谷歌、Meta、TikTok 阻止加州青少年社交媒體法的提議",
+          "url": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
         }
       ]
     }
