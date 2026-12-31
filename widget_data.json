@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 19:56",
+  "updated_at": "2026-12-31 20:28",
   "taiwan": [
     {
       "rank": 1,
@@ -62,23 +62,23 @@
     },
     {
       "rank": 3,
-      "title": "CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
+      "title": "CIA評估指古巴無人機無法飛抵美本土　川普攻擊正當性受挑戰",
       "summary": [
-        "經濟日報：CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
         "自由時報：CIA評估指古巴無人機無法飛抵美本土　川普攻擊正當性受挑戰",
+        "經濟日報：CIA評估指古巴無人機無法飛抵美本土　川普攻擊正當性受挑戰",
         "ETtoday：打臉川普？美媒揭CIA評估「古巴無人機打不到美國」"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
-          "url": "https://money.udn.com/money/story/5599/9972238"
-        },
-        {
           "source": "自由時報",
           "title": "CIA評估指古巴無人機無法飛抵美本土　川普攻擊正當性受挑戰",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5688603"
+        },
+        {
+          "source": "經濟日報",
+          "title": "CIA評估指古巴無人機無法飛抵美本土　川普攻擊正當性受挑戰",
+          "url": "https://money.udn.com/money/story/5599/9972299"
         },
         {
           "source": "ETtoday",
@@ -280,7 +280,7 @@
         "BBC中文：特朗普簽署法律禁止中國電動車進口美國15年",
         "NHK新聞：川普總統簽署禁止銷售中國汽車等法案。"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "BBC World",
@@ -296,6 +296,11 @@
           "source": "NHK新聞",
           "title": "川普總統簽署禁止銷售中國汽車等法案。",
           "url": "https://news.web.nhk/newsweb/na/nd-20261231de99716"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "特朗普簽署中國產汽車進口禁令，中國表達“強烈不滿”",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261231-%E7%89%B9%E6%9C%97%E6%99%AE%E7%B0%BD%E7%BD%B2%E4%B8%AD%E5%9C%8B%E7%94%A2%E6%B1%BD%E8%BB%8A%E9%80%B2%E5%8F%A3%E7%A6%81%E4%BB%A4%EF%BC%8C%E4%B8%AD%E5%9C%8B%E8%A1%A8%E9%81%94-%E5%BC%B7%E7%83%88%E4%B8%8D%E6%BB%BF"
         }
       ]
     },
@@ -307,7 +312,7 @@
         "The Guardian：據報川普正在考慮對伊朗發動新的攻擊",
         "Financial Times：川普考慮對伊朗實施新的打擊，油價上漲"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
         {
           "source": "CNBC",
@@ -323,6 +328,11 @@
           "source": "Financial Times",
           "title": "川普考慮對伊朗實施新的打擊，油價上漲",
           "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "川普稱將權衡新一輪對伊朗的重大打擊",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-said-to-weigh-fresh-round-of-major-iran-strikes-video"
         }
       ]
     },
