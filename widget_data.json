@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-31 14:26",
+  "updated_at": "2026-12-31 14:56",
   "taiwan": [
     {
       "rank": 1,
+      "title": "川普簽署豪豬法案　加速對臺軍售流程",
+      "summary": [
+        "自由時報：川普簽署豪豬法案　加速對臺軍售流程",
+        "科技新報：川普簽署豪豬法案，加速對臺軍售流程",
+        "ETtoday：川普簽署「豪豬法案」　外交部：有助提升美國對臺軍售效率"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川普簽署豪豬法案　加速對臺軍售流程",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688526"
+        },
+        {
+          "source": "科技新報",
+          "title": "川普簽署豪豬法案，加速對臺軍售流程",
+          "url": "https://technews.tw/2026/12/31/trump-signs-porcupine-act-accelerate-taiwan-arms-sales/"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川普簽署「豪豬法案」　外交部：有助提升美國對臺軍售效率",
+          "url": "https://www.ettoday.net/news/20261231/3297774.htm"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
       "summary": [
         "自由時報：尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
@@ -29,7 +56,34 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "中捷綠線延伸大坑彰化年前傳捷報 環評初審過關",
+      "summary": [
+        "自由時報：中捷綠線延伸大坑彰化年前傳捷報 環評初審過關",
+        "工商時報：臺灣資安業迎三成長動能- 日報",
+        "公開資訊觀測站重訊：新／臺達電創辦人鄭崇華逝世 公司發布重訊"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "中捷綠線延伸大坑彰化年前傳捷報 環評初審過關",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5688532"
+        },
+        {
+          "source": "工商時報",
+          "title": "臺灣資安業迎三成長動能- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CSF9lcS1oTWZnc1lZN05HZEFURnNEZFg3UWZBbzl1b2Exb1JSOHBlOW5WWk4tdVI2MUhPR1F4NUhGYXRBY2wyY213aFFiLV8tNjRCeGZabXFTZExJdDdF?oc=5"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "新／臺達電創辦人鄭崇華逝世 公司發布重訊",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OeEZnVktfUmZaYXpkcDJ4UXFwY1QxaVNKQ3ZreWVRVnNWeGduYTR3bmFUdWZva2JYY3R6dE1mdGpfQUVHN1NaS25HTTlqUWJNcDl5ZFBYSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
       "summary": [
         "自由時報：法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
@@ -56,7 +110,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "96歲索羅斯規劃交棒　280億美元家族辦公室納基金會",
       "summary": [
         "自由時報：96歲索羅斯規劃交棒　280億美元家族辦公室納基金會",
@@ -83,7 +137,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "AI發現加密技術潛在弱點 美國催企業加快更新 首度點名汰換這些演演演演算法",
       "summary": [
         "經濟日報：AI發現加密技術潛在弱點 美國催企業加快更新 首度點名汰換這些演演演演算法",
@@ -110,7 +164,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "領先全球　斯里蘭卡預計開放空中計程車載客觀光",
       "summary": [
         "自由時報：領先全球　斯里蘭卡預計開放空中計程車載客觀光",
@@ -137,7 +191,34 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
+      "title": "臺達電創辦人鄭崇華辭世享壽 92 歲，締造臺泰兩家兆元市值企業",
+      "summary": [
+        "科技新報：臺達電創辦人鄭崇華辭世享壽 92 歲，締造臺泰兩家兆元市值企業",
+        "公開資訊觀測站重訊：臺達電創辦人鄭崇華辭世！享耆壽92歲，從30萬元創業到全球電源供應器龍頭| 下班經濟學| 財經",
+        "工商時報：快訊》臺達電創辦人鄭崇華辭世！享耆壽92歲用30萬元起家打造全球電源龍頭- 產業"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "臺達電創辦人鄭崇華辭世享壽 92 歲，締造臺泰兩家兆元市值企業",
+          "url": "https://technews.tw/2026/12/31/delta-founder-bruce-cheng-passes-away-92-trillion-dollar-enterprises/"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "臺達電創辦人鄭崇華辭世！享耆壽92歲，從30萬元創業到全球電源供應器龍頭| 下班經濟學| 財經",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DX2FQS1BrUEZaSE5mV2RLU2hOb3RMRjRfVVRTVkpLaGYtYWNfUnNnUXJWdUVMUFZyTFhTV1Y3OERNRHpnclJJTmNubG92QQ?oc=5"
+        },
+        {
+          "source": "工商時報",
+          "title": "快訊》臺達電創辦人鄭崇華辭世！享耆壽92歲用30萬元起家打造全球電源龍頭- 產業",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtbU50akNpRFhWMjRHYlk5OW9rd0pSMVNGV3k2QXVSUW8zTWJaajEtTVhwZU9fQ05oXy1GeVhRYWUyRDlHNzNheTVEYWdtUE9ZWWRjZWlZSVpVS2NQNERN?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "紐時：美人計疑雲　北京利用律師接近美外交官",
       "summary": [
         "自由時報：紐時：美人計疑雲　北京利用律師接近美外交官",
@@ -158,28 +239,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "川普簽署豪豬法案　加速對臺軍售流程",
-      "summary": [
-        "自由時報：川普簽署豪豬法案　加速對臺軍售流程",
-        "科技新報：川普簽署豪豬法案，加速對臺軍售流程"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普簽署豪豬法案　加速對臺軍售流程",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688526"
-        },
-        {
-          "source": "科技新報",
-          "title": "川普簽署豪豬法案，加速對臺軍售流程",
-          "url": "https://technews.tw/2026/12/31/trump-signs-porcupine-act-accelerate-taiwan-arms-sales/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 10,
       "title": "CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
       "summary": [
         "經濟日報：CIA 情報不支援川普！CNN：古巴自製無人機飛不到美國本土 揭照片來源",
@@ -196,48 +256,6 @@
           "source": "自由時報",
           "title": "CIA評估指古巴無人機無法飛抵美本土　川普攻擊正當性受挑戰",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5688603"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "數發部MyData戶籍資料近46萬戶外洩！怎麼查自己個資有沒有被偷…銀行帳戶安全？簡訊通知是詐騙？",
-      "summary": [
-        "今周刊：數發部MyData戶籍資料近46萬戶外洩！怎麼查自己個資有沒有被偷…銀行帳戶安全？簡訊通知是詐騙？",
-        "ETtoday：MyData近46萬個資遭駭　卓榮泰指示：以最安全方式通知外洩戶"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "今周刊",
-          "title": "數發部MyData戶籍資料近46萬戶外洩！怎麼查自己個資有沒有被偷…銀行帳戶安全？簡訊通知是詐騙？",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQjcySzg3WXhQM0hEbzJaUjQ5YWVOVWtDdUdubkVVNEhqMVBKbVF4bEFHVS0wMmRBRzVXWnFDVDQxYTNhU2h3VWFYTjhqNVh4YTlHdk9nRUJzQXJnTWg5QmxVTXJVTHQyWlEzQmZyLUQ2Yi14ZG9jaTZGbnJCb1oyUg?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "MyData近46萬個資遭駭　卓榮泰指示：以最安全方式通知外洩戶",
-          "url": "https://www.ettoday.net/news/20261231/3297731.htm"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "川普下令攻擊古巴　華郵民調：近6成美國人反對",
-      "summary": [
-        "自由時報：川普下令攻擊古巴　華郵民調：近6成美國人反對",
-        "經濟日報：川普下令攻擊古巴　華郵民調：近6成美國人反對"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普下令攻擊古巴　華郵民調：近6成美國人反對",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688512"
-        },
-        {
-          "source": "經濟日報",
-          "title": "川普下令攻擊古巴　華郵民調：近6成美國人反對",
-          "url": "https://money.udn.com/money/story/5599/9972118"
         }
       ]
     }
