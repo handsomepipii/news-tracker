@@ -1,35 +1,8 @@
 {
-  "updated_at": "2026-12-31 17:57",
+  "updated_at": "2026-12-31 18:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "川普簽署豪豬法案　加速對臺軍售流程",
-      "summary": [
-        "自由時報：川普簽署豪豬法案　加速對臺軍售流程",
-        "科技新報：川普簽署豪豬法案，加速對臺軍售流程",
-        "ETtoday：川普簽署「豪豬法案」　外交部：有助提升美國對臺軍售效率"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普簽署豪豬法案　加速對臺軍售流程",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688526"
-        },
-        {
-          "source": "科技新報",
-          "title": "川普簽署豪豬法案，加速對臺軍售流程",
-          "url": "https://technews.tw/2026/12/31/trump-signs-porcupine-act-accelerate-taiwan-arms-sales/"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川普簽署「豪豬法案」　外交部：有助提升美國對臺軍售效率",
-          "url": "https://www.ettoday.net/news/20261231/3297774.htm"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "中捷綠線延伸大坑彰化年前傳捷報 環評初審過關",
       "summary": [
         "自由時報：中捷綠線延伸大坑彰化年前傳捷報 環評初審過關",
@@ -52,6 +25,33 @@
           "source": "公開資訊觀測站重訊",
           "title": "新／臺達電創辦人鄭崇華逝世 公司發布重訊",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OeEZnVktfUmZaYXpkcDJ4UXFwY1QxaVNKQ3ZreWVRVnNWeGduYTR3bmFUdWZva2JYY3R6dE1mdGpfQUVHN1NaS25HTTlqUWJNcDl5ZFBYSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "川普簽署豪豬法案，加速對臺軍售流程",
+      "summary": [
+        "科技新報：川普簽署豪豬法案，加速對臺軍售流程",
+        "自由時報：川普正式簽署「豪豬法案」 外交部：有助提升對臺軍售效率",
+        "ETtoday：川普簽署「豪豬法案」　外交部：有助提升美國對臺軍售效率"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "科技新報",
+          "title": "川普簽署豪豬法案，加速對臺軍售流程",
+          "url": "https://technews.tw/2026/12/31/trump-signs-porcupine-act-accelerate-taiwan-arms-sales/"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普正式簽署「豪豬法案」 外交部：有助提升對臺軍售效率",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688855"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川普簽署「豪豬法案」　外交部：有助提升美國對臺軍售效率",
+          "url": "https://www.ettoday.net/news/20261231/3297774.htm"
         }
       ]
     },
@@ -111,6 +111,33 @@
     },
     {
       "rank": 5,
+      "title": "紐時：中國情報部門疑指使女律師 對美駐北京外交官施美人計",
+      "summary": [
+        "經濟日報：紐時：中國情報部門疑指使女律師 對美駐北京外交官施美人計",
+        "自由時報：又是美人計！中國女律師色誘美國外交官 紐時曝間諜疑雲",
+        "風傳媒：駐北京美國外交官成情報目標！中國女律師被指色誘接近滲透，當事人已遭解職 | 李靖棠 | 新聞"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "紐時：中國情報部門疑指使女律師 對美駐北京外交官施美人計",
+          "url": "https://money.udn.com/money/story/5599/9972280"
+        },
+        {
+          "source": "自由時報",
+          "title": "又是美人計！中國女律師色誘美國外交官 紐時曝間諜疑雲",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688591"
+        },
+        {
+          "source": "風傳媒",
+          "title": "駐北京美國外交官成情報目標！中國女律師被指色誘接近滲透，當事人已遭解職 | 李靖棠 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sa01jcnpJZ0FfejNFcVdhbElnR20wd3dVSmlRd2MwZjdFWXphaUtGdEhxZks2LTQyRXRQOUE2aGNKbGR4Q3g3SDVhZlVEQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "96歲索羅斯規劃交棒　280億美元家族辦公室納基金會",
       "summary": [
         "自由時報：96歲索羅斯規劃交棒　280億美元家族辦公室納基金會",
@@ -137,7 +164,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "AI發現加密技術潛在弱點 美國催企業加快更新 首度點名汰換這些演演演演算法",
       "summary": [
         "經濟日報：AI發現加密技術潛在弱點 美國催企業加快更新 首度點名汰換這些演演演演算法",
@@ -164,7 +191,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "領先全球　斯里蘭卡預計開放空中計程車載客觀光",
       "summary": [
         "自由時報：領先全球　斯里蘭卡預計開放空中計程車載客觀光",
@@ -191,7 +218,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "川普又出手！新法案「禁止中國汽車進口」至少到2042年",
       "summary": [
         "ETtoday：川普又出手！新法案「禁止中國汽車進口」至少到2042年",
@@ -218,7 +245,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "臺達電創辦人鄭崇華辭世！享耆壽92歲，從30萬元創業到全球電源供應器龍頭| 下班經濟學| 財經",
       "summary": [
         "公開資訊觀測站重訊：臺達電創辦人鄭崇華辭世！享耆壽92歲，從30萬元創業到全球電源供應器龍頭| 下班經濟學| 財經",
@@ -241,27 +268,6 @@
           "source": "財訊",
           "title": "臺達電創辦人鄭崇華辭世 享壽92歲！打造電源王國、被譽為「節能教父」",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ldFlfT05ZalAxSkdjSEZCd2RHZE9NeVh2VUpWOE9TS3M4VldGSDN1N2I3UEpZRDdaWVdJR1VjMjNrS3NQZ3gybloybHdRMURza29lMGZTd3oycGRqRkZVc28yN1lDSWhES1lTWWttY09OZDdrdy1vV1JtWQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "日月光投控：矽品精密工業7/27~12/30取得營業用機器裝置15批，計約10.98億元",
-      "summary": [
-        "公開資訊觀測站重訊：日月光投控：矽品精密工業7/27~12/30取得營業用機器裝置15批，計約10.98億元",
-        "MoneyDJ理財網：日月光投控：矽品精密工業7/27~12/30取得營業用機器裝置15批，計約10.98億元- 頭條新聞- 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "公開資訊觀測站重訊",
-          "title": "日月光投控：矽品精密工業7/27~12/30取得營業用機器裝置15批，計約10.98億元",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcXlzSHVaLVVqQUt6YldhWXNWTFRKZjl1dTdKUU9YeHo5cFVNMFBWNkZ3dE82Zkp4SW5LbHBZWndXRTl4REhQRXVhWHh3MDZ2OUZid0d2YmZpUVhEVTRPdDg5eG52SUJtUTRaY19OQnVQanJ2RFJEVzNheTc0cXhqN1hneUlEeXJ4dkh0a2NZTXdzQQ?oc=5"
-        },
-        {
-          "source": "MoneyDJ理財網",
-          "title": "日月光投控：矽品精密工業7/27~12/30取得營業用機器裝置15批，計約10.98億元- 頭條新聞- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1pKSlVqMHRVMVRiZjVPMDR1UENlSDllUzh1MWZ0VEttbTA1TldDM1BJVGJZTENzQUo0Y1U3UjUxT2V1WEFTelFlYWFJUXA0T2h1YmVHbTZiLXNVYkR5XzNDMU8zLWhVV1hLbGU0MWp2WTZMak1ySzY3ZWlQV21JcjBZb2EtVnVoV0YwOXZ5UmdKUQ?oc=5"
         }
       ]
     }
@@ -425,7 +431,7 @@
       "title": "傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
       "summary": [
         "Bloomberg Markets：傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
-        "Bloomberg Tech：What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career"
+        "Bloomberg Tech：傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼"
       ],
       "media_count": 2,
       "links": [
@@ -436,23 +442,23 @@
         },
         {
           "source": "Bloomberg Tech",
-          "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+          "title": "傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
           "url": "https://www.bloomberg.com/news/videos/2026-12-31/what-fed-watcher-lou-crandall-learned-in-his-career-video"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "為什麼泰克資源 B 類股票今天飆漲？",
+      "title": "為什麼嘉能可股價今天飆漲？",
       "summary": [
-        "Investing.com：為什麼泰克資源 B 類股票今天飆漲？"
+        "Investing.com：為什麼嘉能可股價今天飆漲？"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Investing.com",
-          "title": "為什麼泰克資源 B 類股票今天飆漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-teck-resources-class-b-stock-surging-today-93CH-5108534"
+          "title": "為什麼嘉能可股價今天飆漲？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-glencore-stock-surging-today-93CH-5108528"
         }
       ]
     },
