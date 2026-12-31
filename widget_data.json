@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 14:56",
+  "updated_at": "2026-12-31 15:27",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
-      "summary": [
-        "自由時報：尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
-        "經濟日報：尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
-        "ETtoday：納坦雅胡拒搬離官邸　以色列新總理被迫住飯店"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688513"
-        },
-        {
-          "source": "經濟日報",
-          "title": "尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
-          "url": "https://money.udn.com/money/story/5599/9972120"
-        },
-        {
-          "source": "ETtoday",
-          "title": "納坦雅胡拒搬離官邸　以色列新總理被迫住飯店",
-          "url": "https://www.ettoday.net/news/20261231/3297479.htm"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "中捷綠線延伸大坑彰化年前傳捷報 環評初審過關",
       "summary": [
         "自由時報：中捷綠線延伸大坑彰化年前傳捷報 環評初審過關",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
       "summary": [
         "自由時報：法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
@@ -110,7 +83,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "96歲索羅斯規劃交棒　280億美元家族辦公室納基金會",
       "summary": [
         "自由時報：96歲索羅斯規劃交棒　280億美元家族辦公室納基金會",
@@ -137,7 +110,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "AI發現加密技術潛在弱點 美國催企業加快更新 首度點名汰換這些演演演演算法",
       "summary": [
         "經濟日報：AI發現加密技術潛在弱點 美國催企業加快更新 首度點名汰換這些演演演演算法",
@@ -164,7 +137,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "領先全球　斯里蘭卡預計開放空中計程車載客觀光",
       "summary": [
         "自由時報：領先全球　斯里蘭卡預計開放空中計程車載客觀光",
@@ -191,20 +164,42 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "臺達電創辦人鄭崇華辭世享壽 92 歲，締造臺泰兩家兆元市值企業",
+      "rank": 7,
+      "title": "川普又出手！新法案「禁止中國汽車進口」至少到2042年",
       "summary": [
-        "科技新報：臺達電創辦人鄭崇華辭世享壽 92 歲，締造臺泰兩家兆元市值企業",
-        "公開資訊觀測站重訊：臺達電創辦人鄭崇華辭世！享耆壽92歲，從30萬元創業到全球電源供應器龍頭| 下班經濟學| 財經",
-        "工商時報：快訊》臺達電創辦人鄭崇華辭世！享耆壽92歲用30萬元起家打造全球電源龍頭- 產業"
+        "ETtoday：川普又出手！新法案「禁止中國汽車進口」至少到2042年",
+        "經濟日報：川普簽法案 美將禁止中國汽車進口至少到2042年",
+        "科技新報：川普簽法案，美將禁止中國汽車進口至少到 2042 年"
       ],
       "media_count": 3,
       "links": [
         {
-          "source": "科技新報",
-          "title": "臺達電創辦人鄭崇華辭世享壽 92 歲，締造臺泰兩家兆元市值企業",
-          "url": "https://technews.tw/2026/12/31/delta-founder-bruce-cheng-passes-away-92-trillion-dollar-enterprises/"
+          "source": "ETtoday",
+          "title": "川普又出手！新法案「禁止中國汽車進口」至少到2042年",
+          "url": "https://www.ettoday.net/news/20261231/3297730.htm"
         },
+        {
+          "source": "經濟日報",
+          "title": "川普簽法案 美將禁止中國汽車進口至少到2042年",
+          "url": "https://money.udn.com/money/story/5599/9973187"
+        },
+        {
+          "source": "科技新報",
+          "title": "川普簽法案，美將禁止中國汽車進口至少到 2042 年",
+          "url": "https://technews.tw/2026/12/31/us-to-ban-chinese-car-imports-until-at-least-2042/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "臺達電創辦人鄭崇華辭世！享耆壽92歲，從30萬元創業到全球電源供應器龍頭| 下班經濟學| 財經",
+      "summary": [
+        "公開資訊觀測站重訊：臺達電創辦人鄭崇華辭世！享耆壽92歲，從30萬元創業到全球電源供應器龍頭| 下班經濟學| 財經",
+        "工商時報：快訊》臺達電創辦人鄭崇華辭世！享耆壽92歲用30萬元起家打造全球電源龍頭- 產業",
+        "財訊：臺達電創辦人鄭崇華辭世 享壽92歲！打造電源王國、被譽為「節能教父」"
+      ],
+      "media_count": 3,
+      "links": [
         {
           "source": "公開資訊觀測站重訊",
           "title": "臺達電創辦人鄭崇華辭世！享耆壽92歲，從30萬元創業到全球電源供應器龍頭| 下班經濟學| 財經",
@@ -214,6 +209,11 @@
           "source": "工商時報",
           "title": "快訊》臺達電創辦人鄭崇華辭世！享耆壽92歲用30萬元起家打造全球電源龍頭- 產業",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtbU50akNpRFhWMjRHYlk5OW9rd0pSMVNGV3k2QXVSUW8zTWJaajEtTVhwZU9fQ05oXy1GeVhRYWUyRDlHNzNheTVEYWdtUE9ZWWRjZWlZSVpVS2NQNERN?oc=5"
+        },
+        {
+          "source": "財訊",
+          "title": "臺達電創辦人鄭崇華辭世 享壽92歲！打造電源王國、被譽為「節能教父」",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ldFlfT05ZalAxSkdjSEZCd2RHZE9NeVh2VUpWOE9TS3M4VldGSDN1N2I3UEpZRDdaWVdJR1VjMjNrS3NQZ3gybloybHdRMURza29lMGZTd3oycGRqRkZVc28yN1lDSWhES1lTWWttY09OZDdrdy1vV1JtWQ?oc=5"
         }
       ]
     },
@@ -263,27 +263,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "付費提前訪問川普的貼文可能違反憲法和法官規則",
-      "summary": [
-        "Washington Post：付費提前訪問川普的貼文可能違反憲法和法官規則",
-        "法廣RFI：美國聯邦法官認為特朗普旗下Truth Social付費訪問服務可能違憲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Washington Post",
-          "title": "付費提前訪問川普的貼文可能違反憲法和法官規則",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmg1SzJkTy1tNk5fTnppUE1DOTdHWGtXakNxeEFXVkZoVkd4OGcycDdmZlFmNGpoYTM1Rlp2WUxjcndtWG5lRzA1VzVsTDg5TmE1clBMb1d6OW9XNGE5REI4U3Q5bXhpMFN5WXZSUUY3TUdvZ0VzSXdCMXVSQlFGRHVfc25aM1d3OFM5YkFtYVhYbTN5Uzhzakt0WjgwQzZWSXJZOE5zbUdCMl96QVhhNFJHbUlGVDlN?oc=5"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "美國聯邦法官認為特朗普旗下Truth Social付費訪問服務可能違憲",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261230-%E7%BE%8E%E5%9C%8B%E8%81%AF%E9%82%A6%E6%B3%95%E5%AE%98%E8%AA%8D%E7%82%BA%E7%89%B9%E6%9C%97%E6%99%AE%E6%97%97%E4%B8%8Btruth-social%E4%BB%98%E8%B2%BB%E8%A8%AA%E5%95%8F%E6%9C%8D%E5%8B%99%E5%8F%AF%E8%83%BD%E9%81%95%E6%86%B2"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "俄羅斯、烏克蘭：年底新年停火協議即將生效",
       "summary": [
         "NHK新聞：俄羅斯、烏克蘭：年底新年停火協議即將生效",
@@ -304,7 +283,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "紐時揭北京疑利用中國籍律師美人計接近駐京美國外交官",
       "summary": [
         "法廣RFI：紐時揭北京疑利用中國籍律師美人計接近駐京美國外交官",
@@ -321,6 +300,27 @@
           "source": "紐約時報中文",
           "title": "間諜美人計？女律師被指在北京授意下接近美駐華外交官- 紐約時報中文網",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNclZSMnBlb2traG1KS1doT3VVVXIxS1pGWVFpdnhTejFnLTgwRFZfRTBMcjRrLWo1U3ZfalY5V0xNUzU0ZGx4T0V6bjJNQ0ZtWk5RU055dzRzZHVKdjdaRnI4Y3otNzM1NXdRZ2RTWFN4akJnR0tnbDRqSFR4SWtTSFRaNA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "羅森格倫表示，2027 年聯準會升息三次的可能性高於兩次",
+      "summary": [
+        "Bloomberg Markets：羅森格倫表示，2027 年聯準會升息三次的可能性高於兩次",
+        "Yahoo Finance：聯準會會議紀要暗示 2027 年將進一步升息"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "羅森格倫表示，2027 年聯準會升息三次的可能性高於兩次",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "聯準會會議紀要暗示 2027 年將進一步升息",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRzI0VUNUbVRBbkJjM1JtQXRpWThuRmIwRnFOZ2Y2aEVGcEJLXzRZeGxEQXNTN0x3S2RDVTdWQkZBZGtfbTd4QVdHMEdIb1VEMWlHOE9YLVlTMnNBZlBITG5sNmNqbHd4NTNPSzlYSWRHcEloWGlndk1vNkpKV2ZoUTBmUmFBMjlQT0F2eDlIeU9NRjdxdFItTA?oc=5"
         }
       ]
     },
@@ -419,21 +419,6 @@
     },
     {
       "rank": 9,
-      "title": "聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息",
-      "summary": [
-        "Yahoo Finance：聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "聯準會官員預計將「逐步」升息，但 2027 年可能會大幅升息",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV0VzWE1ZWjh0OTFxYkd3S2UtbnVoZXJLbF9HZi1BVk0wS3BCRUFOM1RhSjlESi1QMjRRSl9FSnJJd25ZTzBJM2U1dTZxdWtYR1ZtMnQySF8yUmEtcWhqeVc2cVhyWGIxNl9reWpvQmNhNFJpc19WMFQ5R2hOQ3RkQ3hGb2w1bmhXYVhJbXotNFZyZkszQ09RUTVkMkJuSUtEYmF0U0NLS0VoVjZ1RGV6VzNwd0hiNlNjWlRQZDU4ZThJZVlWTVJGVFZxS25pWHZJ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "微軟AI負責人預測重大流氓AI事件，2027年醫學突破",
       "summary": [
         "Investing.com：微軟AI負責人預測重大流氓AI事件，2027年醫學突破"
@@ -444,6 +429,21 @@
           "source": "Investing.com",
           "title": "微軟AI負責人預測重大流氓AI事件，2027年醫學突破",
           "url": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027-5107819"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 遠遠甩在身後，CrowdStrike 和 Datadog 飆升：每日圖表",
+      "summary": [
+        "Yahoo Finance：SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 遠遠甩在身後，CrowdStrike 和 Datadog 飆升：每日圖表"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 遠遠甩在身後，CrowdStrike 和 Datadog 飆升：每日圖表",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFE3NUZqeHEzRThiUUZpN0JtelI4R0ZwN2dlZlZvd1BfSGU3RGRsejJycnVSSWNPa0ZFU1l6X3RweDBGenhHSmdVTlUwc2sxYTdQR0F5cDhnOXZhckppd1p6elRKSzdGdW5TSFZyNmFjLUFhbV84MjBVcTd5SjNOdHlzelM5V2RMd2wzcDF4Vi1Pci1ScHo1ckJ3bGFpbVRHdmlLUEJ0ZDkyOVQ3eHEyWVJwZVZVZFh2TWtFVXJiUFpXd2VUVWF3?oc=5"
         }
       ]
     }
