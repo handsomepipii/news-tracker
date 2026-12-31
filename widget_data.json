@@ -1,30 +1,35 @@
 {
-  "updated_at": "2026-12-31 18:26",
+  "updated_at": "2026-12-31 18:56",
   "taiwan": [
     {
       "rank": 1,
-      "title": "中捷綠線延伸大坑彰化年前傳捷報 環評初審過關",
+      "title": "臺灣資安業迎三成長動能- 日報",
       "summary": [
-        "自由時報：中捷綠線延伸大坑彰化年前傳捷報 環評初審過關",
         "工商時報：臺灣資安業迎三成長動能- 日報",
+        "中時新聞：離島迎晨曦元旦登場相約馬祖北竿壁山迎新年- 瘋臺灣",
         "公開資訊觀測站重訊：新／臺達電創辦人鄭崇華逝世 公司發布重訊"
       ],
-      "media_count": 3,
+      "media_count": 4,
       "links": [
-        {
-          "source": "自由時報",
-          "title": "中捷綠線延伸大坑彰化年前傳捷報 環評初審過關",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5688532"
-        },
         {
           "source": "工商時報",
           "title": "臺灣資安業迎三成長動能- 日報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CSF9lcS1oTWZnc1lZN05HZEFURnNEZFg3UWZBbzl1b2Exb1JSOHBlOW5WWk4tdVI2MUhPR1F4NUhGYXRBY2wyY213aFFiLV8tNjRCeGZabXFTZExJdDdF?oc=5"
         },
         {
+          "source": "中時新聞",
+          "title": "離島迎晨曦元旦登場相約馬祖北竿壁山迎新年- 瘋臺灣",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80bERaVm1hdmFWbDl3djVwZm1rYUhpNUdSMDIxY2hjZlp4b1pNRUh5dzlIYTZSWU9YYnVlVjhXdTJrYkpoektQZGI2SHdBbTdhRm9FYlRCa3N1SGJ0bV9sOHZOTVFpQV9teVB2ZQ?oc=5"
+        },
+        {
           "source": "公開資訊觀測站重訊",
           "title": "新／臺達電創辦人鄭崇華逝世 公司發布重訊",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OeEZnVktfUmZaYXpkcDJ4UXFwY1QxaVNKQ3ZreWVRVnNWeGduYTR3bmFUdWZva2JYY3R6dE1mdGpfQUVHN1NaS25HTTlqUWJNcDl5ZFBYSQ?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "連江縣工務處長酒駕自撞  王忠銘震怒：記1大過調非主管職",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5689104"
         }
       ]
     },
@@ -84,33 +89,6 @@
     },
     {
       "rank": 4,
-      "title": "法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
-      "summary": [
-        "自由時報：法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
-        "經濟日報：法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
-        "科技新報：法國蟬聯全球最悲觀國家，95% 民眾嘆今年不好過"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5688531"
-        },
-        {
-          "source": "經濟日報",
-          "title": "法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
-          "url": "https://money.udn.com/money/story/5599/9972209"
-        },
-        {
-          "source": "科技新報",
-          "title": "法國蟬聯全球最悲觀國家，95% 民眾嘆今年不好過",
-          "url": "https://technews.tw/2026/12/31/france-is-most-pessimistic-country-in-the-world/"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "紐時：中國情報部門疑指使女律師 對美駐北京外交官施美人計",
       "summary": [
         "經濟日報：紐時：中國情報部門疑指使女律師 對美駐北京外交官施美人計",
@@ -137,7 +115,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "96歲索羅斯規劃交棒　280億美元家族辦公室納基金會",
       "summary": [
         "自由時報：96歲索羅斯規劃交棒　280億美元家族辦公室納基金會",
@@ -164,7 +142,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "AI發現加密技術潛在弱點 美國催企業加快更新 首度點名汰換這些演演演演算法",
       "summary": [
         "經濟日報：AI發現加密技術潛在弱點 美國催企業加快更新 首度點名汰換這些演演演演算法",
@@ -191,7 +169,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "領先全球　斯里蘭卡預計開放空中計程車載客觀光",
       "summary": [
         "自由時報：領先全球　斯里蘭卡預計開放空中計程車載客觀光",
@@ -218,7 +196,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "川普又出手！新法案「禁止中國汽車進口」至少到2042年",
       "summary": [
         "ETtoday：川普又出手！新法案「禁止中國汽車進口」至少到2042年",
@@ -245,7 +223,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "臺達電創辦人鄭崇華辭世！享耆壽92歲，從30萬元創業到全球電源供應器龍頭| 下班經濟學| 財經",
       "summary": [
         "公開資訊觀測站重訊：臺達電創辦人鄭崇華辭世！享耆壽92歲，從30萬元創業到全球電源供應器龍頭| 下班經濟學| 財經",
@@ -268,6 +246,27 @@
           "source": "財訊",
           "title": "臺達電創辦人鄭崇華辭世 享壽92歲！打造電源王國、被譽為「節能教父」",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ldFlfT05ZalAxSkdjSEZCd2RHZE9NeVh2VUpWOE9TS3M4VldGSDN1N2I3UEpZRDdaWVdJR1VjMjNrS3NQZ3gybloybHdRMURza29lMGZTd3oycGRqRkZVc28yN1lDSWhES1lTWWttY09OZDdrdy1vV1JtWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "日月光投控：矽品精密工業7/27~12/30取得營業用機器裝置15批，計約10.98億元",
+      "summary": [
+        "公開資訊觀測站重訊：日月光投控：矽品精密工業7/27~12/30取得營業用機器裝置15批，計約10.98億元",
+        "MoneyDJ理財網：日月光投控：矽品精密工業7/27~12/30取得營業用機器裝置15批，計約10.98億元- 頭條新聞- 新聞"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "日月光投控：矽品精密工業7/27~12/30取得營業用機器裝置15批，計約10.98億元",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcXlzSHVaLVVqQUt6YldhWXNWTFRKZjl1dTdKUU9YeHo5cFVNMFBWNkZ3dE82Zkp4SW5LbHBZWndXRTl4REhQRXVhWHh3MDZ2OUZid0d2YmZpUVhEVTRPdDg5eG52SUJtUTRaY19OQnVQanJ2RFJEVzNheTc0cXhqN1hneUlEeXJ4dkh0a2NZTXdzQQ?oc=5"
+        },
+        {
+          "source": "MoneyDJ理財網",
+          "title": "日月光投控：矽品精密工業7/27~12/30取得營業用機器裝置15批，計約10.98億元- 頭條新聞- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM1pKSlVqMHRVMVRiZjVPMDR1UENlSDllUzh1MWZ0VEttbTA1TldDM1BJVGJZTENzQUo0Y1U3UjUxT2V1WEFTelFlYWFJUXA0T2h1YmVHbTZiLXNVYkR5XzNDMU8zLWhVV1hLbGU0MWp2WTZMak1ySzY3ZWlQV21JcjBZb2EtVnVoV0YwOXZ5UmdKUQ?oc=5"
         }
       ]
     }
@@ -302,6 +301,27 @@
     },
     {
       "rank": 2,
+      "title": "川普徵收新關稅後銅價上漲",
+      "summary": [
+        "Financial Times：川普徵收新關稅後銅價上漲",
+        "Investing.com：川普宣佈對精煉銅進口徵收關稅，銅礦股上漲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "川普徵收新關稅後銅價上漲",
+          "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b"
+        },
+        {
+          "source": "Investing.com",
+          "title": "川普宣佈對精煉銅進口徵收關稅，銅礦股上漲",
+          "url": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
       "summary": [
         "Investing.com：Woolworths 表示最近的網路攻擊導致銷售額損失 6.47 億美元",
@@ -322,7 +342,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "華爾街連續第三次下跌後，美國股指期貨持穩",
       "summary": [
         "Investing.com：華爾街連續第三次下跌後，美國股指期貨持穩",
@@ -343,7 +363,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "美國宣佈對金屬進口徵收關稅後銅價飆漲",
       "summary": [
         "Bloomberg Markets：美國宣佈對金屬進口徵收關稅後銅價飆漲",
@@ -364,7 +384,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "中國新的反間諜執法法規針對人工智慧和無人機的使用",
       "summary": [
         "NHK新聞：中國新的反間諜執法法規針對人工智慧和無人機的使用",
@@ -385,7 +405,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "美國領導層如何解釋對古巴的空襲？",
       "summary": [
         "BBC中文：美國領導層如何解釋對古巴的空襲？",
@@ -406,7 +426,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
       "summary": [
         "CNBC：川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
@@ -427,7 +447,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
       "summary": [
         "Bloomberg Markets：傳奇聯準會觀察員 Lou Crandall 在 44 年的職業生涯中學到了什麼",
@@ -448,7 +468,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "為什麼嘉能可股價今天飆漲？",
       "summary": [
         "Investing.com：為什麼嘉能可股價今天飆漲？"
@@ -459,21 +479,6 @@
           "source": "Investing.com",
           "title": "為什麼嘉能可股價今天飆漲？",
           "url": "https://www.investing.com/news/stock-market-news/why-is-glencore-stock-surging-today-93CH-5108528"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "快訊：韓國2026年CPI同比上漲2.7%",
-      "summary": [
-        "韓聯社：快訊：韓國2026年CPI同比上漲2.7%"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "韓聯社",
-          "title": "快訊：韓國2026年CPI同比上漲2.7%",
-          "url": "https://cn.yna.co.kr/view/ACK20261231000100881"
         }
       ]
     }
