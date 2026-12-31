@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 16:56",
+  "updated_at": "2026-12-31 17:26",
   "taiwan": [
     {
       "rank": 1,
@@ -401,6 +401,42 @@
     },
     {
       "rank": 7,
+      "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
+      "summary": [
+        "CNBC：川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
+        "The Guardian：據報川普正在考慮對伊朗發動新的攻擊"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "川普正在考慮對伊朗實施新的重大打擊，油價上漲，年度漲幅將創五年來最大",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "source": "The Guardian",
+          "title": "據報川普正在考慮對伊朗發動新的攻擊",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "為什麼泰克資源 B 類股票今天飆漲？",
+      "summary": [
+        "Investing.com：為什麼泰克資源 B 類股票今天飆漲？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼泰克資源 B 類股票今天飆漲？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-teck-resources-class-b-stock-surging-today-93CH-5108534"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "快訊：韓國2026年CPI同比上漲2.7%",
       "summary": [
         "韓聯社：快訊：韓國2026年CPI同比上漲2.7%"
@@ -415,7 +451,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 顯然甩在了一起，CrowdStrike 和 Datadog 抓取：每日圖表",
       "summary": [
         "Yahoo Finance：SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 顯然甩在了一起，CrowdStrike 和 Datadog 抓取：每日圖表"
@@ -426,36 +462,6 @@
           "source": "Yahoo Finance",
           "title": "SaaSpocalypse 2.0 將 Salesforce 和 ServiceNow 顯然甩在了一起，CrowdStrike 和 Datadog 抓取：每日圖表",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFE3NUZqeHEzRThiUUZpN0JtelI4R0ZwN2dlZlZvd1BfSGU3RGRsejJycnVSSWNPa0ZFU1l6X3RweDBGenhHSmdVTlUwc2sxYTdQR0F5cDhnOXZhckppd1p6elRKSzdGdW5TSFZyNmFjLUFhbV84MjBVcTd5SjNOdHlzelM5V2RMd2wzcDF4Vi1Pci1ScHo1ckJ3bGFpbVRHdmlLUEJ0ZDkyOVQ3eHEyWVJwZVZVZFh2TWtFVXJiUFpXd2VUVWF3?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "法官駁回谷歌、Meta、TikTok 阻止加州青少年社交媒體法的提議",
-      "summary": [
-        "Investing.com：法官駁回谷歌、Meta、TikTok 阻止加州青少年社交媒體法的提議"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "法官駁回谷歌、Meta、TikTok 阻止加州青少年社交媒體法的提議",
-          "url": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "川普徵收新關稅後銅價上漲",
-      "summary": [
-        "Financial Times：川普徵收新關稅後銅價上漲"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "川普徵收新關稅後銅價上漲",
-          "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b"
         }
       ]
     }
