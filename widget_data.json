@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 07:59",
+  "updated_at": "2027-01-01 08:26",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,60 @@
     },
     {
       "rank": 2,
+      "title": "川普考慮對伊朗展開新一波攻擊 油價應聲上揚",
+      "summary": [
+        "經濟日報：川普考慮對伊朗展開新一波攻擊 油價應聲上揚",
+        "ETtoday：川普醞釀再打伊朗！　國際油價封關飆7%",
+        "自由時報：川普又要打伊朗？油價全年暴漲近5成 創5年最大漲幅"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普考慮對伊朗展開新一波攻擊 油價應聲上揚",
+          "url": "https://money.udn.com/money/story/5599/9974055"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川普醞釀再打伊朗！　國際油價封關飆7%",
+          "url": "https://www.ettoday.net/news/20270101/3298110.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普又要打伊朗？油價全年暴漲近5成 創5年最大漲幅",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5689498"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "白宮：對加拿大汽車及零元件關稅將提高至35%",
+      "summary": [
+        "經濟日報：白宮：對加拿大汽車及零元件關稅將提高至35%",
+        "ETtoday：快訊／川普再揮關稅大刀！　加拿大汽車關稅提高至35%",
+        "自由時報：美對加拿大提高汽車關稅至35％ 加國批違反貿易協定"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "白宮：對加拿大汽車及零元件關稅將提高至35%",
+          "url": "https://money.udn.com/money/story/5599/9974310"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／川普再揮關稅大刀！　加拿大汽車關稅提高至35%",
+          "url": "https://www.ettoday.net/news/20270101/3298103.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "美對加拿大提高汽車關稅至35％ 加國批違反貿易協定",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5689486"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "央行才鬆綁...3大百億大案逆勢搶市 賈永婕老公也參一腳",
       "summary": [
         "自由時報：央行才鬆綁...3大百億大案逆勢搶市 賈永婕老公也參一腳",
@@ -50,7 +104,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "聯發科興建銅鑼研發資料中心第二階段機電及機房擴充採購，合計約8.88億元",
       "summary": [
         "公開資訊觀測站重訊：聯發科興建銅鑼研發資料中心第二階段機電及機房擴充採購，合計約8.88億元",
@@ -71,7 +125,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "就職1週出事！基隆博愛裡長撞機車神色有異 警搜出毒品、快篩陽性",
       "summary": [
         "自由時報：就職1週出事！基隆博愛裡長撞機車神色有異 警搜出毒品、快篩陽性",
@@ -92,7 +146,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "南亞科10.44億元標下屏東大武營住宅地 每坪49.24萬元創新高",
       "summary": [
         "中時新聞：南亞科10.44億元標下屏東大武營住宅地 每坪49.24萬元創新高",
@@ -113,7 +167,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "美國空襲古巴引發民意分歧 分析：川普想複製「委國模式」",
       "summary": [
         "公視新聞：美國空襲古巴引發民意分歧 分析：川普想複製「委國模式」",
@@ -134,7 +188,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "頎邦6/2~12/31取得營業用機器裝置一批，計約15.24億元",
       "summary": [
         "MoneyDJ理財網：頎邦6/2~12/31取得營業用機器裝置一批，計約15.24億元",
@@ -155,7 +209,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "卓君澤傳卸任李洋機要秘書！威廉挺愛妻8字回應了",
       "summary": [
         "自由時報：卓君澤傳卸任李洋機要秘書！威廉挺愛妻8字回應了",
@@ -172,48 +226,6 @@
           "source": "ETtoday",
           "title": "卓君澤傳請辭李洋機要秘書！　威廉力挺老婆發聲：支援她",
           "url": "https://star.ettoday.net/news/3298087"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "OpenAI不排除自建晶圓廠：AI改變晶片設計才起步",
-      "summary": [
-        "MoneyDJ理財網：OpenAI不排除自建晶圓廠：AI改變晶片設計才起步",
-        "經濟日報：自己的晶圓自己造？OpenAI硬體副總：不排除自建晶圓廠"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "MoneyDJ理財網",
-          "title": "OpenAI不排除自建晶圓廠：AI改變晶片設計才起步",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYTg0b2UwczdSZEt4ZjVrOFhrSG5XVENBNWVEWmktVVR0ZUNVMWJsTXVqUHdGS0VLMUdYTm1jdjRTNkg5bjE0NldEX1o5ZUZJUFZnX01QQ192R0U2UEEwRVcwS0ZCOEZKS1ZUdXlGNy03Wmx0RkNFZmVaMmtDLTBSMzNKMzMwLVhjZm5CLUUxUEhrdw?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "自己的晶圓自己造？OpenAI硬體副總：不排除自建晶圓廠",
-          "url": "https://money.udn.com/money/story/5599/9973990"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "月薪輸日韓卻更搶手！越南移工愛來臺灣  關鍵原因曝光了",
-      "summary": [
-        "自由時報：月薪輸日韓卻更搶手！越南移工愛來臺灣  關鍵原因曝光了",
-        "ETtoday：「越南移工」愛來臺灣！薪水輸日、韓卻不去　原因曝光"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "月薪輸日韓卻更搶手！越南移工愛來臺灣  關鍵原因曝光了",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5689412"
-        },
-        {
-          "source": "ETtoday",
-          "title": "「越南移工」愛來臺灣！薪水輸日、韓卻不去　原因曝光",
-          "url": "https://www.ettoday.net/news/20270101/3298098.htm"
         }
       ]
     }
@@ -406,6 +418,21 @@
     },
     {
       "rank": 9,
+      "title": "為什麼Strategy股票在除夕夜飆升？",
+      "summary": [
+        "Investing.com：為什麼Strategy股票在除夕夜飆升？"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "為什麼Strategy股票在除夕夜飆升？",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-strategy-stock-surging-on-new-years-eve-93CH-5108698"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "為什麼 Anthropic 股票今天會下跌？",
       "summary": [
         "Investing.com：為什麼 Anthropic 股票今天會下跌？"
@@ -416,21 +443,6 @@
           "source": "Investing.com",
           "title": "為什麼 Anthropic 股票今天會下跌？",
           "url": "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-sliding-today-93CH-5108824"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "為什麼通用電氣航空航太公司的股票今天下跌？",
-      "summary": [
-        "Investing.com：為什麼通用電氣航空航太公司的股票今天下跌？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼通用電氣航空航太公司的股票今天下跌？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-ge-aerospace-stock-sliding-today-93CH-5108836"
         }
       ]
     }
