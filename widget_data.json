@@ -1,35 +1,8 @@
 {
-  "updated_at": "2027-01-01 18:26",
+  "updated_at": "2027-01-01 18:55",
   "taiwan": [
     {
       "rank": 1,
-      "title": "白宮：對加拿大汽車及零元件關稅將提高至35%",
-      "summary": [
-        "經濟日報：白宮：對加拿大汽車及零元件關稅將提高至35%",
-        "ETtoday：快訊／川普再揮關稅大刀！　加拿大汽車關稅提高至35%",
-        "自由時報：美對加拿大提高汽車關稅至35％ 加國批違反貿易協定"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "白宮：對加拿大汽車及零元件關稅將提高至35%",
-          "url": "https://money.udn.com/money/story/5599/9974310"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／川普再揮關稅大刀！　加拿大汽車關稅提高至35%",
-          "url": "https://www.ettoday.net/news/20270101/3298103.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "美對加拿大提高汽車關稅至35％ 加國批違反貿易協定",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5689486"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "快訊／傳美軍再度大規模攻擊伊朗　川普親口回應",
       "summary": [
         "ETtoday：快訊／傳美軍再度大規模攻擊伊朗　川普親口回應",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "法國跨年篝火活動發生爆炸釀20傷　6人傷勢嚴重",
       "summary": [
         "經濟日報：法國跨年篝火活動發生爆炸釀20傷　6人傷勢嚴重",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "川普簽署NASA授權法案 擴大「臺美4大領域」合作",
       "summary": [
         "自由時報：川普簽署NASA授權法案 擴大「臺美4大領域」合作",
@@ -104,7 +77,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "棒球》臺日交流賽有望迎大聯盟雙星！ 村上宗隆、今永昇太傳有意參賽",
       "summary": [
         "自由時報：棒球》臺日交流賽有望迎大聯盟雙星！ 村上宗隆、今永昇太傳有意參賽",
@@ -125,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "3.5億支 iPhone 恐遭駭！駭客快速開發新工具 不點選也可能中招",
       "summary": [
         "經濟日報：3.5億支 iPhone 恐遭駭！駭客快速開發新工具 不點選也可能中招",
@@ -146,28 +119,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "越晚越冷北部防8度低溫！吳德榮：下週更凍",
-      "summary": [
-        "自由時報：越晚越冷北部防8度低溫！吳德榮：下週更凍",
-        "ETtoday：快訊／8縣市低溫特報！北北基桃「非常寒冷」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "越晚越冷北部防8度低溫！吳德榮：下週更凍",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5689471"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／8縣市低溫特報！北北基桃「非常寒冷」",
-          "url": "https://www.ettoday.net/news/20270101/3298215.htm"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "title": "元旦冷氣團達標！專家：北臺又濕又寒 多地體感跌破10度",
       "summary": [
         "自由時報：元旦冷氣團達標！專家：北臺又濕又寒 多地體感跌破10度",
@@ -188,7 +140,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "川普醞釀再打伊朗！　國際油價封關飆7%",
       "summary": [
         "ETtoday：川普醞釀再打伊朗！　國際油價封關飆7%",
@@ -209,7 +161,28 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "title": "快訊／川普再揮關稅大刀！　加拿大汽車關稅提高至35%",
+      "summary": [
+        "ETtoday：快訊／川普再揮關稅大刀！　加拿大汽車關稅提高至35%",
+        "自由時報：美對加拿大提高汽車關稅至35％ 加國批違反貿易協定"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／川普再揮關稅大刀！　加拿大汽車關稅提高至35%",
+          "url": "https://www.ettoday.net/news/20270101/3298103.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "美對加拿大提高汽車關稅至35％ 加國批違反貿易協定",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5689486"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
       "summary": [
         "ETtoday：林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
@@ -228,38 +201,32 @@
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689507"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "美國「人口時鐘」新年1月倒著走　估每154秒減少1人",
+      "summary": [
+        "經濟日報：美國「人口時鐘」新年1月倒著走　估每154秒減少1人",
+        "科技新報：美國「人口時鐘」新年 1 月倒著走，估每 154 秒減少一人"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美國「人口時鐘」新年1月倒著走　估每154秒減少1人",
+          "url": "https://money.udn.com/money/story/5599/9974334"
+        },
+        {
+          "source": "科技新報",
+          "title": "美國「人口時鐘」新年 1 月倒著走，估每 154 秒減少一人",
+          "url": "https://finance.technews.tw/2027/01/01/usa-population-clock/"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "川普將加拿大汽車關稅提高至35%",
-      "summary": [
-        "CNBC：川普將加拿大汽車關稅提高至35%",
-        "BBC World：川普在貿易戰升級中提高美國對加拿大的汽車關稅",
-        "The Guardian：川普將加拿大汽車及汽車零件關稅提高至35% 貿易戰重燃"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "川普將加拿大汽車關稅提高至35%",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-        },
-        {
-          "source": "BBC World",
-          "title": "川普在貿易戰升級中提高美國對加拿大的汽車關稅",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "The Guardian",
-          "title": "川普將加拿大汽車及汽車零件關稅提高至35% 貿易戰重燃",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "中國法院宣佈恆大主要地產部門破產",
       "summary": [
         "Investing.com：中國法院宣佈恆大主要地產部門破產",
@@ -282,6 +249,27 @@
           "source": "Financial Times",
           "title": "中國法院宣佈恆大陸上業務破產",
           "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "川普在貿易戰升級中提高美國對加拿大的汽車關稅",
+      "summary": [
+        "BBC World：川普在貿易戰升級中提高美國對加拿大的汽車關稅",
+        "The Guardian：川普將加拿大汽車及汽車零件關稅提高至35% 貿易戰重燃"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "川普在貿易戰升級中提高美國對加拿大的汽車關稅",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian",
+          "title": "川普將加拿大汽車及汽車零件關稅提高至35% 貿易戰重燃",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5"
         }
       ]
     },
@@ -359,61 +347,61 @@
     },
     {
       "rank": 7,
-      "title": "道瓊工業平均指數年增率為3%；對人工智慧的期望和擔憂參差不齊",
+      "title": "加沙：以色列要求和平委員會4月中旬前解除哈馬斯的武裝",
       "summary": [
-        "NHK新聞：道瓊工業平均指數年增率為3%；對人工智慧的期望和擔憂參差不齊"
+        "法廣RFI：加沙：以色列要求和平委員會4月中旬前解除哈馬斯的武裝"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "道瓊工業平均指數年增率為3%；對人工智慧的期望和擔憂參差不齊",
-          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99850"
+          "source": "法廣RFI",
+          "title": "加沙：以色列要求和平委員會4月中旬前解除哈馬斯的武裝",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261231-%E5%8A%A0%E6%B2%99-%E4%BB%A5%E8%89%B2%E5%88%97%E8%A6%81%E6%B1%82%E5%92%8C%E5%B9%B3%E5%A7%94%E5%93%A1%E6%9C%834%E6%9C%88%E4%B8%AD%E6%97%AC%E5%89%8D%E8%A7%A3%E9%99%A4%E5%93%88%E9%A6%AC%E6%96%AF%E7%9A%84%E6%AD%A6%E8%A3%9D"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "【氣象預報員解說】大雪以日本海一側為主，謹防暴風雪",
+      "title": "古巴國家主席：願與美方透過“相互尊重的對話”解決分歧",
       "summary": [
-        "NHK新聞：【氣象預報員解說】大雪以日本海一側為主，謹防暴風雪"
+        "法廣RFI：古巴國家主席：願與美方透過“相互尊重的對話”解決分歧"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "【氣象預報員解說】大雪以日本海一側為主，謹防暴風雪",
-          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99852"
+          "source": "法廣RFI",
+          "title": "古巴國家主席：願與美方透過“相互尊重的對話”解決分歧",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261231-%E5%8F%A4%E5%B7%B4%E5%9C%8B%E5%AE%B6%E4%B8%BB%E5%B8%AD-%E9%A1%98%E8%88%87%E7%BE%8E%E6%96%B9%E9%80%9A%E9%81%8E-%E7%9B%B8%E4%BA%92%E5%B0%8A%E9%87%8D%E7%9A%84%E5%B0%8D%E8%A9%B1-%E8%A7%A3%E6%B1%BA%E5%88%86%E6%AD%A7"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "谷歌將同意視為人工智慧競賽中的「減速帶」——10 億美元的誤算",
+      "title": "首次亮相就獲得多項文學獎項的澳洲作家被指控大規模使用生成人工智慧",
       "summary": [
-        "The Guardian：谷歌將同意視為人工智慧競賽中的「減速帶」——10 億美元的誤算"
+        "The Guardian：首次亮相就獲得多項文學獎項的澳洲作家被指控大規模使用生成人工智慧"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "谷歌將同意視為人工智慧競賽中的「減速帶」——10 億美元的誤算",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVYc0NBbnZjTzQ2RHh2VktRSFVKUUx6S3hyV3hKc2xrdG1iNGl4Q0pxSjd1UVhFQWIza3VfZ19sNnRJbWY5U05leGlTWmEzYzFCRV9ESlJRaGtUY1lkRllVSUgtZTRxWFdXbnBlbjUtQ1dEaG1FaElnZVl4STMxS0V3?oc=5"
+          "title": "首次亮相就獲得多項文學獎項的澳洲作家被指控大規模使用生成人工智慧",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "布魯塞爾廣場擬建歐洲極權主義受害者紀念碑，寫給親人的信",
+      "title": "川普的盟友舉行除夕會議以推動總統的專案",
       "summary": [
-        "The Guardian：布魯塞爾廣場擬建歐洲極權主義受害者紀念碑，寫給親人的信"
+        "Washington Post：川普的盟友舉行除夕會議以推動總統的專案"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "布魯塞爾廣場擬建歐洲極權主義受害者紀念碑，寫給親人的信",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZzhEaGpYc25EdzQtVGpCYmZlS3A4WEh6ZnBWc3Y1RC1oZk9kUW9VOGhabTZ0Q2NySGtqbGtkNkt2UVlDUWhpOGxiZXQzRm5ZdDBCcFVYQmNuMW9hVFlVdjZyTWxPazFOcTJ5VEJVX3k0TkFQbWMzTEgwazU5azN5NnJ4dENrcmtYaHozTlFfRlhvc18wN2ZqRnoxLTNvSXN1WmNUQVFqYXdaY2s0X1lybzdoNm1WMG85aWlza1RCSUxfc09QVk4zY3FlMEhVLURJODV1OVFaemxfMzcwbTh0cHZ2ZmRlSzdUcXM3Vg?oc=5"
+          "source": "Washington Post",
+          "title": "川普的盟友舉行除夕會議以推動總統的專案",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUJ5c3Q3dnlZeXVWeU5wenpFYmUyYXVQa19YMk1vbVhkMHpWa2RZY3JhX2Z0YXI2N1BtNklfZlJGbDB0eWVzM2JRMW12UXh2RHFWd2dVd2dfU05qRk5IcW1Ddjk5bExVU2Z2ODJSYmV4UjlpcDlOeUx4YVYtbUM5QXdBYWtBVEh1VDlKck1XRDJ6czRTSGZUY0M2c1lNMFVYbGJETUJtaFlfUXVaSFk3V3RHQVZxeUhsUmNpNA?oc=5"
         }
       ]
     }
