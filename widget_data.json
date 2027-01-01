@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 23:55",
+  "updated_at": "2027-01-02 00:29",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,27 @@
     },
     {
       "rank": 2,
+      "title": "川普稱尚未決定再攻打伊朗　美媒指開戰前也曾這麼說",
+      "summary": [
+        "經濟日報：川普稱尚未決定再攻打伊朗　美媒指開戰前也曾這麼說",
+        "鉅亨網：美軍即將再轟伊朗？川普親回「尚未決定」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普稱尚未決定再攻打伊朗　美媒指開戰前也曾這麼說",
+          "url": "https://money.udn.com/money/story/5599/9974840"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "美軍即將再轟伊朗？川普親回「尚未決定」",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vd1ctcWJqUWdLaHpDOFo3Qmh4YjFjQ3ppY0sxc29nRnpaX25qOW5hYmRjTU9Zam5DQXREdjRhdXVZbnpmSEJVUHVtdjh4a28?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "悚！臺南五星飯店自助餐廳天降人體 男墜樓爆頭亡",
       "summary": [
         "自由時報：悚！臺南五星飯店自助餐廳天降人體 男墜樓爆頭亡",
@@ -50,7 +71,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "中國侵擾臺灣東部海域  歐盟發聲：對區域穩定、航運安全造成風險",
       "summary": [
         "自由時報：中國侵擾臺灣東部海域  歐盟發聲：對區域穩定、航運安全造成風險",
@@ -71,49 +92,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "不滿信件屢遭退！宜監受刑人信封寫「殺光三星郵局」慘了",
-      "summary": [
-        "自由時報：不滿信件屢遭退！宜監受刑人信封寫「殺光三星郵局」慘了",
-        "中時新聞：退信惹殺機！受刑人獄中寄恐嚇信 嗆「殺光三星郵局所有人」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "不滿信件屢遭退！宜監受刑人信封寫「殺光三星郵局」慘了",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5689709"
-        },
-        {
-          "source": "中時新聞",
-          "title": "退信惹殺機！受刑人獄中寄恐嚇信 嗆「殺光三星郵局所有人」",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92LVdmNjY0YW9ZTkVDVl9tbnV4WDFBbXlBdkVKQjdmWGNSR2l2WjJ4MnlVNWlOQVNGM3Z4SWhpWVRoQTVDeU5UT2FRTnhjYkRTcVJyZmNReDlFLThPRDcyN3hYb0prV0dKcHU0Yll3?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "title": "川普簽署法案禁售中國汽車至2042年　5大關鍵重點一次看",
-      "summary": [
-        "經濟日報：川普簽署法案禁售中國汽車至2042年　5大關鍵重點一次看",
-        "科技新報：川普簽署法案禁售中國汽車至 2042 年，五大關鍵重點一次看"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "川普簽署法案禁售中國汽車至2042年　5大關鍵重點一次看",
-          "url": "https://money.udn.com/money/story/5599/9974726"
-        },
-        {
-          "source": "科技新報",
-          "title": "川普簽署法案禁售中國汽車至 2042 年，五大關鍵重點一次看",
-          "url": "https://finance.technews.tw/2027/01/01/trump-bans-chinese-cars-2042-key-takeaways/"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "卓君澤喊「江湖再見」　傳將接任臺南市體育局長",
       "summary": [
         "ETtoday：卓君澤喊「江湖再見」　傳將接任臺南市體育局長",
@@ -134,7 +113,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "LIVE／水晶球落下！紐約時報廣場瘋湧百萬人「嗨迎2027」",
       "summary": [
         "ETtoday：LIVE／水晶球落下！紐約時報廣場瘋湧百萬人「嗨迎2027」",
@@ -155,7 +134,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "提香港經驗！賴清德元旦談話喊：和平不能只靠一紙協定、強權承諾",
       "summary": [
         "TVBS新聞：提香港經驗！賴清德元旦談話喊：和平不能只靠一紙協定、強權承諾",
@@ -176,7 +155,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "馬斯克終於秀出第三代人形機器人 Optimus！會踢足球、搬沙發，工程師揭訓練秘辛",
       "summary": [
         "INSIDE硬塞：馬斯克終於秀出第三代人形機器人 Optimus！會踢足球、搬沙發，工程師揭訓練秘辛",
@@ -197,7 +176,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "輝達創2022年來最差年度表現 華爾街看好2027年強勢反彈",
       "summary": [
         "鉅亨網：輝達創2022年來最差年度表現 華爾街看好2027年強勢反彈",
@@ -214,6 +193,27 @@
           "source": "經濟日報",
           "title": "輝達股價創4年最差表現　華爾街仍看好2027翻身",
           "url": "https://money.udn.com/money/story/123398/9975088"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "研究：駭客武器提升　3.5億支iPhone不更新iOS恐遭駭",
+      "summary": [
+        "經濟日報：研究：駭客武器提升　3.5億支iPhone不更新iOS恐遭駭",
+        "工商時報：全球3.5億支iPhone恐遭駭！資安專家示警這版本還沒更新最危險- 國際"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "研究：駭客武器提升　3.5億支iPhone不更新iOS恐遭駭",
+          "url": "https://money.udn.com/money/story/5599/9974951"
+        },
+        {
+          "source": "工商時報",
+          "title": "全球3.5億支iPhone恐遭駭！資安專家示警這版本還沒更新最危險- 國際",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iVkNIM2VuX3Q5NXkwWUl2RHl5Z3hSN1RCSTEyTkRVVk1OdVpQaWtMNXdqbXdXeUZGRFBLR2xRNmdwZDBVQXRrbjhiNkl0MmZ2bHA4bFp3R013N25FOUFr?oc=5"
         }
       ]
     }
@@ -367,46 +367,46 @@
     },
     {
       "rank": 8,
-      "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
+      "title": "從 Gucci 到 Lululemon：老闆失言如何損害企業生意？",
       "summary": [
-        "BBC中文：蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿"
+        "BBC中文：從 Gucci 到 Lululemon：老闆失言如何損害企業生意？"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "BBC中文",
-          "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
-          "url": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS&at_campaign=rss"
+          "title": "從 Gucci 到 Lululemon：老闆失言如何損害企業生意？",
+          "url": "https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "地方選舉後臺灣政治三大焦點",
+      "title": "美古大使在安理會激辯 英法罕見不挺華府",
       "summary": [
-        "FT中文網：地方選舉後臺灣政治三大焦點"
+        "德國之聲：美古大使在安理會激辯 英法罕見不挺華府"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "FT中文網",
-          "title": "地方選舉後臺灣政治三大焦點",
-          "url": "https://www.ftchinese.com/story/ab322b4e-2de1-49b8-aae8-1caf62a0b498"
+          "source": "德國之聲",
+          "title": "美古大使在安理會激辯 英法罕見不挺華府",
+          "url": "https://www.dw.com/zh/美古大使在安理會激辯-英法罕見不挺華府/a-80318109?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "ServiceNow 在預計 2027 年復甦的受挫股票名單中脫穎而出",
+      "title": "日本郵政 10 月明信片收費從 85 日圓提高到 120 日圓",
       "summary": [
-        "MarketWatch：ServiceNow 在預計 2027 年復甦的受挫股票名單中脫穎而出"
+        "NHK新聞：日本郵政 10 月明信片收費從 85 日圓提高到 120 日圓"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "ServiceNow 在預計 2027 年復甦的受挫股票名單中脫穎而出",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTVhDWDNqdG84ay1uV3dPTkNaRHFRNTExT01zSHotdXRrN0poVngyMVJvaVhDSFdGOG9qMndYV0tjX1ZRWUpfY2NjT215NWZIblBxQW9GU2NLSGNDdU5zTzdsdDM3SEtfVWdGdF96MS1ldm95bVQ0aDRBUFpobVFvTlRESFltNGRHQVdfSXIwYUpwcnZjMTNyOWdidFI1VGpudW9sYXhNY1g1dTVVeWdxRlJxOXJVaDh1OXktZ05femptY25MaFE?oc=5"
+          "source": "NHK新聞",
+          "title": "日本郵政 10 月明信片收費從 85 日圓提高到 120 日圓",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99989"
         }
       ]
     }
