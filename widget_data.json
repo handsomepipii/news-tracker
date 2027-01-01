@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 04:26",
+  "updated_at": "2027-01-02 04:57",
   "taiwan": [
     {
       "rank": 1,
@@ -45,27 +45,6 @@
     },
     {
       "rank": 3,
-      "title": "烏克蘭：俄違反停火協議　新年期間6名平民喪生",
-      "summary": [
-        "經濟日報：烏克蘭：俄違反停火協議　新年期間6名平民喪生",
-        "ETtoday：停火照打？烏克蘭控俄軍違規5726次　新年釀6平民喪生"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "烏克蘭：俄違反停火協議　新年期間6名平民喪生",
-          "url": "https://money.udn.com/money/story/5599/9975180"
-        },
-        {
-          "source": "ETtoday",
-          "title": "停火照打？烏克蘭控俄軍違規5726次　新年釀6平民喪生",
-          "url": "https://www.ettoday.net/news/20270101/3298403.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "買一碗粥竟付1萬5！店家急尋「綠外套阿姨」：快回來拿錢",
       "summary": [
         "ETtoday：買一碗粥竟付1萬5！店家急尋「綠外套阿姨」：快回來拿錢",
@@ -86,7 +65,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "金正恩2026超忙！「公開露面171次」創12年新高　金主愛高調隨行",
       "summary": [
         "ETtoday：金正恩2026超忙！「公開露面171次」創12年新高　金主愛高調隨行",
@@ -107,7 +86,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "評盧秀燕元旦談話氣勢弱　秦慧珠：參選宣言改肯定句「出發吧」！",
       "summary": [
         "ETtoday：評盧秀燕元旦談話氣勢弱　秦慧珠：參選宣言改肯定句「出發吧」！",
@@ -128,7 +107,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "跨年放煙火變死劫！35歲泰男低頭檢視「當場被炸死」　驚悚畫面曝",
       "summary": [
         "ETtoday：跨年放煙火變死劫！35歲泰男低頭檢視「當場被炸死」　驚悚畫面曝",
@@ -149,7 +128,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "日職》曾是樂天金鷲一指混血大物！生涯14轟的歐可耶瑠偉宣佈退休",
       "summary": [
         "自由時報：日職》曾是樂天金鷲一指混血大物！生涯14轟的歐可耶瑠偉宣佈退休",
@@ -170,7 +149,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "英國無菸世代禁令生效開歐洲先河　2009年後出生者終身禁買菸",
       "summary": [
         "經濟日報：英國無菸世代禁令生效開歐洲先河　2009年後出生者終身禁買菸",
@@ -191,7 +170,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "才唱完跨年 芒果醬主唱驚爆「胃藥吃5年」驚吐休息心聲",
       "summary": [
         "自由時報：才唱完跨年 芒果醬主唱驚爆「胃藥吃5年」驚吐休息心聲",
@@ -208,6 +187,27 @@
           "source": "ETtoday",
           "title": "紅到演唱會場場秒殺　芒果醬主唱驚揭「已吃藥5年」：可能要休息了",
           "url": "https://star.ettoday.net/news/3298454"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "轟！ 地鳴巨響後瞬間搖動  嘉義市晚間9：09規模3.3地震",
+      "summary": [
+        "自由時報：轟！ 地鳴巨響後瞬間搖動  嘉義市晚間9：09規模3.3地震",
+        "ETtoday：嘉義規模3.3極淺層地震　居民聽地鳴巨響嚇壞：以為爆炸"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "轟！ 地鳴巨響後瞬間搖動  嘉義市晚間9：09規模3.3地震",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5689980"
+        },
+        {
+          "source": "ETtoday",
+          "title": "嘉義規模3.3極淺層地震　居民聽地鳴巨響嚇壞：以為爆炸",
+          "url": "https://www.ettoday.net/news/20270102/3298471.htm"
         }
       ]
     }
@@ -263,16 +263,16 @@
     },
     {
       "rank": 3,
-      "title": "AMD的下一代RDNA 5 GPU配備192個CU，是RDNA 4的3倍，而GFX117X系列中的Medusa iGPU則配備多達8個CU",
+      "title": "AMD 的下一代 RDNA 5 GPU 配備 192 個 CU，是 RDNA 4 的 3 倍，而 GFX117X 系列中的 Medusa iGPU 則配備多達 8 個 CU",
       "summary": [
-        "Wccftech：AMD的下一代RDNA 5 GPU配備192個CU，是RDNA 4的3倍，而GFX117X系列中的Medusa iGPU則配備多達8個CU",
+        "Wccftech：AMD 的下一代 RDNA 5 GPU 配備 192 個 CU，是 RDNA 4 的 3 倍，而 GFX117X 系列中的 Medusa iGPU 則配備多達 8 個 CU",
         "Tom's Hardware：AMD 的下一代 RDNA 5 GPU 的運算單元數量是旗艦產品 RX 9070 XT 的 3 倍——據報道，最新的 Adrenalin 驅動程式可容納多達 192 個運算單元"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "Wccftech",
-          "title": "AMD的下一代RDNA 5 GPU配備192個CU，是RDNA 4的3倍，而GFX117X系列中的Medusa iGPU則配備多達8個CU",
+          "title": "AMD 的下一代 RDNA 5 GPU 配備 192 個 CU，是 RDNA 4 的 3 倍，而 GFX117X 系列中的 Medusa iGPU 則配備多達 8 個 CU",
           "url": "https://wccftech.com/amds-next-gen-rdna-5-gpus-medusa-igpus-spotted-up-to-192-cus/"
         },
         {
@@ -389,31 +389,31 @@
     },
     {
       "rank": 9,
-      "title": "歡迎2027！全球各地用煙火與希望迎接新年",
+      "title": "女律師被指受命接近美外交官 本人發帖否認",
       "summary": [
-        "BBC中文：歡迎2027！全球各地用煙火與希望迎接新年"
+        "德國之聲：女律師被指受命接近美外交官 本人發帖否認"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC中文",
-          "title": "歡迎2027！全球各地用煙火與希望迎接新年",
-          "url": "https://www.bbc.com/zhongwen/articles/c6lyyglkr95mo/trad?at_medium=RSS&at_campaign=rss"
+          "source": "德國之聲",
+          "title": "女律師被指受命接近美外交官 本人發帖否認",
+          "url": "https://www.dw.com/zh/女律师被指受命接近美外交官-本人发帖否认/a-80326185?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "川普在有報案稱他正在考慮打擊伊朗後表示，「沒有任何迫在眉睫的計畫」針對伊朗",
+      "title": "賴清德元旦談話籲維持臺海和平現狀",
       "summary": [
-        "BBC World：川普在有報案稱他正在考慮打擊伊朗後表示，「沒有任何迫在眉睫的計畫」針對伊朗"
+        "法廣RFI：賴清德元旦談話籲維持臺海和平現狀"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC World",
-          "title": "川普在有報案稱他正在考慮打擊伊朗後表示，「沒有任何迫在眉睫的計畫」針對伊朗",
-          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+          "source": "法廣RFI",
+          "title": "賴清德元旦談話籲維持臺海和平現狀",
+          "url": "https://www.rfi.fr/tw/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20270101-%E8%B3%B4%E6%B8%85%E5%BE%B7%E5%85%83%E6%97%A6%E8%AB%87%E8%A9%B1%E7%B1%B2%E7%B6%AD%E6%8C%81%E5%8F%B0%E6%B5%B7%E5%92%8C%E5%B9%B3%E7%8F%BE%E7%8B%80"
         }
       ]
     }
