@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 16:25",
+  "updated_at": "2027-01-01 16:56",
   "taiwan": [
     {
       "rank": 1,
@@ -30,33 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "川普考慮對伊朗展開新一波攻擊 油價應聲上揚",
-      "summary": [
-        "經濟日報：川普考慮對伊朗展開新一波攻擊 油價應聲上揚",
-        "ETtoday：川普醞釀再打伊朗！　國際油價封關飆7%",
-        "自由時報：川普考慮恢復對伊朗行動 國際油價飆升7％"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "川普考慮對伊朗展開新一波攻擊 油價應聲上揚",
-          "url": "https://money.udn.com/money/story/5599/9974055"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川普醞釀再打伊朗！　國際油價封關飆7%",
-          "url": "https://www.ettoday.net/news/20270101/3298110.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "川普考慮恢復對伊朗行動 國際油價飆升7％",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5689504"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "白宮：對加拿大汽車及零元件關稅將提高至35%",
       "summary": [
         "經濟日報：白宮：對加拿大汽車及零元件關稅將提高至35%",
@@ -83,7 +56,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "川普簽署NASA授權法案 擴大「臺美4大領域」合作",
       "summary": [
         "自由時報：川普簽署NASA授權法案 擴大「臺美4大領域」合作",
@@ -104,7 +77,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "棒球》臺日交流賽有望迎大聯盟雙星！ 村上宗隆、今永昇太傳有意參賽",
       "summary": [
         "自由時報：棒球》臺日交流賽有望迎大聯盟雙星！ 村上宗隆、今永昇太傳有意參賽",
@@ -125,7 +98,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "3.5億支 iPhone 恐遭駭！駭客快速開發新工具 不點選也可能中招",
       "summary": [
         "經濟日報：3.5億支 iPhone 恐遭駭！駭客快速開發新工具 不點選也可能中招",
@@ -146,7 +119,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "法國身分證處理網站遭駭下線　駭客稱竊餘億筆資料",
       "summary": [
         "經濟日報：法國身分證處理網站遭駭下線　駭客稱竊餘億筆資料",
@@ -167,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "元旦驟冷！下週2階段降溫　太平山、拉拉山下雪機率高",
       "summary": [
         "ETtoday：元旦驟冷！下週2階段降溫　太平山、拉拉山下雪機率高",
@@ -188,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "元旦冷氣團達標！專家：北臺又濕又寒 多地體感跌破10度",
       "summary": [
         "自由時報：元旦冷氣團達標！專家：北臺又濕又寒 多地體感跌破10度",
@@ -205,6 +178,27 @@
           "source": "今周刊",
           "title": "天氣／跨年倒數完元旦變天！北北桃7縣市低溫特報「又不到10度」、兩波冷氣團先濕後乾…10日報先看",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVmNiMzRyd01BRE5GNFNUT09WQkN1VmxlWVVIT0hKMjFnRzBvWUgwU01tdGk3MzNGMGdIeFoxejNlSF8wd0lvOEtpRE1rYkJ3Qm9LTm5XUFZUdThJRWx5NWJOOG1XRnMweDZUcjM5cHk5VlRZaFpLOVAzT2l2Qkk4VA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "川普醞釀再打伊朗！　國際油價封關飆7%",
+      "summary": [
+        "ETtoday：川普醞釀再打伊朗！　國際油價封關飆7%",
+        "自由時報：川普考慮恢復對伊朗行動 國際油價飆升7％"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "川普醞釀再打伊朗！　國際油價封關飆7%",
+          "url": "https://www.ettoday.net/news/20270101/3298110.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普考慮恢復對伊朗行動 國際油價飆升7％",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5689504"
         }
       ]
     },
@@ -308,16 +302,22 @@
     },
     {
       "rank": 4,
-      "title": "2026年日圓兌美元匯率跌至40年低點，但不是最弱的主要貨幣",
+      "title": "川普表示對伊朗“沒有什麼迫在眉睫的事情”",
       "summary": [
-        "Nikkei Asia：2026年日圓兌美元匯率跌至40年低點，但不是最弱的主要貨幣"
+        "Financial Times：川普表示對伊朗“沒有什麼迫在眉睫的事情”",
+        "BBC World：川普在有報案稱他正在考慮打擊伊朗後表示，「沒有任何迫在眉睫的計畫」針對伊朗"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "Nikkei Asia",
-          "title": "2026年日圓兌美元匯率跌至40年低點，但不是最弱的主要貨幣",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdTVRblZQMnF4dTlIWkRxX2t4Q2ZDdlk0anVka3hNYlY1S3h2Q0NXZHRaZWF2RGZxLVAtQ0FzX05wR3ZPdXVweEFXU3dqZ29acmxNZDFyU1JGN051dU1Jc01Da3NZUkJrUC0yY2VCcjM1Zjkya3dJVFJ6U25mV3BCM09PSFhPYjJtekw2WExyM0xxdnprN09SNHpVaGwzVzF3ZUprVTBaVjY3VXhkcTgzRHFzSmtvdnl2SVBxLURJQXVzb1FrYzBrRERR?oc=5"
+          "source": "Financial Times",
+          "title": "川普表示對伊朗“沒有什麼迫在眉睫的事情”",
+          "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800"
+        },
+        {
+          "source": "BBC World",
+          "title": "川普在有報案稱他正在考慮打擊伊朗後表示，「沒有任何迫在眉睫的計畫」針對伊朗",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -368,46 +368,46 @@
     },
     {
       "rank": 8,
-      "title": "2027新年走進暮氣沉沉的中國官場",
+      "title": "以資料說話 菲律賓政府勸戒民眾避免新年爆竹傷害",
       "summary": [
-        "法廣RFI：2027新年走進暮氣沉沉的中國官場"
+        "法廣RFI：以資料說話 菲律賓政府勸戒民眾避免新年爆竹傷害"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "法廣RFI",
-          "title": "2027新年走進暮氣沉沉的中國官場",
-          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E8%A6%81%E8%81%9E%E5%88%86%E6%9E%90/20261231-2027%E6%96%B0%E5%B9%B4%E8%B5%B0%E9%80%B2%E6%9A%AE%E6%B0%A3%E6%B2%89%E6%B2%89%E7%9A%84%E4%B8%AD%E5%9C%8B%E5%AE%98%E5%A0%B4"
+          "title": "以資料說話 菲律賓政府勸戒民眾避免新年爆竹傷害",
+          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261231-%E4%BB%A5%E6%95%B8%E6%93%9A%E8%AA%AA%E8%A9%B1-%E8%8F%B2%E5%BE%8B%E8%B3%93%E6%94%BF%E5%BA%9C%E5%8B%B8%E6%88%92%E6%B0%91%E7%9C%BE%E9%81%BF%E5%85%8D%E6%96%B0%E5%B9%B4%E7%88%86%E7%AB%B9%E5%82%B7%E5%AE%B3"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "藤井六官對 2027 年的決心：「瞄準能夠展現難度和深度的將棋」。",
+      "title": "大雪和暴風雪主要集中在日本北部和西部的日本海一側；交通影響",
       "summary": [
-        "NHK新聞：藤井六官對 2027 年的決心：「瞄準能夠展現難度和深度的將棋」。"
+        "NHK新聞：大雪和暴風雪主要集中在日本北部和西部的日本海一側；交通影響"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "藤井六官對 2027 年的決心：「瞄準能夠展現難度和深度的將棋」。",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261231de99739"
+          "title": "大雪和暴風雪主要集中在日本北部和西部的日本海一側；交通影響",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261231de99806"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "「我們靈魂深處對親密的需求被人工智慧的廢墟埋葬了」：安德魯加菲爾德談邪教、爸爸和世界末日",
+      "title": "「古巴人最艱難的一年」—BBC 哈瓦那報道",
       "summary": [
-        "The Guardian：「我們靈魂深處對親密的需求被人工智慧的廢墟埋葬了」：安德魯加菲爾德談邪教、爸爸和世界末日"
+        "BBC World：「古巴人最艱難的一年」—BBC 哈瓦那報道"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "「我們靈魂深處對親密的需求被人工智慧的廢墟埋葬了」：安德魯加菲爾德談邪教、爸爸和世界末日",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbzN4NnVyQVl2bmJwUTNOYWpnOEdUY1ZNUlpQcW16VEJERS1PTFMxeHJsRDY0SE83emJ1YUM5TG80MzJ1Wl9TcVdSN056YkJweEVrT0ozTzZZYmJvWEpsV28zV2VTYlRXMndZWHRnSzJmQ2N3cHVoYkF6Tmd6WkhCWVByNmtjYjllWEt0aDhucDJadTlIOEJpd1BxcGNFU1dkRGltNjl6OHlkUQ?oc=5"
+          "source": "BBC World",
+          "title": "「古巴人最艱難的一年」—BBC 哈瓦那報道",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
