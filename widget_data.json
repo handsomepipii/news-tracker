@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 12:56",
+  "updated_at": "2027-01-01 13:26",
   "taiwan": [
     {
       "rank": 1,
@@ -105,6 +105,27 @@
     },
     {
       "rank": 5,
+      "title": "棒球》臺日交流賽有望迎大聯盟雙星！ 村上宗隆、今永昇太傳有意參賽",
+      "summary": [
+        "自由時報：棒球》臺日交流賽有望迎大聯盟雙星！ 村上宗隆、今永昇太傳有意參賽",
+        "ETtoday：卓君澤喊「江湖再見」　傳將接任臺南市體育局長"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "棒球》臺日交流賽有望迎大聯盟雙星！ 村上宗隆、今永昇太傳有意參賽",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5689609"
+        },
+        {
+          "source": "ETtoday",
+          "title": "卓君澤喊「江湖再見」　傳將接任臺南市體育局長",
+          "url": "https://sports.ettoday.net/news/3298290"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "法國身分證處理網站遭駭下線　駭客稱竊餘億筆資料",
       "summary": [
         "經濟日報：法國身分證處理網站遭駭下線　駭客稱竊餘億筆資料",
@@ -125,7 +146,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "元旦驟冷！下週2階段降溫　太平山、拉拉山下雪機率高",
       "summary": [
         "ETtoday：元旦驟冷！下週2階段降溫　太平山、拉拉山下雪機率高",
@@ -146,7 +167,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "元旦冷氣團達標！專家：北臺又濕又寒 多地體感跌破10度",
       "summary": [
         "自由時報：元旦冷氣團達標！專家：北臺又濕又寒 多地體感跌破10度",
@@ -167,7 +188,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "快訊／傳美軍再度大規模攻擊伊朗　川普親口回應",
       "summary": [
         "ETtoday：快訊／傳美軍再度大規模攻擊伊朗　川普親口回應",
@@ -188,7 +209,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
       "summary": [
         "ETtoday：林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
@@ -205,27 +226,6 @@
           "source": "自由時報",
           "title": "林宜瑾涉案請辭藍營狂酸！他列11位涉案立委陣營清一色",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689507"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "美國「人口時鐘」新年1月倒著走　估每154秒減少1人",
-      "summary": [
-        "經濟日報：美國「人口時鐘」新年1月倒著走　估每154秒減少1人",
-        "科技新報：美國「人口時鐘」新年 1 月倒著走，估每 154 秒減少一人"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美國「人口時鐘」新年1月倒著走　估每154秒減少1人",
-          "url": "https://money.udn.com/money/story/5599/9974334"
-        },
-        {
-          "source": "科技新報",
-          "title": "美國「人口時鐘」新年 1 月倒著走，估每 154 秒減少一人",
-          "url": "https://finance.technews.tw/2027/01/01/usa-population-clock/"
         }
       ]
     }
@@ -323,6 +323,21 @@
     },
     {
       "rank": 5,
+      "title": "2026年日圓兌美元匯率跌至40年低點，但不是最弱的主要貨幣",
+      "summary": [
+        "Nikkei Asia：2026年日圓兌美元匯率跌至40年低點，但不是最弱的主要貨幣"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Nikkei Asia",
+          "title": "2026年日圓兌美元匯率跌至40年低點，但不是最弱的主要貨幣",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdTVRblZQMnF4dTlIWkRxX2t4Q2ZDdlk0anVka3hNYlY1S3h2Q0NXZHRaZWF2RGZxLVAtQ0FzX05wR3ZPdXVweEFXU3dqZ29acmxNZDFyU1JGN051dU1Jc01Da3NZUkJrUC0yY2VCcjM1Zjkya3dJVFJ6U25mV3BCM09PSFhPYjJtekw2WExyM0xxdnprN09SNHpVaGwzVzF3ZUprVTBaVjY3VXhkcTgzRHFzSmtvdnl2SVBxLURJQXVzb1FrYzBrRERR?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "長野市一所三人居住的房屋起火，發現兩具屍體",
       "summary": [
         "NHK新聞：長野市一所三人居住的房屋起火，發現兩具屍體"
@@ -337,77 +352,62 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "家人稱，據稱被兒子殺害的母親幫助婦女“逃離了男性的暴力”",
+      "rank": 7,
+      "title": "革命評論的排練——伊朗歷史的強烈個人圖景",
       "summary": [
-        "The Guardian：家人稱，據稱被兒子殺害的母親幫助婦女“逃離了男性的暴力”"
+        "The Guardian：革命評論的排練——伊朗歷史的強烈個人圖景"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "家人稱，據稱被兒子殺害的母親幫助婦女“逃離了男性的暴力”",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0t2WnREbldsT0N2RnBuM3JxRHZETkhCOXRqWnBfek5QbWk0SEQxT1VBa1Z5QU5zY3V0dnlxVXdmRkZMLVFZR19RSmoxeE5TcWlpSGtNR3g1WXp4azR3VEZMYXU5OE9OVFNPZlluczU4Q01zZFR1ODM4NG9CdEZSUzladEs0WENpTEF6Nzl2T0p6U1U0WEtJLTZBdGhjVGExZy1UYVp1clZMcXB4OE1GNHA3UHNYOGNja2F2YmRXWDhoVDRocGc?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "礦業資深人士討論川普銅關稅的影響",
-      "summary": [
-        "Bloomberg Markets：礦業資深人士討論川普銅關稅的影響"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "礦業資深人士討論川普銅關稅的影響",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video"
+          "title": "革命評論的排練——伊朗歷史的強烈個人圖景",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdVpwNmsxU2RBQmpCWTY1SEp4eDNJMmgtS2N1Z1BMM1pIYW9vY0piOUU1bDREWEdZQ2JpU09sZ3h0UlZHTnBKQnc0c1IzZF9wUGRJcmdscWNTVzFZRF90LUJOWS02ZzJ1UjRrUXNYRl9PdkdmeU56SE5ZcjZRZXBZU2tfM3VEQUw5dGZvS0RPdWdoTGp2U3RMSy10b2cxRUhKMkpz?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "HealthEquity 執行長警告說，醫療保健成本處於不可持續的水平",
+      "title": "柏林低調的河島：四面環水的中心街區莫阿位元之旅",
       "summary": [
-        "Bloomberg Markets：HealthEquity 執行長警告說，醫療保健成本處於不可持續的水平"
+        "The Guardian：柏林低調的河島：四面環水的中心街區莫阿位元之旅"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "HealthEquity 執行長警告說，醫療保健成本處於不可持續的水平",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/health-costs-are-on-unsustainable-rate-healthequity-ceo-video"
+          "source": "The Guardian",
+          "title": "柏林低調的河島：四面環水的中心街區莫阿位元之旅",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTlZpZW5VNklaZzE3NXpaNXluRHVoVkdMUG9TQnRianhHczM2bGJlNWFNYm5WR0JtczZka05weEs2ODhnaGtROC0yaHQ5X2VNdV9OS1dhdFhpREZIZzlxbWxENkhwamRrejNWZ0ZjSWlzSVZOUHNIYWsycE1wcEl5SHZHcDBLSDJNUWlGOUhLSnJxTUxtQkgw?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "大觀點：是什麼推動了美國消費者的韌性",
+      "title": "Groq 尋求駁回 200 億美元 Nvidia 授權協議的員工訴訟",
       "summary": [
-        "Bloomberg Markets：大觀點：是什麼推動了美國消費者的韌性"
+        "Financial Times：Groq 尋求駁回 200 億美元 Nvidia 授權協議的員工訴訟"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "大觀點：是什麼推動了美國消費者的韌性",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/big-take-what-s-driving-us-consumer-resilience"
+          "source": "Financial Times",
+          "title": "Groq 尋求駁回 200 億美元 Nvidia 授權協議的員工訴訟",
+          "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "2026 年消費者支出維持堅挺",
+      "title": "據稱埃克森美孚將挑選石油資深人士塔克領導天然氣和電力交易",
       "summary": [
-        "Bloomberg Markets：2026 年消費者支出維持堅挺"
+        "Bloomberg Markets：據稱埃克森美孚將挑選石油資深人士塔克領導天然氣和電力交易"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Bloomberg Markets",
-          "title": "2026 年消費者支出維持堅挺",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/2026-consumer-spending-holds-firm-video"
+          "title": "據稱埃克森美孚將挑選石油資深人士塔克領導天然氣和電力交易",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading"
         }
       ]
     }
