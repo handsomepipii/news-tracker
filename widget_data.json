@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 12:26",
+  "updated_at": "2027-01-01 12:56",
   "taiwan": [
     {
       "rank": 1,
@@ -105,48 +105,6 @@
     },
     {
       "rank": 5,
-      "title": "紫色開場、結尾金黃！高雄跨年花火秀湧入32萬人爆棚",
-      "summary": [
-        "自由時報：紫色開場、結尾金黃！高雄跨年花火秀湧入32萬人爆棚",
-        "ETtoday：高雄跨年花火狂放6900發！紫金光芒致敬BTS　預告BIGBANG要來了"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "紫色開場、結尾金黃！高雄跨年花火秀湧入32萬人爆棚",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5689432"
-        },
-        {
-          "source": "ETtoday",
-          "title": "高雄跨年花火狂放6900發！紫金光芒致敬BTS　預告BIGBANG要來了",
-          "url": "https://www.ettoday.net/news/20270101/3296139.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "林宜瑾請辭立委！傳賴清德點名黃偉哲參選  本人跨年夜回應了",
-      "summary": [
-        "自由時報：林宜瑾請辭立委！傳賴清德點名黃偉哲參選  本人跨年夜回應了",
-        "ETtoday：林宜瑾請辭許忠信表態要爭補選　黃國昌證實：近期找許商討"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "林宜瑾請辭立委！傳賴清德點名黃偉哲參選  本人跨年夜回應了",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689415"
-        },
-        {
-          "source": "ETtoday",
-          "title": "林宜瑾請辭許忠信表態要爭補選　黃國昌證實：近期找許商討",
-          "url": "https://www.ettoday.net/news/20270101/3298251.htm"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "法國身分證處理網站遭駭下線　駭客稱竊餘億筆資料",
       "summary": [
         "經濟日報：法國身分證處理網站遭駭下線　駭客稱竊餘億筆資料",
@@ -167,7 +125,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "元旦驟冷！下週2階段降溫　太平山、拉拉山下雪機率高",
       "summary": [
         "ETtoday：元旦驟冷！下週2階段降溫　太平山、拉拉山下雪機率高",
@@ -188,7 +146,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "元旦冷氣團達標！專家：北臺又濕又寒 多地體感跌破10度",
       "summary": [
         "自由時報：元旦冷氣團達標！專家：北臺又濕又寒 多地體感跌破10度",
@@ -209,7 +167,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "快訊／傳美軍再度大規模攻擊伊朗　川普親口回應",
       "summary": [
         "ETtoday：快訊／傳美軍再度大規模攻擊伊朗　川普親口回應",
@@ -226,6 +184,48 @@
           "source": "自由時報",
           "title": "川普考慮重啟對伊朗大規模軍事打擊！伊朗警告：報復規模將超越以往",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5689543"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
+      "summary": [
+        "ETtoday：林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
+        "自由時報：林宜瑾涉案請辭藍營狂酸！他列11位涉案立委陣營清一色"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
+          "url": "https://www.ettoday.net/news/20270101/3298127.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "林宜瑾涉案請辭藍營狂酸！他列11位涉案立委陣營清一色",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689507"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國「人口時鐘」新年1月倒著走　估每154秒減少1人",
+      "summary": [
+        "經濟日報：美國「人口時鐘」新年1月倒著走　估每154秒減少1人",
+        "科技新報：美國「人口時鐘」新年 1 月倒著走，估每 154 秒減少一人"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美國「人口時鐘」新年1月倒著走　估每154秒減少1人",
+          "url": "https://money.udn.com/money/story/5599/9974334"
+        },
+        {
+          "source": "科技新報",
+          "title": "美國「人口時鐘」新年 1 月倒著走，估每 154 秒減少一人",
+          "url": "https://finance.technews.tw/2027/01/01/usa-population-clock/"
         }
       ]
     }
@@ -260,48 +260,6 @@
     },
     {
       "rank": 2,
-      "title": "川普宣佈對精煉銅徵收 15% 關稅",
-      "summary": [
-        "Bloomberg Markets：川普宣佈對精煉銅徵收 15% 關稅",
-        "法廣RFI：特朗普宣佈對進口精鍊銅徵收15%關稅，國際銅價一度飆升超9%，AI產業成本恐將繼續上漲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "川普宣佈對精煉銅徵收 15% 關稅",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "特朗普宣佈對進口精鍊銅徵收15%關稅，國際銅價一度飆升超9%，AI產業成本恐將繼續上漲",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261231-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%A3%E5%B8%83%E5%B0%8D%E9%80%B2%E5%8F%A3%E7%B2%BE%E9%8D%8A%E9%8A%85%E5%BE%B5%E6%94%B615-%E9%97%9C%E7%A8%85%EF%BC%8C%E5%9C%8B%E9%9A%9B%E9%8A%85%E5%83%B9%E4%B8%80%E5%BA%A6%E9%A3%86%E5%8D%87%E8%B6%859-%EF%BC%8Cai%E7%94%A2%E6%A5%AD%E6%88%90%E6%9C%AC%E6%81%90%E5%B0%87%E7%B9%BC%E7%BA%8C%E4%B8%8A%E6%BC%B2"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "2026 年最後一天股市下跌 - 另外，我們的投資組合在 2027 年可能會發生什麼變化",
-      "summary": [
-        "CNBC：2026 年最後一天股市下跌 - 另外，我們的投資組合在 2027 年可能會發生什麼變化",
-        "Yahoo Finance：除夕元旦股市開市嗎？交易時間進入 2027 年。"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "CNBC",
-          "title": "2026 年最後一天股市下跌 - 另外，我們的投資組合在 2027 年可能會發生什麼變化",
-          "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "除夕元旦股市開市嗎？交易時間進入 2027 年。",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbTVrTVFKWGI0U2ZBRWxoT3piTjZuaFU4TkVKWkV6QXNEalc3a0FPdUh3S2tsbE5BXzVoWnN6SFVFeHlBVnhRVGgyMHBxazVCaERzUTlfeDlHSm4zRmVYQjZGRWl4WEU1bXJyUXBSdEdnR1NtZzR0TWV1aFNrR3daTVFpU2M1WUtDYjZ6bzJNMmNpQ1ZSaWx2Q3BPNlpTTTFvUmEtZm92NEFnWklyZlY2Zlgzbmg2N2xUdEVaRWg1YnRVbzhhVlF3YzJlZ08xaExlUnIzbXJiQTlDMEdYZFJpdWhZYnAxX1RGUnZxYVlKQ1JOTk0yS1o5STgxdw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "據稱川普正在考慮對伊朗實施新的打擊，油價上漲",
       "summary": [
         "The Guardian：據稱川普正在考慮對伊朗實施新的打擊，油價上漲",
@@ -322,7 +280,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "川普稱美國正在努力將滯留的美國人帶出古巴",
       "summary": [
         "BBC World：川普稱美國正在努力將滯留的美國人帶出古巴",
@@ -343,7 +301,28 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "title": "中國法院宣佈恆大主要地產部門破產",
+      "summary": [
+        "Investing.com：中國法院宣佈恆大主要地產部門破產",
+        "Bloomberg Markets：中國法院宣佈恆大主要境內子公司破產"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Investing.com",
+          "title": "中國法院宣佈恆大主要地產部門破產",
+          "url": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "中國法院宣佈恆大主要境內子公司破產",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "長野市一所三人居住的房屋起火，發現兩具屍體",
       "summary": [
         "NHK新聞：長野市一所三人居住的房屋起火，發現兩具屍體"
@@ -358,62 +337,77 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "意見 | 2026 年表現最佳的股票可能會讓您大吃一驚",
+      "rank": 6,
+      "title": "家人稱，據稱被兒子殺害的母親幫助婦女“逃離了男性的暴力”",
       "summary": [
-        "Washington Post：意見 | 2026 年表現最佳的股票可能會讓您大吃一驚"
+        "The Guardian：家人稱，據稱被兒子殺害的母親幫助婦女“逃離了男性的暴力”"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "意見 | 2026 年表現最佳的股票可能會讓您大吃一驚",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWVgzQXR3ZEVQUmZFQThIVldvUmlHY3pGa1hsOUdYWGphdGxjU3NUSFhYenRramN1SEtrTUZBYlk5Q2twR2FxMVpscVhYNFhGeXB3c2hCTWM0SUIwRnhNZGM2TTY5Q2pTdXRMdHB5MnZOaVctQS1HNGgxR3huSVFyRHF5M0xTTm81QmNuUjdRbFdrUkJLNDRfQV9INWR1UjZRRF9IVk83ZUQyMElTMHlLWA?oc=5"
+          "source": "The Guardian",
+          "title": "家人稱，據稱被兒子殺害的母親幫助婦女“逃離了男性的暴力”",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0t2WnREbldsT0N2RnBuM3JxRHZETkhCOXRqWnBfek5QbWk0SEQxT1VBa1Z5QU5zY3V0dnlxVXdmRkZMLVFZR19RSmoxeE5TcWlpSGtNR3g1WXp4azR3VEZMYXU5OE9OVFNPZlluczU4Q01zZFR1ODM4NG9CdEZSUzladEs0WENpTEF6Nzl2T0p6U1U0WEtJLTZBdGhjVGExZy1UYVp1clZMcXB4OE1GNHA3UHNYOGNja2F2YmRXWDhoVDRocGc?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "礦業資深人士討論川普銅關稅的影響",
+      "summary": [
+        "Bloomberg Markets：礦業資深人士討論川普銅關稅的影響"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Bloomberg Markets",
+          "title": "礦業資深人士討論川普銅關稅的影響",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "高階卡大戰即將到來，美國運通的價格將大幅上漲",
+      "title": "HealthEquity 執行長警告說，醫療保健成本處於不可持續的水平",
       "summary": [
-        "WSJ Markets：高階卡大戰即將到來，美國運通的價格將大幅上漲"
+        "Bloomberg Markets：HealthEquity 執行長警告說，醫療保健成本處於不可持續的水平"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "WSJ Markets",
-          "title": "高階卡大戰即將到來，美國運通的價格將大幅上漲",
-          "url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main"
+          "source": "Bloomberg Markets",
+          "title": "HealthEquity 執行長警告說，醫療保健成本處於不可持續的水平",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/health-costs-are-on-unsustainable-rate-healthequity-ceo-video"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "蘋果的記憶體成本正在飆升——為什麼這對美光和三星來說是一個警告",
+      "title": "大觀點：是什麼推動了美國消費者的韌性",
       "summary": [
-        "Yahoo Finance：蘋果的記憶體成本正在飆升——為什麼這對美光和三星來說是一個警告"
+        "Bloomberg Markets：大觀點：是什麼推動了美國消費者的韌性"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Yahoo Finance",
-          "title": "蘋果的記憶體成本正在飆升——為什麼這對美光和三星來說是一個警告",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU1R2eGkyWmlFelB0Nk9UbVFuMkFfdXJSZWE2ZVFOUEV3Sk5rS0Q0NUN5WEloZ285blZzYnMya1p0dFZyR1hNZl85QlpFRTNjNkdMYURKTXlGQjMxWEhVT1VfZjc2TWg3SVVTQzdfaGJmZTBsSnJLOWp5VUZMeS1JcHh3SWVySUJtQnd3YjVIcnQyX1RyaFBBNTZfa2w4NmYyblY0RzdpSkxYMkxoNHJRU01XdXZLb05saEJDNHVVaXhSTmdPdl8zMUFfeFI?oc=5"
+          "source": "Bloomberg Markets",
+          "title": "大觀點：是什麼推動了美國消費者的韌性",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/big-take-what-s-driving-us-consumer-resilience"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "由於公司支援執行長，一些忠實的古馳客戶迴避品牌",
+      "title": "2026 年消費者支出維持堅挺",
       "summary": [
-        "Investing.com：由於公司支援執行長，一些忠實的古馳客戶迴避品牌"
+        "Bloomberg Markets：2026 年消費者支出維持堅挺"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "由於公司支援執行長，一些忠實的古馳客戶迴避品牌",
-          "url": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918"
+          "source": "Bloomberg Markets",
+          "title": "2026 年消費者支出維持堅挺",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/2026-consumer-spending-holds-firm-video"
         }
       ]
     }
