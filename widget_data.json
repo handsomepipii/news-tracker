@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 19:56",
+  "updated_at": "2027-01-01 20:26",
   "taiwan": [
     {
       "rank": 1,
@@ -114,6 +114,27 @@
     },
     {
       "rank": 6,
+      "title": "中國侵擾臺灣東部海域  歐盟發聲：對區域穩定、航運安全造成風險",
+      "summary": [
+        "自由時報：中國侵擾臺灣東部海域  歐盟發聲：對區域穩定、航運安全造成風險",
+        "ETtoday：歐盟首度關切中國侵擾臺灣東部海域　「對國際航運安全帶來風險」"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "中國侵擾臺灣東部海域  歐盟發聲：對區域穩定、航運安全造成風險",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5689940"
+        },
+        {
+          "source": "ETtoday",
+          "title": "歐盟首度關切中國侵擾臺灣東部海域　「對國際航運安全帶來風險」",
+          "url": "https://www.ettoday.net/news/20270101/3298437.htm"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "賴清德元旦向川普喊話：臺灣、中國製造截然不同！不可混為一談",
       "summary": [
         "ETtoday：賴清德元旦向川普喊話：臺灣、中國製造截然不同！不可混為一談",
@@ -134,7 +155,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "景碩6/29~12/31訂購機器裝置一批，計約5.68億元",
       "summary": [
         "公開資訊觀測站重訊：景碩6/29~12/31訂購機器裝置一批，計約5.68億元",
@@ -155,7 +176,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "川普對進口精煉銅課徵15%關稅　全球銅價飆漲供應恐更吃緊",
       "summary": [
         "經濟日報：川普對進口精煉銅課徵15%關稅　全球銅價飆漲供應恐更吃緊",
@@ -176,7 +197,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "美股2026漲幅不如歐股　AI熱潮與地緣風險成市場焦點",
       "summary": [
         "經濟日報：美股2026漲幅不如歐股　AI熱潮與地緣風險成市場焦點",
@@ -195,27 +216,6 @@
           "url": "https://finance.technews.tw/2027/01/01/us-stocks-underperform-europe-2026-ai-geopolitical-risks/"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "NBA》勇士送走四屆冠軍老臣格林 老闆宣佈退休23號球衣",
-      "summary": [
-        "自由時報：NBA》勇士送走四屆冠軍老臣格林 老闆宣佈退休23號球衣",
-        "ETtoday：最後的溫柔！勇士老闆宣佈　將退休格林23號球衣"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "NBA》勇士送走四屆冠軍老臣格林 老闆宣佈退休23號球衣",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5689557"
-        },
-        {
-          "source": "ETtoday",
-          "title": "最後的溫柔！勇士老闆宣佈　將退休格林23號球衣",
-          "url": "https://sports.ettoday.net/news/3298188"
-        }
-      ]
     }
   ],
   "global": [
@@ -225,9 +225,9 @@
       "summary": [
         "Investing.com：中國法院宣佈恆大主要地產部門破產",
         "Bloomberg Markets：中國法院宣佈恆大主要境內子公司破產",
-        "Financial Times：中國法院宣佈恆大陸上業務破產"
+        "BBC中文：廣州法院宣告恆大地產破產"
       ],
-      "media_count": 3,
+      "media_count": 5,
       "links": [
         {
           "source": "Investing.com",
@@ -240,9 +240,19 @@
           "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt"
         },
         {
+          "source": "BBC中文",
+          "title": "廣州法院宣告恆大地產破產",
+          "url": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "source": "Financial Times",
           "title": "中國法院宣佈恆大陸上業務破產",
           "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "中國法院宣告恆大地產破產",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20270101-%E4%B8%AD%E5%9C%8B%E6%B3%95%E9%99%A2%E5%AE%A3%E5%91%8A%E6%81%86%E5%A4%A7%E5%9C%B0%E7%94%A2%E7%A0%B4%E7%94%A2"
         }
       ]
     },
@@ -356,46 +366,46 @@
     },
     {
       "rank": 8,
-      "title": "艾瑪·拉杜卡努 (Emma Raducanu) 在聯合杯最新復出前對身體充滿信心",
+      "title": "福島縣泉崎村房屋起火，發現兩具屍體",
       "summary": [
-        "The Guardian：艾瑪·拉杜卡努 (Emma Raducanu) 在聯合杯最新復出前對身體充滿信心"
+        "NHK新聞：福島縣泉崎村房屋起火，發現兩具屍體"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "艾瑪·拉杜卡努 (Emma Raducanu) 在聯合杯最新復出前對身體充滿信心",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNelBqOFpKZkNpMURIcGhZS1ZIN1NBamxoeS1PSEhPcmo4WEN6T1R2cEtubUxrQ2lYUTlhSHY3SEFGMDY0WTNOSjJzYW5ndmpZNTFDblo0YnVUSVE1TUxDaVhPaEVvQ1Frb1JBQl9Vd05MS1FTMHJ2TkM1ZVZublpCZzg0Rmg4c1J0b3hr?oc=5"
+          "source": "NHK新聞",
+          "title": "福島縣泉崎村房屋起火，發現兩具屍體",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99884"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "專欄 | 2026 年我們最喜歡的 10 部戲劇和音樂劇",
+      "title": "Lana Del Rey 宣佈 2027 年推出兩張新專輯：《Stove》和《You've Got a Friend》",
       "summary": [
-        "Washington Post：專欄 | 2026 年我們最喜歡的 10 部戲劇和音樂劇"
+        "The Guardian：Lana Del Rey 宣佈 2027 年推出兩張新專輯：《Stove》和《You've Got a Friend》"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "專欄 | 2026 年我們最喜歡的 10 部戲劇和音樂劇",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSE8yWlBtc28xbV96bWoyWnprR3JaWEZ0dzNRMXkyR1BVMmkyZEFDMlRWUFRuTFlnTnROdGRKZXc5VzFfQVlacnZxakhTZ29QV3dDNm5EeXBRalFkMmJfNktjbmptZlN0SkVnYlpiazQ1Y3BROUJHdVZEU0kxUTNfd3BGNjU5U0lncG5aT1VBei1Ob1BoNFVkYXJWcXpmaXRvSlE?oc=5"
+          "source": "The Guardian",
+          "title": "Lana Del Rey 宣佈 2027 年推出兩張新專輯：《Stove》和《You've Got a Friend》",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnhBZmpranZ2UzBZNjk5cVZFZjJuMVdQTFNFTEd0VkVPdFZTR1VTSGJaNng3a1dLbVhhNnI2eGhfT0xNWENTeGcxMFNiejBZNlY0OVRvb3RYaGRsY3owUjJIMi0wTWhZMW5qTGtyLWZaYzNZNWJ0M1BYaTl3XzJLNmpNdUZnQnBOWmJTc05tbkF1QjJNRnNnNUFXRkNVZ1RZS1VqRmFBY1BNVE1SYUxSYnFOU3hGWWNjYVJKbA?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "塔爾薩大屠殺一個多世紀後，該地點成為國家紀念碑",
+      "title": "Gucci 和 YSL 老闆為將富有客戶比喻為乳牛而道歉",
       "summary": [
-        "Washington Post：塔爾薩大屠殺一個多世紀後，該地點成為國家紀念碑"
+        "Washington Post：Gucci 和 YSL 老闆為將富有客戶比喻為乳牛而道歉"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "Washington Post",
-          "title": "塔爾薩大屠殺一個多世紀後，該地點成為國家紀念碑",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONWVGSUx5by0yNVlYRkIxX2JPSnhFY1FndHJ2d1BTdUJoVEJOQ0o4bnEzUEdsNFJzMjRWU004NVJNbDY3R2dfdFRGUkRiUmszV1NaaXR2SFhuVi1xbTFRYmNqcGxXZXlfS2ZMYUZCRXpudVRQN0lGWEhFS2NoamllOUNKT3RVX0lZd1BmVlFOS1c1bUlaZ0NGaVJmWUlNMHBaamhmMTN2bHZQTE9oMTNISXNPanVRY0U?oc=5"
+          "title": "Gucci 和 YSL 老闆為將富有客戶比喻為乳牛而道歉",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWkdhTUxreElrdTZJUDlrMkxNd1k4U2Zoa0hfYTc3ekFxQmhkLUQ3RW1NRHJFU09LS1ZRbGNKVmtNekNfVmg2RXphbFRrN1BsdHhtZVRncDJUOTVMTzZ2NE9oNmQ5YjNJM0tEU0lSejJ4a1NvV2tkOVlnX0NueVRtXzd0NTBjdXN3TU1aWjhvVVBEQVVlRlpOaW5FZ25KRG9Yc1daZ05TcGUxc0U?oc=5"
         }
       ]
     }
