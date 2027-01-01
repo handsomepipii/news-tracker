@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 16:56",
+  "updated_at": "2027-01-01 17:25",
   "taiwan": [
     {
       "rank": 1,
@@ -120,27 +120,6 @@
     },
     {
       "rank": 6,
-      "title": "法國身分證處理網站遭駭下線　駭客稱竊餘億筆資料",
-      "summary": [
-        "經濟日報：法國身分證處理網站遭駭下線　駭客稱竊餘億筆資料",
-        "科技新報：法國身分證處理網站遭駭下線，駭客稱竊餘億筆資料"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "法國身分證處理網站遭駭下線　駭客稱竊餘億筆資料",
-          "url": "https://money.udn.com/money/story/5599/9974274"
-        },
-        {
-          "source": "科技新報",
-          "title": "法國身分證處理網站遭駭下線，駭客稱竊餘億筆資料",
-          "url": "https://infosecu.technews.tw/2027/01/01/french-id-website-hacked-data-breach-100-million/"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "元旦驟冷！下週2階段降溫　太平山、拉拉山下雪機率高",
       "summary": [
         "ETtoday：元旦驟冷！下週2階段降溫　太平山、拉拉山下雪機率高",
@@ -161,7 +140,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "元旦冷氣團達標！專家：北臺又濕又寒 多地體感跌破10度",
       "summary": [
         "自由時報：元旦冷氣團達標！專家：北臺又濕又寒 多地體感跌破10度",
@@ -182,7 +161,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "川普醞釀再打伊朗！　國際油價封關飆7%",
       "summary": [
         "ETtoday：川普醞釀再打伊朗！　國際油價封關飆7%",
@@ -203,7 +182,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "快訊／傳美軍再度大規模攻擊伊朗　川普親口回應",
       "summary": [
         "ETtoday：快訊／傳美軍再度大規模攻擊伊朗　川普親口回應",
@@ -220,6 +199,27 @@
           "source": "自由時報",
           "title": "川普考慮重啟對伊朗大規模軍事打擊！伊朗警告：報復規模將超越以往",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5689543"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
+      "summary": [
+        "ETtoday：林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
+        "自由時報：林宜瑾涉案請辭藍營狂酸！他列11位涉案立委陣營清一色"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
+          "url": "https://www.ettoday.net/news/20270101/3298127.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "林宜瑾涉案請辭藍營狂酸！他列11位涉案立委陣營清一色",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689507"
         }
       ]
     }
@@ -323,21 +323,6 @@
     },
     {
       "rank": 5,
-      "title": "長野市一所三人居住的房屋起火，發現兩具屍體",
-      "summary": [
-        "NHK新聞：長野市一所三人居住的房屋起火，發現兩具屍體"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "長野市一所三人居住的房屋起火，發現兩具屍體",
-          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99825"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "佳能促銷程式碼 30% 折扣 | 2026 年 1 月",
       "summary": [
         "Wired：佳能促銷程式碼 30% 折扣 | 2026 年 1 月"
@@ -352,7 +337,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "戴爾優惠券程式碼：2027 年 1 月 20% 折扣",
       "summary": [
         "Wired：戴爾優惠券程式碼：2027 年 1 月 20% 折扣"
@@ -367,47 +352,62 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "以資料說話 菲律賓政府勸戒民眾避免新年爆竹傷害",
+      "rank": 7,
+      "title": "能登半島地震三年來，地震活動持續減少，但仍需謹慎",
       "summary": [
-        "法廣RFI：以資料說話 菲律賓政府勸戒民眾避免新年爆竹傷害"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "以資料說話 菲律賓政府勸戒民眾避免新年爆竹傷害",
-          "url": "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261231-%E4%BB%A5%E6%95%B8%E6%93%9A%E8%AA%AA%E8%A9%B1-%E8%8F%B2%E5%BE%8B%E8%B3%93%E6%94%BF%E5%BA%9C%E5%8B%B8%E6%88%92%E6%B0%91%E7%9C%BE%E9%81%BF%E5%85%8D%E6%96%B0%E5%B9%B4%E7%88%86%E7%AB%B9%E5%82%B7%E5%AE%B3"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "大雪和暴風雪主要集中在日本北部和西部的日本海一側；交通影響",
-      "summary": [
-        "NHK新聞：大雪和暴風雪主要集中在日本北部和西部的日本海一側；交通影響"
+        "NHK新聞：能登半島地震三年來，地震活動持續減少，但仍需謹慎"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "大雪和暴風雪主要集中在日本北部和西部的日本海一側；交通影響",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261231de99806"
+          "title": "能登半島地震三年來，地震活動持續減少，但仍需謹慎",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99827"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "我的 ME 診斷讓我質疑為什麼醫學這麼快就懷疑女性的生物學 |傑傑福克斯",
+      "summary": [
+        "The Guardian：我的 ME 診斷讓我質疑為什麼醫學這麼快就懷疑女性的生物學 |傑傑福克斯"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "我的 ME 診斷讓我質疑為什麼醫學這麼快就懷疑女性的生物學 |傑傑福克斯",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFlaNUMxWFNvMHZZbG5VUnJ0X0RkQVZJa1NBNUlkNGdDSzdFQkdBQjNkaXotT08xZjJNaXU1aXF5LWVuQ19CbWF6dVlxR1N0SXI5c2ZGVHREdFJFVG1Gb2YyWUJBSWJ3TThiWkVqV0xfalJiR2cwWWhoaHR4NEo0SFE4aVdTOWl3Nkk5MzRyN0RCeGw5THAtZjRUVlRYV2FnQTRaSVpxZ1otS0s2M0E?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "白宮律師尋求重寫專家組規則以保持川普的專案繼續進行",
+      "summary": [
+        "Washington Post：白宮律師尋求重寫專家組規則以保持川普的專案繼續進行"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Washington Post",
+          "title": "白宮律師尋求重寫專家組規則以保持川普的專案繼續進行",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcTVLYjNrY0VNTXlPaVo5VHhZV0p2dDJycXJFOHowV2pKYlpsREYzaExRWmh0T1dFZC1fS2hjZFc5elc2QzZrU3NIWEFYR0ZVb0dWYmVPYURvUkY2Vl9ZOV8xUFlycktTYzJXZXc0cXJ1ZXByWkJncVJRdUZlN1I4bHdidHhzMTNFdGhhNXlidFIyRllEWC12NU9LNmpJVXFVY3M3cnZqVlhiekUxc1NLZHZQdjNTLS1fS09LQWRZM1FxQQ?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "「古巴人最艱難的一年」—BBC 哈瓦那報道",
+      "title": "在波動的一年裡，分散投資再次落後股市",
       "summary": [
-        "BBC World：「古巴人最艱難的一年」—BBC 哈瓦那報道"
+        "Bloomberg Markets：在波動的一年裡，分散投資再次落後股市"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC World",
-          "title": "「古巴人最艱難的一年」—BBC 哈瓦那報道",
-          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+          "source": "Bloomberg Markets",
+          "title": "在波動的一年裡，分散投資再次落後股市",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year"
         }
       ]
     }
