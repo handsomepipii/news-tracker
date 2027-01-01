@@ -1,35 +1,8 @@
 {
-  "updated_at": "2027-01-01 11:56",
+  "updated_at": "2027-01-01 12:26",
   "taiwan": [
     {
       "rank": 1,
-      "title": "川普考慮對伊朗展開新一波攻擊 油價應聲上揚",
-      "summary": [
-        "經濟日報：川普考慮對伊朗展開新一波攻擊 油價應聲上揚",
-        "ETtoday：川普醞釀再打伊朗！　國際油價封關飆7%",
-        "自由時報：川普考慮恢復對伊朗行動 國際油價飆升7％"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "川普考慮對伊朗展開新一波攻擊 油價應聲上揚",
-          "url": "https://money.udn.com/money/story/5599/9974055"
-        },
-        {
-          "source": "ETtoday",
-          "title": "川普醞釀再打伊朗！　國際油價封關飆7%",
-          "url": "https://www.ettoday.net/news/20270101/3298110.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "川普考慮恢復對伊朗行動 國際油價飆升7％",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5689504"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "冷氣團凍元旦！　7縣市不到10℃、下週更冷",
       "summary": [
         "ETtoday：冷氣團凍元旦！　7縣市不到10℃、下週更冷",
@@ -52,6 +25,33 @@
           "source": "TVBS新聞",
           "title": "天氣/ 2027年元旦冷氣團! 區域性最低溫8度 下週更凍｜氣象主播 張蕙纖｜早安氣象｜TVBS新聞 20270101 @TVBSNEWS01",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tMmhGY2xsTEwyN0hWRlpQMmNqbkcxOWxZYUQ1WFgtbFQ1ZzNWT3BBeE1WRzhuOVA2bHo5UXZFZ3FlZGgzWDluLWZtWGVGMkF0NmxmWEZB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "川普考慮對伊朗展開新一波攻擊 油價應聲上揚",
+      "summary": [
+        "經濟日報：川普考慮對伊朗展開新一波攻擊 油價應聲上揚",
+        "ETtoday：川普醞釀再打伊朗！　國際油價封關飆7%",
+        "自由時報：川普考慮恢復對伊朗行動 國際油價飆升7％"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "川普考慮對伊朗展開新一波攻擊 油價應聲上揚",
+          "url": "https://money.udn.com/money/story/5599/9974055"
+        },
+        {
+          "source": "ETtoday",
+          "title": "川普醞釀再打伊朗！　國際油價封關飆7%",
+          "url": "https://www.ettoday.net/news/20270101/3298110.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "川普考慮恢復對伊朗行動 國際油價飆升7％",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5689504"
         }
       ]
     },
@@ -126,6 +126,27 @@
     },
     {
       "rank": 6,
+      "title": "林宜瑾請辭立委！傳賴清德點名黃偉哲參選  本人跨年夜回應了",
+      "summary": [
+        "自由時報：林宜瑾請辭立委！傳賴清德點名黃偉哲參選  本人跨年夜回應了",
+        "ETtoday：林宜瑾請辭許忠信表態要爭補選　黃國昌證實：近期找許商討"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "林宜瑾請辭立委！傳賴清德點名黃偉哲參選  本人跨年夜回應了",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689415"
+        },
+        {
+          "source": "ETtoday",
+          "title": "林宜瑾請辭許忠信表態要爭補選　黃國昌證實：近期找許商討",
+          "url": "https://www.ettoday.net/news/20270101/3298251.htm"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "法國身分證處理網站遭駭下線　駭客稱竊餘億筆資料",
       "summary": [
         "經濟日報：法國身分證處理網站遭駭下線　駭客稱竊餘億筆資料",
@@ -146,7 +167,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "元旦驟冷！下週2階段降溫　太平山、拉拉山下雪機率高",
       "summary": [
         "ETtoday：元旦驟冷！下週2階段降溫　太平山、拉拉山下雪機率高",
@@ -167,7 +188,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "元旦冷氣團達標！專家：北臺又濕又寒 多地體感跌破10度",
       "summary": [
         "自由時報：元旦冷氣團達標！專家：北臺又濕又寒 多地體感跌破10度",
@@ -188,7 +209,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "快訊／傳美軍再度大規模攻擊伊朗　川普親口回應",
       "summary": [
         "ETtoday：快訊／傳美軍再度大規模攻擊伊朗　川普親口回應",
@@ -205,27 +226,6 @@
           "source": "自由時報",
           "title": "川普考慮重啟對伊朗大規模軍事打擊！伊朗警告：報復規模將超越以往",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5689543"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
-      "summary": [
-        "ETtoday：林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
-        "自由時報：林宜瑾涉案請辭藍營狂酸！他列11位涉案立委陣營清一色"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
-          "url": "https://www.ettoday.net/news/20270101/3298127.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "林宜瑾涉案請辭藍營狂酸！他列11位涉案立委陣營清一色",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689507"
         }
       ]
     }
@@ -344,21 +344,6 @@
     },
     {
       "rank": 6,
-      "title": "為什麼看漲股票今天上漲？",
-      "summary": [
-        "Investing.com：為什麼看漲股票今天上漲？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Investing.com",
-          "title": "為什麼看漲股票今天上漲？",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-bullish-stock-rallying-today-93CH-5108913"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "長野市一所三人居住的房屋起火，發現兩具屍體",
       "summary": [
         "NHK新聞：長野市一所三人居住的房屋起火，發現兩具屍體"
@@ -373,47 +358,62 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "習近平新年賀詞  冀臺灣同胞參與「兩岸和平發展」學者：對臺論述轉趨「懷柔」",
+      "rank": 7,
+      "title": "意見 | 2026 年表現最佳的股票可能會讓您大吃一驚",
       "summary": [
-        "BBC中文：習近平新年賀詞  冀臺灣同胞參與「兩岸和平發展」學者：對臺論述轉趨「懷柔」"
+        "Washington Post：意見 | 2026 年表現最佳的股票可能會讓您大吃一驚"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC中文",
-          "title": "習近平新年賀詞  冀臺灣同胞參與「兩岸和平發展」學者：對臺論述轉趨「懷柔」",
-          "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss"
+          "source": "Washington Post",
+          "title": "意見 | 2026 年表現最佳的股票可能會讓您大吃一驚",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWVgzQXR3ZEVQUmZFQThIVldvUmlHY3pGa1hsOUdYWGphdGxjU3NUSFhYenRramN1SEtrTUZBYlk5Q2twR2FxMVpscVhYNFhGeXB3c2hCTWM0SUIwRnhNZGM2TTY5Q2pTdXRMdHB5MnZOaVctQS1HNGgxR3huSVFyRHF5M0xTTm81QmNuUjdRbFdrUkJLNDRfQV9INWR1UjZRRF9IVk83ZUQyMElTMHlLWA?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "高階卡大戰即將到來，美國運通的價格將大幅上漲",
+      "summary": [
+        "WSJ Markets：高階卡大戰即將到來，美國運通的價格將大幅上漲"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "WSJ Markets",
+          "title": "高階卡大戰即將到來，美國運通的價格將大幅上漲",
+          "url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "少一根充電線丟了冠軍 賽方事後補改中文清單",
+      "title": "蘋果的記憶體成本正在飆升——為什麼這對美光和三星來說是一個警告",
       "summary": [
-        "德國之聲：少一根充電線丟了冠軍 賽方事後補改中文清單"
+        "Yahoo Finance：蘋果的記憶體成本正在飆升——為什麼這對美光和三星來說是一個警告"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "德國之聲",
-          "title": "少一根充電線丟了冠軍 賽方事後補改中文清單",
-          "url": "https://www.dw.com/zh/少一根充电线丢了冠军-赛方事后补改中文清单/a-80316226?maca=chi-rss-chi-all-1127-rdf"
+          "source": "Yahoo Finance",
+          "title": "蘋果的記憶體成本正在飆升——為什麼這對美光和三星來說是一個警告",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU1R2eGkyWmlFelB0Nk9UbVFuMkFfdXJSZWE2ZVFOUEV3Sk5rS0Q0NUN5WEloZ285blZzYnMya1p0dFZyR1hNZl85QlpFRTNjNkdMYURKTXlGQjMxWEhVT1VfZjc2TWg3SVVTQzdfaGJmZTBsSnJLOWp5VUZMeS1JcHh3SWVySUJtQnd3YjVIcnQyX1RyaFBBNTZfa2w4NmYyblY0RzdpSkxYMkxoNHJRU01XdXZLb05saEJDNHVVaXhSTmdPdl8zMUFfeFI?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "會議紀錄顯示，由於美國通膨擔憂，聯準會官員預計將進一步升息",
+      "title": "由於公司支援執行長，一些忠實的古馳客戶迴避品牌",
       "summary": [
-        "The Guardian：會議紀錄顯示，由於美國通膨擔憂，聯準會官員預計將進一步升息"
+        "Investing.com：由於公司支援執行長，一些忠實的古馳客戶迴避品牌"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "會議紀錄顯示，由於美國通膨擔憂，聯準會官員預計將進一步升息",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5"
+          "source": "Investing.com",
+          "title": "由於公司支援執行長，一些忠實的古馳客戶迴避品牌",
+          "url": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918"
         }
       ]
     }
