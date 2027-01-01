@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 22:26",
+  "updated_at": "2027-01-01 22:56",
   "taiwan": [
     {
       "rank": 1,
@@ -30,27 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "棒球》臺日交流賽有望迎大聯盟雙星！ 村上宗隆、今永昇太傳有意參賽",
-      "summary": [
-        "自由時報：棒球》臺日交流賽有望迎大聯盟雙星！ 村上宗隆、今永昇太傳有意參賽",
-        "ETtoday：卓君澤喊「江湖再見」　傳將接任臺南市體育局長"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "棒球》臺日交流賽有望迎大聯盟雙星！ 村上宗隆、今永昇太傳有意參賽",
-          "url": "https://sports.ltn.com.tw/news/breakingnews/5689609"
-        },
-        {
-          "source": "ETtoday",
-          "title": "卓君澤喊「江湖再見」　傳將接任臺南市體育局長",
-          "url": "https://sports.ettoday.net/news/3298290"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "桃園市元旦升旗 林立領唱國歌巧遇生日 全場高喊生日快樂",
       "summary": [
         "自由時報：桃園市元旦升旗 林立領唱國歌巧遇生日 全場高喊生日快樂",
@@ -67,6 +46,27 @@
           "source": "ETtoday",
           "title": "臺東元旦升旗約2500人參與　吳秀華敲響三聲銅鑼迎新年",
           "url": "https://www.ettoday.net/news/20270101/3298273.htm"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "卓君澤「江湖再見」告別運動部長李洋 傳將接任臺南市體育局長",
+      "summary": [
+        "自由時報：卓君澤「江湖再見」告別運動部長李洋 傳將接任臺南市體育局長",
+        "ETtoday：卓君澤喊「江湖再見」　傳將接任臺南市體育局長"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "卓君澤「江湖再見」告別運動部長李洋 傳將接任臺南市體育局長",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5689654"
+        },
+        {
+          "source": "ETtoday",
+          "title": "卓君澤喊「江湖再見」　傳將接任臺南市體育局長",
+          "url": "https://sports.ettoday.net/news/3298290"
         }
       ]
     },
@@ -221,19 +221,14 @@
   "global": [
     {
       "rank": 1,
-      "title": "中國法院宣佈恆大主要地產部門破產",
+      "title": "中國法院宣佈恆大主要境內子公司破產",
       "summary": [
-        "Investing.com：中國法院宣佈恆大主要地產部門破產",
         "Bloomberg Markets：中國法院宣佈恆大主要境內子公司破產",
-        "BBC中文：廣州法院宣告恆大地產破產"
+        "BBC中文：廣州法院宣告恆大地產破產",
+        "Financial Times：中國法院宣佈恆大陸上業務破產"
       ],
-      "media_count": 5,
+      "media_count": 4,
       "links": [
-        {
-          "source": "Investing.com",
-          "title": "中國法院宣佈恆大主要地產部門破產",
-          "url": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618"
-        },
         {
           "source": "Bloomberg Markets",
           "title": "中國法院宣佈恆大主要境內子公司破產",
@@ -258,6 +253,33 @@
     },
     {
       "rank": 2,
+      "title": "川普將加拿大汽車及汽車零件關稅提高至35% 貿易戰重燃",
+      "summary": [
+        "The Guardian：川普將加拿大汽車及汽車零件關稅提高至35% 貿易戰重燃",
+        "NHK新聞：川普政府將對加拿大製造的汽車徵收額外關稅至35%",
+        "法廣RFI：特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "川普將加拿大汽車及汽車零件關稅提高至35% 貿易戰重燃",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5"
+        },
+        {
+          "source": "NHK新聞",
+          "title": "川普政府將對加拿大製造的汽車徵收額外關稅至35%",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de00135"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20270101-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8F%90%E5%8D%87%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BB%8A%E9%97%9C%E7%A8%85%E8%87%B335-%E7%BE%8E%E8%BB%8A%E4%BC%81%E5%8F%8D%E5%8F%97%E5%BD%B1%E9%9F%BF%EF%BC%8C%E4%B8%AD-%E9%9F%93-%E6%AD%90%E6%BC%81%E4%BA%BA%E5%BE%97%E5%88%A9"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "川普表示對伊朗“沒有什麼迫在眉睫的事情”",
       "summary": [
         "Financial Times：川普表示對伊朗“沒有什麼迫在眉睫的事情”",
@@ -274,27 +296,6 @@
           "source": "BBC World",
           "title": "川普在有報案稱他正在考慮打擊伊朗後表示，「沒有任何迫在眉睫的計畫」針對伊朗",
           "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "川普將加拿大汽車及汽車零件關稅提高至35% 貿易戰重燃",
-      "summary": [
-        "The Guardian：川普將加拿大汽車及汽車零件關稅提高至35% 貿易戰重燃",
-        "NHK新聞：川普政府將對加拿大製造的汽車徵收額外關稅至35%"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "川普將加拿大汽車及汽車零件關稅提高至35% 貿易戰重燃",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5"
-        },
-        {
-          "source": "NHK新聞",
-          "title": "川普政府將對加拿大製造的汽車徵收額外關稅至35%",
-          "url": "https://news.web.nhk/newsweb/na/nd-20270101de00135"
         }
       ]
     },
@@ -351,61 +352,61 @@
     },
     {
       "rank": 7,
-      "title": "印控克什米爾雪崩造成嚴重傷亡",
+      "title": "三年前在能登半島地震中失去四名家人的大間圭介遞上鮮花。",
       "summary": [
-        "BBC中文：印控克什米爾雪崩造成嚴重傷亡"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "印控克什米爾雪崩造成嚴重傷亡",
-          "url": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "神社樹木墜落受傷，包括兒童在內的三人被送往醫院 廣島福山",
-      "summary": [
-        "NHK新聞：神社樹木墜落受傷，包括兒童在內的三人被送往醫院 廣島福山"
+        "NHK新聞：三年前在能登半島地震中失去四名家人的大間圭介遞上鮮花。"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "NHK新聞",
-          "title": "神社樹木墜落受傷，包括兒童在內的三人被送往醫院 廣島福山",
-          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99945"
+          "title": "三年前在能登半島地震中失去四名家人的大間圭介遞上鮮花。",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99947"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "德島休閒中心有12人因聞到異味而喉嚨痛，被送往醫院",
+      "summary": [
+        "NHK新聞：德島休閒中心有12人因聞到異味而喉嚨痛，被送往醫院"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "德島休閒中心有12人因聞到異味而喉嚨痛，被送往醫院",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99863"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "韓2026年出口額達1.1931萬億美元創新高",
+      "title": "龍捲風襲擊洛杉磯，強大的風暴顛覆了加州的新年慶祝活動",
       "summary": [
-        "韓聯社：韓2026年出口額達1.1931萬億美元創新高"
+        "BBC World：龍捲風襲擊洛杉磯，強大的風暴顛覆了加州的新年慶祝活動"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "韓聯社",
-          "title": "韓2026年出口額達1.1931萬億美元創新高",
-          "url": "https://cn.yna.co.kr/view/ACK20270101000500881"
+          "source": "BBC World",
+          "title": "龍捲風襲擊洛杉磯，強大的風暴顛覆了加州的新年慶祝活動",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "心愛的護士和教授在 ICE 拘留三個月後獲釋",
+      "title": "今年醫療建議的6個變化",
       "summary": [
-        "The Guardian：心愛的護士和教授在 ICE 拘留三個月後獲釋"
+        "Washington Post：今年醫療建議的6個變化"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "心愛的護士和教授在 ICE 拘留三個月後獲釋",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMG9melp2VllRNDcwWUs0OEtqVGYxVk1HaTJoQkdTQlJUQVBFcjRGU29vbS0tTnRiV1NMT1NGR2RSNzNPR3RBUkF6SHRPajJYZUNHTUJzS3kyeFdNdzlLN1l0LUhPY3lFSXdZdUN2TXQ4WjdWakxRdjluaFRoa2tUX3ZVMEhKUW1UdUozekUtUzh4d3M0bkFCZnRRTQ?oc=5"
+          "source": "Washington Post",
+          "title": "今年醫療建議的6個變化",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTEZpd1h4TUZqVnR0YnBpRzItb3UxNU5KUkRGMlZPTWY2c2c3NjhTYUYzd1ppY3M4bWU3emNLSWV3SXNBXzhOMzdTS05OWWI2ei1VQlFPRUdRc2ZxVkY2eU5LdkszQll1bG1CMllzbkRRTFctZHFNRnJpSVFETXFtODJZanlGdW1odEE0WjE4NkNzT2pWQVRnQXl4Wk9GQktmNVU4S3pUc3FrZw?oc=5"
         }
       ]
     }
