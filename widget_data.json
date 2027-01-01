@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 21:26",
+  "updated_at": "2027-01-01 21:56",
   "taiwan": [
     {
       "rank": 1,
@@ -114,27 +114,6 @@
     },
     {
       "rank": 6,
-      "title": "川普考慮重啟對伊朗大規模軍事打擊！伊朗警告：報復規模將超越以往",
-      "summary": [
-        "自由時報：川普考慮重啟對伊朗大規模軍事打擊！伊朗警告：報復規模將超越以往",
-        "鉅亨網：美軍即將再轟伊朗？川普親回「尚未決定」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普考慮重啟對伊朗大規模軍事打擊！伊朗警告：報復規模將超越以往",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5689543"
-        },
-        {
-          "source": "鉅亨網",
-          "title": "美軍即將再轟伊朗？川普親回「尚未決定」",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vd1ctcWJqUWdLaHpDOFo3Qmh4YjFjQ3ppY0sxc29nRnpaX25qOW5hYmRjTU9Zam5DQXREdjRhdXVZbnpmSEJVUHVtdjh4a28?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "元旦送紅包！彰化縣長陳素月：65歲以上長者免健保費今年下半年實施",
       "summary": [
         "自由時報：元旦送紅包！彰化縣長陳素月：65歲以上長者免健保費今年下半年實施",
@@ -155,7 +134,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "殺警案二審判決惹議  黃國昌號召民眾1/10集結司法院抗議",
       "summary": [
         "自由時報：殺警案二審判決惹議  黃國昌號召民眾1/10集結司法院抗議",
@@ -176,7 +155,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "全球500大富豪財富連4年成長！馬斯克是最大贏家 黃仁勳身價跌400億美元",
       "summary": [
         "自由時報：全球500大富豪財富連4年成長！馬斯克是最大贏家 黃仁勳身價跌400億美元",
@@ -197,7 +176,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "川普簽署 NASA 授權法案，擴大美臺太空與先進製造合作",
       "summary": [
         "科技新報：川普簽署 NASA 授權法案，擴大美臺太空與先進製造合作",
@@ -214,6 +193,27 @@
           "source": "自由時報",
           "title": "川普簽署NASA授權法案 外交部歡迎臺美深化太空合作",
           "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689769"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美國攻擊古巴後　川普預期卡斯楚家族將離境",
+      "summary": [
+        "經濟日報：美國攻擊古巴後　川普預期卡斯楚家族將離境",
+        "自由時報：空襲後迎新年！川普「預言」卡斯楚家族將離開 古巴人憂心未來"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美國攻擊古巴後　川普預期卡斯楚家族將離境",
+          "url": "https://money.udn.com/money/story/5599/9974666"
+        },
+        {
+          "source": "自由時報",
+          "title": "空襲後迎新年！川普「預言」卡斯楚家族將離開 古巴人憂心未來",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5689816"
         }
       ]
     }
@@ -351,61 +351,61 @@
     },
     {
       "rank": 7,
-      "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
+      "title": "金正恩致電古巴國家主席 支援捍衛國家主權",
       "summary": [
-        "BBC中文：中風重生的蘇珊大媽：「我想演唱007電影主題曲」"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
-          "url": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
-      "summary": [
-        "BBC中文：飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC中文",
-          "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
-          "url": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "東京晴空塔的第一個日出，當太陽從雲層中升起時，掌聲響起",
-      "summary": [
-        "NHK新聞：東京晴空塔的第一個日出，當太陽從雲層中升起時，掌聲響起"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "東京晴空塔的第一個日出，當太陽從雲層中升起時，掌聲響起",
-          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99920"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "李在明新年賀詞：消除兩極分化 踐行包容政治",
-      "summary": [
-        "韓聯社：李在明新年賀詞：消除兩極分化 踐行包容政治"
+        "韓聯社：金正恩致電古巴國家主席 支援捍衛國家主權"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "韓聯社",
-          "title": "李在明新年賀詞：消除兩極分化 踐行包容政治",
-          "url": "https://cn.yna.co.kr/view/ACK20270101000400881"
+          "title": "金正恩致電古巴國家主席 支援捍衛國家主權",
+          "url": "https://cn.yna.co.kr/view/ACK20270101000300881"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "專家稱中國引擎正在為新一波俄羅斯無人機提供動力",
+      "summary": [
+        "The Guardian：專家稱中國引擎正在為新一波俄羅斯無人機提供動力"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "專家稱中國引擎正在為新一波俄羅斯無人機提供動力",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONHkyWVFaNUpaRDQtNk54Y1ZXdFM2WXJ0OHkyc0VFTGphMTN4RGs1a3pudTMtXy1waFl3bEEzZVMwOU9xbmlvTF9hVFF2aUY5dTNsYUxqRmttTWF3TXAzbWRieXlCWldIcmlZSTAwWVRLRVNwemQ5RjFVTERTZVlVbHZFTUR2UzNtS240aFc4aw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "印控克什米爾雪崩造成嚴重傷亡",
+      "summary": [
+        "BBC中文：印控克什米爾雪崩造成嚴重傷亡"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "印控克什米爾雪崩造成嚴重傷亡",
+          "url": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "神社樹木墜落受傷，包括兒童在內的三人被送往醫院 廣島福山",
+      "summary": [
+        "NHK新聞：神社樹木墜落受傷，包括兒童在內的三人被送往醫院 廣島福山"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "神社樹木墜落受傷，包括兒童在內的三人被送往醫院 廣島福山",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99945"
         }
       ]
     }
