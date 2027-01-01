@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 19:26",
+  "updated_at": "2027-01-01 19:56",
   "taiwan": [
     {
       "rank": 1,
@@ -114,48 +114,6 @@
     },
     {
       "rank": 6,
-      "title": "林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
-      "summary": [
-        "ETtoday：林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
-        "自由時報：林宜瑾涉案請辭藍營狂酸！他列11位涉案立委陣營清一色"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "林宜瑾請辭！　國會剩11立委有案在身「陣營清一色」",
-          "url": "https://www.ettoday.net/news/20270101/3298127.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "林宜瑾涉案請辭藍營狂酸！他列11位涉案立委陣營清一色",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689507"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "美國「人口時鐘」新年1月倒著走　估每154秒減少1人",
-      "summary": [
-        "經濟日報：美國「人口時鐘」新年1月倒著走　估每154秒減少1人",
-        "科技新報：美國「人口時鐘」新年 1 月倒著走，估每 154 秒減少一人"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "美國「人口時鐘」新年1月倒著走　估每154秒減少1人",
-          "url": "https://money.udn.com/money/story/5599/9974334"
-        },
-        {
-          "source": "科技新報",
-          "title": "美國「人口時鐘」新年 1 月倒著走，估每 154 秒減少一人",
-          "url": "https://finance.technews.tw/2027/01/01/usa-population-clock/"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "賴清德元旦向川普喊話：臺灣、中國製造截然不同！不可混為一談",
       "summary": [
         "ETtoday：賴清德元旦向川普喊話：臺灣、中國製造截然不同！不可混為一談",
@@ -176,7 +134,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "景碩6/29~12/31訂購機器裝置一批，計約5.68億元",
       "summary": [
         "公開資訊觀測站重訊：景碩6/29~12/31訂購機器裝置一批，計約5.68億元",
@@ -197,7 +155,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "川普對進口精煉銅課徵15%關稅　全球銅價飆漲供應恐更吃緊",
       "summary": [
         "經濟日報：川普對進口精煉銅課徵15%關稅　全球銅價飆漲供應恐更吃緊",
@@ -214,6 +172,48 @@
           "source": "科技新報",
           "title": "川普對進口精煉銅課徵 15% 關稅，全球銅價飆漲供應恐更吃緊",
           "url": "https://finance.technews.tw/2027/01/01/trump-15-percent-tariff-imported-refined-copper-global-prices-surge/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美股2026漲幅不如歐股　AI熱潮與地緣風險成市場焦點",
+      "summary": [
+        "經濟日報：美股2026漲幅不如歐股　AI熱潮與地緣風險成市場焦點",
+        "科技新報：美股 2026 年漲幅不如歐股，AI 熱潮與地緣風險成市場焦點"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美股2026漲幅不如歐股　AI熱潮與地緣風險成市場焦點",
+          "url": "https://money.udn.com/money/story/123398/9974373"
+        },
+        {
+          "source": "科技新報",
+          "title": "美股 2026 年漲幅不如歐股，AI 熱潮與地緣風險成市場焦點",
+          "url": "https://finance.technews.tw/2027/01/01/us-stocks-underperform-europe-2026-ai-geopolitical-risks/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "NBA》勇士送走四屆冠軍老臣格林 老闆宣佈退休23號球衣",
+      "summary": [
+        "自由時報：NBA》勇士送走四屆冠軍老臣格林 老闆宣佈退休23號球衣",
+        "ETtoday：最後的溫柔！勇士老闆宣佈　將退休格林23號球衣"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "NBA》勇士送走四屆冠軍老臣格林 老闆宣佈退休23號球衣",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5689557"
+        },
+        {
+          "source": "ETtoday",
+          "title": "最後的溫柔！勇士老闆宣佈　將退休格林23號球衣",
+          "url": "https://sports.ettoday.net/news/3298188"
         }
       ]
     }
@@ -311,6 +311,21 @@
     },
     {
       "rank": 5,
+      "title": "川普簽署美國對中國汽車實施為期15年的禁令，但比亞迪和蔚來股票壓力不大",
+      "summary": [
+        "Yahoo Finance：川普簽署美國對中國汽車實施為期15年的禁令，但比亞迪和蔚來股票壓力不大"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "Yahoo Finance",
+          "title": "川普簽署美國對中國汽車實施為期15年的禁令，但比亞迪和蔚來股票壓力不大",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNW53Y2tBbF9HR21NNHNQdjVCV3hEYmlRTFdHNklVUlNzOW5BaDVEYm9fNTdIWlNwMGNUVno1SEZ0QmRwdG9ORG1IN1lVMVVqZEI0Nzd0ODVoSkRWd2J6SVFBaXltVUlvbXJfek1uRW00WmxpbV9BN3Zvb3plWkhCVWJlUnB5MGZyaDJUeHhB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "佳能促銷程式碼 30% 折扣 | 2026 年 1 月",
       "summary": [
         "Wired：佳能促銷程式碼 30% 折扣 | 2026 年 1 月"
@@ -325,7 +340,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "戴爾優惠券程式碼：2027 年 1 月 20% 折扣",
       "summary": [
         "Wired：戴爾優惠券程式碼：2027 年 1 月 20% 折扣"
@@ -340,62 +355,47 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "美國空襲古巴：以中俄情報基地為由，但缺乏確鑿證據",
-      "summary": [
-        "法廣RFI：美國空襲古巴：以中俄情報基地為由，但缺乏確鑿證據"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "美國空襲古巴：以中俄情報基地為由，但缺乏確鑿證據",
-          "url": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E4%B8%96%E7%95%8C%E5%A0%B1/20261231-%E7%BE%8E%E5%9C%8B%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E4%BB%A5%E4%B8%AD%E4%BF%84%E6%83%85%E5%A0%B1%E5%9F%BA%E5%9C%B0%E7%82%BA%E7%94%B1%EF%BC%8C%E4%BD%86%E7%BC%BA%E4%B9%8F%E7%A2%BA%E9%91%BF%E8%AD%89%E6%93%9A"
-        }
-      ]
-    },
-    {
       "rank": 8,
-      "title": "印日數字技術夥伴關係深化將推動東亞數字秩序重塑",
+      "title": "艾瑪·拉杜卡努 (Emma Raducanu) 在聯合杯最新復出前對身體充滿信心",
       "summary": [
-        "FT中文網：印日數字技術夥伴關係深化將推動東亞數字秩序重塑"
+        "The Guardian：艾瑪·拉杜卡努 (Emma Raducanu) 在聯合杯最新復出前對身體充滿信心"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "FT中文網",
-          "title": "印日數字技術夥伴關係深化將推動東亞數字秩序重塑",
-          "url": "https://www.ftchinese.com/story/5e00e458-58d7-4d24-adf8-da0afa64e799"
+          "source": "The Guardian",
+          "title": "艾瑪·拉杜卡努 (Emma Raducanu) 在聯合杯最新復出前對身體充滿信心",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNelBqOFpKZkNpMURIcGhZS1ZIN1NBamxoeS1PSEhPcmo4WEN6T1R2cEtubUxrQ2lYUTlhSHY3SEFGMDY0WTNOSjJzYW5ndmpZNTFDblo0YnVUSVE1TUxDaVhPaEVvQ1Frb1JBQl9Vd05MS1FTMHJ2TkM1ZVZublpCZzg0Rmg4c1J0b3hr?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "加密貨幣：共識的確立與信任的瓦解",
+      "title": "專欄 | 2026 年我們最喜歡的 10 部戲劇和音樂劇",
       "summary": [
-        "FT中文網：加密貨幣：共識的確立與信任的瓦解"
+        "Washington Post：專欄 | 2026 年我們最喜歡的 10 部戲劇和音樂劇"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "FT中文網",
-          "title": "加密貨幣：共識的確立與信任的瓦解",
-          "url": "https://www.ftchinese.com/story/22da297b-8f2f-42b3-9671-9901f76070b7"
+          "source": "Washington Post",
+          "title": "專欄 | 2026 年我們最喜歡的 10 部戲劇和音樂劇",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSE8yWlBtc28xbV96bWoyWnprR3JaWEZ0dzNRMXkyR1BVMmkyZEFDMlRWUFRuTFlnTnROdGRKZXc5VzFfQVlacnZxakhTZ29QV3dDNm5EeXBRalFkMmJfNktjbmptZlN0SkVnYlpiazQ1Y3BROUJHdVZEU0kxUTNfd3BGNjU5U0lncG5aT1VBei1Ob1BoNFVkYXJWcXpmaXRvSlE?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Factbox-儘管最後四個月下跌，標普 500 指數 2026 年仍上漲",
+      "title": "塔爾薩大屠殺一個多世紀後，該地點成為國家紀念碑",
       "summary": [
-        "Investing.com：Factbox-儘管最後四個月下跌，標普 500 指數 2026 年仍上漲"
+        "Washington Post：塔爾薩大屠殺一個多世紀後，該地點成為國家紀念碑"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Investing.com",
-          "title": "Factbox-儘管最後四個月下跌，標普 500 指數 2026 年仍上漲",
-          "url": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546"
+          "source": "Washington Post",
+          "title": "塔爾薩大屠殺一個多世紀後，該地點成為國家紀念碑",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONWVGSUx5by0yNVlYRkIxX2JPSnhFY1FndHJ2d1BTdUJoVEJOQ0o4bnEzUEdsNFJzMjRWU004NVJNbDY3R2dfdFRGUkRiUmszV1NaaXR2SFhuVi1xbTFRYmNqcGxXZXlfS2ZMYUZCRXpudVRQN0lGWEhFS2NoamllOUNKT3RVX0lZd1BmVlFOS1c1bUlaZ0NGaVJmWUlNMHBaamhmMTN2bHZQTE9oMTNISXNPanVRY0U?oc=5"
         }
       ]
     }
