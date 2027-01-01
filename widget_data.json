@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:26",
+  "updated_at": "2027-01-01 11:56",
   "taiwan": [
     {
       "rank": 1,
@@ -233,48 +233,33 @@
   "global": [
     {
       "rank": 1,
-      "title": "人工智慧的故事變得奇怪",
+      "title": "川普將加拿大汽車關稅提高至35%",
       "summary": [
-        "Bloomberg Markets：人工智慧的故事變得奇怪",
-        "TechCrunch：人工智慧正在提出連專家都覺得奇怪的數學"
+        "CNBC：川普將加拿大汽車關稅提高至35%",
+        "BBC World：川普在貿易戰升級中提高美國對加拿大的汽車關稅",
+        "The Guardian：川普將加拿大汽車及汽車零件關稅提高至35% 貿易戰重燃"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "人工智慧的故事變得奇怪",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-ai-story-is-getting-weird"
+          "source": "CNBC",
+          "title": "川普將加拿大汽車關稅提高至35%",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
         },
         {
-          "source": "TechCrunch",
-          "title": "人工智慧正在提出連專家都覺得奇怪的數學",
-          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+          "source": "BBC World",
+          "title": "川普在貿易戰升級中提高美國對加拿大的汽車關稅",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian",
+          "title": "川普將加拿大汽車及汽車零件關稅提高至35% 貿易戰重燃",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "英國石油公司和康菲石油公司將重新加入美國西部石油遊說集團",
-      "summary": [
-        "Bloomberg Markets：英國石油公司和康菲石油公司將重新加入美國西部石油遊說集團",
-        "Investing.com：英國石油公司和康菲石油公司重新加入美國西岸石油遊說團體"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "英國石油公司和康菲石油公司將重新加入美國西部石油遊說集團",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west"
-        },
-        {
-          "source": "Investing.com",
-          "title": "英國石油公司和康菲石油公司重新加入美國西岸石油遊說團體",
-          "url": "https://www.investing.com/news/stock-market-news/bp-and-conocophillips-to-rejoin-us-west-coast-oil-lobby-group-5108905"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "川普宣佈對精煉銅徵收 15% 關稅",
       "summary": [
         "Bloomberg Markets：川普宣佈對精煉銅徵收 15% 關稅",
@@ -295,7 +280,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "2026 年最後一天股市下跌 - 另外，我們的投資組合在 2027 年可能會發生什麼變化",
       "summary": [
         "CNBC：2026 年最後一天股市下跌 - 另外，我們的投資組合在 2027 年可能會發生什麼變化",
@@ -316,7 +301,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "據稱川普正在考慮對伊朗實施新的打擊，油價上漲",
       "summary": [
         "The Guardian：據稱川普正在考慮對伊朗實施新的打擊，油價上漲",
@@ -337,28 +322,28 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "川普將加拿大汽車關稅提高至35%",
+      "rank": 5,
+      "title": "川普稱美國正在努力將滯留的美國人帶出古巴",
       "summary": [
-        "CNBC：川普將加拿大汽車關稅提高至35%",
-        "BBC World：川普在貿易戰升級中提高美國對加拿大的汽車關稅"
+        "BBC World：川普稱美國正在努力將滯留的美國人帶出古巴",
+        "The Guardian：川普稱美國正在努力將滯留的美國人帶出古巴"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "CNBC",
-          "title": "川普將加拿大汽車關稅提高至35%",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+          "source": "BBC World",
+          "title": "川普稱美國正在努力將滯留的美國人帶出古巴",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "BBC World",
-          "title": "川普在貿易戰升級中提高美國對加拿大的汽車關稅",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+          "source": "The Guardian",
+          "title": "川普稱美國正在努力將滯留的美國人帶出古巴",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcDRITkFDLWdpOGJDRkw3QjRyM0thdWFHUndKXzRlVHhvSVc4c3VOLUJvU1pSRXdmYTJDV3JZLXhaZl9zX0JTTmZwME82bzlPYVoyNmVFTzhHRWZNaEtuYXBua3B4ZG1Ub1BUSWNJazVRQ05henp0bEdyZmlDNFVDNEhlWQ?oc=5"
         }
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "為什麼看漲股票今天上漲？",
       "summary": [
         "Investing.com：為什麼看漲股票今天上漲？"
@@ -373,7 +358,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "長野市一所三人居住的房屋起火，發現兩具屍體",
       "summary": [
         "NHK新聞：長野市一所三人居住的房屋起火，發現兩具屍體"
@@ -388,32 +373,47 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "法國跨年夜全國部署9.3萬警力",
+      "rank": 8,
+      "title": "習近平新年賀詞  冀臺灣同胞參與「兩岸和平發展」學者：對臺論述轉趨「懷柔」",
       "summary": [
-        "法廣RFI：法國跨年夜全國部署9.3萬警力"
+        "BBC中文：習近平新年賀詞  冀臺灣同胞參與「兩岸和平發展」學者：對臺論述轉趨「懷柔」"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "法國跨年夜全國部署9.3萬警力",
-          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261231-%E6%B3%95%E5%9C%8B%E8%B7%A8%E5%B9%B4%E5%A4%9C%E5%85%A8%E5%9C%8B%E9%83%A8%E7%BD%B29-3%E8%90%AC%E8%AD%A6%E5%8A%9B"
+          "source": "BBC中文",
+          "title": "習近平新年賀詞  冀臺灣同胞參與「兩岸和平發展」學者：對臺論述轉趨「懷柔」",
+          "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "少一根充電線丟了冠軍 賽方事後補改中文清單",
+      "summary": [
+        "德國之聲：少一根充電線丟了冠軍 賽方事後補改中文清單"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "德國之聲",
+          "title": "少一根充電線丟了冠軍 賽方事後補改中文清單",
+          "url": "https://www.dw.com/zh/少一根充电线丢了冠军-赛方事后补改中文清单/a-80316226?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "風暴“埃裡克”元旦橫掃法國 56省進入橙色警戒",
+      "title": "會議紀錄顯示，由於美國通膨擔憂，聯準會官員預計將進一步升息",
       "summary": [
-        "法廣RFI：風暴“埃裡克”元旦橫掃法國 56省進入橙色警戒"
+        "The Guardian：會議紀錄顯示，由於美國通膨擔憂，聯準會官員預計將進一步升息"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "風暴“埃裡克”元旦橫掃法國 56省進入橙色警戒",
-          "url": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261231-%E9%A2%A8%E6%9A%B4-%E5%9F%83%E9%87%8C%E5%85%8B-%E5%85%83%E6%97%A6%E6%A9%AB%E6%8E%83%E6%B3%95%E5%9C%8B-56%E7%9C%81%E9%80%B2%E5%85%A5%E6%A9%99%E8%89%B2%E8%AD%A6%E6%88%92"
+          "source": "The Guardian",
+          "title": "會議紀錄顯示，由於美國通膨擔憂，聯準會官員預計將進一步升息",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5"
         }
       ]
     }
