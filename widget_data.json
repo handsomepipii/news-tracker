@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 20:56",
+  "updated_at": "2027-01-01 21:26",
   "taiwan": [
     {
       "rank": 1,
@@ -30,27 +30,6 @@
     },
     {
       "rank": 2,
-      "title": "川普簽署NASA授權法案 擴大「臺美4大領域」合作",
-      "summary": [
-        "自由時報：川普簽署NASA授權法案 擴大「臺美4大領域」合作",
-        "科技新報：川普簽署 NASA 授權法案，擴大美臺太空與先進製造合作"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "川普簽署NASA授權法案 擴大「臺美4大領域」合作",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5689490"
-        },
-        {
-          "source": "科技新報",
-          "title": "川普簽署 NASA 授權法案，擴大美臺太空與先進製造合作",
-          "url": "https://technews.tw/2027/01/01/nasa-authorization-act-of-2026/"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "棒球》臺日交流賽有望迎大聯盟雙星！ 村上宗隆、今永昇太傳有意參賽",
       "summary": [
         "自由時報：棒球》臺日交流賽有望迎大聯盟雙星！ 村上宗隆、今永昇太傳有意參賽",
@@ -71,7 +50,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "桃園市元旦升旗 林立領唱國歌巧遇生日 全場高喊生日快樂",
       "summary": [
         "自由時報：桃園市元旦升旗 林立領唱國歌巧遇生日 全場高喊生日快樂",
@@ -92,7 +71,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "3.5億支 iPhone 恐遭駭！駭客快速開發新工具 不點選也可能中招",
       "summary": [
         "經濟日報：3.5億支 iPhone 恐遭駭！駭客快速開發新工具 不點選也可能中招",
@@ -113,7 +92,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "中國侵擾臺灣東部海域  歐盟發聲：對區域穩定、航運安全造成風險",
       "summary": [
         "自由時報：中國侵擾臺灣東部海域  歐盟發聲：對區域穩定、航運安全造成風險",
@@ -134,86 +113,107 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "賴清德元旦向川普喊話：臺灣、中國製造截然不同！不可混為一談",
+      "rank": 6,
+      "title": "川普考慮重啟對伊朗大規模軍事打擊！伊朗警告：報復規模將超越以往",
       "summary": [
-        "ETtoday：賴清德元旦向川普喊話：臺灣、中國製造截然不同！不可混為一談",
-        "自由時報：川普將臺灣與中國混為一談 張善政：非常不尊重臺灣，非常不可取"
+        "自由時報：川普考慮重啟對伊朗大規模軍事打擊！伊朗警告：報復規模將超越以往",
+        "鉅亨網：美軍即將再轟伊朗？川普親回「尚未決定」"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "賴清德元旦向川普喊話：臺灣、中國製造截然不同！不可混為一談",
-          "url": "https://www.ettoday.net/news/20270101/3298141.htm"
+          "source": "自由時報",
+          "title": "川普考慮重啟對伊朗大規模軍事打擊！伊朗警告：報復規模將超越以往",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5689543"
         },
         {
+          "source": "鉅亨網",
+          "title": "美軍即將再轟伊朗？川普親回「尚未決定」",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vd1ctcWJqUWdLaHpDOFo3Qmh4YjFjQ3ppY0sxc29nRnpaX25qOW5hYmRjTU9Zam5DQXREdjRhdXVZbnpmSEJVUHVtdjh4a28?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "元旦送紅包！彰化縣長陳素月：65歲以上長者免健保費今年下半年實施",
+      "summary": [
+        "自由時報：元旦送紅包！彰化縣長陳素月：65歲以上長者免健保費今年下半年實施",
+        "ETtoday：陳素月元旦送大紅包：彰化65歲+長輩健保免費　最快下半年上路"
+      ],
+      "media_count": 2,
+      "links": [
+        {
           "source": "自由時報",
-          "title": "川普將臺灣與中國混為一談 張善政：非常不尊重臺灣，非常不可取",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689652"
+          "title": "元旦送紅包！彰化縣長陳素月：65歲以上長者免健保費今年下半年實施",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689582"
+        },
+        {
+          "source": "ETtoday",
+          "title": "陳素月元旦送大紅包：彰化65歲+長輩健保免費　最快下半年上路",
+          "url": "https://www.ettoday.net/news/20270101/3298186.htm"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "景碩6/29~12/31訂購機器裝置一批，計約5.68億元",
+      "title": "殺警案二審判決惹議  黃國昌號召民眾1/10集結司法院抗議",
       "summary": [
-        "公開資訊觀測站重訊：景碩6/29~12/31訂購機器裝置一批，計約5.68億元",
-        "MoneyDJ理財網：景碩6/29~12/31訂購機器裝置一批，計約5.68億元"
+        "自由時報：殺警案二審判決惹議  黃國昌號召民眾1/10集結司法院抗議",
+        "ETtoday：批賴清德談死刑空話一堆　黃國昌號召民眾1/10齊聚司法院抗議"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "公開資訊觀測站重訊",
-          "title": "景碩6/29~12/31訂購機器裝置一批，計約5.68億元",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYkh5UHBqU0lDNWFLWHNGVG9BY2V1X1ZyR1FudHZ0V1VHU0dOSEtXZlA1NW5tRXdRWUlQM3lDN19uekxfSjBaMzhSbFA0VUVvR0ZST19YN1lpY3p4Ym5pOEFJdjVUWXBZVW5SOHJ2bmgzcXJLRW9NQWltVVpxOUJHNE83VGJ6aFdwUmY5S2pJZi0zQQ?oc=5"
+          "source": "自由時報",
+          "title": "殺警案二審判決惹議  黃國昌號召民眾1/10集結司法院抗議",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689635"
         },
         {
-          "source": "MoneyDJ理財網",
-          "title": "景碩6/29~12/31訂購機器裝置一批，計約5.68億元",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXFZUEQzbEJIOGNIZE9HM1l3bk5nRHp4akQ4aHlGZF9nWDlveTBuRFJyM19LcTFEUFBuZ1kzUTdWUDEwMnk4alVyaF9VTmdLaElPdzZRTy1Uc2lWSFd4YWJVX29kaFRKTUEzWHJxVThCVnBNOGc4VDEyZFhZS1doSHZuQzlvSm9PSV9DWWFiMndHZw?oc=5"
+          "source": "ETtoday",
+          "title": "批賴清德談死刑空話一堆　黃國昌號召民眾1/10齊聚司法院抗議",
+          "url": "https://www.ettoday.net/news/20270101/3298246.htm"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "川普對進口精煉銅課徵15%關稅　全球銅價飆漲供應恐更吃緊",
+      "title": "全球500大富豪財富連4年成長！馬斯克是最大贏家 黃仁勳身價跌400億美元",
       "summary": [
-        "經濟日報：川普對進口精煉銅課徵15%關稅　全球銅價飆漲供應恐更吃緊",
-        "科技新報：川普對進口精煉銅課徵 15% 關稅，全球銅價飆漲供應恐更吃緊"
+        "自由時報：全球500大富豪財富連4年成長！馬斯克是最大贏家 黃仁勳身價跌400億美元",
+        "經濟日報：全球富豪連四年財富膨脹！黃仁勳卻淪為輸家 亞洲首富則換人當"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "川普對進口精煉銅課徵15%關稅　全球銅價飆漲供應恐更吃緊",
-          "url": "https://money.udn.com/money/story/5599/9974374"
+          "source": "自由時報",
+          "title": "全球500大富豪財富連4年成長！馬斯克是最大贏家 黃仁勳身價跌400億美元",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5689516"
         },
         {
-          "source": "科技新報",
-          "title": "川普對進口精煉銅課徵 15% 關稅，全球銅價飆漲供應恐更吃緊",
-          "url": "https://finance.technews.tw/2027/01/01/trump-15-percent-tariff-imported-refined-copper-global-prices-surge/"
+          "source": "經濟日報",
+          "title": "全球富豪連四年財富膨脹！黃仁勳卻淪為輸家 亞洲首富則換人當",
+          "url": "https://money.udn.com/money/story/5599/9975293"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "美股2026漲幅不如歐股　AI熱潮與地緣風險成市場焦點",
+      "title": "川普簽署 NASA 授權法案，擴大美臺太空與先進製造合作",
       "summary": [
-        "經濟日報：美股2026漲幅不如歐股　AI熱潮與地緣風險成市場焦點",
-        "科技新報：美股 2026 年漲幅不如歐股，AI 熱潮與地緣風險成市場焦點"
+        "科技新報：川普簽署 NASA 授權法案，擴大美臺太空與先進製造合作",
+        "自由時報：川普簽署NASA授權法案 外交部歡迎臺美深化太空合作"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "經濟日報",
-          "title": "美股2026漲幅不如歐股　AI熱潮與地緣風險成市場焦點",
-          "url": "https://money.udn.com/money/story/123398/9974373"
+          "source": "科技新報",
+          "title": "川普簽署 NASA 授權法案，擴大美臺太空與先進製造合作",
+          "url": "https://technews.tw/2027/01/01/nasa-authorization-act-of-2026/"
         },
         {
-          "source": "科技新報",
-          "title": "美股 2026 年漲幅不如歐股，AI 熱潮與地緣風險成市場焦點",
-          "url": "https://finance.technews.tw/2027/01/01/us-stocks-underperform-europe-2026-ai-geopolitical-risks/"
+          "source": "自由時報",
+          "title": "川普簽署NASA授權法案 外交部歡迎臺美深化太空合作",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689769"
         }
       ]
     }
@@ -351,61 +351,61 @@
     },
     {
       "rank": 7,
-      "title": "國安案件判決、宏福苑追責、五年規劃——2026港澳年終回顧",
+      "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
       "summary": [
-        "BBC中文：國安案件判決、宏福苑追責、五年規劃——2026港澳年終回顧"
+        "BBC中文：中風重生的蘇珊大媽：「我想演唱007電影主題曲」"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "BBC中文",
-          "title": "國安案件判決、宏福苑追責、五年規劃——2026港澳年終回顧",
-          "url": "https://www.bbc.com/zhongwen/articles/ck200jzy0wgno/trad?at_medium=RSS&at_campaign=rss"
+          "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
+          "url": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "各地房屋火災接連發生；橫濱3人死亡",
+      "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
       "summary": [
-        "NHK新聞：各地房屋火災接連發生；橫濱3人死亡"
+        "BBC中文：飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "NHK新聞",
-          "title": "各地房屋火災接連發生；橫濱3人死亡",
-          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99911"
+          "source": "BBC中文",
+          "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
+          "url": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "演員基弗薩瑟蘭因涉嫌襲擊 Uber 司機而面臨指控",
+      "title": "東京晴空塔的第一個日出，當太陽從雲層中升起時，掌聲響起",
       "summary": [
-        "BBC World：演員基弗薩瑟蘭因涉嫌襲擊 Uber 司機而面臨指控"
+        "NHK新聞：東京晴空塔的第一個日出，當太陽從雲層中升起時，掌聲響起"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC World",
-          "title": "演員基弗薩瑟蘭因涉嫌襲擊 Uber 司機而面臨指控",
-          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+          "source": "NHK新聞",
+          "title": "東京晴空塔的第一個日出，當太陽從雲層中升起時，掌聲響起",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de99920"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "意見 |川普在 2026 年所做的 11 件最好的事情",
+      "title": "李在明新年賀詞：消除兩極分化 踐行包容政治",
       "summary": [
-        "Washington Post：意見 |川普在 2026 年所做的 11 件最好的事情"
+        "韓聯社：李在明新年賀詞：消除兩極分化 踐行包容政治"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "意見 |川普在 2026 年所做的 11 件最好的事情",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVU1VZ25vZ3R5dDBpOFBCTjlZZW45bmV3T283OGRBZ0ttVmI4V3A1SFl4WnN3MzB6ZlZLaVVEcmNfOXMwcmdYbll6Rmo3b0tNaTV4RDE2UUNlbzVUc1Z0X0Z1Z0V4dDRiVDd0Vlp1MWVackJ2VDZEN0JFWElCWDdTVGpKMWxES2RoaDY1OXFBclhlUUJaWmwwQ1RjUmtCTld2Z2VzMDViVQ?oc=5"
+          "source": "韓聯社",
+          "title": "李在明新年賀詞：消除兩極分化 踐行包容政治",
+          "url": "https://cn.yna.co.kr/view/ACK20270101000400881"
         }
       ]
     }
