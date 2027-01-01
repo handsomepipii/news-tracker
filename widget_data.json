@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 06:56",
+  "updated_at": "2027-01-02 07:26",
   "taiwan": [
     {
       "rank": 1,
@@ -215,54 +215,6 @@
   "global": [
     {
       "rank": 1,
-      "title": "川普政府將對加拿大製造的汽車徵收額外關稅至35%",
-      "summary": [
-        "NHK新聞：川普政府將對加拿大製造的汽車徵收額外關稅至35%",
-        "法廣RFI：特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
-        "Washington Post：川普擬將加拿大汽車及汽車零件關稅提高至35%"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "川普政府將對加拿大製造的汽車徵收額外關稅至35%",
-          "url": "https://news.web.nhk/newsweb/na/nd-20270101de00135"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20270101-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8F%90%E5%8D%87%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BB%8A%E9%97%9C%E7%A8%85%E8%87%B335-%E7%BE%8E%E8%BB%8A%E4%BC%81%E5%8F%8D%E5%8F%97%E5%BD%B1%E9%9F%BF%EF%BC%8C%E4%B8%AD-%E9%9F%93-%E6%AD%90%E6%BC%81%E4%BA%BA%E5%BE%97%E5%88%A9"
-        },
-        {
-          "source": "Washington Post",
-          "title": "川普擬將加拿大汽車及汽車零件關稅提高至35%",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSk5BVlc0TG5LUmQ2aGM0elNIYzdURG5CbjBXTnVfWVA5THBYMDV1SlNaQS1CWmhNT29sNzBCb1FpWm1YQk5xNDN3cnpyVi15ZHVqdzVDMFNjZ3NNVFY0TlB6SENjNGpFLS01QUs3Wk5pSkNjVmdObXJOdnVpTkt0b1lKWUFEQjhWWmhuandjZlhwTEVPQk9RQ1FLblFBZ3AwSkI5cHIyYXhoekk?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "AMD的下一代RDNA 5 GPU配備192個CU，是RDNA 4的3倍，而GFX117X系列中的Medusa iGPU則配備多達8個CU",
-      "summary": [
-        "Wccftech：AMD的下一代RDNA 5 GPU配備192個CU，是RDNA 4的3倍，而GFX117X系列中的Medusa iGPU則配備多達8個CU",
-        "Tom's Hardware：AMD 的下一代 RDNA 5 GPU 的運算單元數量是旗艦產品 RX 9070 XT 的 3 倍——據報道，最新的 Adrenalin 驅動程式可容納多達 192 個運算單元"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Wccftech",
-          "title": "AMD的下一代RDNA 5 GPU配備192個CU，是RDNA 4的3倍，而GFX117X系列中的Medusa iGPU則配備多達8個CU",
-          "url": "https://wccftech.com/amds-next-gen-rdna-5-gpus-medusa-igpus-spotted-up-to-192-cus/"
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "AMD 的下一代 RDNA 5 GPU 的運算單元數量是旗艦產品 RX 9070 XT 的 3 倍——據報道，最新的 Adrenalin 驅動程式可容納多達 192 個運算單元",
-          "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "川普簽署美國對中國汽車為期 15 年的禁令，北京向通用汽車發出警告",
       "summary": [
         "Yahoo Finance：川普簽署美國對中國汽車為期 15 年的禁令，北京向通用汽車發出警告",
@@ -283,7 +235,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "圖片中：世界以盛大的慶祝活動迎接新年",
       "summary": [
         "BBC World：圖片中：世界以盛大的慶祝活動迎接新年",
@@ -304,7 +256,28 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
+      "title": "特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
+      "summary": [
+        "法廣RFI：特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
+        "Washington Post：川普擬將加拿大汽車及汽車零件關稅提高至35%"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "法廣RFI",
+          "title": "特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
+          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20270101-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8F%90%E5%8D%87%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BB%8A%E9%97%9C%E7%A8%85%E8%87%B335-%E7%BE%8E%E8%BB%8A%E4%BC%81%E5%8F%8D%E5%8F%97%E5%BD%B1%E9%9F%BF%EF%BC%8C%E4%B8%AD-%E9%9F%93-%E6%AD%90%E6%BC%81%E4%BA%BA%E5%BE%97%E5%88%A9"
+        },
+        {
+          "source": "Washington Post",
+          "title": "川普擬將加拿大汽車及汽車零件關稅提高至35%",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSk5BVlc0TG5LUmQ2aGM0elNIYzdURG5CbjBXTnVfWVA5THBYMDV1SlNaQS1CWmhNT29sNzBCb1FpWm1YQk5xNDN3cnpyVi15ZHVqdzVDMFNjZ3NNVFY0TlB6SENjNGpFLS01QUs3Wk5pSkNjVmdObXJOdnVpTkt0b1lKWUFEQjhWWmhuandjZlhwTEVPQk9RQ1FLblFBZ3AwSkI5cHIyYXhoekk?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "中國發布《人工智慧法》草案 域外管轄與AI安全成焦點",
       "summary": [
         "法廣RFI：中國發布《人工智慧法》草案 域外管轄與AI安全成焦點",
@@ -325,7 +298,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "川普、古巴和全球衝突的根源",
       "summary": [
         "Financial Times：川普、古巴和全球衝突的根源",
@@ -346,7 +319,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "古巴稱美國襲擊的無人機是用於「防禦」用途",
       "summary": [
         "BBC World：古巴稱美國襲擊的無人機是用於「防禦」用途",
@@ -367,7 +340,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
       "summary": [
         "法廣RFI：以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
@@ -388,6 +361,27 @@
       ]
     },
     {
+      "rank": 8,
+      "title": "多家美媒“美國和以色列攻擊伊朗”",
+      "summary": [
+        "NHK新聞：多家美媒“美國和以色列攻擊伊朗”",
+        "Bloomberg Markets：Axios 報道，美國和以色列對伊朗發動新的空襲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "多家美媒“美國和以色列攻擊伊朗”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270102de00263"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "Axios 報道，美國和以色列對伊朗發動新的空襲",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios"
+        }
+      ]
+    },
+    {
       "rank": 9,
       "title": "優步股票價格|優步科技公司股票行情（美國：紐約證券交易所）",
       "summary": [
@@ -404,16 +398,16 @@
     },
     {
       "rank": 10,
-      "title": "新疆MERS患者一名家屬抗體陽性 是否人傳人待查",
+      "title": "俄烏新年停火第二天 雙方互控違反協議",
       "summary": [
-        "德國之聲：新疆MERS患者一名家屬抗體陽性 是否人傳人待查"
+        "法廣RFI：俄烏新年停火第二天 雙方互控違反協議"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "德國之聲",
-          "title": "新疆MERS患者一名家屬抗體陽性 是否人傳人待查",
-          "url": "https://www.dw.com/zh/新疆mers患者一名家属抗体阳性-是否人传人待查/a-80330638?maca=chi-rss-chi-all-1127-rdf"
+          "source": "法廣RFI",
+          "title": "俄烏新年停火第二天 雙方互控違反協議",
+          "url": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20270101-%E4%BF%84%E7%83%8F%E4%BA%92%E6%8C%87%E9%81%95%E5%8F%8D%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0"
         }
       ]
     }
