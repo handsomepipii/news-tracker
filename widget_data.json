@@ -1,35 +1,8 @@
 {
-  "updated_at": "2027-01-02 21:56",
+  "updated_at": "2027-01-02 22:25",
   "taiwan": [
     {
       "rank": 1,
-      "title": "以色列空襲直指伊朗最高領袖！穆吉塔巴傳遭暗殺 結果仍不明",
-      "summary": [
-        "自由時報：以色列空襲直指伊朗最高領袖！穆吉塔巴傳遭暗殺 結果仍不明",
-        "鉅亨網：美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」",
-        "經濟日報：以色列研判穆吉塔巴被炸死　再啟一輪轟伊朗飛彈設施"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "以色列空襲直指伊朗最高領袖！穆吉塔巴傳遭暗殺 結果仍不明",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690102"
-        },
-        {
-          "source": "鉅亨網",
-          "title": "美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpTTY3TDVRWExfaHE4U0o3SUZaTTJMb1BGU3BadUtaLXpQcU56X2p1Q19KMHBGS3V5YWZQRlVpNWxPX0FsZ1lwWTJyOGlmT0U?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "以色列研判穆吉塔巴被炸死　再啟一輪轟伊朗飛彈設施",
-          "url": "https://money.udn.com/money/story/5599/9976203"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "中東戰火再起 伊朗報復以色列狂射飛彈 杜拜、約旦、阿聯拉警報",
       "summary": [
         "自由時報：中東戰火再起 伊朗報復以色列狂射飛彈 杜拜、約旦、阿聯拉警報",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "沒興趣再談　川普：高機率已擊斃伊朗最高領袖",
       "summary": [
         "經濟日報：沒興趣再談　川普：高機率已擊斃伊朗最高領袖",
@@ -83,6 +56,33 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "快訊／火鍋肉才涮一半！高雄三民、鳳山無預警停電！1427戶受影響",
+      "summary": [
+        "ETtoday：快訊／火鍋肉才涮一半！高雄三民、鳳山無預警停電！1427戶受影響",
+        "工商時報：高雄三民區無預警停電！1427戶受影響網哀：火鍋肉片還沒涮完- 生活",
+        "自由時報：高雄三民區1427戶中午大停電  捷運局致歉說明原因"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／火鍋肉才涮一半！高雄三民、鳳山無預警停電！1427戶受影響",
+          "url": "https://www.ettoday.net/news/20270102/3298674.htm"
+        },
+        {
+          "source": "工商時報",
+          "title": "高雄三民區無預警停電！1427戶受影響網哀：火鍋肉片還沒涮完- 生活",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Yel8xczVnR0lMSXR4Y0dmTGpUU3VSRi1ZdGxsY0xXS2hvMTAwTS1xcWs5NjVueEFBTWptUlJkN281eE8xTDA1UEllX2F3Rk53a2NfZkhVUm1oU3B1dndJ?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "高雄三民區1427戶中午大停電  捷運局致歉說明原因",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5690462"
+        }
+      ]
+    },
+    {
       "rank": 4,
       "title": "20270102 公視午間新聞 完整版（無網路版權內容除外）｜美國、以色列聯手再襲伊朗 動用「炸彈之母」戰事升級",
       "summary": [
@@ -105,27 +105,6 @@
     },
     {
       "rank": 5,
-      "title": "屏東輕航機迫降鳳梨田翻覆 2人受傷送醫",
-      "summary": [
-        "自由時報：屏東輕航機迫降鳳梨田翻覆 2人受傷送醫",
-        "ETtoday：快訊／屏東輕航機墜鳳梨田！機腹朝天畫面曝　2人緊急送醫"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "屏東輕航機迫降鳳梨田翻覆 2人受傷送醫",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5690123"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／屏東輕航機墜鳳梨田！機腹朝天畫面曝　2人緊急送醫",
-          "url": "https://www.ettoday.net/news/20270102/3298556.htm"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "title": "伊朗福爾多核設施再成美以攻擊目標！官方稱無輻射汙染風險",
       "summary": [
         "經濟日報：伊朗福爾多核設施再成美以攻擊目標！官方稱無輻射汙染風險",
@@ -146,7 +125,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "伊朗現況曝光！幾乎全面斷網　戰機低飛、爆炸聲猛烈",
       "summary": [
         "ETtoday：伊朗現況曝光！幾乎全面斷網　戰機低飛、爆炸聲猛烈",
@@ -167,7 +146,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "美以重啟攻擊！伊朗總統首發聲：將做出「毀滅性」回應",
       "summary": [
         "自由時報：美以重啟攻擊！伊朗總統首發聲：將做出「毀滅性」回應",
@@ -188,7 +167,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "民主黨掌控國會將向科技巨人開刀 準眾院議長籲暫停研發先進AI模型",
       "summary": [
         "經濟日報：民主黨掌控國會將向科技巨人開刀 準眾院議長籲暫停研發先進AI模型",
@@ -205,6 +184,27 @@
           "source": "風傳媒",
           "title": "AI大監管時代來臨！美民主黨即將接掌國會兩院，準議長傑佛瑞斯希望暫停先進模型研發| 李靖棠| 新聞",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mbm5GS2VCRVJCLXZ1ZWxDQ0FFSFRaNDJkT2JzMFc4aFlMWld0cmhUQkNaRHFfOTF5OU0yNnhlUTZ5ck9hM3BNNkxWcU45dw?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」",
+      "summary": [
+        "鉅亨網：美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」",
+        "經濟日報：以色列研判穆吉塔巴被炸死　再啟一輪轟伊朗飛彈設施"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "鉅亨網",
+          "title": "美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpTTY3TDVRWExfaHE4U0o3SUZaTTJMb1BGU3BadUtaLXpQcU56X2p1Q19KMHBGS3V5YWZQRlVpNWxPX0FsZ1lwWTJyOGlmT0U?oc=5"
+        },
+        {
+          "source": "經濟日報",
+          "title": "以色列研判穆吉塔巴被炸死　再啟一輪轟伊朗飛彈設施",
+          "url": "https://money.udn.com/money/story/5599/9976203"
         }
       ]
     },
@@ -233,19 +233,14 @@
   "global": [
     {
       "rank": 1,
-      "title": "美國和以色列重新點燃伊朗衝突",
+      "title": "美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡",
       "summary": [
-        "Bloomberg Markets：美國和以色列重新點燃伊朗衝突",
         "BBC中文：美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡",
-        "Nikkei Asia：美國和以色列對伊朗發動空襲，衝突嚴重升級"
+        "Nikkei Asia：美國和以色列對伊朗發動空襲，衝突嚴重升級",
+        "Bloomberg Markets：美國、以色列重新點燃伊朗衝突：迄今為止我們所知道的（影片）"
       ],
       "media_count": 5,
       "links": [
-        {
-          "source": "Bloomberg Markets",
-          "title": "美國和以色列重新點燃伊朗衝突",
-          "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video"
-        },
         {
           "source": "BBC中文",
           "title": "美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡",
@@ -255,6 +250,11 @@
           "source": "Nikkei Asia",
           "title": "美國和以色列對伊朗發動空襲，衝突嚴重升級",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTRkUEpnU2RneDZiQ0V6SVN3NDVWc0ZxejRpWHVMdl85ckctNDNOeDJDWTAzUWl1OEV3eF84QVM2RV9kWTNTNXpFUEJHME9fUUVnVHdyeFNmb0NOZ0NWSG9aZ2NRX0czdkV6S0c4dDFYRWpESUx1US1YTGIxMzNkWEdLT1UwaFU3ZjN0WXV4QnJqaUpMTG9XcWoxQXpfQ3g0M1JhSkRwUG55MEZMVl9aOUg2dGFvZHNpcklzMXlB?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "美國、以色列重新點燃伊朗衝突：迄今為止我們所知道的（影片）",
+          "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video"
         },
         {
           "source": "BBC World",
@@ -396,6 +396,27 @@
     },
     {
       "rank": 8,
+      "title": "什麼是「炸彈之母」？這種美國武器的威力有多大？",
+      "summary": [
+        "BBC World：什麼是「炸彈之母」？這種美國武器的威力有多大？",
+        "Financial Times：什麼是「炸彈之母」？"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "什麼是「炸彈之母」？這種美國武器的威力有多大？",
+          "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Financial Times",
+          "title": "什麼是「炸彈之母」？",
+          "url": "https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "伊朗襲擊使中東陷入新的動盪",
       "summary": [
         "Bloomberg Markets：伊朗襲擊使中東陷入新的動盪"
@@ -410,32 +431,17 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "預測：Nvidia 將在 2027 年前幾個月內削減指導",
-      "summary": [
-        "Yahoo Finance：預測：Nvidia 將在 2027 年前幾個月內削減指導"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "預測：Nvidia 將在 2027 年前幾個月內削減指導",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFNwWko0RVJTYmZ4X2loQWdaWHdNVmRVdlRVUkc5N3NOV0JfcllWSExqcHJxdEhpVW0zQkFGLU1nUDJVV1RXaC1zYTZxcHQ3MFNKYWlRNE5VTUgzeGJFeEJxZHJrS2NuR3pTRzBBbHdPTkU2ODJKT25MUFdLb2tvYnlJTEQxSmxieTVaYkF2SDhZSnpmckpmWmtvSnFrbGEtbmhhcHhn?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 10,
-      "title": "政治學家片山表示，“保守主義在日本已不復存在”",
+      "title": "一場高中鬥毆事件引起了國土安全部的關注，並引發了關於成人學習者的爭論",
       "summary": [
-        "Nikkei Asia：政治學家片山表示，“保守主義在日本已不復存在”"
+        "Washington Post：一場高中鬥毆事件引起了國土安全部的關注，並引發了關於成人學習者的爭論"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Nikkei Asia",
-          "title": "政治學家片山表示，“保守主義在日本已不復存在”",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmp3cU41ZWg5SVd0YVlINXRleGJyMXZjTFphWlAwS2hqcTlWN24xS1Z5b3ZreEZZemlWZmk4Um9hZlJOVFAtSjMwdU44dXMxUHp3S0NPSmYyRkFUOENMcHI5N01UU01qenZJSllIai1PYnhBamQ0OTRuajF0anhLaFdoamsydGxWaTZqblVZVWVCbFNJT01kbFhlTUV0dzZIUF9USkF6ZlFvUDFtSm5HLUNXcFZVcTJFXzR2aGR3?oc=5"
+          "source": "Washington Post",
+          "title": "一場高中鬥毆事件引起了國土安全部的關注，並引發了關於成人學習者的爭論",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZHlxWTZGOU92UGVwdU1WNWNwdk13S3BFLWxza3ZMV09ScVl0a2RuTEFTbDY5eVpreDl3bF9FQnMwNW5JZ1hRZVdEOUFXWFFza3czU1F1TkNMaWh1M2k2QUNSSlc5NEdiMm1neGZUWWJHMmw3Ukl6WXVCMVQ1aG9wTFBJaWQyYjNIeWltZmg5RFZxeVkwa3I5Z01aYXFUVlAtSFlTR1hlc1JHcGN2Rkxvd2IxVjBsM0Rs?oc=5"
         }
       ]
     }
