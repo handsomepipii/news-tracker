@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 09:56",
+  "updated_at": "2027-01-02 10:26",
   "taiwan": [
     {
       "rank": 1,
@@ -78,6 +78,27 @@
     },
     {
       "rank": 4,
+      "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
+      "summary": [
+        "經濟日報：Axios：以色列曾企圖暗殺伊朗最高領袖",
+        "自由時報：伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
+          "url": "https://money.udn.com/money/story/5599/9975692"
+        },
+        {
+          "source": "自由時報",
+          "title": "伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690063"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "急凍！強烈大陸冷氣團來襲 8縣市恐跌破10度",
       "summary": [
         "自由時報：急凍！強烈大陸冷氣團來襲 8縣市恐跌破10度",
@@ -98,7 +119,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
       "summary": [
         "ETtoday：今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
@@ -119,7 +140,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "快訊／美國、以色列對伊朗發動新一輪空襲",
       "summary": [
         "ETtoday：快訊／美國、以色列對伊朗發動新一輪空襲",
@@ -136,27 +157,6 @@
           "source": "經濟日報",
           "title": "德黑蘭等多地傳爆炸　美媒：美國以色列再襲伊朗",
           "url": "https://money.udn.com/money/story/5599/9975697"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
-      "summary": [
-        "經濟日報：Axios：以色列曾企圖暗殺伊朗最高領袖",
-        "自由時報：伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
-          "url": "https://money.udn.com/money/story/5599/9975692"
-        },
-        {
-          "source": "自由時報",
-          "title": "伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690063"
         }
       ]
     },
@@ -227,6 +227,38 @@
   "global": [
     {
       "rank": 1,
+      "title": "中東戰爭重燃，美國和以色列對伊朗發動新的攻擊",
+      "summary": [
+        "Financial Times：中東戰爭重燃，美國和以色列對伊朗發動新的攻擊",
+        "Nikkei Asia：美國和以色列在停頓數月後恢復對伊朗的打擊",
+        "Yahoo Finance：美國和以色列對伊朗發動新一輪重大打擊，引發市場新一輪混亂的可能性"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "中東戰爭重燃，美國和以色列對伊朗發動新的攻擊",
+          "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "美國和以色列在停頓數月後恢復對伊朗的打擊",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYnd4X0NERkdRcXNFXzJPZ3BEOUQ0Nks5TDBXVkRfbTlDQjF0SW94cU1RZm5OdkRVbG9TYm40UVZFZUs0ZGhUUWdLVVZfdVZUcWYyNVJGNDBORC14c3B2bUxGWFFJNGptb2huY0gzZGNmZDhfWE1OakNacTc1NlFoT0tiOXZENnRYZUo3TmhpWUZtYm01MTNNR3R5UmU1eE5xNDNuVERodlJXSnBHMmhialRhVlMwMkU?oc=5"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "美國和以色列對伊朗發動新一輪重大打擊，引發市場新一輪混亂的可能性",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb3MyUkF3M1ptbmx5WVpDXzZlcVU0LWNFZEJXd0hKUlpaQWtPbHRzcTVDRnlZSnNqUGZtbGZJLV83SDFZQURJV09BQkl4MVFIWkZnWmF1Z3BVajRNajNkc1llM0VNX0pZNURvbjhSUVNfenI2RjEzTmFtdWk4LVRSTk9Wb21IOExSa2xob1otaUVkSU5Nc1pIMUdnV0p4S19oVHUtaVRha2tLLUhOS2ZfX0tMMmxHUGZ4bEUwY2hkUUVnRXJPNGp6d2lsdktFY0hXWHowRU01a3NzZ2VxZ05RZ0lNLWpJMFY5NWw0RlJESQ?oc=5"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "美國和以色列重新點燃伊朗衝突",
+          "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "多家美媒“美國和以色列攻擊伊朗”",
       "summary": [
         "NHK新聞：多家美媒“美國和以色列攻擊伊朗”",
@@ -247,7 +279,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
       "summary": [
         "法廣RFI：特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
@@ -268,7 +300,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "中國發布《人工智慧法》草案 域外管轄與AI安全成焦點",
       "summary": [
         "法廣RFI：中國發布《人工智慧法》草案 域外管轄與AI安全成焦點",
@@ -289,7 +321,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "川普、古巴和全球衝突的根源",
       "summary": [
         "Financial Times：川普、古巴和全球衝突的根源",
@@ -310,7 +342,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "古巴稱美國襲擊的無人機是用於「防禦」用途",
       "summary": [
         "BBC World：古巴稱美國襲擊的無人機是用於「防禦」用途",
@@ -331,7 +363,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
       "summary": [
         "法廣RFI：以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
@@ -352,7 +384,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "川普稱美國已對伊朗發動空襲",
       "summary": [
         "CNBC：川普稱美國已對伊朗發動空襲",
@@ -373,27 +405,6 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "中東戰爭重燃，美國和以色列對伊朗發動新的攻擊",
-      "summary": [
-        "Financial Times：中東戰爭重燃，美國和以色列對伊朗發動新的攻擊",
-        "Yahoo Finance：美國和以色列對伊朗發動新一輪重大打擊，引發市場新一輪混亂的可能性"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "中東戰爭重燃，美國和以色列對伊朗發動新的攻擊",
-          "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "美國和以色列對伊朗發動新一輪重大打擊，引發市場新一輪混亂的可能性",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb3MyUkF3M1ptbmx5WVpDXzZlcVU0LWNFZEJXd0hKUlpaQWtPbHRzcTVDRnlZSnNqUGZtbGZJLV83SDFZQURJV09BQkl4MVFIWkZnWmF1Z3BVajRNajNkc1llM0VNX0pZNURvbjhSUVNfenI2RjEzTmFtdWk4LVRSTk9Wb21IOExSa2xob1otaUVkSU5Nc1pIMUdnV0p4S19oVHUtaVRha2tLLUhOS2ZfX0tMMmxHUGZ4bEUwY2hkUUVnRXJPNGp6d2lsdktFY0hXWHowRU01a3NzZ2VxZ05RZ0lNLWpJMFY5NWw0RlJESQ?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 9,
       "title": "優步股票價格|優步科技公司股票行情（美國：紐約證券交易所）",
       "summary": [
@@ -410,16 +421,16 @@
     },
     {
       "rank": 10,
-      "title": "厄爾尼諾現象毀壞農作物後，印度農民請求允許自殺",
+      "title": "全民健保的基本原則 |伯尼桑德斯",
       "summary": [
-        "The Guardian：厄爾尼諾現象毀壞農作物後，印度農民請求允許自殺"
+        "The Guardian：全民健保的基本原則 |伯尼桑德斯"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "厄爾尼諾現象毀壞農作物後，印度農民請求允許自殺",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0hJakI5MElkTTZYMzBkbkhob1VLSmV3OUlkSjg0Z0dlSk5VVU9PVWpNdTI5OEFfaHZzMm1ZanRYTXNGTnYzTHg3Y0VjN3hBN1E4bkV3cU4wR1l4S18zX2lHc1RSU1NyMTkyNVlLS05ud3BjTGd2V3NsR3JkUmdjRFRkV1RXakZpMlFfWU5JQQ?oc=5"
+          "title": "全民健保的基本原則 |伯尼桑德斯",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWxFNlFuTXRNTWI3ZGw4NkxFYWhWbno4cF9PZWxmUTlEdUt2bGhnTi1IelNsaWNUS2NkSFhuRC1EWXNtMlJoOFVqY25PWnhnOTBjWWNBVERUcmlhX1RNT04tREdqandwTXJnbFNsR0xzMnNqMUl2aVp2cm9TUHJEeDRlX05SSlp3TFR6ZXZ3?oc=5"
         }
       ]
     }
