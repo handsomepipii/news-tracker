@@ -1,8 +1,35 @@
 {
-  "updated_at": "2027-01-02 09:26",
+  "updated_at": "2027-01-02 09:56",
   "taiwan": [
     {
       "rank": 1,
+      "title": "臺灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級",
+      "summary": [
+        "自由時報：臺灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級",
+        "ETtoday：快訊／04:49臺灣東部海域規模4.9地震　最大震度2級、嘉義有感",
+        "公開資訊觀測站重訊：請告訴我今天清晨臺灣東部海域規模4.9地震的最新細節與各地震度"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "臺灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5690036"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／04:49臺灣東部海域規模4.9地震　最大震度2級、嘉義有感",
+          "url": "https://www.ettoday.net/news/20270102/3298475.htm"
+        },
+        {
+          "source": "公開資訊觀測站重訊",
+          "title": "請告訴我今天清晨臺灣東部海域規模4.9地震的最新細節與各地震度",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55OF9RZUlnOTdWY1E0d1phU1R3SjNicTBRV0JXTS00VGJCVmJUdTNGT0JzbTY2V092VUJ2b0VzYWxsbmw5Q3pWR1RWRXM3V1U?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
       "summary": [
         "自由時報：川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "美以恢復對伊朗大規模作戰！川普跨年夜已做決定 德黑蘭傳爆炸聲",
       "summary": [
         "經濟日報：美以恢復對伊朗大規模作戰！川普跨年夜已做決定 德黑蘭傳爆炸聲",
@@ -50,7 +77,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "急凍！強烈大陸冷氣團來襲 8縣市恐跌破10度",
       "summary": [
         "自由時報：急凍！強烈大陸冷氣團來襲 8縣市恐跌破10度",
@@ -71,7 +98,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
       "summary": [
         "ETtoday：今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
@@ -92,7 +119,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "快訊／美國、以色列對伊朗發動新一輪空襲",
       "summary": [
         "ETtoday：快訊／美國、以色列對伊朗發動新一輪空襲",
@@ -113,7 +140,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
       "summary": [
         "經濟日報：Axios：以色列曾企圖暗殺伊朗最高領袖",
@@ -134,86 +161,65 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "才唱完跨年 芒果醬主唱驚爆「胃藥吃5年」驚吐休息心聲",
-      "summary": [
-        "自由時報：才唱完跨年 芒果醬主唱驚爆「胃藥吃5年」驚吐休息心聲",
-        "ETtoday：紅到演唱會場場秒殺　芒果醬主唱驚揭「已吃藥5年」：可能要休息了"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "才唱完跨年 芒果醬主唱驚爆「胃藥吃5年」驚吐休息心聲",
-          "url": "https://ent.ltn.com.tw/news/breakingnews/5689983"
-        },
-        {
-          "source": "ETtoday",
-          "title": "紅到演唱會場場秒殺　芒果醬主唱驚揭「已吃藥5年」：可能要休息了",
-          "url": "https://star.ettoday.net/news/3298454"
-        }
-      ]
-    },
-    {
       "rank": 8,
-      "title": "轟！ 地鳴巨響後瞬間搖動  嘉義市晚間9：09規模3.3地震",
+      "title": "川普加徵加拿大汽車關稅至35%！低於揚言的50% 豐田本田曝險最大",
       "summary": [
-        "自由時報：轟！ 地鳴巨響後瞬間搖動  嘉義市晚間9：09規模3.3地震",
-        "ETtoday：嘉義規模3.3極淺層地震　居民聽地鳴巨響嚇壞：以為爆炸"
+        "鉅亨網：川普加徵加拿大汽車關稅至35%！低於揚言的50% 豐田本田曝險最大",
+        "經濟日報：美國對加拿大汽車關稅加碼至35% 引擎等零元件也納入課稅"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "自由時報",
-          "title": "轟！ 地鳴巨響後瞬間搖動  嘉義市晚間9：09規模3.3地震",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5689980"
+          "source": "鉅亨網",
+          "title": "川普加徵加拿大汽車關稅至35%！低於揚言的50% 豐田本田曝險最大",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IMTBCeEllVFByc1hkMTdhNTBEUXNKNl9FLTlHcG1aVjZLbUc4QlhzUnpYdlhtZ1RiOWk5Z1hzcko2bkhIN0RBUEZTSUQtemM?oc=5"
         },
         {
-          "source": "ETtoday",
-          "title": "嘉義規模3.3極淺層地震　居民聽地鳴巨響嚇壞：以為爆炸",
-          "url": "https://www.ettoday.net/news/20270102/3298471.htm"
+          "source": "經濟日報",
+          "title": "美國對加拿大汽車關稅加碼至35% 引擎等零元件也納入課稅",
+          "url": "https://money.udn.com/money/story/5599/9975539"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "快訊／高雄左營透天厝火警　濃煙竄天救出1男送醫",
+      "title": "基隆78歲老翁腿軟受困路邊　暖警急帶返所安置助返家",
       "summary": [
-        "ETtoday：快訊／高雄左營透天厝火警　濃煙竄天救出1男送醫",
-        "中時新聞：高雄左營重美街惡火！透天厝濃煙竄天男住戶獲救送醫- 社會"
+        "ETtoday：基隆78歲老翁腿軟受困路邊　暖警急帶返所安置助返家",
+        "自由時報：老翁披毛毯拄柺杖迷航 高雄警用這招助他返家"
       ],
       "media_count": 2,
       "links": [
         {
           "source": "ETtoday",
-          "title": "快訊／高雄左營透天厝火警　濃煙竄天救出1男送醫",
-          "url": "https://www.ettoday.net/news/20270101/3298452.htm"
+          "title": "基隆78歲老翁腿軟受困路邊　暖警急帶返所安置助返家",
+          "url": "https://www.ettoday.net/news/20270101/3298450.htm"
         },
         {
-          "source": "中時新聞",
-          "title": "高雄左營重美街惡火！透天厝濃煙竄天男住戶獲救送醫- 社會",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhTlZYLUJGOTkwOHZ6NFRlbU81YTFneVhjQjNDR1MxVTFocnVrdm1IVnJVVjlucVd1Y0k2VGN3NkpaUnBJWWN1TzN0VTJIYk9WUC1ReUdpeUFxYXlrU2VTMDVuQVdTajBHNzJaNV93?oc=5"
+          "source": "自由時報",
+          "title": "老翁披毛毯拄柺杖迷航 高雄警用這招助他返家",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5690081"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "海拔才292公尺！花蓮部落附近驚見100公斤黑熊　遭套索困住",
+      "title": "水溫影響食慾！研究曝餐前喝熱水多嗑1.5碗白飯熱量- 健康",
       "summary": [
-        "ETtoday：海拔才292公尺！花蓮部落附近驚見100公斤黑熊　遭套索困住",
-        "自由時報：山豬陷阱抓到熊！花蓮卓溪百公斤黑熊中招  村民通報林保署來救"
+        "中時新聞：水溫影響食慾！研究曝餐前喝熱水多嗑1.5碗白飯熱量- 健康",
+        "自由時報：健康網》飯前喝錯水恐胃口大開！ 研究揭一餐熱量竟差430大卡"
       ],
       "media_count": 2,
       "links": [
         {
-          "source": "ETtoday",
-          "title": "海拔才292公尺！花蓮部落附近驚見100公斤黑熊　遭套索困住",
-          "url": "https://pets.ettoday.net/news/3298439"
+          "source": "中時新聞",
+          "title": "水溫影響食慾！研究曝餐前喝熱水多嗑1.5碗白飯熱量- 健康",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01a21xRFhSS210Wk5rSDNwLWxIMnBKTTZ5T2NsMUhiTExzU25kb0pjNWFoNWJJenV3Nk5aTVVwQUJYWmIwS0w3RWJHX3J0NkhRUmczdlgtekZxZTFzRnBhUkRDT1czTk5WSUxHVlh3?oc=5"
         },
         {
           "source": "自由時報",
-          "title": "山豬陷阱抓到熊！花蓮卓溪百公斤黑熊中招  村民通報林保署來救",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5690012"
+          "title": "健康網》飯前喝錯水恐胃口大開！ 研究揭一餐熱量竟差430大卡",
+          "url": "https://health.ltn.com.tw/article/breakingnews/5689194"
         }
       ]
     }
@@ -221,6 +227,27 @@
   "global": [
     {
       "rank": 1,
+      "title": "多家美媒“美國和以色列攻擊伊朗”",
+      "summary": [
+        "NHK新聞：多家美媒“美國和以色列攻擊伊朗”",
+        "Bloomberg Markets：Axios 報道，美國和以色列對伊朗發動新的空襲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "多家美媒“美國和以色列攻擊伊朗”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270102de00263"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "Axios 報道，美國和以色列對伊朗發動新的空襲",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
       "summary": [
         "法廣RFI：特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
@@ -241,7 +268,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "中國發布《人工智慧法》草案 域外管轄與AI安全成焦點",
       "summary": [
         "法廣RFI：中國發布《人工智慧法》草案 域外管轄與AI安全成焦點",
@@ -262,7 +289,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "川普、古巴和全球衝突的根源",
       "summary": [
         "Financial Times：川普、古巴和全球衝突的根源",
@@ -283,7 +310,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "古巴稱美國襲擊的無人機是用於「防禦」用途",
       "summary": [
         "BBC World：古巴稱美國襲擊的無人機是用於「防禦」用途",
@@ -304,7 +331,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
       "summary": [
         "法廣RFI：以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
@@ -321,27 +348,6 @@
           "source": "The Guardian",
           "title": "以色列對加薩的空襲造成至少18名巴勒斯坦人死亡",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWRIbnQ3Qmg5d2pJcnZWM3RDeERiWGo0QkJVRGFOQVBfSjFENGl6bTM3aFY3WUtqSk5VdE9wV1E0b25VeS1ib05uZUI1VlU0TDhoYUJ2YnkzMGtXaTZKd2VlVEcyTVVOU09lMzEtYWhDOXNyNFJTYkNfeHVBZnB5cg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "多家美媒“美國和以色列攻擊伊朗”",
-      "summary": [
-        "NHK新聞：多家美媒“美國和以色列攻擊伊朗”",
-        "Bloomberg Markets：Axios 報道，美國和以色列對伊朗發動新的空襲"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "多家美媒“美國和以色列攻擊伊朗”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20270102de00263"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "Axios 報道，美國和以色列對伊朗發動新的空襲",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios"
         }
       ]
     },
@@ -404,16 +410,16 @@
     },
     {
       "rank": 10,
-      "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+      "title": "厄爾尼諾現象毀壞農作物後，印度農民請求允許自殺",
       "summary": [
-        "BBC中文：賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼"
+        "The Guardian：厄爾尼諾現象毀壞農作物後，印度農民請求允許自殺"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC中文",
-          "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
-          "url": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss"
+          "source": "The Guardian",
+          "title": "厄爾尼諾現象毀壞農作物後，印度農民請求允許自殺",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0hJakI5MElkTTZYMzBkbkhob1VLSmV3OUlkSjg0Z0dlSk5VVU9PVWpNdTI5OEFfaHZzMm1ZanRYTXNGTnYzTHg3Y0VjN3hBN1E4bkV3cU4wR1l4S18zX2lHc1RSU1NyMTkyNVlLS05ud3BjTGd2V3NsR3JkUmdjRFRkV1RXakZpMlFfWU5JQQ?oc=5"
         }
       ]
     }
