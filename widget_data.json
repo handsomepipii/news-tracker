@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 22:25",
+  "updated_at": "2027-01-02 22:57",
   "taiwan": [
     {
       "rank": 1,
@@ -168,48 +168,6 @@
     },
     {
       "rank": 8,
-      "title": "民主黨掌控國會將向科技巨人開刀 準眾院議長籲暫停研發先進AI模型",
-      "summary": [
-        "經濟日報：民主黨掌控國會將向科技巨人開刀 準眾院議長籲暫停研發先進AI模型",
-        "風傳媒：AI大監管時代來臨！美民主黨即將接掌國會兩院，準議長傑佛瑞斯希望暫停先進模型研發| 李靖棠| 新聞"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "民主黨掌控國會將向科技巨人開刀 準眾院議長籲暫停研發先進AI模型",
-          "url": "https://money.udn.com/money/story/5599/9975853"
-        },
-        {
-          "source": "風傳媒",
-          "title": "AI大監管時代來臨！美民主黨即將接掌國會兩院，準議長傑佛瑞斯希望暫停先進模型研發| 李靖棠| 新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mbm5GS2VCRVJCLXZ1ZWxDQ0FFSFRaNDJkT2JzMFc4aFlMWld0cmhUQkNaRHFfOTF5OU0yNnhlUTZ5ck9hM3BNNkxWcU45dw?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」",
-      "summary": [
-        "鉅亨網：美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」",
-        "經濟日報：以色列研判穆吉塔巴被炸死　再啟一輪轟伊朗飛彈設施"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "鉅亨網",
-          "title": "美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpTTY3TDVRWExfaHE4U0o3SUZaTTJMb1BGU3BadUtaLXpQcU56X2p1Q19KMHBGS3V5YWZQRlVpNWxPX0FsZ1lwWTJyOGlmT0U?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "以色列研判穆吉塔巴被炸死　再啟一輪轟伊朗飛彈設施",
-          "url": "https://money.udn.com/money/story/5599/9976203"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "title": "美軍動用最強非核巨彈！「炸彈之母」首襲伊朗 B-1轟炸機參戰",
       "summary": [
         "TVBS新聞：美軍動用最強非核巨彈！「炸彈之母」首襲伊朗 B-1轟炸機參戰",
@@ -226,6 +184,48 @@
           "source": "自由時報",
           "title": "美軍B-1轟炸機出動空襲伊朗 首度動用「炸彈之母」",
           "url": "https://news.ltn.com.tw/news/world/breakingnews/5690092"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "以色列總理：襲擊伊朗鎖定核能力　盼取得長期戰略成果",
+      "summary": [
+        "經濟日報：以色列總理：襲擊伊朗鎖定核能力　盼取得長期戰略成果",
+        "鉅亨網：以色列總理：對伊朗軍事行動恐持續數月、伊朗加速發展核武及大規模毀滅性武器"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "以色列總理：襲擊伊朗鎖定核能力　盼取得長期戰略成果",
+          "url": "https://money.udn.com/money/story/5599/9975926"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "以色列總理：對伊朗軍事行動恐持續數月、伊朗加速發展核武及大規模毀滅性武器",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pajNjZ2VDTFdyNXJjV1BBbWlmb3Rnd2dMelQxcDAzWU9qZkVJU3ppUS0zZ0ptUjNJT19EWVJjSS1tTXY4VEgxVEZ3NkNDdk0?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "美情報指古巴仰賴中國發展軍用無人機　尼加拉瓜同步加強防禦",
+      "summary": [
+        "經濟日報：美情報指古巴仰賴中國發展軍用無人機　尼加拉瓜同步加強防禦",
+        "自由時報：傳美準備再次動武  解密情報指古巴仰賴中國發展無人機"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美情報指古巴仰賴中國發展軍用無人機　尼加拉瓜同步加強防禦",
+          "url": "https://money.udn.com/money/story/5599/9975908"
+        },
+        {
+          "source": "自由時報",
+          "title": "傳美準備再次動武  解密情報指古巴仰賴中國發展無人機",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690459"
         }
       ]
     }
@@ -432,16 +432,16 @@
     },
     {
       "rank": 10,
-      "title": "一場高中鬥毆事件引起了國土安全部的關注，並引發了關於成人學習者的爭論",
+      "title": "李敖故居清拆前 走進臺北書房閱讀他的爭議人生",
       "summary": [
-        "Washington Post：一場高中鬥毆事件引起了國土安全部的關注，並引發了關於成人學習者的爭論"
+        "BBC中文：李敖故居清拆前 走進臺北書房閱讀他的爭議人生"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "一場高中鬥毆事件引起了國土安全部的關注，並引發了關於成人學習者的爭論",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZHlxWTZGOU92UGVwdU1WNWNwdk13S3BFLWxza3ZMV09ScVl0a2RuTEFTbDY5eVpreDl3bF9FQnMwNW5JZ1hRZVdEOUFXWFFza3czU1F1TkNMaWh1M2k2QUNSSlc5NEdiMm1neGZUWWJHMmw3Ukl6WXVCMVQ1aG9wTFBJaWQyYjNIeWltZmg5RFZxeVkwa3I5Z01aYXFUVlAtSFlTR1hlc1JHcGN2Rkxvd2IxVjBsM0Rs?oc=5"
+          "source": "BBC中文",
+          "title": "李敖故居清拆前 走進臺北書房閱讀他的爭議人生",
+          "url": "https://www.bbc.com/zhongwen/articles/c38xx40y7nwzo/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
