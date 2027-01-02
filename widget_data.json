@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 14:26",
+  "updated_at": "2027-01-02 14:56",
   "taiwan": [
     {
       "rank": 1,
@@ -164,6 +164,27 @@
     },
     {
       "rank": 7,
+      "title": "快訊／以色列全國響警報！防伊朗攻擊　以軍企圖暗殺伊朗最高領袖",
+      "summary": [
+        "ETtoday：快訊／以色列全國響警報！防伊朗攻擊　以軍企圖暗殺伊朗最高領袖",
+        "自由時報：不要命直擊！伊朗反擊以色列 美記者衝現場轉播飛彈攔截嚇瘋網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／以色列全國響警報！防伊朗攻擊　以軍企圖暗殺伊朗最高領袖",
+          "url": "https://www.ettoday.net/news/20270102/3298497.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "不要命直擊！伊朗反擊以色列 美記者衝現場轉播飛彈攔截嚇瘋網",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690215"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "屏東輕航機迫降鳳梨田翻覆 2人受傷送醫",
       "summary": [
         "自由時報：屏東輕航機迫降鳳梨田翻覆 2人受傷送醫",
@@ -184,7 +205,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "氣象專家：冰箱門還關不了！　乾冷感受依然難熬",
       "summary": [
         "ETtoday：氣象專家：冰箱門還關不了！　乾冷感受依然難熬",
@@ -205,7 +226,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
       "summary": [
         "ETtoday：今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
@@ -222,27 +243,6 @@
           "source": "自由時報",
           "title": "16縣市低溫特報！今明強烈冷氣團急凍 4縣市「非常寒冷」",
           "url": "https://news.ltn.com.tw/news/life/breakingnews/5690184"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "陳水扁談「兩蔣安葬」：蔣萬安有什麼資格講話　不然來驗DNA",
-      "summary": [
-        "ETtoday：陳水扁談「兩蔣安葬」：蔣萬安有什麼資格講話　不然來驗DNA",
-        "自由時報：批章孝嚴阻兩蔣遷葬 扁嗆蔣萬安：你是家屬嗎？不然來驗DNA"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "陳水扁談「兩蔣安葬」：蔣萬安有什麼資格講話　不然來驗DNA",
-          "url": "https://www.ettoday.net/news/20270102/3298491.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "批章孝嚴阻兩蔣遷葬 扁嗆蔣萬安：你是家屬嗎？不然來驗DNA",
-          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5690048"
         }
       ]
     }
@@ -319,27 +319,6 @@
     },
     {
       "rank": 3,
-      "title": "古巴稱美國襲擊的無人機是用於「防禦」用途",
-      "summary": [
-        "BBC World：古巴稱美國襲擊的無人機是用於「防禦」用途",
-        "法廣RFI：古巴承認在遭美軍轟炸設施內製造“防禦性”無人機"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "古巴稱美國襲擊的無人機是用於「防禦」用途",
-          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "法廣RFI",
-          "title": "古巴承認在遭美軍轟炸設施內製造“防禦性”無人機",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20270101-%E5%8F%A4%E5%B7%B4%E6%89%BF%E8%AA%8D%E5%9C%A8%E9%81%AD%E7%BE%8E%E8%BB%8D%E8%BD%9F%E7%82%B8%E8%A8%AD%E6%96%BD%E5%85%A7%E8%A3%BD%E9%80%A0-%E9%98%B2%E7%A6%A6%E6%80%A7-%E7%84%A1%E4%BA%BA%E6%A9%9F"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
       "summary": [
         "法廣RFI：以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
@@ -360,7 +339,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "川普稱美國已對伊朗發動空襲",
       "summary": [
         "CNBC：川普稱美國已對伊朗發動空襲",
@@ -381,77 +360,98 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "風暴“埃裡克”來襲：法國兩省發布最高階別紅色預警，約40萬戶家庭停電",
+      "rank": 5,
+      "title": "特朗普重燃伊朗戰火，與國會的政治較量一觸即發",
       "summary": [
-        "法廣RFI：風暴“埃裡克”來襲：法國兩省發布最高階別紅色預警，約40萬戶家庭停電"
+        "BBC中文：特朗普重燃伊朗戰火，與國會的政治較量一觸即發",
+        "BBC World：分析：川普重燃伊朗戰爭並準備與國會戰鬥"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "BBC中文",
+          "title": "特朗普重燃伊朗戰火，與國會的政治較量一觸即發",
+          "url": "https://www.bbc.com/zhongwen/articles/c6eqqg1xl7nwo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "title": "分析：川普重燃伊朗戰爭並準備與國會戰鬥",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "古巴承認在遭美軍轟炸設施內製造“防禦性”無人機",
+      "summary": [
+        "法廣RFI：古巴承認在遭美軍轟炸設施內製造“防禦性”無人機"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "法廣RFI",
-          "title": "風暴“埃裡克”來襲：法國兩省發布最高階別紅色預警，約40萬戶家庭停電",
-          "url": "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20270101-%E9%A2%A8%E6%9A%B4-%E5%9F%83%E9%87%8C%E5%85%8B-%E4%BE%86%E8%A5%B2-%E6%B3%95%E5%9C%8B%E5%85%A9%E7%9C%81%E7%99%BC%E5%B8%83%E6%9C%80%E9%AB%98%E7%B4%9A%E5%88%A5%E7%B4%85%E8%89%B2%E9%A0%90%E8%AD%A6%EF%BC%8C%E7%B4%8440%E8%90%AC%E6%88%B6%E5%AE%B6%E5%BA%AD%E5%81%9C%E9%9B%BB"
+          "title": "古巴承認在遭美軍轟炸設施內製造“防禦性”無人機",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20270101-%E5%8F%A4%E5%B7%B4%E6%89%BF%E8%AA%8D%E5%9C%A8%E9%81%AD%E7%BE%8E%E8%BB%8D%E8%BD%9F%E7%82%B8%E8%A8%AD%E6%96%BD%E5%85%A7%E8%A3%BD%E9%80%A0-%E9%98%B2%E7%A6%A6%E6%80%A7-%E7%84%A1%E4%BA%BA%E6%A9%9F"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "哈瓦那造船廠內部成為美國攻擊目標",
+      "title": "全球多地新年慶祝活動發生意外：美國多地槍擊致人死傷，法國篝火爆炸致23人受傷",
       "summary": [
-        "BBC World：哈瓦那造船廠內部成為美國攻擊目標"
+        "法廣RFI：全球多地新年慶祝活動發生意外：美國多地槍擊致人死傷，法國篝火爆炸致23人受傷"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "BBC World",
-          "title": "哈瓦那造船廠內部成為美國攻擊目標",
-          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+          "source": "法廣RFI",
+          "title": "全球多地新年慶祝活動發生意外：美國多地槍擊致人死傷，法國篝火爆炸致23人受傷",
+          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20270101-%E5%85%A8%E7%90%83%E5%A4%9A%E5%9C%B0%E6%96%B0%E5%B9%B4%E6%85%B6%E7%A5%9D%E6%B4%BB%E5%8B%95%E7%99%BC%E7%94%9F%E6%84%8F%E5%A4%96-%E7%BE%8E%E5%9C%8B%E5%A4%9A%E5%9C%B0%E6%A7%8D%E6%93%8A%E8%87%B4%E4%BA%BA%E6%AD%BB%E5%82%B7%EF%BC%8C%E6%B3%95%E5%9C%8B%E7%AF%9D%E7%81%AB%E7%88%86%E7%82%B8%E8%87%B423%E4%BA%BA%E5%8F%97%E5%82%B7"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "川普擬將加拿大汽車及汽車零件關稅提高至35%",
+      "title": "英國外交部表示，工作人員暫時撤離英國駐伊朗大使館",
       "summary": [
-        "Washington Post：川普擬將加拿大汽車及汽車零件關稅提高至35%"
+        "BBC World：英國外交部表示，工作人員暫時撤離英國駐伊朗大使館"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Washington Post",
-          "title": "川普擬將加拿大汽車及汽車零件關稅提高至35%",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSk5BVlc0TG5LUmQ2aGM0elNIYzdURG5CbjBXTnVfWVA5THBYMDV1SlNaQS1CWmhNT29sNzBCb1FpWm1YQk5xNDN3cnpyVi15ZHVqdzVDMFNjZ3NNVFY0TlB6SENjNGpFLS01QUs3Wk5pSkNjVmdObXJOdnVpTkt0b1lKWUFEQjhWWmhuandjZlhwTEVPQk9RQ1FLblFBZ3AwSkI5cHIyYXhoekk?oc=5"
+          "source": "BBC World",
+          "title": "英國外交部表示，工作人員暫時撤離英國駐伊朗大使館",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "由於擔心美國新的軍事打擊，英國從伊朗撤回外交官",
+      "title": "紐約市卡車爆炸造成八人受傷",
       "summary": [
-        "Financial Times：由於擔心美國新的軍事打擊，英國從伊朗撤回外交官"
+        "BBC World：紐約市卡車爆炸造成八人受傷"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Financial Times",
-          "title": "由於擔心美國新的軍事打擊，英國從伊朗撤回外交官",
-          "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1"
+          "source": "BBC World",
+          "title": "紐約市卡車爆炸造成八人受傷",
+          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "在川普施壓證明攻擊合理性之際，美國間諜負責人概述了古巴無人機計劃",
+      "title": "世界各地的新年慶祝活動—圖片",
       "summary": [
-        "Financial Times：在川普施壓證明攻擊合理性之際，美國間諜負責人概述了古巴無人機計劃"
+        "The Guardian：世界各地的新年慶祝活動—圖片"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Financial Times",
-          "title": "在川普施壓證明攻擊合理性之際，美國間諜負責人概述了古巴無人機計劃",
-          "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1"
+          "source": "The Guardian",
+          "title": "世界各地的新年慶祝活動—圖片",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWhmMFJSQXVWMFc3cjNRcHdKajhlOU9La19LU3F1S1psOXZIQmROQW5EZll5bk01RlBYRzI2WVQyR3ZKWGZ6Yk5UWVdGalI4OUhLUDNFYlN0NnpPVmJEVGRzTlV6Nzdlc051ZXlOY0pTLXo0Q25RaW94U09IWmE2RGE0NHltTWRMS2thZ0ExdEZhcFJkeFlFWU9WaTN6NjZ1dTFYTXRqOVBzQQ?oc=5"
         }
       ]
     }
