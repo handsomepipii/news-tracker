@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 16:26",
+  "updated_at": "2027-01-02 16:56",
   "taiwan": [
     {
       "rank": 1,
@@ -67,19 +67,14 @@
     },
     {
       "rank": 3,
-      "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
+      "title": "伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴",
       "summary": [
-        "經濟日報：Axios：以色列曾企圖暗殺伊朗最高領袖",
         "自由時報：伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴",
-        "鉅亨網：美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」"
+        "鉅亨網：美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」",
+        "經濟日報：以色列研判穆吉塔巴被炸死　再啟一輪轟伊朗飛彈設施"
       ],
       "media_count": 3,
       "links": [
-        {
-          "source": "經濟日報",
-          "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
-          "url": "https://money.udn.com/money/story/5599/9975692"
-        },
         {
           "source": "自由時報",
           "title": "伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴",
@@ -89,6 +84,11 @@
           "source": "鉅亨網",
           "title": "美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpTTY3TDVRWExfaHE4U0o3SUZaTTJMb1BGU3BadUtaLXpQcU56X2p1Q19KMHBGS3V5YWZQRlVpNWxPX0FsZ1lwWTJyOGlmT0U?oc=5"
+        },
+        {
+          "source": "經濟日報",
+          "title": "以色列研判穆吉塔巴被炸死　再啟一輪轟伊朗飛彈設施",
+          "url": "https://money.udn.com/money/story/5599/9976203"
         }
       ]
     },
@@ -121,6 +121,33 @@
     },
     {
       "rank": 5,
+      "title": "陳水扁談「兩蔣安葬」：蔣萬安有什麼資格講話　不然來驗DNA",
+      "summary": [
+        "ETtoday：陳水扁談「兩蔣安葬」：蔣萬安有什麼資格講話　不然來驗DNA",
+        "自由時報：批章孝嚴阻兩蔣遷葬 扁嗆蔣萬安：你是家屬嗎？不然來驗DNA",
+        "TVBS新聞：兩蔣遷葬掀戰火！陳水扁嗆蔣萬安「驗DNA」：不是家屬就閉嘴"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "陳水扁談「兩蔣安葬」：蔣萬安有什麼資格講話　不然來驗DNA",
+          "url": "https://www.ettoday.net/news/20270102/3298491.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "批章孝嚴阻兩蔣遷葬 扁嗆蔣萬安：你是家屬嗎？不然來驗DNA",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5690048"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "兩蔣遷葬掀戰火！陳水扁嗆蔣萬安「驗DNA」：不是家屬就閉嘴",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tbzNmeUZwUTM5ZG9GZ1hOMVZSZzVlb2doSGpud1c4UXg1bnp6WkhPOU9BWXJXazBHdFJ2R3lxcXFET0hEZEZ2UExzVVk0OVZxYy1J?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
       "summary": [
         "自由時報：川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
@@ -147,7 +174,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "美以攻擊伊朗規模曝！B-1轟炸機投下「炸彈之母」 行動估持續3至7天",
       "summary": [
         "經濟日報：美以攻擊伊朗規模曝！B-1轟炸機投下「炸彈之母」 行動估持續3至7天",
@@ -174,7 +201,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "沒興趣再談　川普：高機率已擊斃伊朗最高領袖",
       "summary": [
         "經濟日報：沒興趣再談　川普：高機率已擊斃伊朗最高領袖",
@@ -201,7 +228,28 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "title": "王淺秋酸劉方慈「漂亮的西瓜、選啦啦隊」 黃敬雅嗆王：傲慢又失格",
+      "summary": [
+        "自由時報：王淺秋酸劉方慈「漂亮的西瓜、選啦啦隊」 黃敬雅嗆王：傲慢又失格",
+        "中時新聞：劉方慈臺中合體何欣純 烙臺語突「卡詞」 甜笑求救：會練輪轉一點"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "王淺秋酸劉方慈「漂亮的西瓜、選啦啦隊」 黃敬雅嗆王：傲慢又失格",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5690073"
+        },
+        {
+          "source": "中時新聞",
+          "title": "劉方慈臺中合體何欣純 烙臺語突「卡詞」 甜笑求救：會練輪轉一點",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBodGlidkQ4UVZiUXJTNWlhUUJSS0ktMVo0R0YydlpyeWpiTXlsMG9tUHloZlBfWmRqYW1TV0E1M1U5NGFqS081U0QyRkdhMFE0TzhxaktMU29uNDVmbERLQ1V0TEdyem1rV0FtRUpn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "快訊／伊朗首都、第二大城「傳出爆炸聲」　川普：美軍攻擊伊朗",
       "summary": [
         "ETtoday：快訊／伊朗首都、第二大城「傳出爆炸聲」　川普：美軍攻擊伊朗",
@@ -220,53 +268,48 @@
           "url": "https://money.udn.com/money/story/5599/9975699"
         }
       ]
-    },
-    {
-      "rank": 9,
-      "title": "屏東輕航機迫降鳳梨田翻覆 2人受傷送醫",
-      "summary": [
-        "自由時報：屏東輕航機迫降鳳梨田翻覆 2人受傷送醫",
-        "ETtoday：快訊／屏東輕航機墜鳳梨田！機腹朝天畫面曝　2人緊急送醫"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "自由時報",
-          "title": "屏東輕航機迫降鳳梨田翻覆 2人受傷送醫",
-          "url": "https://news.ltn.com.tw/news/society/breakingnews/5690123"
-        },
-        {
-          "source": "ETtoday",
-          "title": "快訊／屏東輕航機墜鳳梨田！機腹朝天畫面曝　2人緊急送醫",
-          "url": "https://www.ettoday.net/news/20270102/3298556.htm"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "氣象專家：冰箱門還關不了！　乾冷感受依然難熬",
-      "summary": [
-        "ETtoday：氣象專家：冰箱門還關不了！　乾冷感受依然難熬",
-        "自由時報：冰箱門關不了！ 專家：冷高壓繼續往南衝"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "氣象專家：冰箱門還關不了！　乾冷感受依然難熬",
-          "url": "https://www.ettoday.net/news/20270102/3298480.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "冰箱門關不了！ 專家：冷高壓繼續往南衝",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5690044"
-        }
-      ]
     }
   ],
   "global": [
     {
       "rank": 1,
+      "title": "多家美媒“美國和以色列攻擊伊朗”",
+      "summary": [
+        "NHK新聞：多家美媒“美國和以色列攻擊伊朗”",
+        "Bloomberg Markets：Axios 報道，美國和以色列對伊朗發動新的空襲",
+        "BBC中文：美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡"
+      ],
+      "media_count": 5,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "多家美媒“美國和以色列攻擊伊朗”",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270102de00263"
+        },
+        {
+          "source": "Bloomberg Markets",
+          "title": "Axios 報道，美國和以色列對伊朗發動新的空襲",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios"
+        },
+        {
+          "source": "BBC中文",
+          "title": "美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡",
+          "url": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "美國和以色列對伊朗發動空襲，衝突嚴重升級",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTRkUEpnU2RneDZiQ0V6SVN3NDVWc0ZxejRpWHVMdl85ckctNDNOeDJDWTAzUWl1OEV3eF84QVM2RV9kWTNTNXpFUEJHME9fUUVnVHdyeFNmb0NOZ0NWSG9aZ2NRX0czdkV6S0c4dDFYRWpESUx1US1YTGIxMzNkWEdLT1UwaFU3ZjN0WXV4QnJqaUpMTG9XcWoxQXpfQ3g0M1JhSkRwUG55MEZMVl9aOUg2dGFvZHNpcklzMXlB?oc=5"
+        },
+        {
+          "source": "法廣RFI",
+          "title": "美國和以色列再次轟炸伊朗 動用“炸彈之母”",
+          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20270102-%E7%BE%8E%E5%9C%8B%E5%92%8C%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E6%AC%A1%E8%BD%9F%E7%82%B8%E4%BC%8A%E6%9C%97-%E5%8B%95%E7%94%A8-%E7%82%B8%E5%BD%88%E4%B9%8B%E6%AF%8D"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "中東戰爭重燃，美國和以色列對伊朗發動新的攻擊",
       "summary": [
         "Financial Times：中東戰爭重燃，美國和以色列對伊朗發動新的攻擊",
@@ -299,38 +342,6 @@
           "source": "BBC中文",
           "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
           "url": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "多家美媒“美國和以色列攻擊伊朗”",
-      "summary": [
-        "NHK新聞：多家美媒“美國和以色列攻擊伊朗”",
-        "Bloomberg Markets：Axios 報道，美國和以色列對伊朗發動新的空襲",
-        "BBC中文：美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡"
-      ],
-      "media_count": 4,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "多家美媒“美國和以色列攻擊伊朗”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20270102de00263"
-        },
-        {
-          "source": "Bloomberg Markets",
-          "title": "Axios 報道，美國和以色列對伊朗發動新的空襲",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios"
-        },
-        {
-          "source": "BBC中文",
-          "title": "美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡",
-          "url": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "美國和以色列對伊朗發動空襲，衝突嚴重升級",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTRkUEpnU2RneDZiQ0V6SVN3NDVWc0ZxejRpWHVMdl85ckctNDNOeDJDWTAzUWl1OEV3eF84QVM2RV9kWTNTNXpFUEJHME9fUUVnVHdyeFNmb0NOZ0NWSG9aZ2NRX0czdkV6S0c4dDFYRWpESUx1US1YTGIxMzNkWEdLT1UwaFU3ZjN0WXV4QnJqaUpMTG9XcWoxQXpfQ3g0M1JhSkRwUG55MEZMVl9aOUg2dGFvZHNpcklzMXlB?oc=5"
         }
       ]
     },
@@ -378,91 +389,91 @@
     },
     {
       "rank": 5,
-      "title": "電車熱銷推動法國汽車市場2026年恢復增長，中國品牌表現亮眼",
+      "title": "今年，地方統一選舉將於4月舉行。朝野雙方的準備工作正在緊鑼密鼓地進行。",
       "summary": [
-        "法廣RFI：電車熱銷推動法國汽車市場2026年恢復增長，中國品牌表現亮眼"
+        "NHK新聞：今年，地方統一選舉將於4月舉行。朝野雙方的準備工作正在緊鑼密鼓地進行。"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "電車熱銷推動法國汽車市場2026年恢復增長，中國品牌表現亮眼",
-          "url": "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20270101-%E9%9B%BB%E8%BB%8A%E7%86%B1%E9%8A%B7%E6%8E%A8%E5%8B%95%E6%B3%95%E5%9C%8B%E6%B1%BD%E8%BB%8A%E5%B8%82%E5%A0%B42026%E5%B9%B4%E6%81%A2%E5%BE%A9%E5%A2%9E%E9%95%B7%EF%BC%8C%E4%B8%AD%E5%9C%8B%E5%93%81%E7%89%8C%E8%A1%A8%E7%8F%BE%E4%BA%AE%E7%9C%BC"
+          "source": "NHK新聞",
+          "title": "今年，地方統一選舉將於4月舉行。朝野雙方的準備工作正在緊鑼密鼓地進行。",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de00192"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "巴黎警方下令：新年開學期間禁止在部分高中和大學附近舉行未經申報的集會",
+      "title": "「海底20m的階梯」是能登半島地震和以往地震的活動層嗎？富山大學",
       "summary": [
-        "法廣RFI：巴黎警方下令：新年開學期間禁止在部分高中和大學附近舉行未經申報的集會"
+        "NHK新聞：「海底20m的階梯」是能登半島地震和以往地震的活動層嗎？富山大學"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "法廣RFI",
-          "title": "巴黎警方下令：新年開學期間禁止在部分高中和大學附近舉行未經申報的集會",
-          "url": "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20270101-%E5%B7%B4%E9%BB%8E%E8%AD%A6%E6%96%B9%E4%B8%8B%E4%BB%A4-%E6%96%B0%E5%B9%B4%E9%96%8B%E5%AD%B8%E6%9C%9F%E9%96%93%E7%A6%81%E6%AD%A2%E5%9C%A8%E9%83%A8%E5%88%86%E9%AB%98%E4%B8%AD%E5%92%8C%E5%A4%A7%E5%AD%B8%E9%99%84%E8%BF%91%E8%88%89%E8%A1%8C%E6%9C%AA%E7%B6%93%E7%94%B3%E5%A0%B1%E7%9A%84%E9%9B%86%E6%9C%83"
+          "source": "NHK新聞",
+          "title": "「海底20m的階梯」是能登半島地震和以往地震的活動層嗎？富山大學",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de00180"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "鄉村日記：管鼻壺的飛翔是憂鬱的解藥 |馬克‧科克",
+      "title": "據報道，美國正在考慮新一輪打擊，針對伊朗的外交活動激增",
       "summary": [
-        "The Guardian：鄉村日記：管鼻壺的飛翔是憂鬱的解藥 |馬克‧科克"
+        "The Guardian：據報道，美國正在考慮新一輪打擊，針對伊朗的外交活動激增"
       ],
       "media_count": 1,
       "links": [
         {
           "source": "The Guardian",
-          "title": "鄉村日記：管鼻壺的飛翔是憂鬱的解藥 |馬克‧科克",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNajg0R3ZBM2NzbHlGSGFkVnpjWlVYeXRRVlFIaG84eldsMURRMnd6dE5OcnJvbXF4cFpFc2tCamlHdVVvejJIdHROUFBfLXRiNjNPcVlMamlEelM3TWNQTzk3NDNEXzIwM3BZT2JXZjItelFzNTVwdS1YNjNWUjFxRldYZnh4bjdZM3lFY0UzNE1WR1NYRHIzYmxaMzF2UWZxY3lzeTNNaURMSHA1ZnlFWjdkbk04bUpvaVE?oc=5"
+          "title": "據報道，美國正在考慮新一輪打擊，針對伊朗的外交活動激增",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2RW5DVTh1QTNlUm5heldDNTE5cUl5VlptOWRvR1gtNDRtNjJ5X3k3RTd1MW5hOXEtaHczNElPQVBYczdkY181ck5IZTZEQm8teWhZandVNGFqYld1bEFBRWtETFdUWmNfenJwZ085azZBRWhOXzRyX3N3?oc=5"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "奇怪的事：年度被誇大的故事",
+      "title": "巴勒斯坦裔美國人在以色列拘留所絕食",
       "summary": [
-        "Bloomberg Markets：奇怪的事：年度被誇大的故事"
+        "The Guardian：巴勒斯坦裔美國人在以色列拘留所絕食"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Bloomberg Markets",
-          "title": "奇怪的事：年度被誇大的故事",
-          "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown"
+          "source": "The Guardian",
+          "title": "巴勒斯坦裔美國人在以色列拘留所絕食",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRkV6a1V6dy01XzRadFdWMUd5SkVvV3ZDY2o1SGl5YmZPZ2VUMmI2V3d6c2w0bVctR3dNbjlDLUFHZ3docmMzV3pheG5kU212RWN2SEtMTEJMSnFSbkhBQVltRG5lOHFNdHhscEFWOUFGR3pJZXVvVlpkd3VnOTdiUDd1SGJyVFltcmhHWDFEbFN1Y05xS3BkRzBWQzdMODRXNThMejhlU3I2ZFVKZGc?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Bajaj Finance週五上漲，跑贏大市",
+      "title": "他將自己的兩種愛好結合在一起：樂高和國家美術館",
       "summary": [
-        "MarketWatch：Bajaj Finance週五上漲，跑贏大市"
+        "Washington Post：他將自己的兩種愛好結合在一起：樂高和國家美術館"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "Bajaj Finance週五上漲，跑贏大市",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZFJZYVptVk9SdFVKek5iSjVRTzhtVFZJLUpkUTVsdUp6MWhYcUliS1RUUXhIZXVzZTcydlhZc3FGczMwXzVHYTZWRmlydlliYnRab1pUM09Lb0ZjeVdrX0pIVWZ3Q05RWnZFbXBIU2puQ1JhZC0wZHZaU3FDUkFvcWtEbGRoX0htV24zY2xmbVpDQnFmc0xzNGhEbGVRdzFfanBJS3ZnQQ?oc=5"
+          "source": "Washington Post",
+          "title": "他將自己的兩種愛好結合在一起：樂高和國家美術館",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTE1MRWVJTXpZdk5FS0o5VEZCOThWaEZCTGluQXFtRHBlcFA1NElNZEpGUTlEYlZnR0tiMWhPUGJZQUpTdFlTR2NjSlVYUndoTjB6eUMyc2hWQmE5OEVZT0h6WFNnWXBTSUY0eHlLRkhkenR5Nmo1NDJ3ZTQwZVQ0VlZjWUk1Ql81SExTaHZIX0JheU5tbDRjbHM5ZnRkTkNReS1CWThuUjNBMTlnaHlQOERzdw?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "川普政府沒有科學政策；它有四個",
+      "title": "川普考慮實施重大軍事打擊，英國從伊朗撤回使館工作人員",
       "summary": [
-        "Ars Technica：川普政府沒有科學政策；它有四個"
+        "CNBC：川普考慮實施重大軍事打擊，英國從伊朗撤回使館工作人員"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "Ars Technica",
-          "title": "川普政府沒有科學政策；它有四個",
-          "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
+          "source": "CNBC",
+          "title": "川普考慮實施重大軍事打擊，英國從伊朗撤回使館工作人員",
+          "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
         }
       ]
     }
