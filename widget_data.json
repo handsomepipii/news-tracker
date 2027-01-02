@@ -1,8 +1,35 @@
 {
-  "updated_at": "2027-01-02 10:26",
+  "updated_at": "2027-01-02 10:56",
   "taiwan": [
     {
       "rank": 1,
+      "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
+      "summary": [
+        "經濟日報：Axios：以色列曾企圖暗殺伊朗最高領袖",
+        "自由時報：伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴",
+        "鉅亨網：美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
+          "url": "https://money.udn.com/money/story/5599/9975692"
+        },
+        {
+          "source": "自由時報",
+          "title": "伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690063"
+        },
+        {
+          "source": "鉅亨網",
+          "title": "美以重啟空襲伊朗！以色列傳鎖定最高領袖穆吉塔巴展開「暗殺行動」",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpTTY3TDVRWExfaHE4U0o3SUZaTTJMb1BGU3BadUtaLXpQcU56X2p1Q19KMHBGS3V5YWZQRlVpNWxPX0FsZ1lwWTJyOGlmT0U?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "臺灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級",
       "summary": [
         "自由時報：臺灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級",
@@ -29,7 +56,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
       "summary": [
         "自由時報：川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "美以恢復對伊朗大規模作戰！川普跨年夜已做決定 德黑蘭傳爆炸聲",
       "summary": [
         "經濟日報：美以恢復對伊朗大規模作戰！川普跨年夜已做決定 德黑蘭傳爆炸聲",
@@ -73,27 +100,6 @@
           "source": "ETtoday",
           "title": "快訊／伊朗首都、第二大城「傳出爆炸聲」　川普：美軍攻擊伊朗",
           "url": "https://www.ettoday.net/news/20270102/3298493.htm"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
-      "summary": [
-        "經濟日報：Axios：以色列曾企圖暗殺伊朗最高領袖",
-        "自由時報：伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
-          "url": "https://money.udn.com/money/story/5599/9975692"
-        },
-        {
-          "source": "自由時報",
-          "title": "伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690063"
         }
       ]
     },
@@ -162,27 +168,6 @@
     },
     {
       "rank": 8,
-      "title": "川普加徵加拿大汽車關稅至35%！低於揚言的50% 豐田本田曝險最大",
-      "summary": [
-        "鉅亨網：川普加徵加拿大汽車關稅至35%！低於揚言的50% 豐田本田曝險最大",
-        "經濟日報：美國對加拿大汽車關稅加碼至35% 引擎等零元件也納入課稅"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "鉅亨網",
-          "title": "川普加徵加拿大汽車關稅至35%！低於揚言的50% 豐田本田曝險最大",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IMTBCeEllVFByc1hkMTdhNTBEUXNKNl9FLTlHcG1aVjZLbUc4QlhzUnpYdlhtZ1RiOWk5Z1hzcko2bkhIN0RBUEZTSUQtemM?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美國對加拿大汽車關稅加碼至35% 引擎等零元件也納入課稅",
-          "url": "https://money.udn.com/money/story/5599/9975539"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "基隆78歲老翁腿軟受困路邊　暖警急帶返所安置助返家",
       "summary": [
         "ETtoday：基隆78歲老翁腿軟受困路邊　暖警急帶返所安置助返家",
@@ -203,7 +188,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "水溫影響食慾！研究曝餐前喝熱水多嗑1.5碗白飯熱量- 健康",
       "summary": [
         "中時新聞：水溫影響食慾！研究曝餐前喝熱水多嗑1.5碗白飯熱量- 健康",
@@ -220,6 +205,27 @@
           "source": "自由時報",
           "title": "健康網》飯前喝錯水恐胃口大開！ 研究揭一餐熱量竟差430大卡",
           "url": "https://health.ltn.com.tw/article/breakingnews/5689194"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "福建推惠臺19項政策標靶藥物打3折蘇一峰：直擊臺灣要害- 生活",
+      "summary": [
+        "中時新聞：福建推惠臺19項政策標靶藥物打3折蘇一峰：直擊臺灣要害- 生活",
+        "工商時報：13檔三揚開泰股現曙光- 日報"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "中時新聞",
+          "title": "福建推惠臺19項政策標靶藥物打3折蘇一峰：直擊臺灣要害- 生活",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KUTNzMDZHZTRGR3pGUjQ3TktUN1AwT0plOG5MY1RwUWxGQUstSkJuazJBSFdiV1c0ZE5tTXh2ZjI0Y28zX0hNYXJPQTNBdmVPaFdxSEliNzFJS2Iyc1Q0OWpPbUlMZWJnU1FHTFBn?oc=5"
+        },
+        {
+          "source": "工商時報",
+          "title": "13檔三揚開泰股現曙光- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HTnByNk02R0Q4azNhNDJFelFLc0FxMzFSQzY5WVQ4Um1JLXY3aXJwVHd1dHpkdEIyU0Y1RVROU0xDdHJJOVF4QmE2UVNIMmFDSkNHUjFacGNqVUF3TE5R?oc=5"
         }
       ]
     }
@@ -280,27 +286,6 @@
     },
     {
       "rank": 3,
-      "title": "特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
-      "summary": [
-        "法廣RFI：特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
-        "Washington Post：川普擬將加拿大汽車及汽車零件關稅提高至35%"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
-          "url": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20270101-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8F%90%E5%8D%87%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BB%8A%E9%97%9C%E7%A8%85%E8%87%B335-%E7%BE%8E%E8%BB%8A%E4%BC%81%E5%8F%8D%E5%8F%97%E5%BD%B1%E9%9F%BF%EF%BC%8C%E4%B8%AD-%E9%9F%93-%E6%AD%90%E6%BC%81%E4%BA%BA%E5%BE%97%E5%88%A9"
-        },
-        {
-          "source": "Washington Post",
-          "title": "川普擬將加拿大汽車及汽車零件關稅提高至35%",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSk5BVlc0TG5LUmQ2aGM0elNIYzdURG5CbjBXTnVfWVA5THBYMDV1SlNaQS1CWmhNT29sNzBCb1FpWm1YQk5xNDN3cnpyVi15ZHVqdzVDMFNjZ3NNVFY0TlB6SENjNGpFLS01QUs3Wk5pSkNjVmdObXJOdnVpTkt0b1lKWUFEQjhWWmhuandjZlhwTEVPQk9RQ1FLblFBZ3AwSkI5cHIyYXhoekk?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "中國發布《人工智慧法》草案 域外管轄與AI安全成焦點",
       "summary": [
         "法廣RFI：中國發布《人工智慧法》草案 域外管轄與AI安全成焦點",
@@ -321,7 +306,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "川普、古巴和全球衝突的根源",
       "summary": [
         "Financial Times：川普、古巴和全球衝突的根源",
@@ -342,7 +327,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "古巴稱美國襲擊的無人機是用於「防禦」用途",
       "summary": [
         "BBC World：古巴稱美國襲擊的無人機是用於「防禦」用途",
@@ -363,7 +348,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
       "summary": [
         "法廣RFI：以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
@@ -384,7 +369,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "川普稱美國已對伊朗發動空襲",
       "summary": [
         "CNBC：川普稱美國已對伊朗發動空襲",
@@ -405,7 +390,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "優步股票價格|優步科技公司股票行情（美國：紐約證券交易所）",
       "summary": [
         "MarketWatch：優步股票價格|優步科技公司股票行情（美國：紐約證券交易所）"
@@ -420,17 +405,32 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "全民健保的基本原則 |伯尼桑德斯",
+      "rank": 9,
+      "title": "中國晶片產業仍高度依賴國外裝置與技術",
       "summary": [
-        "The Guardian：全民健保的基本原則 |伯尼桑德斯"
+        "德國之聲：中國晶片產業仍高度依賴國外裝置與技術"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "全民健保的基本原則 |伯尼桑德斯",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWxFNlFuTXRNTWI3ZGw4NkxFYWhWbno4cF9PZWxmUTlEdUt2bGhnTi1IelNsaWNUS2NkSFhuRC1EWXNtMlJoOFVqY25PWnhnOTBjWWNBVERUcmlhX1RNT04tREdqandwTXJnbFNsR0xzMnNqMUl2aVp2cm9TUHJEeDRlX05SSlp3TFR6ZXZ3?oc=5"
+          "source": "德國之聲",
+          "title": "中國晶片產業仍高度依賴國外裝置與技術",
+          "url": "https://www.dw.com/zh/中国芯片产业仍高度依赖国外设备与技术/a-80331883?maca=chi-rss-chi-all-1127-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "中國稱將反制美國汽車禁令 措施“適時公佈”",
+      "summary": [
+        "德國之聲：中國稱將反制美國汽車禁令 措施“適時公佈”"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "德國之聲",
+          "title": "中國稱將反制美國汽車禁令 措施“適時公佈”",
+          "url": "https://www.dw.com/zh/中国称将反制美国汽车禁令-措施-适时公布/a-80331844?maca=chi-rss-chi-all-1127-rdf"
         }
       ]
     }
