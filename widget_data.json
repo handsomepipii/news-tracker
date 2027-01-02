@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 15:26",
+  "updated_at": "2027-01-02 15:55",
   "taiwan": [
     {
       "rank": 1,
@@ -35,6 +35,38 @@
     },
     {
       "rank": 2,
+      "title": "快訊／美國、以色列對伊朗發動新一輪空襲",
+      "summary": [
+        "ETtoday：快訊／美國、以色列對伊朗發動新一輪空襲",
+        "自由時報：中東戰火再起 伊朗報復以色列狂射飛彈 杜拜、約旦、阿聯拉警報",
+        "財訊：美國和以色列向伊朗發動新一輪空襲 國際油價走勢再添變數"
+      ],
+      "media_count": 4,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／美國、以色列對伊朗發動新一輪空襲",
+          "url": "https://www.ettoday.net/news/20270102/3298494.htm"
+        },
+        {
+          "source": "自由時報",
+          "title": "中東戰火再起 伊朗報復以色列狂射飛彈 杜拜、約旦、阿聯拉警報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690103"
+        },
+        {
+          "source": "財訊",
+          "title": "美國和以色列向伊朗發動新一輪空襲 國際油價走勢再添變數",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fWDV2N2dZTVRUY3pKR2tlRi1nc29SbXNCMXMtX2NxVFJzZ0ZPT0RqMURKYy1taU5xZE1TcHN5bURRYlFHSjBvTGtiTmdvOGVzN3E2YU5WakduVHFTX3lCTmRKbUZDNnRsdUktSnhhQ0VKOW1oYlNWWWFLUQ?oc=5"
+        },
+        {
+          "source": "經濟日報",
+          "title": "美以再攻德黑蘭引發報復　以色列稱伊朗發動新飛彈攻擊",
+          "url": "https://money.udn.com/money/story/5599/9976298"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
       "summary": [
         "經濟日報：Axios：以色列曾企圖暗殺伊朗最高領袖",
@@ -61,7 +93,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "臺灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級",
       "summary": [
         "自由時報：臺灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級",
@@ -88,7 +120,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
       "summary": [
         "自由時報：川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
@@ -115,7 +147,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "美以攻擊伊朗規模曝！B-1轟炸機投下「炸彈之母」 行動估持續3至7天",
       "summary": [
         "經濟日報：美以攻擊伊朗規模曝！B-1轟炸機投下「炸彈之母」 行動估持續3至7天",
@@ -142,7 +174,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "沒興趣再談　川普：高機率已擊斃伊朗最高領袖",
       "summary": [
         "經濟日報：沒興趣再談　川普：高機率已擊斃伊朗最高領袖",
@@ -169,7 +201,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "美以恢復對伊朗大規模作戰！川普跨年夜已做決定 德黑蘭傳爆炸聲",
       "summary": [
         "經濟日報：美以恢復對伊朗大規模作戰！川普跨年夜已做決定 德黑蘭傳爆炸聲",
@@ -190,7 +222,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "屏東輕航機迫降鳳梨田翻覆 2人受傷送醫",
       "summary": [
         "自由時報：屏東輕航機迫降鳳梨田翻覆 2人受傷送醫",
@@ -211,7 +243,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "氣象專家：冰箱門還關不了！　乾冷感受依然難熬",
       "summary": [
         "ETtoday：氣象專家：冰箱門還關不了！　乾冷感受依然難熬",
@@ -228,27 +260,6 @@
           "source": "自由時報",
           "title": "冰箱門關不了！ 專家：冷高壓繼續往南衝",
           "url": "https://news.ltn.com.tw/news/life/breakingnews/5690044"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
-      "summary": [
-        "ETtoday：今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
-        "自由時報：16縣市低溫特報！今明強烈冷氣團急凍 4縣市「非常寒冷」"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
-          "url": "https://www.ettoday.net/news/20270102/3298478.htm"
-        },
-        {
-          "source": "自由時報",
-          "title": "16縣市低溫特報！今明強烈冷氣團急凍 4縣市「非常寒冷」",
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5690184"
         }
       ]
     }
@@ -325,27 +336,6 @@
     },
     {
       "rank": 3,
-      "title": "以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
-      "summary": [
-        "法廣RFI：以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
-        "The Guardian：以色列對加薩的空襲造成至少18名巴勒斯坦人死亡"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
-          "url": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20270101-%E4%BB%A5%E8%89%B2%E5%88%97%E7%A9%BA%E8%A5%B2%E5%8A%A0%E6%B2%99%E8%87%B4%E8%87%B3%E5%B0%9120%E4%BA%BA%E6%AD%BB%E4%BA%A1%EF%BC%8C%E7%82%BA%E6%96%B0%E7%B8%BD%E7%90%86%E4%B8%8A%E4%BB%BB%E4%BB%A5%E4%BE%86%E6%9C%80%E5%9A%B4%E9%87%8D%E5%96%AE%E6%97%A5%E5%82%B7%E4%BA%A1"
-        },
-        {
-          "source": "The Guardian",
-          "title": "以色列對加薩的空襲造成至少18名巴勒斯坦人死亡",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWRIbnQ3Qmg5d2pJcnZWM3RDeERiWGo0QkJVRGFOQVBfSjFENGl6bTM3aFY3WUtqSk5VdE9wV1E0b25VeS1ib05uZUI1VlU0TDhoYUJ2YnkzMGtXaTZKd2VlVEcyTVVOU09lMzEtYWhDOXNyNFJTYkNfeHVBZnB5cg?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "川普稱美國已對伊朗發動空襲",
       "summary": [
         "CNBC：川普稱美國已對伊朗發動空襲",
@@ -366,7 +356,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "特朗普重燃伊朗戰火，與國會的政治較量一觸即發",
       "summary": [
         "BBC中文：特朗普重燃伊朗戰火，與國會的政治較量一觸即發",
@@ -387,67 +377,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "臺灣總統強調“臺灣是臺灣，中國是中國，不能混淆。”",
-      "summary": [
-        "NHK新聞：臺灣總統強調“臺灣是臺灣，中國是中國，不能混淆。”"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "NHK新聞",
-          "title": "臺灣總統強調“臺灣是臺灣，中國是中國，不能混淆。”",
-          "url": "https://news.web.nhk/newsweb/na/nd-20270101de00055"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "由於洪水和龍捲風襲擊南加州，玫瑰碗比賽首次推遲",
-      "summary": [
-        "The Guardian：由於洪水和龍捲風襲擊南加州，玫瑰碗比賽首次推遲"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "由於洪水和龍捲風襲擊南加州，玫瑰碗比賽首次推遲",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbVJkUlgwaVFJMVBjQTItQ3FFX0s1RUhxMFU2ZnBEb3RUTTFUeElQb201bEYzOWhOV3dPTjdLS1B3bDFVSnJ2UU1SR1J1ZURhc1BBVVRWOEVybVpiTjcwV3IxNW5MeUtGSUE3X0pUYzFVZElyaVdxMEpPYm5RS2lMX2lsUm9hZlRlNUh4b2VVZzhOc0xMbHdfTk1nU3k2RkQ4bFYtbWFR?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "川普總統的投資組合出售博通股票併購買人工智慧股票，該股票可能飆升超過 60%",
-      "summary": [
-        "Yahoo Finance：川普總統的投資組合出售博通股票併購買人工智慧股票，該股票可能飆升超過 60%"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Yahoo Finance",
-          "title": "川普總統的投資組合出售博通股票併購買人工智慧股票，該股票可能飆升超過 60%",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWkVaYUtPYkJ3SVBiQUt4TXFweGEzUHc4SVA5RkMxRV9RR2FlZFNyNVJzem1JZ2pkNU52QUkwWDl0eEp0eDktQU1DTF9zOEJVZFlERXFDd2lMYkNDY1Y0a3pjTTNEQno4MW9mekJBWE01VGRYSlhlRGp5dEktNXBJc0Y5TE8yM24zdGhZRzZxZVN0QUxuMFJzajlqMUdTeVpYc3NWdGZXMjlOUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "雷朋 Meta Wayfarer AI 智慧眼鏡在亞馬遜上降價 25% 至 284 美元，為買家節省 95 美元，同時為他們提供超高畫質錄影、8 小時電池等功能",
-      "summary": [
-        "Wccftech：雷朋 Meta Wayfarer AI 智慧眼鏡在亞馬遜上降價 25% 至 284 美元，為買家節省 95 美元，同時為他們提供超高畫質錄影、8 小時電池等功能"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "Wccftech",
-          "title": "雷朋 Meta Wayfarer AI 智慧眼鏡在亞馬遜上降價 25% 至 284 美元，為買家節省 95 美元，同時為他們提供超高畫質錄影、8 小時電池等功能",
-          "url": "https://wccftech.com/ray-ban-meta-wayfarer-284-amazon-deal/"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 5,
       "title": "強烈的類似冬季的氣壓分佈；大雪和暴風雪的風險；警惕交通影響",
       "summary": [
         "NHK新聞：強烈的類似冬季的氣壓分佈；大雪和暴風雪的風險；警惕交通影響"
@@ -458,6 +388,81 @@
           "source": "NHK新聞",
           "title": "強烈的類似冬季的氣壓分佈；大雪和暴風雪的風險；警惕交通影響",
           "url": "https://news.web.nhk/newsweb/na/nd-20270101de00177"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "今年日本經濟：溫和成長前景 個人消費意見不一",
+      "summary": [
+        "NHK新聞：今年日本經濟：溫和成長前景 個人消費意見不一"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "今年日本經濟：溫和成長前景 個人消費意見不一",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270101de00168"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "中國聲稱違反俄羅斯和烏克蘭新年假期停火協議",
+      "summary": [
+        "NHK新聞：中國聲稱違反俄羅斯和烏克蘭新年假期停火協議"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "NHK新聞",
+          "title": "中國聲稱違反俄羅斯和烏克蘭新年假期停火協議",
+          "url": "https://news.web.nhk/newsweb/na/nd-20270102de00205"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "德州新年慶祝活動中發生慶祝槍擊事件，造成一人死亡、八人受傷",
+      "summary": [
+        "BBC World：德州新年慶祝活動中發生慶祝槍擊事件，造成一人死亡、八人受傷"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "德州新年慶祝活動中發生慶祝槍擊事件，造成一人死亡、八人受傷",
+          "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "來自加密貨幣億萬富翁的 7200 萬英鎊如何改變英國改革計劃",
+      "summary": [
+        "The Guardian：來自加密貨幣億萬富翁的 7200 萬英鎊如何改變英國改革計劃"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "來自加密貨幣億萬富翁的 7200 萬英鎊如何改變英國改革計劃",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnhSc293ZUpvYWtORE1mcjlFQklVOFhucVRqV2VRRWVDLWY5MDR3RXhpQ3YtZk1DYzVKTVktbHJVd1R3Qi1KaVVIX0oxLTk1ZDBoUnp5Uld2dkh5UjRGb2ZDTEhVWE04SkdmQ2hPVWtaUlpKeGo5djQxMDJibkkwMS1neF9rbU51eU8wWGVnNUxaOE5BTE4tTTlQdjRhRm1QRHRlQXFCSDE0LWNxYlpXWXYxUTc?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "以色列對加薩的空襲造成至少18名巴勒斯坦人死亡",
+      "summary": [
+        "The Guardian：以色列對加薩的空襲造成至少18名巴勒斯坦人死亡"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "以色列對加薩的空襲造成至少18名巴勒斯坦人死亡",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWRIbnQ3Qmg5d2pJcnZWM3RDeERiWGo0QkJVRGFOQVBfSjFENGl6bTM3aFY3WUtqSk5VdE9wV1E0b25VeS1ib05uZUI1VlU0TDhoYUJ2YnkzMGtXaTZKd2VlVEcyTVVOU09lMzEtYWhDOXNyNFJTYkNfeHVBZnB5cg?oc=5"
         }
       ]
     }
