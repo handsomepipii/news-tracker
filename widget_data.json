@@ -1,35 +1,8 @@
 {
-  "updated_at": "2027-01-02 23:26",
+  "updated_at": "2027-01-02 23:57",
   "taiwan": [
     {
       "rank": 1,
-      "title": "沒興趣再談　川普：高機率已擊斃伊朗最高領袖",
-      "summary": [
-        "經濟日報：沒興趣再談　川普：高機率已擊斃伊朗最高領袖",
-        "自由時報：稱美以空襲鎖定伊朗高層會議  川普：5-7成機率伊朗領袖、軍方高層雙亡",
-        "關鍵評論網：美以重啟大規模空襲伊朗！川普不要協議只要「勝利」，伊朗最高領袖生死未明"
-      ],
-      "media_count": 3,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "沒興趣再談　川普：高機率已擊斃伊朗最高領袖",
-          "url": "https://money.udn.com/money/story/5599/9975972"
-        },
-        {
-          "source": "自由時報",
-          "title": "稱美以空襲鎖定伊朗高層會議  川普：5-7成機率伊朗領袖、軍方高層雙亡",
-          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690191"
-        },
-        {
-          "source": "關鍵評論網",
-          "title": "美以重啟大規模空襲伊朗！川普不要協議只要「勝利」，伊朗最高領袖生死未明",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PcXVIQWlVT29yWGJtMnJIVldpRzZYQy1QZmZkVnRTTDQzS2NoUy1ZbzdkazhDbmplWERDTnUyeDFUWUdqeEJDb3I0UktmeVlyNVVnYQ?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "快訊／火鍋肉才涮一半！高雄三民、鳳山無預警停電！1427戶受影響",
       "summary": [
         "ETtoday：快訊／火鍋肉才涮一半！高雄三民、鳳山無預警停電！1427戶受影響",
@@ -56,7 +29,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "20270102 公視午間新聞 完整版（無網路版權內容除外）｜美國、以色列聯手再襲伊朗 動用「炸彈之母」戰事升級",
       "summary": [
         "公視新聞：20270102 公視午間新聞 完整版（無網路版權內容除外）｜美國、以色列聯手再襲伊朗 動用「炸彈之母」戰事升級",
@@ -77,7 +50,49 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "美再襲伊朗　民主黨接掌國會後擬限制川普動武",
+      "summary": [
+        "經濟日報：美再襲伊朗　民主黨接掌國會後擬限制川普動武",
+        "風傳媒：快訊／美國再度大規模空襲伊朗！川普下令重啟戰事，德黑蘭至少傳出21聲爆炸| 江勳紘| 風生活"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "美再襲伊朗　民主黨接掌國會後擬限制川普動武",
+          "url": "https://money.udn.com/money/story/5599/9976200"
+        },
+        {
+          "source": "風傳媒",
+          "title": "快訊／美國再度大規模空襲伊朗！川普下令重啟戰事，德黑蘭至少傳出21聲爆炸| 江勳紘| 風生活",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKRUQ5VmlTeXdpd1RCZ1FpYW9JcEVjbnFWQUdITWRWWFB3QjFxNlpzZFZ0S3B3V2dQb3lqQ0NPZXJtVDFlTDVTTmFEa2pldE5x?oc=5"
+        }
+      ]
+    },
+    {
       "rank": 4,
+      "title": "美以重啟大規模空襲伊朗！川普不要協議只要「勝利」，伊朗最高領袖生死未明",
+      "summary": [
+        "關鍵評論網：美以重啟大規模空襲伊朗！川普不要協議只要「勝利」，伊朗最高領袖生死未明",
+        "自由時報：美以聯手空襲伊朗「鎖定最高領袖」 川普：不再尋求談判"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "關鍵評論網",
+          "title": "美以重啟大規模空襲伊朗！川普不要協議只要「勝利」，伊朗最高領袖生死未明",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PcXVIQWlVT29yWGJtMnJIVldpRzZYQy1QZmZkVnRTTDQzS2NoUy1ZbzdkazhDbmplWERDTnUyeDFUWUdqeEJDb3I0UktmeVlyNVVnYQ?oc=5"
+        },
+        {
+          "source": "自由時報",
+          "title": "美以聯手空襲伊朗「鎖定最高領袖」 川普：不再尋求談判",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690482"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "伊朗福爾多核設施再成美以攻擊目標！官方稱無輻射汙染風險",
       "summary": [
         "經濟日報：伊朗福爾多核設施再成美以攻擊目標！官方稱無輻射汙染風險",
@@ -98,7 +113,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "伊朗現況曝光！幾乎全面斷網　戰機低飛、爆炸聲猛烈",
       "summary": [
         "ETtoday：伊朗現況曝光！幾乎全面斷網　戰機低飛、爆炸聲猛烈",
@@ -119,7 +134,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "美以重啟攻擊！伊朗總統首發聲：將做出「毀滅性」回應",
       "summary": [
         "自由時報：美以重啟攻擊！伊朗總統首發聲：將做出「毀滅性」回應",
@@ -140,49 +155,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "快訊／士林公寓起火！警消出動灌救　驚見1人明顯死亡",
-      "summary": [
-        "ETtoday：快訊／士林公寓起火！警消出動灌救　驚見1人明顯死亡",
-        "TVBS新聞：士林公寓竄惡火! 雲梯車急救援 1人死亡｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／士林公寓起火！警消出動灌救　驚見1人明顯死亡",
-          "url": "https://www.ettoday.net/news/20270102/3298603.htm"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "士林公寓竄惡火! 雲梯車急救援 1人死亡｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92MzRrcTFXU1Nqb1FkWFluNkxPbkE2LS1lOWE0MkFINnY1RG9SS3V6LXc5MnRIMlB4ck8zbkJkOTVPNm9jRjdVNloySHRXSkhoaDB1dVFB?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 8,
-      "title": "伊朗領袖、總司令「70%機率雙亡」！　川普曝：等屍體出來就知道",
-      "summary": [
-        "ETtoday：伊朗領袖、總司令「70%機率雙亡」！　川普曝：等屍體出來就知道",
-        "TVBS新聞：伊朗最高領袖、革命衛隊總司令雙亡？川普證實機率7成：等屍體出現"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "伊朗領袖、總司令「70%機率雙亡」！　川普曝：等屍體出來就知道",
-          "url": "https://www.ettoday.net/news/20270102/3298579.htm"
-        },
-        {
-          "source": "TVBS新聞",
-          "title": "伊朗最高領袖、革命衛隊總司令雙亡？川普證實機率7成：等屍體出現",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50T2E2WHA4bi1rWm85M1MwWERId0gyOXpXbXVMcXFuaXJRZ3pOSC1lSDhLakZaR0hOanU0UWhvTzZnQTlyWGVIVXVPb015cVE?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "寒流來襲關窗保暖別忘通風！基消宣導防範一氧化碳中毒撇步",
       "summary": [
         "自由時報：寒流來襲關窗保暖別忘通風！基消宣導防範一氧化碳中毒撇步",
@@ -203,7 +176,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "16縣市低溫特報！今明強烈冷氣團急凍 4縣市「非常寒冷」",
       "summary": [
         "自由時報：16縣市低溫特報！今明強烈冷氣團急凍 4縣市「非常寒冷」",
@@ -222,24 +195,40 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Lbm00SGwyRnZBUHRKUWJ0cS1ETmZuN1daQXppVFVMZHNEQjIyRVhVYTVwSm5BOXk1ZmFvN2RDNG1jSlA1SENkSGtoUjByRWp6ZnRVR1RR?oc=5"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "皮膚乾癢到睡不著  中醫揭冬季保養5秘訣",
+      "summary": [
+        "自由時報：皮膚乾癢到睡不著  中醫揭冬季保養5秘訣",
+        "ETtoday：冬季皮膚乾癢「洗熱水澡」恐致反效果　中醫5招護膚"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "皮膚乾癢到睡不著  中醫揭冬季保養5秘訣",
+          "url": "https://health.ltn.com.tw/article/breakingnews/5690213"
+        },
+        {
+          "source": "ETtoday",
+          "title": "冬季皮膚乾癢「洗熱水澡」恐致反效果　中醫5招護膚",
+          "url": "https://health.ettoday.net/news/3298719"
+        }
+      ]
     }
   ],
   "global": [
     {
       "rank": 1,
-      "title": "美國和以色列對伊朗發動空襲，衝突嚴重升級",
+      "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
       "summary": [
-        "Nikkei Asia：美國和以色列對伊朗發動空襲，衝突嚴重升級",
         "BBC中文：美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
-        "Bloomberg Markets：美國、以色列重新點燃伊朗衝突：迄今為止我們所知道的（影片）"
+        "Bloomberg Markets：美國、以色列重新點燃伊朗衝突：迄今為止我們所知道的（影片）",
+        "BBC World：我們對美國和以色列最近對伊朗的攻擊瞭解多少"
       ],
       "media_count": 5,
       "links": [
-        {
-          "source": "Nikkei Asia",
-          "title": "美國和以色列對伊朗發動空襲，衝突嚴重升級",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTRkUEpnU2RneDZiQ0V6SVN3NDVWc0ZxejRpWHVMdl85ckctNDNOeDJDWTAzUWl1OEV3eF84QVM2RV9kWTNTNXpFUEJHME9fUUVnVHdyeFNmb0NOZ0NWSG9aZ2NRX0czdkV6S0c4dDFYRWpESUx1US1YTGIxMzNkWEdLT1UwaFU3ZjN0WXV4QnJqaUpMTG9XcWoxQXpfQ3g0M1JhSkRwUG55MEZMVl9aOUg2dGFvZHNpcklzMXlB?oc=5"
-        },
         {
           "source": "BBC中文",
           "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
@@ -259,6 +248,11 @@
           "source": "The Guardian",
           "title": "美國和以色列對伊朗發動聯合攻擊：目前我們對最新攻擊的瞭解",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV3gxZGNkWDJzY1FsMDRuR25VcjRSM191OGg3a09ia01naFFoME1oclVPUGpFV1Vxcno0SVRWV3Q2elo0QzJ3ZndaY1lHd282ZE1DZEdOZEs1WnlEMUNBODRQRDUwQl9JYW9XckJMUjg3dDVSUl9SUmVKN2lCdU16X1NiTnFLYWhWZlhHdzUzRU52QjYwZG1iZk81SXo4Qm9fTG02RU5GYlc1WTY3QkMwZWkzQVFLUEo3VmZfNFV3MEtCaGNWVkpV?oc=5"
+        },
+        {
+          "source": "Financial Times",
+          "title": "美國和以色列對伊朗發動攻擊，中東衝突重燃",
+          "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1"
         }
       ]
     },
@@ -432,16 +426,22 @@
     },
     {
       "rank": 10,
-      "title": "臺灣時尚勝地讓捷克設計師走上亞洲路線",
+      "title": "川普誓言將繼續伊朗戰爭至實現目標",
       "summary": [
-        "Nikkei Asia：臺灣時尚勝地讓捷克設計師走上亞洲路線"
+        "Bloomberg Markets：川普誓言將繼續伊朗戰爭至實現目標",
+        "CNBC：川普稱伊朗戰爭將持續到美國取得“全面勝利”"
       ],
-      "media_count": 1,
+      "media_count": 2,
       "links": [
         {
-          "source": "Nikkei Asia",
-          "title": "臺灣時尚勝地讓捷克設計師走上亞洲路線",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2ZmcXNyd1h0R2p4dEEwc0tWS1RtSkIyejl6U08yQ3QtVnpFeDlTTzVLd3VzMndZaGpTX1NTczhoeGV2dHpXMWJKY3dlVTNLcWhYdEh0clVoOW1tWXE5R0VYSW1adm9wSjdKMlRFcTdoR3VGajZmOWl0NUhGMHpneUhRdGktNHlkMWhsNjlFU0ZKRUpyZWVPNG1BWmFCQi1zMjFIVEwweVFRdw?oc=5"
+          "source": "Bloomberg Markets",
+          "title": "川普誓言將繼續伊朗戰爭至實現目標",
+          "url": "https://www.bloomberg.com/news/videos/2027-01-02/trump-vows-to-continue-iran-war-until-goals-are-met-video"
+        },
+        {
+          "source": "CNBC",
+          "title": "川普稱伊朗戰爭將持續到美國取得“全面勝利”",
+          "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html"
         }
       ]
     }
