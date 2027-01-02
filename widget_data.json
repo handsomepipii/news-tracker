@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 10:56",
+  "updated_at": "2027-01-02 11:26",
   "taiwan": [
     {
       "rank": 1,
@@ -30,6 +30,33 @@
     },
     {
       "rank": 2,
+      "title": "快訊／美國、以色列對伊朗發動新一輪空襲",
+      "summary": [
+        "ETtoday：快訊／美國、以色列對伊朗發動新一輪空襲",
+        "經濟日報：德黑蘭等多地傳爆炸　美媒：美國以色列再襲伊朗",
+        "自由時報：中東戰火再起 伊朗報復以色列狂射飛彈 杜拜、約旦、阿聯拉警報"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／美國、以色列對伊朗發動新一輪空襲",
+          "url": "https://www.ettoday.net/news/20270102/3298494.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "德黑蘭等多地傳爆炸　美媒：美國以色列再襲伊朗",
+          "url": "https://money.udn.com/money/story/5599/9975697"
+        },
+        {
+          "source": "自由時報",
+          "title": "中東戰火再起 伊朗報復以色列狂射飛彈 杜拜、約旦、阿聯拉警報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690103"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "title": "臺灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級",
       "summary": [
         "自由時報：臺灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級",
@@ -56,7 +83,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
       "summary": [
         "自由時報：川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
@@ -83,7 +110,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "美以恢復對伊朗大規模作戰！川普跨年夜已做決定 德黑蘭傳爆炸聲",
       "summary": [
         "經濟日報：美以恢復對伊朗大規模作戰！川普跨年夜已做決定 德黑蘭傳爆炸聲",
@@ -104,7 +131,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "急凍！強烈大陸冷氣團來襲 8縣市恐跌破10度",
       "summary": [
         "自由時報：急凍！強烈大陸冷氣團來襲 8縣市恐跌破10度",
@@ -125,7 +152,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
       "summary": [
         "ETtoday：今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
@@ -142,27 +169,6 @@
           "source": "TVBS新聞",
           "title": "天氣/ 連假先濕冷再乾冷! 下週恐跌破10度低溫有機會達寒流等級｜氣象主播曹文寧｜早安氣象｜TVBS新聞 20270102 @TVBSNEWS01 │ TVBS新聞網",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96elR3a1A3RWl0TVM4SmVxTGFIYmU0UWw3YjVOTERJRmJMNmc2QzhhMGNxR2lKN3RYWDRNS09Wc0Znamh6cmZqeTBKNWxBbUI2Y1ZZQVNn?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "快訊／美國、以色列對伊朗發動新一輪空襲",
-      "summary": [
-        "ETtoday：快訊／美國、以色列對伊朗發動新一輪空襲",
-        "經濟日報：德黑蘭等多地傳爆炸　美媒：美國以色列再襲伊朗"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "ETtoday",
-          "title": "快訊／美國、以色列對伊朗發動新一輪空襲",
-          "url": "https://www.ettoday.net/news/20270102/3298494.htm"
-        },
-        {
-          "source": "經濟日報",
-          "title": "德黑蘭等多地傳爆炸　美媒：美國以色列再襲伊朗",
-          "url": "https://money.udn.com/money/story/5599/9975697"
         }
       ]
     },
@@ -268,9 +274,10 @@
       "title": "多家美媒“美國和以色列攻擊伊朗”",
       "summary": [
         "NHK新聞：多家美媒“美國和以色列攻擊伊朗”",
-        "Bloomberg Markets：Axios 報道，美國和以色列對伊朗發動新的空襲"
+        "Bloomberg Markets：Axios 報道，美國和以色列對伊朗發動新的空襲",
+        "BBC中文：美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡"
       ],
-      "media_count": 2,
+      "media_count": 3,
       "links": [
         {
           "source": "NHK新聞",
@@ -281,53 +288,16 @@
           "source": "Bloomberg Markets",
           "title": "Axios 報道，美國和以色列對伊朗發動新的空襲",
           "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios"
+        },
+        {
+          "source": "BBC中文",
+          "title": "美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡",
+          "url": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "中國發布《人工智慧法》草案 域外管轄與AI安全成焦點",
-      "summary": [
-        "法廣RFI：中國發布《人工智慧法》草案 域外管轄與AI安全成焦點",
-        "Tom's Hardware：中國發布完整的人工智慧法律草案，可以對外國限制進行報復——擬議的規則允許北京和國務院部門收緊法學碩士護欄，監管離岸提供者"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "法廣RFI",
-          "title": "中國發布《人工智慧法》草案 域外管轄與AI安全成焦點",
-          "url": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20270101-%E4%B8%AD%E5%9C%8B%E7%99%BC%E5%B8%83-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95-%E8%8D%89%E6%A1%88-%E5%9F%9F%E5%A4%96%E7%AE%A1%E8%BD%84%E8%88%87ai%E5%AE%89%E5%85%A8%E6%88%90%E7%84%A6%E9%BB%9E"
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "中國發布完整的人工智慧法律草案，可以對外國限制進行報復——擬議的規則允許北京和國務院部門收緊法學碩士護欄，監管離岸提供者",
-          "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "川普、古巴和全球衝突的根源",
-      "summary": [
-        "Financial Times：川普、古巴和全球衝突的根源",
-        "The Guardian：「這是歷史重演」：唐納德·川普並不是第一位想要控制古巴的美國總統"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "Financial Times",
-          "title": "川普、古巴和全球衝突的根源",
-          "url": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1"
-        },
-        {
-          "source": "The Guardian",
-          "title": "「這是歷史重演」：唐納德·川普並不是第一位想要控制古巴的美國總統",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0ZVSTJZRkJqcVJaOXNWOThVbDNNa0IxSjBMeEllXzVtRmc0dmdpbHR6X1RfVXZkR2ZCTzMxWlVGQ1RGaXdhSTlTQlBrYTBCRDhrZGtCRWhwMWxObUl5QVl4WGRVc1dEbUU2QzEzb29KODdLVTFoc050cm5mNWhWdUs1X3RSeGYyemQ2ODhseTVVTlhvOWFXRWpjZ0R4OFBjTEZndlhHRnRNSk4tdjF2Z0VuQTg0elJNZU5sTlZVMHYtYjhpWGpYbTNzWVpjblU?oc=5"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "古巴稱美國襲擊的無人機是用於「防禦」用途",
       "summary": [
         "BBC World：古巴稱美國襲擊的無人機是用於「防禦」用途",
@@ -348,7 +318,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
       "summary": [
         "法廣RFI：以色列空襲加沙致至少20人死亡，為新總理上任以來最嚴重單日傷亡",
@@ -369,7 +339,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "川普稱美國已對伊朗發動空襲",
       "summary": [
         "CNBC：川普稱美國已對伊朗發動空襲",
@@ -390,47 +360,77 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "優步股票價格|優步科技公司股票行情（美國：紐約證券交易所）",
+      "rank": 6,
+      "title": "「我們採取的每一步都是勝利」：瑞士滑雪勝地致命火災一年後",
       "summary": [
-        "MarketWatch：優步股票價格|優步科技公司股票行情（美國：紐約證券交易所）"
+        "BBC World：「我們採取的每一步都是勝利」：瑞士滑雪勝地致命火災一年後"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "MarketWatch",
-          "title": "優步股票價格|優步科技公司股票行情（美國：紐約證券交易所）",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NWWpxMnpxbFgweXhibFRHMUl3N0JwdzFUcWtqaTBwazVmOGJMX2JCaS00ak0xTWU0MzF0OWZXZy0tTllWZktEM2Z2X2FlUDNpNkhiaDcwa2ZPTnFo?oc=5"
+          "source": "BBC World",
+          "title": "「我們採取的每一步都是勝利」：瑞士滑雪勝地致命火災一年後",
+          "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "烏克蘭稱俄羅斯違反新年停火協議造成六人死亡",
+      "summary": [
+        "The Guardian：烏克蘭稱俄羅斯違反新年停火協議造成六人死亡"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "烏克蘭稱俄羅斯違反新年停火協議造成六人死亡",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "馬姆達尼的第一年：紐約市長的表現以及他的失誤",
+      "summary": [
+        "The Guardian：馬姆達尼的第一年：紐約市長的表現以及他的失誤"
+      ],
+      "media_count": 1,
+      "links": [
+        {
+          "source": "The Guardian",
+          "title": "馬姆達尼的第一年：紐約市長的表現以及他的失誤",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFV2Y0dUNlZobEhuUXBBWmlLYkRaMFl0SEpadnRialRBZHVKZ3h3T2hLcHFEM1Bjckx6ZHBmeDlOaVRBbXRsalFWaXlCaVNLRGxSYUVFX1c1ZUlzQXBjMElfXzU3VHRGREotTGRvaW0xYmg2cE5aYWZyUHEyaFRNZ19HZFhSQQ?oc=5"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "中國晶片產業仍高度依賴國外裝置與技術",
+      "title": "在埃利斯島，歐洲白人享受著虛擬的敞開的大門",
       "summary": [
-        "德國之聲：中國晶片產業仍高度依賴國外裝置與技術"
+        "Washington Post：在埃利斯島，歐洲白人享受著虛擬的敞開的大門"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "德國之聲",
-          "title": "中國晶片產業仍高度依賴國外裝置與技術",
-          "url": "https://www.dw.com/zh/中国芯片产业仍高度依赖国外设备与技术/a-80331883?maca=chi-rss-chi-all-1127-rdf"
+          "source": "Washington Post",
+          "title": "在埃利斯島，歐洲白人享受著虛擬的敞開的大門",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUtGZVFRSl9YQnY3SjV6ekxxQ2xJbWFHa3dqVFJvLVpQT2Fhd3N0WmQ2SFB3V1NmN3JNeVBBMnpUeU1OTFh0MHNBbG5NZ2Q1YmxmUW0xczRyV2s5cjlLYzJvRk1XU2tJMHRSZlRJWk51QUpnZ1RHczNUeEk2TjVQRzUxYlFYUEwwcVduTklJM1FfaXFqcnZDSmZhZVBoX2FYc2t5a3JYOA?oc=5"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "中國稱將反制美國汽車禁令 措施“適時公佈”",
+      "title": "「我在我應該走路的時候說話了，」華倫巴菲特在喝完最後一次可口可樂後寫道。該股剛剛經歷了自 1996 年以來最好的一年，格雷格·阿貝爾 (Greg Abel) 的伯克希爾哈撒韋公司持有同樣的 4 億股股票",
       "summary": [
-        "德國之聲：中國稱將反制美國汽車禁令 措施“適時公佈”"
+        "Yahoo Finance：「我在我應該走路的時候說話了，」華倫巴菲特在喝完最後一次可口可樂後寫道。該股剛剛經歷了自 1996 年以來最好的一年，格雷格·阿貝爾 (Greg Abel) 的伯克希爾哈撒韋公司持有同樣的 4 億股股票"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "德國之聲",
-          "title": "中國稱將反制美國汽車禁令 措施“適時公佈”",
-          "url": "https://www.dw.com/zh/中国称将反制美国汽车禁令-措施-适时公布/a-80331844?maca=chi-rss-chi-all-1127-rdf"
+          "source": "Yahoo Finance",
+          "title": "「我在我應該走路的時候說話了，」華倫巴菲特在喝完最後一次可口可樂後寫道。該股剛剛經歷了自 1996 年以來最好的一年，格雷格·阿貝爾 (Greg Abel) 的伯克希爾哈撒韋公司持有同樣的 4 億股股票",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHJad1lJZk5zdGhOSDNtb1ZqZEhGWW0xQjJEQkVKc1RXTFpJTU5DVHd2a2FtSzU0Y3RCd2w2RFFnUUg3eUp3ekx5NWFHWUlZQmlQUmUyT1NGMXRCU21VT0JpcFY2QWhFZmFtcklYTnh4amZ3VW0yU1FfMndIWUZWN21RWFFIRF9RU0hFelZXMEJHNG9xV1N3N1ZmcjR0bWlK?oc=5"
         }
       ]
     }
