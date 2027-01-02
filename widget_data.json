@@ -1,8 +1,35 @@
 {
-  "updated_at": "2027-01-02 08:56",
+  "updated_at": "2027-01-02 09:26",
   "taiwan": [
     {
       "rank": 1,
+      "title": "川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
+      "summary": [
+        "自由時報：川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
+        "ETtoday：快訊／川普解密！白宮幕僚長證實：伊朗企圖「大規模暗殺」美國官員",
+        "經濟日報：川普控伊朗策劃暗殺美官員　民主黨將推立法終結戰爭"
+      ],
+      "media_count": 3,
+      "links": [
+        {
+          "source": "自由時報",
+          "title": "川普指控伊朗：策劃暗殺美國政要、研發化武及殺害7.5萬示威者",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690050"
+        },
+        {
+          "source": "ETtoday",
+          "title": "快訊／川普解密！白宮幕僚長證實：伊朗企圖「大規模暗殺」美國官員",
+          "url": "https://www.ettoday.net/news/20270102/3298519.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "川普控伊朗策劃暗殺美官員　民主黨將推立法終結戰爭",
+          "url": "https://money.udn.com/money/story/5599/9975740"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "美以恢復對伊朗大規模作戰！川普跨年夜已做決定 德黑蘭傳爆炸聲",
       "summary": [
         "經濟日報：美以恢復對伊朗大規模作戰！川普跨年夜已做決定 德黑蘭傳爆炸聲",
@@ -23,7 +50,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "急凍！強烈大陸冷氣團來襲 8縣市恐跌破10度",
       "summary": [
         "自由時報：急凍！強烈大陸冷氣團來襲 8縣市恐跌破10度",
@@ -44,7 +71,70 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
+      "summary": [
+        "ETtoday：今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
+        "TVBS新聞：天氣/ 連假先濕冷再乾冷! 下週恐跌破10度低溫有機會達寒流等級｜氣象主播曹文寧｜早安氣象｜TVBS新聞 20270102 @TVBSNEWS01 │ TVBS新聞網"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "今晨最低9.1度！9縣市低溫特報　下週可能有寒流",
+          "url": "https://www.ettoday.net/news/20270102/3298478.htm"
+        },
+        {
+          "source": "TVBS新聞",
+          "title": "天氣/ 連假先濕冷再乾冷! 下週恐跌破10度低溫有機會達寒流等級｜氣象主播曹文寧｜早安氣象｜TVBS新聞 20270102 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96elR3a1A3RWl0TVM4SmVxTGFIYmU0UWw3YjVOTERJRmJMNmc2QzhhMGNxR2lKN3RYWDRNS09Wc0Znamh6cmZqeTBKNWxBbUI2Y1ZZQVNn?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "快訊／美國、以色列對伊朗發動新一輪空襲",
+      "summary": [
+        "ETtoday：快訊／美國、以色列對伊朗發動新一輪空襲",
+        "經濟日報：德黑蘭等多地傳爆炸　美媒：美國以色列再襲伊朗"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "ETtoday",
+          "title": "快訊／美國、以色列對伊朗發動新一輪空襲",
+          "url": "https://www.ettoday.net/news/20270102/3298494.htm"
+        },
+        {
+          "source": "經濟日報",
+          "title": "德黑蘭等多地傳爆炸　美媒：美國以色列再襲伊朗",
+          "url": "https://money.udn.com/money/story/5599/9975697"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
+      "summary": [
+        "經濟日報：Axios：以色列曾企圖暗殺伊朗最高領袖",
+        "自由時報：伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "經濟日報",
+          "title": "Axios：以色列曾企圖暗殺伊朗最高領袖",
+          "url": "https://money.udn.com/money/story/5599/9975692"
+        },
+        {
+          "source": "自由時報",
+          "title": "伊朗最高領袖是最新空襲目標！ 美媒：以色列曾企圖暗殺穆吉塔巴",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5690063"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "才唱完跨年 芒果醬主唱驚爆「胃藥吃5年」驚吐休息心聲",
       "summary": [
         "自由時報：才唱完跨年 芒果醬主唱驚爆「胃藥吃5年」驚吐休息心聲",
@@ -65,7 +155,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 8,
       "title": "轟！ 地鳴巨響後瞬間搖動  嘉義市晚間9：09規模3.3地震",
       "summary": [
         "自由時報：轟！ 地鳴巨響後瞬間搖動  嘉義市晚間9：09規模3.3地震",
@@ -86,7 +176,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 9,
       "title": "快訊／高雄左營透天厝火警　濃煙竄天救出1男送醫",
       "summary": [
         "ETtoday：快訊／高雄左營透天厝火警　濃煙竄天救出1男送醫",
@@ -107,7 +197,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 10,
       "title": "海拔才292公尺！花蓮部落附近驚見100公斤黑熊　遭套索困住",
       "summary": [
         "ETtoday：海拔才292公尺！花蓮部落附近驚見100公斤黑熊　遭套索困住",
@@ -124,90 +214,6 @@
           "source": "自由時報",
           "title": "山豬陷阱抓到熊！花蓮卓溪百公斤黑熊中招  村民通報林保署來救",
           "url": "https://news.ltn.com.tw/news/life/breakingnews/5690012"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "川普加徵加拿大汽車關稅至35%！低於揚言的50% 豐田本田曝險最大",
-      "summary": [
-        "鉅亨網：川普加徵加拿大汽車關稅至35%！低於揚言的50% 豐田本田曝險最大",
-        "經濟日報：美國對加拿大汽車關稅加碼至35% 引擎等零元件也納入課稅"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "鉅亨網",
-          "title": "川普加徵加拿大汽車關稅至35%！低於揚言的50% 豐田本田曝險最大",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IMTBCeEllVFByc1hkMTdhNTBEUXNKNl9FLTlHcG1aVjZLbUc4QlhzUnpYdlhtZ1RiOWk5Z1hzcko2bkhIN0RBUEZTSUQtemM?oc=5"
-        },
-        {
-          "source": "經濟日報",
-          "title": "美國對加拿大汽車關稅加碼至35% 引擎等零元件也納入課稅",
-          "url": "https://money.udn.com/money/story/5599/9975539"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "水溫影響食慾！研究曝餐前喝熱水多嗑1.5碗白飯熱量- 健康",
-      "summary": [
-        "中時新聞：水溫影響食慾！研究曝餐前喝熱水多嗑1.5碗白飯熱量- 健康",
-        "自由時報：健康網》飯前喝錯水恐胃口大開！ 研究揭一餐熱量竟差430大卡"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "中時新聞",
-          "title": "水溫影響食慾！研究曝餐前喝熱水多嗑1.5碗白飯熱量- 健康",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01a21xRFhSS210Wk5rSDNwLWxIMnBKTTZ5T2NsMUhiTExzU25kb0pjNWFoNWJJenV3Nk5aTVVwQUJYWmIwS0w3RWJHX3J0NkhRUmczdlgtekZxZTFzRnBhUkRDT1czTk5WSUxHVlh3?oc=5"
-        },
-        {
-          "source": "自由時報",
-          "title": "健康網》飯前喝錯水恐胃口大開！ 研究揭一餐熱量竟差430大卡",
-          "url": "https://health.ltn.com.tw/article/breakingnews/5689194"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "輝達投資的Starcloud太空資料中心獲FCC批准！最多可部署8.8萬顆運算衛星",
-      "summary": [
-        "鉅亨網：輝達投資的Starcloud太空資料中心獲FCC批准！最多可部署8.8萬顆運算衛星",
-        "ETtoday：輝達投資Starcloud太空資料中心　獲準部署8.8萬顆運算衛星"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "鉅亨網",
-          "title": "輝達投資的Starcloud太空資料中心獲FCC批准！最多可部署8.8萬顆運算衛星",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jbDVvNHB1LThKdFFYeXdTUFJiZkxRaVRhUG5RU0xKQzN2TVVXSlZKNWtDLTdLWEhPdmIzR2REQ2ZGN0VBT2MyY1ppODdsVEk?oc=5"
-        },
-        {
-          "source": "ETtoday",
-          "title": "輝達投資Starcloud太空資料中心　獲準部署8.8萬顆運算衛星",
-          "url": "https://www.ettoday.net/news/20270102/3298489.htm"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "駭客鎖定 IOS 特定版本 全球3.5億支 iPhone 身處被駭邊緣",
-      "summary": [
-        "經濟日報：駭客鎖定 IOS 特定版本 全球3.5億支 iPhone 身處被駭邊緣",
-        "工商時報：全球3.5億支iPhone恐遭駭- 日報"
-      ],
-      "media_count": 2,
-      "links": [
-        {
-          "source": "經濟日報",
-          "title": "駭客鎖定 IOS 特定版本 全球3.5億支 iPhone 身處被駭邊緣",
-          "url": "https://money.udn.com/money/story/5599/9975430"
-        },
-        {
-          "source": "工商時報",
-          "title": "全球3.5億支iPhone恐遭駭- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11NjAtR0w1QktaUVFhQ1lLbENUc1dDLTY3VTRXUGcySDhLVlE2aXBaUDZjbndyQUFtVm5uR1FIcnNyM3ZOekMzTVNQM3c4R1JHQ0JKM0o0RUZiZkpFYjdj?oc=5"
         }
       ]
     }
@@ -341,6 +347,48 @@
     },
     {
       "rank": 7,
+      "title": "川普稱美國已對伊朗發動空襲",
+      "summary": [
+        "CNBC：川普稱美國已對伊朗發動空襲",
+        "The Guardian：川普發出新威脅，美國和以色列對伊朗發動空襲"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "CNBC",
+          "title": "川普稱美國已對伊朗發動空襲",
+          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+        },
+        {
+          "source": "The Guardian",
+          "title": "川普發出新威脅，美國和以色列對伊朗發動空襲",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQzBtV2NOd1B0Y3EyR05rYVRXaUZnaUo0SktKd1RTY2haNHJVT2hXS1JmbmI4QWFxTnFFc1V0X0JmR2pod19OQVZhTGwyVjJreEFwT1ZlWXo3Z3htZDZNTVNTQ2NrbktVWWFsTjhSTzNmMFJCNnc?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "中東戰爭重燃，美國和以色列對伊朗發動新的攻擊",
+      "summary": [
+        "Financial Times：中東戰爭重燃，美國和以色列對伊朗發動新的攻擊",
+        "Yahoo Finance：美國和以色列對伊朗發動新一輪重大打擊，引發市場新一輪混亂的可能性"
+      ],
+      "media_count": 2,
+      "links": [
+        {
+          "source": "Financial Times",
+          "title": "中東戰爭重燃，美國和以色列對伊朗發動新的攻擊",
+          "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "美國和以色列對伊朗發動新一輪重大打擊，引發市場新一輪混亂的可能性",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb3MyUkF3M1ptbmx5WVpDXzZlcVU0LWNFZEJXd0hKUlpaQWtPbHRzcTVDRnlZSnNqUGZtbGZJLV83SDFZQURJV09BQkl4MVFIWkZnWmF1Z3BVajRNajNkc1llM0VNX0pZNURvbjhSUVNfenI2RjEzTmFtdWk4LVRSTk9Wb21IOExSa2xob1otaUVkSU5Nc1pIMUdnV0p4S19oVHUtaVRha2tLLUhOS2ZfX0tMMmxHUGZ4bEUwY2hkUUVnRXJPNGp6d2lsdktFY0hXWHowRU01a3NzZ2VxZ05RZ0lNLWpJMFY5NWw0RlJESQ?oc=5"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "優步股票價格|優步科技公司股票行情（美國：紐約證券交易所）",
       "summary": [
         "MarketWatch：優步股票價格|優步科技公司股票行情（美國：紐約證券交易所）"
@@ -355,47 +403,17 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "當地人告訴 BBC，克什米爾雪崩的訊息已經好幾天沒傳到外界了",
-      "summary": [
-        "BBC World：當地人告訴 BBC，克什米爾雪崩的訊息已經好幾天沒傳到外界了"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "當地人告訴 BBC，克什米爾雪崩的訊息已經好幾天沒傳到外界了",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "伯納姆表示，解決生活成本危機是 2027 年計畫的核心",
-      "summary": [
-        "The Guardian：伯納姆表示，解決生活成本危機是 2027 年計畫的核心"
-      ],
-      "media_count": 1,
-      "links": [
-        {
-          "source": "The Guardian",
-          "title": "伯納姆表示，解決生活成本危機是 2027 年計畫的核心",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMkdQSGtPTnZiaDNEQmxsMnphaEIxbHFJWjVXdWpJZEl0TnRHRzVLQ1VpNTZKZVJSNkZObXNIcWo1cWNWemNrMWpES2p3empkUlBBeklFMGVmNklkLVI2bXExbXpOZldzakRyeEd1Y1pOYm5uc3A4SXB2UUJuaXhKTUhscXAzTXkxWDdEVDRTZlZ3bVB1NXVFYnNUOGsyaEVLQ0FxZ0loOA?oc=5"
-        }
-      ]
-    },
-    {
       "rank": 10,
-      "title": "「大公司吸走了閱讀的樂趣」：書籍愛好者離開 Goodreads 的原因",
+      "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
       "summary": [
-        "The Guardian：「大公司吸走了閱讀的樂趣」：書籍愛好者離開 Goodreads 的原因"
+        "BBC中文：賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼"
       ],
       "media_count": 1,
       "links": [
         {
-          "source": "The Guardian",
-          "title": "「大公司吸走了閱讀的樂趣」：書籍愛好者離開 Goodreads 的原因",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVI2Q0d6LUsydnFfbTJJUXpCWGgtVHFiY0F3dktQc1dNX3VHc1haVWxNWnNFd0NKa3hPdVNMNmVkY0l0c2s2b1R1NmNGZ29IZ0UyVkJpMnhCaWlkTE9SSWVXYkZUTThxNDJVYjZDNU5ta21ZUHdCbWsxQVNHNnEzLW1rc0lEc3ZPRy1ON2lfVHFVZzhTRVU4T25rd1I?oc=5"
+          "source": "BBC中文",
+          "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+          "url": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
